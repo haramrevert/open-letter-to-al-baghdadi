@@ -537,139 +537,266 @@
   "where": "intro fn1",
   "cited": "Muslim, K. al-Iman 55",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/160"
  },
  {
   "where": "intro fn4",
   "cited": "Bukhari 7422 (Tawhid); Muslim 2751 (Tawba)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/11033",
+  "links": [
+   {
+    "text": "Bukhari 7422",
+    "url": "https://shamela.ws/book/1681/11033"
+   },
+   {
+    "text": "Muslim 2751",
+    "url": "https://shamela.ws/book/1727/6902"
+   }
+  ]
  },
  {
   "where": "s3 fn7",
   "cited": "Tirmidhi 2950 (Tafsir)",
   "status": "ok",
-  "note": "graded daif by Shakir, al-Albani, Zubair Ali Zai (dataset)"
+  "note": "graded daif by Shakir, al-Albani, Zubair Ali Zai (dataset)",
+  "url": "https://shamela.ws/book/1435/5031"
  },
  {
   "where": "s4 fn8",
   "cited": "Bukhari 6786 (Hudud); Muslim 2327 (Fada'il)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/10140",
+  "links": [
+   {
+    "text": "Bukhari 6786",
+    "url": "https://shamela.ws/book/1681/10140"
+   },
+   {
+    "text": "Muslim 2327",
+    "url": "https://shamela.ws/book/1727/5979"
+   }
+  ]
  },
  {
   "where": "s4 fn9",
   "cited": "Abu Dawud 4904 (Adab)",
   "status": "ok",
-  "note": "graded daif by al-Albani and others (dataset)"
+  "note": "graded daif by al-Albani and others (dataset)",
+  "url": "https://shamela.ws/book/117359/4154"
  },
  {
   "where": "s4 fn10",
   "cited": "Bukhari 6030 (Adab)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/9036"
  },
  {
   "where": "s6 fn13",
   "cited": "Bukhari 4907 (Tafsir); Muslim 2584 (Birr)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/7270",
+  "links": [
+   {
+    "text": "Bukhari 4907",
+    "url": "https://shamela.ws/book/1681/7270"
+   },
+   {
+    "text": "Muslim 2584",
+    "url": "https://shamela.ws/book/1727/6518"
+   }
+  ]
  },
  {
   "where": "s7 fn14",
   "cited": "Ahmad, Musnad 6/306",
   "status": "ok",
-  "note": "Correct in the Risāla edition (6/306 no. 3761); Maymaniyya 1/396."
+  "note": "Correct in the Risāla edition (6/306 no. 3761); Maymaniyya 1/396.",
+  "url": "https://shamela.ws/book/25794/2791"
  },
  {
   "where": "s8 fn15",
   "cited": "Bukhari 3004 (Jihad)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/4758"
  },
  {
   "where": "s8 fn16",
   "cited": "Bayhaqi, al-Zuhd 2/165; Tarikh Baghdad 3/523",
   "status": "wrong",
-  "note": "Taʾrīkh Baghdād is 13/523, not 3/523; al-Bayhaqī's al-Zuhd p. 165 no. 373 is right, and he grades the chain weak. Item aud-f13b-greater-jihad"
+  "note": "Taʾrīkh Baghdād is 13/523, not 3/523; al-Bayhaqī's al-Zuhd p. 165 no. 373 is right, and he grades the chain weak. Item aud-f13b-greater-jihad",
+  "url": "https://shamela.ws/book/13025/387"
  },
  {
   "where": "s8 fn17",
   "cited": "Muwatta' 490 (K. al-Nida' li-l-Salah); Tirmidhi (Da'awat) [AR: 3377]; Ibn Majah 3790 (Adab); Hakim 1/673",
   "status": "wrong",
-  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Item ref-muwatta-abu-darda"
+  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Item ref-muwatta-abu-darda",
+  "url": "https://shamela.ws/book/1435/5573",
+  "links": [
+   {
+    "text": "Tirmidhi (Da'awat) [AR: 3377]",
+    "url": "https://shamela.ws/book/1435/5573"
+   },
+   {
+    "text": "Ibn Majah 3790",
+    "url": "https://shamela.ws/book/1198/5245"
+   },
+   {
+    "text": "Hakim 1/673",
+    "url": "https://shamela.ws/book/2266/1859"
+   }
+  ]
  },
  {
   "where": "s8 fn18",
   "cited": "Bukhari 7458 (Tawhid); Muslim 1904 (Imara)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/11074",
+  "links": [
+   {
+    "text": "Bukhari 7458",
+    "url": "https://shamela.ws/book/1681/11074"
+   },
+   {
+    "text": "Muslim 1904",
+    "url": "https://shamela.ws/book/1727/4854"
+   }
+  ]
  },
  {
   "where": "s8 fn19",
   "cited": "Muslim 1905 (Imara)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/4858"
  },
  {
   "where": "s8 fn21/fn31",
   "cited": "Bukhari 2946 (Jihad)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/4668"
  },
  {
   "where": "s8 fn22",
   "cited": "Bukhari 3053 (Jihad); Muslim 1637 (Wasiyya)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/4838",
+  "links": [
+   {
+    "text": "Bukhari 3053",
+    "url": "https://shamela.ws/book/1681/4838"
+   },
+   {
+    "text": "Muslim 1637",
+    "url": "https://shamela.ws/book/1727/4171"
+   }
+  ]
  },
  {
   "where": "s8 fn23",
   "cited": "Muslim 1731 (Jihad); Tirmidhi 1408 (Diyat)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/4461",
+  "links": [
+   {
+    "text": "Muslim 1731",
+    "url": "https://shamela.ws/book/1727/4461"
+   },
+   {
+    "text": "Tirmidhi 1408",
+    "url": "https://shamela.ws/book/1435/2435"
+   }
+  ]
  },
  {
   "where": "s8 fn29",
   "cited": "Muslim 1745 (Jihad)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/4489"
  },
  {
   "where": "s9 fn30",
   "cited": "Bukhari 4403 (Maghazi); Muslim 66 (Iman)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/6439",
+  "links": [
+   {
+    "text": "Bukhari 4403",
+    "url": "https://shamela.ws/book/1681/6439"
+   },
+   {
+    "text": "Muslim 66",
+    "url": "https://shamela.ws/book/1727/187"
+   }
+  ]
  },
  {
   "where": "s9 fn33",
   "cited": "Bukhari 6104 (Adab)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/9142"
  },
  {
   "where": "s9 fn35",
   "cited": "Muslim 96 (Iman); Bukhari 4369 (Maghazi)",
   "status": "wrong",
-  "note": "Muslim 96 ok; Usama report in Bukhari is 4269. Item ref-bukhari-4369-usama"
+  "note": "Muslim 96 ok; Usama report in Bukhari is 4269. Item ref-bukhari-4369-usama",
+  "url": "https://shamela.ws/book/1727/238",
+  "links": [
+   {
+    "text": "Muslim 96",
+    "url": "https://shamela.ws/book/1727/238"
+   },
+   {
+    "text": "Bukhari 4369",
+    "url": "https://shamela.ws/book/1681/6288"
+   }
+  ]
  },
  {
   "where": "s9 fn37",
   "cited": "Bukhari 1 (Bad' al-wahy); Muslim 1907 (Imara)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/10",
+  "links": [
+   {
+    "text": "Bukhari 1",
+    "url": "https://shamela.ws/book/1681/10"
+   },
+   {
+    "text": "Muslim 1907",
+    "url": "https://shamela.ws/book/1727/4862"
+   }
+  ]
  },
  {
   "where": "s9 fn39",
   "cited": "Ibn Majah 4204 (Zuhd)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1198/5756"
  },
  {
   "where": "s9 fn40",
   "cited": "Muslim 2812 (Sifat al-Qiyama)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/7037"
  },
  {
   "where": "s11 fn43",
@@ -681,61 +808,101 @@
   "where": "s14 fn47",
   "cited": "Ibn Majah 224; Tabarani, al-Kabir 10/195",
   "status": "ok",
-  "note": "Ibn Majah 224 correct (graded very weak by al-Albani, Arna'ut); Tabarani page unchecked"
+  "note": "Ibn Majah 224 correct (graded very weak by al-Albani, Arna'ut); Tabarani page unchecked",
+  "url": "https://shamela.ws/book/1198/267"
  },
  {
   "where": "s14 fn48",
   "cited": "Bukhari 5186 (Nikah); Muslim 1468 (Rida')",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/7738",
+  "links": [
+   {
+    "text": "Bukhari 5186",
+    "url": "https://shamela.ws/book/1681/7738"
+   },
+   {
+    "text": "Muslim 1468",
+    "url": "https://shamela.ws/book/1727/3574"
+   }
+  ]
  },
  {
   "where": "s20 fn49",
   "cited": "Muslim 977; Tirmidhi 1054",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/2192",
+  "links": [
+   {
+    "text": "Muslim 977",
+    "url": "https://shamela.ws/book/1727/2192"
+   },
+   {
+    "text": "Tirmidhi 1054",
+    "url": "https://shamela.ws/book/1435/1830"
+   }
+  ]
  },
  {
   "where": "s21 fn50",
   "cited": "Bukhari 693 (Adhan)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/1138"
  },
  {
   "where": "s21 fn51",
   "cited": "Muslim 1855 (Imara)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1727/4742"
  },
  {
   "where": "s22 fn53",
   "cited": "Bukhari 6830 (Hudud)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/10202"
  },
  {
   "where": "s23 fn55",
   "cited": "Tirmidhi 3926 (Manaqib); Ibn Hibban 9/23",
   "status": "ok",
-  "note": "Tirmidhi ok; Ibn Hibban page unchecked"
+  "note": "Tirmidhi ok; Ibn Hibban page unchecked",
+  "url": "https://shamela.ws/book/1435/6427"
  },
  {
   "where": "s23 fn57",
   "cited": "EN: Fath al-Bari 3/621 / AR: Bukhari 1886 (Hajj)",
   "status": "wrong",
-  "note": "EN duplicates fn58 instead of the hadith source; AR Bukhari 1886 is right (book of Virtues of Medina). Item ref-fn57-bukhari-replaced"
+  "note": "EN duplicates fn58 instead of the hadith source; AR Bukhari 1886 is right (book of Virtues of Medina). Item ref-fn57-bukhari-replaced",
+  "url": "https://shamela.ws/book/1681/3012"
  },
  {
   "where": "s24 fn61",
   "cited": "Bukhari 2783 (Jihad)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/4413"
  },
  {
   "where": "conclusion fn63",
   "cited": "Bukhari 5997 (Adab); Muslim 2318 (Fada'il)",
   "status": "ok",
-  "note": ""
+  "note": "",
+  "url": "https://shamela.ws/book/1681/8982",
+  "links": [
+   {
+    "text": "Bukhari 5997",
+    "url": "https://shamela.ws/book/1681/8982"
+   },
+   {
+    "text": "Muslim 2318",
+    "url": "https://shamela.ws/book/1727/5962"
+   }
+  ]
  },
  {
   "where": "conclusion fn64",
@@ -747,7 +914,8 @@
   "where": "intro fn3",
   "cited": "Majmu' al-Fatawa 28/270",
   "status": "ok",
-  "note": "verified OpenITI Shamela0007289; Ibn Taymiyya says Ahmad narrates it and al-Bukhari 'cites it as corroboration' (istashhada bihi)"
+  "note": "verified OpenITI Shamela0007289; Ibn Taymiyya says Ahmad narrates it and al-Bukhari 'cites it as corroboration' (istashhada bihi)",
+  "url": "https://shamela.ws/book/7289/13861"
  },
  {
   "where": "intro fn3",
@@ -765,19 +933,22 @@
   "where": "s1",
   "cited": "al-Ghazali, al-Mustasfa 1/342",
   "status": "ok",
-  "note": "Dar al-Kutub al-'Ilmiyya one-volume ed. (Shamela 5459) 1/342 = al-rukn al-thani: al-mujtahid. Note: fn11 cites the same book as 1/420 in the Risala ed.; the letter mixes two editions without saying so"
+  "note": "Dar al-Kutub al-'Ilmiyya one-volume ed. (Shamela 5459) 1/342 = al-rukn al-thani: al-mujtahid. Note: fn11 cites the same book as 1/420 in the Risala ed.; the letter mixes two editions without saying so",
+  "url": "https://shamela.ws/book/5459/340"
  },
  {
   "where": "s1",
   "cited": "al-Suyuti, al-Itqan 4/213",
   "status": "ok",
-  "note": "Abu al-Fadl Ibrahim ed. 4/213: the fifteen sciences of the mufassir (about the exegete, not the mufti)"
+  "note": "Abu al-Fadl Ibrahim ed. 4/213: the fifteen sciences of the mufassir (about the exegete, not the mufti)",
+  "url": "https://shamela.ws/book/11728/1371"
  },
  {
   "where": "s2 fn5",
   "cited": "Majmu' al-Fatawa 13/341",
   "status": "ok",
-  "note": "verified, wording matches"
+  "note": "verified, wording matches",
+  "url": "https://shamela.ws/book/7289/6980"
  },
  {
   "where": "s2 fn5",
@@ -789,7 +960,8 @@
   "where": "s2 fn6",
   "cited": "al-Tabari, Tafsir 9/28 (Q 7:129)",
   "status": "ok",
-  "note": "Dar al-Fikr 30-vol ed. (OpenITI JK000164) 9/28; = Shakir ed. 13/45"
+  "note": "Dar al-Fikr 30-vol ed. (OpenITI JK000164) 9/28; = Shakir ed. 13/45",
+  "url": "https://shamela.ws/book/43/7051"
  },
  {
   "where": "s5 fn11",
@@ -801,7 +973,8 @@
   "where": "s5 fn12",
   "cited": "Ibn al-Qayyim, I'lam al-muwaqqi'in 4/157",
   "status": "ok",
-  "note": "Dar al-Kutub al-'Ilmiyya ed. (Shamela 11496) 4/157; = 4/205 Dar al-Jil"
+  "note": "Dar al-Kutub al-'Ilmiyya ed. (Shamela 11496) 4/157; = 4/205 Dar al-Jil",
+  "url": "https://shamela.ws/book/11496/1064"
  },
  {
   "where": "s8 fn24",
@@ -819,7 +992,8 @@
   "where": "s8 fn27",
   "cited": "Ibn 'Abd al-Barr, al-Isti'ab 2/812; al-Qurtubi 19/129",
   "status": "wrong",
-  "note": "al-Istīʿāb (al-Bajāwī ed.) 2/811–812 exists but holds Yazīd ibn al-Aṣamm's mursal report on al-ʿAbbās at Badr ('do that with all the captives'), not Qatāda's words, which the English attaches to it; the Arabic cites it for the body sentence, which the report fits. al-Qurṭubī 19/129 correct. Item cq-B6-istiab-812"
+  "note": "al-Istīʿāb (al-Bajāwī ed.) 2/811–812 exists but holds Yazīd ibn al-Aṣamm's mursal report on al-ʿAbbās at Badr ('do that with all the captives'), not Qatāda's words, which the English attaches to it; the Arabic cites it for the body sentence, which the report fits. al-Qurṭubī 19/129 correct. Item cq-B6-istiab-812",
+  "url": "https://shamela.ws/book/20855/7019"
  },
  {
   "where": "s8 fn28",
@@ -831,7 +1005,8 @@
   "where": "s9 fn32",
   "cited": "al-Haythami, Majma' al-zawa'id 1/106",
   "status": "ok",
-  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159). Item aud-p18-qiblah"
+  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159). Item aud-p18-qiblah",
+  "url": "https://shamela.ws/book/96615/622"
  },
  {
   "where": "s9 fn34",
@@ -843,13 +1018,15 @@
   "where": "s9 fn38",
   "cited": "al-Dhahabi, Siyar 11/393",
   "status": "ok",
-  "note": "correct for the Dār al-Ḥadīth ed. (Cairo 1427/2006, 18 vols, Shamela 22669) = Risāla ed. 15/88; the passage is in the biography of al-Ashʿarī"
+  "note": "correct for the Dār al-Ḥadīth ed. (Cairo 1427/2006, 18 vols, Shamela 22669) = Risāla ed. 15/88; the passage is in the biography of al-Ashʿarī",
+  "url": "https://shamela.ws/book/22669/6539"
  },
  {
   "where": "s10 fn41",
   "cited": "al-Tabari, Tafsir 6/157",
   "status": "ok",
-  "note": "Dār al-Fikr ed. (JK000164) 6/157–158 = Shākir ed. 10/135: the page is right, but it is al-Ṭabarī's comment on Q 5:13, not on 9:29 or 9:13. Item aud-f9a-tabari-relocated"
+  "note": "Dār al-Fikr ed. (JK000164) 6/157–158 = Shākir ed. 10/135: the page is right, but it is al-Ṭabarī's comment on Q 5:13, not on 9:29 or 9:13. Item aud-f9a-tabari-relocated",
+  "url": "https://shamela.ws/book/43/5401"
  },
  {
   "where": "s11 fn44",
@@ -885,7 +1062,8 @@
   "where": "s23 fn58",
   "cited": "Ibn Hajar, Fath al-Bari 3/621",
   "status": "ok",
-  "note": "Dar al-Ma'rifa ed.; sentence 'mashru'iyyat hubb al-watan' verified"
+  "note": "Dar al-Ma'rifa ed.; sentence 'mashru'iyyat hubb al-watan' verified",
+  "url": "https://shamela.ws/book/1673/2288"
  },
  {
   "where": "conclusion fn62",
@@ -897,7 +1075,8 @@
   "where": "ali fn65",
   "cited": "Nu'aym b. Hammad, al-Fitan no. 573",
   "status": "ok",
-  "note": "checked by audit (shamela 13047/575)"
+  "note": "checked by audit (shamela 13047/575)",
+  "url": "https://shamela.ws/book/13047/575"
  },
  {
   "where": "s14 fn47 (AR only)",

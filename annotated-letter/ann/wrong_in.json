@@ -103,8 +103,8 @@
  },
  "aud-f1-ibn-taymiyya": {
   "wrong_in": "both",
+  "verdict_line": "Wrong in both versions against his signed Siyāsa; a modern author reads him the letter's way",
   "basis": "The Arabic names Ibn Taymiyya too: وجميع العلماء بما فيهم ابن تيمية ولم يخالف في ذلك إلا بعض الشافعية.",
-  "verdict_line": "Wrong in both versions",
   "redline": []
  },
  "aud-p15-parents": {
@@ -115,8 +115,8 @@
  },
  "aud-f2-prisoners-forbidden": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: a rejected minority view stated as the law",
-  "basis": "The Arabic states the same absolute: أما بالنسبة لقتل الأسرى فهو حرام.",
+  "verdict_line": "Wrong in both versions: a ban the four schools' manuals do not hold, stated as the law",
+  "basis": "The Arabic states the same rule: أما بالنسبة لقتل الأسرى فهو حرام, with the same exception (وقتل مجرم الحرب جائز بأمر الحاكم).",
   "redline": []
  },
  "aud-f2-single-soldier": {
@@ -328,10 +328,16 @@
   "redline": []
  },
  "cmp-sum1-ijtihad": {
-  "wrong_in": "both",
-  "basis": "The Arabic demands شروط الاجتهاد, a bar the schools do not set for every mufti; the English 'necessary learning requirements' hides that standard.",
-  "verdict_line": "Arabic overstates the standard; English hides it",
-  "redline": []
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English only: 'learning requirements' hides the mujtahid standard",
+  "basis": "The Arabic «لشروط الاجتهاد المنصوص عليها في كتب الأصول» is the uṣūl scholars' own definition of the mufti (Ibn al-Humām, Fatḥ al-qadīr 7/256), a bar most signatories do not meet; the English 'necessary learning requirements' drops it.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "all the necessary learning requirements",
+    "fix": "fulfilling the conditions of ijtihad laid down in the books of legal theory"
+   }
+  ]
  },
  "cmp-sum24-hijra": {
   "wrong_in": "en",
@@ -1116,8 +1122,8 @@
  },
  "rd-graves-exemption": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: no source exempts these graves",
-  "basis": "The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة), with no source.",
+  "verdict_line": "Wrong in both versions: the hadiths exempt no grave; only a reported Ḥanafī view spares scholars' graves",
+  "basis": "The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no source; the nearest support is a Ḥanafī «وقيل» for shaykhs, scholars and sayyids outside public cemeteries (Radd al-muḥtār 2/237).",
   "redline": []
  },
  "rd-q2-125-station": {
@@ -1188,8 +1194,8 @@
  },
  "ef-origin-prisoners": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: a minority view that al-Ṭabarī rejects, given as the law",
-  "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same absolute.",
+  "verdict_line": "Wrong in both versions: a ban nearest to a minority view that al-Ṭabarī rejects, given as the law",
+  "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same rule, with the same 'war criminal' exception.",
   "redline": []
  },
  "ef-origin-hijra": {
@@ -1206,7 +1212,7 @@
  },
  "ef-origin-consensus": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: al-Aṣamm's condition, which al-Māwardī rejects, given as Islam's",
+  "verdict_line": "Wrong in both versions: a rejected minority condition (al-Māwardī's unnamed group; at its strongest, al-Aṣamm) given as Islam's",
   "basis": "Arabic «تتطلب إجماعاً من المسلمين» and the English 'requires consensus from Muslims' state the same condition.",
   "redline": []
  },
@@ -1491,10 +1497,10 @@
   "basis": "The Arabic states the saying outright (بل حب الوطن من الإيمان) and the English renders it as the authors' claim; both rest on the saying al-Albānī rejects."
  },
  "rec-holds-evil": {
-  "redline": [],
-  "verdict_line": "Sound in substance in both versions; the headline is loose",
-  "wrong_in": "none",
-  "basis": "The Arabic summary forbids نسبة الأفعال المحرمة والفاحشة إلى الله, close to the English; both bodies rest on Q 7:28 (إن الله لا يأمر بالفحشاء), which concerns command."
+  "wrong_in": "both",
+  "verdict_line": "The rule is sound; the charge it is used for in §19 is not, in both versions",
+  "basis": "The Arabic body makes the same charge («فنسبتم هذه الجريمة البشعة إلى الله تعالى») on the same proof (Q 7:28, which concerns command).",
+  "redline": []
  },
  "rec-holds-caliphate": {
   "wrong_in": "none",
@@ -1543,5 +1549,167 @@
     "fix": "العجلوني (٢/ ٤٩-٥٠، رقم ١٦٦٥)"
    }
   ]
+ },
+ "es-01-fatwa-conditions": {
+  "wrong_in": "both",
+  "verdict_line": "Broken by the letter's own body in both versions",
+  "basis": "The Arabic states the same rule against partial citation («ولا يجوز الاقتباس من آية ... دون اعتبار جميع النصوص»), and both bodies quote al-Juwaynī and al-Ghazālī without their qualifications.",
+  "redline": []
+ },
+ "es-02-arabic-mastery": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; the letter's own body falls short of it",
+  "basis": "The Arabic «دون إتقان اللغة العربية» and the English 'without mastery of the Arabic language' state the same rule; the English adds 'about anything'. The fault is in the body's arguments, not in the sentence.",
+  "redline": []
+ },
+ "es-03-oversimplify": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «الاستسهال في الأمور الشرعية بعدم اعتبار العلوم الشرعية» and the English state the same rule; the note concerns the letter's own §4 method.",
+  "redline": []
+ },
+ "es-04-difference": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions, and contradicted by the summary's own points 8, 11 and 12",
+  "basis": "The Arabic «يجوز الاختلاف في الإسلام في غير المعلوم من الدين بالضرورة» sets the same line; the English adds '[for scholars]'.",
+  "redline": []
+ },
+ "es-05-reality": {
+  "wrong_in": "both",
+  "verdict_line": "Proofs misused in both versions; the rule itself is classical in substance",
+  "basis": "The Arabic «لا يجوز في الإسلام عدم اعتبار فقه الواقع» states the same rule, and both bodies cite the same cut al-Ghazālī and Ibn al-Qayyim passages.",
+  "redline": []
+ },
+ "es-06-innocent": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام قتل النفس البريئة» and the English state the same rule; the note concerns what 'innocent' leaves undefined.",
+  "redline": []
+ },
+ "es-07-envoys-journalists": {
+  "wrong_in": "both",
+  "verdict_line": "Extension unsupported in both versions; the English adds aid workers",
+  "basis": "The Arabic draws the same inference («وبالتالي لا يجوز قتل الصحفيين») and its body claims «حرام بالاتفاق»; the English summary adds 'aid workers'.",
+  "redline": []
+ },
+ "es-08-defensive-jihad": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «الجهاد في الإسلام دفاعي» states the same rule as the English.",
+  "redline": []
+ },
+ "es-09-takfir": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the English 'openly' is looser than «صرّح»",
+  "basis": "The Arabic «لا يجوز التكفير في الإسلام إلا لمن صرح بالكفر» sets the same test; the English 'openly' can be read as 'publicly'.",
+  "redline": []
+ },
+ "es-10-christians": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the Arabic «الإساءة» is wider still",
+  "basis": "The Arabic forbids «الإساءة للنصارى بأي طريقة ما», wider than the English 'harm or mistreat'.",
+  "redline": []
+ },
+ "es-11-yazidis": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «يجب اعتبار اليزيديين من أهل الكتاب» states the same obligation.",
+  "redline": []
+ },
+ "es-12-slavery": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the English adds 'universal'",
+  "basis": "The Arabic «لا يجوز الرق في الإسلام بعد انتهائه بالإجماع» claims the same consensus without 'universal'.",
+  "redline": []
+ },
+ "es-13-compulsion": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام الإكراه على الدين» is as absolute as the English and wider in scope; neither mentions the apostasy ruling.",
+  "redline": []
+ },
+ "es-14-women": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام سلب حقوق النساء» and the English state the same rule; the note concerns what the schools allow a father and a husband.",
+  "redline": []
+ },
+ "es-15-children": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام سلب حقوق الأطفال» and the English state the same rule.",
+  "redline": []
+ },
+ "es-16-hudud": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام إقامة الحدود بدون إجراءات تضمن العدالة والرحمة» matches the English.",
+  "redline": []
+ },
+ "es-17-torture": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام التعذيب» is as absolute as the English.",
+  "redline": []
+ },
+ "es-18-mutilation": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but stronger than its source; the Arabic is wider",
+  "basis": "The Arabic «المثلة» covers the living as well; the English limits it to 'the dead'. Neither is false, but both say 'forbidden' where the commentator on the letter's source says «كراهة».",
+  "redline": []
+ },
+ "es-19-evil-acts": {
+  "wrong_in": "both",
+  "verdict_line": "Proof misapplied in both versions; the wording differs only in register",
+  "basis": "The Arabic «نسبة الأفعال المحرمة والفاحشة إلى الله تعالى» says 'forbidden acts' as the English says 'evil acts'; both bodies rest on Q 7:28.",
+  "redline": []
+ },
+ "es-20-graves": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام تدمير قبور الأنبياء والصحابة ومقاماتهم» protects shrines as the English does, without the body's admission of disagreement.",
+  "redline": []
+ },
+ "es-21-rebellion": {
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English: the Arabic «ما أقام الصلاة» is 'as long as he establishes the prayer'",
+  "basis": "The Arabic follows the hadith («ما أقام الصلاة»: the ruler's own prayer); the English 'not allowing people to pray' protects a ruler who abandons the prayer without banning it.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "and not allowing people to pray",
+    "fix": "as long as he establishes the prayer"
+   }
+  ]
+ },
+ "es-22-caliphate": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام إعلان الخلافة بدون إجماع الأمة الإسلامية» sets the same condition.",
+  "redline": []
+ },
+ "es-23-homeland": {
+  "wrong_in": "en",
+  "verdict_line": "Overstated in the English: «الانتماء» is belonging, not loyalty",
+  "basis": "The Arabic «الانتماء إلى الأوطان جائز» says belonging is permitted; the English 'loyalty' carries the creedal sense of walāʾ.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Loyalty",
+    "fix": "Belonging"
+   }
+  ]
+ },
+ "es-24-emigration": {
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English only; the Arabic hedges",
+  "basis": "The Arabic «لا هجرة بالضرورة بعد النبي» ('not necessarily') leaves room for the duty every school keeps; the English 'does not require anyone to emigrate anywhere' matches no school.",
+  "redline": []
+ },
+ "ft-s15-bulugh": {
+  "wrong_in": "both",
+  "verdict_line": "Incomplete in both versions: the line between child and adult is never drawn",
+  "basis": "The Arabic «هؤلاء الأطفال غير مكلفين» uses the right term but never states where taklīf begins; the English 'so young they are not even morally accountable' makes age the test, where the schools use puberty or, without a sign, 15 lunar years (three fatwa views).",
+  "redline": []
  }
 }

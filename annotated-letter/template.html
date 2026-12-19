@@ -26,6 +26,8 @@ html[data-theme=dark]{
 html{scroll-behavior:smooth; scroll-padding-top:70px}
 body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:var(--fs); line-height:1.6}
 a{color:var(--accent)}
+a.bk{text-decoration:underline dotted; text-underline-offset:2px}
+a.bk::after{content:"↗"; font-size:.7em; margin-left:1px; text-decoration:none}
 button{font-family:var(--sans)}
 .c-false{--c:var(--c-false)} .c-omitted{--c:var(--c-omitted)} .c-misquote{--c:var(--c-misquote)} .c-diff{--c:var(--c-diff)}
 .c-translation{--c:var(--c-translation)} .c-grading{--c:var(--c-grading)} .c-sira{--c:var(--c-sira)} .c-reference{--c:var(--c-reference)}

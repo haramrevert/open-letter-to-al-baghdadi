@@ -387,6 +387,13 @@ def main():
             name, _, title = m[2].partition(' · '); ar_sig.append((m[1], name.strip(), title.strip()))
     EX = json.load(open(P('ann', 'extras.json'), encoding='utf-8'))
     E = lambda x: html.escape(str(x or ''))
+    def LK(x, links):
+        t = E(x)
+        for l in links or []:
+            et = html.escape(l['text'])
+            if et in t and 'href="' + l['url'] not in t:
+                t = t.replace(et, f'<a class="bk" href="{html.escape(l["url"])}" target="_blank" rel="noopener">{et}</a>', 1)
+        return t
     def link(u, t='source'):
         return f'<a href="{html.escape(u)}" rel="noopener">{t}</a>' if u else ''
     # signatory ranking
@@ -430,20 +437,23 @@ def main():
     app.append('</tbody></table></div>')
     app.append('<h3>Senior scholars of 2014 who did not sign</h3><div class="tablewrap"><table class="reftab"><thead><tr><th>Scholar</th><th>Office in 2014</th><th>Tier</th><th>Note</th><th></th></tr></thead><tbody>')
     for c in rc.get('silent', []):
-        app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("office_2014"))}</td><td>{E(c.get("tier"))}</td><td>{E(c.get("note"))}</td><td>{link(c.get("source_url"))}</td></tr>')
+        app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("office_2014"))}</td><td>{E(c.get("tier"))}</td><td>{LK(c.get("note"), c.get("links"))}</td><td>{link(c.get("source_url"))}</td></tr>')
     app.append('</tbody></table></div></section>')
     # origins
     ot = list(EX['ef'].get('origins_table', []))
     for r_ in EX['late'].get('origins_table_add', []):
         if 'field' in r_:
             for o in ot:
-                if o['claim'] == r_['claim']: o[r_['field']] = r_['new_value']
+                if o['claim'] == r_['claim']:
+                    o[r_['field']] = r_['new_value']
+                    if r_.get('links'): o['links'] = list(o.get('links', [])) + r_['links']
         else: ot.append(r_)
     app.append('<section class="app" id="app-origins" data-sec="app-origins"><h2>Where the claims come from</h2>')
     app.append(f'<div class="prose">{EX["ef"].get("origins_summary","")}</div>')
     app.append('<div class="tablewrap"><table class="reftab"><thead><tr><th>Claim in the letter</th><th>Where</th><th>Earliest source found</th><th>Who spread it</th></tr></thead><tbody>')
     for o in ot:
-        app.append(f'<tr><td>{E(o.get("claim"))}</td><td>{E(o.get("letter_section"))}</td><td>{E(o.get("earliest_source"))}</td><td>{E(o.get("who_spread_it"))}</td></tr>')
+        lk = o.get('links', [])
+        app.append(f'<tr><td>{LK(o.get("claim"), lk)}</td><td>{E(o.get("letter_section"))}</td><td>{LK(o.get("earliest_source"), lk)}</td><td>{LK(o.get("who_spread_it"), lk)}</td></tr>')
     app.append('</tbody></table></div></section>')
     app.append('<section class="app" id="app-ibnashur" data-sec="app-ibnashur"><h2>Ibn ʿĀshūr and the date of 2:256 <span class="sub">His standing in the tradition, and what became of his reading</span></h2>' + open(os.path.join(HERE, 'ann/app_ibnashur.html')).read() + '</section>')
     # glossary
@@ -466,7 +476,7 @@ def main():
         return t.strip()
     order = {'wrong': 0, 'unchecked': 2, 'ok': 1}
     for r in sorted(reftab, key=lambda r: order.get(r['status'], 3)):
-        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{html.escape(r["cited"])}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""))}</td></tr>')
+        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{(LK(r["cited"], r.get("links")) if r.get("links") else (f'<a class="bk" href="{html.escape(r["url"])}" target="_blank" rel="noopener">{html.escape(r["cited"])}</a>' if r.get("url") else html.escape(r["cited"])))}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""))}</td></tr>')
     app.append('</tbody></table></div></section>')
 
     # ------------------------------------------------ toc + legend + stats
