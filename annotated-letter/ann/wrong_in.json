@@ -328,10 +328,16 @@
   "redline": []
  },
  "cmp-sum1-ijtihad": {
-  "wrong_in": "both",
-  "basis": "The Arabic demands شروط الاجتهاد, a bar the schools do not set for every mufti; the English 'necessary learning requirements' hides that standard.",
-  "verdict_line": "Arabic overstates the standard; English hides it",
-  "redline": []
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English only: 'learning requirements' hides the mujtahid standard",
+  "basis": "The Arabic «لشروط الاجتهاد المنصوص عليها في كتب الأصول» is the uṣūl scholars' own definition of the mufti (Ibn al-Humām, Fatḥ al-qadīr 7/256), a bar most signatories do not meet; the English 'necessary learning requirements' drops it.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "all the necessary learning requirements",
+    "fix": "fulfilling the conditions of ijtihad laid down in the books of legal theory"
+   }
+  ]
  },
  "cmp-sum24-hijra": {
   "wrong_in": "en",
@@ -1698,6 +1704,12 @@
   "wrong_in": "en",
   "verdict_line": "Wrong in the English only; the Arabic hedges",
   "basis": "The Arabic «لا هجرة بالضرورة بعد النبي» ('not necessarily') leaves room for the duty every school keeps; the English 'does not require anyone to emigrate anywhere' matches no school.",
+  "redline": []
+ },
+ "ft-s15-bulugh": {
+  "wrong_in": "both",
+  "verdict_line": "Incomplete in both versions: the line between child and adult is never drawn",
+  "basis": "The Arabic «هؤلاء الأطفال غير مكلفين» uses the right term but never states where taklīf begins; the English 'so young they are not even morally accountable' makes age the test, where the schools use puberty or, without a sign, 15 lunar years (three fatwa views).",
   "redline": []
  }
 }
