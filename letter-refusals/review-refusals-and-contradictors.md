@@ -314,3 +314,11 @@ The section's core finding stands: the Permanent Committee, Ibn Baz, Ibn ʿUthay
 Also check on the person's computer (archive.org, not Wayback): the doc/djvu transcript in https://archive.org/details/ftawa-alfwzan-alomda for questions 2194 and 2201 and the «إذا كان الجهاد بتدبير الإمام» answer, and listen to the two clips.
 
 Coverage: Fatāwā al-Lajna al-Dāʾima (8381), Ibn Baz Majmūʿ (21537), Ibn ʿUthaymīn al-Mumtiʿ (10649) and Majmūʿ (12293), Fawzān Muhimmāt (31295) and Sharḥ Thalāthat al-uṣūl (8600), Aḍwāʾ al-bayān (22918), al-Mawsūʿa al-Kuwaytiyya (11430), Jāmiʿ turāth al-Albānī (36190), Fatāwā al-Shabaka (27107), Sharḥ Muslim (1711), al-ʿAzīz (13577), al-Aḥkām al-sulṭāniyya (22881), al-Shifā (23645), Fatḥ al-Bārī (1673), al-Zawājir (21629), al-Mughnī (8463, 6910), Mukhtaṣar al-Qudūrī (124336), Tafsīr al-Qurṭubī (20855), al-Ṣārim (7344), Majmūʿ al-fatāwā (7289), al-Baḥr al-rāʾiq (12227), Tafsīr Ibn Kathīr (1503), Tafsīr al-Ṭabarī (7798), Sharḥ al-ṣudūr (5208), all read on the cited pages. Not re-fetched here: binbaz.org.sa, IslamQA, seekersguidance, deoband.org (settled in the earlier review), YouTube, Dār al-Iftāʾ, all Wayback pages.
+
+---
+
+## Addendum: sources checked on the person's PC (19 Dec 2026)
+
+Sources the cloud machine could not reach were opened on the person's computer. Full detail with exact words and links: `D:\claude\review-check\RESULTS.md` on that PC. 65 items: 54 confirmed, 8 corrected, 3 unverified, 1 source withdrawn.
+
+- **al-Fawzān archived pages: all 12 items CONFIRMED** (the Wayback URLs listed above and the ʿUmda transcript for questions 2194 and 2201). The two audio clips were checked against the written transcript only, not listened to.
