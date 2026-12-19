@@ -1599,6 +1599,18 @@ Twelve pages earlier the same matn reads (7/97 · [/3541](https://shamela.ws/boo
 
 *Verdict:* the earliest recorded dissent (Ibn Shubruma, al-Thawrī) is that jihad is **not obligatory**. That is a different claim from "forbidden to fight those who do not fight us", which al-Jaṣṣāṣ says no jurist held.
 
+**The letter's direct source, read in full: al-Zuḥaylī, *Āthār al-ḥarb fī al-fiqh al-islāmī* (Dār al-Fikr, 5th printing, 1434/2013; archive.org `20260622_20260622_0929`; read from the page scans, which the OCR garbles in places; no Shamela page).**
+
+p. 103: «قرّر جمهور الفقهاء من مالكية وحنفية وحنابلة **أن مناط القتال هو الحرابة والمقاتلة والاعتداء وليس الكفر**، فلا يقتل شخص لمجرد مخالفته للإسلام أو لكفره، إنما يقتل لاعتدائه على الإسلام» ("The majority of jurists, Mālikīs, Ḥanafīs and Ḥanbalīs, established **that the ground for fighting is ḥirāba, combat and aggression, not unbelief**: no one is killed merely for opposing Islam or for his unbelief, but only for his aggression against Islam").
+
+p. 121: «يرى جمهور فقهاء المذاهب السنية والشيعية في عصر الاجتهاد الفقهي في القرن الثاني الهجري **أن الأصل في علاقة المسلمين بغيرهم هو الحرب** جرياً على أساس تقسيمهم الدنيا إلى دارين، وبناء على ما فهموه من آيات القرآن على ظاهرها وإطلاقها» ("The majority of the jurists of the Sunni and Shīʿī schools, in the age of juristic ijtihād in the second century AH, hold **that the default in the Muslims' relation with others is war**, following their division of the world into two abodes, and on what they understood from the Qurʾān's verses in their plain and unrestricted sense"). The words «هو الحرب» rest on the scan; the OCR line is unreadable.
+
+p. 122 n. 4: «فإن قاعدة (الأصل في العلاقات الدولية السلم) لم يطرأ عليها أيضاً تغيير في الشرع الإسلامي **في رأينا، على عكس ما استنبطه الفقهاء من النصوص الشرعية**» ("the rule 'the default in international relations is peace' has likewise not been changed in Islamic law, **in our view, contrary to what the jurists derived from the legal texts**").
+
+pp. 123–124: al-Zuḥaylī quotes Ibn al-Humām on 9:36 ("our fighting is a requital for their fighting") and, inside the same quotation («وكذا»), a gloss of 2:193 as coercion of Muslims away from their religion, citing Fatḥ al-qadīr 4/279 (not opened here; compare Fatḥ al-qadīr 5/441 in Part F: fighting is obligatory «وإن لم يبدءوا»).
+
+**What this shows.** The letter's fn. 20 takes its list of schools from al-Zuḥaylī p. 103 and drops his own concession two pages later: the majority of the classical jurists made war the default, and the peace rule is, in his words, "our view, contrary to what the jurists derived". The letter's own named source therefore labels the letter's thesis a modern view against the jurists. The letter presents it as the position of Abū Ḥanīfa, Mālik and Aḥmad.
+
 #### Parallel modern chain (the "defensive" thesis without the ʿilla argument)
 
 **6. Muḥammad Rashīd Riḍā (d. 1354/1935, modern, Salafī-reformist), *Majallat al-Manār* 18/30 (1915)** · [shamela.ws/book/6947/2850](https://shamela.ws/book/6947/2850)
