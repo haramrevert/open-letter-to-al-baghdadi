@@ -49,8 +49,8 @@
  },
  "aud-f1-fard-kifaya": {
   "wrong_in": "none",
-  "basis": "Checked in both versions and found accurate.",
-  "verdict_line": "Accurate in both versions",
+  "basis": "Both versions use the schools' term farḍ kifāya with 4:95, the manuals' own proof-text; neither gives the individual cases or the yearly raid the term names.",
+  "verdict_line": "Label correct in both versions; its content is the yearly campaign",
   "redline": []
  },
  "aud-f4-slips-accurate": {
@@ -61,8 +61,8 @@
  },
  "aud-p20-dhahabi": {
   "wrong_in": "none",
-  "basis": "Checked in both versions and found accurate.",
-  "verdict_line": "Accurate in both versions",
+  "basis": "Both versions quote al-Dhahabī's report and cite Siyar 11/393, correct for the Dār al-Ḥadīth edition.",
+  "verdict_line": "Accurate and correctly cited in both versions; a personal restraint, not a rule",
   "redline": []
  },
  "aud-f5-quietism-accurate": {
@@ -206,7 +206,7 @@
  "aud-f9a-tabari-relocated": {
   "wrong_in": "both",
   "basis": "The Arabic footnote quotes the same al-Ṭabarī passage with the same reference (٦/ ١٥٧) and the same two-jizya theory (أما بالنسبة للجزية فهي نوعان).",
-  "verdict_line": "Misquoted in both versions: al-Ṭabarī's comment on 5:13, not 9:29",
+  "verdict_line": "Relocated in both versions: al-Ṭabarī's comment on 5:13, not 9:29",
   "redline": []
  },
  "aud-f9b-magians": {
@@ -218,7 +218,7 @@
  "aud-f9c-maliki-only": {
   "wrong_in": "both",
   "basis": "The Arabic gives the same Mālikī fallback and the same unexplained إلا المرتد.",
-  "verdict_line": "One school offered as the Sharia in both versions",
+  "verdict_line": "A disputed rule offered as the Sharia in both versions",
   "redline": []
  },
  "aud-f10-no-scholar": {
@@ -511,7 +511,7 @@
  "cmp-s8d-deacons": {
   "wrong_in": "both",
   "basis": "The Arabic keeps 'armed' out of Abū Bakr's words but asserts it in fn. 25 (الشمامسة هم القسيسون المسلحون المحاربون); the English moves it inside the quotation.",
-  "verdict_line": "Unsupported in both; the English puts it in Abū Bakr's mouth",
+  "verdict_line": "'Armed' added in both; the English also puts a later explainer's gloss inside Abū Bakr's words",
   "redline": [
    {
     "lang": "en",
@@ -955,8 +955,8 @@
  },
  "NEW-juwayni-mukhtar": {
   "wrong_in": "both",
-  "basis": "The Arabic stops at the same point (وعبروا عن جملة ذلك بأن المفتي ...).",
-  "verdict_line": "Cut in both versions",
+  "basis": "The Arabic stops at the same point and has the same ellipses; only the English renders ينبغي as 'it is imperative'.",
+  "verdict_line": "Stripped of context in both versions",
   "redline": []
  },
  "NEW-unflagged-weak-reports": {
@@ -985,13 +985,13 @@
  },
  "rd-mecca-retreating": {
   "wrong_in": "both",
-  "verdict_line": "Misrepresented in both versions: a rebel rule on a broken chain",
+  "verdict_line": "Contradicted by the schools in both versions: a rebel rule on a broken chain",
   "basis": "The Arabic gives the same words with the same attribution to the day of Mecca, as does the English; neither mentions the chain or ʿAlī's version.",
   "redline": []
  },
  "rd-qatada-captives": {
   "wrong_in": "none",
-  "verdict_line": "Accurate in both versions; the same page records the imam's option, which bears on §8d",
+  "verdict_line": "Accurate in both versions; the same tafsīr has Qatāda holding 47:4 abrogated",
   "basis": "Both versions quote Qatāda's sentence accurately for the sentence fn. 27 supports; the abrogation view and the imam's option on the same page bear on the separate claim that killing prisoners is forbidden.",
   "redline": []
  },
@@ -1015,7 +1015,7 @@
  },
  "rd-mustasfa": {
   "wrong_in": "none",
-  "verdict_line": "Citation correct in both versions",
+  "verdict_line": "Citation correct in both versions; the cited chapter argues for a lighter standard",
   "basis": "Both versions cite al-Mustaṣfā 1/342 for the mufti's disciplines; the page matches.",
   "redline": []
  },
@@ -1033,7 +1033,7 @@
  },
  "rd-usul-consensus": {
   "wrong_in": "none",
-  "verdict_line": "Substance defensible; the consensus claim is unsourced",
+  "verdict_line": "Method accurate in both versions; 'consensus to the last man' overstated",
   "basis": "Both versions claim consensus; the Arabic adds the idiom على بكرة أبيهم ('to the last man').",
   "redline": []
  },
@@ -1507,5 +1507,41 @@
   "verdict_line": "Rule stated in both versions; several signatories have no recorded training to meet it",
   "basis": "EN summary 2 ('without mastery of the Arabic language') and AR «دون إتقان اللغة العربية» state the same rule; the note concerns the signatories' records. The body's Arabic «فهم» against the English 'mastery' is noted, not marked as an error.",
   "redline": []
+ },
+ "cq-A4-suyuti-itqan": {
+  "wrong_in": "none",
+  "verdict_line": "Citation correct in both versions; the list is the exegete's, reported from another author",
+  "basis": "Both versions cite al-Itqān 4/213 as 'similar things'; the page is right, its subject is the mufassir.",
+  "redline": []
+ },
+ "cq-B6-istiab-812": {
+  "wrong_in": "en",
+  "verdict_line": "English only: Qatāda's words attached to a page that has another report",
+  "basis": "The Arabic fn. 14-27 cites al-Istīʿāb for the body sentence and gives Qatāda's words from al-Qurṭubī alone; the English joins the two citations before the quotation.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Narrated by Ibn Abdullah in Al-Isti’ab (Vol. 2, p. 812), and by Al-Qurtubi in his Tafsir (Vol. 19, p. 129)",
+    "fix": "Ibn ʿAbd al-Barr, al-Istīʿāb (Vol. 2, pp. 811–812), has the Badr report 'do that with all the captives'; Al-Qurtubi in his Tafsir (Vol. 19, p. 129) has"
+   }
+  ]
+ },
+ "cq-C1-ibn-taymiyya-distinction": {
+  "wrong_in": "both",
+  "verdict_line": "Stripped of context in both versions",
+  "basis": "The Arabic makes the same attribution (فإن العلماء بما فيهم ابن تيمية وابن قيم الجوزية فرَّقوا بين عمل الكافر والتكفير) and states the same three rules in §9c.",
+  "redline": []
+ },
+ "cq-D5b-kashf-page": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic only: wrong volume and page",
+  "basis": "Only the Arabic fn. 21-47 cites Kashf al-khafāʾ; the English fn. 47 does not.",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "العجلوني (٢/ ٦٥٤)",
+    "fix": "العجلوني (٢/ ٤٩-٥٠، رقم ١٦٦٥)"
+   }
+  ]
  }
 }

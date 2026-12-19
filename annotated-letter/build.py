@@ -462,7 +462,7 @@ def main():
         def rep(m):
             k = m[1].rstrip('.;,')
             return f'(<a href="#note-{k}">note {numof[k]}</a>)' if k in numof else ''
-        t = re.sub(r'\s*\(?(?:see )?[Ii]tems? ((?:ref|cmp|aud|sira)-[\w-]+)\)?\.?', lambda m: ' ' + rep(m), t)
+        t = re.sub(r'\s*\(?(?:see )?[Ii]tems? ((?:ref|cmp|aud|sira|cq|rd|ef|late|rec|sig|asb|r4)-[\w-]+)\)?\.?', lambda m: ' ' + rep(m), t)
         return t.strip()
     order = {'wrong': 0, 'unchecked': 2, 'ok': 1}
     for r in sorted(reftab, key=lambda r: order.get(r['status'], 3)):

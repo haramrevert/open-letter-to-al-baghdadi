@@ -782,8 +782,8 @@
  {
   "where": "s2 fn5",
   "cited": "al-Raghib, Mufradat p. 55",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "verified (ed. al-Dāwūdī, Dār al-Qalam 1412), wording matches"
  },
  {
   "where": "s2 fn6",
@@ -818,8 +818,8 @@
  {
   "where": "s8 fn27",
   "cited": "Ibn 'Abd al-Barr, al-Isti'ab 2/812; al-Qurtubi 19/129",
-  "status": "unchecked",
-  "note": "phrase not found at 2/812 in al-Bajawi ed. by quick search; not concluded"
+  "status": "wrong",
+  "note": "al-Istīʿāb (al-Bajāwī ed.) 2/811–812 exists but holds Yazīd ibn al-Aṣamm's mursal report on al-ʿAbbās at Badr ('do that with all the captives'), not Qatāda's words, which the English attaches to it; the Arabic cites it for the body sentence, which the report fits. al-Qurṭubī 19/129 correct. Item cq-B6-istiab-812"
  },
  {
   "where": "s8 fn28",
@@ -830,8 +830,8 @@
  {
   "where": "s9 fn32",
   "cited": "al-Haythami, Majma' al-zawa'id 1/106",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159). Item aud-p18-qiblah"
  },
  {
   "where": "s9 fn34",
@@ -842,14 +842,14 @@
  {
   "where": "s9 fn38",
   "cited": "al-Dhahabi, Siyar 11/393",
-  "status": "unchecked",
-  "note": "audit verified the quotation at 15/88 (Risala ed.); 11/393 must be another edition, not identified"
+  "status": "ok",
+  "note": "correct for the Dār al-Ḥadīth ed. (Cairo 1427/2006, 18 vols, Shamela 22669) = Risāla ed. 15/88; the passage is in the biography of al-Ashʿarī"
  },
  {
   "where": "s10 fn41",
-  "cited": "al-Tabari, Tafsir 6/157 (Q 9:29)",
+  "cited": "al-Tabari, Tafsir 6/157",
   "status": "ok",
-  "note": "Dar al-Fikr ed. (JK000164) 6/157; = Shakir ed. 10/135"
+  "note": "Dār al-Fikr ed. (JK000164) 6/157–158 = Shākir ed. 10/135: the page is right, but it is al-Ṭabarī's comment on Q 5:13, not on 9:29 or 9:13. Item aud-f9a-tabari-relocated"
  },
  {
   "where": "s11 fn44",
@@ -902,7 +902,7 @@
  {
   "where": "s14 fn47 (AR only)",
   "cited": "al-'Ajluni, Kashf al-khafa' 2/654",
-  "status": "unchecked",
-  "note": "not in English"
+  "status": "wrong",
+  "note": "no page 654 in vol. 2 in four editions read; the entry is no. 1665, 2/49–50 (Hindāwī ed.; al-Qudsī 2/44–45; al-Qallāsh 2/56–57). Not in English. Item cq-D5b-kashf-page"
  }
 ]
