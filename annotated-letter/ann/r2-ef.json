@@ -1,0 +1,523 @@
+{
+ "notes": [
+  {
+   "id": "ef-origin-defensive",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s8",
+   "title": "Where 'defensive jihad, as Abū Ḥanīfa, Mālik, Aḥmad held' comes from",
+   "en": [
+    "Cf. Wahbi Al-Zuhayli’s Ahkam al-Harb fil-Islam",
+    "Hence, there is no such thing as offensive, aggressive jihad"
+   ],
+   "ar": [
+    "انظر كتاب الدكتور وهبة الزحيلي: أحكام الحرب في الإسلام",
+    "فلا جهاد هجومياً عدوانياً"
+   ],
+   "body": "<p><b>Two modern strands meet in this sentence. Neither is the position of the three imams it names.</b></p><ul><li><b>'Jihad is defensive'</b> is first stated in this form, in the texts read, by Rashīd Riḍā (modern): <span lang=ar dir=rtl>وأما الجهاد العام في الإسلام فلا يكون إلا دفاعًا</span> ('general jihad in Islam is only defensive'), <i>al-Manār</i> 18/30 (1915). He reaches it by reading 9:5 as limited by 2:190, where al-Jaṣṣāṣ reports agreement that the ban on fighting was abrogated.</li><li><b>The list of names</b> matches the <i>Qāʿida mukhtaṣara</i> attributed to Ibn Taymiyya, pp. 87–88: <span lang=ar dir=rtl>الأول: قول الجمهور، كمالك، وأحمد بن حنبل، وأبي حنيفة وغيرهم. الثاني: قول الشافعي</span> ('the first is the view of the majority, such as Mālik, Aḥmad and Abū Ḥanīfa; the second is al-Shāfiʿī's'). The question there is whether the cause of fighting is <i>muqātala</i> or unbelief, and the following lines concern women, monks and the incapable. It is an abridgement by an unknown abridger, first printed in 1949.</li><li><b>The junction</b> is al-Zuḥaylī (modern), the letter's fn. 20, quoted by al-Ḥabash: <span lang=ar dir=rtl>وهذا الموقف الدفاعي هو الذي سار عليه النّبي صلّى الله عليه وسلّم والمسلمون من بعده</span> ('this defensive position is the one the Prophet and the Muslims after him followed'). His book is titled <i>Āthār al-ḥarb fī al-fiqh al-islāmī</i>.</li></ul><p>The classical ceiling is al-Jaṣṣāṣ (d. 370): <span lang=ar dir=rtl>وَلَا نَعْلَمُ أَحَدًا مِنْ الْفُقَهَاءِ يَحْظُرُ قِتَالَ مَنْ اعْتَزَلَ قِتَالَنَا مِنْ الْمُشْرِكِينَ</span> ('we know of no jurist who forbids fighting polytheists who stay out of fighting us'), <i>Aḥkām al-Qurʾān</i> 2/278. And al-Zuḥaylī's own <i>al-Fiqh al-islāmī</i> 8/5845 gives the Ḥanafī definition: <span lang=ar dir=rtl>هو الدعاء إلى الدين الحق وقتال من لم يقبله بالمال والنفس</span> ('summoning to the true religion and fighting whoever does not accept it').</p>",
+   "sources": [
+    "Riḍā, Majallat al-Manār 18/30, 13/321 (shamela.ws/book/6947/2850, /2276)",
+    "Ibn Taymiyya (attrib.), Qāʿida mukhtaṣara pp. 72, 87–88 (shamela.ws/book/147669/69, /80, /81)",
+    "al-Ḥabash, al-Qirāʾāt al-mutawātira pp. 325, 328, quoting al-Zuḥaylī, Āthār al-ḥarb p. 110 (shamela.ws/book/38020/311, /314)",
+    "al-Jaṣṣāṣ, Aḥkām al-Qurʾān 2/278 (shamela.ws/book/7370/1402)",
+    "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/5845 (shamela.ws/book/384/5660)"
+   ],
+   "report": "Audit Part E, Claim 1; Part F §1 row 21",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a modern view under classical names",
+   "basis": "The Arabic (AR p. 12) and English §8b give the same rule, the same names and the same fn. 20; the error is the letter's, not the translation's.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-prisoners",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s8",
+   "title": "'Killing prisoners is forbidden': an early dislike, hardened",
+   "en": [
+    "As for killing prisoners, it is forbidden in Islamic Law."
+   ],
+   "ar": [
+    "أما بالنسبة لقتل الأسرى فهو حرام"
+   ],
+   "body": "<p><b>The earliest form of this view is a <i>dislike</i> (karāha) reported from al-Ḥasan al-Baṣrī (d. 110) and ʿAṭāʾ (d. 114). The letter turns it into a prohibition and drops al-Ḥasan's exception.</b></p><p>Al-Ṭabarī on 47:4: from ʿAṭāʾ, <span lang=ar dir=rtl>أنه كان يكره قتل المشركِ صَبْرًا</span> ('he disliked killing a polytheist in captivity'); from al-Ḥasan, <span lang=ar dir=rtl>لا تُقتَلُ الأُسارى إلا في الحرب؛ يُهيَّبُ بهم العدوُّ</span> ('prisoners are not killed except in war, to strike fear into the enemy with them'), <i>Jāmiʿ al-bayān</i> 21/186. Al-Ṭabarī's own ruling, 21/187: <span lang=ar dir=rtl>وغيرُ مستنكَرٍ أن يكون جَعْلُ الخيارِ في المنِّ والفداءِ والقتلِ إلى رسولِ اللهِ ﷺ، وإلى القائمين بعده بأمر الأمةِ</span> ('it is not objectionable that the choice between release, ransom and killing belongs to the Messenger of God and to those who lead the community after him').</p><p>Abū ʿUbayd's chapter heading, <i>al-Amwāl</i> p. 161: <span lang=ar dir=rtl>جاءنا الخبر عن رسول الله صلى الله عليه وسلم في حكم الأسارى من المشركين بثلاث سنن المن والفداء والقتل</span> ('three practices: release, ransom and killing').</p><p>Even the letter's one named modern authority keeps the option: <span lang=ar dir=rtl>استدل الفقهاء على جواز قتل الأسرى</span> ('the jurists proved the permissibility of killing prisoners'), al-Zuḥaylī, <i>al-Fiqh al-islāmī</i> 8/5915. In every source in this chain the imam may kill; the word 'forbidden' appears in none of them.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān (Turkī ed.) 21/186–187 (shamela.ws/book/7798/14245, /14246)",
+    "Abū ʿUbayd, al-Amwāl nos. 322–323, p. 161 (shamela.ws/book/12999/312)",
+    "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/5913, 5915 (shamela.ws/book/384/5728, /5730)"
+   ],
+   "report": "Audit Part E, Claim 2",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: dislike turned into prohibition",
+   "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same absolute.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-hijra",
+   "cat": "origin",
+   "severity": 2,
+   "section": "summary",
+   "title": "'No emigration required': al-Khaṭṭābī's half-view, without its other half",
+   "en": [
+    "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere."
+   ],
+   "ar": [
+    "لا هجرة بالضرورة بعد النبي"
+   ],
+   "body": "<p><b>The view that the duty of emigration ended is classical, but a minority, and its source keeps emigration recommended. The English drops that half; the Arabic hedge leaves room for it.</b></p><p>Al-Khaṭṭābī (d. 388, Shāfiʿī), quoted in <i>ʿAwn al-maʿbūd</i> 7/113: <span lang=ar dir=rtl>وَارْتَفَعَ وُجُوبُ الْهِجْرَةِ وَعَادَ الْأَمْرُ فِيهَا إِلَى النَّدْبِ وَالِاسْتِحْبَابِ فَالْهِجْرَةُ الْمُنْقَطِعَةُ هِيَ الْفَرْضُ وَالْبَاقِيَةُ هِيَ النَّدْبُ</span> ('the obligation of emigration was lifted and it returned to being recommended: the emigration that ended is the obligatory one, and the one that remains is the recommended one'). He dates the change to the conquest of Mecca, not to Mohammed's death.</p><p>The nearer view is al-Ṭībī's ('the emigration to flee the unbelievers has ended'), and Ibn Ḥajar rejects it on the spot: <span lang=ar dir=rtl>وَلَيْسَ الْأَمْرُ فِي انْقِطَاعِ الْهِجْرَةِ مِنَ الْفِرَارِ مِنَ الْكُفَّارِ عَلَى مَا قَالَ</span>, citing Ibn al-ʿArabī that it <span lang=ar dir=rtl>وَاسْتَمَرَّتْ بَعْدَهُ لِمَنْ خَافَ عَلَى نَفْسِهِ</span> ('continued after him for whoever fears for himself'), <i>Fatḥ al-bārī</i> 6/39.</p><p>The fiqh term itself is ongoing: <span lang=ar dir=rtl>وَفِي الاِصْطِلاَحِ: الاِنْتِقَال مِنْ دَارِ الْكُفْرِ إِلَى دَارِ الإِْسْلاَمِ</span> ('technically: moving from the abode of unbelief to the abode of Islam'), <i>al-Mawsūʿa al-fiqhiyya</i> 42/177.</p>",
+   "sources": [
+    "al-Khaṭṭābī, Maʿālim al-sunan, in al-ʿAẓīmābādī, ʿAwn al-maʿbūd 7/113 (shamela.ws/book/5760/2233)",
+    "Ibn Ḥajar, Fatḥ al-bārī 6/39 (shamela.ws/book/1673/3233)",
+    "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 42/177 (shamela.ws/book/11430/27772)"
+   ],
+   "report": "Audit Part E, Claim 3; Part F §3 (hijra)",
+   "wrong_in": "en",
+   "verdict_line": "English only: the Arabic 'not necessarily' leaves room for the classical duty",
+   "basis": "The Arabic summary reads «لا هجرة بالضرورة بعد النبي» ('not necessarily'); the English 'does not require anyone to emigrate anywhere' is an absolute no source read supports.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-intention",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s9",
+   "title": "'Disbelief requires intention': a minority report and a kalām import",
+   "en": [
+    "This means that disbelief requires the intention of disbelief"
+   ],
+   "ar": [
+    "فهذا يعني أن الكفر يتطلب قصد ونية الكفر"
+   ],
+   "body": "<p><b>The condition does not come from the fiqh manuals. In the texts read it has two roots, both labelled by their own schools as outside the rule.</b></p><p>1. A Ḥanafī minority, recorded by Ibn Nujaym, <i>al-Baḥr al-rāʾiq</i> 5/134: <span lang=ar dir=rtl>قَالَ بَعْضُ أَصْحَابِنَا لَا يَكْفُرُ لِأَنَّ الْكُفْرَ يَتَعَلَّقُ بِالضَّمِيرِ</span> ('some of our colleagues said he does not become a kāfir, because kufr belongs to the inner conscience'). On the same page the opposite is called <i>al-ṣaḥīḥ</i>, the correct view.</p><p>2. A remark of al-Qāḍī Abū Yaʿlā (Ḥanbalī), which Ibn Taymiyya (a hostile witness to it) traces to kalām: <span lang=ar dir=rtl>وإنما وقع من وقع في هذه المهواة ما تلقوه من كلام طائفة من متأخري المتكلمين وهم الجهمية الإناث الذين ذهبوا مذهب الجهمية الأولى في أن الإيمان هو مجرد التصديق الذي في القلب</span> ('those who fell into this pit took it from a group of later mutakallimūn ... who held that faith is mere assent in the heart'), <i>al-Ṣārim al-maslūl</i> p. 515. On p. 516 he says the reported jurists' view <span lang=ar dir=rtl>ليس لها أصل</span> ('has no basis').</p><p>The letter's own form, 'intention of disbelief' proved from 63:1, was not found in any earlier text read; the 63:1 argument is the letter's construction.</p>",
+   "sources": [
+    "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134 (shamela.ws/book/12227/1706)",
+    "Ibn Taymiyya, al-Ṣārim al-maslūl pp. 515–516 (shamela.ws/book/7344/519, /520)"
+   ],
+   "report": "Audit Part E, Claim 4",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a minority view stated as the rule",
+   "basis": "Arabic «الكفر يتطلب قصد ونية الكفر» and the English 'requires the intention of disbelief' say the same.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-consensus",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s22",
+   "title": "'Caliphate needs consensus of all Muslims': al-Aṣamm the Muʿtazilī",
+   "en": [
+    "a new caliphate requires consensus from Muslims"
+   ],
+   "ar": [
+    "لكن الخلافة الجديدة تتطلب إجماعا من المسلمين"
+   ],
+   "body": "<p><b>The first author found to make the consensus of all Muslims the condition of a valid imamate is Abū Bakr al-Aṣamm (d. c. 200), a Muʿtazilī, who in the same report is the one man who denies that an imam is needed at all.</b></p><p>Al-Ashʿarī, <i>Maqālāt al-islāmiyyīn</i> p. 460: <span lang=ar dir=rtl>وقال الأصم: لا تنعقد إلا بإجماع المسلمين. ... فقال الناس كلهم إلا الأصم: لا بد من إمام.</span> ('al-Aṣamm said: it is contracted only by the consensus of the Muslims ... All people said there must be an imam, except al-Aṣamm').</p><p>Al-Māwardī records a milder form ('the majority of electors from every land') and rejects it with the case of Abū Bakr: <span lang=ar dir=rtl>وَهَذَا مَذْهَبٌ مَدْفُوعٌ بِبَيْعَةِ أَبِي بَكْرٍ</span> ('this view is refuted by the pledge to Abū Bakr'), <i>al-Aḥkām al-sulṭāniyya</i> p. 23.</p><p>The modern route runs through al-Zuḥaylī, <i>al-Fiqh al-islāmī</i> 8/6172, who quotes Aḥmad: <span lang=ar dir=rtl>الإمام الذي يجمع عليه المسلمون، كلهم يقول: هذا إمام</span>. His cited source, Ibn Taymiyya's <i>Minhāj al-sunna</i> 1/529, puts beside it Aḥmad's other sentence: <span lang=ar dir=rtl>وَمَنْ غَلَبَهُمْ بِالسَّيْفِ حَتَّى صَارَ خَلِيفَةً وَسُمِّيَ أَمِيرَ الْمُؤْمِنِينَ، فَدَفْعُ الصَّدَقَاتِ إِلَيْهِ جَائِزٌ بَرًّا كَانَ أَوْ فَاجِرًا</span> ('whoever overcomes them by the sword until he becomes caliph ... paying the alms to him is valid, whether he is righteous or wicked'). Al-Zuḥaylī kept the first sentence and left out the second.</p>",
+   "sources": [
+    "al-Ashʿarī, Maqālāt al-islāmiyyīn (Ritter) p. 460 (shamela.ws/book/37614/460)",
+    "al-Māwardī, al-Aḥkām al-sulṭāniyya p. 23 (shamela.ws/book/22881/16)",
+    "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/6172 (shamela.ws/book/384/5983)",
+    "Ibn Taymiyya, Minhāj al-sunna 1/529 (shamela.ws/book/927/527)",
+    "al-Khallāl, al-Sunna 1/80 (shamela.ws/book/1077/12)"
+   ],
+   "report": "Audit Part E, Claim 5",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a Muʿtazilī minority rule given as Islam's",
+   "basis": "Arabic «تتطلب إجماعاً من المسلمين» and the English 'requires consensus from Muslims' state the same condition.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-slavery",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s12",
+   "title": "'Islam aims to abolish slavery': al-Kawākibī, 1905",
+   "en": [
+    "No scholar of Islam disputes that one of Islam’s aims is to abolish slavery."
+   ],
+   "ar": [
+    "من أهداف الإسلام التي لا ينكرها أحد من العلماء القضاء على"
+   ],
+   "body": "<p><b>'The aim of the Sharia is to abolish slavery' is a modern view. Its first Arabic statement found is by al-Kawākibī (d. 1902), printed in <i>al-Manār</i> in 1905, and its own premises concede that Islam permitted slavery.</b></p><p>Al-Kawākibī, <i>al-Manār</i> 8/841: <span lang=ar dir=rtl>إن الدين الإسلامي جوز الرق كسائر الأديان ولكن ... ضيق دائرة الرق جدًا بحيث يظهر بكل وضوح أن قصد الشريعة الإسلامية إبطال الرق أساسًا بالتدريج</span> ('the Islamic religion permitted slavery like the other religions, but ... narrowed its scope so much that it appears with full clarity that the aim of the Sharia is to abolish slavery at root, gradually'). The same passage keeps enslavement of prisoners of lawful war.</p><p>Al-Zuḥaylī, the nearest modern source, is more careful than the letter: Islam <span lang=ar dir=rtl>لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه</span> ('does not conflict with abolishing slavery; it urges it'), and he dates abolition by European treaties, from Vienna 1815 to Geneva 1956 (3/2020). He also concedes <span lang=ar dir=rtl>والحكمة من الإبقاء على مشروعية الرق في النصوص الشرعية</span> ('the wisdom in keeping slavery lawful in the texts'), 8/5916. The letter's 'no scholar disputes' and 'forbidden by consensus' go beyond both; the 'consensus' is his treaty history relabelled as ijmāʿ.</p>",
+   "sources": [
+    "al-Kawākibī, 'Tijārat al-raqīq', Majallat al-Manār 8/841 (shamela.ws/book/6947/1715)",
+    "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 3/2020, 8/5916 (shamela.ws/book/384/1953, /5731)"
+   ],
+   "report": "Audit Part E, Claim 6",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a modern view stated as undisputed",
+   "basis": "Arabic «لا ينكرها أحد من العلماء» and English 'No scholar of Islam disputes' make the same claim.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-yazidi",
+   "cat": "origin",
+   "severity": 2,
+   "section": "s11",
+   "title": "Yazidis as Magians: no classical source; their forebears were treated as Muslims",
+   "en": [
+    "From the legal perspective of Shari’ah they are Magians"
+   ],
+   "ar": [
+    "ومن الناحية الشرعية هم مجوس"
+   ],
+   "body": "<p><b>The letter gives no source for classing the Yazidis as Magians, and none was found in the classical texts. The classical record treats the community they grew from as Muslims with innovations.</b></p><p>Ibn Taymiyya wrote an epistle to the ʿAdawiyya, the followers of ʿAdī ibn Musāfir, from whom the Yazidi religion descends. He addresses them as Muslims: <span lang=ar dir=rtl>مِنْ أَحْمَدَ ابْنِ تَيْمِيَّة إلَى مَنْ يَصِلُ إلَيْهِ هَذَا الْكِتَابُ مِنْ الْمُسْلِمِينَ الْمُنْتَسِبِينَ إلَى السُّنَّةِ وَالْجَمَاعَةِ؛ الْمُنْتَمِينَ إلَى جَمَاعَةِ الشَّيْخِ الْعَارِفِ الْقُدْوَةِ. أَبِي الْبَرَكَاتِ عَدِيِّ بْنِ مُسَافِرٍ الْأُمَوِيِّ</span> ('to the Muslims who claim the Sunna and the Community, belonging to the group of ... ʿAdī ibn Musāfir'), <i>Majmūʿ al-fatāwā</i> 3/363. Later in the same epistle (3/410) he condemns their <span lang=ar dir=rtl>الْغُلُوُّ فِي يَزِيدَ</span> ('extremism about Yazīd').</p><p>The 'Yazīdiyya' of the heresiographers (al-Ashʿarī, <i>Maqālāt</i>) is a Khārijite offshoot, a different group with a similar name.</p>",
+   "sources": [
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 3/363, 3/410 (shamela.ws/book/7289/1255, /1302)",
+    "al-Ashʿarī, Maqālāt al-islāmiyyīn (Zarzūr ed.) 1/96"
+   ],
+   "report": "Audit Part E, Claim 7(a)",
+   "wrong_in": "both",
+   "verdict_line": "Unsourced in both versions",
+   "basis": "Arabic «ومن الناحية الشرعية هم مجوس» and the English 'they are Magians' make the same unsourced classification.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-two-jizyas",
+   "cat": "origin",
+   "severity": 2,
+   "section": "s10",
+   "title": "'Two kinds of jizya': not in any definition read",
+   "en": [
+    "there are two types of jizyah in Shari’ah",
+    "through a covenant and without harshness"
+   ],
+   "ar": [
+    "أما بالنسبة للجزية فهي نوعان في الشريعة",
+    "فتؤخذ منه بعهد من دون قسوة"
+   ],
+   "body": "<p><b>Splitting jizya by whether the payer attacked first is not found in the fiqh definitions read. Part of the letter's picture is real; the split is its own.</b></p><p><b>What is real.</b> The Ḥanafīs and Mālikīs distinguish jizya imposed by conquest from jizya by treaty: <span lang=ar dir=rtl>سَوَاءٌ أَكَانَ مُوجِبُهَا الْقَهْرَ ... أَوْ عَقْدَ الذِّمَّةِ الَّذِي يَنْشَأُ بِالتَّرَاضِي</span> (<i>al-Mawsūʿa al-fiqhiyya</i> 15/150). And al-Shāfiʿī reports that <i>ṣaghār</i> can be read as legal submission: <span lang=ar dir=rtl>الصَّغَارُ أَنْ يَجْرِيَ عَلَيْهِمْ حُكْمُ الْإِسْلَامِ</span> ('ṣaghār is that the rule of Islam is applied to them'), <i>al-Umm</i> 4/186.</p><p><b>What is not.</b> Al-Shāfiʿī applies that reading to every payer, and on the same page requires the jizya be paid <span lang=ar dir=rtl>صَاغِرًا</span> ('humbled'). The Ḥanbalī definition puts <i>ṣaghār</i> into every jizya and names what it replaces: <span lang=ar dir=rtl>مَالٌ يُؤْخَذُ مِنْهُمْ عَلَى وَجْهِ الصَّغَارِ كُل عَامٍ بَدَلاً عَنْ قَتْلِهِمْ وَإِقَامَتِهِمْ بِدَارِنَا</span> ('money taken from them by way of ṣaghār every year, in place of killing them and for their residence in our land'). No definition read calls it 'instead of zakat'. The other proof, al-Ṭabarī's comment, was moved from 5:13 (see the note on fn. 41).</p>",
+   "sources": [
+    "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 15/150 (shamela.ws/book/11430/9047)",
+    "al-Shāfiʿī, al-Umm 4/186 (shamela.ws/book/1655/1042)"
+   ],
+   "report": "Audit Part E, Claim 7(c); Part F §3 (jizya), Charge 2",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a split no definition makes",
+   "basis": "Arabic «فهي نوعان في الشريعة ... من دون قسوة» and the English 'two types ... without harshness' state the same division.",
+   "redline": []
+  },
+  {
+   "id": "ef-origin-watan",
+   "cat": "origin",
+   "severity": 1,
+   "section": "s23",
+   "title": "'Love of the homeland is from faith': from a saying listed as fabricated",
+   "en": [
+    "loving one’s country stems from faith"
+   ],
+   "ar": [
+    "بل حب الوطن من الإيمان"
+   ],
+   "body": "<p><b>The words are those of a saying with no chain, which al-Ṣaghānī lists among fabrications. Al-Sakhāwī's 'its meaning is sound' is the bridge by which it reached use like this.</b></p><p>Al-Ṣaghānī (d. 650), <i>al-Mawḍūʿāt</i> no. 81, lists <span lang=ar dir=rtl>حُبُّ الْوَطَنِ مِنَ الإِيمَانِ</span> among the fabricated reports. Al-Sakhāwī (d. 902), <i>al-Maqāṣid al-ḥasana</i>: <span lang=ar dir=rtl>لم أقف عليهِ، ومعناهُ صحيحٌ</span> ('I have not come across it, and its meaning is sound').</p><p>The letter does not call it a hadith, and loving Mecca has a real report behind it (the hadith it quotes next). What it borrows is the fabricated saying's exact wording, which turns a feeling into a part of faith.</p>",
+   "sources": [
+    "al-Ṣaghānī, al-Mawḍūʿāt no. 81 (shamela.ws/book/6070/31)",
+    "al-Sakhāwī, al-Maqāṣid al-ḥasana (shamela.ws/book/1266/1008)"
+   ],
+   "report": "Audit Part E, Claim 8a",
+   "wrong_in": "none",
+   "verdict_line": "",
+   "basis": "",
+   "redline": []
+  },
+  {
+   "id": "ef-jihad-muslims-definition",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s8",
+   "title": "'Jihad' is not used for war on Muslims: true of the definitions",
+   "en": [
+    "The word ‘jihad’ is an Islamic term that cannot be applied to armed conflict against any other Muslim"
+   ],
+   "ar": [
+    "وكلمة الجهاد مصطلح إسلامي لا يصح أن يستعمل ضد أي مسلم آخر"
+   ],
+   "body": "<p><b>Accurate as a statement of the fiqh definitions: the Ḥanbalī works define jihad as fighting unbelievers specifically, and file war on Muslim rebels elsewhere.</b></p><p>Al-Buhūtī, <i>Kashshāf al-qināʿ</i> 7/5: <span lang=ar dir=rtl>وشرعًا: (قتال الكفَّار) خاصة، بخلاف المسلمين من البُغاةِ وقُطَّاع الطريق</span> ('technically: fighting unbelievers specifically, as against Muslims such as rebels and highway robbers'). Al-Baʿlī, <i>al-Muṭliʿ</i> p. 247: <span lang=ar dir=rtl>عبارة عن قتال الكفار خاصة</span> ('an expression for fighting unbelievers specifically'). Fighting Muslim rebels is treated under <i>qitāl ahl al-baghy</i>.</p><p>The same definitions cut the other way for §8b: a jihad that is 'fighting unbelievers specifically' is defined by who the enemy is, not by who attacked first.</p>",
+   "sources": [
+    "al-Buhūtī, Kashshāf al-qināʿ 7/5 (shamela.ws/book/622/2830)",
+    "al-Baʿlī, al-Muṭliʿ ʿalā alfāẓ al-Muqniʿ p. 247 (shamela.ws/book/11809/289)"
+   ],
+   "report": "Audit Part E, Claim 9; Part F §1 rows 15–16",
+   "wrong_in": "none",
+   "verdict_line": "",
+   "basis": "",
+   "redline": []
+  },
+  {
+   "id": "ef-f-cause-harb",
+   "cat": "false",
+   "severity": 3,
+   "section": "s8",
+   "title": "'Cause of jihad': a state of war, not a first attack",
+   "en": [
+    "The reason behind jihad for Muslims is to fight those who fight them, not to fight anyone who does not fight them"
+   ],
+   "ar": [
+    "هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم"
+   ],
+   "body": "<p><b>The letter uses the schools' term <i>sabab al-jihād</i> ('cause of jihad') but changes its content. For the Ḥanafīs the cause is that unbelievers are <i>ḥarb</i>, a status of being at war, and the same lines say Muslims start the fighting.</b></p><p>Ibn Nujaym, <i>al-Baḥr al-rāʾiq</i> 5/76: <span lang=ar dir=rtl>وَسَبَبُ الْجِهَادِ عِنْدَنَا كَوْنُهُمْ حَرْبًا عَلَيْنَا وَعِنْدَ الشَّافِعِيِّ هُوَ كُفْرُهُمْ</span> ('the cause of jihad in our school is their being at war with us, and for al-Shāfiʿī their unbelief'), followed by <span lang=ar dir=rtl>الْجِهَادُ فَرْضُ كِفَايَةٍ ابْتِدَاء</span> ('jihad is a communal obligation as an initiative'). Ibn al-Humām, <i>Fatḥ al-qadīr</i> 5/441: <span lang=ar dir=rtl>وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا لِأَنَّ الْأَدِلَّةَ الْمُوجِبَةَ لَهُ لَمْ تُقَيِّدْ الْوُجُوبَ بِبَدَاءَتِهِمْ</span> ('obligatory even if they do not start us, because the proofs that make it obligatory did not restrict it to their starting').</p><p>The definitions agree. Ḥanafī: <span lang=ar dir=rtl>الدُّعَاءُ إلَى الدِّينِ الْحَقِّ وَالْقِتَالُ مَعَ مَنْ امْتَنَعَ عَنْ الْقَبُولِ</span> ('summoning to the true religion and fighting those who refuse it'), <i>al-ʿInāya</i> 5/437. Mālikī: <span lang=ar dir=rtl>قتال مسلم كافراً غير ذي عهد؛ لإعلاء كلمة الله</span> ('a Muslim's fighting an unbeliever who has no covenant, to make the word of God supreme'), Ibn ʿArafa 3/5.</p><p><b>Best reply</b> (Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 1/26): 'we fight whoever wars against us'. <b>Answer:</b> on the same page that war ends only when the enemy <span lang=ar dir=rtl>يدخل في دينه أو يُهادِنَه أو يدخل تحت قهره بالجزية</span> ('enters his religion, makes a truce, or comes under his subjugation through the jizya').</p>",
+   "sources": [
+    "Ibn Nujaym, al-Baḥr al-rāʾiq 5/76 (shamela.ws/book/12227/1648)",
+    "Ibn al-Humām, Fatḥ al-qadīr 5/441 (shamela.ws/book/21744/2501)",
+    "al-Bābartī, al-ʿInāya 5/437 (shamela.ws/book/9403/2495)",
+    "Ibn ʿArafa, al-Mukhtaṣar al-fiqhī 3/5 (shamela.ws/book/16968/971)",
+    "Ibn al-Qayyim, Aḥkām ahl al-dhimma 1/26 (shamela.ws/book/218/87)"
+   ],
+   "report": "Audit Part F §1 rows 4–6, 8; §2 Ḥanafī, Ḥanbalī; §3 (cause of jihad); §4 Charge 1",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: the schools' term given a new meaning",
+   "basis": "Arabic «سبب الجهاد: هو أن يقاتل المسلمون من يقاتلهم» and the English 'reason behind jihad' make the same definition.",
+   "redline": []
+  },
+  {
+   "id": "ef-f-muthla",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s18",
+   "title": "Mutilation of corpses: the Ḥanafī manual forbids it",
+   "en": [
+    "Not only have you mutilated corpses"
+   ],
+   "ar": [
+    "أما بالنسبة للمثلة وهي التمثيل بالجثث"
+   ],
+   "body": "<p><b>Accurate on mutilation: the <i>Hidāya</i> forbids it and treats the one report of mutilation in Mohammed's time as abrogated.</b></p><p>Al-Marghīnānī, <i>al-Hidāya</i> 2/380: <span lang=ar dir=rtl>وينبغي للمسلمين أن لا يغدروا ولا يغلوا ولا يمثلوا ... والمثلة المروية في قصة العرنيين منسوخة بالنهي المتأخر</span> ('the Muslims should not act treacherously, steal from the spoils, or mutilate ... the mutilation reported in the story of the ʿUranīs is abrogated by the later prohibition').</p><p>The ʿUranī report concedes that mutilation occurred under Mohammed; the Ḥanafī answer is abrogation, not denial.</p>",
+   "sources": [
+    "al-Marghīnānī, al-Hidāya 2/380 (shamela.ws/book/11820/510)"
+   ],
+   "report": "Audit Part F §3 (muthla)",
+   "wrong_in": "none",
+   "verdict_line": "",
+   "basis": "",
+   "redline": []
+  }
+ ],
+ "augment": [
+  {
+   "id": "aud-f1-defensive-schools",
+   "append_body": "<p><b>Who actually held the view.</b> The Ḥanafīs themselves name the attack-first view and give it to an outsider. Al-Karkhī, in al-Qudūrī's commentary: <span lang=ar dir=rtl>الجهاد واجبٌ عندنا، وقال الثوري: لا يجب إلا إن ابتدأنا الكفار بالقتال</span> ('jihad is obligatory in our school; al-Thawrī said: it is not obligatory unless the unbelievers start fighting us'). Al-Qudūrī rejects it because fighting would then be <span lang=ar dir=rtl>على وجه الدفع</span> ('by way of repelling'), <i>Sharḥ Mukhtaṣar al-Karkhī</i> 9/5. So the letter gives Abū Ḥanīfa the view his school records as Sufyān al-Thawrī's and refutes.</p><p>The Mālikī dissent is milder still: Ibn ʿAbd al-Barr is reported to make jihad supererogatory in peacetime, and al-Dasūqī answers <span lang=ar dir=rtl>وَالْقَوْلُ الْأَوَّلُ أَقْوَى</span> ('the first view [obligatory in safety and fear] is stronger'), <i>Ḥāshiya</i> 2/173. Even that dissent keeps peacetime offensive war lawful and meritorious.</p>",
+   "add_sources": [
+    "al-Qudūrī, Sharḥ Mukhtaṣar al-Karkhī 9/5 (shamela.ws/book/30052/5214)",
+    "al-Dardīr/al-Dasūqī, al-Sharḥ al-kabīr with Ḥāshiya 2/173 (shamela.ws/book/21604/723)"
+   ],
+   "why": "Audit Part F §1 rows 3, 10; §2 'Who actually held the defensive view'; Charge 1"
+  },
+  {
+   "id": "aud-f1-ibn-taymiyya",
+   "append_body": "<p><b>The excepted school.</b> The Shāfiʿī manuals are explicit: <span lang=ar dir=rtl>أَنْ يَكُونَ الْكُفَّارُ مُسْتَقِرِّينَ فِي بُلْدَانِهِمْ، فَهُوَ فَرْضُ كِفَايَةٍ</span> ('when the unbelievers are settled in their own countries, it is a communal obligation') and <span lang=ar dir=rtl>وَلَا يَجُوزُ إِخْلَاءُ سَنَةٍ عَنْ جِهَادٍ</span> ('it is not permitted to leave a year without jihad'), al-Nawawī, <i>Rawḍa</i> 10/208–209. The one real softening in any school is also Shāfiʿī: al-Ramlī's fatwā that the duty is met <span lang=ar dir=rtl>بِأَحَدِ الْأَمْرَيْنِ</span> ('by either of the two'), garrisoning the frontiers or raiding (<i>Fatāwā</i> 4/44–45). Even there, the raid stays one of the two lawful ways to fulfil the duty.</p>",
+   "add_sources": [
+    "al-Nawawī, Rawḍat al-ṭālibīn 10/208–209 (shamela.ws/book/499/4137, /4138)",
+    "Shihāb al-Dīn al-Ramlī, Fatāwā 4/44–45 (shamela.ws/book/21623/985)"
+   ],
+   "why": "Audit Part F §1 row 13; §2 Shāfiʿī"
+  },
+  {
+   "id": "aud-f1-fard-kifaya",
+   "append_body": "<p>The Ḥanafī fatwā-view names the content of the communal duty: <span lang=ar dir=rtl>وَلَيْسَ بِتَطَوُّعٍ أَصْلًا هُوَ الصَّحِيحُ فَيَجِبُ عَلَى الْإِمَامِ أَنْ يَبْعَثَ سَرِيَّةً إلَى دَارِ الْحَرْبِ كُلَّ سَنَةٍ مَرَّةً أَوْ مَرَّتَيْنِ</span> ('it is not voluntary at all; this is the correct view. So the imam must send a raiding party into dār al-ḥarb once or twice every year'), with the condition that he is a match for them, Ibn ʿĀbidīn, <i>Radd al-muḥtār</i> 4/122. Al-Shirbīnī applies the duty to unbelievers <span lang=ar dir=rtl>غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ</span> ('not intending anything of the Muslims' lands'), <i>Mughnī al-muḥtāj</i> 6/8.</p>",
+   "add_sources": [
+    "Ibn ʿĀbidīn, Radd al-muḥtār 4/122 (shamela.ws/book/21613/2253)",
+    "al-Shirbīnī, Mughnī al-muḥtāj 6/8 (shamela.ws/book/11444/2736)"
+   ],
+   "why": "Audit Part F §1 rows 7a, 14; §3 (farḍ kifāya)"
+  },
+  {
+   "id": "cmp-s8-hiraba",
+   "append_body": "<p>Here the Arabic uses the term in its proper fiqh sense. <i>Al-Mawsūʿa al-fiqhiyya</i> 41/380: <span lang=ar dir=rtl>الْحِرَابَةُ اصْطِلاَحًا ... - وَتُسَمَّى قَطْعَ الطَّرِيقِ - الْبُرُوزُ لأَِخْذِ مَالٍ أَوْ لِقَتْلٍ أَوْ لإِِرْعَابٍ عَلَى سَبِيل الْمُجَاهَرَةِ مُكَابَرَةً اعْتِمَادًا عَلَى الْقُوَّةِ مَعَ الْبُعْدِ عَنِ الْغَوْثِ</span> ('going out openly to take property, kill or terrorise, relying on force, away from help'). So the Arabic charge is legally coherent; only the English loses it.</p>",
+   "add_sources": [
+    "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 41/380 (shamela.ws/book/11430/27372)"
+   ],
+   "why": "Audit Part F §3 (ḥirāba)"
+  },
+  {
+   "id": "aud-f6-consensus",
+   "append_body": "<p>The modern fiqh encyclopedia states the classical rule: <span lang=ar dir=rtl>اخْتِيَارُ أَهْل الْحَل وَالْعَقْدِ لِلإِْمَامِ وَبَيْعَتُهُمْ لَهُ هِيَ الأَْصْل فِي انْعِقَادِ الإِْمَامَةِ</span> ('the choice of the imam by those who loose and bind, and their pledge to him, is the basis of contracting the imamate'), and goes on to contracting it by designation or by seizure (<i>taghallub</i>), <i>al-Mawsūʿa al-fiqhiyya</i> 9/278. The electors are a body of notables, not all Muslims.</p>",
+   "add_sources": [
+    "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 9/278 (shamela.ws/book/11430/5671)"
+   ],
+   "why": "Audit Part F §3 (khilāfa)"
+  },
+  {
+   "id": "aud-f10-consensus",
+   "append_body": "<p>A state-sponsored fiqh encyclopedia finished in the same decade as the letter still defines slavery as a legal status <span lang=ar dir=rtl>سَبَبُهُ الْكُفْرُ</span> ('whose cause is unbelief') and lists as its first lawful source <span lang=ar dir=rtl>اسْتِرْقَاقُ الأَْسْرَى وَالسَّبْيِ مِنَ الأَْعْدَاءِ الْكُفَّارِ</span> ('enslaving prisoners and captives from the unbelieving enemy'), <i>al-Mawsūʿa al-fiqhiyya</i> 23/12. Its section on what the Sharia abolished bans kinds of enslavement (kidnapping, enslaving the free), not the institution, and records no abolition by ijmāʿ.</p>",
+   "add_sources": [
+    "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 23/12 (shamela.ws/book/11430/13764, /13765)"
+   ],
+   "why": "Audit Part F §3 (riqq)"
+  },
+  {
+   "id": "cmp-concl-11-119",
+   "append_body": "<p>The mercy reading is early, not a late invention: al-Ṭabarī reports <span lang=ar dir=rtl>عن مجاهد: (ولذلك خلقهم) ، قال: للرحمة</span> ('from Mujāhid: for mercy'). The same page gives Mālik's reading: <span lang=ar dir=rtl>خلقهم ليكونوا فريقين: فريقٌ في الجنة، وفريقٌ في السعير</span> ('he created them to be two parties: a party in Paradise and a party in the Blaze'), <i>Jāmiʿ al-bayān</i> (Shākir ed.) 15/536. The letter's fault is presenting one early reading as plain grammar and the only one.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān (Shākir ed.) 15/536 (shamela.ws/book/43/8697)"
+   ],
+   "why": "Audit Part E, Claim 8b"
+  },
+  {
+   "id": "aud-modern-authorities",
+   "append_body": "<p>The letter also goes beyond its one named modern authority. Al-Zuḥaylī reports the schools' definition of jihad as 'summoning to the true religion and fighting whoever does not accept it' (8/5845), and on prisoners writes <span lang=ar dir=rtl>اتفق الفقهاء على أن لولي الأمر أن يفعل بالنسبة للأسرى ما يراه الأوفق لمصلحة المسلمين</span> ('the jurists agree that the ruler may do with prisoners whatever he sees as most fitting'), with killing as the Ḥanafīs' first option (8/5913).</p>",
+   "add_sources": [
+    "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/5845, 8/5913 (shamela.ws/book/384/5660, /5728)"
+   ],
+   "why": "Audit Part E, Claim 1 link 2 and Claim 2 link 2"
+  }
+ ],
+ "sections": {
+  "s8": "The attack-first view the letter gives to Abū Ḥanīfa is the one his own school records as Sufyān al-Thawrī's and rejects; the letter's list of names comes from a 1949 printing of an abridgement attributed to Ibn Taymiyya."
+ },
+ "glossary": [
+  {
+   "term_ar": "دار الإسلام",
+   "translit": "dar al-islam",
+   "en": "abode of Islam",
+   "def": "Any land where the rulings of Islam prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). Defined by whose law rules, not by who attacked whom."
+  },
+  {
+   "term_ar": "دار الحرب",
+   "translit": "dar al-harb",
+   "en": "abode of war",
+   "def": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). The manuals' yearly raid is sent into it."
+  },
+  {
+   "term_ar": "حربي",
+   "translit": "harbi",
+   "en": "enemy alien; one at war",
+   "def": "A non-Muslim of a land without a covenant with the Muslims. Being harb ('at war') is a status, not an act: the Hanafis call it the cause of jihad and in the same lines make jihad an obligation Muslims initiate."
+  },
+  {
+   "term_ar": "علة",
+   "translit": "'illa",
+   "en": "operative cause",
+   "def": "In usul, the feature of a case to which a ruling is tied. In the jihad debate the question is whether the 'illa of killing is unbelief (al-Shafi'i) or being a combatant (the Hanafis); it decides who may be killed, not whether war may be started."
+  },
+  {
+   "term_ar": "ابتداءً",
+   "translit": "ibtida'an",
+   "en": "as an initiative",
+   "def": "Used of jihad as a communal duty that Muslims start, as against defence of an attacked land, which is an individual duty (Ibn Nujaym, al-Bahr al-ra'iq 5/76)."
+  },
+  {
+   "term_ar": "غزو",
+   "translit": "ghazw",
+   "en": "raid, campaign",
+   "def": "Going after the enemy in their own land (al-Ba'li, al-Mutli' p. 247)."
+  },
+  {
+   "term_ar": "تغلب",
+   "translit": "taghallub",
+   "en": "seizure of power by force",
+   "def": "One of the recognised ways an imamate is contracted in the Shafi'i and Hanbali texts, alongside election by those who loose and bind and designation by the previous ruler."
+  },
+  {
+   "term_ar": "رق",
+   "translit": "riqq",
+   "en": "slavery",
+   "def": "A legal status of being owned, defined in the fiqh literature as a legal incapacity whose cause is unbelief; war captivity is its first listed source (al-Mawsuʿa al-fiqhiyya 23/12)."
+  },
+  {
+   "term_ar": "مثلة",
+   "translit": "muthla",
+   "en": "mutilation",
+   "def": "Mutilating the living or the dead. Forbidden in the Hanafi Hidaya, which treats the mutilation in the 'Urani report as abrogated."
+  },
+  {
+   "term_ar": "بغاة",
+   "translit": "bughat",
+   "en": "rebels",
+   "def": "Muslims who leave obedience to the rightful imam on the basis of an interpretation and who have armed strength. Fighting them is treated under qital ahl al-baghy, not under jihad."
+  },
+  {
+   "term_ar": "استحلال",
+   "translit": "istihlal",
+   "en": "holding something lawful",
+   "def": "Believing a forbidden act to be permitted. Some held that kufr by a word or deed requires istihlal; Ibn Taymiyya traces that condition to kalam authors who define faith as assent only."
+  },
+  {
+   "term_ar": "كراهة",
+   "translit": "karaha",
+   "en": "disapproval, dislike",
+   "def": "A ruling short of prohibition: the act is discouraged but not forbidden. Al-Hasan and 'Ata' are reported to have disliked killing prisoners, not to have forbidden it."
+  }
+ ],
+ "extra": {
+  "origins_summary": "<p>The letter names one modern source for its claims: al-Zuḥaylī, in fn. 20. Traced back through the texts, most of the claims that depart from the four schools come from one of two places: a minority or outsider view that the schools themselves record and reject, or a modern view less than a century old.</p><p><b>Defensive jihad</b> joins two strands. 'Only defensive' first appears in this form with Rashīd Riḍā (1910, 1915), building on ʿAbduh. The list 'Abū Ḥanīfa, Mālik, Aḥmad, except the Shāfiʿīs' matches the <i>Qāʿida</i> attributed to Ibn Taymiyya, an abridgement by an unknown hand first printed in 1949. Al-Zuḥaylī joined the two. The attack-first view that the Ḥanafīs actually record is Sufyān al-Thawrī's, and they reject it.</p><p><b>A caliphate needing all Muslims' consensus</b> is the view of the Muʿtazilī al-Aṣamm, which al-Māwardī rejects. <b>'Islam aims to abolish slavery'</b> is first stated by al-Kawākibī (1905); its 'consensus' is a treaty history. <b>'Kufr requires intention'</b> is a Ḥanafī minority report and a kalām import. <b>'Killing prisoners is forbidden'</b> hardens an early dislike reported from al-Ḥasan and ʿAṭāʾ, and the letter's own named source, al-Zuḥaylī, contradicts it. <b>No emigration</b> restates al-Khaṭṭābī without his 'it remains recommended'. The Yazidis as Magians and the 'two kinds of jizya' have no classical source in the texts read. 'Love of the homeland is from faith' borrows the wording of a saying al-Ṣaghānī lists as fabricated.</p>",
+  "origins_table": [
+   {
+    "claim": "Jihad is only defensive; Abū Ḥanīfa, Mālik, Aḥmad and Ibn Taymiyya agree, except some Shāfiʿīs",
+    "letter_section": "§8b; summary 8; fn. 20",
+    "earliest_source": "'Defensive': Riḍā, al-Manār 1910/1915 (after ʿAbduh). List of names: Qāʿida mukhtaṣara attributed to Ibn Taymiyya, unknown abridger, printed 1949. The attack-first view recorded classically: Sufyān al-Thawrī (d. 161), rejected by the Ḥanafīs",
+    "who_spread_it": "Riḍā and ʿAbduh; al-Zuḥaylī, Āthār al-ḥarb (the letter's fn. 20), who joined the two strands"
+   },
+   {
+    "claim": "Killing prisoners is forbidden",
+    "letter_section": "§8d",
+    "earliest_source": "al-Ḥasan al-Baṣrī (d. 110) and ʿAṭāʾ (d. 114): dislike only, al-Ḥasan allowing it in war",
+    "who_spread_it": "No author before the letter found saying 'forbidden'; al-Zuḥaylī, the letter's named source, reports the option to kill"
+   },
+   {
+    "claim": "After Mohammed, Islam requires no one to emigrate",
+    "letter_section": "summary 24; §24",
+    "earliest_source": "al-Khaṭṭābī (d. 388): obligation ended at the conquest, emigration still recommended; al-Ṭībī (d. 743), corrected by Ibn Ḥajar",
+    "who_spread_it": "The letter's own restatement: date moved to Mohammed's death, recommendation dropped (English only; the Arabic hedges)"
+   },
+   {
+    "claim": "Disbelief requires the intention of disbelief",
+    "letter_section": "§9c; summary 9",
+    "earliest_source": "Ḥanafī 'some of our colleagues' (Ibn Nujaym, not the correct view); Abū Yaʿlā's istiḥlāl remark, traced by Ibn Taymiyya to kalām authors",
+    "who_spread_it": "The 63:1 argument is the letter's own"
+   },
+   {
+    "claim": "A caliphate requires the consensus of all Muslims",
+    "letter_section": "§22; summary 22",
+    "earliest_source": "Abū Bakr al-Aṣamm (Muʿtazilī, d. c. 200), in al-Ashʿarī's Maqālāt; rejected in milder form by al-Māwardī",
+    "who_spread_it": "al-Zuḥaylī, al-Fiqh al-islāmī 8/6172, quoting Aḥmad's 'agreement' without the 'sword' sentence beside it"
+   },
+   {
+    "claim": "Islam aims to abolish slavery; it is forbidden by consensus",
+    "letter_section": "§12; summary 12",
+    "earliest_source": "al-Kawākibī, al-Manār 8/841 (1905)",
+    "who_spread_it": "al-Zuḥaylī's treaty history (Vienna 1815 to Geneva 1956), relabelled by the letter as ijmāʿ"
+   },
+   {
+    "claim": "Yazidis are Magians, hence People of the Scripture",
+    "letter_section": "§11; summary 11",
+    "earliest_source": "None in the classical texts read; Ibn Taymiyya addressed their forebears, the ʿAdawiyya, as Muslims",
+    "who_spread_it": "Unsourced in the letter"
+   },
+   {
+    "claim": "Two kinds of jizya; the humbling kind only for aggressors",
+    "letter_section": "§10",
+    "earliest_source": "None as a split; nearest is al-Shāfiʿī's report that ṣaghār means submission to the law, applied to every payer",
+    "who_spread_it": "The letter's construction, with al-Ṭabarī's comment moved from 5:13"
+   },
+   {
+    "claim": "ʿUmar called jizya 'charity', lower than zakat",
+    "letter_section": "§10",
+    "earliest_source": "Abū ʿUbayd, al-Amwāl no. 71: Banū Taghlib, double the ṣadaqa, no baptising children",
+    "who_spread_it": "The letter, inverting the amount"
+   },
+   {
+    "claim": "Love of the homeland is from faith",
+    "letter_section": "§23",
+    "earliest_source": "A chainless saying listed as fabricated by al-Ṣaghānī (d. 650)",
+    "who_spread_it": "al-Sakhāwī's 'its meaning is sound'"
+   },
+   {
+    "claim": "11:119 'he created them for mercy' as the only reading",
+    "letter_section": "conclusion",
+    "earliest_source": "Mujāhid; Ibn ʿAbbās via ʿIkrima (early and genuine)",
+    "who_spread_it": "The letter presents it as plain grammar and omits Mālik's and al-Ṭabarī's reading"
+   },
+   {
+    "claim": "'Sent with the sword' was specific to an expired time and place",
+    "letter_section": "intro (preface)",
+    "earliest_source": "Not traced to a named source; nearest frame is Riḍā's thesis that all Mohammed's campaigns were defensive",
+    "who_spread_it": "The letter"
+   },
+   {
+    "claim": "'Jihad' cannot be used of war against Muslims",
+    "letter_section": "§8",
+    "earliest_source": "The manuals' definition: jihad is fighting unbelievers specifically; war on rebels is qitāl ahl al-baghy",
+    "who_spread_it": "Accurate as a definition; 'firmly established principle' is the letter's framing"
+   }
+  ]
+ }
+}

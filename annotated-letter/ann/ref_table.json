@@ -1,0 +1,908 @@
+[
+ {
+  "where": "intro",
+  "cited": "Q 103:1-3",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse (epigraph: Pickthall verbatim)"
+ },
+ {
+  "where": "intro",
+  "cited": "Al-Anbiya’, 22: 107",
+  "status": "wrong",
+  "note": "Al-Anbiya is sura 21; Arabic correctly has 21:107. Item ref-anbiya-22-107."
+ },
+ {
+  "where": "intro",
+  "cited": "Q 6:54",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse (Arabic also cites 6:12; item ref-an-am-6-12-dropped)"
+ },
+ {
+  "where": "intro",
+  "cited": "Q 7:156",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s1",
+  "cited": "Q 2:85",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s1",
+  "cited": "Q 5:13",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s1",
+  "cited": "Q 15:91",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s2",
+  "cited": "Q 24:55",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s2",
+  "cited": "Q 7:129",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s3",
+  "cited": "Q 39:9",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s3",
+  "cited": "Q 21:7",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse (Arabic also cites 16:43; item ref-nahl-16-43-dropped)"
+ },
+ {
+  "where": "s3",
+  "cited": "Q 4:83",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s3",
+  "cited": "Q 13:19",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 98:4",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 2:213",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 39:55",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 7:199",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 39:18",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 2:185",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 20:1-2",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s4",
+  "cited": "Q 16:125",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s6",
+  "cited": "Q 17:33",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s6",
+  "cited": "Q 6:151",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s6",
+  "cited": "Q 5:32",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 9:38",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 2:190",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 4:95",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 25:52",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 10:57",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 8:45",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 2:193",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 8:24",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 53:39",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 22:39-40",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 2:193",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 48:28",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 6:92",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 9:123",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 61:9",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 2:193",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 47:4",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 76:8",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 9:73",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 9:123",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 4:94",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 4:93",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 4:90",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 63:1",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 16:106",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 39:7",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 6:91",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 17:85",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 42:11",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 6:103",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s9",
+  "cited": "Q 40:15",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s10",
+  "cited": "Q 60:8",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s10",
+  "cited": "Q 9:29",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s10",
+  "cited": "Q 9:13",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s11",
+  "cited": "Q 22:17",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s12",
+  "cited": "Q 90:12-14",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s12",
+  "cited": "Q 58:3",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s12",
+  "cited": "Q 17:34",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 88:22",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 2:256",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 10:99",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 18:29",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 109:6",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 13:31",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s13",
+  "cited": "Q 26:4",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s14",
+  "cited": "Q 4:1",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s15",
+  "cited": "Q 4:75",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s17",
+  "cited": "Q 49:11",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s19",
+  "cited": "Q 7:28",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s20",
+  "cited": "Q 18:21",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s20",
+  "cited": "Q 2:125",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s20",
+  "cited": "Q 102:1-2",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s21",
+  "cited": "Q 4:59",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s21",
+  "cited": "Q 5:44",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s21",
+  "cited": "Q 5:45",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s21",
+  "cited": "Q 5:47",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s23",
+  "cited": "Q 4:66",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 55:1-3",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 11:118-119",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 51:56",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 51:57-58",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 17:82",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "conclusion",
+  "cited": "Q 39:53",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "ali",
+  "cited": "Q 31:16",
+  "status": "ok",
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
+ },
+ {
+  "where": "s8",
+  "cited": "Q 8:75 (fn56, al-Razi on al-Anfal)",
+  "status": "ok",
+  "note": "Arabic gives the same verse"
+ },
+ {
+  "where": "intro fn1",
+  "cited": "Muslim, K. al-Iman 55",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "intro fn4",
+  "cited": "Bukhari 7422 (Tawhid); Muslim 2751 (Tawba)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s3 fn7",
+  "cited": "Tirmidhi 2950 (Tafsir)",
+  "status": "ok",
+  "note": "graded daif by Shakir, al-Albani, Zubair Ali Zai (dataset)"
+ },
+ {
+  "where": "s4 fn8",
+  "cited": "Bukhari 6786 (Hudud); Muslim 2327 (Fada'il)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s4 fn9",
+  "cited": "Abu Dawud 4904 (Adab)",
+  "status": "ok",
+  "note": "graded daif by al-Albani and others (dataset)"
+ },
+ {
+  "where": "s4 fn10",
+  "cited": "Bukhari 6030 (Adab)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s6 fn13",
+  "cited": "Bukhari 4907 (Tafsir); Muslim 2584 (Birr)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s7 fn14",
+  "cited": "Ahmad, Musnad 6/306",
+  "status": "ok",
+  "note": "Correct in the Risāla edition (6/306 no. 3761); Maymaniyya 1/396."
+ },
+ {
+  "where": "s8 fn15",
+  "cited": "Bukhari 3004 (Jihad)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn16",
+  "cited": "Bayhaqi, al-Zuhd 2/165; Tarikh Baghdad 3/523",
+  "status": "wrong",
+  "note": "Taʾrīkh Baghdād is 13/523, not 3/523; al-Bayhaqī's al-Zuhd p. 165 no. 373 is right, and he grades the chain weak. Item aud-f13b-greater-jihad"
+ },
+ {
+  "where": "s8 fn17",
+  "cited": "Muwatta' 490 (K. al-Nida' li-l-Salah); Tirmidhi (Da'awat) [AR: 3377]; Ibn Majah 3790 (Adab); Hakim 1/673",
+  "status": "wrong",
+  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Item ref-muwatta-abu-darda"
+ },
+ {
+  "where": "s8 fn18",
+  "cited": "Bukhari 7458 (Tawhid); Muslim 1904 (Imara)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn19",
+  "cited": "Muslim 1905 (Imara)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn21/fn31",
+  "cited": "Bukhari 2946 (Jihad)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn22",
+  "cited": "Bukhari 3053 (Jihad); Muslim 1637 (Wasiyya)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn23",
+  "cited": "Muslim 1731 (Jihad); Tirmidhi 1408 (Diyat)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s8 fn29",
+  "cited": "Muslim 1745 (Jihad)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s9 fn30",
+  "cited": "Bukhari 4403 (Maghazi); Muslim 66 (Iman)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s9 fn33",
+  "cited": "Bukhari 6104 (Adab)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s9 fn35",
+  "cited": "Muslim 96 (Iman); Bukhari 4369 (Maghazi)",
+  "status": "wrong",
+  "note": "Muslim 96 ok; Usama report in Bukhari is 4269. Item ref-bukhari-4369-usama"
+ },
+ {
+  "where": "s9 fn37",
+  "cited": "Bukhari 1 (Bad' al-wahy); Muslim 1907 (Imara)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s9 fn39",
+  "cited": "Ibn Majah 4204 (Zuhd)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s9 fn40",
+  "cited": "Muslim 2812 (Sifat al-Qiyama)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s11 fn43",
+  "cited": "Muwatta' 617 (Zakat); Shafi'i, Musnad 1008",
+  "status": "unchecked",
+  "note": "Report is in Kitab al-Zakat (sunnah.com no. 616); 617 may be another edition's numbering; Shafi'i not checked"
+ },
+ {
+  "where": "s14 fn47",
+  "cited": "Ibn Majah 224; Tabarani, al-Kabir 10/195",
+  "status": "ok",
+  "note": "Ibn Majah 224 correct (graded very weak by al-Albani, Arna'ut); Tabarani page unchecked"
+ },
+ {
+  "where": "s14 fn48",
+  "cited": "Bukhari 5186 (Nikah); Muslim 1468 (Rida')",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s20 fn49",
+  "cited": "Muslim 977; Tirmidhi 1054",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s21 fn50",
+  "cited": "Bukhari 693 (Adhan)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s21 fn51",
+  "cited": "Muslim 1855 (Imara)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s22 fn53",
+  "cited": "Bukhari 6830 (Hudud)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "s23 fn55",
+  "cited": "Tirmidhi 3926 (Manaqib); Ibn Hibban 9/23",
+  "status": "ok",
+  "note": "Tirmidhi ok; Ibn Hibban page unchecked"
+ },
+ {
+  "where": "s23 fn57",
+  "cited": "EN: Fath al-Bari 3/621 / AR: Bukhari 1886 (Hajj)",
+  "status": "wrong",
+  "note": "EN duplicates fn58 instead of the hadith source; AR Bukhari 1886 is right (book of Virtues of Medina). Item ref-fn57-bukhari-replaced"
+ },
+ {
+  "where": "s24 fn61",
+  "cited": "Bukhari 2783 (Jihad)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "conclusion fn63",
+  "cited": "Bukhari 5997 (Adab); Muslim 2318 (Fada'il)",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "where": "conclusion fn64",
+  "cited": "Ahmad, Musnad 2/160",
+  "status": "wrong",
+  "note": "at 2/165 and 2/219 (Maymaniyya). Item ref-ahmad-2-160-mercy"
+ },
+ {
+  "where": "intro fn3",
+  "cited": "Majmu' al-Fatawa 28/270",
+  "status": "ok",
+  "note": "verified OpenITI Shamela0007289; Ibn Taymiyya says Ahmad narrates it and al-Bukhari 'cites it as corroboration' (istashhada bihi)"
+ },
+ {
+  "where": "intro fn3",
+  "cited": "Ahmad, Musnad 2/50 (sword hadith)",
+  "status": "ok",
+  "note": "Maymaniyya 2/50 (also 2/92)"
+ },
+ {
+  "where": "s1",
+  "cited": "al-Juwayni, al-Burhan 2/870 (AR only; EN omits the source name)",
+  "status": "ok",
+  "note": "section on the mufti runs 2/869-871 in OpenITI ShamAY0034188"
+ },
+ {
+  "where": "s1",
+  "cited": "al-Ghazali, al-Mustasfa 1/342",
+  "status": "ok",
+  "note": "Dar al-Kutub al-'Ilmiyya one-volume ed. (Shamela 5459) 1/342 = al-rukn al-thani: al-mujtahid. Note: fn11 cites the same book as 1/420 in the Risala ed.; the letter mixes two editions without saying so"
+ },
+ {
+  "where": "s1",
+  "cited": "al-Suyuti, al-Itqan 4/213",
+  "status": "ok",
+  "note": "Abu al-Fadl Ibrahim ed. 4/213: the fifteen sciences of the mufassir (about the exegete, not the mufti)"
+ },
+ {
+  "where": "s2 fn5",
+  "cited": "Majmu' al-Fatawa 13/341",
+  "status": "ok",
+  "note": "verified, wording matches"
+ },
+ {
+  "where": "s2 fn5",
+  "cited": "al-Raghib, Mufradat p. 55",
+  "status": "ok",
+  "note": "verified (ed. al-Dāwūdī, Dār al-Qalam 1412), wording matches"
+ },
+ {
+  "where": "s2 fn6",
+  "cited": "al-Tabari, Tafsir 9/28 (Q 7:129)",
+  "status": "ok",
+  "note": "Dar al-Fikr 30-vol ed. (OpenITI JK000164) 9/28; = Shakir ed. 13/45"
+ },
+ {
+  "where": "s5 fn11",
+  "cited": "al-Ghazali, al-Mustasfa 1/420",
+  "status": "ok",
+  "note": "checked by comparison report (ShamAY0034180, Risala ed.)"
+ },
+ {
+  "where": "s5 fn12",
+  "cited": "Ibn al-Qayyim, I'lam al-muwaqqi'in 4/157",
+  "status": "ok",
+  "note": "Dar al-Kutub al-'Ilmiyya ed. (Shamela 11496) 4/157; = 4/205 Dar al-Jil"
+ },
+ {
+  "where": "s8 fn24",
+  "cited": "Ibn Abi Shayba, Musannaf 6/498",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "s8 fn26",
+  "cited": "Bayhaqi, Sunan Kubra 9/90; al-Marwazi, Musnad Abi Bakr 21",
+  "status": "unchecked",
+  "note": "OpenITI Kubra file has no page markers"
+ },
+ {
+  "where": "s8 fn27",
+  "cited": "Ibn 'Abd al-Barr, al-Isti'ab 2/812; al-Qurtubi 19/129",
+  "status": "wrong",
+  "note": "al-Istīʿāb (al-Bajāwī ed.) 2/811–812 exists but holds Yazīd ibn al-Aṣamm's mursal report on al-ʿAbbās at Badr ('do that with all the captives'), not Qatāda's words, which the English attaches to it; the Arabic cites it for the body sentence, which the report fits. al-Qurṭubī 19/129 correct. Item cq-B6-istiab-812"
+ },
+ {
+  "where": "s8 fn28",
+  "cited": "Bayhaqi, Sunan Kubra 9/118; Fayd al-Qadir 5/171",
+  "status": "unchecked",
+  "note": "Kubra file has no page markers"
+ },
+ {
+  "where": "s9 fn32",
+  "cited": "al-Haythami, Majma' al-zawa'id 1/106",
+  "status": "ok",
+  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159). Item aud-p18-qiblah"
+ },
+ {
+  "where": "s9 fn34",
+  "cited": "Ibn Hibban 1/282",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "s9 fn38",
+  "cited": "al-Dhahabi, Siyar 11/393",
+  "status": "ok",
+  "note": "correct for the Dār al-Ḥadīth ed. (Cairo 1427/2006, 18 vols, Shamela 22669) = Risāla ed. 15/88; the passage is in the biography of al-Ashʿarī"
+ },
+ {
+  "where": "s10 fn41",
+  "cited": "al-Tabari, Tafsir 6/157",
+  "status": "ok",
+  "note": "Dār al-Fikr ed. (JK000164) 6/157–158 = Shākir ed. 10/135: the page is right, but it is al-Ṭabarī's comment on Q 5:13, not on 9:29 or 9:13. Item aud-f9a-tabari-relocated"
+ },
+ {
+  "where": "s11 fn44",
+  "cited": "al-Qurtubi, Tafsir 8/110",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "s12 fn45",
+  "cited": "Ibn Kathir, al-Bidaya 5/284",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "s12 fn46",
+  "cited": "Bayhaqi, Ma'rifat al-sunan 11/135; Sunan Kubra 6/596; Ibn Hisham 1/266",
+  "status": "ok",
+  "note": "Ibn Hisham 1/266 verified (Dar al-Jil ed., OpenITI JK000797; report is mursal from Talha b. 'Abd Allah b. 'Awf); Ma'rifa is 5/175 in ShamAY0033950, so 11/135 is another edition, unchecked; Kubra unchecked"
+ },
+ {
+  "where": "s21 fn52",
+  "cited": "al-Hakim, Mustadrak 2/342",
+  "status": "unchecked",
+  "note": "OpenITI file has no page markers"
+ },
+ {
+  "where": "s23 fn56",
+  "cited": "al-Razi, Mafatih al-ghayb 15/515",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "s23 fn58",
+  "cited": "Ibn Hajar, Fath al-Bari 3/621",
+  "status": "ok",
+  "note": "Dar al-Ma'rifa ed.; sentence 'mashru'iyyat hubb al-watan' verified"
+ },
+ {
+  "where": "conclusion fn62",
+  "cited": "al-Razi, Mafatih al-ghayb 18/412",
+  "status": "unchecked",
+  "note": ""
+ },
+ {
+  "where": "ali fn65",
+  "cited": "Nu'aym b. Hammad, al-Fitan no. 573",
+  "status": "ok",
+  "note": "checked by audit (shamela 13047/575)"
+ },
+ {
+  "where": "s14 fn47 (AR only)",
+  "cited": "al-'Ajluni, Kashf al-khafa' 2/654",
+  "status": "wrong",
+  "note": "no page 654 in vol. 2 in four editions read; the entry is no. 1665, 2/49–50 (Hindāwī ed.; al-Qudsī 2/44–45; al-Qallāsh 2/56–57). Not in English. Item cq-D5b-kashf-page"
+ }
+]

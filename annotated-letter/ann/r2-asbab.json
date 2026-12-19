@@ -1,0 +1,425 @@
+{
+ "notes": [
+  {
+   "id": "asb-2-190-omits",
+   "cat": "asbab",
+   "severity": 3,
+   "section": "s8",
+   "title": "2:190: both classical readings cut against the letter",
+   "en": [
+    "And fight in the way of God with those who fight against you, but aggress not",
+    "The reason behind jihad for Muslims is to fight those who fight them, not to fight anyone who does not fight them"
+   ],
+   "ar": [
+    "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا",
+    "هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم"
+   ],
+   "body": "<p><b>The letter turns 2:190 into a standing rule, \"fight only those who fight you\". The tafsīr gives the verse two readings, and neither is this one.</b></p><p>One camp held that the restriction was real and was later abrogated. al-Ṭabarī reports: <span lang=ar dir=rtl>أمر فيها المسلمون بقتال من قاتلهم من المشركين، والكف عمن كف عنهم، ثم نسخت ب\"براءة\"</span> (\"in it the Muslims were commanded to fight those of the polytheists who fought them and to leave those who left them alone; then it was abrogated by Barāʾa\"). Ibn Zayd: <span lang=ar dir=rtl>قد نسخ هذا!</span> (\"This has been abrogated!\"), by 9:36 (3/561-562).</p><p>The other camp keeps the verse in force by reading \"those who fight you\" as the enemy's fighting men. al-Ṭabarī prefers the view of ʿUmar b. ʿAbd al-ʿAzīz, <span lang=ar dir=rtl>لا تقاتل من لا يقاتلك</span> (\"do not fight whoever does not fight you\"), and specifies it as women, children and monks (3/563). His paraphrase of the verse in force ends <span lang=ar dir=rtl>حتى ينيبوا إلى طاعتي، أو يعطوكم الجزية صغارا إن كانوا أهل كتاب</span> (\"until they turn back to obedience to me, or give you the jizya in humiliation if they are People of the Book\"). al-Naḥḥās agrees (1/107). Ibn Kathīr calls the phrase <span lang=ar dir=rtl>تهييج وإغراء بالأعداء</span> (\"a rousing and inciting against the enemy\"), 1/523-524.</p><p>So the verse means either \"do not attack the enemy's non-combatants\" or a rule that was abrogated. Neither reading gives \"only those who attacked first\".</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 3/561-563 (on 2:190) (shamela.ws/book/43)",
+    "al-Naḥḥās, al-Nāsikh wa-l-mansūkh 1/107 (shamela.ws/book/13073)",
+    "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 1/523-524 (shamela.ws/book/8473)"
+   ],
+   "report": "Asbab findings, table row 2:190; asbab-warfare §2 and Corrections #3",
+   "wrong_in": "both",
+   "verdict_line": "Same reading of 2:190 in both versions; the tafsīr reads otherwise",
+   "basis": "The Arabic gives the same rule: هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم, after quoting 2:190.",
+   "redline": []
+  },
+  {
+   "id": "asb-2-193-desist",
+   "cat": "omitted",
+   "severity": 2,
+   "section": "s8",
+   "title": "'If they desist' turned into a truce clause",
+   "en": [
+    "it is permissible for them to cease combat, even if this goal has not been achieved"
+   ],
+   "ar": [
+    "فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف"
+   ],
+   "body": "<p><b>The letter reads \"then if they desist\" (2:193) as leave for commanders to stop fighting before the goal is reached. In al-Ṭabarī, \"desist\" means entering Islam.</b></p><p>al-Ṭabarī, 3/572: <span lang=ar dir=rtl>فإن انتهى الذين يقاتلونكم من الكفار عن قتالكم، ودخلوا في ملتكم، وأقروا بما ألزمكم الله من فرائضه، وتركوا ما هم عليه من عبادة الأوثان، فدعوا الاعتداء عليهم وقتالهم</span> (\"if the unbelievers who fight you desist from fighting you, enter your religion, accept the duties God has laid on you, and abandon the idol-worship they are on, then leave off attacking them and fighting them\"). He then cites Qatāda and ʿIkrima: the wrongdoer is whoever refuses to say there is no god but God.</p><p>So the clause ends the war on conversion, not on a commander's judgment. A ruler's power to make a truce is a real rule of fiqh, and the letter also cites Ḥudaybiya for it. That precedent can carry the point; this verse, as al-Ṭabarī reads it, does not.</p><p><b>Best defence:</b> Mujāhid glosses the same clause <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> (\"do not fight except whoever fights you\"), al-Ṭabarī 3/574. That supports a reciprocal reading of the clause, not a truce before the goal is reached.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 3/572, 3/574 (on 2:193) (shamela.ws/book/43)"
+   ],
+   "report": "Asbab findings, table row 2:193; asbab-warfare §3 and Corrections #2",
+   "wrong_in": "both",
+   "verdict_line": "Same truce reading of 2:193 in both versions",
+   "basis": "The Arabic has the same reading: فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف ... لقوله تعالى: فإن انتهوا.",
+   "redline": []
+  },
+  {
+   "id": "asb-arabia-only",
+   "cat": "asbab",
+   "severity": 3,
+   "section": "s8",
+   "title": "'Must be the Arabian Peninsula': an anonymous minority gloss",
+   "en": [
+    "It took place in the Arabian Peninsula at the time of the Prophet",
+    "What is meant here must be the Arabian Peninsula since this is what happened during the life of the Prophet"
+   ],
+   "ar": [
+    "فقد تحقق في الجزيرة العربية في عصر رسول الله",
+    "والمقصود هنا يجب أن يكون في الجزيرة العربية"
+   ],
+   "body": "<p><b>The letter says 6:92, 9:123, 48:28 and 61:9 \"must\" refer to Arabia. In the tafsīr, the Arabian reading is one anonymous \"it is said\"; the named authorities read all four verses beyond Arabia.</b></p><ul><li><b>9:123</b>: the \"near\" enemy when the verse came down was Byzantium, <span lang=ar dir=rtl>الروم</span>; after the conquests <span lang=ar dir=rtl>فإن الفرض على أهل كل ناحية، قتال من وليهم من الأعداء</span> (\"the duty on the people of every region is to fight the enemies near them\"), al-Ṭabarī 14/574-575. Ibn ʿUmar names the Byzantines, al-Ḥasan the Daylam.</li><li><b>6:92</b>: Ibn ʿAbbās glosses \"those around it\" as <span lang=ar dir=rtl>الأرض كلها</span> (\"the whole earth\") and <span lang=ar dir=rtl>من القرى إلى المشرق والمغرب</span> (\"the towns to the east and the west\"), al-Ṭabarī 11/531.</li><li><b>48:28, 61:9</b>: al-Ṭabarī puts the prevailing over all religion at Jesus's descent: <span lang=ar dir=rtl>وذلك عند نزول عيسى ابن مريم، وحين تصير الملة واحدة، فلا يكون دين غير الإسلام</span> (\"at the descent of Jesus son of Mary, when there is one creed and no religion but Islam\"), 23/361; also 22/260. al-Suddī, in al-Qurṭubī, places it at the coming of the Mahdī, when <span lang=ar dir=rtl>لا يبقى أحد إلا دخل في الإسلام أو أدى الجزية</span> (\"no one will remain who has not entered Islam or paid the jizya\").</li></ul><p>The letter's reading appears only as <span lang=ar dir=rtl>وقيل: أراد \"ليظهره على الدين كله\" في جزيرة العرب، وقد فعل</span> (\"and it is said: he meant ... in the Arabian Peninsula, and he has done so\"), al-Qurṭubī 8/121-122. The letter makes a minority \"it is said\" the only possible meaning.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 14/574-575 (9:123), 11/531 (6:92), 22/260 (48:28), 23/361 (61:9) (shamela.ws/book/43)",
+    "al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān 8/121-122 (on 9:33) (shamela.ws/book/20855)"
+   ],
+   "report": "Asbab findings, strongest finding 4; asbab-warfare §5",
+   "wrong_in": "both",
+   "verdict_line": "Same 'must be Arabia' claim in both versions",
+   "basis": "The Arabic says the same: فقد تحقق في الجزيرة العربية ... والمقصود هنا يجب أن يكون في الجزيرة العربية.",
+   "redline": []
+  },
+  {
+   "id": "asb-8-24-accurate",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s8",
+   "title": "8:24 'that which gives you life': the majority reading",
+   "en": [
+    "However, there can be life without jihad",
+    "Perhaps this was based on Al-Qurtubi’s exegesis of the verse"
+   ],
+   "ar": [
+    "ولكن ربما تكون حياة بدون جهاد",
+    "وربما هذا الكلام نتيجة تفسير القرطبي"
+   ],
+   "body": "<p><b>Accurate on its narrow point: the majority read 8:24 generally, not as \"jihad is life\".</b> al-Qurṭubī reports the jihad reading only as \"it is said\", then gives his own view: <span lang=ar dir=rtl>والصحيح العموم كما قال الجمهور</span> (\"the correct view is the general one, as the majority said\"), 7/389-390. The letter only suggests that al-Baghdadi \"perhaps\" drew on al-Qurṭubī; it does not claim the jihad reading is al-Qurṭubī's own.</p><p>The jihad reading is old. Ibn Isḥāq glosses \"that which gives you life\" as <span lang=ar dir=rtl>للحرب الذي أعزكم الله بها بعد الذل</span> (\"the war by which God made you mighty after humiliation\"), in al-Ṭabarī 13/465, and Ibn Qutayba says <span lang=ar dir=rtl>هو الجهاد الذي يحيي دينهم ويعليهم</span> (\"it is the jihad that gives life to their religion and raises them high\"), in Ibn al-Jawzī, <i>Zād al-masīr</i> 2/200. al-Ṭabarī's own preferred general reading expressly includes it: <span lang=ar dir=rtl>كان داخلا فيه الأمر بإجابتهم لقتال العدو والجهاد</span> (\"the command to answer them for fighting the enemy and jihad is included in it\").</p>",
+   "sources": [
+    "al-Qurṭubī, al-Jāmiʿ 7/389-390 (shamela.ws/book/20855)",
+    "al-Ṭabarī, Jāmiʿ al-bayān 13/465 (on 8:24) (shamela.ws/book/43)",
+    "Ibn al-Jawzī, Zād al-masīr 2/200 (shamela.ws/book/23619)"
+   ],
+   "report": "Asbab findings, table row 8:24; asbab-warfare §7 and Corrections #5",
+   "wrong_in": "none",
+   "verdict_line": "Accurate in both versions",
+   "basis": "Both versions make the same narrow claim (ولكن ربما تكون حياة بدون جهاد) and the same hedged attribution to al-Qurṭubī (وربما).",
+   "redline": []
+  },
+  {
+   "id": "asb-47-4-captives",
+   "cat": "asbab",
+   "severity": 3,
+   "section": "s8",
+   "title": "47:4 as 'the Divine Decree': abrogation dispute and 8:67 omitted",
+   "en": [
+    "The Divine Decree regarding captives and prisoners of war is in God’s ﷻ words"
+   ],
+   "ar": [
+    "والحكم الإلهي فيهم هو قوله تعالى"
+   ],
+   "body": "<p><b>The tafsīr of 47:4 does not make \"grace or ransom\" the whole rule, and the occasion of 8:67 rebukes Mohammed for ransoming the Badr captives instead of killing them.</b></p><p><b>Abrogation.</b> Ibn Jurayj and al-Suddī: <span lang=ar dir=rtl>نسخها (فاقتلوا المشركين حيث وجدتموهم</span> (\"9:5 abrogated it\"); Qatāda: by 8:57; Ibn ʿAbbās (ʿAwfī chain) and al-Ḍaḥḥāk likewise (al-Ṭabarī 22/154). al-Ṭabarī keeps the verse in force but adds killing to the ruler's options, citing precedent: <span lang=ar dir=rtl>وقتل بني قريظة، وقد نزلوا على حكم سعد، وصاروا في يده سلما، وهو على فدائهم، والمن عليهم قادر</span> (\"and he killed Banū Qurayẓa, who had surrendered to Saʿd's judgment and come into his hand in peace, while he was able to ransom them or free them by grace\"), 22/156.</p><p><b>8:67, occasion.</b> Mohammed ransomed the Badr captives against ʿUmar's advice to kill them, and the verse came down (al-Wāḥidī 1/239). al-Ṭabarī: God told him <span lang=ar dir=rtl>أن قتل المشركين الذين أسرهم صلى الله عليه وسلم يوم بدر ثم فادى بهم، كان أولى بالصواب من أخذ الفدية منهم وإطلاقهم</span> (\"that killing the polytheists he captured at Badr and then ransomed would have been more right than taking ransom and setting them free\"), 14/58-59.</p><p><b>In fairness:</b> Ibn ʿUmar (<span lang=ar dir=rtl>ليس بهذا أمرنا</span>, \"this is not what we were commanded\"), ʿAṭāʾ and al-Ḥasan opposed killing captives (22/155-156). The letter presents that minority view as the only rule.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 22/154-156 (on 47:4), 14/58-59 (on 8:67) (shamela.ws/book/43)",
+    "al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/239 (shamela.ws/book/11314)"
+   ],
+   "report": "Asbab findings, strongest finding 5; asbab-warfare §8",
+   "wrong_in": "both",
+   "verdict_line": "Same one-sided reading of 47:4 in both versions",
+   "basis": "The Arabic calls 47:4 the decree in the same words (والحكم الإلهي فيهم هو قوله تعالى) and omits the same dispute.",
+   "redline": []
+  },
+  {
+   "id": "asb-88-109-abrogated",
+   "cat": "asbab",
+   "severity": 2,
+   "section": "s13",
+   "title": "88:22 and 109:6: Meccan verses held abrogated by the sword verse",
+   "en": [
+    "you are not a taskmaster over them",
+    "You have your religion and I have my religion"
+   ],
+   "ar": [
+    "لست عليهم بمصيطر",
+    "لكم دينكم ولي دين"
+   ],
+   "body": "<p><b>The letter cites 88:22 and 109:6 as standing law against coercion and does not mention that the tafsīr it appeals to records both as abrogated.</b> Both sūras are Meccan: al-Ghāshiya {AR(\"مكية كلها بإجماعهم\")} (\"Meccan in its entirety, by their consensus\"), al-Kāfirūn Meccan per Ibn Masʿūd, al-Ḥasan and the majority (Ibn al-Jawzī, <i>Zād al-masīr</i> 4/434, 4/499).</p><p><b>88:22.</b> Ibn Zayd, in al-Ṭabarī 24/390: <span lang=ar dir=rtl>لست عليهم بمسلط أن تكرههم على الإيمان</span> (\"you have no power to force them into faith\"), then 9:73 and 9:5 came, <span lang=ar dir=rtl>فنسخت (لست عليهم بمسيطر) قال: جاء اقتله أو يسلم</span> (\"so 'you are not a controller over them' was abrogated. What came was: kill him, or he becomes Muslim\"). al-Qurṭubī, 20/37: <span lang=ar dir=rtl>ثم نسختها آية السيف</span> (\"then the verse of the sword abrogated it\").</p><p><b>109:6.</b> al-Qurṭubī, 20/229: <span lang=ar dir=rtl>فيه معنى التهديد</span> (\"it carries the sense of a threat\") ... <span lang=ar dir=rtl>وكان هذا قبل الأمر بالقتال، فنسخ بآية السيف</span> (\"this was before the command to fight, and it was abrogated by the verse of the sword\"). Ibn al-Jawzī: <span lang=ar dir=rtl>قال كثير من المفسرين هو منسوخ بآية السيف</span> (\"many exegetes said it is abrogated by the verse of the sword\"), and he doubts the abrogation himself unless the verse confirms them in their religion (<i>Nawāsikh</i> 2/627).</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 24/390 (on 88:22) (shamela.ws/book/43)",
+    "al-Qurṭubī, al-Jāmiʿ 20/37, 20/229 (shamela.ws/book/20855)",
+    "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/627 (shamela.ws/book/2176)",
+    "Ibn al-Jawzī, Zād al-masīr 4/434, 4/499 (shamela.ws/book/23619)"
+   ],
+   "report": "Asbab findings, table row 88:22, 109:6; asbab-compulsion §2",
+   "wrong_in": "both",
+   "verdict_line": "Abrogation views omitted in both versions",
+   "basis": "The Arabic cites the same verses (لست عليهم بمصيطر; لكم دينكم ولي دين) with the same lack of comment.",
+   "redline": []
+  },
+  {
+   "id": "asb-18-29-cut",
+   "cat": "omitted",
+   "severity": 1,
+   "section": "s13",
+   "title": "18:29 quoted without its threat clause",
+   "en": [
+    "And say, “The truth [that comes] from your Lord"
+   ],
+   "ar": [
+    "وقل الحق من ربكم"
+   ],
+   "body": "<p><b>The letter stops 18:29 at \"let him disbelieve\"; the verse goes on to the fire prepared for the wrongdoers, and the tafsīr reads the whole as a threat, not a permission.</b> al-Ṭabarī, 18/10: <span lang=ar dir=rtl>وليس هذا بإطلاق من الله الكفر لمن شاء، والإيمان لمن أراد، وإنما هو تهديد ووعيد</span> (\"this is not God leaving unbelief open to whoever wishes and belief to whoever wants; it is only a threat and a warning\"), and he names the next words, <span lang=ar dir=rtl>إنا أعتدنا للظالمين نارا</span> (\"We have prepared for the wrongdoers a fire\"), as the proof. Ibn Zayd, same page: <span lang=ar dir=rtl>هذا كله وعيد ليس مصانعة ولا مراشاة ولا تفويضا</span> (\"all of this is a threat; not accommodation, nor indulgence, nor leaving the matter to them\"). Ibn al-Jawzī: <span lang=ar dir=rtl>وإنما هو وعيد وتهديد، وليس بأمر</span> (\"it is a warning and a threat, not a command\"), <i>Nawāsikh</i> 2/505.</p><p>In fairness: the letter does not claim the verse permits unbelief, and al-Ṭabarī's paraphrase puts the sanction with God in the hereafter, which fits a use against human coercion. What the cut hides is the clause the tafsīr treats as the key to the verse.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 18/10 (on 18:29) (shamela.ws/book/43)",
+    "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/505 (shamela.ws/book/2176)"
+   ],
+   "report": "Asbab findings, table row 18:29; asbab-compulsion §2 and Corrections #5",
+   "wrong_in": "both",
+   "verdict_line": "Verse cut before its threat clause in both versions",
+   "basis": "The Arabic quotes the same portion and ends it with an ellipsis: فمن شاء فليؤمن ومن شاء فليكفر...",
+   "redline": []
+  },
+  {
+   "id": "asb-10-99",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s13",
+   "title": "10:99: not abrogated, as the letter implies",
+   "en": [
+    "Would you then compel people until they are believers?"
+   ],
+   "ar": [
+    "أفأنت تكره الناس حتى يكونوا مؤمنين"
+   ],
+   "body": "<p><b>The leading naskh author is on the letter's side for 10:99, though the tafsīr reads the verse as about predestination.</b> Ibn al-Jawzī rejects Muqātil b. Sulaymān's claim that the sword verse abrogated it: <span lang=ar dir=rtl>والصحيح أنها محكمة</span> (\"the correct view is that it is in force\"), because <span lang=ar dir=rtl>الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل</span> (\"faith is not valid under compulsion, being an act of the heart; compulsion can only be conceived over utterance, not over belief\"), <i>Nawāsikh</i> 2/479.</p><p>The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam. al-Qurṭubī gives Ibn ʿAbbās's reading: God told Mohammed <span lang=ar dir=rtl>أنه لا يؤمن إلا من سبقت له السعادة في الذكر الأول</span> (\"that none believes except one for whom felicity was decreed beforehand in the First Record\"), 8/385.</p>",
+   "sources": [
+    "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/479 (shamela.ws/book/2176)",
+    "al-Qurṭubī, al-Jāmiʿ 8/385 (shamela.ws/book/20855)"
+   ],
+   "report": "Asbab findings, table row 10:99; asbab-compulsion §2",
+   "wrong_in": "none",
+   "verdict_line": "Defensible in both versions; the verse concerns belief, not profession",
+   "basis": "Both versions cite 10:99 without comment; the non-abrogation it presupposes is Ibn al-Jawzī's view.",
+   "redline": []
+  },
+  {
+   "id": "asb-60-8",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s10",
+   "title": "60:8 kindness to non-combatants: the leading reading",
+   "en": [
+    "God does not forbid you in regard to those who did not wage war against you on account of religion"
+   ],
+   "ar": [
+    "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين"
+   ],
+   "body": "<p><b>The letter's use of 60:8 matches al-Ṭabarī's preferred reading and what al-Qurṭubī calls the view of most exegetes.</b> al-Ṭabarī, 23/323: the verse covers <span lang=ar dir=rtl>من جميع أصناف الملل والأديان</span> (\"all kinds of religions and creeds\"), and <span lang=ar dir=rtl>ولا معنى لقول من قال: ذلك منسوخ</span> (\"there is no sense in the view that it is abrogated\"). al-Qurṭubī: <span lang=ar dir=rtl>وقال أكثر أهل التأويل: هي محكمة</span> (\"most exegetes said: it is in force\"), 18/59.</p><p><b>What it leaves out.</b> The occasion is the visit of Asmāʾ's mother <span lang=ar dir=rtl>في المدة التي كانت فيها المهادنة</span> (\"during the period of the truce\") with Quraysh (al-Qurṭubī 18/59). Qatāda and Ibn Zayd held the verse abrogated by 9:5; Ibn Zayd adds <span lang=ar dir=rtl>إما المذابحة، وإما الإسلام</span> (\"either slaughter, or Islam\"), al-Ṭabarī 23/322-323. The verse concerns kindness and justice; in al-Ṭabarī it extends even to people of the land of war, so it does not by itself settle whether jizya may be imposed.</p>",
+   "sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 23/322-323 (on 60:8) (shamela.ws/book/43)",
+    "al-Qurṭubī, al-Jāmiʿ 18/59 (shamela.ws/book/20855)"
+   ],
+   "report": "Asbab findings, table row 60:8; asbab-compulsion §3",
+   "wrong_in": "none",
+   "verdict_line": "Accurate in both versions, with the abrogation view omitted",
+   "basis": "Both versions cite 60:8 for the same point about non-combatant Christians; the reading matches al-Ṭabarī's preferred view.",
+   "redline": []
+  },
+  {
+   "id": "asb-24-55-later",
+   "cat": "asbab",
+   "severity": 2,
+   "section": "s2",
+   "title": "24:55: the mufassirūn did apply it to later ages",
+   "en": [
+    "as applying to an event that has occurred 1400 years after the verse was revealed",
+    "he should have said: ‘this is of God’s promise’"
+   ],
+   "ar": [
+    "على حدث حصل بعد ١٤٠٠ عام من نزول القرآن",
+    "كان عليه أن يقول"
+   ],
+   "body": "<p><b>As a rule, \"a verse may not be applied to an event 1400 years later\" is contradicted by the tafsīr of this very verse. The letter's narrower objection, that no group may name itself <i>the</i> fulfilment, is defensible.</b></p><p>The occasion is the early Medinan fear: <span lang=ar dir=rtl>رمتهم العرب عن قوس واحدة</span> (\"the Arabs shot at them from a single bow\"), Ubayy b. Kaʿb in al-Wāḥidī 1/328. The mufassirūn carry it past that moment. Abū al-ʿĀliya, in al-Ṭabarī 19/209, says God later brought the fear back, and a transmitter names the occasion: <span lang=ar dir=rtl>بقتلهم عثمان بن عفان</span> (\"by their killing of ʿUthmān\"). Ibn Kathīr, after listing the conquests to al-Andalus and China: <span lang=ar dir=rtl>فها نحن نتقلب فيما وعدنا الله ورسوله</span> (\"here we are, moving about in what God and his Messenger promised us\"), and of the twelve just caliphs still to come: <span lang=ar dir=rtl>ومنهم المهدي</span> (\"among them is the Mahdī\"), 6/70-72.</p><p>What none of them does is name a later claimant as the fulfilment, other than the first caliphs and, in prospect, the Mahdī. That supports the letter's \"this is <i>of</i> God's promise\", which is an argument about conditions, not about dates.</p>",
+   "sources": [
+    "al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/328 (shamela.ws/book/11314)",
+    "al-Ṭabarī, Jāmiʿ al-bayān 19/209 (on 24:55) (shamela.ws/book/43)",
+    "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 6/70-72 (shamela.ws/book/23604)"
+   ],
+   "report": "Asbab findings, table row 24:55; asbab-compulsion §5 and Corrections #7",
+   "wrong_in": "both",
+   "verdict_line": "Rule overstated in both versions; the narrower point holds",
+   "basis": "The Arabic states the same rule (لكن لا يجوز أن تحمل آية ... على حدث حصل بعد ١٤٠٠ عام) and the same \"هذا من وعد الله\".",
+   "redline": []
+  }
+ ],
+ "augment": [
+  {
+   "id": "aud-f7-dating",
+   "append_body": "<p><b>The occasion and the abrogation record make \"it is known\" false.</b> The best-attested occasion is early: <span lang=ar dir=rtl>فلما أجليت بنو النضير كان فيهم من أبناء الأنصار، فقالوا: لا ندع أبناءنا! فأنزل الله تعالى ذكره:\"لا إكراه في الدين</span> (\"when Banū al-Naḍīr were expelled, there were sons of the Anṣār among them, and they said: We will not leave our sons! So God revealed: There is no compulsion in religion\"), Ibn ʿAbbās via Saʿīd b. Jubayr, al-Ṭabarī no. 5812, 5/408. ʿUrwa dates that expulsion \"six months after Badr\" (Ibn Kathīr 8/90), years before the Conquest in year 8. Abū Dāwūd files the same report (no. 2682) under <span lang=ar dir=rtl>باب في الأسير يكره على الإسلام</span> (\"the captive who is forced into Islam\"). al-Naḥḥās calls it the soundest report, <span lang=ar dir=rtl>لصحة إسناده</span> (\"because its chain is sound\"), 1/259.</p><p>Abrogation is recorded by name. al-Qurṭubī lists it first of six views: <span lang=ar dir=rtl>قيل إنها منسوخة، لأن النبي صلى الله عليه وسلم قد أكره العرب على دين الإسلام وقاتلهم ولم يرض منهم إلا بالإسلام</span> (\"it is said to be abrogated, because the Prophet forced the Arabs into Islam, fought them and accepted nothing from them but Islam\"), from Sulaymān b. Mūsā, <span lang=ar dir=rtl>وروي هذا عن ابن مسعود وكثير من المفسرين</span> (\"and this is reported from Ibn Masʿūd and many of the exegetes\"), 3/280. Ibn al-Jawzī gives the reason, <span lang=ar dir=rtl>نزلت قبل الأمر بالقتال ثم نسخت بآية السيف</span> (\"it was revealed before the command to fight, then abrogated by the verse of the sword\"), from al-Ḍaḥḥāk, al-Suddī and Ibn Zayd (<i>Nawāsikh</i> 1/299); al-Ṭabarī has it from Ibn Zayd, <span lang=ar dir=rtl>قال منسوخ</span> (\"it is abrogated\"), and from Zayd b. Aslam (nos. 5825, 5833, 5/412-414).</p><p>The late placements found are a minority report through the weak narrator Juwaybir from al-Ḍaḥḥāk, and one from Qatāda (al-Ṭabarī nos. 5829-5830): Arabia's idolaters were given \"there is no god but God, or the sword\", and the verse then exempted only jizya-payers. The only explicit \"after the Conquest\" dating found is modern: Ibn ʿĀshūr (d. 1973), <i>al-Taḥrīr wa-l-tanwīr</i> 3/26, as his own inference, <span lang=ar dir=rtl>فالظاهر</span> (\"the apparent conclusion\") and <span lang=ar dir=rtl>هذا ما يظهر لنا</span> (\"this is what appears to us\"). He adds <span lang=ar dir=rtl>ولأهل العلم قبلنا فيها قولان</span> (\"the scholars before us held two views on it\"): abrogated, or specific to the People of the Book.</p><p>The letter's logic (late, so not abrogated) mirrors the abrogationists' (early, so abrogated). The fault is the premise, presented as common knowledge.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān nos. 5812, 5825, 5829-5830, 5833; 5/408-414 (shamela.ws/book/43)",
+    "Abū Dāwūd, al-Sunan no. 2682, 3/58-59 (shamela.ws/book/1726)",
+    "al-Naḥḥās, al-Nāsikh wa-l-mansūkh 1/259 (shamela.ws/book/13073)",
+    "al-Qurṭubī, al-Jāmiʿ 3/280 (shamela.ws/book/20855)",
+    "Ibn al-Jawzī, Nawāsikh al-Qurʾān 1/299 (shamela.ws/book/2176)",
+    "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 8/90 (shamela.ws/book/23604)",
+    "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 3/26 (shamela.ws/book/9776)"
+   ],
+   "why": "Same claim and passage (2:256 dated after the Conquest). Adds the occasion, its date, the named abrogationists, the late reports and the modern origin of the \"after the Conquest\" dating. Suggest cat \"asbab\" and verdict_line \"'It is known' is false in both versions\" (see extra)."
+  },
+  {
+   "id": "aud-f7-scope-apostasy",
+   "append_body": "<p><b>The \"specific\" reading states plainly what it keeps.</b> Qatāda, al-Ṭabarī no. 5828, 5/413: <span lang=ar dir=rtl>هو هذا الحي من العرب، أكرهوا على الدين، لم يقبل منهم إلا القتل أو الإسلام، وأهل الكتاب قبلت معهم الجزية</span> (\"it is this tribe of the Arabs: they were forced into the religion; nothing was accepted from them but death or Islam; and from the People of the Book jizya was accepted\"). Ibn Kathīr sums up the other camp: whoever refuses Islam and the jizya <span lang=ar dir=rtl>قوتل حتى يقتل، وهذا معنى الإكراه</span> (\"is fought until he is killed. This is what compulsion means\"), 1/522. In fairness, a reading without restriction exists: Ibn al-Anbārī, quoted in Ibn al-Jawzī's <i>Nawāsikh</i> 1/299, <span lang=ar dir=rtl>إنما الدين هو المعتقد بالقلب</span> (\"religion is only what the heart believes\"). The apostate stays outside every reading found.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān no. 5828, 5/413 (shamela.ws/book/43)",
+    "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 1/522 (shamela.ws/book/23604)",
+    "Ibn al-Jawzī, Nawāsikh al-Qurʾān 1/299 (shamela.ws/book/2176)"
+   ],
+   "why": "Same claim (absolute ban on forced conversion from 2:256); adds the restriction in Qatāda and Ibn Kathīr and the one unrestricted reading, for balance."
+  },
+  {
+   "id": "sira-thirteen-years",
+   "append_body": "<p><b>The dating itself is right.</b> Ibn ʿAbbās ties 22:39 to Mohammed's departure from Mecca: <span lang=ar dir=rtl>وهي أول آية نزلت</span> (\"and it is the first verse revealed [on fighting]\"), al-Ṭabarī 18/644. Ibn al-Qayyim likewise has Mohammed preach <span lang=ar dir=rtl>بضع عشرة سنة بمكة</span> (\"ten-odd years in Mecca\") before he was permitted to fight (<i>Zād al-maʿād</i> 5/82). Abū al-ʿĀliya claims \"first\" for 2:190 instead (al-Suyūṭī, <i>al-Itqān</i> 1/99), but both place the permission after the Hijra.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 18/644 (on 22:39) (shamela.ws/book/43)",
+    "Ibn al-Qayyim, Zād al-maʿād 5/82 (shamela.ws/book/21713)",
+    "al-Suyūṭī, al-Itqān 1/99 (shamela.ws/book/11728)"
+   ],
+   "why": "Same passage (\"revealed after ... thirteen years\"); credits the correct date, separate from the \"murder\" overstatement."
+  },
+  {
+   "id": "aud-f1-defensive-schools",
+   "append_body": "<p><b>In the Ḥanbalī tradition the letter names, 22:39 is stage two of four.</b> Ibn al-Qayyim, Ibn Taymiyya's student: <span lang=ar dir=rtl>وكان محرما، ثم مأذونا به، ثم مأمورا به لمن بدأهم بالقتال، ثم مأمورا به لجميع المشركين</span> (\"[fighting] was forbidden, then permitted, then commanded against those who began fighting them, then commanded against all the polytheists\"), <i>Zād al-maʿād</i> 3/64. After Barāʾa: <span lang=ar dir=rtl>أمره بقتال جميع من لم يسلم من العرب: من قاتله، أو كف عن قتاله</span> (\"he was commanded to fight every Arab who had not converted, whether he fought him or refrained from fighting him\"), and then <span lang=ar dir=rtl>بقتال أهل الكتاب كلهم حتى يسلموا أو يعطوا الجزية</span> (\"to fight the People of the Book, all of them, until they convert or pay the jizya\"), 5/82-83. The letter takes the permission stage and presents it as the final rule. Its only source for the attribution is a modern book, al-Zuḥaylī (fn. 20).</p>",
+   "add_sources": [
+    "Ibn al-Qayyim, Zād al-maʿād 3/64, 5/82-83 (shamela.ws/book/21713)"
+   ],
+   "why": "Same claim and passage (\"hence no offensive jihad ... Ahmad ... Ibn Taymiyya\"); adds the stage sequence from the named school."
+  },
+  {
+   "id": "cmp-s8-fitna",
+   "append_body": "<p><b>Early support the letter could have cited.</b> On the end of the verse, Mujāhid: <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> (\"do not fight except whoever fights you\"); al-Suddī: <span lang=ar dir=rtl>اعتدوا عليهم بمثل ما اعتدوا عليكم</span> (\"attack them as they attacked you\"), al-Ṭabarī 3/574. Ibn ʿUmar explains fitna as persecution: <span lang=ar dir=rtl>وكان الرجل يفتن في دينه: إما أن يقتلوه، وإما أن يوثقوه</span> (\"a man would be tried in his religion: either they killed him or they bound him\"), quoted by Ibn Kathīr from al-Bukhārī (on 8:39, 4/55). These support a reciprocal reading; none glosses fitna as \"sedition\". Because §8c pairs 2:193 with \"I was ordered to fight people until they say there is no god but God\", the shirk gloss does not contradict that passage; the note on \"if they desist\" covers the truce reading.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 3/574 (on 2:193) (shamela.ws/book/43)",
+    "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 4/55 (shamela.ws/book/8473)"
+   ],
+   "why": "Same verse and claim; adds the early readings that partly support the letter (Mujāhid, al-Suddī, Ibn ʿUmar), for balance."
+  },
+  {
+   "id": "aud-f9a-tabari-relocated",
+   "append_body": "<p><b>9:13 is about a different enemy.</b> al-Ṭabarī reads it as <span lang=ar dir=rtl>هؤلاء المشركين الذين نقضوا العهد الذي بينكم وبينهم</span> (\"these polytheists who broke the covenant between you and them\"), and \"they began against you the first time\" as <span lang=ar dir=rtl>يعني فعلهم ذلك يوم بدر، وقيل: قتالهم حلفاء رسول الله صلى الله عليه وسلم من خزاعة</span> (\"meaning what they did on the day of Badr; and it is said: their fighting the Messenger's allies from Khuzāʿa\"), 14/158-159. That is Quraysh. 9:29 names the People of the Book and gives its own ground, \"who do not believe in God\". Ibn Kathīr dates 9:29: <span lang=ar dir=rtl>فلما استقامت جزيرة العرب أمر الله ورسوله بقتال أهل الكتابين اليهود والنصارى، وكان ذلك في سنة تسع</span> (\"when the Arabian Peninsula was set straight, God and his Messenger commanded fighting the Jews and the Christians, and that was in the year nine\"), 4/132. No mufassir read links the two verses as the letter does; the nearest classical restriction of 9:29 is to fighting-age men, <span lang=ar dir=rtl>أن الجزية تؤخذ من الرجال المقاتلين</span>, al-Qurṭubī 8/112.</p><p>In fn. 41 the ellipsis after \"pardon and amnesty\" drops <span lang=ar dir=rtl>عن اليهود</span> (\"towards the Jews\"), the words that show the passage is about 5:13. \"Vol. 6\" matches the 30-juzʾ numbering, in which 5:13 falls in juzʾ 6.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 14/158-159 (on 9:13) (shamela.ws/book/43)",
+    "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 4/132 (shamela.ws/book/8473)",
+    "al-Qurṭubī, al-Jāmiʿ 8/112 (shamela.ws/book/20855)"
+   ],
+   "why": "Same claim and passage (\"as is clarified by a preceding verse ... pre-emptively attacked\"; fn. 41); adds the occasion of 9:13, the date of 9:29 and the dropped words."
+  },
+  {
+   "id": "cmp-s8d-harsh",
+   "append_body": "<p><b>9:73 is aimed at the hypocrites too, who were not at war.</b> Ibn ʿAbbās: <span lang=ar dir=rtl>فأمره الله بجهاد الكفار بالسيف، والمنافقين باللسان</span> (\"God commanded him to wage jihad on the unbelievers with the sword and on the hypocrites with the tongue\"); al-Ḥasan: <span lang=ar dir=rtl>والمنافقين بالحدود، أقم عليهم حدود الله</span> (\"and on the hypocrites with the ḥadd penalties\"); Qatāda the same, al-Ṭabarī 14/359-360. al-Ṭabarī's own gloss: <span lang=ar dir=rtl>واشدد عليهم بالجهاد والقتال والإرهاب</span> (\"be severe with them by jihad, fighting and intimidation\"). Ibn al-Qayyim: <span lang=ar dir=rtl>جهاد المنافقين إنما هو بتبليغ الحجة</span> (\"jihad against the hypocrites is only by conveying the proof\"), <i>Zād al-maʿād</i> 3/5. So the harshness of 9:73 runs in peacetime, by speech or by penalties. For 9:123 the letter's \"during war\" is close to al-Ṭabarī. The letter's real point, that harshness does not license killing non-combatants on purpose, is not touched by these glosses.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 14/359-360 (on 9:73) (shamela.ws/book/43)",
+    "Ibn al-Qayyim, Zād al-maʿād 3/5 (shamela.ws/book/21713)"
+   ],
+   "why": "Same passage (\"this is during war, not after it\"); the existing note covers 9:123, this adds 9:73."
+  },
+  {
+   "id": "aud-f2-single-soldier",
+   "append_body": "<p>al-Ṭabarī, on the very verse the letter calls \"the Divine Decree\" (47:4), cites the same precedent for the ruler's option to kill captives: <span lang=ar dir=rtl>فيقتل بعضا، ويفادي ببعض، ويمن على بعض، مثل يوم بدر قتل عقبة بن أبي معيط وقد أتي به أسيرا، وقتل بني قريظة</span> (\"he killed some, ransomed some and freed some by grace; as at Badr he killed ʿUqba b. Abī Muʿayṭ, brought to him as a captive, and he killed Banū Qurayẓa\"), 22/156.</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 22/156 (on 47:4) (shamela.ws/book/43)"
+   ],
+   "why": "Same claim (\"not a single regular soldier\"); adds al-Ṭabarī on 47:4."
+  },
+  {
+   "id": "cmp-s8-greater-jihad",
+   "append_body": "<p><b>The occasion confirms the outward reading.</b> al-Furqān is <span lang=ar dir=rtl>مكية كلها في قول الجمهور</span> (\"Meccan in its entirety according to the majority\"), al-Qurṭubī 13/1, and he rejects \"with the sword\" <span lang=ar dir=rtl>لأن السورة مكية نزلت قبل الأمر بالقتال</span> (\"because the sūra is Meccan, revealed before the command to fight\"), 13/58. Ibn al-Qayyim: <span lang=ar dir=rtl>والجهاد فيها هو التبليغ، وجهاد الحجة</span> (\"the jihad in it is conveying the message and the jihad of argument\"), <i>Zād al-maʿād</i> 3/63. Ibn Kathīr pairs it with 9:73, \"wage jihad on the unbelievers and the hypocrites and be harsh with them\" (6/116).</p><p>The concept the letter wants does have classical backers, from other texts: Ibn al-Qayyim makes jihad of the self the root (<i>aṣl</i>) of jihad against the outer enemy (<i>Zād al-maʿād</i> 3/6), and Ibn al-Mubārak reads jihad of the self into 22:78 (Ibn al-Jawzī, <i>Zād al-masīr</i> 3/253). The letter picked the wrong proof-text for a defensible idea.</p>",
+   "add_sources": [
+    "al-Qurṭubī, al-Jāmiʿ 13/1, 13/58 (shamela.ws/book/20855)",
+    "Ibn al-Qayyim, Zād al-maʿād 3/6, 3/63 (shamela.ws/book/21713)",
+    "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 6/116 (shamela.ws/book/8473)",
+    "Ibn al-Jawzī, Zād al-masīr 3/253 (shamela.ws/book/23619)"
+   ],
+   "why": "Same verse and claim (25:52 as proof of jihad against the ego); adds dating and the classical backing for the concept, for balance."
+  },
+  {
+   "id": "aud-f9b-magians",
+   "append_body": "<p><b>The page after the letter's own citation says the opposite.</b> al-Qurṭubī, 8/111, on the hadith the letter quotes: <span lang=ar dir=rtl>وفي قول رسول الله صلى الله عليه وسلم: (سنوا بهم سنة أهل الكتاب) دليل على أنهم ليسوا أهل كتاب. وعلى هذا جمهور الفقهاء</span> (\"in the Messenger's words 'follow with them the practice of the People of the Book' there is proof that they are not People of the Book; the majority of jurists hold this\"); Ibn ʿAbd al-Barr adds \"in jizya specifically\". Ibn al-Qayyim: <span lang=ar dir=rtl>وأما المجوس فلم يكونوا على كتاب أصلا</span> (\"as for the Majūs, they were not on any scripture at all\"), <i>Zād al-maʿād</i> 5/84. Ibn Kathīr: jizya is taken from them <span lang=ar dir=rtl>تبعا وإلحاقا لأهل الكتاب</span> (\"by extension and attachment to the People of the Book\"), yet their meat is not eaten nor their women married (3/36).</p><p>22:17 lists the Majūs as a separate group beside \"those who associate\". Qatāda, in al-Ṭabarī 18/585: <span lang=ar dir=rtl>والأديان ستة: خمسة للشيطان، وواحد للرحمن</span> (\"the religions are six: five for Satan and one for the Merciful\"). Being named in the verse no more makes the Majūs scriptuaries than it makes the polytheists scriptuaries.</p>",
+   "add_sources": [
+    "al-Qurṭubī, al-Jāmiʿ 8/111 (shamela.ws/book/20855)",
+    "Ibn al-Qayyim, Zād al-maʿād 5/84 (shamela.ws/book/21713)",
+    "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 3/36 (shamela.ws/book/23604)",
+    "al-Ṭabarī, Jāmiʿ al-bayān 18/584-585 (on 22:17) (shamela.ws/book/43)"
+   ],
+   "why": "Same claim (\"thus they are People of the Scripture\"); adds al-Qurṭubī 8/111 (next to the letter's fn. 44), Ibn al-Qayyim, and the reading of 22:17."
+  },
+  {
+   "id": "aud-f9c-maliki-only",
+   "append_body": "<p><b>The quotation itself is accurate</b> (al-Qurṭubī 8/110). The same passage continues where the letter stops: <span lang=ar dir=rtl>وأما عبدة الأوثان من العرب فلم يستن الله فيهم جزية، ولا يبقى على الأرض منهم أحد، وإنما لهم القتال أو الإسلام</span> (\"as for the idol-worshippers of the Arabs, God laid down no jizya for them, none of them is to remain on earth, and for them there is only fighting or Islam\"), from Ibn al-Qāsim, Ashhab and Saḥnūn. Just before it al-Qurṭubī gives al-Shāfiʿī's view that jizya is accepted only from the People of the Book, and from the Majūs by Sunna.</p>",
+   "add_sources": [
+    "al-Qurṭubī, al-Jāmiʿ 8/110 (shamela.ws/book/20855)"
+   ],
+   "why": "Same passage (the al-Awzāʿī/Mālik quotation); credits its accuracy and adds what follows it on the same page."
+  },
+  {
+   "id": "aud-f4-intention",
+   "append_body": "<p><b>The occasions of the verses tell against the rule.</b> 16:106 came down about ʿAmmār b. Yāsir, whom Banū al-Mughīra held under water until he spoke against Mohammed; Qatāda glosses \"opens his breast to unbelief\" as <span lang=ar dir=rtl>من أتى الكفر على اختيار واستحباب</span> (\"whoever commits unbelief by choice and preference\"), al-Ṭabarī 17/304. The line is choice against coercion, not intent to disbelieve. 9:65-66 came down on the Tabūk campaign, about men who mocked the Qurʾān-readers and pleaded <span lang=ar dir=rtl>إنما كنا نخوض ونلعب</span> (\"we were only chatting and joking\"); the reply was <span lang=ar dir=rtl>لا تعتذروا قد كفرتم بعد إيمانكم</span> (\"make no excuse; you have disbelieved after your faith\"), al-Ṭabarī no. 16912, 14/333-334. Ibn al-ʿArabī, in al-Qurṭubī 8/197: <span lang=ar dir=rtl>فإن الهزل بالكفر كفر لا خلاف فيه بين الأمة</span> (\"jesting with unbelief is unbelief; there is no disagreement about this in the community\"). 63:1 is the reverse case: a true profession that does not save inner unbelief (al-Ṭabarī 23/390).</p>",
+   "add_sources": [
+    "al-Ṭabarī, Jāmiʿ al-bayān 17/304 (16:106), 14/333-334 no. 16912 (9:65), 23/390 (63:1) (shamela.ws/book/43)",
+    "al-Qurṭubī, al-Jāmiʿ 8/197 (shamela.ws/book/20855)"
+   ],
+   "why": "Same claim (\"disbelief requires the intention of disbelief\"); adds the occasions of 16:106 and 9:65-66 and the reading of 63:1."
+  },
+  {
+   "id": "aud-f4-slips-accurate",
+   "append_body": "<p>The tafsīr has a case for it: the man in Muslim's hadith who, overjoyed at finding his lost camel, said <span lang=ar dir=rtl>اللهم أنت عبدي وأنا ربك</span> (\"O God, you are my servant and I am your lord\") <span lang=ar dir=rtl>أخطأ من شدة الفرح</span> (\"erred from the intensity of his joy\") and was not counted an unbeliever, quoted by Ibn Kathīr on 42:25 (7/205). The excuse covers a slip; the Tabūk jesters of 9:65-66, who spoke deliberately, were not excused.</p>",
+   "add_sources": [
+    "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 7/205 (shamela.ws/book/23604)"
+   ],
+   "why": "Same claim (slips are excused); adds the classical proof-case."
+  },
+  {
+   "id": "aud-f10-no-scholar",
+   "append_body": "<p><b>The letter's two proof-texts, in the tafsīr.</b> al-Balad is <span lang=ar dir=rtl>مكية كلها بإجماعهم</span> (\"Meccan in its entirety, by their consensus\"), and Ibn al-Jawzī classes freeing a slave among <span lang=ar dir=rtl>هذه القرب</span> (\"these acts of piety\") that profit only with faith (<i>Zād al-masīr</i> 4/446, 4/448-449). 58:3 is the expiation for ẓihār, occasioned by Aws b. al-Ṣāmit (4/242), and the jurists discuss which slave qualifies: Muslim for Mālik and al-Shāfiʿī, any slave for Abū Ḥanīfa (al-Qurṭubī 17/282). An expiation that requires a slave to free assumes slaves exist. al-Naḥḥās, quoted by al-Qurṭubī on 47:4: <span lang=ar dir=rtl>فإذا كان الأسر جاز القتل والاسترقاق والمفاداة والمن</span> (\"when there are captives, killing, enslavement, ransom and release are permitted\"), 16/228. None of these works draws an aim of abolition from either verse.</p>",
+   "add_sources": [
+    "Ibn al-Jawzī, Zād al-masīr 4/242, 4/446, 4/448-449 (shamela.ws/book/23619)",
+    "al-Qurṭubī, al-Jāmiʿ 16/228, 17/282 (shamela.ws/book/20855)"
+   ],
+   "why": "Same claim and passage; adds what the tafsīr does with 90:12-14 and 58:3."
+  }
+ ],
+ "sections": {
+  "s8": "Read against the asbāb and naskh literature, the jihad section repeatedly takes an early or minority stage (22:39, 2:190, 47:4) and presents it as the final rule; the \"near\" enemy of 9:123 was Byzantium, and 48:28 and 61:9 look to the end of time, not to Arabia.",
+  "s10": "9:29 came down with the order to fight the Byzantines (Tabūk, year 9); 9:13, which the letter uses to restrict it, is about Quraysh breaking their treaty.",
+  "s13": "Four of the five verses cited against coercion are Meccan, and the tafsīr records 88:22, 109:6 and 2:256 as abrogated by named authorities; the one late dating of 2:256 found is a 20th-century inference.",
+  "s2": "The tafsīr of 24:55 itself carries the promise forward to later ages (Abū al-ʿĀliya, Ibn Kathīr); what it never does is name a later claimant as its fulfilment."
+ },
+ "glossary": [
+  {
+   "term_ar": "سبب النزول",
+   "translit": "sabab al-nuzūl",
+   "en": "occasion of revelation",
+   "def": "The event a verse is reported to have come down about; the reports are collected in asbāb works such as al-Wāḥidī's and graded like hadith."
+  },
+  {
+   "term_ar": "النسخ",
+   "translit": "naskh",
+   "en": "abrogation",
+   "def": "The replacement of an earlier ruling by a later text. Which verses are abrogated is disputed; works such as al-Naḥḥās's and Ibn al-Jawzī's list the claims and their holders."
+  },
+  {
+   "term_ar": "آية السيف",
+   "translit": "āyat al-sayf",
+   "en": "the verse of the sword",
+   "def": "Usually 9:5 (\"kill the polytheists wherever you find them\"), sometimes 9:29 or 9:36; held by many exegetes to abrogate earlier verses of forbearance."
+  },
+  {
+   "term_ar": "مكي ومدني",
+   "translit": "makkī / madanī",
+   "en": "Meccan / Medinan",
+   "def": "Whether a sūra or verse came down before or after the Hijra; used to order rulings in time."
+  }
+ ],
+ "extra": {
+  "suggested_updates": {
+   "aud-f7-dating": {
+    "cat": "asbab",
+    "verdict_line": "'It is known' is false in both versions",
+    "basis": "The Arabic states the same date as common knowledge: ومن المعلوم أن آية لا إكراه في الدين نزلت بعد فتح مكة."
+   }
+  }
+ }
+}

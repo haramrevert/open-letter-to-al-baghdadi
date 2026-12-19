@@ -1,0 +1,451 @@
+{
+ "notes": [
+  {
+   "id": "late-origin-2-256",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s13",
+   "title": "'Revealed after the Conquest': Ibn ʿĀshūr's guess, made 'known'",
+   "en": [
+    "It is known that the verse: ‘There is no compulsion in religion’ was revealed after the Conquest of Mecca"
+   ],
+   "ar": [
+    "نزلت بعد فتح مكة، فلا يستطيع أحد أن يقول بأنها منسوخة"
+   ],
+   "body": "<p><b>The only explicit post-Conquest dating of 2:256 found is Ibn ʿĀshūr's (d. 1973), offered as his own inference, and each support he gives for it fails on his own pages.</b></p><p>He argues: <span lang=ar dir=rtl>ولا جائز أن تكون هذه الآية قد نزلت قبل ابتداء القتال كله، فالظاهر أن هذه الآية نزلت بعد فتح مكة</span> ('it cannot be that this verse came down before fighting began at all, so the apparent conclusion is that it came down after the Conquest of Mecca'), <i>al-Taḥrīr wa-l-tanwīr</i> 3/26. His point is that the verse <i>abrogated</i> forced conversion. The letter turns it into 'so it cannot be abrogated'.</p><ul><li>He cites his Fātiḥa preface for the idea that a sūra can stay open for years; the preface (1/135) does not say so.</li><li>His 'last verse revealed' report concerns 4:176, in another sūra.</li><li>He retells the Anṣār occasion without its date. Ibn ʿAbbās (Abū Dāwūd 2682): <span lang=ar dir=rtl>فلما أجليت بنو النضير كان فيهم من أبناء الأنصار</span> ('when Banū al-Naḍīr were expelled, there were sons of the Anṣār among them'), years before the Conquest.</li><li>His premise <span lang=ar dir=rtl>أنه عليه السلام أخذ الجزية من جميع الكفار</span> ('he took jizya from all unbelievers', 3/27) is contradicted by Ibn al-Qayyim: <span lang=ar dir=rtl>ولم يأخذها من مشركي العرب</span> ('he did not take it from the Arab polytheists'), <i>Zād al-maʿād</i> 5/83.</li></ul><p>The modernist <i>Tafsīr al-Manār</i> dates the verse early: <span lang=ar dir=rtl>فإن غزوة بني النضير كانت في ربيع الأول من السنة الرابعة</span> ('the campaign against Banū al-Naḍīr was in Rabīʿ I of year four'), 3/31.</p>",
+   "sources": [
+    "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 1/135, 3/26-27 (shamela.ws/book/9776)",
+    "Abū Dāwūd, Sunan no. 2682; al-Ṭabarī, Jāmiʿ al-bayān no. 5812, 5/408",
+    "Ibn al-Qayyim, Zād al-maʿād 5/83-84 (shamela.ws/book/21713)",
+    "ʿAbduh and Riḍā, Tafsīr al-Manār 3/31 (al-Hayʾa al-Miṣriyya ed.)"
+   ],
+   "report": "Where the claims come from §1; trace-coercion.md Claim 1",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: a modern inference stated as known",
+   "basis": "Arabic «ومن المعلوم ... نزلت بعد فتح مكة» and English 'It is known ... revealed after the Conquest' make the same claim.",
+   "redline": []
+  },
+  {
+   "id": "late-origin-9-13",
+   "cat": "origin",
+   "severity": 3,
+   "section": "s10",
+   "title": "9:29 limited by 9:13: the letter's own splice of al-Manār",
+   "en": [
+    "As is clarified by a preceding verse in this Surah (chapter of the Qur’an), those intended by this verse are parties who pre-emptively attacked Muslims"
+   ],
+   "ar": [
+    "فالمقصود هنا هو من بدأ بمحاربة المسلمين"
+   ],
+   "body": "<p><b>The two halves of this argument come from Muḥammad ʿAbduh and Rashīd Riḍā (modern). Joining 9:13 to 9:29 appears first in the letter.</b></p><p>ʿAbduh ties the verses of Barāʾa to the covenant-breakers: <span lang=ar dir=rtl>وكذلك آيات سورة براءة نزلت في ناكثي العهد من المشركين</span> ('likewise the verses of Barāʾa came down about the polytheists who broke the covenant'), quoting 9:13, <i>al-Manār</i> 2/173. Those are Arab polytheists. Riḍā glosses 9:29 separately, by Byzantine aggression: <span lang=ar dir=rtl>أي قاتلوا من ذكر عند وجود ما يقتضي وجوب القتال كالاعتداء عليكم أو على بلادكم</span> ('fight those mentioned when there is something that makes fighting obligatory, such as aggression against you or your lands'), 10/255. Al-Zuḥaylī, the letter's fn. 20 source, copies that gloss and cites al-Manār.</p><p>Riḍā admits the fiqh books say otherwise. He writes against <span lang=ar dir=rtl>من يظن أن هذا واجب في الإسلام بالإجماع لما يراه في بعض كتب الفقه</span> ('whoever thinks this is obligatory in Islam by consensus because of what he sees in some fiqh books'), 10/271. The letter drops that admission and presents the restriction as the plain sense of the sūra. On 9:13 itself al-Ṭabarī reads Quraysh, not the People of the Book (see the note on fn. 41).</p>",
+   "sources": [
+    "ʿAbduh and Riḍā, Tafsīr al-Manār 2/173, 10/255, 10/271 (al-Hayʾa al-Miṣriyya ed.; OpenITI ShamAY0012304)",
+    "al-Zuḥaylī, Āthār al-ḥarb fī l-fiqh al-islāmī, section on the cause of fighting (Dār al-Fikr; archive.org OCR copy)"
+   ],
+   "report": "Where the claims come from §3; trace-jihad.md Claim 2",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: no exegete links 9:13 to 9:29",
+   "basis": "Arabic «فالمقصود هنا هو من بدأ بمحاربة المسلمين ... (التوبة، ٩: ١٣)» and the English 'parties who pre-emptively attacked Muslims' make the same inference.",
+   "redline": []
+  },
+  {
+   "id": "late-origin-arabia",
+   "cat": "origin",
+   "severity": 2,
+   "section": "s8",
+   "title": "'Must be the Arabian Peninsula': a reading narrowed in four steps",
+   "en": [
+    "What is meant here must be the Arabian Peninsula since this is what happened during the life of the Prophet"
+   ],
+   "ar": [
+    "والمقصود هنا يجب أن يكون في الجزيرة العربية"
+   ],
+   "body": "<p><b>The 'already fulfilled' reading starts with al-Shāfiʿī, who says it was fulfilled through war. Later authors narrowed the place, anonymously, until the letter made the last 'it is said' a 'must'.</b></p><p>1. Al-Shāfiʿī (d. 204): <span lang=ar dir=rtl>فقهر رسول الله صلى الله عليه وسلم الأميين حتى دانوا بالإسلام طوعا وكرها وقتل من أهل الكتاب وسبى حتى دان بعضهم بالإسلام وأعطى بعض الجزية صاغرين</span> ('the Messenger of God subdued the unlettered until they professed Islam willingly and unwillingly, and killed and enslaved from the People of the Book until some professed Islam and some paid the jizya humbled'), <i>al-Umm</i> 4/180. He adds that it may also mean a future when only Islam is followed.</p><p>2. Al-Māwardī (d. 450) gives an occasion: <span lang=ar dir=rtl>يعني في بلاد الرحلتين</span> ('meaning in the lands of the two journeys', Syria, Yemen and Iraq), <i>al-Nukat</i> 2/356.</p><p>3. Al-Thaʿlabī (d. 427), anonymously: <span lang=ar dir=rtl>وقيل معناه: ليظهره على الأديان التي حول النبي</span> ('it is said: over the religions around the Prophet'), <i>al-Kashf</i> 13/314.</p><p>4. Al-Qurṭubī (d. 671), anonymously: <span lang=ar dir=rtl>وقيل: أراد ليظهره على الدين كله في جزيرة العرب، وقد فعل</span>, 8/122.</p><p>The restriction of 9:123 to 'the warring polytheists who fought the Muslims' is al-Zuḥaylī's own (<i>Āthār al-ḥarb</i>). The earliest author in the chain used the reading to describe conquest; the letter uses it to argue the goal of jihad is finished.</p>",
+   "sources": [
+    "al-Shāfiʿī, al-Umm 4/180 (shamela.ws/book/1655)",
+    "al-Māwardī, al-Nukat wa-l-ʿuyūn 2/356 (shamela.ws/book/8346)",
+    "al-Thaʿlabī, al-Kashf wa-l-bayān 13/314 (Dār al-Tafsīr ed.)",
+    "al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān 8/122 (shamela.ws/book/20855)",
+    "al-Zuḥaylī, Āthār al-ḥarb (archive.org OCR copy)"
+   ],
+   "report": "Where the claims come from §4; trace-jihad.md Claim 4",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: an anonymous gloss made a 'must'",
+   "basis": "Arabic «والمقصود هنا يجب أن يكون في الجزيرة العربية» and English 'must be the Arabian Peninsula' say the same.",
+   "redline": []
+  },
+  {
+   "id": "late-origin-hindus",
+   "cat": "origin",
+   "severity": 2,
+   "section": "s11",
+   "title": "'Umayyads considered Hindus dhimmis': one treaty, without the massacres",
+   "en": [
+    "The Umayyads even considered Hindus and Buddhists to be dhimmis"
+   ],
+   "ar": [
+    "والأمويون اعتبروا الهندوس والبوذيين أهل ذمة"
+   ],
+   "body": "<p><b>The source behind this is one capitulation treaty in al-Balādhurī's account of the conquest of Sind. The same pages record mass killing and enslavement by the same commander.</b></p><p>At al-Rūr, Muḥammad b. al-Qāsim took the town by treaty and said: <span lang=ar dir=rtl>ما البد إلا ككنائس النصارى واليهود وبيوت نيران المجوس</span> ('the temple is nothing but like the churches of the Christians and Jews and the fire-houses of the Magians'), and imposed kharāj, <i>Futūḥ al-buldān</i> 1/422-423.</p><p>At Brahmanābād: <span lang=ar dir=rtl>ففتحها محمد عنوة وقتل بها ثمانية آلاف وقيل ستة وعشرين ألفا</span> ('he took it by force and killed eight thousand there, or it is said twenty-six thousand'). At Multān: <span lang=ar dir=rtl>فقتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف</span> ('Muḥammad killed the fighting men, enslaved the children, and enslaved the temple custodians, six thousand of them').</p><p>This is a field commander's treaty practice where a town surrendered. Al-Balādhurī attributes no legal ruling on Hindus or Buddhists to 'the Umayyads', and the letter cites no source.</p>",
+   "sources": [
+    "al-Balādhurī, Futūḥ al-buldān 1/422-423 (Shamela 12221)"
+   ],
+   "report": "Where the claims come from §10; trace-misc.md §2c",
+   "wrong_in": "both",
+   "verdict_line": "Wrong in both versions: one clause generalised, the rest left out",
+   "basis": "Arabic «والأمويون اعتبروا الهندوس والبوذيين أهل ذمة» and the English 'The Umayyads even considered Hindus and Buddhists to be dhimmis' say the same.",
+   "redline": []
+  },
+  {
+   "id": "late-origin-interpret-deeds",
+   "cat": "origin",
+   "severity": 2,
+   "section": "s9",
+   "title": "'Only the actor may interpret his deeds': a doctrine rule moved to deeds",
+   "en": [
+    "only the person himself or herself may interpret their own deeds",
+    "It is also forbidden to declare others non-Muslim (takfir) based on any matter in which there is a difference of opinion"
+   ],
+   "ar": [
+    "ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل",
+    "ولا يجوز التكفير بأي مسألة عليها اختلاف بين علماء المسلمين"
+   ],
+   "body": "<p><b>The first rule has no source in the form the letter gives it. The second has a real Ḥanafī anchor, but it is one jurist's restraint on himself, generalised.</b></p><p>The nearest source for the first is 'the implication of a doctrine is not a doctrine': <span lang=ar dir=rtl>فلازم المذهب ليس بمذهب؛ إلا أن يستلزمه صاحب المذهب</span> ('the implication of a doctrine is not [his] doctrine, unless its holder accepts it'), Ibn Taymiyya, <i>Majmūʿ al-fatāwā</i> 5/306; also 20/217. It concerns what follows from a stated doctrine. Ibn Taymiyya does not apply it to deeds, and in <i>al-Ṣārim al-maslūl</i> he judges a plain word or act of kufr by what it is.</p><p>For the second, Ibn Nujaym: <span lang=ar dir=rtl>والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة</span> ('what has been settled is that no fatwa of kufr is given against a Muslim whose words can be read in a good sense, or where there is disagreement over his kufr, even a weak report'). He then says <span lang=ar dir=rtl>ولقد ألزمت نفسي أن لا أفتي بشيء منها</span> ('I have bound myself not to give a fatwa on any of them'). The same passage records kufr <span lang=ar dir=rtl>عند الكل</span> ('by everyone's account') for deliberate and jesting words, <i>al-Baḥr al-rāʾiq</i> 5/134-135.</p>",
+   "sources": [
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 5/306, 20/217 (shamela.ws/book/7289)",
+    "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134-135 (shamela.ws/book/12227/1706)"
+   ],
+   "report": "Where the claims come from §8; trace-coercion.md 3.3 and Verdict 3",
+   "wrong_in": "both",
+   "verdict_line": "Overstated in both versions: no source for the first rule",
+   "basis": "Arabic «ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل» and the English 'only the person himself or herself may interpret' state the same rule; the takfīr sentence is the same in both.",
+   "redline": []
+  },
+  {
+   "id": "late-hypocrites-accurate",
+   "cat": "accurate",
+   "severity": 1,
+   "section": "s6",
+   "title": "Hypocrites not killed: accurate, with ʿUmar's request left out",
+   "en": [
+    "The Prophet ﷺ did not kill the hypocrites who disagreed with him, nor did he permit that they be killed."
+   ],
+   "ar": [
+    "والنبي ﷺ لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم"
+   ],
+   "body": "<p><b>The report is quoted accurately, and the reference is right. The reason it gives is how the killing would look, not that it was unlawful.</b></p><p>Ibn Kathīr, on 63:8, citing the report of al-Bukhārī and Muslim: <span lang=ar dir=rtl>فقال عمر: دعني أضرب عنق هذا المنافق، فقال النبي صلى الله عليه وسلم: «دعه لا يتحدث الناس أن محمدا يقتل أصحابه</span> ('ʿUmar said: let me strike the neck of this hypocrite. The Prophet said: leave him, lest people say that Muhammad kills his companions'), <i>Tafsīr</i> 8/153.</p><p>The letter's 'nor did he permit that they be killed' holds for this episode. ʿUmar's request, which shows that killing the man was thought permissible, is not mentioned.</p>",
+   "sources": [
+    "Ibn Kathīr, Tafsīr al-Qurʾān al-ʿaẓīm 8/153 (on 63:8)",
+    "al-Bukhārī no. 4907; Muslim no. 2584 (the letter's fn. 13)"
+   ],
+   "report": "Where the claims come from §12; trace-misc.md §6b",
+   "wrong_in": "none",
+   "verdict_line": "",
+   "basis": "",
+   "redline": []
+  },
+  {
+   "id": "late-onrecord-s21-syria",
+   "cat": "onrecord",
+   "severity": 3,
+   "section": "s21",
+   "title": "Two top signatories backed armed revolt in Syria in 2012",
+   "en": [
+    "without sedition (fitnah), armed rebellion or bloodshed. However, he is not rebelled against."
+   ],
+   "ar": [
+    "بغير فتنة وبغير خروج مسلح وبغير دماء، إن استطاعوا. لكن لا يخرج عليه"
+   ],
+   "body": "<p><b>Two years before they signed this rule, the two signatories the signatory audit ranks highest, Abdallah bin Bayyah and Ali Gomaa (then Grand Mufti of Egypt), signed a call to back an armed rebellion against Bashar al-Assad. The call does not rest on the ruler's kufr, the one ground the letter allows.</b></p><p>The 'Joint Declaration on Syria by 107 Muslim Scholars' (August 2012) names both among its prominent signatories. It urges 'All Syrian military and security forces to disobey regime orders and join the uprising', says 'The present regime alone bears responsibility for the atrocities being committed', calls for 'expelling its ambassadors and cutting off diplomatic ties', and states: 'We call on people to support the Free Syrian Army in defending Syria's civilians' and 'It is necessary to support the Syrian resistance, materially and morally'.</p><p>Its grounds are the regime's despotism and the killing of civilians. It does not call the ruler an unbeliever. On the letter's own scheme, a ruler charged with despotism and killing but not with kufr is a 'reprobate or corrupt' ruler, of whom the letter says 'he is not rebelled against'. Arming and funding a rebel army is the 'armed rebellion' the letter reserves to no one.</p><p>A third signatory, Muhammad al-Yaqoubi, urged military intervention and proposed Free Syrian Army recruitment centres (see the note on the classical majority view below). In October 2013 Gomaa called protesters against Egypt's military government «خوارج هذا العصر» ('the Kharijites of this age').</p>",
+   "sources": [
+    "Joint Declaration on Syria by 107 Muslim Scholars, Aug 2012, https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/",
+    "Al Jazeera, 10 Oct 2013 (Gomaa, «خوارج هذا العصر»)",
+    "https://en.wikipedia.org/wiki/Muhammad_al-Yaqoubi"
+   ],
+   "report": "Signatory report §8.2-8.4; declaration text re-read on islamqa.org, Dec 2026",
+   "wrong_in": "none",
+   "verdict_line": "Same rule in both versions; two signers broke it in 2012",
+   "basis": "Arabic «بغير فتنة وبغير خروج مسلح وبغير دماء ... لكن لا يخرج عليه» and the English 'without ... armed rebellion or bloodshed. However, he is not rebelled against' state the same rule.",
+   "redline": []
+  },
+  {
+   "id": "late-onrecord-sum21-syria",
+   "cat": "onrecord",
+   "severity": 2,
+   "section": "summary",
+   "title": "'For any reason': not the reason its top signers gave in 2012",
+   "en": [
+    "Armed insurrection is forbidden in Islam for any reason other than clear disbelief by the ruler and not allowing people to pray."
+   ],
+   "ar": [
+    "لا يجوز في الإسلام الخروج على الحاكم لأي سبب دون الكفر البواح ما أقام الصلاة"
+   ],
+   "body": "<p><b>Abdallah bin Bayyah and Ali Gomaa signed this summary in 2014. In August 2012 they had signed a declaration calling Syrian soldiers to 'disobey regime orders and join the uprising' and people to 'support the Free Syrian Army'.</b></p><p>That declaration justifies the call by the regime's atrocities and despotism, not by kufr of the ruler. By this summary's own test the 2012 call was forbidden. Either the summary is the rule, and they backed in 2012 what it forbids, or the 2012 call was lawful, and the rule cannot be what condemns ISIS's rising. Details and sources are in the note on §21.</p>",
+   "sources": [
+    "Joint Declaration on Syria by 107 Muslim Scholars, Aug 2012, https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/"
+   ],
+   "report": "Signatory report §8.3-8.4",
+   "wrong_in": "none",
+   "verdict_line": "Same rule in both versions; two signers broke it in 2012",
+   "basis": "Arabic «لأي سبب دون الكفر البواح ما أقام الصلاة» and English 'for any reason other than clear disbelief ... and not allowing people to pray' state the same rule.",
+   "redline": []
+  }
+ ],
+ "augment": [
+  {
+   "id": "ef-origin-defensive",
+   "append_body": "<p><b>Al-Zuḥaylī says himself that his view is not the jurists'.</b> In <i>Āthār al-ḥarb</i> he lists the four schools' manuals for <span lang=ar dir=rtl>أن الأصل هي الحرب وإن لم يبدأنا الكفار</span> ('that the default is war, even if the unbelievers have not begun against us'), and labels his own position <span lang=ar dir=rtl>في رأينا، على عكس ما استنبطه الفقهاء من النصوص الشرعية</span> ('in our view, contrary to what the jurists derived from the texts of the law'). The 'minority' he sets against Mālik, Abū Ḥanīfa and Aḥmad is the view that allows killing non-combatants, <span lang=ar dir=rtl>أجازوا قتل غير المقاتلة كالراهب والشيخ الكبير</span>: a dispute over who may be killed, not over who may be attacked.</p><p>The reading of 2:190 as a standing limit is ʿAbduh's: <span lang=ar dir=rtl>وحكمها باق مستمر لا ناسخ ولا منسوخ</span> ('its ruling stands, neither abrogating nor abrogated'), <i>al-Manār</i> 2/172-173. Al-Sarakhsī had given the classical account: defence was a stage, <span lang=ar dir=rtl>ثم أمر بالبداية بالقتال</span> ('then he was commanded to begin fighting'), <i>al-Mabsūṭ</i> 10/2-3. Riḍā claims less than the letter: <span lang=ar dir=rtl>ليس في مسألة جهاد العدو بالسيف إجماع من المسلمين إلا في حال اعتداء الأعداء على المسلمين</span> ('there is no consensus of the Muslims on jihad by the sword except when enemies attack the Muslims'), 10/271.</p>",
+   "add_sources": [
+    "al-Zuḥaylī, Āthār al-ḥarb fī l-fiqh al-islāmī, section «تحقيق الخلاف في الباعث على القتال» (Dār al-Fikr; archive.org OCR copy, located by section heading)",
+    "ʿAbduh and Riḍā, Tafsīr al-Manār 2/172-173, 10/271",
+    "al-Sarakhsī, al-Mabsūṭ 10/2-3 (shamela.ws/book/5423)"
+   ],
+   "why": "Same claim (defensive jihad under the imams' names); adds al-Zuḥaylī's own admission, ʿAbduh as the source of the 2:190 reading, al-Sarakhsī's stages, and Riḍā's narrower claim."
+  },
+  {
+   "id": "aud-f9a-tabari-relocated",
+   "append_body": "<p><b>Where the relocation comes from.</b> The passage is not used for 9:29 in <i>Tafsīr al-Manār</i>, in the journal <i>al-Manār</i>, or in al-Zuḥaylī's <i>Āthār al-ḥarb</i>, the modern works the letter draws on for this section; the phrase «بالصغار وأدائهم الجزية بعد القتال» occurs in none of them. The move of al-Ṭabarī's comment from 5:13 to 9:29 first appears in the letter. The letter's 'Vol. 6' fits the 30-juzʾ numbering, in which 5:13 falls in juzʾ 6.</p>",
+   "add_sources": [
+    "ʿAbduh and Riḍā, Tafsīr al-Manār and Majallat al-Manār (full-text search)",
+    "al-Zuḥaylī, Āthār al-ḥarb (full-text search of two OCR copies)"
+   ],
+   "why": "Same footnote; adds the origin trace (first appears in the letter)."
+  },
+  {
+   "id": "cmp-s8-fitna",
+   "append_body": "<p><b>Where the persecution reading reached the letter.</b> Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words: <span lang=ar dir=rtl>أي لا تكون منهم فتنة للمسلمين عن دينهم بالإكراه بالضرب والقتل</span> ('so that there is no fitna from them for Muslims away from their religion by compulsion through beating and killing'), <i>Fatḥ al-qadīr</i> 5/437. Four pages later the same Ibn al-Humām rules <span lang=ar dir=rtl>واجب وإن لم يبدءونا</span> ('[fighting them] is obligatory even if they do not begin against us'), 5/441. Al-Shāfiʿī on the same command: <span lang=ar dir=rtl>فقيل: فيه فتنة شرك</span> ('it was said: in it, the fitna of shirk'), <i>al-Umm</i> 4/181.</p><p>Reading 'if they desist' as 'stop fighting' is ʿAbduh's alternative: <span lang=ar dir=rtl>ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة فلا عدوان بعد ذلك</span> ('it may mean: if they desist from the fighting and persecution, there is no aggression after that'), <i>al-Manār</i> 2/170. The truce rule the letter draws from it is classical, but the manuals base it on Ḥudaybiya, not on this verse; al-Shāfiʿī limits a truce to Ḥudaybiya's term <span lang=ar dir=rtl>لأن أصل الفرض قتال المشركين حين يؤمنوا، أو يعطوا الجزية</span> [sic: حين for حتى] ('because the basic obligation is fighting the polytheists until they believe or pay the jizya'), <i>al-Umm</i> 4/200.</p>",
+   "add_sources": [
+    "Ibn al-Humām, Fatḥ al-qadīr 5/437-438, 5/441 (shamela.ws/book/21744)",
+    "al-Shāfiʿī, al-Umm 4/181, 4/200 (shamela.ws/book/1655)",
+    "ʿAbduh and Riḍā, Tafsīr al-Manār 2/170"
+   ],
+   "why": "Same verse (2:193) and the same reading; adds the chain Ibn al-Humām to al-Zuḥaylī, al-Shāfiʿī's shirk gloss, and ʿAbduh as the source of the 'desist' reading."
+  },
+  {
+   "id": "aud-f13c-1400-rule",
+   "append_body": "<p><b>No earlier source states this rule, and the letter's own authority applies 24:55 to later generations.</b> Ibn Taymiyya: <span lang=ar dir=rtl>فهذا الوعد مناسب لكل من اتصف بهذا الوصف. فلما اتصف به الأولون استخلفهم الله كما وعد. وقد اتصف بعدهم به قوم بحسب إيمانهم وعملهم الصالح</span> ('this promise fits everyone who has this description. When the first generations had it, God made them successors as he promised. After them, people have had it according to their faith and righteous deeds'), <i>Majmūʿ al-fatāwā</i> 18/302. That supports the letter's softer point ('this is <i>of</i> God's promise'), not its ban.</p>",
+   "add_sources": [
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 18/302 (shamela.ws/book/7289)"
+   ],
+   "why": "Same sentence (the '1400 years' rule); adds the origin finding and Ibn Taymiyya's application of 24:55 to later generations."
+  },
+  {
+   "id": "cmp-s2-taraduf",
+   "append_body": "<p><b>Ibn Taymiyya himself files the istikhlāf of 24:55 under khilāfa.</b> After explaining the khalīfa <span lang=ar dir=rtl>كما كان أبو بكر الصديق خليفة رسول الله صلى الله عليه وسلم لأنه خلفه على أمته بعد موته</span> ('as Abū Bakr was the caliph of the Messenger, because he succeeded him over his community after his death'), he adds <span lang=ar dir=rtl>ومنه قوله تعالى {وعد الله الذين آمنوا منكم وعملوا الصالحات ليستخلفنهم في الأرض</span> ('and of this is: God has promised those of you who believe ... that he will make them successors in the land'), <i>Majmūʿ</i> 35/43-44. He also cites 24:55 as the Qurʾān's evidence for Abū Bakr's caliphate (35/49). The footnote's principle cannot carry the split between khilāfa and istikhlāf that the body hangs on it.</p>",
+   "add_sources": [
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 35/43-44, 35/48-49 (shamela.ws/book/7289)"
+   ],
+   "why": "Same footnote and claim (fn. 5); adds Ibn Taymiyya's own use of 24:55 for the caliphate."
+  },
+  {
+   "id": "ef-origin-intention",
+   "append_body": "<p>The minority view and its rejection stand in one sentence, from <i>al-Jāmiʿ al-aṣghar</i> as quoted by Ibn Nujaym: <span lang=ar dir=rtl>قال بعض أصحابنا لا يكفر لأن الكفر يتعلق بالضمير ولم يعقد الضمير على الكفر وقال بعضهم يكفر وهو الصحيح عندي لأنه استخف بدينه</span> ('some of our colleagues said he does not become a kāfir, because kufr belongs to the conscience ... others said he does, and that is the correct view in my judgement, because he made light of his religion'), <i>al-Baḥr al-rāʾiq</i> 5/134.</p><p>Ibn Taymiyya rejects intent as a condition in so many words: <span lang=ar dir=rtl>فمن قال أو فعل ما هو كفر كفر بذلك وإن لم يقصد أن يكون كافرا إذ لا يقصد الكفر أحد إلا ما شاء الله</span> ('whoever says or does what is kufr becomes a kāfir by it, even if he did not intend to become a kāfir, since hardly anyone intends kufr'), <i>al-Ṣārim al-maslūl</i> 1/177-178. His condition is knowledge, not intent: <span lang=ar dir=rtl>حتى تقوم عليه الحجة المثبتة لكفره</span> ('until the proof establishing his kufr has been made against him'), <i>Majmūʿ</i> 5/306. The oldest creed in the chain, al-Ṭaḥāwī's, puts the exit from faith in denial: <span lang=ar dir=rtl>إلا بجحود ما أدخله فيه</span>.</p>",
+   "add_sources": [
+    "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134, quoting al-Jāmiʿ al-aṣghar",
+    "Ibn Taymiyya, al-Ṣārim al-maslūl 1/177-178 (shamela.ws/book/7344)",
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 5/306",
+    "al-Ṭaḥāwī, al-ʿAqīda art. 61"
+   ],
+   "why": "Same claim; adds the full minority-and-rejection sentence, Ibn Taymiyya's explicit 'even if he did not intend', and al-Ṭaḥāwī's juḥūd formula."
+  },
+  {
+   "id": "ef-origin-slavery",
+   "append_body": "<p><b>Riḍā, who printed al-Kawākibī, states the aim with an exception the letter drops.</b> <span lang=ar dir=rtl>قد شرع الله تعالى لإبطال الرق طريقتين</span> ('God legislated two methods for abolishing slavery'), the first being that Islam forbade enslavement <span lang=ar dir=rtl>إلا استرقاق الأسرى والسبايا في الحرب</span> ('except the enslavement of captives and captive women in war'), <i>Tafsīr al-Manār</i>, excursus on 10:1-2. Ibn ʿĀshūr calls 90:13 a root of <span lang=ar dir=rtl>تشوف الشارع إلى الحرية</span> ('the Lawgiver's yearning for freedom', 30/358), and on 47:4 says of enslavement <span lang=ar dir=rtl>وهو الأصل في الأسرى</span> ('it is the default in captives', 26/81).</p><p>The classical statement is the opposite of 'no scholar disputes'. Ibn al-Qayyim lists Mohammed's rulings on captives, killing, release, ransom and enslavement, and concludes: <span lang=ar dir=rtl>وهذه أحكام لم ينسخ منها شيء</span> ('these are rulings none of which has been abrogated'), and on Ibn ʿAbbās's report of the four options: <span lang=ar dir=rtl>وهذا هو الحق الذي لا قول سواه</span> ('this is the truth besides which there is no view'), <i>Zād al-maʿād</i> 5/59-61.</p>",
+   "add_sources": [
+    "Riḍā, Tafsīr al-Manār, excursus on 10:1-2 (OpenITI Tafsir02103, no page markers)",
+    "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 26/81, 30/358 (shamela.ws/book/9776)",
+    "Ibn al-Qayyim, Zād al-maʿād 5/59-61 (shamela.ws/book/21713)"
+   ],
+   "why": "Same claim; adds Riḍā's war-captive exception, Ibn ʿĀshūr on 47:4, and Ibn al-Qayyim's 'no view besides it'."
+  },
+  {
+   "id": "cmp-s12-freed-all",
+   "append_body": "<p><b>The full sentence in Ibn Kathīr is a guess, and partitive.</b> <span lang=ar dir=rtl>فلعله عليه الصلاة والسلام تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده</span> ('so perhaps he gave much of it away in charity during his life, and freed whom he freed of his slave-women and slaves'), <i>al-Bidāya</i> 8/184 (Dār Hajar; 5/306 in the Shīrī ed.). The same sentence lists slave-women and slaves among his possessions. The letter's Arabic footnote drops <span lang=ar dir=rtl>فلعله</span> ('perhaps') and <span lang=ar dir=rtl>من أعتق</span> ('whom he freed'). 'Left nothing to be inherited' is explained in the next chapter by the report that a prophet's estate is charity (8/185).</p><p>The same book, quoting Ibn Isḥāq, says Rayḥāna of Qurayẓa stayed <span lang=ar dir=rtl>حتى توفي عنها وهي في ملكه</span> ('until he died, while she was in his ownership'), 6/96-97. Al-Wāqidī reports from al-Zuhrī that he freed and married her, and calls that the firmer report (8/234).</p>",
+   "add_sources": [
+    "Ibn Kathīr, al-Bidāya wa-l-nihāya (Dār Hajar) 6/96-97, 8/184-185, 8/234 (shamela.ws/book/4445)"
+   ],
+   "why": "Same footnote (fn. 45); adds the 'perhaps', the dropped 'whom he freed', the inheritance explanation, and Rayḥāna with both reports."
+  },
+  {
+   "id": "ef-origin-yazidi",
+   "append_body": "<p><b>'Many scholars of the Pious Forebears' cannot have ruled on the Yazidis: the community grew out of ʿAdī b. Musāfir's order (d. c. 557).</b> The earliest ruling found, in the same epistle of Ibn Taymiyya, praises ʿAdī himself and rules on those who deify him: <span lang=ar dir=rtl>فكل هذا شرك وضلال يستتاب صاحبه فإن تاب وإلا قتل</span> ('all this is shirk and misguidance; its holder is asked to repent, and if he repents [well], otherwise he is killed'), <i>Majmūʿ al-fatāwā</i> 3/395. That is the procedure for apostates. It gives neither Magian status nor jizya.</p>",
+   "add_sources": [
+    "Ibn Taymiyya, Majmūʿ al-fatāwā 3/377, 3/395 (shamela.ws/book/7289)"
+   ],
+   "why": "Same claim (Yazidis classed as Magians); adds the anachronism of 'the Pious Forebears' and Ibn Taymiyya's istitāba ruling."
+  },
+  {
+   "id": "sira-badr-two",
+   "append_body": "<p><b>'Only two' is the first clause of a standard list, cut before the next.</b> Ibn al-Qayyim: <span lang=ar dir=rtl>فقتل يوم بدر من الأسرى عقبة بن أبي معيط، والنضر بن الحارث. وقتل من يهود جماعة كثيرين من الأسرى</span> ('at Badr he killed of the captives ʿUqba b. Abī Muʿayṭ and al-Naḍr b. al-Ḥārith, and of the Jews he killed a large number of captives'), <i>Zād al-maʿād</i> 5/59. Ibn ʿĀshūr, on 47:4, gives the longer list as <span lang=ar dir=rtl>ثبت في «الصحيح» ثبوتا مستفيضا</span> ('established in the Ṣaḥīḥ, widely'): al-Naḍr, ʿUqba, the Qurayẓa captives, two men at the conquest of Mecca and Abū ʿAzza after Uḥud (26/81). Ibn Isḥāq counts the Qurayẓa men at six or seven hundred, or eight to nine hundred (Ibn Hishām 2/240-241). No source before the letter says 'only two'.</p>",
+   "add_sources": [
+    "Ibn al-Qayyim, Zād al-maʿād 5/59 (shamela.ws/book/21713)",
+    "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 26/81",
+    "Ibn Hishām, al-Sīra al-nabawiyya 2/240-241 (shamela.ws/book/23833)"
+   ],
+   "why": "Same claim ('he only ordered that two captives be killed'); adds where the two names come from and the clause the letter drops."
+  },
+  {
+   "id": "aud-f13b-greater-jihad",
+   "append_body": "<p>Al-ʿAjlūnī quotes Ibn Ḥajar's attribution of the words to a Successor, not to Mohammed: <span lang=ar dir=rtl>قال الحافظ ابن حجر في تسديد القوس: هو مشهور على الألسنة وهو من كلام إبراهيم بن عيلة</span> ('Ibn Ḥajar said in <i>Tasdīd al-qaws</i>: it is widespread on people’s tongues, and it is from the words of Ibrāhīm b. [Abī] ʿAbla'). He calls the letter's wording a popular abridgement: <span lang=ar dir=rtl>والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار</span>, <i>Kashf al-khafāʾ</i> no. 1362, 1/486. No grading of it as sound was found.</p>",
+   "add_sources": [
+    "al-ʿAjlūnī, Kashf al-khafāʾ no. 1362, 1/486 (Shamela 9576), quoting Ibn Ḥajar and al-ʿIrāqī"
+   ],
+   "why": "Same report and footnote; adds Ibn Ḥajar's attribution to a Successor and al-ʿAjlūnī on the abridged wording."
+  },
+  {
+   "id": "aud-p15-parents",
+   "append_body": "<p>Credit where it is due: for <i>voluntary</i> jihad the agreement is real. Ibn Qudāma: <span lang=ar dir=rtl>وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما</span> ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and <span lang=ar dir=rtl>وبه قال مالك، والأوزاعي، والثوري، والشافعي، وسائر أهل العلم</span> ('Mālik, al-Awzāʿī, al-Thawrī, al-Shāfiʿī and the rest of the scholars hold this'), <i>al-Mughnī</i> 9/208. The letter's 'all scholars agree' is accurate for that case and drops the word 'voluntary'.</p>",
+   "add_sources": [
+    "Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463)"
+   ],
+   "why": "Same claim; credits the real consensus for voluntary jihad, so the note shows both sides."
+  }
+ ],
+ "sections": {
+  "s21": "Two of the letter's highest-ranked signatories, Bin Bayyah and Gomaa, had signed a 2012 call to back the Free Syrian Army against Assad on grounds other than the ruler's kufr, which this point forbids."
+ },
+ "glossary": [
+  {
+   "term_ar": "لازم المذهب",
+   "translit": "lāzim al-madhhab",
+   "en": "implication of a doctrine",
+   "def": "What follows logically from a stated doctrine. The rule 'the implication of a doctrine is not a doctrine' bars attributing it to the holder unless he accepts it; it concerns doctrines, not deeds."
+  }
+ ],
+ "extra": {
+  "origins_table_add": [
+   {
+    "claim": "2:256 'is known' to be revealed after the Conquest, so cannot be abrogated",
+    "letter_section": "§13",
+    "earliest_source": "Ibn ʿĀshūr (d. 1973), al-Taḥrīr 3/26, as 'the apparent conclusion', arguing the verse abrogates; the occasion reports (al-Ṭabarī 5812-5820, Abū Dāwūd 2682) and al-Manār 3/31 date it to the expulsion of al-Naḍīr, year 3/4",
+    "who_spread_it": "Web pages repeating Ibn ʿĀshūr; the letter made 'apparent' into 'known' and reversed the abrogation argument"
+   },
+   {
+    "claim": "2:190 is a standing limit: fight only those who fight you",
+    "letter_section": "§8b; summary 8",
+    "earliest_source": "Muḥammad ʿAbduh in Tafsīr al-Manār 2/168-173; classically a superseded stage (al-Sarakhsī) or a non-combatants clause (al-Ṭabarī)",
+    "who_spread_it": "Riḍā; al-Zuḥaylī, who quotes ʿAbduh"
+   },
+   {
+    "claim": "9:29 means only those who attacked first, as 9:13 shows",
+    "letter_section": "§10; fn. 41",
+    "earliest_source": "ʿAbduh ties Barāʾa to 9:13 (al-Manār 2/173); Riḍā glosses 9:29 by Byzantine aggression (10/255)",
+    "who_spread_it": "al-Zuḥaylī copies Riḍā; the 9:13-9:29 link first appears in the letter"
+   },
+   {
+    "claim": "48:28, 61:9, 9:123, 6:92 'must' mean the Arabian Peninsula",
+    "letter_section": "§8c",
+    "earliest_source": "al-Shāfiʿī, al-Umm 4/180: fulfilled through conquest; narrowed by al-Māwardī, al-Thaʿlabī ('it is said') and al-Qurṭubī ('it is said', Arabia)",
+    "who_spread_it": "The letter, which made the anonymous gloss a 'must'; the 9:123 restriction is al-Zuḥaylī's"
+   },
+   {
+    "claim": "Footnote 41: al-Ṭabarī on 9:29",
+    "letter_section": "§10; fn. 41",
+    "earliest_source": "al-Ṭabarī's comment on 5:13 (Shākir 10/135)",
+    "who_spread_it": "First appears in the letter; not in al-Manār or al-Zuḥaylī"
+   },
+   {
+    "claim": "2:193: fitna is persecution; 'if they desist' allows a truce",
+    "letter_section": "§8c",
+    "earliest_source": "Ibn ʿUmar (persecution); Ibn al-Humām, Fatḥ al-qadīr 5/437, who also holds war obligatory 'even if they do not begin'; 'desist' as 'stop fighting' is ʿAbduh's (al-Manār 2/170)",
+    "who_spread_it": "al-Zuḥaylī copies Ibn al-Humām; the truce link to 2:193 is the letter's"
+   },
+   {
+    "claim": "No verse may be applied to an event 1400 years later",
+    "letter_section": "§2",
+    "earliest_source": "None found; Ibn Taymiyya, Majmūʿ 18/302, applies 24:55 to later generations",
+    "who_spread_it": "The letter"
+   },
+   {
+    "claim": "Ibn Taymiyya: no synonymy in the Qurʾān, so khilāfa is not istikhlāf",
+    "letter_section": "§2; fn. 5",
+    "earliest_source": "Majmūʿ 13/341, 'rare or non-existent', about Salaf glosses",
+    "who_spread_it": "The letter dropped 'rare' and moved the principle; Ibn Taymiyya reads 24:55 as khilāfa (35/43-44, 35/49)"
+   },
+   {
+    "claim": "Only the actor may interpret his own deeds",
+    "letter_section": "§9",
+    "earliest_source": "None in that form; nearest is lāzim al-madhhab (Majmūʿ 5/306, 20/217), about doctrines",
+    "who_spread_it": "The letter"
+   },
+   {
+    "claim": "No takfīr on any disputed matter",
+    "letter_section": "§9",
+    "earliest_source": "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134-135, as a restraint he binds himself to",
+    "who_spread_it": "The letter, generalising one jurist's restraint"
+   },
+   {
+    "claim": "Mohammed freed all his slaves",
+    "letter_section": "§12; fn. 45",
+    "earliest_source": "Ibn Kathīr, al-Bidāya 8/184: 'perhaps ... freed whom he freed'",
+    "who_spread_it": "The letter: Arabic drops 'perhaps' and 'whom he freed', English adds 'all'"
+   },
+   {
+    "claim": "Mohammed killed only two captives",
+    "letter_section": "§8d",
+    "earliest_source": "Ibn al-Qayyim, Zād al-maʿād 5/59: the two Badr names, followed by 'and of the Jews he killed a large number of captives'",
+    "who_spread_it": "The letter, which keeps the first clause"
+   },
+   {
+    "claim": "The Umayyads considered Hindus and Buddhists dhimmis",
+    "letter_section": "§11",
+    "earliest_source": "al-Balādhurī, Futūḥ al-buldān 1/422-423: one treaty at al-Rūr",
+    "who_spread_it": "The letter, without the massacres and enslavements on the same pages"
+   },
+   {
+    "claim": "'We have returned from the lesser jihad to the greater jihad'",
+    "letter_section": "§8a; fn. 16",
+    "earliest_source": "al-Bayhaqī, al-Zuhd no. 373 ('you have come ...', 'a weak chain'); Ibn Ḥajar: words of the Successor Ibrāhīm b. Abī ʿAbla",
+    "who_spread_it": "The popular abridged wording (al-ʿAjlūnī), which the letter prints"
+   },
+   {
+    "claim": "All scholars agree jihad needs parents' consent",
+    "letter_section": "§8a",
+    "earliest_source": "Ibn Qudāma, al-Mughnī 9/208-209: agreed for voluntary jihad only",
+    "who_spread_it": "The letter, dropping 'voluntary'"
+   },
+   {
+    "claim": "Mohammed did not kill the hypocrites",
+    "letter_section": "§6; fn. 13",
+    "earliest_source": "al-Bukhārī 4907 / Muslim 2584, via Ibn Kathīr 8/153: accurate; reason is public perception",
+    "who_spread_it": "Accurate; ʿUmar's request omitted"
+   },
+   {
+    "claim": "'Jihad' cannot be used of war against Muslims",
+    "field": "who_spread_it",
+    "new_value": "The letter. Ibn Taymiyya uses the word for Muslims who refuse a law: «يجب جهادهم» (Majmūʿ 28/544)",
+    "why": "trace-misc §5a: the 'firmly established principle' is contradicted by a major classical author; agrees with note rd-jihad-against-muslims"
+   },
+   {
+    "claim": "'Jihad' cannot be used of war against Muslims",
+    "field": "earliest_source",
+    "new_value": "The Ḥanbalī definitions (jihad = fighting unbelievers specifically; rebels under qitāl ahl al-baghy); against it, Ibn Taymiyya, Majmūʿ 28/544",
+    "why": "'Accurate as a definition' holds for the definitions, but not for the letter's 'cannot be applied'"
+   },
+   {
+    "claim": "Islam aims to abolish slavery; it is forbidden by consensus",
+    "field": "who_spread_it",
+    "new_value": "Riḍā (Tafsīr al-Manār, on 10:1-2), who exempts war captives; al-Zuḥaylī's treaty history, relabelled by the letter as ijmāʿ",
+    "why": "trace-misc §1a: Riḍā's statement keeps enslavement of captives, which the letter drops"
+   },
+   {
+    "claim": "Yazidis are Magians, hence People of the Scripture",
+    "field": "earliest_source",
+    "new_value": "None in the classical texts read; Ibn Taymiyya addressed the ʿAdawiyya as Muslims and ruled those who deify ʿAdī be asked to repent or be killed (Majmūʿ 3/395)",
+    "why": "trace-misc §2b; the 'Pious Forebears' attribution is an anachronism"
+   },
+   {
+    "claim": "Disbelief requires the intention of disbelief",
+    "field": "earliest_source",
+    "new_value": "An anonymous view in al-Jāmiʿ al-aṣghar, rejected in the same sentence (via Ibn Nujaym 5/134); Abū Yaʿlā's istiḥlāl remark, traced by Ibn Taymiyya to kalām",
+    "why": "trace-coercion 3.1: the source both reports and rejects the view"
+   },
+   {
+    "claim": "Jihad is only defensive; Abū Ḥanīfa, Mālik, Aḥmad and Ibn Taymiyya agree, except some Shāfiʿīs",
+    "field": "who_spread_it",
+    "new_value": "ʿAbduh (2:190 as standing limit) and Riḍā; al-Zuḥaylī, Āthār al-ḥarb (the letter's fn. 20), who labels his view 'contrary to what the jurists derived'",
+    "why": "trace-jihad Claim 1: al-Zuḥaylī's own admission belongs in the row"
+   }
+  ]
+ }
+}
