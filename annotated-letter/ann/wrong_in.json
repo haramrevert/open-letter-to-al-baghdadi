@@ -66,9 +66,9 @@
   "redline": []
  },
  "aud-f5-quietism-accurate": {
-  "wrong_in": "none",
-  "basis": "Checked in both versions and found accurate.",
-  "verdict_line": "Accurate in both versions",
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions: a disputed question stated as 'Islam'",
+  "basis": "The schools differed on deposing and rising against the openly sinful ruler (al-Māwardī, al-Qurṭubī's 'majority', Ibn Ḥazm, Abū Ḥanīfa per al-Jaṣṣāṣ); the ban is the later majority and creedal view.",
   "redline": []
  },
  "aud-f11-dispute-accurate": {
@@ -1689,9 +1689,9 @@
   "redline": []
  },
  "es-23-homeland": {
-  "wrong_in": "en",
-  "verdict_line": "Overstated in the English: «الانتماء» is belonging, not loyalty",
-  "basis": "The Arabic «الانتماء إلى الأوطان جائز» says belonging is permitted; the English 'loyalty' carries the creedal sense of walāʾ.",
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions; the English 'loyalty' (for «الانتماء», belonging) goes further",
+  "basis": "Unqualified: the Permanent Committee forbids taking a non-Muslim state's citizenship, and fighting Muslims alongside non-Muslims is forbidden or apostasy in the schools read.",
   "redline": [
    {
     "lang": "en",
@@ -1710,6 +1710,12 @@
   "wrong_in": "both",
   "verdict_line": "Incomplete in both versions: the line between child and adult is never drawn",
   "basis": "The Arabic «هؤلاء الأطفال غير مكلفين» uses the right term but never states where taklīf begins; the English 'so young they are not even morally accountable' makes age the test, where the schools use puberty or, without a sign, 15 lunar years (three fatwa views).",
+  "redline": []
+ },
+ "corr-s23-citizenship": {
+  "wrong_in": "both",
+  "verdict_line": "Left out in both versions",
+  "basis": "Neither version limits 'belonging' for a non-Muslim homeland or for war on Muslims.",
   "redline": []
  }
 }
