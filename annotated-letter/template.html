@@ -14,11 +14,13 @@
   --fs:17px; --tint:20%;
   --c-false:#c62828; --c-omitted:#d9730d; --c-misquote:#b0287f; --c-diff:#1f63c6; --c-translation:#6a3fc8;
   --c-grading:#0b8a7a; --c-sira:#8a5a1f; --c-reference:#53647a; --c-accurate:#2e8b3e; --c-context:#7d7d7d;
+  --c-asbab:#6b7d12; --c-origin:#a8740a; --c-onrecord:#0e6f8a;
 }
 html[data-theme=dark]{
   --bg:#15161a; --panel:#1d1f24; --ink:#e8e6e1; --muted:#a3a7ad; --line:#30333a; --soft:#23262c; --accent:#e39a6c; --tint:30%;
   --c-false:#ff6b6b; --c-omitted:#ffa54f; --c-misquote:#ef6fc4; --c-diff:#6aa5ff; --c-translation:#a98bff;
   --c-grading:#3fd1bd; --c-sira:#d6a464; --c-reference:#9fb0c6; --c-accurate:#6bd17c; --c-context:#b3b3b3;
+  --c-asbab:#b5c94a; --c-origin:#e0b34a; --c-onrecord:#4fc3e0;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth; scroll-padding-top:70px}
@@ -27,9 +29,9 @@ a{color:var(--accent)}
 button{font-family:var(--sans)}
 .c-false{--c:var(--c-false)} .c-omitted{--c:var(--c-omitted)} .c-misquote{--c:var(--c-misquote)} .c-diff{--c:var(--c-diff)}
 .c-translation{--c:var(--c-translation)} .c-grading{--c:var(--c-grading)} .c-sira{--c:var(--c-sira)} .c-reference{--c:var(--c-reference)}
-.c-accurate{--c:var(--c-accurate)} .c-context{--c:var(--c-context)}
+.c-accurate{--c:var(--c-accurate)} .c-context{--c:var(--c-context)} .c-asbab{--c:var(--c-asbab)} .c-origin{--c:var(--c-origin)} .c-onrecord{--c:var(--c-onrecord)}
 /* priority: later wins for multi-category marks */
-mark.c-context{--c:var(--c-context)} mark.c-accurate{--c:var(--c-accurate)} mark.c-reference{--c:var(--c-reference)} mark.c-sira{--c:var(--c-sira)}
+mark.c-context{--c:var(--c-context)} mark.c-accurate{--c:var(--c-accurate)} mark.c-origin{--c:var(--c-origin)} mark.c-onrecord{--c:var(--c-onrecord)} mark.c-asbab{--c:var(--c-asbab)} mark.c-reference{--c:var(--c-reference)} mark.c-sira{--c:var(--c-sira)}
 mark.c-grading{--c:var(--c-grading)} mark.c-translation{--c:var(--c-translation)} mark.c-diff{--c:var(--c-diff)} mark.c-misquote{--c:var(--c-misquote)}
 mark.c-omitted{--c:var(--c-omitted)} mark.c-false{--c:var(--c-false)}
 
@@ -203,6 +205,12 @@ table.reftab{border-collapse:collapse; width:100%; font-family:var(--sans); font
 .reftab tr.hidden{display:none}
 .filterrow{font-family:var(--sans); font-size:13px; margin:0 0 8px; display:flex; gap:14px}
 .method{max-width:900px}
+.prose{max-width:980px} .prose p{margin:.5em 0}
+.app h3{font-size:1.08em; margin:1.3em 0 .4em}
+.muted{color:var(--muted); font-family:var(--sans); font-size:11px}
+.sigtab td.mb{font-weight:700; white-space:nowrap} .mb-no{color:var(--c-false)} .mb-unknown{color:var(--muted)} .mb-yes{color:var(--c-accurate)}
+#sigq{font:inherit; font-size:14px; padding:6px 10px; border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--ink); width:min(420px,100%)}
+ul.onr{columns:2 340px; padding-left:1.2em} ul.onr li{margin:.25em 0; break-inside:avoid}
 .method h3{font-size:1.05em; margin:1.2em 0 .3em}
 footer{font-family:var(--sans); font-size:12px; color:var(--muted); padding:30px 0}
 
@@ -311,8 +319,9 @@ body.view-ar .cols{margin-inline-start:auto}
   <h3>The notes</h3>
   <p>The notes come from three studies made for this edition: a comparison of the Arabic and English letters, with the Qurʾān and ḥadīth terms checked against the classical dictionaries (Lisān al-ʿArab, al-Qāmūs al-Muḥīṭ, Maqāyīs al-Lugha); an audit of the letter's legal claims against the relied-upon books of the four Sunni schools, and of its sīra claims against the sīra sources; and a check of every Qurʾān, ḥadīth and book reference the letter gives. Each note was then reviewed by a second reader against the same sources, and duplicates were merged.</p>
   <p>The mode is internal critique (ilzām): the letter is held to the classical texts and schools it names as its own authority. Nothing here defends ISIS; the test is whether the letter's statements about the tradition are true. "Contradicted by the texts" means a statement departs from what the cited texts say. Whether its authors knew it was false is a separate question that the notes do not try to answer.</p>
-  <h3>What is not covered yet</h3>
-  <p>References marked "not reached" in the citation table could not be opened. The qualifications of the 126 signatories, the occasions of revelation (asbāb al-nuzūl) of the verses the letter uses, and the scholars who refused or opposed the letter are being researched separately and will be added.</p>
+  <p>A second round added a claim-by-claim second pass of the whole letter; a trace of where its non-classical claims come from; a check of its legal terms against the fiqh dictionaries and the manuals of the schools; a study of the occasions and dating of the verses it uses (asbāb al-nuzūl); a ranking of the 126 signatories against the letter's own standard; and a survey of who objected to the letter, who stayed silent, and which senior scholars contradicted its claims on record. Each round was reviewed by a second reader, and quotations of senior scholars were re-read on the cited pages.</p>
+  <h3>Limits</h3>
+  <p>References marked "not reached" in the citation table could not be opened. Page numbers are those of the digital editions named in each note.</p>
 </section>
 <footer>Annotated edition prepared from the letter's published PDFs. Works offline: this file contains its text, fonts and scripts.</footer>
 </main>
@@ -432,6 +441,9 @@ const tocLinks={}; $$('nav.toc a[data-sec]').forEach(a=>tocLinks[a.dataset.sec]=
 const io=new IntersectionObserver(es=>{es.forEach(en=>{ if(en.isIntersecting){ $$('nav.toc a.active').forEach(a=>a.classList.remove('active')); const a=tocLinks[en.target.dataset.sec]; if(a){a.classList.add('active'); a.scrollIntoView({block:'nearest'})} } })},{rootMargin:'-45% 0px -50% 0px'});
 $$('section.lsec,section.app').forEach(s=>io.observe(s));
 
+/* signatory filter */
+const sq=$('#sigq'); if(sq) sq.addEventListener('input',()=>{const q=sq.value.toLowerCase(); $$('.sigtab tbody tr').forEach(tr=>tr.classList.toggle('hidden', q && !tr.textContent.toLowerCase().includes(q)))});
+$$('a.nlink').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); openNotes([a.dataset.id], a)}));
 /* citation table filter */
 $$('.rt-f').forEach(c=>c.addEventListener('change',()=>{const on=new Set($$('.rt-f').filter(x=>x.checked).map(x=>x.value)); $$('.reftab tbody tr').forEach(tr=>{const st=[...tr.classList].find(x=>x.startsWith('st-')).slice(3); tr.classList.toggle('hidden',!on.has(st))})}));
 

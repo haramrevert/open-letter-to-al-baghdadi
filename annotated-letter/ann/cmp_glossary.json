@@ -238,5 +238,131 @@
   "translit": "mawdu'",
   "en": "fabricated report",
   "def": "A hadith judged forged by the critics. Al-Sakhawi says of \"love of the homeland is part of faith\" only that he found no source; later critics called it mawdu'."
+ },
+ {
+  "term_ar": "دولة",
+  "translit": "dawla",
+  "en": "turn of fortune; later, dynasty or state",
+  "def": "In early Arabic the upper hand that passes between parties in war or wealth (Lisān al-ʿArab); the sense 'state' is later."
+ },
+ {
+  "term_ar": "مرسل",
+  "translit": "mursal",
+  "en": "chain missing its Companion",
+  "def": "A report whose chain skips the Companion between a later narrator and Mohammed; usually graded weak, though some schools accept it."
+ },
+ {
+  "term_ar": "إجبار",
+  "translit": "ijbār",
+  "en": "a guardian's power to compel marriage",
+  "def": "The father's right, in the Mālikī and Shāfiʿī schools and one Ḥanbalī report, to marry off a virgin daughter without her consent."
+ },
+ {
+  "term_ar": "دار الإسلام",
+  "translit": "dar al-islam",
+  "en": "abode of Islam",
+  "def": "Any land where the rulings of Islam prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). Defined by whose law rules, not by who attacked whom."
+ },
+ {
+  "term_ar": "دار الحرب",
+  "translit": "dar al-harb",
+  "en": "abode of war",
+  "def": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). The manuals' yearly raid is sent into it."
+ },
+ {
+  "term_ar": "حربي",
+  "translit": "harbi",
+  "en": "enemy alien; one at war",
+  "def": "A non-Muslim of a land without a covenant with the Muslims. Being harb ('at war') is a status, not an act: the Hanafis call it the cause of jihad and in the same lines make jihad an obligation Muslims initiate."
+ },
+ {
+  "term_ar": "علة",
+  "translit": "'illa",
+  "en": "operative cause",
+  "def": "In usul, the feature of a case to which a ruling is tied. In the jihad debate the question is whether the 'illa of killing is unbelief (al-Shafi'i) or being a combatant (the Hanafis); it decides who may be killed, not whether war may be started."
+ },
+ {
+  "term_ar": "ابتداءً",
+  "translit": "ibtida'an",
+  "en": "as an initiative",
+  "def": "Used of jihad as a communal duty that Muslims start, as against defence of an attacked land, which is an individual duty (Ibn Nujaym, al-Bahr al-ra'iq 5/76)."
+ },
+ {
+  "term_ar": "غزو",
+  "translit": "ghazw",
+  "en": "raid, campaign",
+  "def": "Going after the enemy in their own land (al-Ba'li, al-Mutli' p. 247)."
+ },
+ {
+  "term_ar": "تغلب",
+  "translit": "taghallub",
+  "en": "seizure of power by force",
+  "def": "One of the recognised ways an imamate is contracted in the Shafi'i and Hanbali texts, alongside election by those who loose and bind and designation by the previous ruler."
+ },
+ {
+  "term_ar": "رق",
+  "translit": "riqq",
+  "en": "slavery",
+  "def": "A legal status of being owned, defined in the fiqh literature as a legal incapacity whose cause is unbelief; war captivity is its first listed source (al-Mawsuʿa al-fiqhiyya 23/12)."
+ },
+ {
+  "term_ar": "مثلة",
+  "translit": "muthla",
+  "en": "mutilation",
+  "def": "Mutilating the living or the dead. Forbidden in the Hanafi Hidaya, which treats the mutilation in the 'Urani report as abrogated."
+ },
+ {
+  "term_ar": "بغاة",
+  "translit": "bughat",
+  "en": "rebels",
+  "def": "Muslims who leave obedience to the rightful imam on the basis of an interpretation and who have armed strength. Fighting them is treated under qital ahl al-baghy, not under jihad."
+ },
+ {
+  "term_ar": "استحلال",
+  "translit": "istihlal",
+  "en": "holding something lawful",
+  "def": "Believing a forbidden act to be permitted. Some held that kufr by a word or deed requires istihlal; Ibn Taymiyya traces that condition to kalam authors who define faith as assent only."
+ },
+ {
+  "term_ar": "كراهة",
+  "translit": "karaha",
+  "en": "disapproval, dislike",
+  "def": "A ruling short of prohibition: the act is discouraged but not forbidden. Al-Hasan and 'Ata' are reported to have disliked killing prisoners, not to have forbidden it."
+ },
+ {
+  "term_ar": "سبب النزول",
+  "translit": "sabab al-nuzūl",
+  "en": "occasion of revelation",
+  "def": "The event a verse is reported to have come down about; the reports are collected in asbāb works such as al-Wāḥidī's and graded like hadith."
+ },
+ {
+  "term_ar": "النسخ",
+  "translit": "naskh",
+  "en": "abrogation",
+  "def": "The replacement of an earlier ruling by a later text. Which verses are abrogated is disputed; works such as al-Naḥḥās's and Ibn al-Jawzī's list the claims and their holders."
+ },
+ {
+  "term_ar": "آية السيف",
+  "translit": "āyat al-sayf",
+  "en": "the verse of the sword",
+  "def": "Usually 9:5 (\"kill the polytheists wherever you find them\"), sometimes 9:29 or 9:36; held by many exegetes to abrogate earlier verses of forbearance."
+ },
+ {
+  "term_ar": "مكي ومدني",
+  "translit": "makkī / madanī",
+  "en": "Meccan / Medinan",
+  "def": "Whether a sūra or verse came down before or after the Hijra; used to order rulings in time."
+ },
+ {
+  "term_ar": "أمين الفتوى",
+  "translit": "amin al-fatwa",
+  "en": "fatwa secretary",
+  "def": "A staff mufti at Egypt's Dar al-Ifta. Several signatories hold or have held this mid-level post."
+ },
+ {
+  "term_ar": "لازم المذهب",
+  "translit": "lāzim al-madhhab",
+  "en": "implication of a doctrine",
+  "def": "What follows logically from a stated doctrine. The rule 'the implication of a doctrine is not a doctrine' bars attributing it to the holder unless he accepts it; it concerns doctrines, not deeds."
  }
 ]

@@ -9,11 +9,12 @@ import json, re, html, glob, os, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(HERE, *a)
 
-ORDER = ['cover', 'summary', 'intro'] + [f's{i}' for i in range(1, 25)] + ['conclusion', 'ali']
+ORDER = ['cover', 'summary', 'intro'] + [f's{i}' for i in range(1, 25)] + ['conclusion', 'ali', 'signatories']
 SPECIAL_TITLES = {
     'cover': ('Cover', 'الغلاف'), 'summary': ('Executive Summary', 'مختصر تنفيذي'),
     'intro': ('Opening', 'الافتتاحية'), 'conclusion': ('Conclusion', 'الخلاصة'),
     'ali': ('The saying of Ali ibn Abi Talib', 'قول علي بن أبي طالب'),
+    'signatories': ('Signatories', 'الموقعون'),
 }
 CATS = [  # key, label, short description
     ('false', 'Contradicted by the texts', 'The classical texts the letter relies on say otherwise.'),
@@ -24,6 +25,9 @@ CATS = [  # key, label, short description
     ('grading', 'Ḥadīth grading', 'A grading stated one-sidedly or applied with a double standard.'),
     ('sira', 'Sīra and history', 'A historical claim tested against the sīra sources.'),
     ('reference', 'Citation error', 'A wrong verse, ḥadīth number, volume or page.'),
+    ('asbab', 'Occasion of revelation', 'The dating, occasion or tafsīr reading of a verse the letter relies on.'),
+    ('origin', 'Where the claim comes from', 'The modern source of a claim the letter presents as classical.'),
+    ('onrecord', 'Scholars on record against it', 'Named senior scholars whose fatwas or books contradict this claim.'),
     ('accurate', 'Checks out', 'Tested and found accurate.'),
     ('context', 'Background', 'Explanation of a term, person or event.'),
 ]
@@ -197,6 +201,10 @@ def main():
     gloss = json.load(open(P('ann', 'cmp_glossary.json'), encoding='utf-8'))
     reftab = json.load(open(P('ann', 'ref_table.json'), encoding='utf-8'))
     en_sign = json.load(open(P('en_sign.json'), encoding='utf-8'))
+    en_secs['signatories'] = [dict(page=30, t=f'\x02b\x03{a}. {html.unescape(b)}\x02/b\x03 · {re.sub("<[^>]+>", "", c)}') for a, b, c in en_sign]
+    en_secs['signatories'].insert(0, dict(page=30, t='List of Signatories (in alphabetical order)', h=True))
+    for p in ar_secs.get('signatories', []):
+        if not p.get('h'): p['t'] = re.sub(r'^\s*([^|]+?)\s*\|\s*', '\x02b\x03\\1\x02/b\x03 · ', p['t'])
     WI = json.load(open(P('ann', 'wrong_in.json'), encoding='utf-8'))
     for n in notes:
         w = WI.get(n['id'], {})
@@ -376,11 +384,66 @@ def main():
         raw = re.sub(r'\x02[^\x03]*\x03', '', p['t'])
         m = re.match(r'\s*([٠-٩\d]+)\s*\.\s*(.*)', raw)
         if m:
-            name, _, title = m[2].partition('|'); ar_sig.append((m[1], name.strip(), title.strip()))
-    app.append('<section class="app" id="app-signatories" data-sec="app-signatories"><h2>Signatories <span class="sub">126 names; the English list runs by surname, the Arabic by first name, so the numbers do not correspond.</span></h2><div class="cols sigcols">')
-    app.append('<div class="col col-en" lang="en"><ol class="sig">' + ''.join(f'<li><b>{html.escape(a)}</b><br><span>{html.escape(re.sub("<[^>]+>","",b))}</span></li>' for _, a, b in en_sign) + '</ol></div>')
-    app.append('<div class="col col-ar" lang="ar" dir="rtl"><ol class="sig ar">' + ''.join(f'<li><b>{html.escape(a)}</b><br><span>{html.escape(b)}</span></li>' for _, a, b in ar_sig) + '</ol></div>')
-    app.append('</div></section>')
+            name, _, title = m[2].partition(' · '); ar_sig.append((m[1], name.strip(), title.strip()))
+    EX = json.load(open(P('ann', 'extras.json'), encoding='utf-8'))
+    E = lambda x: html.escape(str(x or ''))
+    def link(u, t='source'):
+        return f'<a href="{html.escape(u)}" rel="noopener">{t}</a>' if u else ''
+    # signatory ranking
+    sg = EX['sig']; arm = {int(k): v for k, v in (sg.get('ar_match') or {}).items()}
+    ar_by_no = {}
+    for no, name, title in ar_sig:
+        try: ar_by_no[int(no.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')))] = name
+        except ValueError: pass
+    rows = sorted(sg['signatories'], key=lambda x: (x.get('rank') or 999, x['en_no']))
+    app.append('<section class="app" id="app-ranking" data-sec="app-ranking"><h2>The signatories against the letter\'s own standard <span class="sub">The Arabic summary makes "the conditions of ijtihad" the bar for giving a fatwa. "Not shown" means no source found shows that the person meets those conditions; it is not a judgement on anyone\'s learning.</span></h2>')
+    app.append(f'<div class="prose">{sg.get("summary_html","")}</div>')
+    app.append('<div class="filterrow"><input type="search" id="sigq" placeholder="Filter by name, training or verdict" aria-label="Filter signatories"></div>')
+    app.append('<div class="tablewrap"><table class="reftab sigtab"><thead><tr><th>Rank</th><th>Signatory (EN no. / AR name)</th><th>Training</th><th>Meets the bar</th><th>Verdict</th><th></th></tr></thead><tbody>')
+    for x in rows:
+        arn = ar_by_no.get(arm.get(x['en_no'])) or ''
+        mb = {'no': 'not shown', 'unknown': 'unknown', 'yes': 'yes', 'arguably': 'arguably'}.get(x.get('meets_bar'), E(x.get('meets_bar')))
+        app.append(f'<tr><td>{E(x.get("rank") or "–")}</td><td><b>{E(x["name"])}</b> <span class="muted">EN {x["en_no"]}</span><br><span lang="ar" dir="rtl" class="gar">{E(arn)}</span></td><td>{E(x.get("training"))}<br><span class="muted">{E(x.get("tier"))}</span></td><td class="mb mb-{E(x.get("meets_bar"))}">{mb}</td><td>{E(x.get("verdict"))}</td><td>{link(x.get("source_url"))}</td></tr>')
+    app.append('</tbody></table></div>')
+    if sg.get('method_audit'):
+        app.append('<h3>Do the leading signatories keep to their own letter?</h3><dl class="gloss">')
+        for m in sg['method_audit']:
+            app.append(f'<div class="gi"><dt>{E(m["name"])} <span class="gen">EN {E(m["en_no"])}</span></dt><dd>{E(m["finding"])}</dd></div>')
+        app.append('</dl>')
+    if sg.get('baghdadi_html'):
+        app.append(f'<h3>Al-Baghdadi by the same books</h3><div class="prose">{sg["baghdadi_html"]}</div>')
+    app.append('</section>')
+    # critics, silent, on record
+    rc = EX['rec3']
+    app.append('<section class="app" id="app-critics" data-sec="app-critics"><h2>Who objected, who stayed silent, and who contradicted the letter on record</h2>')
+    app.append(f'<div class="prose">{rc.get("summary_html","")}</div>')
+    onr = [n for n in notes if n['cat'] == 'onrecord']
+    if onr:
+        app.append('<h3>Senior scholars on record against the letter\'s claims</h3><ul class="onr">' + ''.join(f'<li><a href="#note-{n["id"]}" class="nlink" data-id="{n["id"]}">{n["num"]}. {E(n["title"])}</a></li>' for n in onr) + '</ul>')
+    if rc.get('conclusion_html'): app.append(f'<div class="prose">{rc["conclusion_html"]}</div>')
+    if rc.get('refused'): app.append(f'<h3>Asked to sign and refused</h3><p>{E(rc["refused"])}</p>')
+    if rc.get('later_signers'): app.append(f'<h3>Later signatories</h3><p>{E(rc["later_signers"])}</p>')
+    app.append('<h3>Open critics of the letter</h3><div class="tablewrap"><table class="reftab"><thead><tr><th>Critic</th><th>Tier</th><th>Position</th><th>What they said</th><th>Date</th><th></th></tr></thead><tbody>')
+    for c in rc.get('critics', []):
+        app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("rank_tier"))}</td><td>{E(c.get("position"))}</td><td>{E(c.get("what_they_said"))}</td><td>{E(c.get("date"))}</td><td>{link(c.get("source_url"))}</td></tr>')
+    app.append('</tbody></table></div>')
+    app.append('<h3>Senior scholars of 2014 who did not sign</h3><div class="tablewrap"><table class="reftab"><thead><tr><th>Scholar</th><th>Office in 2014</th><th>Tier</th><th>Note</th><th></th></tr></thead><tbody>')
+    for c in rc.get('silent', []):
+        app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("office_2014"))}</td><td>{E(c.get("tier"))}</td><td>{E(c.get("note"))}</td><td>{link(c.get("source_url"))}</td></tr>')
+    app.append('</tbody></table></div></section>')
+    # origins
+    ot = list(EX['ef'].get('origins_table', []))
+    for r_ in EX['late'].get('origins_table_add', []):
+        if 'field' in r_:
+            for o in ot:
+                if o['claim'] == r_['claim']: o[r_['field']] = r_['new_value']
+        else: ot.append(r_)
+    app.append('<section class="app" id="app-origins" data-sec="app-origins"><h2>Where the claims come from</h2>')
+    app.append(f'<div class="prose">{EX["ef"].get("origins_summary","")}</div>')
+    app.append('<div class="tablewrap"><table class="reftab"><thead><tr><th>Claim in the letter</th><th>Where</th><th>Earliest source found</th><th>Who spread it</th></tr></thead><tbody>')
+    for o in ot:
+        app.append(f'<tr><td>{E(o.get("claim"))}</td><td>{E(o.get("letter_section"))}</td><td>{E(o.get("earliest_source"))}</td><td>{E(o.get("who_spread_it"))}</td></tr>')
+    app.append('</tbody></table></div></section>')
     # glossary
     app.append('<section class="app" id="app-glossary" data-sec="app-glossary"><h2>Glossary</h2><dl class="gloss">')
     for g in sorted(gloss, key=lambda g: g['translit'].lower().lstrip("'ʿʾ").replace('al-', '')):
@@ -413,7 +476,7 @@ def main():
         dots = ''.join(f'<i class="dot c-{c}"></i>' for c in CATKEYS if cats.get(c))
         tochtml.append(f'<li><a href="#sec-{sec}" data-sec="{sec}"><span class="tn">{("§" + num) if num else ""}</span><span class="tt">{html.escape(te)}</span><span class="tc">{nnum or ""}</span></a></li>')
     tochtml.append('<li class="tocsep"></li>')
-    for aid, lab in (('app-signatories', 'Signatories'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
+    for aid, lab in (('app-ranking', 'Signatories ranked'), ('app-critics', 'Critics and scholars on record'), ('app-origins', 'Where the claims come from'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
         tochtml.append(f'<li><a href="#{aid}" data-sec="{aid}"><span class="tn"></span><span class="tt">{lab}</span><span class="tc"></span></a></li>')
 
     tpl = open(P('template.html'), encoding='utf-8').read()
