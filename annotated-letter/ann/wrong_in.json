@@ -115,8 +115,8 @@
  },
  "aud-f2-prisoners-forbidden": {
   "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a rejected minority view stated as the law",
   "basis": "The Arabic states the same absolute: أما بالنسبة لقتل الأسرى فهو حرام.",
-  "verdict_line": "Wrong in both versions",
   "redline": []
  },
  "aud-f2-single-soldier": {
@@ -990,9 +990,9 @@
   "redline": []
  },
  "rd-qatada-captives": {
-  "wrong_in": "both",
-  "verdict_line": "Omission in both versions: the passage's next lines are left out",
-  "basis": "The Arabic fn. 27 quotes the same Qatāda sentence and stops at the same point as the English.",
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions; the same page records the imam's option, which bears on §8d",
+  "basis": "Both versions quote Qatāda's sentence accurately for the sentence fn. 27 supports; the abrogation view and the imam's option on the same page bear on the separate claim that killing prisoners is forbidden.",
   "redline": []
  },
  "rd-envoy-sequel": {
@@ -1039,7 +1039,7 @@
  },
  "rd-razi-homeland": {
   "wrong_in": "both",
-  "verdict_line": "Context reversed in both versions; both give 8:75 for 8:72",
+  "verdict_line": "Context omitted in both versions; both give 8:75 for 8:72",
   "basis": "The Arabic quotes the same sentence and its fn. 56 also says الآية 75 من سورة الأنفال; the English fn. 56 says 8:75.",
   "redline": [
    {
@@ -1188,14 +1188,14 @@
  },
  "ef-origin-prisoners": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: dislike turned into prohibition",
+  "verdict_line": "Wrong in both versions: a minority view that al-Ṭabarī rejects, given as the law",
   "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same absolute.",
   "redline": []
  },
  "ef-origin-hijra": {
   "wrong_in": "en",
-  "verdict_line": "English only: the Arabic 'not necessarily' leaves room for the classical duty",
-  "basis": "The Arabic summary reads «لا هجرة بالضرورة بعد النبي» ('not necessarily'); the English 'does not require anyone to emigrate anywhere' is an absolute no source read supports.",
+  "verdict_line": "English only: the Arabic 'not necessarily' leaves room for the duty the Ḥanafīs keep",
+  "basis": "The Arabic summary reads «لا هجرة بالضرورة بعد النبي» ('not necessarily'); the English 'does not require anyone to emigrate anywhere' drops the recommendation and the exceptions that even the Ḥanafī reading keeps, and moves the date from the conquest to Mohammed's death.",
   "redline": []
  },
  "ef-origin-intention": {
@@ -1206,7 +1206,7 @@
  },
  "ef-origin-consensus": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: a Muʿtazilī minority rule given as Islam's",
+  "verdict_line": "Wrong in both versions: al-Aṣamm's condition, which al-Māwardī rejects, given as Islam's",
   "basis": "Arabic «تتطلب إجماعاً من المسلمين» and the English 'requires consensus from Muslims' state the same condition.",
   "redline": []
  },
@@ -1414,8 +1414,8 @@
  },
  "rec-onrecord-graves": {
   "wrong_in": "both",
-  "verdict_line": "Shrine protection contradicted on record in both versions",
-  "basis": "The Arabic summary protects مقاماتهم (shrines) as the English does, and the Arabic body argues from the burial في بنيان ملاصق للمسجد.",
+  "verdict_line": "Partly contradicted on record in both versions: structures over graves, not the graves or remains",
+  "basis": "The Arabic summary protects مقاماتهم (shrines) as the English does, and the Arabic body argues from the burial في بنيان ملاصق للمسجد. The rulings cited forbid structures over graves; none permits destroying graves or disinterring remains.",
   "redline": []
  },
  "rec-onrecord-hijra": {
@@ -1426,13 +1426,13 @@
  },
  "late-origin-2-256": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: a modern inference stated as known",
-  "basis": "Arabic «ومن المعلوم ... نزلت بعد فتح مكة» and English 'It is known ... revealed after the Conquest' make the same claim.",
+  "verdict_line": "Wrong in both versions: a weak minority dating stated as known",
+  "basis": "Arabic «ومن المعلوم ... نزلت بعد فتح مكة» and English 'It is known ... revealed after the Conquest' make the same claim; both drop the jizya frame of the reports behind it.",
   "redline": []
  },
  "late-origin-9-13": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: no exegete links 9:13 to 9:29",
+  "verdict_line": "Wrong in both versions: no earlier source found links 9:13 to 9:29",
   "basis": "Arabic «فالمقصود هنا هو من بدأ بمحاربة المسلمين ... (التوبة، ٩: ١٣)» and the English 'parties who pre-emptively attacked Muslims' make the same inference.",
   "redline": []
  },
@@ -1497,9 +1497,15 @@
   "basis": "The Arabic summary forbids نسبة الأفعال المحرمة والفاحشة إلى الله, close to the English; both bodies rest on Q 7:28 (إن الله لا يأمر بالفحشاء), which concerns command."
  },
  "rec-holds-caliphate": {
-  "redline": [],
-  "verdict_line": "Conclusion holds in both versions",
   "wrong_in": "none",
-  "basis": "The Arabic asks the same question (من الذي ولاكم على الأمة؟ هل هي جماعتكم؟) as the English."
+  "verdict_line": "Holds for the route of pledge in both versions",
+  "basis": "The Arabic asks the same question (من الذي ولاكم على الأمة؟ هل هي جماعتكم؟) as the English; the question concerns a group's pledge, and the note adds that conquest is judged differently.",
+  "redline": []
+ },
+ "r4-sum2-arabic-mastery": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; several signatories have no recorded training to meet it",
+  "basis": "EN summary 2 ('without mastery of the Arabic language') and AR «دون إتقان اللغة العربية» state the same rule; the note concerns the signatories' records. The body's Arabic «فهم» against the English 'mastery' is noted, not marked as an error.",
+  "redline": []
  }
 }

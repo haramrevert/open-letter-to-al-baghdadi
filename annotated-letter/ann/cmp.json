@@ -1,0 +1,1207 @@
+[
+ {
+  "id": "cmp-cover-date",
+  "cat": "diff",
+  "severity": 1,
+  "section": "cover",
+  "title": "Arabic cover carries the sermon date, not the letter's",
+  "en": [
+   "24th Dhul-Qi’da 1435 AH / 19th September 2014 CE"
+  ],
+  "ar": [
+   "٦ رمضان ١٤٣٥ هـ"
+  ],
+  "body": "<p>The two covers give different dates. The English cover and both closing lines read 24 Dhu al-Qa'da 1435 / 19 September 2014. The Arabic cover reads <span lang=ar dir=rtl>٦ رمضان ١٤٣٥ هـ الموافق ٢٠١٤/٧/٤م</span> (6 Ramadan 1435 / 4 July 2014), which is the date the letter's own body gives for al-Baghdadi's sermon in the Great Nuri Mosque. The Arabic closing line (AR p. 27) has the September date.</p><p>On its face the Arabic edition is dated before the killings of Foley, Sotloff and Haines that it condemns, about ten weeks before signature. The likeliest explanation is a layout slip. The letter's own date is the same in both versions.</p>",
+  "sources": [
+   "Letter, Arabic PDF p. 1 (cover) and p. 27 (closing line), page images checked"
+  ],
+  "report": "Comparison T1 #1; Audit Part B, Part 1 (Cover / date)"
+ },
+ {
+  "id": "cmp-summary-placement",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Executive summary: front in English, appendix in Arabic",
+  "en": [],
+  "ar": [
+   "مختصر تنفيذي"
+  ],
+  "body": "<p>The two versions are built for different readers. The English opens with the 24 numbered headlines (\"It is forbidden in Islam...\"), on EN pp. 1-2, before any argument. In the Arabic the <span lang=ar dir=rtl>مختصر تنفيذي</span> (executive summary) comes last, on AR pp. 30-31, after the appendix on the saying attributed to Ali.</p><p>The Western reader receives the headlines as the message. The Arabic reader receives a scholarly argument with the headlines as an appendix. The English is laid out as a public-relations document. Several headlines also differ in wording from the Arabic summary (points 1, 12 and 24 are noted separately).</p>",
+  "sources": [
+   "Letter, Arabic PDF pp. 30-31; English PDF pp. 1-2"
+  ],
+  "report": "Comparison T1 #2; Audit Part B, Part 1 (Executive summary)"
+ },
+ {
+  "id": "cmp-sum1-ijtihad",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Learning requirements\" hides the mujtahid standard",
+  "en": [
+   "It is forbidden in Islam to issue fatwas without all the necessary learning requirements"
+  ],
+  "ar": [
+   "إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول"
+  ],
+  "body": "<p>The Arabic sets a far higher bar than the English. It says no one may give a fatwa <span lang=ar dir=rtl>إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول</span>, \"until the mufti has fulfilled the conditions of ijtihad laid down in the books of legal theory\". That is the standard of the mujtahid. The English \"necessary learning requirements\" says nothing of ijtihad.</p><p>The classical schools did not demand ijtihad of every mufti: the muqallid mufti, who relays his school's rulings, exists in every school. Applied to the 126 signatories, the Arabic standard, which the letter spells out in &sect;1 through al-Juwayni's list, would bar most of them. The letter's own method of choosing \"the more merciful\" opinion (&sect;4) is not the method of any school either.</p>",
+  "sources": [
+   "Letter, Arabic summary point 1 (AR p. 30)",
+   "Letter §1, al-Juwayni, al-Burhan, as quoted by the letter"
+  ],
+  "report": "Comparison T1 #3; Audit Part B, Part 1 (Executive summary)"
+ },
+ {
+  "id": "cmp-sum24-hijra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Not necessarily\" becomes \"does not require anyone\"",
+  "en": [
+   "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere."
+  ],
+  "ar": [
+   "لا هجرة بالضرورة بعد النبي"
+  ],
+  "body": "<p>The English turns a hedged Arabic sentence into an absolute. The Arabic summary reads <span lang=ar dir=rtl>لا هجرة بالضرورة بعد النبي ﷺ في الإسلام</span>, \"after Mohammed, emigration is not <i>necessarily</i> an obligation in Islam\". <span lang=ar dir=rtl>بالضرورة</span> leaves room for the classical duty to emigrate from a land where one cannot practise the religion. The English says Islam does not require anyone to emigrate anywhere.</p><p>The classical schools do not hold the English version. Ibn Qudama (Hanbali) writes that the ruling of emigration <span lang=ar dir=rtl>بَاقٍ، لَا يَنْقَطِعُ إلَى يَوْمِ الْقِيَامَةِ. فِي قَوْلِ عَامَّةِ أَهْلِ الْعِلْمِ</span> (\"remains and does not end until the Day of Resurrection, in the view of the generality of scholars\"), and reads \"no emigration after the conquest\" as concerning Mecca once conquered. He records a minority (\"some said\") that held emigration had ended. The Arabic wording is compatible with the majority. The English is not.</p>",
+  "sources": [
+   "Letter, Arabic summary point 24 (AR p. 31)",
+   "Ibn Qudama, al-Mughni 9/294 (shamela.ws/book/8463/4208)"
+  ],
+  "report": "Comparison T1 #4; Audit A, Finding 3"
+ },
+ {
+  "id": "cmp-sum12-slavery",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Arabic dates the end of slavery; English makes it timeless",
+  "en": [
+   "It was abolished by universal consensus."
+  ],
+  "ar": [
+   "لا يجوز الرق في الإسلام بعد انتهائه بالإجماع"
+  ],
+  "body": "<p>The Arabic headline concedes what the English hides. It reads <span lang=ar dir=rtl>لا يجوز الرق في الإسلام بعد انتهائه بالإجماع</span>, \"slavery is not permissible in Islam <i>after its ending</i> by consensus\". The body (&sect;12) dates that consensus to \"more than a hundred years\" ago. A consensus that began about a century ago concedes that the ruling before it was different. The English \"abolished by universal consensus\" reads as a timeless abolition.</p><p>The difference is small, but it runs in one direction, toward the softer English. In usul an ijma' cannot abrogate a text, so even on its own terms a modern consensus does not cancel the Qur'anic and hadith rules on slaves (see the note on &sect;12).</p>",
+  "sources": [
+   "Letter, Arabic summary point 12 (AR p. 30) and §12"
+  ],
+  "report": "Audit Part B, Part 1 (Summary pt 12); Comparison §5.5"
+ },
+ {
+  "id": "cmp-intro-majority",
+  "cat": "diff",
+  "severity": 2,
+  "section": "intro",
+  "title": "\"Most\" scholars becomes \"overwhelming majority\"",
+  "en": [
+   "reflect the opinions of the overwhelming majority of Sunni scholars over the course of Islamic history"
+  ],
+  "ar": [
+   "تعكس آراء أغلب علماء أهل السنة عبر التاريخ الإسلامي"
+  ],
+  "body": "<p>The English inflates the consensus claim. The Arabic says the letter reflects <span lang=ar dir=rtl>آراء أغلب علماء أهل السنة</span>, \"the views of <i>most</i> Sunni scholars\". The English says \"the overwhelming majority\". That is a stronger claim, and the letter never proves either. Several of its central positions (defensive-only jihad, no duty of emigration, the consensus of all Muslims for a caliphate) are shown in the audit to be minority or one-sided readings of the schools' own manuals.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #5"
+ },
+ {
+  "id": "cmp-intro-fabrication",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "A pious hope turned into a claim of diligence",
+  "en": [
+   "Every effort has been made to avoid fabrications and misunderstandings."
+  ],
+  "ar": [
+   "وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم"
+  ],
+  "body": "<p>The English claims a method the Arabic does not. The Arabic reads <span lang=ar dir=rtl>وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم</span>, \"we hope, God willing, that none of this falsely attributes anything to you through fabrication or misunderstanding\". That is a wish. The English \"every effort has been made\" is a claim of due diligence, which the letter does not document anywhere (it names no videos checked, no witnesses, no dates for most of the incidents).</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #6"
+ },
+ {
+  "id": "cmp-intro-quoting",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"Quoting\" vs \"paraphrasing\"; the mosque named only in Arabic",
+  "en": [
+   "you said, paraphrasing Abu Bakr Al-Siddiq (r)"
+  ],
+  "ar": [
+   "مقتبساً من كلام سيدنا أبي بكر الصديق",
+   "الجامع النوري الكبير في الموصل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says al-Baghdadi was <span lang=ar dir=rtl>مقتبساً</span> (\"quoting\") <span lang=ar dir=rtl>سيدنا أبي بكر الصديق</span> (\"our master Abu Bakr al-Siddiq\") and names the place, the Great Nuri Mosque in Mosul. The English says \"paraphrasing\" and names no mosque. The Arabic also uses the honorific <span lang=ar dir=rtl>سيدنا</span> throughout, a register aimed at a traditional Sunni readership. No effect on the argument.</p><p>The sermon date given here, 6 Ramadan 1435 / 4 July 2014, is the date printed on the Arabic cover.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #7; Comparison §4"
+ },
+ {
+  "id": "cmp-intro-mercy",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "Arabic adds a second mercy verse (Q 6:12)",
+  "en": [
+   "Moreover, God has prescribed mercy upon Himself"
+  ],
+  "ar": [
+   "كتب على نفسه الرحمة"
+  ],
+  "body": "<p>Cosmetic. In the passage on Mohammed as \"a mercy to all worlds\", the Arabic adds the wording of Q 6:12, <span lang=ar dir=rtl>كتب على نفسه الرحمة</span> (\"He has prescribed mercy for Himself\"), beside 6:54, and adds that the mercy extends <span lang=ar dir=rtl>وللإنس والجن</span> (\"to humans and jinn\"). Both are absent from the English, which keeps only 6:54 and 7:156. One extra verse, no change in the argument. The Arabic simply makes the same case at greater length, as it does throughout.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 4)"
+  ],
+  "report": "Comparison T1 #8"
+ },
+ {
+  "id": "cmp-s1-idin",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s1",
+  "title": "Q 15:91 turned from Jews and Christians against Muslims",
+  "en": [
+   "those who have reduced the Recitation, to parts"
+  ],
+  "ar": [
+   "عضين"
+  ],
+  "body": "<p>The rendering is supported, the use is not. <span lang=ar dir=rtl>عضين</span> is glossed in Lisan al-'Arab, citing Ibn 'Abbas, as dividing the Qur'an into parts: <span lang=ar dir=rtl>جزؤوه أجزاء … آمنوا ببعضه وكفروا ببعضه</span> (\"they split it into parts... believed in some and disbelieved in some\", 15/68). But Lisan names the people: <span lang=ar dir=rtl>قال ابن عباس: هم اليهود والنصارى الذين جعلوا القرآن عضين</span> (\"Ibn 'Abbas said: they are the Jews and Christians who made the Qur'an into parts\", 12/481). A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an <span lang=ar dir=rtl>كذبا وسحرا وشعرا وكهانة</span> (\"lies, sorcery, poetry and soothsaying\", 13/516).</p><p>On either derivation the verse concerns non-Muslims who rejected the Qur'an. The letter turns it into a rule of method against Muslim jurists who quote verses selectively.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/68, 12/481, 13/516 (Dar Sadir; Shamela 1687)"
+  ],
+  "report": "Comparison T2 (عضين)"
+ },
+ {
+  "id": "cmp-intro-nasiha",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"[Rectifying]\" is added to nasiha",
+  "en": [
+   "Religion is [rectifying] advice"
+  ],
+  "ar": [
+   "الدين النصيحة"
+  ],
+  "body": "<p>The bracketed word is an addition. Lisan al-'Arab, quoting Ibn al-Athir: <span lang=ar dir=rtl>النصيحة كلمة يعبر بها عن جملة هي إرادة الخير للمنصوح له … وأصل النصح: الخلوص</span> (\"nasiha is one word for a whole idea: wanting good for the one advised... the root meaning of nush is purity, sincerity\"). The word means sincere goodwill, not correction. \"Rectifying\" casts the letter as a correction of al-Baghdadi before it begins.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/616 (n-s-h)"
+  ],
+  "report": "Comparison T2 (النصيحة)"
+ },
+ {
+  "id": "cmp-s2-hakimiyya",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s2",
+  "title": "\"Rulership\" loses the target word hakimiyya",
+  "en": [
+   "This proves that the meaning of ‘istikhlaf’ here is not rulership but, rather, dwelling on their land."
+  ],
+  "ar": [
+   "معنى الاستخلاف هنا ليس الحاكمية"
+  ],
+  "body": "<p>The Arabic names an ideology that the English does not. It says istikhlaf here is <span lang=ar dir=rtl>ليس الحاكمية؛ وإنما السكنى في أرضهم</span>, \"not hakimiyya, but living in their land\". <span lang=ar dir=rtl>الحاكمية</span> (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word. The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.</p><p>The linguistic claim itself fails in both versions: see the note on istikhlaf in Lisan al-'Arab and al-Tabari.</p>",
+  "sources": [
+   "Letter, Arabic §2 (AR p. 6)"
+  ],
+  "report": "Comparison T1 #9"
+ },
+ {
+  "id": "cmp-s2-istikhlaf-lexicon",
+  "cat": "false",
+  "severity": 2,
+  "section": "s2",
+  "title": "Istikhlaf does mean making someone ruler",
+  "en": [
+   "It does not mean that they are the rulers of a particular political system.",
+   "There is a difference between ‘khilafah’ and ‘istikhlaf’."
+  ],
+  "ar": [
+   "فهناك فرق بين «الخلافة» و«الاستخلاف»"
+  ],
+  "body": "<p>The letter's linguistic claim is contradicted by the lexicon and by al-Tabari on the verse in question. Lisan al-'Arab: <span lang=ar dir=rtl>واستخلفه: جعله خليفة. والخليفة: الذي يستخلف ممن قبله … والخلافة: الإمارة</span> (\"istakhlafahu: he made him khalifa... the khalifa is the one made successor to whoever came before... and khilafa is rule\").</p><p>The letter argues from al-Tabari's gloss of Q 7:129. On Q 24:55, the verse ISIS invoked, al-Tabari writes: <span lang=ar dir=rtl>ليورثنهم الله أرض المشركين من العرب والعجم، فيجعلهم ملوكها وساستها</span> (\"God will make them inherit the land of the polytheists, Arab and non-Arab, and make them its kings and governors\"). Ibn Kathir on 24:55: <span lang=ar dir=rtl>أي أئمة الناس والولاة عليهم</span> (\"that is, leaders of mankind and rulers over them\").</p><p>Best defence: istikhlaf does not <i>necessarily</i> mean a caliphate in the later technical sense, and on 7:129 al-Tabari does gloss \"succeed them in their land\". That supports \"not necessarily rule\", not \"a difference between khilafa and istikhlaf\". Whether 24:55 can apply to a modern group is a separate question.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 9/83 (shamela.ws/book/1687/4390)",
+   "al-Tabari, Jami' al-bayan 19/208 (shamela.ws/book/43/10928)",
+   "Ibn Kathir, Tafsir 10/263 (shamela.ws/book/1509/4635)"
+  ],
+  "report": "Audit Part B, Part 2 #6; Audit A, Finding 14"
+ },
+ {
+  "id": "cmp-s2-taraduf",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s2",
+  "title": "Taraduf is synonymy, not tautology; footnote overstated",
+  "en": [
+   "According to Ibn Taymiyyah, there is no tautology in the Qur’an",
+   "Tautology in [the Arabic] language is rare and in the Qur’an, it is even rarer or nonexistent."
+  ],
+  "ar": [
+   "لا ترادف في القرآن"
+  ],
+  "body": "<p>Two faults, one of them in both versions. <span lang=ar dir=rtl>ترادف</span> means synonymy (two words with the same meaning), not tautology (saying the same thing twice). The English mistranslates the term in the body and in footnote 5.</p><p>Both versions also overstate their own footnote. The body says that on Ibn Taymiyya's view there is <span lang=ar dir=rtl>لا ترادف</span>, no synonymy in the Qur'an. The footnoted quotation from Majmu' al-Fatawa says synonymy in the Qur'an is <span lang=ar dir=rtl>إما نادر وإما معدوم</span>, \"either rare or non-existent\". The body turns a hedge into an absolute.</p>",
+  "sources": [
+   "Letter §2 and fn. 5 (Ibn Taymiyya, Majmu' al-Fatawa 13/341, as cited by the letter)"
+  ],
+  "report": "Audit Part B, Part 1 (§2 Language)"
+ },
+ {
+  "id": "cmp-s3-albab",
+  "cat": "context",
+  "severity": 1,
+  "section": "s3",
+  "title": "\"People of cores\": a sign the Arabic is the base text",
+  "en": [
+   "But only people of cores remember."
+  ],
+  "ar": [
+   "إنما يتذكر أولوا الألباب"
+  ],
+  "body": "<p>The English here translates <span lang=ar dir=rtl>أولو الألباب</span> word for word (lubb, \"core, kernel\"), a calque that only makes sense from the Arabic. It is one of the signs that the Arabic is the base text and the English a translation adapted for Western readers: the Arabic quotes the classical sources in full with editions, the English often follows Arabic sentence order, and the English adds Western-facing material (the summary moved to the front, YouTube URLs, BBC references, \"aid workers\"). This is an inference, not proved.</p><p>The Arabic is Modern Standard Arabic in the register of an Azhar-style fatwa: classical quotation and munazara formulas (<span lang=ar dir=rtl>فإن قلتم … فالجواب</span>) beside modern calques and a few slips (<span lang=ar dir=rtl>والعراق ليست للعراقيين</span>, with a feminine verb for a masculine noun).</p>",
+  "sources": [
+   "Letter §3 (Q 13:19); Comparison §4"
+  ],
+  "report": "Comparison §4 (Fusha; which came first)"
+ },
+ {
+  "id": "cmp-s4-afw",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s4",
+  "title": "Q 7:199 'afw: the softest sense chosen",
+  "en": [
+   "Indulge [people] with forgiveness, and enjoin kindness"
+  ],
+  "ar": [
+   "خذ العفو"
+  ],
+  "body": "<p>\"Forgiveness\" is one sense of <span lang=ar dir=rtl>العفو</span>, but not the one Lisan al-'Arab gives for this usage: <span lang=ar dir=rtl>والعفو المعروف، والعفو الفضل</span> (\"al-'afw: kindness; al-'afw: surplus\"), that is, what comes easily, what is left over. The letter needs \"forgiveness\" to turn the verse into a rule of method (\"choose the more merciful opinion\"). Even with that rendering, a command to Mohammed about how to treat people is not a rule of legal method for choosing between jurists' opinions.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/74 ('-f-w)"
+  ],
+  "report": "Comparison T2 (العفو)"
+ },
+ {
+  "id": "cmp-s5-ghazali-waqi",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s5",
+  "title": "Al-Ghazali's \"al-waqi'\" means \"what falls in\", not reality",
+  "en": [
+   "As for practicalities that dictate necessities, it is not far-fetched that independent reasoning (ijtihad) may lead to them"
+  ],
+  "ar": [
+   "أما الواقع في رتبة الضرورات فلا بُعد في أن يؤدي إليه اجتهاد"
+  ],
+  "body": "<p>The letter misreads a word, in both versions, and the English hides the misreading. In al-Ghazali's sentence <span lang=ar dir=rtl>أما الواقع في رتبة الضرورات</span>, <span lang=ar dir=rtl>الواقع</span> is a participle: \"[a public interest] that <i>falls</i> within the rank of necessities\". It has nothing to do with \"reality\". The letter files the line under fiqh al-waqi' (\"jurisprudence of reality\") because the word looks the same. The English \"practicalities that dictate necessities\" covers the error by inventing a meaning that fits the heading.</p><p>The sentence is about istislah (unattested public interest), and al-Ghazali's very next sentence is his example: shooting through Muslim captives used as human shields. See the next note.</p>",
+  "sources": [
+   "al-Ghazali, al-Mustasfa 1/420 (as cited by the letter, fn. 11); OpenITI 0505Ghazali.Mustasfa.ShamAY0034180; = Shamela 5459, 1/175 (page link pending)"
+  ],
+  "report": "Comparison T1 #10"
+ },
+ {
+  "id": "cmp-s5-ghazali-cut",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s5",
+  "title": "Al-Ghazali cut before his human-shield example",
+  "en": [
+   "even if there is no specific origin for them",
+   "Al-Ghazali, Al-Mustasfa fi Usul Al-Fiqh, (Vol. 1, p. 420)."
+  ],
+  "ar": [
+   "وإن لم يشهد له أصل معين"
+  ],
+  "body": "<p>The letter stops one clause before al-Ghazali's example, which is a licence to kill innocent Muslims. The passage on the same page continues: <span lang=ar dir=rtl>ومثاله إن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا</span> (\"Its example: if the unbelievers shield themselves with a group of Muslim captives, and if we hold back they will overrun us, conquer the abode of Islam and kill all the Muslims; and if we shoot the shield we kill an inviolable Muslim who has committed no sin\"). He concludes that \"preserving all the Muslims is closer to the law's purpose\", then restricts the licence to a necessity that is <span lang=ar dir=rtl>ضرورة قطعية كلية</span> (certain and affecting all Muslims), and refuses it for a single fortress.</p><p>Internal critique: the letter forbids quoting \"part of a verse... without looking at everything\" (&sect;1), then quotes one line of al-Ghazali, the line that opens the classical case for killing innocent Muslims in war, without the example or the conditions.</p>",
+  "sources": [
+   "al-Ghazali, al-Mustasfa, al-asl al-rabi' (al-istislah), 1/420; OpenITI 0505Ghazali.Mustasfa.ShamAY0034180; = Shamela 5459, 1/175 (page link pending)"
+  ],
+  "report": "Comparison §5.1; Audit A, Finding 12"
+ },
+ {
+  "id": "cmp-s7-ittifaq",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s7",
+  "title": "Arabic claims scholarly agreement the English drops",
+  "en": [
+   "What you have done is unquestionably forbidden (haraam)."
+  ],
+  "ar": [
+   "وما فعلتموه حرام بالاتفاق"
+  ],
+  "body": "<p>The Arabic makes a consensus claim the English leaves out. <span lang=ar dir=rtl>حرام بالاتفاق</span> means \"forbidden <i>by the agreement</i> [of the scholars]\" (ittifaq). The English \"unquestionably forbidden\" is only emphasis.</p><p>The Arabic claim is the stronger one and it is unsupported. The letter's own definition of an envoy is \"people who are sent from one group of people to another\" for reconciliation or to deliver a message. Foley, Sotloff and Haines were kidnapped; nobody sent them to ISIS. The classical rule that envoys are not killed (Ibn Mas'ud's report, which the letter quotes correctly) does not by itself reach them, and no scholarly agreement that it does is cited.</p>",
+  "sources": [
+   "Letter §7 (AR p. 10)"
+  ],
+  "report": "Comparison T1 #11"
+ },
+ {
+  "id": "cmp-s8-hiraba",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "Hiraba, a hadd crime, softened to \"warmongering\"",
+  "en": [
+   "is not jihad at all, but rather, warmongering and criminality"
+  ],
+  "ar": [
+   "ليس جهاداً، بل حرابة وإجرام",
+   "بل حرابة وإجرام"
+  ],
+  "body": "<p>This is the largest legal change in the translation. The Arabic calls ISIS's fighting <span lang=ar dir=rtl>حرابة</span> (hiraba). Hiraba is a defined hadd crime, armed brigandage under Q 5:33, with fixed penalties: killing, crucifixion, amputation of hand and foot from opposite sides, or banishment. To call the fighting hiraba is to classify the fighters as muharibun and to place them under those penalties.</p><p>\"Warmongering\" is a moral word with no legal effect. A Western reader of the English cannot see that the signatories, in Arabic, have put ISIS fighters in the category whose punishment includes crucifixion.</p>",
+  "sources": [
+   "Letter §8 (AR p. 11); Q 5:33"
+  ],
+  "report": "Comparison T1 #12"
+ },
+ {
+  "id": "cmp-s8-greater-jihad",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 25:52: \"great jihad\" against unbelievers, not the ego",
+  "en": [
+   "struggle against them therewith with a great endeavour [lit. a great jihad]",
+   "‘Therewith’ in this verse refers to the Qur’an"
+  ],
+  "ar": [
+   "هنا إشارة إلى القرآن الكريم"
+  ],
+  "body": "<p>The gloss of the pronoun is right; the use of the verse is not. Both versions say <span lang=ar dir=rtl>به</span> (\"therewith\") refers to the Qur'an and then treat the verse as proof of the \"greater jihad\" against the ego. The object of the striving is <span lang=ar dir=rtl>هم</span>, \"them\", the unbelievers named in the same verse, and the verse says <span lang=ar dir=rtl>كبيرا</span> (\"great\"), not <span lang=ar dir=rtl>أكبر</span> (\"greater\").</p><p>Al-Tabari: <span lang=ar dir=rtl>ولكن جاهدهم بهذا القرآن جهادا كبيرا، حتى ينقادوا للإقرار بما فيه من فرائض الله، ويدينوا به ويذعنوا للعمل بجميعه طوعا وكرها</span> (\"strive against them with this Qur'an with a great striving, until they submit to its duties, take it as their religion and yield to acting on all of it, willingly or unwillingly\"). He also records Ibn Zayd, who read <span lang=ar dir=rtl>به</span> as Islam and identified the \"great jihad\" with the harshness verses 9:73 and 9:123: <span lang=ar dir=rtl>هذا الجهاد الكبير</span>. Nothing in al-Tabari connects the verse to the ego.</p><p>Best defence: with <span lang=ar dir=rtl>به</span> as the Qur'an (Ibn 'Abbas), the striving in this Meccan verse is preaching and argument rather than fighting. That reading is old and real, but it shows non-violent jihad against unbelievers, not jihad against the self.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 19/280-281 (shamela.ws/book/43/11004, /11005)"
+  ],
+  "report": "Audit Part B, Part 2 #5"
+ },
+ {
+  "id": "cmp-s8-fitna",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 2:193 fitna is unbelief, not \"sedition\"",
+  "en": [
+   "Fight them till there is no sedition",
+   "jihad is a means to peace, safety and security, and not an end in itself"
+  ],
+  "ar": [
+   "حتى لا تكون فتنة",
+   "فالجهاد وسيلة للسلام والأمن والاطمئنان"
+  ],
+  "body": "<p>The rendering changes the war aim of the verse, and the letter builds on it. \"Sedition\" is a lexical sense of <span lang=ar dir=rtl>فتنة</span>, but not the sense the lexicon and the tafsir give for this verse. Lisan al-'Arab: <span lang=ar dir=rtl>قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة</span> (\"Ibn Sida said: fitna is unbelief. In the Revelation: 'Fight them until there is no fitna'\"). Al-Tabari: <span lang=ar dir=rtl>حتى لا يكون شركٌ بالله، وحتى لا يُعبد دونه أحدٌ، وتضمحلَّ عبادة الأوثان</span> (\"until there is no associating of others with God, until no one is worshipped besides him and idol worship withers away\"), with the same gloss from Qatada, Mujahid, al-Suddi and Ibn 'Abbas.</p><p>On that reading the war ends when shirk ends, which is the opposite of \"a means to peace\". The letter quotes the verse twice (&sect;8 and &sect;8c), in both versions, for exactly that claim.</p><p>Best defence: al-Tabari frames the verse as about \"the polytheists <i>who fight you</i>\", which supports a defensive frame, though not \"sedition\".</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/319 (shamela.ws/book/1687/6880)",
+   "al-Tabari, Jami' al-bayan 3/570 (shamela.ws/book/43/1706)",
+   "Ibn Faris, Maqayis al-Lugha 4/472"
+  ],
+  "report": "Comparison T2 (فتنة); Audit Part B, Part 2 #3"
+ },
+ {
+  "id": "cmp-s8d-taghullu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Do not steal from the spoils\" became \"do not be severe\"",
+  "en": [
+   "Wage war but do not be severe",
+   "and do not loot"
+  ],
+  "ar": [
+   "اغزوا ولا تغلّوا",
+   "ولا تغلل"
+  ],
+  "body": "<p>Mistranslation, and it runs one way. <span lang=ar dir=rtl>ولا تَغُلُّوا</span> is from ghulul, which Lisan al-'Arab defines as <span lang=ar dir=rtl>الخيانة في المغنم خاصة</span>, \"embezzlement from the spoils specifically\" (11/501). \"Be severe\" would need a different root, ghala yaghlu (excess), whose imperative <span lang=ar dir=rtl>تَغْلُوا</span> has no shadda. The letter's Arabic carries the shadda, and the same paragraph renders the same verb in Abu Bakr's orders (<span lang=ar dir=rtl>ولا تغلل</span>) correctly as \"do not loot\".</p><p>Three further points. The letter starts the hadith after <span lang=ar dir=rtl>قاتلوا من كفر بالله</span> (\"fight whoever disbelieves in God\"), the clause naming unbelief as the object of the raid, in a paragraph arguing that jihad is only defensive. Al-Nawawi on the same hadith grades mutilation <span lang=ar dir=rtl>كراهة المثلة</span>, disapproved (makruh), not forbidden, though summary point 18 calls it forbidden. And he limits the ban on killing boys to <span lang=ar dir=rtl>إذا لم يقاتلوا</span>, \"when they do not fight\".</p><p>Best defence: unvocalised, the word can be misread. That explains the error but sits badly with a letter whose second point forbids rulings without mastery of Arabic.</p>",
+  "sources": [
+   "Muslim no. 1731, in al-Nawawi, Sharh Muslim 12/37 (shamela.ws/book/1711/2605)",
+   "Ibn Manzur, Lisan al-'Arab 11/500-501 (shamela.ws/book/1687/5678, /5679)",
+   "al-Nawawi, Sharh Muslim 16/130 (shamela.ws/book/1711/3621)"
+  ],
+  "report": "Audit Part B, Part 2 #1; Part B, Part 1 (§8d)"
+ },
+ {
+  "id": "cmp-s8d-badr",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "English \"only two\"; Arabic \"all who were killed\" were criminals",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr",
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "وجميع مَن قُتلوا هم قادة ومجرمو حرب"
+  ],
+  "body": "<p>The two versions make different claims, and neither survives the sira. The English adds \"only\": two captives at Badr and no others. The Arabic says two at Badr, then <span lang=ar dir=rtl>وجميع مَن قُتلوا هم قادة ومجرمو حرب</span>, \"and all who were killed were leaders and war criminals\". That concedes that more were killed and reclassifies all of them.</p><p>The letter's own preferred sources record more. Ibn Hisham gives a named list of men and women Mohammed ordered killed at the conquest of Mecca <span lang=ar dir=rtl>وإن وجدوا تحت أستار الكعبة</span> (\"even if found beneath the curtains of the Ka'ba\"), including Ibn Khatal's two singing girls, killed because <span lang=ar dir=rtl>كانتا تغنيان بهجاء رسول الله</span> (\"they used to sing satire against the Messenger of God\"). Abu Dawud 2683, under the heading <span lang=ar dir=rtl>باب قتل الأسير ولا يعرض عليه الإسلام</span>, reports the same event (graded hasan by al-Arna'ut). Ibn Hisham also records that 'Uqba asked who would care for his children and was told <span lang=ar dir=rtl>النار</span> (\"the Fire\"). The sources give no trial and no \"war crime\" for the Badr pair.</p>",
+  "sources": [
+   "Ibn Hisham, al-Sira 1/644; 2/409-411 (shamela.ws/book/23833/667, /1146-1148)",
+   "Abu Dawud no. 2683, Arna'ut ed. 4/318-319 (shamela.ws/book/117359/2207)"
+  ],
+  "report": "Comparison T1 #13; Audit Part C, Finding 1"
+ },
+ {
+  "id": "cmp-s8d-dharari",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "Children (dharari) become \"bystanders\"",
+  "en": [
+   "asked about bystanders and women being killed with idolaters"
+  ],
+  "ar": [
+   "سئل عن الذراري من المشركين"
+  ],
+  "body": "<p>The English removes the children from the hadith. The Arabic keeps the word of the report: Mohammed was asked about <span lang=ar dir=rtl>الذراري من المشركين يصابون هم والنساء</span>, \"the children of the polytheists who are struck along with their women\", and said <span lang=ar dir=rtl>هم منهم</span> (\"they are of them\"). Lisan al-'Arab: <span lang=ar dir=rtl>وذرية الرجل: ولده، والجمع الذراري والذريات</span> (\"a man's dhurriyya is his children; plural dharari\"). Al-Qamus: <span lang=ar dir=rtl>الذرية … لنسل الثقلين</span> (\"offspring\"). \"Bystanders\" is not a sense of the word in any of the dictionaries.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/304 (dh-r-r)",
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/40",
+   "Muslim no. 1745 (letter fn. 29)"
+  ],
+  "report": "Comparison T1 #14; Comparison T2 (الذراري)"
+ },
+ {
+  "id": "cmp-s8d-accident",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"They are of them\": not accidental, but foreseen",
+  "en": [
+   "this Hadith refers to the killing of innocents by accident"
+  ],
+  "ar": [
+   "هذا الحديث يشير إلى حالة قتل الأبرياء خطأ"
+  ],
+  "body": "<p>Half true, in both versions. \"Not intentional\" is right; \"accidental\" and \"innocents\" are not. Al-Nawawi titles the chapter <span lang=ar dir=rtl>باب جواز قتل النساء والصبيان في البيات من غير تعمد</span> (\"the permissibility of killing women and children in a night raid without intent\") and explains: <span lang=ar dir=rtl>هم من آبائهم أي لا بأس بذلك لأن أحكام آبائهم جارية عليهم</span> (\"they are of their fathers, i.e. there is no harm in it, since their fathers' rulings apply to them\"). The question was about a planned night attack in which such deaths are foreseen, and the hadith classes the children with their fathers, not as innocents. Al-Nawawi limits it to when they are not targeted <span lang=ar dir=rtl>من غير ضرورة</span> (\"without necessity\"), which leaves room for deliberate killing under necessity. He states the permission as the view of his school, of Malik and of Abu Hanifa.</p><p>Best defence: al-Nawawi does make non-intent the condition, and bombings that aim at civilians fall outside his permission.</p>",
+  "sources": [
+   "al-Nawawi, Sharh Muslim 12/49 (shamela.ws/book/1711/2617)"
+  ],
+  "report": "Audit Part B, Part 2 #8"
+ },
+ {
+  "id": "cmp-s8d-deacons",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed\" moved from footnote into Abu Bakr's words",
+  "en": [
+   "(i.e. armed deacons",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "يعني الشمامسة",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p>Abu Bakr names the target by office, not by arms. The Arabic quotes <span lang=ar dir=rtl>قد اتخذ الشيطان على رؤوسهم مقاعد يعني الشمامسة فاضربوا تلك الأعناق</span> and keeps \"armed\" in footnote 25, where it is visibly the editors' claim. The English puts \"armed\" inside the quotation.</p><p>Al-Qamus: <span lang=ar dir=rtl>والشماس، كشداد: من رؤوس النصارى الذي يحلق وسط رأسه لازما للبيعة</span> (\"a Christian cleric who shaves the middle of his head and is attached to the church\"). Malik's version names the tonsure as the mark: <span lang=ar dir=rtl>فحصوا عن أوساط رؤوسهم من الشعر، فاضرب ما فحصوا عنه بالسيف</span> (\"strike what they shaved with the sword\"). The \"combatant\" reason appears only in a later explanation by Muhammad b. Ja'far b. al-Zubayr (al-Bayhaqi no. 18151): <span lang=ar dir=rtl>ولكن الشمامسة يلقون القتال فيقاتلون</span>.</p><p>Isnad symmetry: al-Bayhaqi's chain runs to Salih b. Kaysan and Malik's to Yahya b. Sa'id, neither of whom witnessed Abu Bakr; Malik's carries the hedge <span lang=ar dir=rtl>فزعموا</span>. The letter relies on this disconnected report while rejecting \"sent with the sword\" for a weak chain. (Narrator dates are from the audit's general knowledge, not checked on a page.)</p>",
+  "sources": [
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/552",
+   "al-Bayhaqi, al-Sunan al-kubra ('Ilmiyya) 9/153, nos. 18150-18151 (shamela.ws/book/7861/20650, /20651)",
+   "Malik, al-Muwatta' (al-A'zami) 3/635-636, no. 1627 (shamela.ws/book/28107/2044)"
+  ],
+  "report": "Comparison T1 #15; Comparison T2 (الشمامسة); Audit Part B, Part 2 #7"
+ },
+ {
+  "id": "cmp-s8d-harsh",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "9:123 \"during war\", but a standing duty in al-Tabari",
+  "en": [
+   "this is during war, not after it",
+   "O you who believe, fight those of the disbelievers who are near to you"
+  ],
+  "ar": [
+   "فهذا أثناء القتال وليس بعده"
+  ],
+  "body": "<p>Partly defensible, but the letter's wider use of 9:123 runs against the tafsir it relies on elsewhere. Al-Tabari ties the harshness to <span lang=ar dir=rtl>هؤلاء الكفار الذين تقاتلونهم</span> (\"these unbelievers whom you fight\"), which supports \"during war\". But in &sect;8c the letter uses 9:123 to show that the aims of jihad were limited to Arabia and fulfilled there. Al-Tabari reads it as a standing duty after the conquests: <span lang=ar dir=rtl>فإن الفرض على أهل كل ناحية، قتال من وليهم من الأعداء دون الأبعد منهم</span> (\"the duty on the people of every region is to fight the enemies nearest them\"). Ibn Zayd, quoted by al-Tabari on 25:52, calls 9:73 and 9:123 \"the great jihad\".</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 14/574-576 (shamela.ws/book/43/8145, /8146, /8147)"
+  ],
+  "report": "Audit Part B, Part 2 #9"
+ },
+ {
+  "id": "cmp-s8d-tulaqa",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s8",
+  "title": "Tulaqa': spared captives, not simply \"free\"",
+  "en": [
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p>\"Free\" hides a legal status. Lisan al-'Arab: <span lang=ar dir=rtl>والطلقاء: الأسراء العتقاء … هم الذين خلى عنهم يوم فتح مكة وأطلقهم فلم يسترقهم</span> (\"captives set free... those he released at the conquest of Mecca and did not enslave\"). The Meccans were addressed as captives who could have been enslaved and were spared as a favour.</p><p>Lisan adds a second gloss: <span lang=ar dir=rtl>والطلقاء: الذين أدخلوا في الإسلام كرها؛ حكاه ثعلب</span> (\"those brought into Islam by force, as Tha'lab reports\"). That cuts against the letter's &sect;13 on compulsion. The conquest itself is also not \"pure amnesty\": Mohammed excluded a named list from the pardon (see the note on Badr).</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 10/227 (t-l-q)"
+  ],
+  "report": "Comparison T2 (الطلقاء)"
+ },
+ {
+  "id": "cmp-s9a-asl",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Al-asl, a rebuttable presumption, made \"quintessential\"",
+  "en": [
+   "Quintessentially in Islam, anyone who says"
+  ],
+  "ar": [
+   "الأصل في الإسلام هو أن من قال"
+  ],
+  "body": "<p>The English turns a technical presumption into a near-absolute bar. <span lang=ar dir=rtl>الأصل</span> is the usul term for a default that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" is accepted by every school, the strictest included, and it leaves the nullifiers of Islam (nawaqid) in force: words or acts that the schools hold take a person out of Islam. \"Quintessentially\" reads as a statement about the essence of Islam, and so as a near-absolute ban on takfir of anyone who has said the shahada.</p>",
+  "sources": [
+   "Letter §9a (AR p. 15)"
+  ],
+  "report": "Comparison T1 #16"
+ },
+ {
+  "id": "cmp-s9a-tabayyanu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s9",
+  "title": "Q 4:94 \"verify\" glossed as \"just ask them\"",
+  "en": [
+   "The meaning of ‘be discriminating’ in the above verse is to ask them: ‘Are you Muslims?’"
+  ],
+  "ar": [
+   "أي اسألوهم هل هم مسلمون"
+  ],
+  "body": "<p>The rendering is fair; the gloss narrows the word, in both versions. Lisan al-'Arab: <span lang=ar dir=rtl>التبيين التثبت في الأمر والتأني فيه</span> (\"tabyin is verifying a matter and taking one's time over it\"), noting the variant reading <span lang=ar dir=rtl>فتثبتوا</span> (\"make sure\"). Al-Tabari: <span lang=ar dir=rtl>فتأنوا في قتل من أشكل عليكم أمره</span> (\"take your time over killing anyone whose status is unclear to you\"). Asking is one possible way of verifying, not the meaning of the verb.</p><p>The rule that a profession of Islam is taken at face value comes from the next clause, <span lang=ar dir=rtl>ولا تقولوا لمن ألقى إليكم السلام لست مؤمنا</span>, and al-Tabari supports it. What the letter leaves out is his frame: a rule for men <span lang=ar dir=rtl>إذا سرتم مسيرا لله في جهاد أعدائكم</span> (\"marching in jihad against your enemies\"), which permits killing <span lang=ar dir=rtl>من علمتموه يقينا حربا لكم</span> (\"one you know for certain to be at war with you\"). The comparison report judges the gloss as running against the word; the audit judges it defensible but narrowed.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/68, 12/295",
+   "al-Tabari, Jami' al-bayan 9/70 (shamela.ws/book/43/4745)",
+   "al-Wahidi, al-Basit 7/41 (shamela.ws/book/13231/3677)"
+  ],
+  "report": "Comparison T2 (فتبيّنوا, السلام); Audit Part B, Part 2 #4"
+ },
+ {
+  "id": "cmp-s9b-salam",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s9",
+  "title": "Q 4:90 is about enemies who surrender, not converts",
+  "en": [
+   "God ﷻ has warned, in the strongest terms, against killing anyone who verbally declares his Islam"
+  ],
+  "ar": [
+   "وألقوا إليكم السلم"
+  ],
+  "body": "<p>Misapplied in both versions. Lisan al-'Arab: <span lang=ar dir=rtl>والسلم: الاستسلام … كقوله تعالى: وألقوا إليكم السلم، أي الانقياد</span> (\"salam is surrender... as in 'and they offer you salam', i.e. submission\"). The verse concerns enemies who withdraw, stop fighting and surrender. It says nothing about people who declare Islam. \"Offer you peace\" is an acceptable rendering; using the verse as a warning against killing anyone who professes Islam is not.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 12/293 (s-l-m)"
+  ],
+  "report": "Comparison T2 (السَّلَم Q 4:90)"
+ },
+ {
+  "id": "cmp-s9b-daesh",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Daesh\" in Arabic, the formal name in English",
+  "en": [
+   "affiliated with what was known at the time as the Islamic State in Iraq and the Levant (ISIL)"
+  ],
+  "ar": [
+   "داعش"
+  ],
+  "body": "<p>Cosmetic. The Arabic says Shaker Wahib was <span lang=ar dir=rtl>المنتمي لـ\"داعش\" (في حينها)</span>, using the derogatory acronym the group rejects. The English uses the formal name. The Arabic also adds <span lang=ar dir=rtl>(في حينها)</span>, \"as it was then\", since the video predates the declaration of the caliphate and the change of name. The English renders that by \"what was known at the time as\". No change in the argument; the difference is one of tone toward the group, sharper in Arabic.</p>",
+  "sources": [
+   "Letter §9b (AR p. 16)"
+  ],
+  "report": "Comparison T1 #20"
+ },
+ {
+  "id": "cmp-s9c-deeds",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Rule for disputed deeds made a rule for all deeds",
+  "en": [
+   "only the person himself or herself may interpret their own deeds",
+   "particularly when there is a difference of opinion among Muslims regarding that particular deed"
+  ],
+  "ar": [
+   "إذا كان عملاً عليه اختلاف بين المسلمين"
+  ],
+  "body": "<p>Here the English is the more extreme version. The Arabic reads <span lang=ar dir=rtl>ولا يجوز أن يُفسَّر مقتضى عمل بتفسير غير صاحب هذا العمل إذا كان عملاً عليه اختلاف بين المسلمين</span>: no one but the doer may say what a deed implies <i>when</i> the deed is disputed among Muslims. For deeds agreed to be kufr, judgement by others stands. The English makes the ban general and turns the condition into \"particularly when\".</p><p>Taken at its word, the English would abolish judging apostasy by acts altogether, which no school holds. The Hanafi Ibn Nujaym, for one, records that words of kufr said knowingly make one a kafir <span lang=ar dir=rtl>عند الكل</span> (\"according to all\").</p>",
+  "sources": [
+   "Letter §9c (AR p. 17, page image checked)",
+   "Ibn Nujaym, al-Bahr al-ra'iq 5/134 (shamela.ws/book/12227/1706)"
+  ],
+  "report": "Comparison T1 #17; Audit Part B, Part 1 (§9); Audit A, Finding 4"
+ },
+ {
+  "id": "cmp-s9c-doubt",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "English reverses \"who doubts\" into \"who do not doubt\"",
+  "en": [
+   "it is forbidden to declare people who do not doubt the disbelief of others"
+  ],
+  "ar": [
+   "ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم"
+  ],
+  "body": "<p>The English says the opposite of the Arabic. The Arabic: <span lang=ar dir=rtl>ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم</span>, \"it is not permissible to declare a kafir someone who <i>casts doubt</i> on others' kufr, or who does not declare them kafir\". The English says people \"who <i>do not</i> doubt\", and the sentence stops making sense.</p><p>The Arabic is aimed at the third of Muhammad ibn 'Abd al-Wahhab's nullifiers of Islam: whoever does not declare the mushrikun kafir, or doubts their kufr, is himself a kafir. That is why the next paragraph mentions his books. This is a translation error, not a change of doctrine. (The wording of the nullifier is given from memory in the comparison report, not checked in his text.)</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #18; Audit Part B, Part 1 (§9 last rule)"
+ },
+ {
+  "id": "cmp-s9c-ibnabdalwahhab",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Al-Shaykh\" for Ibn 'Abd al-Wahhab in Arabic only",
+  "en": [
+   "the books of Muhammad bin Abdel-Wahhab"
+  ],
+  "ar": [
+   "كتب الشيخ محمد عبد الوهاب"
+  ],
+  "body": "<p>A difference of tone. The Arabic gives him the title <span lang=ar dir=rtl>الشيخ</span>, a gesture of respect toward a Wahhabi-leaning Arabic readership, and drops <span lang=ar dir=rtl>بن</span> (a slip: the name should read Muhammad ibn 'Abd al-Wahhab). The English is neutral. The Arabic avoids attacking him by name even as it argues against his third nullifier. The comparison report lists the missing <span lang=ar dir=rtl>بن</span> among the Arabic text's slips.</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #19; Comparison §4"
+ },
+ {
+  "id": "cmp-s10-saghirun",
+  "cat": "translation",
+  "severity": 3,
+  "section": "s10",
+  "title": "Q 9:29 \"humbled\" softened to \"readily being subdued\"",
+  "en": [
+   "until they pay the jizya tribute, readily being subdued",
+   "levied while the subjects are ‘readily being subdued’"
+  ],
+  "ar": [
+   "عن يد وهم صاغرون"
+  ],
+  "body": "<p>Softened, and the letter's theory of \"two kinds of jizya\" rests on the softening. All three classical dictionaries give \"abased, humiliated\" for <span lang=ar dir=rtl>صاغرون</span>. Lisan al-'Arab: <span lang=ar dir=rtl>والصغار، بالفتح: الذل والضيم … والصاغر: الراضي بالذل والضيم</span> (\"saghar is abasement and injury... the saghir is one content with abasement\"), and on the verse <span lang=ar dir=rtl>أي أذلاء</span> (\"i.e. abased\"). Maqayis: a root <span lang=ar dir=rtl>يدل على قلة وحقارة</span> (\"denoting smallness and contempt\"). Al-Tabari: <span lang=ar dir=rtl>وهم أذلاء مقهورون</span> (\"abased and subjugated\").</p><p>\"Readily\", if it renders <span lang=ar dir=rtl>عن يد</span>, asserts willingness where al-Tabari says the phrase is used of anyone who pays one who overpowers him, <span lang=ar dir=rtl>طائعا له أو كارها</span> (\"willingly or unwillingly\"). Lisan gives first <span lang=ar dir=rtl>عن ذل … عن قهر وذل واستسلام</span> (\"from abasement... by subjugation and surrender\"). Al-Tabari also reports that the verse came with the order to make war on the Byzantines, which led to Tabuk, against the letter's claim that it targets those who \"pre-emptively attacked Muslims\".</p><p>Best defence: al-Shafi'i, recorded in Lisan, glossed saghar as <span lang=ar dir=rtl>يجري عليهم حكم المسلمين</span> (\"the rule of the Muslims is applied to them\"), which supports \"subdued\" without humiliation. It does not support \"readily\".</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/459 (shamela.ws/book/1687/2419); 15/424",
+   "al-Fayruzabadi, al-Qamus 1/425",
+   "Ibn Faris, Maqayis 3/290",
+   "al-Tabari, Jami' al-bayan 14/199-200 (shamela.ws/book/43/7765, /7766)"
+  ],
+  "report": "Comparison T1 #21; Comparison T2 (صاغرون, عن يد); Audit Part B, Part 2 #2"
+ },
+ {
+  "id": "cmp-s11-yazidi-tashbih",
+  "cat": "false",
+  "severity": 2,
+  "section": "s11",
+  "title": "\"Treat them as\" People of the Book means they are not",
+  "en": [
+   "Thus they are People of the Scripture.",
+   "It is obligatory to consider Yazidis as People of the Scripture."
+  ],
+  "ar": [
+   "وبالتالي هم أهل كتاب"
+  ],
+  "body": "<p>The conclusion contradicts the wording of the letter's own proof-text, in both versions. The argument runs: Yazidis are Magians; Mohammed said <span lang=ar dir=rtl>سنّوا بهم سنة أهل الكتاب</span> (\"treat them as the People of the Book are treated\"); <span lang=ar dir=rtl>وبالتالي هم أهل كتاب</span> (\"therefore they are People of the Book\"). A command to treat X like Y presupposes that X is not Y (<span lang=ar dir=rtl>المشبَّه غير المشبَّه به</span>). The summary then makes it an obligation (\"it is obligatory to consider\") on the strength of a report that denies the premise. The claim that Yazidis are Magians is asserted without a source.</p><p>Internal critique. The comparison report adds, from memory and not checked in the schools' books, that the schools taking jizya from Magians still forbid marrying their women and eating their slaughter, which is why the report has to say \"treat them as\".</p>",
+  "sources": [
+   "Letter §11 and summary point 11 (AR p. 19)"
+  ],
+  "report": "Comparison §5.2; Audit A, Finding 9"
+ },
+ {
+  "id": "cmp-s11-mukadhdhib",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s11",
+  "title": "Mukadhdhib is \"one who denies\", not an agnostic",
+  "en": [
+   "as well as on unbelievers and agnostics"
+  ],
+  "ar": [
+   "أو جاحد أو مكذب"
+  ],
+  "body": "<p>Minor mistranslation in the al-Qurtubi quotation. <span lang=ar dir=rtl>مكذّب</span> is one who calls the message a lie, an active denier. \"Agnostic\" (one who does not claim to know) is a modern category with a different meaning. The quoted passage, <span lang=ar dir=rtl>تؤخذ الجزية من كل عابد وثن أو نار أو جاحد أو مكذب</span>, is about who pays jizya, so the change does not affect the letter's argument, but it shows the English adapting terms to a modern reader.</p>",
+  "sources": [
+   "Letter §11, quoting al-Qurtubi, Tafsir 8/110 (fn. 44); AR p. 19, page image checked"
+  ],
+  "report": "Audit Part B, Part 1 (§11)"
+ },
+ {
+  "id": "cmp-s12-sabaya",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s12",
+  "title": "Sabaya (war captives) rendered \"concubines\"",
+  "en": [
+   "you have taken women as concubines"
+  ],
+  "ar": [
+   "واتخذتم من النساء سبايا"
+  ],
+  "body": "<p>The two versions name different acts. Lisan al-'Arab: <span lang=ar dir=rtl>السبي والسباء: الأسر … من نسوة سبايا</span> (\"sabi: taking captive... women captives are sabaya\"). A concubine is a <span lang=ar dir=rtl>سُرّيّة</span>: <span lang=ar dir=rtl>والسرية: الجارية المتخذة للملك والجماع</span> (\"a slave woman kept as property and for intercourse\").</p><p>The Arabic names the act of enslavement by capture in war, which is the classical route into slavery and the act the Qur'an and the fiqh manuals regulate. The English names a later domestic and sexual status. The Arabic reader is told ISIS took captives; the English reader is told ISIS took concubines. Neither version tells the reader that the classical law permitted both: Muslim no. 1456 reports that when Companions hesitated to have intercourse with captive women (<span lang=ar dir=rtl>سبايا</span>) whose husbands were alive, Q 4:24 made them lawful once their waiting period was over.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 14/367 (s-b-y); 4/358 (s-r-r)",
+   "Muslim no. 1456 (shamela.ws/book/1727/3535)",
+   "Letter §12 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #22; Comparison T2 (سبايا / سُرّيّة); Audit A, Finding 10"
+ },
+ {
+  "id": "cmp-s12-tashawwuf",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"The Law longed to be rid of\" is a manumission maxim",
+  "en": [
+   "You have resuscitated something that the Shari’ah has worked tirelessly to undo and has been considered forbidden by consensus for over a century.",
+   "Indeed all the Muslim countries in the world are signatories of anti-slavery conventions."
+  ],
+  "ar": [
+   "تشوّف الشرع إلى الخلاص منه ومحرم بالإجماع من نحو مائة سنة وبتوقيع جميع الدول الإسلامية على معاهدات منع الرق"
+  ],
+  "body": "<p>The Arabic says more than the English, and what it says weakens the claim. <span lang=ar dir=rtl>تشوّف الشرع إلى الخلاص منه</span> (\"the Law longed to be rid of it\") echoes the classical maxim that the Lawgiver favours freedom (<span lang=ar dir=rtl>الشارع متشوف إلى الحرية</span>). That maxim, used for instance by Bahram on Khalil, encourages manumission inside a lawful system of slavery whose rules the manuals of every school set out. It is not abolition. \"Worked tirelessly to undo\" overstates even the maxim.</p><p>The Arabic also grounds the consensus <span lang=ar dir=rtl>وبتوقيع جميع الدول الإسلامية</span>, \"by the signing of anti-slavery treaties by all Muslim states\". In usul, ijma' is the agreement of the mujtahids, not of governments, and it cannot abrogate a text. Ibn Qudama: <span lang=ar dir=rtl>ولا ينسخ بالإجماع: لأن النسخ إنما يكون لنص</span> (\"nothing is abrogated by consensus, because abrogation is only of a text\"). A consensus dated a hundred years back concedes thirteen centuries of the opposite.</p>",
+  "sources": [
+   "Letter §12 (AR p. 20)",
+   "Ibn Qudama, Rawdat al-nazir 1/265 (shamela.ws/book/12010/283)"
+  ],
+  "report": "Comparison T1 #23; Comparison §5.5; Audit A, Finding 10"
+ },
+ {
+  "id": "cmp-s12-freed-all",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"Freed all\" in the body; \"some\" in Ibn Kathir",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him",
+   "The Prophet ﷺ freed male and female slaves ... and after the Prophet ﷺ died, there were absolutely no slaves of his to be inherited."
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه",
+   "من إمائه وعبيده"
+  ],
+  "body": "<p>The body overstates its own footnote, and only the Arabic shows it. The body says Mohammed <span lang=ar dir=rtl>أعتق كل عبد وأمّة</span>, freed \"every male and female slave\". Footnote 45 quotes Ibn Kathir: <span lang=ar dir=rtl>وأعتق ﷺ من إمائه وعبيده … إلا أنه لم يخلف من ذلك شيئاً يورث عنه قطعاً</span>. The <span lang=ar dir=rtl>مِن</span> is partitive: \"he freed <i>some</i> of his slave women and slaves... but he certainly left none of them to be inherited\". The English footnote, \"freed male and female slaves\", drops the partitive and so matches the body. Leaving no slave at death (which al-Bukhari no. 2739 does report) is a different claim from freeing all. Muslim no. 1602 reports that Mohammed bought a slave who had pledged to emigrate <span lang=ar dir=rtl>فاشتراه بعبدين أسودين</span> (\"for two black slaves\").</p>",
+  "sources": [
+   "Letter §12 and fn. 45, citing Ibn Kathir, al-Bidaya wa-l-nihaya 5/284 (AR p. 20)",
+   "al-Bukhari no. 2739 (shamela.ws/book/735/4393)",
+   "Muslim no. 1602 (shamela.ws/book/1727/4047)"
+  ],
+  "report": "Comparison T1 #24; Audit Part C, Finding 7"
+ },
+ {
+  "id": "cmp-s13-private",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s13",
+  "title": "Objection to coercion in private devotion made general",
+  "en": [
+   "You also coerce everyone living under your control in every matter, great or small, even in matters which are between the individual and God"
+  ],
+  "ar": [
+   "على كل صغيرة وكبيرة هي بين العبد وربه"
+  ],
+  "body": "<p>The English widens the objection. The Arabic objects to coercing people <span lang=ar dir=rtl>على كل صغيرة وكبيرة هي بين العبد وربه</span>, \"in every matter, small or large, <i>that lies between the servant and his Lord</i>\". It condemns coercion in private devotion and leaves untouched the classical hisba over public acts (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler. The English adds \"even in\", which turns it into an objection to coercion in every matter, private devotion included as the extreme case.</p>",
+  "sources": [
+   "Letter §13 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #25"
+ },
+ {
+  "id": "cmp-s13-jabr",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s13",
+  "title": "Ajbara (compel) rendered \"obliged\"",
+  "en": [
+   "He would have obliged them over the minutest details of His religion"
+  ],
+  "ar": [
+   "لأجبر الناس على أدق تفاصيل دينه"
+  ],
+  "body": "<p>The English changes the theological term. <span lang=ar dir=rtl>أجبر</span> comes from the root j-b-r, jabr (compulsion), the key term of the qadar debate: had God wanted this, he would have <i>compelled</i> people against their will (<span lang=ar dir=rtl>رغماً عنهم</span>). \"Obliged\" belongs to taklif, the imposing of legal duties, a different concept. In fact God, on the tradition's own account, has obliged people to every detail of his religion; the Arabic says he has not forced them, which is a different point.</p>",
+  "sources": [
+   "Letter §13 (AR p. 21)"
+  ],
+  "report": "Comparison T1 #26"
+ },
+ {
+  "id": "cmp-s16-qaswa",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s16",
+  "title": "Hudud not applied \"in hardship\" vs \"in a cruel manner\"",
+  "en": [
+   "they are not to be applied in a cruel manner"
+  ],
+  "ar": [
+   "فلا تطبق في ظروف القسوة"
+  ],
+  "body": "<p>The English turns a rule about <i>when</i> hudud apply into a rule about <i>how</i>. The Arabic reads <span lang=ar dir=rtl>واستيفاء شروط الوجوب، فلا تطبق في ظروف القسوة</span>, \"once the conditions that make them due are met; they are not applied in <i>circumstances</i> of harshness\": famine, destitution, as in 'Umar's famine year, which the next sentence cites. \"Not in a cruel manner\" is a rule about the way the penalty is carried out, and says nothing about suspending it.</p><p>The comparison report rates this a change in the ruling's scope. The audit's Part B calls the Arabic ambiguous and the change minor. Both agree the English picks the reading the next sentence does not support.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22)"
+  ],
+  "report": "Comparison T1 #27; Audit Part B, Part 1 (§16)"
+ },
+ {
+  "id": "cmp-s16-famine",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s16",
+  "title": "'Umar's famine year: theft only, \"lifted\" vs \"suspended\"",
+  "en": [
+   "Omar ibn Al-Khattab suspended the hudud during a famine"
+  ],
+  "ar": [
+   "وعمر ابن الخطاب رفع الحدود في عام المجاعة"
+  ],
+  "body": "<p>Both versions generalise. The report about 'Umar's famine year concerns the penalty for theft, not all hudud; both versions say \"the hudud\". The Arabic <span lang=ar dir=rtl>رفع</span> (\"lifted\") is also stronger than the English \"suspended\". Neither changes the argument much, but both turn one ruling on theft in hunger into a general licence. \"Suspended\" suggests a pause in enforcement; \"lifted\" suggests the penalties were removed for that year.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22)"
+  ],
+  "report": "Comparison T1 #28"
+ },
+ {
+  "id": "cmp-s16-shubha",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s16",
+  "title": "Shubha is a defined category, not \"any doubt\"",
+  "en": [
+   "if there is any doubt whatsoever, the hudud punishment cannot be implemented"
+  ],
+  "ar": [
+   "إذا وجد أي شك فلا يطبق الحد"
+  ],
+  "body": "<p>Overstated in both versions. The maxim that hudud are averted by shubuhat is real, but <span lang=ar dir=rtl>شبهة</span> is a technical category in the fiqh manuals, with defined kinds. It is not \"any doubt whatsoever\" (<span lang=ar dir=rtl>أي شك</span>). The letter states it as a general rule that would make hudud almost impossible, which is not how the schools apply it. (The comparison report notes this point without a full source check in that pass.)</p>",
+  "sources": [
+   "Letter §16"
+  ],
+  "report": "Comparison §5.5"
+ },
+ {
+  "id": "cmp-s17-knives",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s17",
+  "title": "The objection is to knives, not to beheading",
+  "en": [
+   "You have decapitated people with knives, which is one of the cruellest forms of torture"
+  ],
+  "ar": [
+   "وقطع الرؤوس بالسكاكين هو من أشد أنواع التعذيب"
+  ],
+  "body": "<p>Both versions place the wrong in the instrument. The sentence condemns <span lang=ar dir=rtl>قطع الرؤوس بالسكاكين</span>, \"cutting off heads <i>with knives</i>\", as torture. Beheading as such, the classical method of execution in the fiqh manuals, is left untouched. A reader of the English may take the letter to condemn beheading; it does not. (Noted in the comparison report, not fully sourced in that pass.)</p>",
+  "sources": [
+   "Letter §17 (AR p. 22)"
+  ],
+  "report": "Comparison §5.5"
+ },
+ {
+  "id": "cmp-s18-hujja",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s18",
+  "title": "\"The conclusive proof against Islam\" became \"a stick\"",
+  "en": [
+   "You have given the world a stick with which to beat Islam"
+  ],
+  "ar": [
+   "وأعطيتم للعالم الحجة البالغة ضد الإسلام"
+  ],
+  "body": "<p>The Arabic concedes far more than the English. <span lang=ar dir=rtl>الحجة البالغة</span> is the Qur'anic phrase (Q 6:149) for a decisive, conclusive proof. The Arabic says ISIS has handed the world the conclusive argument against Islam. The English \"a stick with which to beat Islam\" turns this into an unfair weapon in the hands of Islam's enemies, which is the opposite rhetorical effect.</p>",
+  "sources": [
+   "Letter §18 (AR p. 22); Q 6:149"
+  ],
+  "report": "Comparison T1 #29"
+ },
+ {
+  "id": "cmp-s20-masjid",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s20",
+  "title": "\"Masjid\" over graves hidden as \"a place of worship\"",
+  "en": [
+   "We will verily set up over them, a place of worship"
+  ],
+  "ar": [
+   "لنتخذن عليهم مسجدا"
+  ],
+  "body": "<p>The English hides the word that ties the letter's proof-text to a hadith that condemns it. Q 18:21 reads <span lang=ar dir=rtl>لنتخذن عليهم مسجدا</span>, \"we will surely build a <i>masjid</i> over them\". Bukhari records, as a chapter heading before no. 437: <span lang=ar dir=rtl>لعنة الله على اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد</span> (\"God's curse on the Jews and Christians: they took the graves of their prophets as masjids\"). The letter never quotes it.</p><p>So the verse the letter cites for building over graves describes, in its key word, the very practice the hadith curses. \"Place of worship\" keeps the English reader from seeing this. In the verse the speakers are \"those who prevailed over their affair\", whose act is reported, not commanded.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Salat, heading before no. 437",
+   "Letter §20 (AR p. 23)"
+  ],
+  "report": "Comparison T1 #30"
+ },
+ {
+  "id": "cmp-s21-bawah",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s21",
+  "title": "Kufr bawah: consensus moved from the act to the person",
+  "en": [
+   "disbelief that he himself admits to openly and where all Muslims are in consensus regarding such a person being a non-Muslim"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به"
+  ],
+  "body": "<p>The English raises an already raised bar. The Arabic: <span lang=ar dir=rtl>أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به</span>, kufr he has openly admitted, of a kind on which Muslims agree by consensus <i>that it is kufr</i>. In the English the consensus is about the <i>person</i> being a non-Muslim, a test that can hardly ever be met.</p><p>Both versions add a condition the hadith lacks. Lisan al-'Arab: <span lang=ar dir=rtl>إلا أن يكون كفرا بواحا أي جهارا</span> (\"i.e. public\"). Ibn Hajar, quoting al-Khattabi: bawah means <span lang=ar dir=rtl>ظاهرا باديا</span> (\"manifest, evident\"), and \"proof from God\" means <span lang=ar dir=rtl>نص آية أو خبر صحيح لا يحتمل التأويل</span> (\"a verse or sound report that admits no other interpretation\"). Bawah describes how visible the act is, not a confession. Both versions also state only the prohibition. The view Ibn Hajar reports as correct is that once the ruler commits kufr <span lang=ar dir=rtl>فيجب الخروج عليه</span>: rebellion becomes <i>obligatory</i>.</p><p>Best defence: \"admits no interpretation\" is close to a consensus test, and Ibn Hajar bars rebellion while the act admits interpretation. The self-admission condition has no support in the passages read.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/416 (b-w-h)",
+   "Ibn Hajar, Fath al-Bari 13/8 (shamela.ws/book/1673/7439)",
+   "al-Bukhari, kufr bawah hadith, before no. 7057"
+  ],
+  "report": "Comparison T1 #31; Comparison T2 (بَواح); Audit Part B, Part 2 #10"
+ },
+ {
+  "id": "cmp-s21-sultaniyya",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s21",
+  "title": "Al-ahkam al-sultaniyya rendered \"matters of sovereignty\"",
+  "en": [
+   "the implementation of Shari’ah is restricted due to matters of sovereignty on which national security depends, and this is permissible"
+  ],
+  "ar": [
+   "أحكام سلطانية مبنية على تحقيق أمن البلد وهذا جائز"
+  ],
+  "body": "<p>The Arabic uses a classical term the English replaces with modern political language. <span lang=ar dir=rtl>الأحكام السلطانية</span> is a classical genre of siyasa law, best known as the title of al-Mawardi's book on government. The Arabic places the restriction of Sharia rulings by modern states inside classical authority: governmental ordinances of the kind the jurists recognised. \"Matters of sovereignty on which national security depends\" is the vocabulary of the modern state and carries no such claim.</p><p>In both versions the sentence declares it permissible for a state to restrict Sharia rulings, in the section that also says a ruler who \"prevents the Shari'ah from being practiced at all\" is a kafir.</p>",
+  "sources": [
+   "Letter §21 (AR p. 24)"
+  ],
+  "report": "Comparison T1 #32"
+ },
+ {
+  "id": "cmp-s22-umar-taghirra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "\"Has fooled himself\" is not in 'Umar's words",
+  "en": [
+   "has fooled himself",
+   "for he has risked both their lives"
+  ],
+  "ar": [
+   "تغرة أن يُقتلا"
+  ],
+  "body": "<p>The English adds a phrase. The Arabic quotes 'Umar: <span lang=ar dir=rtl>فمن بايع رجلاً على غير مشورة من المسلمين فلا يُتابَع هو ولا الذي بايعه تغرّةَ أن يُقتلا</span>, \"whoever pledges allegiance to a man without consulting the Muslims: neither he nor the one he pledged to is to be followed, lest both expose themselves to being killed\". \"Has fooled himself\" has no basis in the text or the word. Lisan al-'Arab: <span lang=ar dir=rtl>التغرة مصدر غررته إذا ألقيته في الغرر … تقديره خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل</span> (\"exposing someone to danger... i.e. for fear of both being killed\"). \"Risked both their lives\" is close.</p><p>The Arabic reads <span lang=ar dir=rtl>فلا يُتابَع</span> where the edition of Bukhari checked reads <span lang=ar dir=rtl>فلا يبايع</span>. Both readings are reported, and the difference does not affect the point.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Hudud, no. 6830 (letter fn. 53)",
+   "Ibn Manzur, Lisan al-'Arab 5/13 (gh-r-r)"
+  ],
+  "report": "Comparison T1 #34; Comparison T2 (تغرّة)"
+ },
+ {
+  "id": "cmp-s22-falta",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s22",
+  "title": "Same speech: Abu Bakr's pledge was a falta",
+  "en": [
+   "Whosoever pledges allegiance to a man without due consultation with Muslims",
+   "a new caliphate requires consensus from Muslims and not just from those in some small corner of the world"
+  ],
+  "ar": [
+   "فمن بايع رجلاً على غير مشورة من المسلمين"
+  ],
+  "body": "<p>The letter's own proof-text refutes its condition of \"consensus from all Muslims\". The same sentence of the same speech in Bukhari 6830 reads: <span lang=ar dir=rtl>فلا يغترن امرؤ أن يقول: إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها</span> (\"Let no one be deceived into saying: Abu Bakr's pledge was a <i>falta</i> that was completed. Indeed it was so, but God averted its harm\"). Lisan al-'Arab: <span lang=ar dir=rtl>الفلتة كل شيء فعل من غير روية</span> (\"anything done without reflection\"), citing this very hadith.</p><p>The speech goes on: <span lang=ar dir=rtl>وإن الأنصار خالفونا … وخالف عنا علي والزبير ومن معهما</span> (\"the Ansar opposed us... and Ali and al-Zubayr and those with them opposed us\"). By 'Umar's own account the first caliphate, which both versions hold up as the model, was made without consultation and over the opposition of the Ansar and of Ali. Internal critique: the letter quotes the line that suits it from a passage that contradicts it, the selective quotation its &sect;1 forbids.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Hudud, no. 6830 (OpenITI 0256Bukhari.Sahih.Shamela0001681)",
+   "Ibn Manzur, Lisan al-'Arab 2/67 (f-l-t)"
+  ],
+  "report": "Comparison §5.3; Comparison T2 (فلتة); Audit A, Finding 6"
+ },
+ {
+  "id": "cmp-s22-size",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s22",
+  "title": "ISIS: \"tens of thousands\" in Arabic, \"several thousand\" in English",
+  "en": [
+   "a group of no more than several thousand"
+  ],
+  "ar": [
+   "جماعة لا يزيد عددها على عشرات الآلاف"
+  ],
+  "body": "<p>The two versions give different sizes for ISIS, by an order of magnitude, and they cannot both be right. The Arabic: <span lang=ar dir=rtl>جماعة لا يزيد عددها على عشرات الآلاف</span>, \"a group numbering no more than a few tens of thousands\". The English: \"no more than several thousand\". The English figure sharpens the contrast with \"over a billion and a half Muslims\".</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)"
+  ],
+  "report": "Comparison T1 #33; Audit Part B, Part 1 (§22)"
+ },
+ {
+  "id": "cmp-s22-mosul-imams",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "English adds that ISIS killed the imams of Mosul",
+  "en": [
+   "when the Sunni imams of Mosul did not pledge allegiance to you and you killed them"
+  ],
+  "ar": [
+   "وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم"
+  ],
+  "body": "<p>The English makes a charge the Arabic does not. The Arabic sentence, checked on the page image, ends with the imams' refusal: <span lang=ar dir=rtl>وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم</span> (\"the beginning of this discord appeared with the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The signatories did not put that accusation to their Arabic readers.</p>",
+  "sources": [
+   "Letter §22 (AR p. 25, page image checked)"
+  ],
+  "report": "Audit Part B, Part 1 (§22)"
+ },
+ {
+  "id": "cmp-s22-ijma-triple",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "Ijma' redefined as consensus of states, bodies and public",
+  "en": [
+   "the caliphate must emerge from a consensus of Muslim countries, organizations of Islamic scholars and Muslims across the globe"
+  ],
+  "ar": [
+   "فالخلافة يجب أن تأتي من خلال إجماع من الدول الإسلامية"
+  ],
+  "body": "<p>The Arabic redefines the term it relies on. It reads <span lang=ar dir=rtl>إجماع من الدول الإسلامية وإجماع من منظمات علماء الدول الإسلامية وإجماع من المسلمين</span>: the <i>ijma'</i> of Muslim states, the <i>ijma'</i> of the scholarly bodies of Muslim states, and the <i>ijma'</i> of Muslims. In usul, ijma' is the agreement of the mujtahids of an age on a ruling. Applied three times to governments, organisations and the general public, it is no longer the usul term. The English \"a consensus\" hides that the Arabic is using a technical word.</p><p>No classical caliphate met this condition, the first included (see the note on 'Umar's speech).</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)"
+  ],
+  "report": "Comparison T1 #35; Audit A, Finding 6"
+ },
+ {
+  "id": "cmp-s23-watan",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s23",
+  "title": "\"Love of the homeland is part of faith\": a saying with no source",
+  "en": [
+   "loving one’s country stems from faith, being both instinctual and a Sunnah"
+  ],
+  "ar": [
+   "بل حب الوطن من الإيمان"
+  ],
+  "body": "<p>The Arabic echoes a saying that circulates as a hadith; the English hides the echo. <span lang=ar dir=rtl>حب الوطن من الإيمان</span> is the exact wording an Arabic reader recognises as a \"hadith\", placed beside Mohammed's address to Mecca. The English \"stems from faith\" reads as the authors' own comment. The letter does not call it a hadith in either version.</p><p>Its own tradition's specialist found no source for it. Al-Sakhawi: <span lang=ar dir=rtl>حديث: حب الوطن من الإيمان، لم أقف عليه، ومعناه صحيح</span> (\"'Love of the homeland is part of faith': I have not found it; its meaning is sound\"). He accepts the meaning, and that must be stated. Later critics called it fabricated (mawdu'), but those gradings were not checked in their books.</p>",
+  "sources": [
+   "al-Sakhawi, al-Maqasid al-hasana, no. 386 (OpenITI 0902Sakhawi.MaqasidHasana.Shamela0023177)",
+   "Letter §23 (AR p. 26, page image checked)"
+  ],
+  "report": "Comparison T1 #36; Comparison §5.4; Audit Part B, Part 1 (§23)"
+ },
+ {
+  "id": "cmp-s23-fn57",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s23",
+  "title": "Anas hadith: Bukhari in Arabic, Fath al-Bari in English",
+  "en": [
+   "Fath Al-Bari, Ibn Hajar (Vol. 3, p. 621)."
+  ],
+  "ar": [
+   "رواه البخاري (١٨٨٦) في كتاب الحج"
+  ],
+  "body": "<p>The two versions cite different sources for the same report. The Arabic footnote 57 cites the hadith of Anas on Mohammed hastening his camel at the sight of Medina to al-Bukhari, Kitab al-Hajj, the primary collection. The English footnote cites Ibn Hajar's commentary, Fath al-Bari 3/621. Both point to the same report; the Arabic reference is the stronger one. In the English, footnotes 57 and 58 now give the same page of Fath al-Bari for the hadith and for Ibn Hajar's comment on it.</p>",
+  "sources": [
+   "Letter §23 fn. 57 (AR p. 26; EN fn. 57)"
+  ],
+  "report": "Audit Part B, Part 1 (Footnotes)"
+ },
+ {
+  "id": "cmp-concl-11-119",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "conclusion",
+  "title": "Q 11:119: one report from Ibn 'Abbas, against al-Tabari's verdict",
+  "en": [
+   "Linguistically, ‘that’ refers back to the closest noun, which is ‘mercy’, not ‘differ’. This is the opinion of Ibn Abbas"
+  ],
+  "ar": [
+   "وهذا رأي ابن عباس"
+  ],
+  "body": "<p>One-sided, in both versions. Al-Tabari gives two reports from Ibn 'Abbas. Via 'Ikrima: <span lang=ar dir=rtl>للرحمة خلقهم ولم يخلقهم للعذاب</span> (\"for mercy he created them\"). Via 'Ali b. Abi Talha: <span lang=ar dir=rtl>خلقهم فريقين: فريقا يرحم فلا يختلف، وفريقا لا يرحم يختلف</span> (\"he created them as two groups: one shown mercy which does not differ, one not shown mercy which differs\"). Al-Tabari's own verdict: <span lang=ar dir=rtl>وأولى القولين في ذلك بالصواب، قول من قال: وللاختلاف بالشقاء والسعادة خلقهم</span> (\"the more correct view is that he created them for difference, in damnation and bliss\").</p><p>The letter gives one of the two reports and presents the \"nearest noun\" argument as settled grammar. The leading early tafsir weighs the evidence and rules the other way. The mercy reading is defensible as <i>a</i> view, not as <i>the</i> reading.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 15/536-537 (shamela.ws/book/43/8697, /8698)"
+  ],
+  "report": "Audit Part B, Part 2 #11"
+ },
+ {
+  "id": "cmp-ali-hijra",
+  "cat": "diff",
+  "severity": 1,
+  "section": "ali",
+  "title": "\"Do not emigrate to them\" becomes \"do not join them\"",
+  "en": [
+   "stay where you are, O Muslims, and do not join them"
+  ],
+  "ar": [
+   "ابقوا يا مسلمين في مكانكم ولا تهاجروا إليهم"
+  ],
+  "body": "<p>The Arabic ties the report to hijra; the English loses the link. The Arabic glosses \"keep to the ground\" as <span lang=ar dir=rtl>ابقوا يا مسلمين في مكانكم ولا تهاجروا إليهم</span>, \"stay where you are, Muslims, and do not <i>emigrate</i> to them\". That connects the appendix to &sect;24, where ISIS called Muslims to emigrate. \"Do not join them\" is a general word with no echo of hijra.</p>",
+  "sources": [
+   "Letter, appendix on the saying attributed to Ali (AR p. 28)"
+  ],
+  "report": "Comparison T1 #37"
+ },
+ {
+  "id": "cmp-ali-envoys",
+  "cat": "diff",
+  "severity": 2,
+  "section": "ali",
+  "title": "Arabic calls the kidnapped journalists \"envoys sent\" to ISIS",
+  "en": [
+   "indeed the ‘Islamic State’ slaughtered them by the hundreds. They also killed journalists."
+  ],
+  "ar": [
+   "أو بحرمة عهد الرسل الموفدين إليها كالصحفيين"
+  ],
+  "body": "<p>Each version says something the other does not. The Arabic says ISIS did not honour <span lang=ar dir=rtl>حرمة عهد الرسل الموفدين إليها كالصحفيين</span>, \"the sanctity owed to envoys <i>sent to it</i>, such as journalists\". The journalists were not sent to ISIS; Foley and Sotloff were kidnapped. The phrasing is made to fit &sect;7's argument that journalists are envoys. The English drops it and says only \"they also killed journalists\".</p><p>The English, for its part, adds that ISIS \"slaughtered\" the Sha'etat \"by the hundreds\", a charge not in the Arabic appendix (though the body, &sect;8d, gives a figure for Sha'etat captives killed in both versions).</p>",
+  "sources": [
+   "Letter, appendix (AR p. 28)"
+  ],
+  "report": "Comparison T1 #38; Audit Part B, Part 1 (Appendix)"
+ },
+ {
+  "id": "cmp-ali-numbers",
+  "cat": "diff",
+  "severity": 1,
+  "section": "ali",
+  "title": "\"State of Islam\" and \"more than ten thousand\": small shifts",
+  "en": [
+   "no one has claimed to be an Islamic Caliphate",
+   "around ten thousand deaths"
+  ],
+  "ar": [
+   "لم يدع أحد أنه دولة الإسلام",
+   "أكثر من عشرة آلاف قتيل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says no one for a century has claimed to be <span lang=ar dir=rtl>دولة الإسلام</span> (\"the State of Islam\"); the English says \"an Islamic Caliphate\". The Arabic counts <span lang=ar dir=rtl>أكثر من عشرة آلاف قتيل</span> (\"more than ten thousand dead\") in the fighting between ISIS and al-Nusra; the English says \"around ten thousand\". Neither figure is sourced. The appendix as a whole is present in both versions, so it is not an Arabic-only addition.</p>",
+  "sources": [
+   "Letter, appendix (AR pp. 28-29)"
+  ],
+  "report": "Comparison T1 #39"
+ },
+ {
+  "id": "cmp-accurate-renderings",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Renderings checked and found accurate",
+  "en": [
+   "Did you see inside his heart to know whether or not he meant it?"
+  ],
+  "ar": [
+   "أفلا شققت عن قلبه"
+  ],
+  "body": "<p>Credit where due. The audit checked a number of the letter's renderings against the Arabic and found them accurate or the difference immaterial: Usama's report, <span lang=ar dir=rtl>أفلا شققت عن قلبه</span> (\"did you split open his heart?\"), rendered \"did you see inside his heart\"; Ibn Mas'ud's <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span>, \"the Sunnah continues that emissaries are never killed\"; <span lang=ar dir=rtl>ارحموا ترحموا</span>, \"have mercy and you will be shown mercy\"; Q 2:190; Q 60:8; and al-Tabari's <span lang=ar dir=rtl>مع إقرارهم بالصغار</span> in footnote 41, rendered \"agree to being subdued\" (consistent with the letter's rendering of 9:29, which is itself softened). The rendering \"do not loot\" for <span lang=ar dir=rtl>ولا تغلل</span> in Abu Bakr's orders is also correct.</p><p>No pattern of softening was found in the force of the rulings: the Arabic <span lang=ar dir=rtl>لا يجوز</span> and <span lang=ar dir=rtl>حرام</span> map onto \"forbidden\" and \"not permissible\" throughout.</p>",
+  "sources": [
+   "Audit Part B, Part 2 (closing list); Part 1 (closing paragraph)"
+  ],
+  "report": "Audit Part B, Part 2 ('Other renderings checked and found accurate'); Part 1 ('No difference was found in')"
+ }
+]

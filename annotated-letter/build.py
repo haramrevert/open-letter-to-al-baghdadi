@@ -413,6 +413,7 @@ def main():
     if sg.get('baghdadi_html'):
         app.append(f'<h3>Al-Baghdadi by the same books</h3><div class="prose">{sg["baghdadi_html"]}</div>')
     app.append('</section>')
+    app.append('<section class="app" id="app-arabic" data-sec="app-arabic"><h2>Mastery of Arabic <span class="sub">The letter\'s summary point 2, applied to its own signatories</span></h2>' + open(os.path.join(HERE, 'ann/app_arabic.html')).read() + '</section>')
     # critics, silent, on record
     rc = EX['rec3']
     app.append('<section class="app" id="app-critics" data-sec="app-critics"><h2>Who objected, who stayed silent, and who contradicted the letter on record</h2>')
@@ -444,6 +445,7 @@ def main():
     for o in ot:
         app.append(f'<tr><td>{E(o.get("claim"))}</td><td>{E(o.get("letter_section"))}</td><td>{E(o.get("earliest_source"))}</td><td>{E(o.get("who_spread_it"))}</td></tr>')
     app.append('</tbody></table></div></section>')
+    app.append('<section class="app" id="app-ibnashur" data-sec="app-ibnashur"><h2>Ibn ʿĀshūr and the date of 2:256 <span class="sub">His standing in the tradition, and what became of his reading</span></h2>' + open(os.path.join(HERE, 'ann/app_ibnashur.html')).read() + '</section>')
     # glossary
     app.append('<section class="app" id="app-glossary" data-sec="app-glossary"><h2>Glossary</h2><dl class="gloss">')
     for g in sorted(gloss, key=lambda g: g['translit'].lower().lstrip("'ʿʾ").replace('al-', '')):
@@ -476,7 +478,7 @@ def main():
         dots = ''.join(f'<i class="dot c-{c}"></i>' for c in CATKEYS if cats.get(c))
         tochtml.append(f'<li><a href="#sec-{sec}" data-sec="{sec}"><span class="tn">{("§" + num) if num else ""}</span><span class="tt">{html.escape(te)}</span><span class="tc">{nnum or ""}</span></a></li>')
     tochtml.append('<li class="tocsep"></li>')
-    for aid, lab in (('app-ranking', 'Signatories ranked'), ('app-critics', 'Critics and scholars on record'), ('app-origins', 'Where the claims come from'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
+    for aid, lab in (('app-ranking', 'Signatories ranked'), ('app-arabic', 'Mastery of Arabic'), ('app-critics', 'Critics and scholars on record'), ('app-origins', 'Where the claims come from'), ('app-ibnashur', 'Ibn ʿĀshūr and 2:256'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
         tochtml.append(f'<li><a href="#{aid}" data-sec="{aid}"><span class="tn"></span><span class="tt">{lab}</span><span class="tc"></span></a></li>')
 
     tpl = open(P('template.html'), encoding='utf-8').read()

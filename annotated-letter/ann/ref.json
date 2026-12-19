@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ref-anbiya-22-107",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English cites a non-existent verse, 22:107",
+  "en": [
+   "Al-Anbiya’, 22: 107"
+  ],
+  "ar": [
+   "(الأنبياء،٢١ :١٠٧)"
+  ],
+  "body": "<p>The English gives the wrong sura number. Al-Anbiyaʾ is sura 21, and sura 22 (al-Hajj) has only 78 verses, so “22: 107” points to nothing. The Arabic original cites it correctly as (الأنبياء ٢١: ١٠٧).</p><p>The quoted words are Q 21:107: <span lang=ar dir=rtl>وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ</span> (“We did not send you except as a mercy to the worlds”). This is the verse the whole opening argument against al-Adnani rests on, so the English reader who checks the reference finds nothing. It is a typesetting slip, not a misquotation: the wording matches the verse.</p>",
+  "sources": [
+   "Q 21:107 and sura 22 verse count, quranjson (semarketir/quranjson, surah_21.json, surah_22.json)"
+  ],
+  "report": "new: verified against fetched Qur'an text (quranjson) and the Arabic transcription p-04"
+ },
+ {
+  "id": "ref-an-am-6-12-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English drops the second verse the Arabic cites (6:12)",
+  "en": [
+   "Your Lord has prescribed for Himself mercy"
+  ],
+  "ar": [
+   "قُل لِّلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ"
+  ],
+  "body": "<p>The Arabic quotes two verses on God writing mercy upon Himself; the English keeps only one. The Arabic cites Q 6:54 and then Q 6:12, <span lang=ar dir=rtl>قُلْ لِلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ</span> (“Say: To God. He has prescribed mercy for Himself”). The English gives only 6:54 (“Your Lord has prescribed for Himself mercy”), and that citation is correct: the word “your Lord” (ربكم) is in 6:54, not in 6:12.</p><p>Nothing in the argument changes. It is one of several places where the English thins out the Arabic's proof-texts.</p>",
+  "sources": [
+   "Q 6:12 and 6:54, quranjson surah_6.json"
+  ],
+  "report": "new: verified against fetched Qur'an text and Arabic transcription p-04"
+ },
+ {
+  "id": "ref-nahl-16-43-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s3",
+  "title": "English drops the parallel citation 16:43",
+  "en": [
+   "Ask the People of the Remembrance if you do not know."
+  ],
+  "ar": [
+   "و(النحل،١٦ :٤٣)"
+  ],
+  "body": "<p>The English drops one of the two references the Arabic gives. The words “ask the people of the Remembrance if you do not know” occur twice in the Qur'an, and the Arabic cites both places: (الأنبياء ٢١: ٧) and (النحل ١٦: ٤٣). The English keeps only 21:7.</p><p>Both references are right. Q 16:43 reads <span lang=ar dir=rtl>فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ</span>, with the same wording as 21:7. Nothing is lost in substance. The note only records that the two versions do not cite the same verses.</p>",
+  "sources": [
+   "Q 16:43 and 21:7, quranjson surah_16.json, surah_21.json"
+  ],
+  "report": "new: verified against fetched Qur'an text and Arabic transcription p-05"
+ },
+ {
+  "id": "ref-bukhari-4369-usama",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s9",
+  "title": "Usama hadith is Bukhari 4269, not 4369",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Maghazi, no. 4369"
+  ],
+  "ar": [
+   "رواها البخاري (٤٣٦٩) في كتاب المغازي"
+  ],
+  "body": "<p>Both versions give the wrong number for al-Bukhari's report of Usama b. Zayd killing a man who had said “there is no god but God”. In the standard (Fath al-Bari) numbering the Usama report in Kitab al-Maghazi is no. 4269. It begins: “Allah's Messenger sent us towards al-Huraqa ... he said <i>La ilaha illa Allah</i> ... I killed him by stabbing him with my spear”. No. 4369 is the report on the delegation of ʿAbd al-Qays (Ibn ʿAbbas).</p><p>The Muslim reference in the same note (Kitab al-Iman, no. 96) is correct. The slip is one digit, and the hadith is real and says what the letter says it does.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, nos. 4269 and 4369 (fawazahmed0/hadith-api, ara-/eng-bukhari)",
+   "Muslim, Sahih, no. 96 (same dataset, Abd al-Baqi numbering)"
+  ],
+  "report": "new: verified in hadith-api dataset (Fath al-Bari numbering)"
+ },
+ {
+  "id": "ref-tarikh-baghdad-vol",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s8",
+  "title": "“Greater jihad” report: Tarikh Baghdad vol. 13, and graded weak",
+  "en": [
+   "We have returned from the lesser jihad to the greater jihad",
+   "Tarikh Baghdad, (Vol. 3, p. 523)"
+  ],
+  "ar": [
+   "«رجعنا من الجهاد الأصغر إلى الجهاد الأكبر»",
+   "تاريخ بغداد (٣/ ٥٢٣)"
+  ],
+  "body": "<p>The volume number is wrong, and the note leaves out what both cited sources contain. In al-Khatib's <i>Tarikh Baghdad</i> (Dar al-Kutub al-ʿIlmiyya, 14 vols) the report is at 13/523, at the end of the letter nun, so “Vol. 3” has lost a digit. The page number is right.</p><p>Neither source has the wording the letter quotes (“We have returned…”). Al-Bayhaqi has “You have come back with the best return, from the lesser jihad to the greater jihad”: <span lang=ar dir=rtl>قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر</span>. Al-Khatib has nearly the same words: <span lang=ar dir=rtl>قدمتم خير مقدم وقدمتم من الجهاد الأصغر إلى الجهاد الأكبر</span>. The chain runs through Layth b. Abi Sulaym, from ʿAtaʾ, from Jabir. Al-Bayhaqi, the letter's first source, grades it straight after citing it: <span lang=ar dir=rtl>هذا إسناد ضعيف</span> (“this chain is weak”). The letter calls it a saying of Mohammed and does not mention its own source's grading.</p>",
+  "sources": [
+   "al-Khatib al-Baghdadi, Tarikh Baghdad 13/523 (Dar al-Kutub al-ʿIlmiyya; OpenITI 0463KhatibBaghdadi.TarikhBaghdad.JK000885)",
+   "al-Bayhaqi, al-Zuhd al-kabir, no. 373 (ed. ʿAmir Ahmad Haydar; OpenITI Shamela0013025, no page markers)"
+  ],
+  "report": "new: verified in OpenITI files; 'Vol. 2, p. 165' for al-Zuhd not checkable (file has no page markers)"
+ },
+ {
+  "id": "ref-muwatta-abu-darda",
+  "cat": "reference",
+  "severity": 2,
+  "section": "s8",
+  "title": "Muwatta' version is Abu al-Darda's own words, wrong book",
+  "en": [
+   "better than going up in arms against your enemy",
+   "Narrated by Imam Malik in Al-Muwatta’; Kitab al-Nida’ Lissalah, no. 490"
+  ],
+  "ar": [
+   "رواه الإمام مالك في الموطأ (٤٩٠) في كتاب النداء للصلاة"
+  ],
+  "body": "<p>The first source the letter cites does not give this as a saying of Mohammed. In Malik's <i>Muwattaʾ</i> (Yahya's recension) the report is the words of Abu al-Darda: <span lang=ar dir=rtl>عن زياد بن أبي زياد أنه قال قال أبو الدرداء ألا أخبركم بخير أعمالكم ... قال ذكر الله تعالى</span> (“Ziyad b. Abi Ziyad said: Abu al-Darda said: Shall I not tell you the best of your deeds ...? ... Remembrance of God”). It is <i>mawquf</i>, attributed to a Companion and not to Mohammed. It also sits in the Book of the Qur'an (book 15, chapter on the remembrance of God), not in “Kitab al-Nidaʾ li-l-Salah”.</p><p>The Prophetic version is in al-Tirmidhi no. 3377 (Kitab al-Daʿawat; the Arabic gives the number, the English drops it) and Ibn Majah no. 3790. Al-Albani grades it sahih, and Shuʿayb al-Arnaʾut grades the Ibn Majah chain daʿif. The sequential number 490 depends on the edition and was not confirmed; in the sunnah.com numbering this report is 493.</p>",
+  "sources": [
+   "Malik, al-Muwattaʾ, Kitab al-Qurʾan, no. 493 in sunnah.com numbering (fawazahmed0/hadith-api ara-malik)",
+   "al-Tirmidhi no. 3377; Ibn Majah no. 3790 with gradings (same dataset)"
+  ],
+  "report": "new: verified in hadith-api dataset"
+ },
+ {
+  "id": "ref-ahmad-6-306-emissaries",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s7",
+  "title": "Ibn Mas'ud on emissaries: Musnad 1/396, not 6/306",
+  "en": [
+   "The Sunnah continues that emissaries are never killed",
+   "Narrated by Imam Ahmad in his Musnad, (Vol. 6, p. 306)."
+  ],
+  "ar": [
+   "رواه الإمام أحمد في مسنده (٦/ ٣٠٦)"
+  ],
+  "body": "<p>The page reference does not lead to the report. In the standard Maymaniyya pagination of Ahmad's <i>Musnad</i> (6 vols, reproduced by Muʾassasat Qurtuba), page 6/306 is in the reports of the wives of Mohammed (Umm Salama), and nothing on it concerns envoys. Ibn Masʿud's words, <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> (“so the Sunna was established that envoys are not killed”), come at the end of his report on Musaylima's two envoys, at 1/396.</p><p>The report is real and supports the letter's point. In it Mohammed tells the envoys “if I were to kill an envoy I would have killed you two”. Only the reference is wrong.</p>",
+  "sources": [
+   "Ahmad, al-Musnad 1/396 and 6/306 (Maymaniyya pagination; Muʾassasat Qurtuba; OpenITI 0241IbnHanbal.Musnad.JK000145)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers"
+ },
+ {
+  "id": "ref-ahmad-2-160-mercy",
+  "cat": "reference",
+  "severity": 1,
+  "section": "conclusion",
+  "title": "“Have mercy and you will be shown mercy”: Musnad 2/165",
+  "en": [
+   "Have mercy and you will be shown mercy",
+   "Narrated by Ahmad in his Musnad (Vol. 2, p. 160)."
+  ],
+  "ar": [
+   "رواه أحمد (٢/ ١٦٠)"
+  ],
+  "body": "<p>The page is off. In the Maymaniyya pagination of Ahmad's <i>Musnad</i>, ʿAbd Allah b. ʿAmr's report <span lang=ar dir=rtl>ارحموا ترحموا واغفروا يغفر الله لكم</span> (“Have mercy and you will be shown mercy; forgive and God will forgive you”) is at 2/165, with a second chain at 2/219. It is not on 2/160.</p><p>The report itself exists and reads as the letter quotes it. This is a page slip of the kind any reader looking it up in the printed <i>Musnad</i> would hit.</p>",
+  "sources": [
+   "Ahmad, al-Musnad 2/165 and 2/219 (Maymaniyya pagination; OpenITI 0241IbnHanbal.Musnad.JK000145)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers"
+ },
+ {
+  "id": "ref-fn57-bukhari-replaced",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s23",
+  "title": "English replaces the Bukhari reference with a duplicate",
+  "en": [
+   "out of love for [Medina]"
+  ],
+  "ar": [
+   "رواه البخاري (١٨٨٦) في كتاب الحج"
+  ],
+  "body": "<p>The English has lost the hadith's source. Its note 57 reads “Fath al-Bari, Ibn Hajar (Vol. 3, p. 621)”, word for word the same as note 58. The Arabic note 57 gives the real source: al-Bukhari no. 1886. That is Anas's report that Mohammed, coming back from a journey, “looked at the walls of Medina and hurried his mount ... out of love for it” (<span lang=ar dir=rtl>حركها من حبها</span>). It sits in the Book of the Virtues of Medina, which follows the Hajj books, so the Arabic's “Kitab al-Hajj” is loose but not wrong.</p><p>Ibn Hajar's sentence on love of the homeland is correctly cited at <i>Fath al-Bari</i> 3/621 (Dar al-Maʿrifa). He makes it on the parallel report in the chapters on ʿUmra (al-Bukhari no. 1802), where al-Harith b. ʿUmayr adds “out of love for it”.</p>",
+  "sources": [
+   "al-Bukhari nos. 1886 and 1802 (hadith-api)",
+   "Ibn Hajar, Fath al-Bari 3/621 (Dar al-Maʿrifa 1379; OpenITI Shamela0001673)"
+  ],
+  "report": "new: verified in hadith-api dataset and OpenITI Fath al-Bari"
+ }
+]

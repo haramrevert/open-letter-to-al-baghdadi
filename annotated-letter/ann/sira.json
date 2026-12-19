@@ -1,0 +1,299 @@
+[
+ {
+  "id": "sira-badr-two",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "Badr: the two executions and the stated reason",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr",
+   "They were leaders of war and war criminals"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "وجميع مَنْ قتلوا هم قادة ومجرمو حرب"
+  ],
+  "body": "<p><b>The sources give no war crime and no trial for these two killings, and the letter's account of them rests on an unnamed informant.</b> Ibn Isḥāq (Ibn Hishām, <i>al-Sīra</i> 1/644) reports al-Naḍr's killing «<span lang=ar dir=rtl>كَمَا أَخْبَرَنِي بَعْضُ أَهْلِ الْعِلْمِ مِنْ أَهْلِ مَكَّةَ</span>» (\"as some people of knowledge from Mecca told me\"). Of ʿUqba: «<span lang=ar dir=rtl>فَمَنْ لِلصِّبْيَةِ يَا مُحَمَّدُ؟ قَالَ: النَّارُ</span>» (\"'Then who will look after my children, Mohammed?' He said: 'The Fire.'\").</p>\n<p>Both men were bound captives, killed on the march home days after the battle. Their offence in the sīra is what they did in Mecca. \"War criminal\" and the Nuremberg comparison are the letter's own framing.</p>\n<p><b>The Arabic says more than the English.</b> It adds «<span lang=ar dir=rtl>وجميع مَنْ قتلوا هم قادة ومجرمو حرب</span>» (\"all who were killed were leaders and war criminals\"). That concedes there were more than two, and then says every one of them was a leader. The next notes test that.</p>",
+  "sources": [
+   "Ibn Hishām, al-Sīra al-nabawiyya 1/644 (shamela.ws/book/23833/667)"
+  ],
+  "report": "Audit Part C, intro (wording check) and Finding 1(a); symmetry table row 3"
+ },
+ {
+  "id": "sira-regular-soldier",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "\"Not a single regular soldier\": captives and others killed",
+  "en": [
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "واحدا من المقاتلين العاديين"
+  ],
+  "body": "<p><b>The claim holds only if \"regular soldier\" is defined to exclude every case the sources record.</b></p>\n<ul><li><b>Khaybar.</b> Abū Dāwūd 3006 (Ibn ʿUmar): «<span lang=ar dir=rtl>فقَتل ابنَ أبي الحقَيقِ وسَبَى نساءهم وذراريَهم</span>» (\"so he killed Ibn Abī al-Ḥuqayq and took their women and children captive\"); al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده صحيح</span>» (Arnaʾūṭ ed. 4/621). Ibn Isḥāq adds that Mohammed first said «<span lang=ar dir=rtl>عَذِّبْهُ حَتَّى تَسْتَأْصِلَ مَا عِنْدَهُ</span>» (\"Torture him until you root out what he has\") (Ibn Hishām 2/336–337). The torture detail has no separate isnād; the execution of a man who had surrendered under terms is graded <i>ṣaḥīḥ</i>.</li>\n<li><b>Kaʿb ibn al-Ashraf</b> (Bukhārī, Bughā no. 3811): «<span lang=ar dir=rtl>مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ</span>», killed after being lured out at night.</li>\n<li><b>Abū Rāfiʿ</b> (Bukhārī, Bughā no. 3813), killed in a night entry because he «<span lang=ar dir=rtl>يُؤْذِي رَسُولَ اللَّهِ ﷺ وَيُعِينُ عَلَيْهِ</span>».</li></ul>\n<p>Best defence: Kaʿb and Abū Rāfiʿ were inciters, and Kināna broke his terms by hiding treasure. That explains a breach about property; it does not make him a \"war criminal\". The reason the sources give for several killings is <i>adhā</i>, offending Mohammed, not fighting.</p>",
+  "sources": [
+   "Abū Dāwūd no. 3006, Arnaʾūṭ ed. 4/621 (shamela.ws/book/117359/2508)",
+   "Ibn Hishām 2/336–337 (shamela.ws/book/23833/1073-1074)",
+   "Bukhārī (Bughā) nos. 3811, 3813 (shamela.ws/book/735/6089, 6092)"
+  ],
+  "report": "Audit Part C, Finding 1(c), 1(d), best defence; symmetry table row 3"
+ },
+ {
+  "id": "sira-mecca-amnesty",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Conquest of Mecca: amnesty with a kill list",
+  "en": [
+   "the true Sunnah of the Prophet ﷺ regarding captives is pardon and amnesty, as was demonstrated during the Conquest of Mecca"
+  ],
+  "ar": [
+   "في الأسرى هي سنة فتح مكة وهي العفو"
+  ],
+  "body": "<p><b>The amnesty at Mecca had named exceptions marked for death, and some of them were killed; the letter gives the rule without the exceptions.</b> Ibn Isḥāq, three pages before his \"go, you are free\" (Ibn Hishām 2/409–411): «<span lang=ar dir=rtl>إلَّا أَنَّهُ قَدْ عَهِدَ فِي نَفَرٍ سَمَّاهُمْ أَمَرَ بِقَتْلِهِمْ وَإِنْ وُجِدُوا تَحْتَ أَسْتَارِ الْكَعْبَةِ</span>» (\"except that he had named a group whom he ordered to be killed even if they were found beneath the curtains of the Kaʿba\").</p>\n<p>The list includes Ibn Khaṭal's two singing girls, «<span lang=ar dir=rtl>وَكَانَتَا تُغَنِّيَانِ بِهِجَاءِ رَسُولِ اللَّهِ</span>» (\"they used to sing satire against the Messenger of God\"), and al-Ḥuwayrith, «<span lang=ar dir=rtl>وَكَانَ مِمَّنْ يُؤْذِيهِ بِمَكَّةَ</span>». Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed.</p>\n<p>With a better chain, Abū Dāwūd 2683, under the heading «<span lang=ar dir=rtl>بَابُ قَتْلِ الْأَسِيرِ وَلَا يُعْرَضُ عَلَيْهِ الْإِسْلَامُ</span>» (\"killing the captive without offering him Islam\"): «<span lang=ar dir=rtl>أمَّنَ رسولُ الله ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>» (\"he gave safety to the people except four men and two women\"). Al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده حسن</span>» (4/318–319).</p>\n<p>Best defence: amnesty was the rule, the killings the exception. True, but the letter uses the rule alone to argue that killing prisoners is forbidden.</p>",
+  "sources": [
+   "Ibn Hishām 2/409–411 (shamela.ws/book/23833/1146-1148)",
+   "Abū Dāwūd no. 2683, Arnaʾūṭ ed. 4/318–319 (shamela.ws/book/117359/2207-2208)"
+  ],
+  "report": "Audit Part C, Finding 2 and Finding 1(b)"
+ },
+ {
+  "id": "sira-go-free-grading",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Go, you are free\": weaker than what it leaves out",
+  "en": [
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p><b>The letter's proof-text for amnesty has a weaker chain than the report it leaves out.</b> Ibn Isḥāq introduces «<span lang=ar dir=rtl>اذْهَبُوا فَأَنْتُمْ الطُّلَقَاءُ</span>» with «<span lang=ar dir=rtl>فَحَدَّثَنِي بَعْضُ أَهْلِ الْعِلْمِ</span>» (\"some people of knowledge told me\": an unnamed informant, no chain to a witness; Ibn Hishām 2/412). The project's earlier report cites al-Albānī grading it weak; that grading was not re-read for this audit.</p>\n<p>Against it: Saʿd ibn Abī Waqqāṣ in Abū Dāwūd 2683, «<span lang=ar dir=rtl>أمَّنَ ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>», graded «<span lang=ar dir=rtl>إسناده حسن</span>» by al-Arnaʾūṭ. Ibn Isḥāq's own kill list stands in the same narrative on the same footing as the amnesty line.</p>\n<p>Internal critique: a reader who takes an unnamed informant for mercy cannot reject a <i>ḥasan</i> report for killing on chain grounds. The letter cites al-Bayhaqī 9/118 and Fayḍ al-Qadīr for the line; neither was checked here.</p>",
+  "sources": [
+   "Ibn Hishām 2/412 (shamela.ws/book/23833/1149)",
+   "Abū Dāwūd no. 2683, al-Arnaʾūṭ's note (shamela.ws/book/117359/2208)"
+  ],
+  "report": "Audit Part C, Finding 2; isnād symmetry table rows 1 and 4"
+ },
+ {
+  "id": "sira-thirteen-years",
+  "cat": "sira",
+  "severity": 1,
+  "section": "s8",
+  "title": "\"Murder\" in Mecca: thinly attested",
+  "en": [
+   "These two verses were revealed after the Prophet ﷺ and his companions suffered torture, murder, and persecution for thirteen years"
+  ],
+  "ar": [
+   "وهاتان الآيتان نزلتا بعد ثلاثة عشر عاما"
+  ],
+  "body": "<p><b>Torture in Mecca is well attested; killing is attested for very few named people, and the standard case rests on a <i>mursal</i>.</b> Ibn Saʿd, <i>al-Ṭabaqāt</i> 3/176, on Sumayya: «<span lang=ar dir=rtl>طعنها فقتلها فهي أول شهيد استشهد في الإسلام</span>» (\"he stabbed her and killed her; she was the first martyr in Islam\"), given without isnād. Ibn Abī Shayba no. 38515 has it from Mujāhid, a Successor, so <i>mursal</i>. Torture of Bilāl and others is on the same page of Ibn Saʿd.</p>\n<p>So the word \"murder\" is defensible. A picture of thirteen years of killing is not supported by the named cases the audit found. The dating of 22:39–40 itself was not tested.</p>",
+  "sources": [
+   "Ibn Saʿd, al-Ṭabaqāt 3/176 (shamela.ws/book/1686/854)",
+   "Ibn Abī Shayba, al-Muṣannaf no. 38515 (shamela.ws/book/333/43949)"
+  ],
+  "report": "Audit Part C, Finding 3(a)"
+ },
+ {
+  "id": "sira-caravan-raids",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Who struck first: Nakhla and the Badr caravan",
+  "en": [
+   "Thus, jihad is tied to safety, freedom of religion, having been wronged, and eviction from one’s land."
+  ],
+  "ar": [
+   "فالجهاد مرتبط بالأمن"
+  ],
+  "body": "<p><b>The letter moves from persecution in Mecca to \"no offensive jihad\" and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started.</b> Nakhla, Ibn Hishām 1/603–605: «<span lang=ar dir=rtl>فِي آخِرِ يَوْمٍ مِنْ رَجَبٍ ... وَأَجْمَعُوا عَلَى قَتْلِ مَنْ قَدَرُوا عَلَيْهِ مِنْهُمْ، وَأَخْذِ مَا مَعَهُمْ</span>» (\"the last day of Rajab [a sacred month] ... they agreed to kill whomever of them they could and take what they had\"). Ibn Hishām: «<span lang=ar dir=rtl>وَهِيَ أَوَّلُ غَنِيمَةٍ غَنِمَهَا الْمُسْلِمُونَ. وَعَمْرُو بْنُ الْحَضْرَمِيِّ أَوَّلُ مَنْ قَتَلَهُ الْمُسْلِمُونَ</span>». Chain: a <i>mursal</i> of ʿUrwa.</p>\n<p>Badr began as a caravan interception. Kaʿb ibn Mālik, Bukhārī (Bughā) 3735: «<span lang=ar dir=rtl>إِنَّمَا خَرَجَ رَسُولُ اللَّهِ ﷺ يُرِيدُ عِيرَ قُرَيْشٍ</span>» (\"The Messenger of God only went out intending the Quraysh caravan\"). And Bukhārī (Bughā) 2403: he «<span lang=ar dir=rtl>أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ</span>» (\"raided Banū al-Muṣṭaliq while they were unaware\").</p>\n<p>Best defence: Quraysh had expelled the Muslims, so this continued an existing war. Inside the tradition that holds, but it is not what the letter tells its reader.</p>",
+  "sources": [
+   "Ibn Hishām 1/603–605, 1/607 (shamela.ws/book/23833/626-630)",
+   "Bukhārī (Bughā) no. 3735 (shamela.ws/book/735/6004)",
+   "Bukhārī (Bughā) no. 2403 (shamela.ws/book/735/4088)"
+  ],
+  "report": "Audit Part C, Finding 3(b) and Finding 1(e)"
+ },
+ {
+  "id": "sira-abubakr-chain",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "Abū Bakr's army orders: a broken chain",
+  "en": [
+   "when Abu Bakr Al-Siddiq prepared an army and sent it to the Levant"
+  ],
+  "ar": [
+   "حينما جهز جيشاً وبعثه للشام"
+  ],
+  "body": "<p><b>The letter presents a report graded weak for a broken chain as settled conduct.</b> Its Arabic matches word for word al-Bayhaqī, <i>al-Sunan al-kubrā</i> no. 18150 (9/153), from Ibn Isḥāq ← Ṣāliḥ ibn Kaysān, a Successor who did not witness Abū Bakr. The Mālik route (<i>Muwaṭṭaʾ</i> no. 1627) is Yaḥyā ibn Saʿīd ← Abū Bakr, with the hedge «<span lang=ar dir=rtl>فَزَعَمُوا</span>».</p>\n<p>Ḥallāq, editor of <i>Nayl al-awṭār</i> 14/120: «<span lang=ar dir=rtl>إسناده ضعيف، لانقطاعه، فإن يحيى بن سعيد لم يدرك أبا بكر، وبه أعله البيهقي</span>» (\"its chain is weak because it is broken; Yaḥyā ibn Saʿīd did not meet Abū Bakr, and al-Bayhaqī identified this defect\"). The editor of <i>Jāmiʿ al-uṣūl</i> 2/598: «<span lang=ar dir=rtl>وفيه انقطاع</span>». No contrary grading was found. Al-Bayhaqī's own words were not read; the attribution to him is Ḥallāq's.</p>\n<p>Symmetry: the same caliph ordering a man burned alive comes through an equally broken Ibn Isḥāq route (see the next note).</p>",
+  "sources": [
+   "al-Bayhaqī, al-Sunan al-kubrā no. 18150, 9/153 (shamela.ws/book/7861/20650)",
+   "Mālik, al-Muwaṭṭaʾ no. 1627, 3/635 (shamela.ws/book/28107/2044)",
+   "al-Shawkānī, Nayl al-awṭār 14/120, Ḥallāq's note (shamela.ws/book/1218/6812)",
+   "Ibn al-Athīr, Jāmiʿ al-uṣūl 2/598, editor's note (shamela.ws/book/25800/1291)"
+  ],
+  "report": "Audit Part C, Finding 4(a); isnād symmetry table row 2"
+ },
+ {
+  "id": "sira-deacons",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed deacons\": a gloss the sources do not give",
+  "en": [
+   "whose heads are seats for devils (i.e. armed deacons",
+   "so strike their necks",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "قد اتخذ الشيطان على رؤوسهم مقاعد",
+   "فاضربوا تلك الأعناق",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p><b>The order targets a clerical class marked by its tonsure; \"armed, combatant\" is the letter's addition.</b> Mālik's version: «<span lang=ar dir=rtl>وَسَتَجِدُ قَوْمًا فَحَصُوا عَنْ أَوْسَاطِ رُؤُوسِهِمْ مِنَ الشَّعَرِ، فَاضْرِبْ مَا فَحَصُوا عَنْهُ بِالسَّيْفِ</span>» (\"you will find people who have shaved the middle of their heads: strike what they have shaved with the sword\"). ʿAbd al-Razzāq, quoted by Ibn ʿAbd al-Barr: «<span lang=ar dir=rtl>الذين فحصوا عن رؤوسهم الشَّمَامِسَةُ</span>».</p>\n<p>Best defence: al-Bayhaqī no. 18151, Ibn Isḥāq from Muḥammad ibn Jaʿfar ibn al-Zubayr: «<span lang=ar dir=rtl>وَلَكِنَّ الشَّمَامِسَةَ يَلْقَوْنَ الْقِتَالَ فَيُقَاتِلُونَ</span>» (\"but the deacons meet the fighting and fight\"). That is a Successor's explanation, not Abū Bakr's words. Ibn ʿAbd al-Barr's reason is «<span lang=ar dir=rtl>وَفِيهِمُ الرَّأْيُ وَالْمَكِيدَةُ وَالْعَوْنُ</span>» (\"among them are counsel, scheming and assistance\"), not weapons. The order is against a class, not individuals caught fighting.</p>",
+  "sources": [
+   "Mālik, al-Muwaṭṭaʾ no. 1627 (shamela.ws/book/28107/2044)",
+   "Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (shamela.ws/book/1722/1908)",
+   "al-Bayhaqī, al-Sunan al-kubrā no. 18151 (shamela.ws/book/7861/20651)"
+  ],
+  "report": "Audit Part C, Finding 4(b) and best defence"
+ },
+ {
+  "id": "sira-abubakr-burning",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "The same caliph had a man burned alive",
+  "en": [
+   "do not burn or"
+  ],
+  "ar": [
+   "ولا تحرقن نخلا"
+  ],
+  "body": "<p><b>Abū Bakr's ban on burning palms sits beside a report, of the same chain type, of him burning a man.</b> Al-Ṭabarī, <i>Taʾrīkh</i> 3/265, Ibn Ḥumayd ← Salama ← Ibn Isḥāq ← ʿAbd Allāh ibn Abī Bakr: «<span lang=ar dir=rtl>اخرج بِهِ إلى هذا البقيع فحرّقه فيه بالنار</span>» (\"Take him out to this Baqīʿ and burn him there with fire\"). The man was al-Fujāʾa, a Muslim who had turned to robbery and killing. A second version through Sayf ibn ʿUmar (3/264): «<span lang=ar dir=rtl>ثُمَّ رمي بِهِ فيها مقموطا</span>» (\"then he was thrown into it with his hands and feet tied\").</p>\n<p>Both chains are weak: the Ibn Isḥāq route is <i>mursal</i>, and no grading of Ibn Ḥumayd or Sayf was read. The point is symmetry: the letter's own Abū Bakr report is also broken, so chain grounds cannot keep one and drop the other.</p>",
+  "sources": [
+   "al-Ṭabarī, Taʾrīkh 3/264–265 (shamela.ws/book/9783/1537-1538)"
+  ],
+  "report": "Audit Part C, Finding 4(c); isnād symmetry table row 2"
+ },
+ {
+  "id": "sira-christians-byzantines",
+  "cat": "sira",
+  "severity": 2,
+  "section": "s10",
+  "title": "Christian Arabs in Mohammed's army: no source found",
+  "en": [
+   "Some of their ancestors fought alongside the Prophet’s ﷺ army against the Byzantines; and thus have been citizens of the State of Medina since that time."
+  ],
+  "ar": [
+   "فمنهم من حارب مع جيش رسول الله",
+   "فهم يعتبرون مواطنين في دولة المدينة"
+  ],
+  "body": "<p><b>The audit found no report of Christian Arabs fighting in Mohammed's army against Byzantium; the letter cites none.</b> This is a negative result, not proof that none exists. What the sīra records about Christian Arabs on that frontier points the other way:</p>\n<ul><li><b>Ukaydir of Dūmat al-Jandal</b> (Ibn Hishām 2/526): «<span lang=ar dir=rtl>وَكَانَ نَصْرَانِيًّا ... وَقَتَلُوا أَخَاهُ ... وَصَالَحَهُ عَلَى الْجِزْيَةِ</span>» (\"he was a Christian ... they killed his brother ... he made terms with him on the basis of jizya\"). Subjection, not alliance.</li>\n<li><b>Muslim 1767</b>: «<span lang=ar dir=rtl>لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما</span>» (\"I will expel the Jews and the Christians from the Arabian Peninsula until I leave none but Muslims\"). The letter quotes the parallel about idolaters (fn. 22) and leaves this one out.</li>\n<li><b>Najrān</b>: asked to undo what ʿUmar did to them, ʿAlī answers «<span lang=ar dir=rtl>لستُ برادٍّ على عمر شيئًا صنَعَه</span>» (Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/277; no grading read).</li></ul>\n<p>Best defence: perhaps an allusion to Christian Arabs such as Taghlib in later conquest armies. That does not reach \"alongside the Prophet's army\".</p>",
+  "sources": [
+   "Ibn Hishām 2/526 (shamela.ws/book/23833/1263)",
+   "Muslim no. 1767 (shamela.ws/book/1727/4534)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/277 (shamela.ws/book/218/922)"
+  ],
+  "report": "Audit Part C, Finding 5"
+ },
+ {
+  "id": "sira-pact-of-umar",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "\"Agreements guaranteed by Omar\": the Pact of ʿUmar",
+  "en": [
+   "Others are under agreements that were guaranteed to them by Omar ibn Al-Khattab"
+  ],
+  "ar": [
+   "ومنهم من هو تحت العهود التي أخذها هؤلاء من عمر بن الخطاب"
+  ],
+  "body": "<p><b>The agreement the jurists actually attribute to ʿUmar and applied is the Pact of ʿUmar, and its terms are not what the letter implies.</b> Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/272–274: the Christians bind themselves «<span lang=ar dir=rtl>ولا نجدِّد ما خرب من كنائسنا ... ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام ... ولا نتخذ شيئًا من السلاح</span>» (\"nor repair those of our churches that have fallen into ruin ... nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam ... we will not acquire any weapon\"), and if they break it «<span lang=ar dir=rtl>فلا ذِمَّة لنا</span>» (\"we have no protection\").</p>\n<p>Standing: the chain runs to unnamed informants; the editor says the named narrators are reliable except one <i>mastūr</i>, and «<span lang=ar dir=rtl>ولكتاب الشروط طرق أخرى وشواهد تعضده</span>». Ibn al-Qayyim: «<span lang=ar dir=rtl>وشهرة هذه الشروط تغني عن إسنادها، فإنَّ الأئمة تلقَّوها بالقبول</span>» (\"the fame of these conditions makes their chain unnecessary: the imams received them with acceptance\"). If \"agreements guaranteed by Omar\" bind today, this is the one the jurists used.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/272–274, 2/277 (shamela.ws/book/218/917-919, 922)"
+  ],
+  "report": "Audit Part C, Finding 6(c); isnād symmetry table row 5"
+ },
+ {
+  "id": "sira-taghlib-sadaqa",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "ʿUmar's \"charity\": double rate, no baptism",
+  "en": [
+   "Omar ibn Al-Khattab agreed to call it ‘charity’ (sadaqah)",
+   "which is higher in percentage than the jizyah"
+  ],
+  "ar": [
+   "وقد وافق عمر بن الخطاب بتسميتها صدقة",
+   "ونسبتها أقل من نسبة الزكاة"
+  ],
+  "body": "<p><b>The letter takes half a report: ʿUmar allowed the name <i>ṣadaqa</i> for Banū Taghlib, but doubled the rate and banned baptising their children.</b> Abū ʿUbayd, <i>al-Amwāl</i> no. 71 (pp. 36–37): «<span lang=ar dir=rtl>فَصَالَحَهُمْ عُمَرُ بْنُ الْخَطَّابِ، عَلَى أَنْ أَضْعَفَ عَلَيْهِمُ الصَّدَقَةَ، وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span>» (\"ʿUmar made terms with them on condition that he would double the ṣadaqa on them, and he stipulated that they not baptise their children as Christians\"). The reason: when he meant to take jizya «<span lang=ar dir=rtl>فَتَفَرَّقُوا فِي الْبِلَادِ</span>» (\"they scattered across the land\").</p>\n<p>Ibn al-Humām, <i>Fatḥ al-qadīr</i> 2/201, gives the other wording: «<span lang=ar dir=rtl>هِيَ جِزْيَةٌ سَمُّوهَا مَا شِئْتُمْ</span>» (\"it is jizya; call it whatever you like\").</p>\n<p>So the name changed, not the substance; the amount was double what Muslims pay, which contradicts the letter's own claim in this sentence that zakat is higher than jizya; and it was a concession to one tribe threatening to leave. No overall grading of the chain was read. The same report carries both halves, so no chain argument can keep one and drop the other.</p>",
+  "sources": [
+   "Abū ʿUbayd, al-Amwāl pp. 36–37, no. 71 (shamela.ws/book/12999/69)",
+   "Ibn al-Humām, Fatḥ al-qadīr 2/201 (shamela.ws/book/21744/721)"
+  ],
+  "report": "Audit Part C, Finding 6(a); isnād symmetry table row 6"
+ },
+ {
+  "id": "sira-umar-old-dhimmi",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s10",
+  "title": "\"As Omar did\": the likely source is graded weak",
+  "en": [
+   "including needy Christian citizens as Omar did during his caliphate"
+  ],
+  "ar": [
+   "للنصارى المواطنين من بيت المال عند الحاجة"
+  ],
+  "body": "<p><b>The letter cites nothing here; the report it most likely relies on, ʿUmar and the old dhimmī, is graded weak.</b> (The identification is the audit's.) Āl ʿĪsā, <i>Dirāsa naqdiyya fī al-marwiyyāt al-wārida fī shakhṣiyyat ʿUmar</i> 2/1057, on «<span lang=ar dir=rtl>ما أنصفناه أن أكلنا شبيبته ثم نخذله عند الهرم</span>»: «<span lang=ar dir=rtl>رواه أبو يوسف / الخراج ص: ١٣٦ ... ومداره على عمر بن نافع الثقفي، كوفي ضعيف ... فالأثر ضعيف</span>» (\"it turns on ʿUmar ibn Nāfiʿ al-Thaqafī, a weak Kūfan ... so the report is weak\"), citing Ibn Ḥajar's <i>Taqrīb</i>. No opposing grading was found.</p>\n<p>Symmetry: the Pact of ʿUmar, which the letter leaves out, is received by the jurists «<span lang=ar dir=rtl>بالقبول</span>» (Ibn al-Qayyim) and so stands higher by the tradition's own standard than the report the letter leans on.</p>",
+  "sources": [
+   "ʿAbd al-Salām Āl ʿĪsā, Dirāsa naqdiyya ... ʿUmar 2/1057 (shamela.ws/book/12012/1016)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/277 (shamela.ws/book/218/922)"
+  ],
+  "report": "Audit Part C, Finding 6(b); isnād symmetry table rows 4–5"
+ },
+ {
+  "id": "sira-freed-all-slaves",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s12",
+  "title": "\"Freed all ... given to him\": Shīrīn, Māriya, Rayḥāna",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him"
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له"
+  ],
+  "body": "<p><b>The sīra, including the author the letter cites, records slaves given to Mohammed who were kept or passed on, not freed.</b> Ibn Kathīr, <i>al-Sīra</i> 4/600: «<span lang=ar dir=rtl>كَانَت لَهُ عَلَيْهِ السَّلَام سُرِّيَّتَانِ؛ إِحْدَاهُمَا مَارِيَةُ ... وَأهْدى مَعهَا أُخْتهَا شيرين ... وَغُلَامًا خَصِيًّا ... وَأَمَّا أُخْتهَا شيرين فَوَهَبَهَا رَسُولُ اللَّهِ ... لِحَسَّانَ بْنِ ثَابِتٍ</span>» (\"He had two concubines; one was Māriya ... [the ruler of Alexandria] sent her sister Shīrīn with her ... and a castrated slave boy ... as for Shīrīn, the Messenger of God gave her to Ḥassān ibn Thābit\").</p>\n<p>Ibn Isḥāq (Ibn Hishām 2/245), no separate isnād: captive Qurayẓa women were taken to Najd «<span lang=ar dir=rtl>فَابْتَاعَ لَهُمْ بِهَا خَيْلًا وَسِلَاحًا</span>» (\"and he bought horses and weapons with them\"); Rayḥāna «<span lang=ar dir=rtl>فَكَانَتْ عِنْدَ رَسُولِ اللَّهِ ... حَتَّى تُوُفِّيَ عَنْهَا وَهِيَ فِي مِلْكِهِ</span>» (\"remained with him until he died, while she was his property\"). Other reports say he freed and married her; those were not read.</p>\n<p>Best defence: he left no slave to be inherited (Bukhārī 2739), and Māriya was freed at his death as <i>umm walad</i>. That supports \"no slaves at death\", not \"freed all ... given to him\".</p>",
+  "sources": [
+   "Ibn Kathīr, al-Sīra al-nabawiyya 4/600 (shamela.ws/book/930/2378)",
+   "Ibn Hishām 2/245 (shamela.ws/book/23833/982)"
+  ],
+  "report": "Audit Part C, Finding 7"
+ },
+ {
+  "id": "sira-coercion-pressure",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s4",
+  "title": "\"Not through coercion\": the letter's own ʿUmar sources",
+  "en": [
+   "and not through severity and coercion"
+  ],
+  "ar": [
+   "وليس بالشدة والإكراه"
+  ],
+  "body": "<p><b>The main historical claim here was not tested against classical sources; two items found elsewhere in the audit bear on it.</b> Both come from ʿUmar, whose agreements the letter invokes in §10.</p>\n<ul><li>The Pact of ʿUmar binds Christians «<span lang=ar dir=rtl>ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام</span>» (\"nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam\") (Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/272–274).</li>\n<li>ʿUmar's terms with Banū Taghlib: «<span lang=ar dir=rtl>وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span>» (\"he stipulated that they not baptise their children as Christians\") (Abū ʿUbayd, <i>al-Amwāl</i> no. 71).</li></ul>\n<p>These are legal pressures toward conversion, recorded in the sources the letter itself appeals to. They do not show forced conversion, and they do not settle how fast the conquered lands became Muslim.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/272–274 (shamela.ws/book/218/917-919)",
+   "Abū ʿUbayd, al-Amwāl no. 71 (shamela.ws/book/12999/69)"
+  ],
+  "report": "Audit Part C, Finding 8 (side note only; main claim out of scope)"
+ }
+]

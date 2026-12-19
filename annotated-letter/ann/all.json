@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "aud-majority-claim",
+  "cat": "false",
+  "severity": 3,
+  "section": "intro",
+  "title": "'Overwhelming majority of Sunni scholars': not on the core rulings",
+  "en": [
+   "reflect the opinions of the overwhelming majority of Sunni scholars over the course of Islamic history"
+  ],
+  "ar": [
+   "تعكس آراء أغلب علماء أهل السنة عبر التاريخ الإسلامي"
+  ],
+  "body": "<p><b>On the central legal questions the letter states positions that contradict the relied-upon manuals of the four schools, while presenting them as the majority view.</b></p><p>The audit tested this claim against the manuals and found it false on: killing prisoners (\"forbidden\"), jihad (only defensive), emigration (no obligation), slavery (\"abolished by universal consensus\") and the caliphate (\"consensus from all Muslims\"). On each, the Ḥanafī, Mālikī, Shāfiʿī and Ḥanbalī manuals (al-Qudūrī, Khalīl, al-Nawawī, Ibn Qudāma) say the opposite. See the notes in §§8, 12, 22 and 24.</p><p>The pattern has five parts: rules stated as absolutes where the manuals say the opposite; one school offered as the Sharia; sources cut from their context; related rules left out (apostasy, words of kufr without intent); and double standards in hadith grading.</p><p>The Arabic says only «أغلب» (\"most\"); the English raises it to \"overwhelming majority\".</p>",
+  "sources": [
+   "Audit Part A, section 1 (Verdict), and the findings cited there"
+  ],
+  "report": "Audit A, §1 Verdict; §2.1",
+  "src": "aud"
+ },
+ {
+  "id": "aud-mufti-standard",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "By its own mufti standard, many signatories do not qualify",
+  "en": [
+   "It is forbidden in Islam to issue fatwas without all the necessary learning requirements",
+   "a mufti is ‘someone who independently knows all the texts and arguments for legal rulings’"
+  ],
+  "ar": [
+   "لشروط الاجتهاد المنصوص عليها في كتب الأصول"
+  ],
+  "body": "<p><b>The standard the letter quotes describes a mujtahid, and many of the signatories do not meet it.</b> The letter never says a Muslim must follow one of the four schools (<i>iltizām madhhab muʿayyan</i>). What it demands is narrower: no fatwa without the classical method and the classical qualifications. So the right test is whether the letter itself keeps to the method and to the schools' relied-upon positions. On that test it fails repeatedly (see §§8 to 24).</p><p>The signatories include about a dozen current or former muftis (among them Shawqi Allam and Ali Gomaa) and senior scholars such as Bin Bayyah. They also include heads of advocacy organisations (CAIR, ISNA, ICNA), a prince, administrators and preachers. The Arabic summary sets the bar even higher: «شروط الاجتهاد» (\"the conditions of ijtihad\").</p><p>The <i>Burhān</i> passage itself was not checked against al-Juwaynī's text.</p>",
+  "sources": [
+   "Letter, signatory list",
+   "al-Juwaynī, al-Burhān (as quoted by the letter; not checked)"
+  ],
+  "report": "Audit A, §2.1 (with Comparison T1 #3 for the Arabic wording)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-opinion-or-rulings",
+  "cat": "context",
+  "severity": 1,
+  "section": "intro",
+  "title": "'A scholarly opinion' that issues 24 rulings",
+  "en": [
+   "In what follows is a scholarly opinion via the media"
+  ],
+  "ar": [
+   "رأي علمي عبر الوسائل الإعلامية"
+  ],
+  "body": "<p><b>The letter calls itself an opinion, but it reads as a list of rulings.</b> It describes itself as \"a scholarly opinion\" (p. 3), yet its executive summary is 24 numbered rulings, most of them in the form \"It is forbidden in Islam to...\".</p><p>For its key rulings it also leans on modern, non-classical authorities. Wahba al-Zuḥaylī supports the defensive-jihad thesis (fn. 20). International anti-slavery conventions and \"a century of Muslim consensus\" support the slavery ruling (§12). The Nuremberg trials serve as an analogy for executing prisoners (§8). None of these is a classical text, although the letter binds fatwa to \"Islamic legal theory as defined in the Classical texts\".</p>",
+  "sources": [
+   "Letter p. 3, executive summary, fn. 20, §8, §12"
+  ],
+  "report": "Audit A, §2.1",
+  "src": "aud"
+ },
+ {
+  "id": "aud-modern-authorities",
+  "cat": "context",
+  "severity": 2,
+  "section": "s12",
+  "title": "Treaties and modern consensus in place of classical texts",
+  "en": [
+   "Indeed all the Muslim countries in the world are signatories of anti-slavery conventions"
+  ],
+  "ar": [
+   "وبتوقيع جميع الدول الإسلامية على معاهدات منع الرق"
+  ],
+  "body": "<p><b>This is the letter's legitimate argument on slavery, but it is a political argument, not a ruling of the schools.</b> Treaties bind, and the letter cites Q 17:34 («وأوفوا بالعهد»). On that basis a jurist can argue that enslavement is barred today because the states have contracted against it.</p><p>That is not the same as saying slavery is forbidden \"in Islam\" or \"abolished by universal consensus\" (see the notes on the slavery claims). It is one of three places where the letter rests a key ruling on a modern, non-classical authority. The other two are al-Zuḥaylī for defensive jihad (fn. 20) and the Nuremberg trials for executing prisoners (§8).</p>",
+  "sources": [
+   "Letter §12; Q 17:34"
+  ],
+  "report": "Audit A, Finding 10 status; §2.1",
+  "src": "aud"
+ },
+ {
+  "id": "aud-method-merciful",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s4",
+  "title": "'Choose the more merciful opinion': a disputed minority method",
+  "en": [
+   "When there is a difference of opinion among eminent scholars, the more merciful, i.e. the best, opinion should be chosen",
+   "God desires ease for you, and desires not hardship for you"
+  ],
+  "ar": [
+   "فينبغي الأخذ بالأرحم"
+  ],
+  "body": "<p><b>The letter presents a minority uṣūl view as settled method, without saying that it is disputed.</b> The view is <i>al-akhdh bi-akhaff al-qawlayn</i> (taking the lighter of two opinions). Al-Rāzī records it: <span lang=ar dir=rtl>قال قوم يجب على المكلف الأخذ بأخف القولين</span> (\"some said: the legally responsible person must take the lighter of two opinions\"), <i>al-Maḥṣūl</i> 6/159.</p><p>The Mālikī al-Shāṭibī answers the letter's own proof-text, Q 2:185. He says the rule \"leads to requiring that obligation be dropped altogether, for all obligations are hard and heavy\" (<span lang=ar dir=rtl>إلى إيجاب إسقاط التكليف جملة</span>, <i>al-Muwāfaqāt</i> 5/104–105). He also says the stronger opinion \"must be followed, not the one that suits one's purpose\" (5/99).</p><p>Applied by a layperson across schools, the rule becomes <i>tatabbuʿ al-rukhaṣ</i> (hunting for concessions). Ibn ʿAbd al-Barr says this is forbidden by consensus (<span lang=ar dir=rtl>لا يجوز للعامي تتبع الرخص إجماعا</span>, via al-Mardāwī, <i>al-Taḥbīr</i> 8/4091). Dissent is recorded from Isḥāq al-Marwazī (in a disputed report) and from Ibn Abī Hurayra. In fairness, al-Shāṭibī favours a middle way (<i>tawassuṭ</i>), which partly matches \"severity should be avoided\".</p>",
+  "sources": [
+   "al-Rāzī, al-Maḥṣūl 6/159 (shamela.ws/book/2022/2152)",
+   "al-Shāṭibī, al-Muwāfaqāt 5/99, 5/104–105 (shamela.ws/book/11435/2390, /2395)",
+   "al-Mardāwī, al-Taḥbīr sharḥ al-Taḥrīr 8/4091, quoting Ibn ʿAbd al-Barr (shamela.ws/book/6336/4085)"
+  ],
+  "report": "Audit A, §2.2",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f1-defensive-schools",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "Defensive-only jihad is not Abū Ḥanīfa's, Mālik's or Aḥmad's position",
+  "en": [
+   "Jihad in Islam is defensive war.",
+   "Hence, there is no such thing as offensive, aggressive jihad just because people have different religions or opinions",
+   "This is the position of Abu Hanifa, the Imams Malik and Ahmad"
+  ],
+  "ar": [
+   "الجهاد في الإسلام دفاعي"
+  ],
+  "body": "<p><b>False as a statement of the Ḥanafī, Mālikī and Ḥanbalī schools, whose manuals make offensive war a standing communal duty.</b></p><ul><li>Ḥanafī, al-Qudūrī: <span lang=ar dir=rtl>وقتال الكفار واجب وإن لم يبدؤونا</span> (\"fighting the unbelievers is obligatory even if they do not start us\"), <i>Mukhtaṣar</i> p. 231. Al-Sarakhsī: <span lang=ar dir=rtl>ثم أمر بالبداية بالقتال</span> (\"then he commanded starting the fighting\"), <i>al-Mabsūṭ</i> 10/2. In his scheme the letter's proof-text (22:39) is a superseded stage.</li><li>Mālikī, Khalīl: <span lang=ar dir=rtl>الجهاد في أهم جهة كل سنة</span> (\"jihad, in the most important direction, every year\"), <i>Mukhtaṣar</i> 1/405.</li><li>Ḥanbalī, Ibn Qudāma: \"the least that is done is once every year\" (<i>al-Mughnī</i> 9/198); and non-scriptuaries \"are fought until they become Muslim\" (9/212).</li></ul><p><b>Best reply:</b> many jurists, Ḥanafīs included, give hostility (<i>ḥirāba</i>) rather than unbelief as the cause of fighting. <b>Answer:</b> that debate is about <i>who</i> may be killed (women and monks), not about whether Muslims may start a war. The same manuals say fighting is due \"even if they do not start us\". With the Shāfiʿīs, whom the letter itself concedes, offensive jihad is the position of the manuals of all four schools.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar p. 231 (shamela.ws/book/124336/221)",
+   "al-Sarakhsī, al-Mabsūṭ 10/2 (shamela.ws/book/5423/2007)",
+   "Khalīl, al-Mukhtaṣar 1/405 (shamela.ws/book/14605/296)",
+   "Ibn Qudāma, al-Mughnī 9/198, 9/212 (shamela.ws/book/8463/4112, /4126)"
+  ],
+  "report": "Audit A, Finding 1",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f1-ibn-taymiyya",
+  "cat": "false",
+  "severity": 2,
+  "section": "s8",
+  "title": "Ibn Taymiyya did not hold jihad to be only defensive",
+  "en": [
+   "and all other scholars including Ibn Taymiyyah, with the exception of some scholars of the Shafi’i school"
+  ],
+  "ar": [
+   "ولم يخالف في ذلك إلا بعض الشافعية"
+  ],
+  "body": "<p><b>False for Ibn Taymiyya, and \"some\" Shāfiʿīs understates the dissent: it is the position of the manuals of all four schools.</b></p><p>Ibn Taymiyya, <i>al-Siyāsa al-sharʿiyya</i> (<i>Majmūʿ al-fatāwā</i> 28/349): <span lang=ar dir=rtl>فكل من بلغته دعوة رسول الله ... فلم يستجب له؛ فإنه يجب قتاله</span> (\"everyone whom the call reached and who did not respond must be fought\"). At 28/354 he explains \"those who fight us\" as the targets of a war waged \"when we seek to make God's religion prevail\" (<span lang=ar dir=rtl>إذا أردنا إظهار دين الله</span>).</p><p>The sentence the letter can use is in his <i>Qāʿida mukhtaṣara</i>, p. 92: <span lang=ar dir=rtl>فدل على أن قتال من لم يقاتلنا عدوان</span> (\"fighting those who do not fight us is aggression\"). The <i>Qāʿida</i>'s next line, on the same page, orders the killing of the \"people of fighting\" (<span lang=ar dir=rtl>أهل القتال</span>) wherever they are found. That sentence is about who may be targeted, not about whether war may be started.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/349, 28/354 (shamela.ws/book/7289/13940, /13945)",
+   "Ibn Taymiyya, Qāʿida mukhtaṣara fī qitāl al-kuffār p. 92 (shamela.ws/book/147669/85)"
+  ],
+  "report": "Audit A, Finding 1",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f1-fard-kifaya",
+  "cat": "accurate",
+  "severity": 2,
+  "section": "s8",
+  "title": "Communal obligation: accurate, and it undercuts the defensive thesis",
+  "en": [
+   "Imam Shafi’i, the other three imams, and indeed all the scholars see that jihad is a communal obligation (fard kifayah) and not an individual obligation (fard ayn)"
+  ],
+  "ar": [
+   "أن الجهاد فرض كفاية وليس فرض عين"
+  ],
+  "body": "<p><b>Accurate as a statement of the manuals, but the manuals' communal obligation is the yearly offensive campaign.</b> Al-Qudūrī: <span lang=ar dir=rtl>الجهاد فرض على الكفاية إذا قام به فريق من الناس سقط عن الباقين</span> (\"jihad is a communal obligation: if a group carries it out, it falls from the rest\"), <i>Mukhtaṣar</i> p. 231.</p><p>In the same manuals, defence of an attacked land becomes an <i>individual</i> duty of its people. Ibn Qudāma: <span lang=ar dir=rtl>إذا نزل الكفار ببلد، تعين على أهله قتالهم</span> (\"when the unbelievers descend on a land, fighting them becomes an individual duty of its people\"), <i>al-Mughnī</i> 9/197. The <i>farḍ kifāya</i> that the letter cites is the yearly campaign of Khalīl and Ibn Qudāma (9/198).</p><p>Defence can still be communal for Muslims outside the attacked land, so the two claims are not strictly contradictory. But the letter's own label points to the offensive duty it denies.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar p. 231 (shamela.ws/book/124336/221)",
+   "Ibn Qudāma, al-Mughnī 9/197–198 (shamela.ws/book/8463/4111)"
+  ],
+  "report": "Audit A, Finding 1 ('A tension in the letter'); §4 #21",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p15-parents",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "Parents' consent: only for the communal jihad the letter denies",
+  "en": [
+   "Furthermore, all scholars agree that jihad is conditional upon the consent of one’s parents"
+  ],
+  "ar": [
+   "وجميع العلماء يرون أن الجهاد مشروط بإذن من الوالدين"
+  ],
+  "body": "<p><b>Overgeneralised, and it contradicts the letter's own thesis.</b> Ibn Qudāma limits the parents' permission to jihad that has not become obligatory: <span lang=ar dir=rtl>يعني إذا وجب عليه الجهاد. لم يعتبر إذن والديه</span> (\"when jihad becomes obligatory on him, his parents' permission is not considered\"), <i>al-Mughnī</i> 9/209.</p><p>So consent applies only to the voluntary, communal (offensive) jihad. Defence of a land that is attacked is an individual duty (9/197), and there no consent is needed. The letter says only defensive jihad exists. If that were so, the consent rule it claims \"all scholars agree\" on would have almost nothing to apply to.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/209 (shamela.ws/book/8463/4123)"
+  ],
+  "report": "Audit A, §4 #15",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f2-prisoners-forbidden",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Killing prisoners is forbidden': the manuals give the imam that option",
+  "en": [
+   "As for killing prisoners, it is forbidden in Islamic Law."
+  ],
+  "ar": [
+   "أما بالنسبة لقتل الأسرى فهو حرام"
+  ],
+  "body": "<p><b>False as the rule of the Ḥanafī, Shāfiʿī and Ḥanbalī manuals, and of Mālik as Ibn Qudāma reports him.</b></p><ul><li>Ḥanafī, al-Qudūrī: <span lang=ar dir=rtl>وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم</span> (\"with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them\"), p. 232.</li><li>Shāfiʿī, al-Nawawī, <i>Minhāj</i>: for free adult men the imam does what is most advantageous, \"killing, release, ransom ... or enslavement\" (<i>Mughnī al-muḥtāj</i> 6/38).</li><li>Ḥanbalī, Ibn Qudāma: the imam chooses among \"killing, release without payment, ransom, and enslavement\"; \"Mālik is reported to hold as we do\" (<i>al-Mughnī</i> 9/221).</li></ul><p>The claim does have an early minority basis that the letter never cites: al-Ḥasan, ʿAṭāʾ and Saʿīd ibn Jubayr are reported to have <i>disliked</i> killing prisoners (9/221). What is reported is dislike, not prohibition. The audit therefore did not charge that the claim has no early authority at all.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar p. 232 (shamela.ws/book/124336/222)",
+   "al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/38 (shamela.ws/book/11444/2766)",
+   "Ibn Qudāma, al-Mughnī 9/221 (shamela.ws/book/8463/4135)"
+  ],
+  "report": "Audit A, Finding 2; §5 (charge limited)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f2-single-soldier",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Not a single regular soldier' executed: Qurayẓa, Badr, Abū ʿAzza",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr",
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "واحدا من المقاتلين العاديين"
+  ],
+  "body": "<p><b>False against al-Bukhārī and Ibn Qudāma's list of precedents.</b> Saʿd's verdict on Banū Qurayẓa, approved by Mohammed: <span lang=ar dir=rtl>تقتل مقاتلتهم، وتسبي ذراريهم</span> (\"you kill their fighting men and take their offspring captive\"), al-Bukhārī no. 4121.</p><p>Ibn Qudāma derives the imam's option to kill prisoners from these cases. Mohammed \"killed the men of Banū Qurayẓa, who numbered between six hundred and seven hundred\", killed al-Naḍr and ʿUqba at Badr, \"and killed Abū ʿAzza at Uḥud\". He adds: <span lang=ar dir=rtl>وهذه قصص عمت واشتهرت</span> (\"these are stories that spread and became well known\"), <i>al-Mughnī</i> 9/221.</p><p><b>Best reply</b> (constructed, not found in the schools' texts): Qurayẓa were traitors under an arbitration they had accepted, so they were \"war criminals\", not \"regular soldiers\". <b>Answer:</b> the verdict targets the <i>muqātila</i>, the men of fighting age as a class, not named criminals. The jurists draw the general option to kill prisoners from such cases.</p><p>The Arabic has no \"only\". It says two were killed at Badr and that \"all who were killed\" were leaders and war criminals.</p>",
+  "sources": [
+   "al-Bukhārī no. 4121 (al-Bughā 3895) (shamela.ws/book/735/6189)",
+   "Ibn Qudāma, al-Mughnī 9/221 (shamela.ws/book/8463/4135)"
+  ],
+  "report": "Audit A, Finding 2 (sīra detail in Audit C, Finding 1)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f2-amnesty",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "'Pardon and amnesty' rests on a report graded weak",
+  "en": [
+   "Indeed, the true Sunnah of the Prophet ﷺ regarding captives is pardon and amnesty",
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p><b>The report the letter builds its \"true Sunnah\" on is graded weak, and a sound report from the same day points the other way.</b> Al-Albānī: <span lang=ar dir=rtl>هذا الحديث على شهرته ليس له إسناد ثابت، وهو عند ابن هشام معضل، وقد ضعفه الحافظ العراقي</span> (\"for all its fame, this hadith has no established chain; in Ibn Hishām it is <i>muʿḍal</i>; al-ʿIrāqī graded it weak\"), quoted in Bā Mūsā, <i>Isʿāf al-akhyār</i> 1/101.</p><p>On the day of the conquest of Mecca, by a report in al-Bukhārī, Mohammed ordered Ibn Khaṭal killed while he clung to the curtains of the Kaʿba: <span lang=ar dir=rtl>إن ابن خطل متعلق بأستار الكعبة، فقال: اقتلوه</span> (no. 1846).</p><p>The Ḥanafī school holds the reverse of \"pardon and amnesty\" for male prisoners: <span lang=ar dir=rtl>إن شاء ضرب أعناقهم، وإن شاء استرقهم، لا غير، ولا يجوز من ولا فداء</span> (\"if he wishes he strikes their necks, if he wishes he enslaves them, nothing else; release and ransom are not permitted\"), as reported in <i>al-Mughnī</i> 9/221. The gradings were read through a later compilation.</p>",
+  "sources": [
+   "al-Albānī, quoted in Bā Mūsā, Isʿāf al-akhyār 1/101 (shamela.ws/book/862/95)",
+   "al-Bukhārī no. 1846 (al-Bughā 1749) (shamela.ws/book/735/2966)",
+   "Ibn Qudāma, al-Mughnī 9/221 (shamela.ws/book/8463/4135)"
+  ],
+  "report": "Audit A, Finding 2 ('The amnesty report')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f3-emigration",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s24",
+  "title": "No emigration duty? The schools keep it until the Last Day",
+  "en": [
+   "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere.",
+   "There is no emigration after the Conquest [of Mecca], but jihad and [its] intention [remain]"
+  ],
+  "ar": [
+   "لا هجرة بالضرورة بعد النبي",
+   "لا هجرة بعد الفتح ولكن جهاد ونية"
+  ],
+  "body": "<p><b>One-sided citation: the letter quotes the hadith that the generality of scholars read as limited to Mecca, and it leaves out the obligation they derive.</b></p><p>Ibn Qudāma, <i>al-Mughnī</i> 9/294: <span lang=ar dir=rtl>وحكم الهجرة باق، لا ينقطع إلى يوم القيامة. في قول عامة أهل العلم</span> (\"the ruling of emigration remains and does not end until the Day of Resurrection, in the view of the generality of the people of knowledge\"). He reads the hadith as <span lang=ar dir=rtl>لا هجرة بعد الفتح من بلد قد فتح</span> (\"no emigration after the conquest from a land that has been conquered\"). The first of his three classes is <span lang=ar dir=rtl>من تجب عليه</span> (\"the one on whom it is obligatory\"): whoever is able to emigrate and cannot practise his religion openly. He also cites Abū Dāwūd: <span lang=ar dir=rtl>لا تنقطع الهجرة حتى تنقطع التوبة</span> (\"emigration does not end until repentance ends\").</p><p>The letter's view has a recorded minority (\"some said: emigration has ended\"), whom Ibn Qudāma does not name. The Arabic summary is milder: «لا هجرة بالضرورة» (\"not <i>necessarily</i>\"). The English absolute is the version that contradicts the schools.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/294 (shamela.ws/book/8463/4208)",
+   "al-Bukhārī no. 2783"
+  ],
+  "report": "Audit A, Finding 3 (Arabic wording: Comparison T1 #4)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p22-refs",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s24",
+  "title": "Bukhārī 2783 and 6830: real and correctly numbered",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Jihad, no. 2783.",
+   "Narrated by Al-Bukhari in Kitab al-Hudud, no. 6830."
+  ],
+  "ar": [
+   "رواه البخاري (٦٨٣٠) في كتاب الحدود",
+   "(٢٧٨٣) كتاب الجهاد والسير"
+  ],
+  "body": "<p><b>Both references are accurate.</b> \"There is no emigration after the Conquest\" is al-Bukhārī no. 2783. ʿUmar's sermon on pledging allegiance without consultation is al-Bukhārī no. 6830 (al-Bughā 6442).</p><p>Neither report is invented or misnumbered. The problem is what the letter leaves out around them. The generality of scholars restrict \"no emigration\" to Mecca and keep the duty to emigrate (see the note on §24). The same sermon of ʿUmar calls Abū Bakr's own pledge a hurried affair, made while ʿAlī and al-Zubayr stayed away (see the note on §22). The letter's other hadith references were not checked one by one.</p>",
+  "sources": [
+   "al-Bukhārī no. 2783",
+   "al-Bukhārī no. 6830 (shamela.ws/book/735/10283)"
+  ],
+  "report": "Audit A, §4 #22",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f4-intention",
+  "cat": "false",
+  "severity": 3,
+  "section": "s9",
+  "title": "'Disbelief requires the intention of disbelief': not the schools' rule",
+  "en": [
+   "It is forbidden in Islam to declare people non-Muslim unless he (or she) openly declares disbelief.",
+   "This means that disbelief requires the intention of disbelief, and not just absentminded words or deeds",
+   "It is not permissible to accuse anyone of disbelief without proof of the intention of disbelief"
+  ],
+  "ar": [
+   "فهذا يعني أن الكفر يتطلب قصد ونية الكفر",
+   "فلا يجوز الحكم على أي شخص بالكفر دون أن تثبت عليه نية الكفر",
+   "إلا لمن صرح بالكفر"
+  ],
+  "body": "<p><b>The Ḥanafī texts the letter claims to follow say that deliberate words of kufr make a person a kāfir without regard to his belief.</b> Ibn Nujaym: <span lang=ar dir=rtl>من تكلم بكلمة الكفر هازلا أو لاعبا كفر عند الكل ولا اعتبار باعتقاده</span> (\"whoever speaks a word of kufr joking or playing becomes a kāfir according to all, and his belief is not taken into account\"), <i>al-Baḥr al-rāʾiq</i> 5/134. On the same page, for deliberate words without belief, the author he quotes says: <span lang=ar dir=rtl>وقال بعضهم يكفر وهو الصحيح عندي لأنه استخف بدينه</span> (\"others said he does, and that is the correct view in my opinion, because he made light of his religion\").</p><p>Ibn Taymiyya: insulting God or his messenger is kufr \"whether the insulter believes it is forbidden, or holds it permissible, or is heedless of his belief\" (<i>al-Ṣārim al-maslūl</i>, p. 512). The letter's proof-text, Q 16:106, excepts only someone who is <i>compelled</i>; the exception presupposes that, without compulsion, the words suffice.</p><p><b>School's best reply</b> (Ibn Nujaym): where a case has one aspect that prevents takfīr, the mufti leans to it. <b>Answer:</b> that rule governs ambiguous words, not deliberate, unambiguous ones.</p>",
+  "sources": [
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134 (shamela.ws/book/12227/1706)",
+   "Ibn Taymiyya, al-Ṣārim al-maslūl p. 512 (shamela.ws/book/7344/516)"
+  ],
+  "report": "Audit A, Finding 4(a)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f4-slips-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Slips and compulsion do not make a kāfir: accurate",
+  "en": [
+   "It is, after all, possible that the person was coerced, ignorant, insane or did not mean it"
+  ],
+  "ar": [
+   "مكرها، أو غير قاصد، أو جاهلا، أو مجنونا"
+  ],
+  "body": "<p><b>Correct for slips of the tongue and for compulsion.</b> Ibn Nujaym, on the same page that rules joking words to be kufr: <span lang=ar dir=rtl>ومن تكلم بها مخطئا أو مكرها لا يكفر عند الكل</span> (\"whoever says it by mistake or under compulsion does not become a kāfir, according to all\"), <i>al-Baḥr al-rāʾiq</i> 5/134.</p><p>So the letter's \"not just absentminded words\" is right where the words are a genuine slip. The audit's charge is limited to deliberate and joking speech, which the schools treat as kufr whatever the speaker intended (see the note on \"disbelief requires the intention of disbelief\").</p>",
+  "sources": [
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134 (shamela.ws/book/12227/1706)"
+  ],
+  "report": "Audit A, Finding 4 ('What the letter gets right here')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f4-group-takfir",
+  "cat": "false",
+  "severity": 2,
+  "section": "s9",
+  "title": "'Forbidden to declare an entire group non-Muslim': false as an absolute",
+  "en": [
+   "It is forbidden to declare an entire group of people non-Muslim."
+  ],
+  "ar": [
+   "كما لا يجوز التكفير بالجملة"
+  ],
+  "body": "<p><b>False as an absolute: the Mālikī al-Qāḍī ʿIyāḍ declares whole groups kāfir by consensus.</b> In <i>al-Shifā</i> 2/610: <span lang=ar dir=rtl>فلا شك في كفر هؤلاء الطوائف كلها قطعا إجماعا وسمعا</span> (\"there is no doubt about the kufr of all these groups, definitively, by consensus and by revealed text\").</p><p>The groups he means are those who claim prophethood after Mohammed or deny that he is the last prophet. So the classical texts do pass group takfīr where a group's defining doctrine is kufr in their view.</p><p>The letter states the cautious end of a real debate as the only position and leaves out the rest.</p>",
+  "sources": [
+   "al-Qāḍī ʿIyāḍ, al-Shifā 2/610 (shamela.ws/book/23645/1338)"
+  ],
+  "report": "Audit A, Finding 4(b)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f4-non-takfir",
+  "cat": "false",
+  "severity": 2,
+  "section": "s9",
+  "title": "Takfīr of whoever refuses takfīr: ʿIyāḍ states the opposite",
+  "en": [
+   "Finally, it is forbidden to declare people who do not doubt the disbelief of others, or refuse to declare them non-Muslim, as non-Muslim."
+  ],
+  "ar": [
+   "ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم"
+  ],
+  "body": "<p><b>False as an absolute.</b> Al-Qāḍī ʿIyāḍ: <span lang=ar dir=rtl>ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين من الملل.. أو وقف فيهم، أو شك</span> (\"for this reason we declare a kāfir whoever does not declare a kāfir one who follows a religion other than that of the Muslims, or hesitates about them, or doubts\"). This holds \"even if together with that he professes Islam and believes it\" (<i>al-Shifā</i> 2/610).</p><p><b>Scope.</b> ʿIyāḍ's rule concerns refusing takfīr of followers of <i>other religions</i>. The letter's sentence is aimed at the Wahhābī \"nullifier\" as applied to Muslims. The text shows that the rule is false as an absolute, but ʿIyāḍ does not address the exact case the letter had in mind.</p><p>The English \"do not doubt\" reverses the Arabic «يشكك» (\"casts doubt\"), which is why the English sentence hardly makes sense.</p>",
+  "sources": [
+   "al-Qāḍī ʿIyāḍ, al-Shifā 2/610 (shamela.ws/book/23645/1338)"
+  ],
+  "report": "Audit A, Finding 4(b) (wording: Comparison T1 #18)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p20-dhahabi",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Ibn Taymiyya's last words: quoted accurately",
+  "en": [
+   "used to say near the end of his life: ‘I do not declare any member of the Ummah non-Muslim"
+  ],
+  "ar": [
+   "أنا لا أكفر أحدا من الأمة"
+  ],
+  "body": "<p><b>The quotation is accurate.</b> Al-Dhahabī reports Ibn Taymiyya's words <span lang=ar dir=rtl>أنا لا أكفر أحدا من الأمة</span> (\"I do not declare anyone of the Umma a kāfir\") in <i>Siyar aʿlām al-nubalāʾ</i> 15/88 (Risāla edition). The letter's \"11/393\" refers to another edition. The audit therefore dropped any charge of misquotation here.</p><p>The quotation is still selective. Ibn Taymiyya's own written rulings state the opposite of the letter's \"intention\" rule. In <i>al-Ṣārim al-maslūl</i> (p. 512) insulting God or his messenger is kufr \"whether the insulter believes it is forbidden, or holds it permissible, or is heedless of his belief\".</p>",
+  "sources": [
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ 15/88, Risāla ed. (shamela.ws/book/10906/9359)",
+   "Ibn Taymiyya, al-Ṣārim al-maslūl p. 512 (shamela.ws/book/7344/516)"
+  ],
+  "report": "Audit A, Finding 4; §4 #20; §5 (charge dropped)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p18-qiblah",
+  "cat": "misquote",
+  "severity": 1,
+  "section": "s9",
+  "title": "'People of the Qiblah': the qualifier 'for a sin' likely dropped",
+  "en": [
+   "Declaring the people of the Qiblah as non-Muslim is not permissible"
+  ],
+  "ar": [
+   "لا تكفير لأهل القبلة"
+  ],
+  "body": "<p><b>Probably cut: the version the audit found carries a qualifier that the letter's wording lacks.</b> The marfūʿ version under Ibn ʿUmar's name reads <span lang=ar dir=rtl>لا تكفروهم بذنب</span> (\"do not declare them kāfir <b>for a sin</b>\"). Al-Albānī lists it in <i>Ḍaʿīf al-Jāmiʿ</i> no. 4192.</p><p>With the qualifier, the report forbids takfīr for sins. That is a position all Sunni schools hold, and it leaves takfīr for acts of kufr in place. Without the qualifier, it reads as a ban on all takfīr of anyone who prays toward Mecca.</p><p>Not checked: the letter's own source, al-Haythamī's <i>Majmaʿ al-zawāʾid</i> 1/106, was not read. So whether the letter dropped the qualifier or its source lacks it remains open.</p>",
+  "sources": [
+   "al-Albānī, Ḍaʿīf al-Jāmiʿ no. 4192 (shamela.ws/book/1663/4170)",
+   "al-Haythamī, Majmaʿ al-zawāʾid 1/106 (not checked)"
+  ],
+  "report": "Audit A, §4 #18",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f5-kufr-bawah",
+  "cat": "false",
+  "severity": 2,
+  "section": "s21",
+  "title": "Two conditions added to the 'kufr bawāḥ' hadith",
+  "en": [
+   "disbelief that he himself admits to openly and where all Muslims are in consensus regarding such a person being a non-Muslim"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين"
+  ],
+  "body": "<p><b>The letter adds two conditions that the hadith does not contain: the ruler's own admission and the consensus of all Muslims.</b> Al-Bukhārī no. 7056: <span lang=ar dir=rtl>إلا أن تروا كفرا بواحا، عندكم من الله فيه برهان</span> (\"unless you see blatant kufr for which you have a proof from God\"). The condition in the text is a proof from God.</p><p>Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed. He adds: <span lang=ar dir=rtl>فلو طرأ عليه كفر وتغيير للشرع أو بدعة خرج عن حكم الولاية وسقطت طاعته ووجب على المسلمين القيام عليه وخلعه</span> (\"if kufr together with alteration of the Sharia, or innovation, befalls him, he leaves the status of authority, obedience to him lapses, and it becomes obligatory on the Muslims to rise against him and depose him\"), in al-Nawawī, <i>Sharḥ Muslim</i> 12/229.</p><p>No classical text read for the audit sets the self-admission test. The Arabic places the consensus on the act being kufr; the English places it on the person.</p>",
+  "sources": [
+   "al-Bukhārī no. 7056 (al-Bughā 6647) (shamela.ws/book/735/10626)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229, quoting al-Qāḍī ʿIyāḍ (shamela.ws/book/1711/2795)"
+  ],
+  "report": "Audit A, Finding 5 (see also Audit B #10; Comparison T1 #31)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f5-quietism-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s21",
+  "title": "No armed revolt against sinful rulers: the classical majority view",
+  "en": [
+   "Armed insurrection is forbidden in Islam for any reason other than clear disbelief by the ruler and not allowing people to pray.",
+   "Whoever prevents the Shari’ah from being practiced at all in a Muslim country is a disbeliever"
+  ],
+  "ar": [
+   "الخروج على الحاكم لأي سبب دون الكفر البواح",
+   "فمن منع الشريعة بالكلية في بلد إسلامي فهو كافر"
+  ],
+  "body": "<p><b>Here the letter states the classical majority position, and the audit dropped the charge that it was wrong about sinful rulers.</b> Al-Nawawī: <span lang=ar dir=rtl>وأما الخروج عليهم وقتالهم فحرام بإجماع المسلمين وإن كانوا فسقة ظالمين</span> (\"rebelling against them and fighting them is forbidden by the consensus of the Muslims, even if they are sinful and unjust\"), <i>Sharḥ Muslim</i> 12/229. Al-Qāḍī ʿIyāḍ notes that this was disputed at first and that the consensus against rebellion formed later.</p><p>The letter's own exceptions are close to ʿIyāḍ's grounds for deposition: kufr, and abandoning the prayer (<span lang=ar dir=rtl>وكذا لو ترك إقامة الصلوات والدعاء إليها</span>). These exceptions are preventing the prayer and preventing the Sharia entirely. ʿIyāḍ joins alteration of the Sharia to kufr («كفر وتغيير للشرع»), not as a separate ground. The audit dropped a charge that read it otherwise.</p>",
+  "sources": [
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229 (shamela.ws/book/1711/2795)"
+  ],
+  "report": "Audit A, Finding 5; §5 (two charges dropped)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f5-partial-sharia",
+  "cat": "context",
+  "severity": 1,
+  "section": "s21",
+  "title": "Rulers who apply the Sharia in part: what was and was not checked",
+  "en": [
+   "It is forbidden to rebel against a leader even if he does not implement the Shari’ah or a portion of it"
+  ],
+  "ar": [
+   "ولا يجوز الخروج عليه حتى ولو لم يقم الشريعة أو بعضها"
+  ],
+  "body": "<p><b>This rule targets rulers who apply the Sharia only in part, and the audit leaves its main basis unchecked.</b> The letter separately calls a ruler who \"prevents the Shari'ah from being practiced at all\" a disbeliever. It also allows a corrupt ruler to be removed by <i>ahl al-ḥall wa-l-ʿaqd</i> \"without sedition\".</p><p>The rule rests on Ibn ʿAbbās's \"kufr short of kufr\" reading of Q 5:44 (fn. 52, al-Ḥākim, <i>al-Mustadrak</i> 2/342), which the audit did not check. Measured against al-Nawawī's report of a consensus against armed rebellion toward sinful rulers (<i>Sharḥ Muslim</i> 12/229), the rule matches the classical majority. The audit charges only the added conditions on <i>kufr bawāḥ</i> and the unsourced \"national security\" clause.</p>",
+  "sources": [
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229 (shamela.ws/book/1711/2795)",
+   "al-Ḥākim, al-Mustadrak 2/342 (not checked)"
+  ],
+  "report": "Audit A, Finding 5 ('What the letter actually allows')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f5-national-security",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s21",
+  "title": "'National security' restriction of the Sharia: no source given",
+  "en": [
+   "In some countries, the implementation of Shari’ah is restricted due to matters of sovereignty on which national security depends, and this is permissible."
+  ],
+  "ar": [
+   "أحكام سلطانية مبنية على تحقيق أمن البلد وهذا جائز"
+  ],
+  "body": "<p><b>The letter declares a restriction of the Sharia \"permissible\" and cites no source, classical or modern.</b> In a letter that binds every fatwa to \"Islamic legal theory as defined in the Classical texts\", this ruling has no text behind it.</p><p>The Arabic frames it in classical vocabulary: «أحكام سلطانية» (<i>al-aḥkām al-sulṭāniyya</i>, the genre named after al-Māwardī's book). That gives the clause a classical sound, but it still cites nothing.</p><p>Against it stands al-Qāḍī ʿIyāḍ's report that kufr joined with \"alteration of the Sharia\" removes a ruler and obliges the Muslims to depose him (al-Nawawī, <i>Sharḥ Muslim</i> 12/229).</p>",
+  "sources": [
+   "Letter §21 (no source given)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229 (shamela.ws/book/1711/2795)"
+  ],
+  "report": "Audit A, Finding 5 (Arabic term: Comparison T1 #32)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f6-consensus",
+  "cat": "false",
+  "severity": 3,
+  "section": "s22",
+  "title": "'Consensus from all Muslims' for a caliphate: no school sets it",
+  "en": [
+   "It is forbidden in Islam to declare a caliphate without consensus from all Muslims.",
+   "However, a new caliphate requires consensus from Muslims and not just from those in some small corner of the world",
+   "In truth, the caliphate must emerge from a consensus of Muslim countries, organizations of Islamic scholars and Muslims across the globe."
+  ],
+  "ar": [
+   "إعلان الخلافة بدون إجماع الأمة الإسلامية",
+   "لكن الخلافة الجديدة تتطلب إجماعا من المسلمين",
+   "فالخلافة يجب أن تأتي من خلال إجماع من الدول الإسلامية"
+  ],
+  "body": "<p><b>No school makes the consensus of all Muslims a condition, and the Shāfiʿī and Ḥanbalī texts validate even a caliphate taken by force.</b></p><p>Shāfiʿī, al-Nawawī, <i>Rawḍat al-ṭālibīn</i> 10/46: the third way is <span lang=ar dir=rtl>القهر والاستيلاء</span> (\"subjugation and seizure\"). Whoever subdues the people by his troops, <span lang=ar dir=rtl>انعقدت خلافته</span> (\"his caliphate is contracted\"). Even if he is a sinner or ignorant, the sounder view is that it is contracted, \"even though he sins by his act\".</p><p>Ḥanbalī, Aḥmad in the ʿAbdūs creed, via al-Buhūtī, <i>Kashshāf al-qināʿ</i> 14/203: <span lang=ar dir=rtl>فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا</span> (\"it is not lawful for anyone who believes in God to pass a night without regarding him as imam, whether he is righteous or wicked\").</p><p>This does not mean ISIS's claim met the classical conditions. The point is only that the letter's stated rule is not the classical rule. The Arabic applies «إجماع» three times, to states, scholarly bodies and the public; in uṣūl the term means the agreement of the mujtahids.</p>",
+  "sources": [
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975)",
+   "al-Buhūtī, Kashshāf al-qināʿ 14/203, quoting Aḥmad (shamela.ws/book/622/6691)"
+  ],
+  "report": "Audit A, Finding 6 (Arabic: Comparison T1 #35)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f6-umar-sermon",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s22",
+  "title": "ʿUmar's rule is real; the same sermon calls Abū Bakr's pledge hurried",
+  "en": [
+   "Whosoever pledges allegiance to a man without due consultation with Muslims"
+  ],
+  "ar": [
+   "فمن بايع رجلا على غير مشورة من المسلمين"
+  ],
+  "body": "<p><b>ʿUmar does state this rule; the audit dropped the charge that the letter invented it. But the letter's own source undercuts its consensus requirement.</b> In the same sermon, al-Bukhārī no. 6830: <span lang=ar dir=rtl>إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك</span> (\"the pledge to Abū Bakr was a sudden, unplanned affair, and it was completed. Indeed it was so\"). He adds: <span lang=ar dir=rtl>وخالف عنا علي والزبير ومن معهما</span> (\"and ʿAlī and al-Zubayr and those with them stayed away from us\"), and says the Anṣār opposed them.</p><p>ʿUmar treats Abū Bakr's case as an exception: \"there is none among you to whom necks stretch as to Abū Bakr\". But by the letter's own source, the first caliph was appointed in a hurried meeting while ʿAlī, al-Zubayr and the Anṣār were absent or opposed. Consultation in ʿUmar's sense was never the consent of all Muslims. Only the letter's extension to \"consensus from all Muslims\" lacks support.</p>",
+  "sources": [
+   "al-Bukhārī no. 6830 (al-Bughā 6442) (shamela.ws/book/735/10283)"
+  ],
+  "report": "Audit A, Finding 6; §5 (charge dropped)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f7-dating",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s13",
+  "title": "2:256 'revealed after the Conquest': stated as fact, reports conflict",
+  "en": [
+   "It is known that the verse: ‘There is no compulsion in religion’ was revealed after the Conquest of Mecca, hence, no one can claim that it was abrogated."
+  ],
+  "ar": [
+   "نزلت بعد فتح مكة",
+   "فلا يستطيع أحد أن يقول بأنها منسوخة"
+  ],
+  "body": "<p><b>The conclusion (not abrogated) agrees with al-Ṭabarī, but the dating is given without a source, where al-Ṭabarī's own reports conflict.</b> One report from Ibn ʿAbbās ties the verse to the expulsion of the Banū al-Naḍīr. <span lang=ar dir=rtl>فلما أجليت بنو النضير</span> (\"when the Banū al-Naḍīr were expelled\"), the Anṣār refused to leave their Judaised sons, and the verse was revealed (<i>Jāmiʿ al-bayān</i> 5/407–408). The sīra places that years before the conquest of Mecca.</p><p>Another report from Ibn ʿAbbās points late: <span lang=ar dir=rtl>وذلك لما دخل الناس في الإسلام، وأعطى أهل الكتاب الجزية</span> (5/414). Al-Ṭabarī records the abrogation view (Zayd ibn Aslam) and rejects it: <span lang=ar dir=rtl>ولا معنى لقول من زعم أن الآية منسوخة الحكم</span> (5/415).</p><p>So the letter is right that the verse is not abrogated in al-Ṭabarī's judgement. It is wrong to present a disputed date as \"known\", and the date is not what carries the conclusion.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 5/407–408, 5/414–415 (shamela.ws/book/43/2714, /2721, /2722)"
+  ],
+  "report": "Audit A, Finding 7",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f7-scope-apostasy",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s13",
+  "title": "'No compulsion': al-Ṭabarī limits it, and apostasy goes unmentioned",
+  "en": [
+   "It is forbidden in Islam to force people to convert.",
+   "whoever will, let him believe, and whoever will, let him disbelieve"
+  ],
+  "ar": [
+   "الإكراه على الدين",
+   "فمن شاء فليؤمن ومن شاء فليكفر"
+  ],
+  "body": "<p><b>The absolute ban on forced conversion contradicts al-Ṭabarī's reading of the verse, and the whole section never mentions the apostasy ruling.</b> Al-Ṭabarī's preferred view is that 2:256 covers <span lang=ar dir=rtl>أهل الكتابين والمجوس وكل من جاء إقراره على دينه المخالف دين الحق، وأخذ الجزية منه</span> (\"the People of the two Books, the Magians, and everyone allowed to remain in his religion with jizya taken from him\"), 5/414–415.</p><p>He adds that Mohammed <span lang=ar dir=rtl>أكره على الإسلام قوما فأبى أن يقبل منهم إلا الإسلام، وحكم بقتلهم إن امتنعوا منه، وذلك كعبدة الأوثان من مشركي العرب، وكالمرتد عن دينه</span> (\"compelled some peoples to Islam ... and ruled that they be killed if they refused, such as the idol-worshippers among the Arab polytheists, and the apostate\"). The Ḥanbalī matn agrees: non-scriptuaries \"are fought until they become Muslim\" (<i>al-Mughnī</i> 9/212).</p><p>Al-Bukhārī no. 3017: <span lang=ar dir=rtl>من بدل دينه فاقتلوه</span> (\"whoever changes his religion, kill him\"). The letter cites Q 18:29 without saying that a Muslim who acts on it is to be killed in all four schools.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 5/414–415 (shamela.ws/book/43/2721)",
+   "al-Bukhārī no. 3017 (al-Bughā 2854) (shamela.ws/book/735/4843)",
+   "Ibn Qudāma, al-Mughnī 9/212 (shamela.ws/book/8463/4126)"
+  ],
+  "report": "Audit A, Finding 7 ('The silence')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f8-hisba",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s13",
+  "title": "'Not a single Companion' patrolled: one graded report says otherwise",
+  "en": [
+   "Yet, not a single one of the Companions did this."
+  ],
+  "ar": [
+   "ولا يعهد عن أي من الصحابة فعل ذلك"
+  ],
+  "body": "<p><b>The absolute claim meets one report graded good. The charge stands, but it is weak.</b> Al-Ṭabarānī, <i>al-Muʿjam al-kabīr</i> 24/311 no. 785, describes Samrāʾ bint Nahīk, who had lived in Mohammed's time: <span lang=ar dir=rtl>بيدها سوط تؤدب الناس، وتأمر بالمعروف، وتنهى عن المنكر</span> (\"with a whip in her hand, disciplining people, commanding the right and forbidding the wrong\").</p><p>Al-Albānī grades its chain <span lang=ar dir=rtl>إسناده جيد</span> (\"good\"), <i>al-Radd al-mufḥim</i> p. 155. Only this one grading was checked.</p><p>The report concerns one woman, not an armed group, so it does not show organised patrols. It does break \"not a single one\". Reports of ʿUmar with his whip (<i>dirra</i>) in the markets would be stronger evidence, but the audit did not check them.</p>",
+  "sources": [
+   "al-Ṭabarānī, al-Muʿjam al-kabīr 24/311 no. 785 (shamela.ws/book/1733/25657)",
+   "al-Albānī, al-Radd al-mufḥim p. 155 (shamela.ws/book/314/212)"
+  ],
+  "report": "Audit A, Finding 8",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f9a-tabari-relocated",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s10",
+  "title": "'Two kinds of jizya': al-Ṭabarī quoted from a different verse",
+  "en": [
+   "As for jizyah, there are two types of jizyah in Shari’ah (Islamic Law).",
+   "those intended by this verse are parties who pre-emptively attacked Muslims",
+   "Al-Tabari says in his Tafsir (Vol. 6, p. 157)"
+  ],
+  "ar": [
+   "أما بالنسبة للجزية فهي نوعان في الشريعة",
+   "فالمقصود هنا هو من بدأ بمحاربة المسلمين"
+  ],
+  "body": "<p><b>The footnote's words are al-Ṭabarī's comment on Q 5:13, not on 9:29, and they presuppose fighting and humiliation.</b> In <i>Jāmiʿ al-bayān</i> 10/135, on 5:13 (\"pardon them and overlook\"), al-Ṭabarī asks whether 9:29 abrogated the pardon of the Jews of Medina. He says pardon remains possible <span lang=ar dir=rtl>مع إقرارهم بالصغار وأدائهم الجزية بعد القتال</span> (\"together with their acknowledging humiliation and paying the jizya after fighting\"). The letter's fn. 41 keeps \"after combat\" and \"subdued\". The sentence therefore works against a second, non-humiliating jizya.</p><p>On 9:29 itself (14/200) al-Ṭabarī says <span lang=ar dir=rtl>وهم صاغرون</span> means <span lang=ar dir=rtl>وهم أذلاء مقهورون</span> (\"while they are abased and subdued\"). He says the verse was revealed <span lang=ar dir=rtl>في أمره بحرب الروم</span> (\"ordering him to make war on the Byzantines\"), after which Mohammed led the Tabūk campaign. No condition of prior attack appears.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 10/135 (on 5:13) (shamela.ws/book/43/5401)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 14/200 (on 9:29) (shamela.ws/book/43/7766)"
+  ],
+  "report": "Audit A, Finding 9(a)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f9b-magians",
+  "cat": "false",
+  "severity": 2,
+  "section": "s11",
+  "title": "'Treat them as People of the Book' means they are not",
+  "en": [
+   "It is obligatory to consider Yazidis as People of the Scripture.",
+   "From the legal perspective of Shari’ah they are Magians",
+   "Thus they are People of the Scripture."
+  ],
+  "ar": [
+   "يجب اعتبار اليزيديين من أهل الكتاب",
+   "ومن الناحية الشرعية هم مجوس",
+   "وبالتالي هم أهل كتاب"
+  ],
+  "body": "<p><b>The inference is invalid: the hadith the letter cites treats the Magians <i>like</i> the People of the Book, which means they are not the People of the Book.</b> Ibn Qudāma puts them in a separate category, <span lang=ar dir=rtl>قسم لهم شبهة كتاب، وهم المجوس</span> (\"a category with the semblance of a book: the Magians\"). He adds <span lang=ar dir=rtl>فحكمهم حكم أهل الكتاب، في قبول الجزية منهم</span> (\"their ruling is that of the People of the Book in accepting jizya from them\"), <i>al-Mughnī</i> 9/212.</p><p>For jizya the legal result is the same, and Ibn Qudāma knows no dispute on it. The real gap is elsewhere. The letter gives no source for classing the Yazidis as Magians, and the audit found no classical source that does so (only a short search was made). The summary's \"obligatory\" rests on that unsourced step.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/212 (shamela.ws/book/8463/4126)",
+   "Mālik, al-Muwaṭṭaʾ (letter fn. 43)"
+  ],
+  "report": "Audit A, Finding 9(b)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f9c-maliki-only",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s11",
+  "title": "One school's jizya rule offered as the Sharia",
+  "en": [
+   "Even if you doubt that they are People of the Scripture",
+   "This is also the Maliki position, for Imam Malik’s opinion was that jizyah is levied on all idol worshippers and unbelievers"
+  ],
+  "ar": [
+   "فإنه رأى أن الجزية تؤخذ من جميع أجناس الشرك والجحد",
+   "إلا المرتد"
+  ],
+  "body": "<p><b>The fallback is one school's view. The letter omits that the Shāfiʿī school and the main Ḥanbalī position accept only Islam from idol-worshippers.</b> Ibn Qudāma: <span lang=ar dir=rtl>فلا تقبل منهم الجزية، ولا يقبل منهم سوى الإسلام. هذا ظاهر المذهب وهو مذهب الشافعي</span> (\"jizya is not accepted from them, and nothing but Islam is accepted from them. This is the apparent position of the [Ḥanbalī] school, and it is the school of al-Shāfiʿī\"), <i>al-Mughnī</i> 9/212.</p><p>The same page records that a report from Aḥmad, and Abū Ḥanīfa's school, accept jizya from all unbelievers except Arab idol-worshippers. It also records that Mālik accepts it from all except the unbelievers of Quraysh. On that report, two schools would accept jizya from non-Arab non-scriptuaries such as the Kurdish Yazidis. So the picture is split, not settled. The letter's own al-Qurṭubī quotation ends \"except for apostates\", an exception it never discusses. Al-Qurṭubī 8/110 itself was not checked.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/212 (shamela.ws/book/8463/4126)",
+   "al-Qurṭubī, Tafsīr 8/110 (not checked)"
+  ],
+  "report": "Audit A, Finding 9(c)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f10-no-scholar",
+  "cat": "false",
+  "severity": 3,
+  "section": "s12",
+  "title": "'No scholar disputes' that Islam aims to abolish slavery: false",
+  "en": [
+   "No scholar of Islam disputes that one of Islam’s aims is to abolish slavery.",
+   "You have resuscitated something that the Shari’ah has worked tirelessly to undo"
+  ],
+  "ar": [
+   "من أهداف الإسلام التي لا ينكرها أحد من العلماء القضاء على",
+   "تشوف الشرع إلى الخلاص منه"
+  ],
+  "body": "<p><b>False against the manuals of every school, which regulate enslavement as law.</b> Al-Nawawī, <i>Minhāj</i>: <span lang=ar dir=rtl>نساء الكفار وصبيانهم إذا أسروا رقوا</span> (\"the women and children of the unbelievers, when captured, become slaves\"), and adult men may be enslaved (<i>Mughnī al-muḥtāj</i> 6/38). Al-Qudūrī: <span lang=ar dir=rtl>وإن شاء استرقهم</span> (\"if he wishes he enslaves them\").</p><p>Concubinage of captives, Muslim no. 1456, on Q 4:24: <span lang=ar dir=rtl>فهن لكم حلال إذا انقضت عدتهن</span> (\"they are lawful to you when their waiting period is over\").</p><p>The nearest classical support is the maxim <span lang=ar dir=rtl>الشرع متشوف إلى الحرية</span> (\"the Law looks eagerly toward freedom\"). Bahrām uses it on Khalīl (<i>Taḥbīr al-mukhtaṣar</i> 5/462) in a ruling on manumission. It favours freeing a slave in doubtful cases; it does not forbid enslavement, which the same manuals regulate. No text in the material checked states abolition as an aim of the Sharia.</p>",
+  "sources": [
+   "al-Nawawī, Minhāj, in Mughnī al-muḥtāj 6/38 (shamela.ws/book/11444/2766)",
+   "al-Qudūrī, al-Mukhtaṣar p. 232 (shamela.ws/book/124336/222)",
+   "Muslim no. 1456 (shamela.ws/book/1727/3535)",
+   "Bahrām, Taḥbīr al-mukhtaṣar 5/462 (shamela.ws/book/147313/3147)"
+  ],
+  "report": "Audit A, Finding 10",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f10-consensus",
+  "cat": "false",
+  "severity": 3,
+  "section": "s12",
+  "title": "'Abolished by universal consensus': not ijmāʿ in the uṣūl sense",
+  "en": [
+   "It was abolished by universal consensus.",
+   "After a century of Muslim consensus on the prohibition of slavery",
+   "has been considered forbidden by consensus for over a century"
+  ],
+  "ar": [
+   "بعد انتهائه بالإجماع",
+   "وبعد إجماع المسلمين خرقتم هذا",
+   "ومحرم بالإجماع من نحو مائة سنة"
+  ],
+  "body": "<p><b>An agreement of modern states is not ijmāʿ, and by the tradition's own uṣūl even a real ijmāʿ cannot cancel what the texts permit.</b> In uṣūl, ijmāʿ is the agreement of the mujtahids. A twentieth-century agreement of governments, made through treaties, is not that.</p><p>Ibn Qudāma, <i>Rawḍat al-nāẓir</i> 1/265: <span lang=ar dir=rtl>ولا ينسخ بالإجماع: لأن النسخ إنما يكون لنص، والإجماع لا ينعقد على خلافه، لكونه معصوما عن الخطأ</span> (\"nor is anything abrogated by consensus, because abrogation is only of a text, and consensus cannot form against it, since it is protected from error\").</p><p>The letter does not say in so many words that consensus abrogated the texts. To the extent that \"a century of Muslim consensus\" is meant as a legal ijmāʿ, the point applies. What remains open to the letter is the treaty argument (Q 17:34), which is political: it can bar enslavement today without making slavery forbidden \"in Islam\".</p>",
+  "sources": [
+   "Ibn Qudāma, Rawḍat al-nāẓir 1/265 (shamela.ws/book/12010/283)"
+  ],
+  "report": "Audit A, Finding 10",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p19-freed-all",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s12",
+  "title": "'Freed all his slaves': he left none, but he also bought and sold",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him"
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمة كان في ملكه"
+  ],
+  "body": "<p><b>Partly true and overstated.</b> What holds: al-Bukhārī no. 2739 reports that Mohammed left no slave at his death. That is a different claim from \"he freed all\".</p><p>Muslim no. 1602: a slave pledged to emigrate, and his master came for him. Mohammed said \"sell him to me\" <span lang=ar dir=rtl>فاشتراه بعبدين أسودين</span> (\"and he bought him for two black slaves\"). So Mohammed gave slaves in exchange, which does not fit \"freed all ... who were in his possession\".</p><p>The letter's own footnote (Ibn Kathīr) says only that he freed slaves and left none to be inherited. In the Arabic footnote the wording is partitive, «من إمائه وعبيده» (\"some of\"), while the body says «كل» (\"every\").</p>",
+  "sources": [
+   "al-Bukhārī no. 2739 (al-Bughā 2588) (shamela.ws/book/735/4393)",
+   "Muslim no. 1602 (shamela.ws/book/1727/4047)"
+  ],
+  "report": "Audit A, Finding 10; §4 #19 (see also Audit C, Finding 7; Comparison T1 #24)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f11-kahf-mosque",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s20",
+  "title": "Q 18:21 used for building over graves, against the curse hadith",
+  "en": [
+   "It is forbidden in Islam to destroy the graves and shrines of Prophets and Companions.",
+   "Those who prevailed regarding their affair, “We will verily set up over them, a place of worship”"
+  ],
+  "ar": [
+   "لا يجوز في الإسلام تدمير قبور الأنبياء والصحابة ومقاماتهم",
+   "لنتخذن عليهم مسجدا"
+  ],
+  "body": "<p><b>The letter uses as evidence the very practice that a hadith in al-Bukhārī curses.</b> Q 18:21 reports what the people who prevailed <i>said</i>. Al-Bukhārī no. 1390 reports what Mohammed said in his last illness: <span lang=ar dir=rtl>لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد</span> (\"God cursed the Jews and the Christians: they took the graves of their prophets as places of prostration\").</p><p>The Arabic verse has «مسجداً», the hadith's own word; the English \"place of worship\" hides the match.</p><p>Al-Shāfiʿī reports a prohibition on building over graves and adds: <span lang=ar dir=rtl>وقد رأيت من الولاة من يهدم بمكة ما يبنى فيها فلم أر الفقهاء يعيبون ذلك</span> (\"I have seen governors in Mecca demolish what is built on them, and I did not see the jurists find fault with that\"), <i>al-Umm</i> 1/316. He speaks of structures on graves in general, not of prophets' or Companions' graves specifically, and not of disinterment. The letter does not mention this tacit approval of demolition.</p>",
+  "sources": [
+   "al-Bukhārī no. 1390 (al-Bughā 1324) (shamela.ws/book/735/2254)",
+   "al-Shāfiʿī, al-Umm 1/316 (shamela.ws/book/1655/301)"
+  ],
+  "report": "Audit A, Finding 11 (Arabic word: Comparison T1 #30)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f11-burial",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s20",
+  "title": "The room burial: the hadith gives the opposite reason",
+  "en": [
+   "as the Companions were in consensus regarding burying the Prophet ﷺ and his two Companions, Abu Bakr and Omar, in a building that was contiguous to the Prophet’s Mosque"
+  ],
+  "ar": [
+   "بدليل أن الصحابة أجمعوا على دفن رسول الله"
+  ],
+  "body": "<p><b>The report that explains the room burial gives as its reason the fear that the grave would become a place of worship, the opposite of the letter's use.</b> ʿĀʾisha, after the curse on those who \"took the graves of their prophets as places of prostration\": <span lang=ar dir=rtl>لولا ذلك أبرز قبره، غير أنه خشي، أو خشي، أن يتخذ مسجدا</span> (\"were it not for that, his grave would have been made prominent, but he feared, or it was feared, that it would be taken as a place of prostration\"), al-Bukhārī no. 1390.</p><p>So the burial inside a room is evidence for keeping graves from becoming shrines, not for building over them or protecting shrines built over them. The letter's argument from the burial rests on leaving out the reason the source itself gives.</p>",
+  "sources": [
+   "al-Bukhārī no. 1390 (al-Bughā 1324) (shamela.ws/book/735/2254)"
+  ],
+  "report": "Audit A, Finding 11",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f11-dispute-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s20",
+  "title": "Scholars do disagree on graves; disinterment is a separate question",
+  "en": [
+   "Scholars disagree on the subject of graves."
+  ],
+  "ar": [
+   "وموضوع القبور موضوع خلاف بين العلماء"
+  ],
+  "body": "<p><b>Accurate, and to the letter's credit it says so.</b> The letter concedes that the question of graves is disputed instead of claiming consensus. The audit also agrees with it that disinterring remains is a separate question from demolishing what is built over graves.</p><p>Al-Shāfiʿī's report that the jurists did not object to governors demolishing grave structures in Mecca (<i>al-Umm</i> 1/316) concerns buildings. It does not concern disinterment, and it does not single out the graves of prophets or Companions.</p><p>The audit's charge is limited to the letter's use of Q 18:21 and of the room burial (see the notes beside them).</p>",
+  "sources": [
+   "al-Shāfiʿī, al-Umm 1/316 (shamela.ws/book/1655/301)"
+  ],
+  "report": "Audit A, Finding 11 ('Scope')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f12-ghazali",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s5",
+  "title": "Al-Ghazālī's necessity principle quoted without his own example",
+  "en": [
+   "As for practicalities that dictate necessities, it is not far-fetched that independent reasoning (ijtihad) may lead to them [practicalities], even if there is no specific origin for them"
+  ],
+  "ar": [
+   "أما الواقع في رتبة الضرورات فلا بعد في أن يؤدي إليه اجتهاد"
+  ],
+  "body": "<p><b>The quotation is accurate, but the letter stops before the example al-Ghazālī gives for it: killing innocent Muslim captives used as a shield.</b> <i>Al-Mustaṣfā</i>, p. 175, continues: <span lang=ar dir=rtl>ومثاله: أن الكفار إذا تترسوا بجماعة من أسارى المسلمين</span> (\"its example: if the unbelievers shield themselves with a group of Muslim captives\"). If the Muslims held back, the enemy would overrun the abode of Islam, <span lang=ar dir=rtl>ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا</span> (\"while if we shot at the shield we would kill a protected Muslim who has committed no sin\").</p><p>The letter uses the principle to support \"practical jurisprudence\". Two pages later (§6) it declares the killing of innocents forbidden without exception. Al-Ghazālī's own illustration of the principle is the killing of innocents for a necessity that is certain and general. The letter's \"Vol. 1, p. 420\" refers to a different edition from the single-volume one read here.</p>",
+  "sources": [
+   "al-Ghazālī, al-Mustaṣfā p. 175, single-volume ed. (shamela.ws/book/5459/173, /174)"
+  ],
+  "report": "Audit A, Finding 12 (see also Comparison §5.1)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f13a-sword-grading",
+  "cat": "grading",
+  "severity": 2,
+  "section": "intro",
+  "title": "'Sent with the sword' called weak; three critics graded it acceptable",
+  "en": [
+   "However, the Hadith has a weak chain of narrators."
+  ],
+  "ar": [
+   "وإسناده ضعيف"
+  ],
+  "body": "<p><b>The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote.</b> As collected in al-Baṣṣāra, <i>Anīs al-sārī</i> 7/4978:</p><ul><li>al-Dhahabī: <span lang=ar dir=rtl>إسناده صالح</span> (\"its chain is sound enough\");</li><li>Ibn Taymiyya, <i>Iqtiḍāʾ al-ṣirāṭ al-mustaqīm</i> 1/236–237: <span lang=ar dir=rtl>هذا إسناد جيد</span> (\"this is a good chain\");</li><li>al-ʿIrāqī: <span lang=ar dir=rtl>سنده صحيح</span> (\"its chain is sound\").</li></ul><p>Against them, Ibn Ḥajar, <i>Fatḥ al-bārī</i> 6/438: ʿAbd al-Raḥmān ibn Thābit \"is disputed as to his reliability, and Abū Munīb's name is not known\". Al-Bukhārī cites part of the report without a chain, with the weakening formula <i>yudhkaru</i>.</p><p>So the grading is disputed, not settled. The letter states only the weak side, while it relies on weaker reports elsewhere (\"Go, you are free\"; the black-banners report). The gradings were read through a modern compilation, not in the original works (except al-Bukhārī).</p>",
+  "sources": [
+   "al-Baṣṣāra, Anīs al-sārī 7/4978 (shamela.ws/book/14317/4969)",
+   "al-Bukhārī, Kitāb al-Jihād, bāb mā qīla fī al-rimāḥ (shamela.ws/book/735/4685)"
+  ],
+  "report": "Audit A, Finding 13(a)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f13b-greater-jihad",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s8",
+  "title": "'Greater jihad' report: weakness conceded, argument still built on it",
+  "en": [
+   "We have returned from the lesser jihad to the greater jihad",
+   "If you say that this Hadith is weak or apocryphal"
+  ],
+  "ar": [
+   "رجعنا من الجهاد الأصغر إلى الجهاد الأكبر",
+   "فإن قلتم بأن هذا الحديث ضعيف أو موضوع"
+  ],
+  "body": "<p><b>The letter concedes that the report may be weak; the audit therefore dropped the charge of hiding its weakness. What remains is that the argument is built on it at all.</b> Al-Bayhaqī, who transmits it: <span lang=ar dir=rtl>هذا إسناد فيه ضعف</span> (\"this chain has weakness\"), as quoted by al-ʿIrāqī, <i>al-Mughnī ʿan ḥaml al-asfār</i> p. 882. Ibn Taymiyya: <span lang=ar dir=rtl>فلا أصل له ولم يروه أحد من أهل المعرفة بأقوال النبي</span> (\"it has no basis, and none of those who know the sayings of the Prophet has transmitted it\"), <i>Majmūʿ al-fatāwā</i> 11/197.</p><p>Compare the treatment of \"sent with the sword\" (fn. 3): a report graded good or sound by three critics is dismissed in one line. Here a report that Ibn Taymiyya says \"has no basis\" opens the argument. The letter's fallback, Q 25:52, is about striving against unbelievers with the Qurʾān in al-Ṭabarī, not about the ego (Audit B #5).</p>",
+  "sources": [
+   "al-ʿIrāqī, al-Mughnī ʿan ḥaml al-asfār p. 882 (shamela.ws/book/21550/2665)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 11/197 (shamela.ws/book/7289/5542)"
+  ],
+  "report": "Audit A, Finding 13(b); §5 (charge dropped)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f13c-black-banners",
+  "cat": "grading",
+  "severity": 2,
+  "section": "ali",
+  "title": "A weak saying of ʿAlī, filed under the ʿAbbāsids, applied to ISIS",
+  "en": [
+   "Nu’aym ibn Hammad narrates in Al-Fitan, that the 4th Caliph, Ali ibn Abi Talib said",
+   "through a clear and correct Islamic proclamation (like this open letter)"
+  ],
+  "ar": [
+   "ببيان إسلامي صحيح كهذا البيان"
+  ],
+  "body": "<p><b>A weakly transmitted saying of ʿAlī, which its own compiler files under the ʿAbbāsid revolt, is applied line by line to ISIS.</b> Nuʿaym ibn Ḥammād, <i>al-Fitan</i> no. 573. The chain is <span lang=ar dir=rtl>حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي</span>. It is a saying of ʿAlī, not of Mohammed. Nuʿaym places it in the chapter <span lang=ar dir=rtl>في خروج بني العباس</span> (\"on the emergence of the Banū al-ʿAbbās\").</p><p>On Nuʿaym himself, al-Dhahabī, <i>Siyar</i> 9/26 (Dār al-Ḥadīth ed.): <span lang=ar dir=rtl>نعيم ضعيف. قاله أحمد بن شعيب</span> (\"Nuʿaym is weak; al-Nasāʾī said so\"). The same passage reports a charge that he forged hadith to strengthen the Sunna, which Ibn ʿAdī rejects there.</p><p>In §2 the letter forbids applying a Qurʾān verse \"to an event that has occurred 1400 years after\" it. Here it does exactly that with a weak report, ending with itself as the \"truth\" God brings forth. The chains of Ibn Lahīʿa, Rishdīn and Abū Rūmān were not checked.</p>",
+  "sources": [
+   "Nuʿaym ibn Ḥammād, al-Fitan no. 573 (shamela.ws/book/13047/575)",
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ 9/26, Dār al-Ḥadīth ed. (shamela.ws/book/22669/4867)"
+  ],
+  "report": "Audit A, Finding 13(c)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f13c-1400-rule",
+  "cat": "context",
+  "severity": 2,
+  "section": "s2",
+  "title": "A rule the letter breaks in its own appendix",
+  "en": [
+   "But it is not permissible to invoke a specific verse from the Qur’an as applying to an event that has occurred 1400 years after the verse was revealed."
+  ],
+  "ar": [
+   "لكن لا يجوز أن تحمل آية من آيات القرآن الكريم بشكل خاص"
+  ],
+  "body": "<p><b>The letter sets this rule against ISIS's use of Q 24:55, then breaks it in its appendix on the \"black banners\".</b> There it applies a saying of ʿAlī, transmitted by Nuʿaym ibn Ḥammād, to ISIS clause by clause. Al-Dhahabī reports al-Nasāʾī's verdict that Nuʿaym is weak (<i>Siyar</i> 9/26), and Nuʿaym himself files the saying under the emergence of the ʿAbbāsids (<i>al-Fitan</i> no. 573). The appendix ends by casting the letter itself as the truth that God brings forth.</p><p>A rule that forbids applying a verse of the Qurʾān to an event 1,400 years later cannot allow applying a weak non-prophetic report to the same kind of event. On the letter's own standard, the appendix fails.</p>",
+  "sources": [
+   "Nuʿaym ibn Ḥammād, al-Fitan no. 573 (shamela.ws/book/13047/575)",
+   "al-Dhahabī, Siyar 9/26 (shamela.ws/book/22669/4867)"
+  ],
+  "report": "Audit A, Finding 13(c) ('The contradiction')",
+  "src": "aud"
+ },
+ {
+  "id": "aud-f14-istikhlaf",
+  "cat": "false",
+  "severity": 2,
+  "section": "s2",
+  "title": "Istikhlāf in 24:55 does mean rulers, per Ibn Kathīr",
+  "en": [
+   "It does not mean that they are the rulers of a particular political system.",
+   "This proves that the meaning of ‘istikhlaf’ here is not rulership but, rather, dwelling on their land."
+  ],
+  "ar": [
+   "فالاستخلاف يعني أنهم حلوا في الأرض بدل قوم آخرين"
+  ],
+  "body": "<p><b>The letter reads 24:55 through a different verse (7:129) and omits the standard exegesis of the verse in question.</b> Ibn Kathīr on 24:55: <span lang=ar dir=rtl>هذا وعد من الله تعالى لرسوله ﷺ بأنه سيجعل أمته خلفاء الأرض، أي أئمة الناس والولاة عليهم</span> (\"this is a promise from God to his messenger that he will make his community successors on earth, that is, leaders of mankind and rulers over them\"). He adds: <span lang=ar dir=rtl>وبهم تصلح البلاد، وتخضع لهم العباد</span> (\"through them the lands are set right and the servants submit to them\"), <i>Tafsīr</i> 10/263.</p><p>Whether 24:55 can apply to a modern group is a separate matter. The letter's point was linguistic, and on that point it is wrong.</p><p>The Arabic says the verse means not «الحاكمية» (<i>ḥākimiyya</i>, the Islamist slogan word) but dwelling in the land. The English \"rulership\" loses that target, but Ibn Kathīr's gloss (\"rulers over them\") contradicts both versions.</p>",
+  "sources": [
+   "Ibn Kathīr, Tafsīr 10/263 (shamela.ws/book/1509/4635)"
+  ],
+  "report": "Audit A, Finding 14 (see also Audit B #6; Comparison T1 #9)",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p16-noncombatants",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "'Only combatants may be killed': true for two schools, not the Shāfiʿīs",
+  "en": [
+   "one of the most important principles when it comes to the manner of jihad is that only combatants may be killed",
+   "It is not permissible to kill any Muslim, (nor indeed any human being), who is unarmed and a non-combatant."
+  ],
+  "ar": [
+   "غير مسلح وغير مقاتل"
+  ],
+  "body": "<p><b>One-sided: the rule holds for two schools and is false for the relied-upon Shāfiʿī position.</b> Al-Nawawī, <i>Minhāj</i>, by the \"more apparent\" (<i>al-aẓhar</i>) view: <span lang=ar dir=rtl>ويحل قتل راهب وأجير وشيخ وأعمى وزمن لا قتال فيهم ولا رأي في الأظهر</span> (\"it is lawful to kill a monk, a hired man, an old man, a blind man and a chronically ill man who have no fighting in them and no counsel, by the more apparent view\").</p><p>Mālik and Abū Ḥanīfa disagree, as reported in a modern compilation (al-Najjār, <i>Mawsūʿat al-fiqh ʿalā al-madhāhib al-arbaʿa</i> 20/98); their own books were not checked. Ibn Taymiyya also reports that \"the majority of scholars\" spare women, children, monks and the old (<i>Majmūʿ al-fatāwā</i> 28/354).</p><p>So the letter's rule is a real position, but it is not the rule of all four schools, as it is presented.</p>",
+  "sources": [
+   "al-Nawawī, Minhāj, in Mughnī al-muḥtāj (shamela.ws/book/11444/2758)",
+   "al-Najjār, Mawsūʿat al-fiqh ʿalā al-madhāhib al-arbaʿa 20/98 (modern compilation)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/354 (shamela.ws/book/7289/13945)"
+  ],
+  "report": "Audit A, §4 #16",
+  "src": "aud"
+ },
+ {
+  "id": "aud-p17-umar-famine",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s16",
+  "title": "ʿUmar's famine report concerns amputation for theft only",
+  "en": [
+   "Omar ibn Al-Khattab suspended the hudud during a famine"
+  ],
+  "ar": [
+   "رفع الحدود في عام المجاعة"
+  ],
+  "body": "<p><b>Overgeneralised: the report concerns amputation for theft, not the hudud as a whole.</b> The report: <span lang=ar dir=rtl>لا تقطع في عذق، ولا في عام السنة</span> (\"there is no amputation for a date-cluster, nor in the year of famine\"). Al-Suyūṭī attributes it to ʿAbd al-Razzāq and Ibn Abī Shayba (<i>Jamʿ al-jawāmiʿ</i> 15/157).</p><p>Nothing in it touches the other hudud (fornication, slander, wine, brigandage). The Arabic is stronger still: «رفع» (\"lifted\") rather than \"suspended\".</p>",
+  "sources": [
+   "al-Suyūṭī, Jamʿ al-jawāmiʿ 15/157 (shamela.ws/book/127677/11203)"
+  ],
+  "report": "Audit A, §4 #17 (Arabic: Comparison T1 #28)",
+  "src": "aud"
+ },
+ {
+  "id": "cmp-cover-date",
+  "cat": "diff",
+  "severity": 1,
+  "section": "cover",
+  "title": "Arabic cover carries the sermon date, not the letter's",
+  "en": [
+   "24th Dhul-Qi’da 1435 AH / 19th September 2014 CE"
+  ],
+  "ar": [
+   "٦ رمضان ١٤٣٥ هـ"
+  ],
+  "body": "<p>The two covers give different dates. The English cover and both closing lines read 24 Dhu al-Qa'da 1435 / 19 September 2014. The Arabic cover reads <span lang=ar dir=rtl>٦ رمضان ١٤٣٥ هـ الموافق ٢٠١٤/٧/٤م</span> (6 Ramadan 1435 / 4 July 2014), which is the date the letter's own body gives for al-Baghdadi's sermon in the Great Nuri Mosque. The Arabic closing line (AR p. 27) has the September date.</p><p>On its face the Arabic edition is dated before the killings of Foley, Sotloff and Haines that it condemns, about ten weeks before signature. The likeliest explanation is a layout slip. The letter's own date is the same in both versions.</p>",
+  "sources": [
+   "Letter, Arabic PDF p. 1 (cover) and p. 27 (closing line), page images checked"
+  ],
+  "report": "Comparison T1 #1; Audit Part B, Part 1 (Cover / date)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-summary-placement",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Executive summary: front in English, appendix in Arabic",
+  "en": [],
+  "ar": [
+   "مختصر تنفيذي"
+  ],
+  "body": "<p>The two versions are built for different readers. The English opens with the 24 numbered headlines (\"It is forbidden in Islam...\"), on EN pp. 1-2, before any argument. In the Arabic the <span lang=ar dir=rtl>مختصر تنفيذي</span> (executive summary) comes last, on AR pp. 30-31, after the appendix on the saying attributed to Ali.</p><p>The Western reader receives the headlines as the message. The Arabic reader receives a scholarly argument with the headlines as an appendix. The English is laid out as a public-relations document. Several headlines also differ in wording from the Arabic summary (points 1, 12 and 24 are noted separately).</p>",
+  "sources": [
+   "Letter, Arabic PDF pp. 30-31; English PDF pp. 1-2"
+  ],
+  "report": "Comparison T1 #2; Audit Part B, Part 1 (Executive summary)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-sum1-ijtihad",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Learning requirements\" hides the mujtahid standard",
+  "en": [
+   "It is forbidden in Islam to issue fatwas without all the necessary learning requirements"
+  ],
+  "ar": [
+   "إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول"
+  ],
+  "body": "<p>The Arabic sets a far higher bar than the English. It says no one may give a fatwa <span lang=ar dir=rtl>إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول</span>, \"until the mufti has fulfilled the conditions of ijtihad laid down in the books of legal theory\". That is the standard of the mujtahid. The English \"necessary learning requirements\" says nothing of ijtihad.</p><p>The classical schools did not demand ijtihad of every mufti: the muqallid mufti, who relays his school's rulings, exists in every school. Applied to the 126 signatories, the Arabic standard, which the letter spells out in &sect;1 through al-Juwayni's list, would bar most of them. The letter's own method of choosing \"the more merciful\" opinion (&sect;4) is not the method of any school either.</p>",
+  "sources": [
+   "Letter, Arabic summary point 1 (AR p. 30)",
+   "Letter §1, al-Juwayni, al-Burhan, as quoted by the letter"
+  ],
+  "report": "Comparison T1 #3; Audit Part B, Part 1 (Executive summary)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-sum24-hijra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Not necessarily\" becomes \"does not require anyone\"",
+  "en": [
+   "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere."
+  ],
+  "ar": [
+   "لا هجرة بالضرورة بعد النبي"
+  ],
+  "body": "<p>The English turns a hedged Arabic sentence into an absolute. The Arabic summary reads <span lang=ar dir=rtl>لا هجرة بالضرورة بعد النبي ﷺ في الإسلام</span>, \"after Mohammed, emigration is not <i>necessarily</i> an obligation in Islam\". <span lang=ar dir=rtl>بالضرورة</span> leaves room for the classical duty to emigrate from a land where one cannot practise the religion. The English says Islam does not require anyone to emigrate anywhere.</p><p>The classical schools do not hold the English version. Ibn Qudama (Hanbali) writes that the ruling of emigration <span lang=ar dir=rtl>بَاقٍ، لَا يَنْقَطِعُ إلَى يَوْمِ الْقِيَامَةِ. فِي قَوْلِ عَامَّةِ أَهْلِ الْعِلْمِ</span> (\"remains and does not end until the Day of Resurrection, in the view of the generality of scholars\"), and reads \"no emigration after the conquest\" as concerning Mecca once conquered. He records a minority (\"some said\") that held emigration had ended. The Arabic wording is compatible with the majority. The English is not.</p>",
+  "sources": [
+   "Letter, Arabic summary point 24 (AR p. 31)",
+   "Ibn Qudama, al-Mughni 9/294 (shamela.ws/book/8463/4208)"
+  ],
+  "report": "Comparison T1 #4; Audit A, Finding 3",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-sum12-slavery",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Arabic dates the end of slavery; English makes it timeless",
+  "en": [
+   "It was abolished by universal consensus."
+  ],
+  "ar": [
+   "لا يجوز الرق في الإسلام بعد انتهائه بالإجماع"
+  ],
+  "body": "<p>The Arabic headline concedes what the English hides. It reads <span lang=ar dir=rtl>لا يجوز الرق في الإسلام بعد انتهائه بالإجماع</span>, \"slavery is not permissible in Islam <i>after its ending</i> by consensus\". The body (&sect;12) dates that consensus to \"more than a hundred years\" ago. A consensus that began about a century ago concedes that the ruling before it was different. The English \"abolished by universal consensus\" reads as a timeless abolition.</p><p>The difference is small, but it runs in one direction, toward the softer English. In usul an ijma' cannot abrogate a text, so even on its own terms a modern consensus does not cancel the Qur'anic and hadith rules on slaves (see the note on &sect;12).</p>",
+  "sources": [
+   "Letter, Arabic summary point 12 (AR p. 30) and §12"
+  ],
+  "report": "Audit Part B, Part 1 (Summary pt 12); Comparison §5.5",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-intro-majority",
+  "cat": "diff",
+  "severity": 2,
+  "section": "intro",
+  "title": "\"Most\" scholars becomes \"overwhelming majority\"",
+  "en": [
+   "reflect the opinions of the overwhelming majority of Sunni scholars over the course of Islamic history"
+  ],
+  "ar": [
+   "تعكس آراء أغلب علماء أهل السنة عبر التاريخ الإسلامي"
+  ],
+  "body": "<p>The English inflates the consensus claim. The Arabic says the letter reflects <span lang=ar dir=rtl>آراء أغلب علماء أهل السنة</span>, \"the views of <i>most</i> Sunni scholars\". The English says \"the overwhelming majority\". That is a stronger claim, and the letter never proves either. Several of its central positions (defensive-only jihad, no duty of emigration, the consensus of all Muslims for a caliphate) are shown in the audit to be minority or one-sided readings of the schools' own manuals.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #5",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-intro-fabrication",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "A pious hope turned into a claim of diligence",
+  "en": [
+   "Every effort has been made to avoid fabrications and misunderstandings."
+  ],
+  "ar": [
+   "وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم"
+  ],
+  "body": "<p>The English claims a method the Arabic does not. The Arabic reads <span lang=ar dir=rtl>وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم</span>, \"we hope, God willing, that none of this falsely attributes anything to you through fabrication or misunderstanding\". That is a wish. The English \"every effort has been made\" is a claim of due diligence, which the letter does not document anywhere (it names no videos checked, no witnesses, no dates for most of the incidents).</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #6",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-intro-quoting",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"Quoting\" vs \"paraphrasing\"; the mosque named only in Arabic",
+  "en": [
+   "you said, paraphrasing Abu Bakr Al-Siddiq (r)"
+  ],
+  "ar": [
+   "مقتبساً من كلام سيدنا أبي بكر الصديق",
+   "الجامع النوري الكبير في الموصل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says al-Baghdadi was <span lang=ar dir=rtl>مقتبساً</span> (\"quoting\") <span lang=ar dir=rtl>سيدنا أبي بكر الصديق</span> (\"our master Abu Bakr al-Siddiq\") and names the place, the Great Nuri Mosque in Mosul. The English says \"paraphrasing\" and names no mosque. The Arabic also uses the honorific <span lang=ar dir=rtl>سيدنا</span> throughout, a register aimed at a traditional Sunni readership. No effect on the argument.</p><p>The sermon date given here, 6 Ramadan 1435 / 4 July 2014, is the date printed on the Arabic cover.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #7; Comparison §4",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-intro-mercy",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "Arabic adds a second mercy verse (Q 6:12)",
+  "en": [
+   "Moreover, God has prescribed mercy upon Himself"
+  ],
+  "ar": [
+   "كتب على نفسه الرحمة"
+  ],
+  "body": "<p>Cosmetic. In the passage on Mohammed as \"a mercy to all worlds\", the Arabic adds the wording of Q 6:12, <span lang=ar dir=rtl>كتب على نفسه الرحمة</span> (\"He has prescribed mercy for Himself\"), beside 6:54, and adds that the mercy extends <span lang=ar dir=rtl>وللإنس والجن</span> (\"to humans and jinn\"). Both are absent from the English, which keeps only 6:54 and 7:156. One extra verse, no change in the argument. The Arabic simply makes the same case at greater length, as it does throughout.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 4)"
+  ],
+  "report": "Comparison T1 #8",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s1-idin",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s1",
+  "title": "Q 15:91 turned from Jews and Christians against Muslims",
+  "en": [
+   "those who have reduced the Recitation, to parts"
+  ],
+  "ar": [
+   "عضين"
+  ],
+  "body": "<p>The rendering is supported, the use is not. <span lang=ar dir=rtl>عضين</span> is glossed in Lisan al-'Arab, citing Ibn 'Abbas, as dividing the Qur'an into parts: <span lang=ar dir=rtl>جزؤوه أجزاء … آمنوا ببعضه وكفروا ببعضه</span> (\"they split it into parts... believed in some and disbelieved in some\", 15/68). But Lisan names the people: <span lang=ar dir=rtl>قال ابن عباس: هم اليهود والنصارى الذين جعلوا القرآن عضين</span> (\"Ibn 'Abbas said: they are the Jews and Christians who made the Qur'an into parts\", 12/481). A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an <span lang=ar dir=rtl>كذبا وسحرا وشعرا وكهانة</span> (\"lies, sorcery, poetry and soothsaying\", 13/516).</p><p>On either derivation the verse concerns non-Muslims who rejected the Qur'an. The letter turns it into a rule of method against Muslim jurists who quote verses selectively.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/68, 12/481, 13/516 (Dar Sadir; Shamela 1687)"
+  ],
+  "report": "Comparison T2 (عضين)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-intro-nasiha",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"[Rectifying]\" is added to nasiha",
+  "en": [
+   "Religion is [rectifying] advice"
+  ],
+  "ar": [
+   "الدين النصيحة"
+  ],
+  "body": "<p>The bracketed word is an addition. Lisan al-'Arab, quoting Ibn al-Athir: <span lang=ar dir=rtl>النصيحة كلمة يعبر بها عن جملة هي إرادة الخير للمنصوح له … وأصل النصح: الخلوص</span> (\"nasiha is one word for a whole idea: wanting good for the one advised... the root meaning of nush is purity, sincerity\"). The word means sincere goodwill, not correction. \"Rectifying\" casts the letter as a correction of al-Baghdadi before it begins.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/616 (n-s-h)"
+  ],
+  "report": "Comparison T2 (النصيحة)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s2-hakimiyya",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s2",
+  "title": "\"Rulership\" loses the target word hakimiyya",
+  "en": [
+   "This proves that the meaning of ‘istikhlaf’ here is not rulership but, rather, dwelling on their land."
+  ],
+  "ar": [
+   "معنى الاستخلاف هنا ليس الحاكمية"
+  ],
+  "body": "<p>The Arabic names an ideology that the English does not. It says istikhlaf here is <span lang=ar dir=rtl>ليس الحاكمية؛ وإنما السكنى في أرضهم</span>, \"not hakimiyya, but living in their land\". <span lang=ar dir=rtl>الحاكمية</span> (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word. The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.</p><p>The linguistic claim itself fails in both versions: see the note on istikhlaf in Lisan al-'Arab and al-Tabari.</p>",
+  "sources": [
+   "Letter, Arabic §2 (AR p. 6)"
+  ],
+  "report": "Comparison T1 #9",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s2-istikhlaf-lexicon",
+  "cat": "false",
+  "severity": 2,
+  "section": "s2",
+  "title": "Istikhlaf does mean making someone ruler",
+  "en": [
+   "It does not mean that they are the rulers of a particular political system.",
+   "There is a difference between ‘khilafah’ and ‘istikhlaf’."
+  ],
+  "ar": [
+   "فهناك فرق بين «الخلافة» و«الاستخلاف»"
+  ],
+  "body": "<p>The letter's linguistic claim is contradicted by the lexicon and by al-Tabari on the verse in question. Lisan al-'Arab: <span lang=ar dir=rtl>واستخلفه: جعله خليفة. والخليفة: الذي يستخلف ممن قبله … والخلافة: الإمارة</span> (\"istakhlafahu: he made him khalifa... the khalifa is the one made successor to whoever came before... and khilafa is rule\").</p><p>The letter argues from al-Tabari's gloss of Q 7:129. On Q 24:55, the verse ISIS invoked, al-Tabari writes: <span lang=ar dir=rtl>ليورثنهم الله أرض المشركين من العرب والعجم، فيجعلهم ملوكها وساستها</span> (\"God will make them inherit the land of the polytheists, Arab and non-Arab, and make them its kings and governors\"). Ibn Kathir on 24:55: <span lang=ar dir=rtl>أي أئمة الناس والولاة عليهم</span> (\"that is, leaders of mankind and rulers over them\").</p><p>Best defence: istikhlaf does not <i>necessarily</i> mean a caliphate in the later technical sense, and on 7:129 al-Tabari does gloss \"succeed them in their land\". That supports \"not necessarily rule\", not \"a difference between khilafa and istikhlaf\". Whether 24:55 can apply to a modern group is a separate question.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 9/83 (shamela.ws/book/1687/4390)",
+   "al-Tabari, Jami' al-bayan 19/208 (shamela.ws/book/43/10928)",
+   "Ibn Kathir, Tafsir 10/263 (shamela.ws/book/1509/4635)"
+  ],
+  "report": "Audit Part B, Part 2 #6; Audit A, Finding 14",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s2-taraduf",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s2",
+  "title": "Taraduf is synonymy, not tautology; footnote overstated",
+  "en": [
+   "According to Ibn Taymiyyah, there is no tautology in the Qur’an",
+   "Tautology in [the Arabic] language is rare and in the Qur’an, it is even rarer or nonexistent."
+  ],
+  "ar": [
+   "لا ترادف في القرآن"
+  ],
+  "body": "<p>Two faults, one of them in both versions. <span lang=ar dir=rtl>ترادف</span> means synonymy (two words with the same meaning), not tautology (saying the same thing twice). The English mistranslates the term in the body and in footnote 5.</p><p>Both versions also overstate their own footnote. The body says that on Ibn Taymiyya's view there is <span lang=ar dir=rtl>لا ترادف</span>, no synonymy in the Qur'an. The footnoted quotation from Majmu' al-Fatawa says synonymy in the Qur'an is <span lang=ar dir=rtl>إما نادر وإما معدوم</span>, \"either rare or non-existent\". The body turns a hedge into an absolute.</p>",
+  "sources": [
+   "Letter §2 and fn. 5 (Ibn Taymiyya, Majmu' al-Fatawa 13/341, as cited by the letter)"
+  ],
+  "report": "Audit Part B, Part 1 (§2 Language)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s3-albab",
+  "cat": "context",
+  "severity": 1,
+  "section": "s3",
+  "title": "\"People of cores\": a sign the Arabic is the base text",
+  "en": [
+   "But only people of cores remember."
+  ],
+  "ar": [
+   "إنما يتذكر أولوا الألباب"
+  ],
+  "body": "<p>The English here translates <span lang=ar dir=rtl>أولو الألباب</span> word for word (lubb, \"core, kernel\"), a calque that only makes sense from the Arabic. It is one of the signs that the Arabic is the base text and the English a translation adapted for Western readers: the Arabic quotes the classical sources in full with editions, the English often follows Arabic sentence order, and the English adds Western-facing material (the summary moved to the front, YouTube URLs, BBC references, \"aid workers\"). This is an inference, not proved.</p><p>The Arabic is Modern Standard Arabic in the register of an Azhar-style fatwa: classical quotation and munazara formulas (<span lang=ar dir=rtl>فإن قلتم … فالجواب</span>) beside modern calques and a few slips (<span lang=ar dir=rtl>والعراق ليست للعراقيين</span>, with a feminine verb for a masculine noun).</p>",
+  "sources": [
+   "Letter §3 (Q 13:19); Comparison §4"
+  ],
+  "report": "Comparison §4 (Fusha; which came first)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s4-afw",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s4",
+  "title": "Q 7:199 'afw: the softest sense chosen",
+  "en": [
+   "Indulge [people] with forgiveness, and enjoin kindness"
+  ],
+  "ar": [
+   "خذ العفو"
+  ],
+  "body": "<p>\"Forgiveness\" is one sense of <span lang=ar dir=rtl>العفو</span>, but not the one Lisan al-'Arab gives for this usage: <span lang=ar dir=rtl>والعفو المعروف، والعفو الفضل</span> (\"al-'afw: kindness; al-'afw: surplus\"), that is, what comes easily, what is left over. The letter needs \"forgiveness\" to turn the verse into a rule of method (\"choose the more merciful opinion\"). Even with that rendering, a command to Mohammed about how to treat people is not a rule of legal method for choosing between jurists' opinions.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/74 ('-f-w)"
+  ],
+  "report": "Comparison T2 (العفو)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s5-ghazali-waqi",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s5",
+  "title": "Al-Ghazali's \"al-waqi'\" means \"what falls in\", not reality",
+  "en": [
+   "As for practicalities that dictate necessities, it is not far-fetched that independent reasoning (ijtihad) may lead to them"
+  ],
+  "ar": [
+   "أما الواقع في رتبة الضرورات فلا بُعد في أن يؤدي إليه اجتهاد"
+  ],
+  "body": "<p>The letter misreads a word, in both versions, and the English hides the misreading. In al-Ghazali's sentence <span lang=ar dir=rtl>أما الواقع في رتبة الضرورات</span>, <span lang=ar dir=rtl>الواقع</span> is a participle: \"[a public interest] that <i>falls</i> within the rank of necessities\". It has nothing to do with \"reality\". The letter files the line under fiqh al-waqi' (\"jurisprudence of reality\") because the word looks the same. The English \"practicalities that dictate necessities\" covers the error by inventing a meaning that fits the heading.</p><p>The sentence is about istislah (unattested public interest), and al-Ghazali's very next sentence is his example: shooting through Muslim captives used as human shields. See the next note.</p>",
+  "sources": [
+   "al-Ghazali, al-Mustasfa 1/420 (as cited by the letter, fn. 11); OpenITI 0505Ghazali.Mustasfa.ShamAY0034180; = Shamela 5459, 1/175 (page link pending)"
+  ],
+  "report": "Comparison T1 #10",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s5-ghazali-cut",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s5",
+  "title": "Al-Ghazali cut before his human-shield example",
+  "en": [
+   "even if there is no specific origin for them",
+   "Al-Ghazali, Al-Mustasfa fi Usul Al-Fiqh, (Vol. 1, p. 420)."
+  ],
+  "ar": [
+   "وإن لم يشهد له أصل معين"
+  ],
+  "body": "<p>The letter stops one clause before al-Ghazali's example, which is a licence to kill innocent Muslims. The passage on the same page continues: <span lang=ar dir=rtl>ومثاله إن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا</span> (\"Its example: if the unbelievers shield themselves with a group of Muslim captives, and if we hold back they will overrun us, conquer the abode of Islam and kill all the Muslims; and if we shoot the shield we kill an inviolable Muslim who has committed no sin\"). He concludes that \"preserving all the Muslims is closer to the law's purpose\", then restricts the licence to a necessity that is <span lang=ar dir=rtl>ضرورة قطعية كلية</span> (certain and affecting all Muslims), and refuses it for a single fortress.</p><p>Internal critique: the letter forbids quoting \"part of a verse... without looking at everything\" (&sect;1), then quotes one line of al-Ghazali, the line that opens the classical case for killing innocent Muslims in war, without the example or the conditions.</p>",
+  "sources": [
+   "al-Ghazali, al-Mustasfa, al-asl al-rabi' (al-istislah), 1/420; OpenITI 0505Ghazali.Mustasfa.ShamAY0034180; = Shamela 5459, 1/175 (page link pending)"
+  ],
+  "report": "Comparison §5.1; Audit A, Finding 12",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s7-ittifaq",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s7",
+  "title": "Arabic claims scholarly agreement the English drops",
+  "en": [
+   "What you have done is unquestionably forbidden (haraam)."
+  ],
+  "ar": [
+   "وما فعلتموه حرام بالاتفاق"
+  ],
+  "body": "<p>The Arabic makes a consensus claim the English leaves out. <span lang=ar dir=rtl>حرام بالاتفاق</span> means \"forbidden <i>by the agreement</i> [of the scholars]\" (ittifaq). The English \"unquestionably forbidden\" is only emphasis.</p><p>The Arabic claim is the stronger one and it is unsupported. The letter's own definition of an envoy is \"people who are sent from one group of people to another\" for reconciliation or to deliver a message. Foley, Sotloff and Haines were kidnapped; nobody sent them to ISIS. The classical rule that envoys are not killed (Ibn Mas'ud's report, which the letter quotes correctly) does not by itself reach them, and no scholarly agreement that it does is cited.</p>",
+  "sources": [
+   "Letter §7 (AR p. 10)"
+  ],
+  "report": "Comparison T1 #11",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8-hiraba",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "Hiraba, a hadd crime, softened to \"warmongering\"",
+  "en": [
+   "is not jihad at all, but rather, warmongering and criminality"
+  ],
+  "ar": [
+   "ليس جهاداً، بل حرابة وإجرام",
+   "بل حرابة وإجرام"
+  ],
+  "body": "<p>This is the largest legal change in the translation. The Arabic calls ISIS's fighting <span lang=ar dir=rtl>حرابة</span> (hiraba). Hiraba is a defined hadd crime, armed brigandage under Q 5:33, with fixed penalties: killing, crucifixion, amputation of hand and foot from opposite sides, or banishment. To call the fighting hiraba is to classify the fighters as muharibun and to place them under those penalties.</p><p>\"Warmongering\" is a moral word with no legal effect. A Western reader of the English cannot see that the signatories, in Arabic, have put ISIS fighters in the category whose punishment includes crucifixion.</p>",
+  "sources": [
+   "Letter §8 (AR p. 11); Q 5:33"
+  ],
+  "report": "Comparison T1 #12",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8-greater-jihad",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 25:52: \"great jihad\" against unbelievers, not the ego",
+  "en": [
+   "struggle against them therewith with a great endeavour [lit. a great jihad]",
+   "‘Therewith’ in this verse refers to the Qur’an"
+  ],
+  "ar": [
+   "هنا إشارة إلى القرآن الكريم"
+  ],
+  "body": "<p>The gloss of the pronoun is right; the use of the verse is not. Both versions say <span lang=ar dir=rtl>به</span> (\"therewith\") refers to the Qur'an and then treat the verse as proof of the \"greater jihad\" against the ego. The object of the striving is <span lang=ar dir=rtl>هم</span>, \"them\", the unbelievers named in the same verse, and the verse says <span lang=ar dir=rtl>كبيرا</span> (\"great\"), not <span lang=ar dir=rtl>أكبر</span> (\"greater\").</p><p>Al-Tabari: <span lang=ar dir=rtl>ولكن جاهدهم بهذا القرآن جهادا كبيرا، حتى ينقادوا للإقرار بما فيه من فرائض الله، ويدينوا به ويذعنوا للعمل بجميعه طوعا وكرها</span> (\"strive against them with this Qur'an with a great striving, until they submit to its duties, take it as their religion and yield to acting on all of it, willingly or unwillingly\"). He also records Ibn Zayd, who read <span lang=ar dir=rtl>به</span> as Islam and identified the \"great jihad\" with the harshness verses 9:73 and 9:123: <span lang=ar dir=rtl>هذا الجهاد الكبير</span>. Nothing in al-Tabari connects the verse to the ego.</p><p>Best defence: with <span lang=ar dir=rtl>به</span> as the Qur'an (Ibn 'Abbas), the striving in this Meccan verse is preaching and argument rather than fighting. That reading is old and real, but it shows non-violent jihad against unbelievers, not jihad against the self.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 19/280-281 (shamela.ws/book/43/11004, /11005)"
+  ],
+  "report": "Audit Part B, Part 2 #5",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8-fitna",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 2:193 fitna is unbelief, not \"sedition\"",
+  "en": [
+   "Fight them till there is no sedition",
+   "jihad is a means to peace, safety and security, and not an end in itself"
+  ],
+  "ar": [
+   "حتى لا تكون فتنة",
+   "فالجهاد وسيلة للسلام والأمن والاطمئنان"
+  ],
+  "body": "<p>The rendering changes the war aim of the verse, and the letter builds on it. \"Sedition\" is a lexical sense of <span lang=ar dir=rtl>فتنة</span>, but not the sense the lexicon and the tafsir give for this verse. Lisan al-'Arab: <span lang=ar dir=rtl>قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة</span> (\"Ibn Sida said: fitna is unbelief. In the Revelation: 'Fight them until there is no fitna'\"). Al-Tabari: <span lang=ar dir=rtl>حتى لا يكون شركٌ بالله، وحتى لا يُعبد دونه أحدٌ، وتضمحلَّ عبادة الأوثان</span> (\"until there is no associating of others with God, until no one is worshipped besides him and idol worship withers away\"), with the same gloss from Qatada, Mujahid, al-Suddi and Ibn 'Abbas.</p><p>On that reading the war ends when shirk ends, which is the opposite of \"a means to peace\". The letter quotes the verse twice (&sect;8 and &sect;8c), in both versions, for exactly that claim.</p><p>Best defence: al-Tabari frames the verse as about \"the polytheists <i>who fight you</i>\", which supports a defensive frame, though not \"sedition\".</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/319 (shamela.ws/book/1687/6880)",
+   "al-Tabari, Jami' al-bayan 3/570 (shamela.ws/book/43/1706)",
+   "Ibn Faris, Maqayis al-Lugha 4/472"
+  ],
+  "report": "Comparison T2 (فتنة); Audit Part B, Part 2 #3",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-taghullu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Do not steal from the spoils\" became \"do not be severe\"",
+  "en": [
+   "Wage war but do not be severe",
+   "and do not loot"
+  ],
+  "ar": [
+   "اغزوا ولا تغلّوا",
+   "ولا تغلل"
+  ],
+  "body": "<p>Mistranslation, and it runs one way. <span lang=ar dir=rtl>ولا تَغُلُّوا</span> is from ghulul, which Lisan al-'Arab defines as <span lang=ar dir=rtl>الخيانة في المغنم خاصة</span>, \"embezzlement from the spoils specifically\" (11/501). \"Be severe\" would need a different root, ghala yaghlu (excess), whose imperative <span lang=ar dir=rtl>تَغْلُوا</span> has no shadda. The letter's Arabic carries the shadda, and the same paragraph renders the same verb in Abu Bakr's orders (<span lang=ar dir=rtl>ولا تغلل</span>) correctly as \"do not loot\".</p><p>Three further points. The letter starts the hadith after <span lang=ar dir=rtl>قاتلوا من كفر بالله</span> (\"fight whoever disbelieves in God\"), the clause naming unbelief as the object of the raid, in a paragraph arguing that jihad is only defensive. Al-Nawawi on the same hadith grades mutilation <span lang=ar dir=rtl>كراهة المثلة</span>, disapproved (makruh), not forbidden, though summary point 18 calls it forbidden. And he limits the ban on killing boys to <span lang=ar dir=rtl>إذا لم يقاتلوا</span>, \"when they do not fight\".</p><p>Best defence: unvocalised, the word can be misread. That explains the error but sits badly with a letter whose second point forbids rulings without mastery of Arabic.</p>",
+  "sources": [
+   "Muslim no. 1731, in al-Nawawi, Sharh Muslim 12/37 (shamela.ws/book/1711/2605)",
+   "Ibn Manzur, Lisan al-'Arab 11/500-501 (shamela.ws/book/1687/5678, /5679)",
+   "al-Nawawi, Sharh Muslim 16/130 (shamela.ws/book/1711/3621)"
+  ],
+  "report": "Audit Part B, Part 2 #1; Part B, Part 1 (§8d)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-badr",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "English \"only two\"; Arabic \"all who were killed\" were criminals",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr",
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "وجميع مَن قُتلوا هم قادة ومجرمو حرب"
+  ],
+  "body": "<p>The two versions make different claims, and neither survives the sira. The English adds \"only\": two captives at Badr and no others. The Arabic says two at Badr, then <span lang=ar dir=rtl>وجميع مَن قُتلوا هم قادة ومجرمو حرب</span>, \"and all who were killed were leaders and war criminals\". That concedes that more were killed and reclassifies all of them.</p><p>The letter's own preferred sources record more. Ibn Hisham gives a named list of men and women Mohammed ordered killed at the conquest of Mecca <span lang=ar dir=rtl>وإن وجدوا تحت أستار الكعبة</span> (\"even if found beneath the curtains of the Ka'ba\"), including Ibn Khatal's two singing girls, killed because <span lang=ar dir=rtl>كانتا تغنيان بهجاء رسول الله</span> (\"they used to sing satire against the Messenger of God\"). Abu Dawud 2683, under the heading <span lang=ar dir=rtl>باب قتل الأسير ولا يعرض عليه الإسلام</span>, reports the same event (graded hasan by al-Arna'ut). Ibn Hisham also records that 'Uqba asked who would care for his children and was told <span lang=ar dir=rtl>النار</span> (\"the Fire\"). The sources give no trial and no \"war crime\" for the Badr pair.</p>",
+  "sources": [
+   "Ibn Hisham, al-Sira 1/644; 2/409-411 (shamela.ws/book/23833/667, /1146-1148)",
+   "Abu Dawud no. 2683, Arna'ut ed. 4/318-319 (shamela.ws/book/117359/2207)"
+  ],
+  "report": "Comparison T1 #13; Audit Part C, Finding 1",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-dharari",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "Children (dharari) become \"bystanders\"",
+  "en": [
+   "asked about bystanders and women being killed with idolaters"
+  ],
+  "ar": [
+   "سئل عن الذراري من المشركين"
+  ],
+  "body": "<p>The English removes the children from the hadith. The Arabic keeps the word of the report: Mohammed was asked about <span lang=ar dir=rtl>الذراري من المشركين يصابون هم والنساء</span>, \"the children of the polytheists who are struck along with their women\", and said <span lang=ar dir=rtl>هم منهم</span> (\"they are of them\"). Lisan al-'Arab: <span lang=ar dir=rtl>وذرية الرجل: ولده، والجمع الذراري والذريات</span> (\"a man's dhurriyya is his children; plural dharari\"). Al-Qamus: <span lang=ar dir=rtl>الذرية … لنسل الثقلين</span> (\"offspring\"). \"Bystanders\" is not a sense of the word in any of the dictionaries.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/304 (dh-r-r)",
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/40",
+   "Muslim no. 1745 (letter fn. 29)"
+  ],
+  "report": "Comparison T1 #14; Comparison T2 (الذراري)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-accident",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"They are of them\": not accidental, but foreseen",
+  "en": [
+   "this Hadith refers to the killing of innocents by accident"
+  ],
+  "ar": [
+   "هذا الحديث يشير إلى حالة قتل الأبرياء خطأ"
+  ],
+  "body": "<p>Half true, in both versions. \"Not intentional\" is right; \"accidental\" and \"innocents\" are not. Al-Nawawi titles the chapter <span lang=ar dir=rtl>باب جواز قتل النساء والصبيان في البيات من غير تعمد</span> (\"the permissibility of killing women and children in a night raid without intent\") and explains: <span lang=ar dir=rtl>هم من آبائهم أي لا بأس بذلك لأن أحكام آبائهم جارية عليهم</span> (\"they are of their fathers, i.e. there is no harm in it, since their fathers' rulings apply to them\"). The question was about a planned night attack in which such deaths are foreseen, and the hadith classes the children with their fathers, not as innocents. Al-Nawawi limits it to when they are not targeted <span lang=ar dir=rtl>من غير ضرورة</span> (\"without necessity\"), which leaves room for deliberate killing under necessity. He states the permission as the view of his school, of Malik and of Abu Hanifa.</p><p>Best defence: al-Nawawi does make non-intent the condition, and bombings that aim at civilians fall outside his permission.</p>",
+  "sources": [
+   "al-Nawawi, Sharh Muslim 12/49 (shamela.ws/book/1711/2617)"
+  ],
+  "report": "Audit Part B, Part 2 #8",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-deacons",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed\" moved from footnote into Abu Bakr's words",
+  "en": [
+   "(i.e. armed deacons",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "يعني الشمامسة",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p>Abu Bakr names the target by office, not by arms. The Arabic quotes <span lang=ar dir=rtl>قد اتخذ الشيطان على رؤوسهم مقاعد يعني الشمامسة فاضربوا تلك الأعناق</span> and keeps \"armed\" in footnote 25, where it is visibly the editors' claim. The English puts \"armed\" inside the quotation.</p><p>Al-Qamus: <span lang=ar dir=rtl>والشماس، كشداد: من رؤوس النصارى الذي يحلق وسط رأسه لازما للبيعة</span> (\"a Christian cleric who shaves the middle of his head and is attached to the church\"). Malik's version names the tonsure as the mark: <span lang=ar dir=rtl>فحصوا عن أوساط رؤوسهم من الشعر، فاضرب ما فحصوا عنه بالسيف</span> (\"strike what they shaved with the sword\"). The \"combatant\" reason appears only in a later explanation by Muhammad b. Ja'far b. al-Zubayr (al-Bayhaqi no. 18151): <span lang=ar dir=rtl>ولكن الشمامسة يلقون القتال فيقاتلون</span>.</p><p>Isnad symmetry: al-Bayhaqi's chain runs to Salih b. Kaysan and Malik's to Yahya b. Sa'id, neither of whom witnessed Abu Bakr; Malik's carries the hedge <span lang=ar dir=rtl>فزعموا</span>. The letter relies on this disconnected report while rejecting \"sent with the sword\" for a weak chain. (Narrator dates are from the audit's general knowledge, not checked on a page.)</p>",
+  "sources": [
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/552",
+   "al-Bayhaqi, al-Sunan al-kubra ('Ilmiyya) 9/153, nos. 18150-18151 (shamela.ws/book/7861/20650, /20651)",
+   "Malik, al-Muwatta' (al-A'zami) 3/635-636, no. 1627 (shamela.ws/book/28107/2044)"
+  ],
+  "report": "Comparison T1 #15; Comparison T2 (الشمامسة); Audit Part B, Part 2 #7",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-harsh",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "9:123 \"during war\", but a standing duty in al-Tabari",
+  "en": [
+   "this is during war, not after it",
+   "O you who believe, fight those of the disbelievers who are near to you"
+  ],
+  "ar": [
+   "فهذا أثناء القتال وليس بعده"
+  ],
+  "body": "<p>Partly defensible, but the letter's wider use of 9:123 runs against the tafsir it relies on elsewhere. Al-Tabari ties the harshness to <span lang=ar dir=rtl>هؤلاء الكفار الذين تقاتلونهم</span> (\"these unbelievers whom you fight\"), which supports \"during war\". But in &sect;8c the letter uses 9:123 to show that the aims of jihad were limited to Arabia and fulfilled there. Al-Tabari reads it as a standing duty after the conquests: <span lang=ar dir=rtl>فإن الفرض على أهل كل ناحية، قتال من وليهم من الأعداء دون الأبعد منهم</span> (\"the duty on the people of every region is to fight the enemies nearest them\"). Ibn Zayd, quoted by al-Tabari on 25:52, calls 9:73 and 9:123 \"the great jihad\".</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 14/574-576 (shamela.ws/book/43/8145, /8146, /8147)"
+  ],
+  "report": "Audit Part B, Part 2 #9",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s8d-tulaqa",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s8",
+  "title": "Tulaqa': spared captives, not simply \"free\"",
+  "en": [
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p>\"Free\" hides a legal status. Lisan al-'Arab: <span lang=ar dir=rtl>والطلقاء: الأسراء العتقاء … هم الذين خلى عنهم يوم فتح مكة وأطلقهم فلم يسترقهم</span> (\"captives set free... those he released at the conquest of Mecca and did not enslave\"). The Meccans were addressed as captives who could have been enslaved and were spared as a favour.</p><p>Lisan adds a second gloss: <span lang=ar dir=rtl>والطلقاء: الذين أدخلوا في الإسلام كرها؛ حكاه ثعلب</span> (\"those brought into Islam by force, as Tha'lab reports\"). That cuts against the letter's &sect;13 on compulsion. The conquest itself is also not \"pure amnesty\": Mohammed excluded a named list from the pardon (see the note on Badr).</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 10/227 (t-l-q)"
+  ],
+  "report": "Comparison T2 (الطلقاء)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9a-asl",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Al-asl, a rebuttable presumption, made \"quintessential\"",
+  "en": [
+   "Quintessentially in Islam, anyone who says"
+  ],
+  "ar": [
+   "الأصل في الإسلام هو أن من قال"
+  ],
+  "body": "<p>The English turns a technical presumption into a near-absolute bar. <span lang=ar dir=rtl>الأصل</span> is the usul term for a default that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" is accepted by every school, the strictest included, and it leaves the nullifiers of Islam (nawaqid) in force: words or acts that the schools hold take a person out of Islam. \"Quintessentially\" reads as a statement about the essence of Islam, and so as a near-absolute ban on takfir of anyone who has said the shahada.</p>",
+  "sources": [
+   "Letter §9a (AR p. 15)"
+  ],
+  "report": "Comparison T1 #16",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9a-tabayyanu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s9",
+  "title": "Q 4:94 \"verify\" glossed as \"just ask them\"",
+  "en": [
+   "The meaning of ‘be discriminating’ in the above verse is to ask them: ‘Are you Muslims?’"
+  ],
+  "ar": [
+   "أي اسألوهم هل هم مسلمون"
+  ],
+  "body": "<p>The rendering is fair; the gloss narrows the word, in both versions. Lisan al-'Arab: <span lang=ar dir=rtl>التبيين التثبت في الأمر والتأني فيه</span> (\"tabyin is verifying a matter and taking one's time over it\"), noting the variant reading <span lang=ar dir=rtl>فتثبتوا</span> (\"make sure\"). Al-Tabari: <span lang=ar dir=rtl>فتأنوا في قتل من أشكل عليكم أمره</span> (\"take your time over killing anyone whose status is unclear to you\"). Asking is one possible way of verifying, not the meaning of the verb.</p><p>The rule that a profession of Islam is taken at face value comes from the next clause, <span lang=ar dir=rtl>ولا تقولوا لمن ألقى إليكم السلام لست مؤمنا</span>, and al-Tabari supports it. What the letter leaves out is his frame: a rule for men <span lang=ar dir=rtl>إذا سرتم مسيرا لله في جهاد أعدائكم</span> (\"marching in jihad against your enemies\"), which permits killing <span lang=ar dir=rtl>من علمتموه يقينا حربا لكم</span> (\"one you know for certain to be at war with you\"). The comparison report judges the gloss as running against the word; the audit judges it defensible but narrowed.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/68, 12/295",
+   "al-Tabari, Jami' al-bayan 9/70 (shamela.ws/book/43/4745)",
+   "al-Wahidi, al-Basit 7/41 (shamela.ws/book/13231/3677)"
+  ],
+  "report": "Comparison T2 (فتبيّنوا, السلام); Audit Part B, Part 2 #4",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9b-salam",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s9",
+  "title": "Q 4:90 is about enemies who surrender, not converts",
+  "en": [
+   "God ﷻ has warned, in the strongest terms, against killing anyone who verbally declares his Islam"
+  ],
+  "ar": [
+   "وألقوا إليكم السلم"
+  ],
+  "body": "<p>Misapplied in both versions. Lisan al-'Arab: <span lang=ar dir=rtl>والسلم: الاستسلام … كقوله تعالى: وألقوا إليكم السلم، أي الانقياد</span> (\"salam is surrender... as in 'and they offer you salam', i.e. submission\"). The verse concerns enemies who withdraw, stop fighting and surrender. It says nothing about people who declare Islam. \"Offer you peace\" is an acceptable rendering; using the verse as a warning against killing anyone who professes Islam is not.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 12/293 (s-l-m)"
+  ],
+  "report": "Comparison T2 (السَّلَم Q 4:90)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9b-daesh",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Daesh\" in Arabic, the formal name in English",
+  "en": [
+   "affiliated with what was known at the time as the Islamic State in Iraq and the Levant (ISIL)"
+  ],
+  "ar": [
+   "داعش"
+  ],
+  "body": "<p>Cosmetic. The Arabic says Shaker Wahib was <span lang=ar dir=rtl>المنتمي لـ\"داعش\" (في حينها)</span>, using the derogatory acronym the group rejects. The English uses the formal name. The Arabic also adds <span lang=ar dir=rtl>(في حينها)</span>, \"as it was then\", since the video predates the declaration of the caliphate and the change of name. The English renders that by \"what was known at the time as\". No change in the argument; the difference is one of tone toward the group, sharper in Arabic.</p>",
+  "sources": [
+   "Letter §9b (AR p. 16)"
+  ],
+  "report": "Comparison T1 #20",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9c-deeds",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Rule for disputed deeds made a rule for all deeds",
+  "en": [
+   "only the person himself or herself may interpret their own deeds",
+   "particularly when there is a difference of opinion among Muslims regarding that particular deed"
+  ],
+  "ar": [
+   "إذا كان عملاً عليه اختلاف بين المسلمين"
+  ],
+  "body": "<p>Here the English is the more extreme version. The Arabic reads <span lang=ar dir=rtl>ولا يجوز أن يُفسَّر مقتضى عمل بتفسير غير صاحب هذا العمل إذا كان عملاً عليه اختلاف بين المسلمين</span>: no one but the doer may say what a deed implies <i>when</i> the deed is disputed among Muslims. For deeds agreed to be kufr, judgement by others stands. The English makes the ban general and turns the condition into \"particularly when\".</p><p>Taken at its word, the English would abolish judging apostasy by acts altogether, which no school holds. The Hanafi Ibn Nujaym, for one, records that words of kufr said knowingly make one a kafir <span lang=ar dir=rtl>عند الكل</span> (\"according to all\").</p>",
+  "sources": [
+   "Letter §9c (AR p. 17, page image checked)",
+   "Ibn Nujaym, al-Bahr al-ra'iq 5/134 (shamela.ws/book/12227/1706)"
+  ],
+  "report": "Comparison T1 #17; Audit Part B, Part 1 (§9); Audit A, Finding 4",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9c-doubt",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "English reverses \"who doubts\" into \"who do not doubt\"",
+  "en": [
+   "it is forbidden to declare people who do not doubt the disbelief of others"
+  ],
+  "ar": [
+   "ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم"
+  ],
+  "body": "<p>The English says the opposite of the Arabic. The Arabic: <span lang=ar dir=rtl>ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم</span>, \"it is not permissible to declare a kafir someone who <i>casts doubt</i> on others' kufr, or who does not declare them kafir\". The English says people \"who <i>do not</i> doubt\", and the sentence stops making sense.</p><p>The Arabic is aimed at the third of Muhammad ibn 'Abd al-Wahhab's nullifiers of Islam: whoever does not declare the mushrikun kafir, or doubts their kufr, is himself a kafir. That is why the next paragraph mentions his books. This is a translation error, not a change of doctrine. (The wording of the nullifier is given from memory in the comparison report, not checked in his text.)</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #18; Audit Part B, Part 1 (§9 last rule)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s9c-ibnabdalwahhab",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Al-Shaykh\" for Ibn 'Abd al-Wahhab in Arabic only",
+  "en": [
+   "the books of Muhammad bin Abdel-Wahhab"
+  ],
+  "ar": [
+   "كتب الشيخ محمد عبد الوهاب"
+  ],
+  "body": "<p>A difference of tone. The Arabic gives him the title <span lang=ar dir=rtl>الشيخ</span>, a gesture of respect toward a Wahhabi-leaning Arabic readership, and drops <span lang=ar dir=rtl>بن</span> (a slip: the name should read Muhammad ibn 'Abd al-Wahhab). The English is neutral. The Arabic avoids attacking him by name even as it argues against his third nullifier. The comparison report lists the missing <span lang=ar dir=rtl>بن</span> among the Arabic text's slips.</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #19; Comparison §4",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s10-saghirun",
+  "cat": "translation",
+  "severity": 3,
+  "section": "s10",
+  "title": "Q 9:29 \"humbled\" softened to \"readily being subdued\"",
+  "en": [
+   "until they pay the jizya tribute, readily being subdued",
+   "levied while the subjects are ‘readily being subdued’"
+  ],
+  "ar": [
+   "عن يد وهم صاغرون"
+  ],
+  "body": "<p>Softened, and the letter's theory of \"two kinds of jizya\" rests on the softening. All three classical dictionaries give \"abased, humiliated\" for <span lang=ar dir=rtl>صاغرون</span>. Lisan al-'Arab: <span lang=ar dir=rtl>والصغار، بالفتح: الذل والضيم … والصاغر: الراضي بالذل والضيم</span> (\"saghar is abasement and injury... the saghir is one content with abasement\"), and on the verse <span lang=ar dir=rtl>أي أذلاء</span> (\"i.e. abased\"). Maqayis: a root <span lang=ar dir=rtl>يدل على قلة وحقارة</span> (\"denoting smallness and contempt\"). Al-Tabari: <span lang=ar dir=rtl>وهم أذلاء مقهورون</span> (\"abased and subjugated\").</p><p>\"Readily\", if it renders <span lang=ar dir=rtl>عن يد</span>, asserts willingness where al-Tabari says the phrase is used of anyone who pays one who overpowers him, <span lang=ar dir=rtl>طائعا له أو كارها</span> (\"willingly or unwillingly\"). Lisan gives first <span lang=ar dir=rtl>عن ذل … عن قهر وذل واستسلام</span> (\"from abasement... by subjugation and surrender\"). Al-Tabari also reports that the verse came with the order to make war on the Byzantines, which led to Tabuk, against the letter's claim that it targets those who \"pre-emptively attacked Muslims\".</p><p>Best defence: al-Shafi'i, recorded in Lisan, glossed saghar as <span lang=ar dir=rtl>يجري عليهم حكم المسلمين</span> (\"the rule of the Muslims is applied to them\"), which supports \"subdued\" without humiliation. It does not support \"readily\".</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/459 (shamela.ws/book/1687/2419); 15/424",
+   "al-Fayruzabadi, al-Qamus 1/425",
+   "Ibn Faris, Maqayis 3/290",
+   "al-Tabari, Jami' al-bayan 14/199-200 (shamela.ws/book/43/7765, /7766)"
+  ],
+  "report": "Comparison T1 #21; Comparison T2 (صاغرون, عن يد); Audit Part B, Part 2 #2",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s11-yazidi-tashbih",
+  "cat": "false",
+  "severity": 2,
+  "section": "s11",
+  "title": "\"Treat them as\" People of the Book means they are not",
+  "en": [
+   "Thus they are People of the Scripture.",
+   "It is obligatory to consider Yazidis as People of the Scripture."
+  ],
+  "ar": [
+   "وبالتالي هم أهل كتاب"
+  ],
+  "body": "<p>The conclusion contradicts the wording of the letter's own proof-text, in both versions. The argument runs: Yazidis are Magians; Mohammed said <span lang=ar dir=rtl>سنّوا بهم سنة أهل الكتاب</span> (\"treat them as the People of the Book are treated\"); <span lang=ar dir=rtl>وبالتالي هم أهل كتاب</span> (\"therefore they are People of the Book\"). A command to treat X like Y presupposes that X is not Y (<span lang=ar dir=rtl>المشبَّه غير المشبَّه به</span>). The summary then makes it an obligation (\"it is obligatory to consider\") on the strength of a report that denies the premise. The claim that Yazidis are Magians is asserted without a source.</p><p>Internal critique. The comparison report adds, from memory and not checked in the schools' books, that the schools taking jizya from Magians still forbid marrying their women and eating their slaughter, which is why the report has to say \"treat them as\".</p>",
+  "sources": [
+   "Letter §11 and summary point 11 (AR p. 19)"
+  ],
+  "report": "Comparison §5.2; Audit A, Finding 9",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s11-mukadhdhib",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s11",
+  "title": "Mukadhdhib is \"one who denies\", not an agnostic",
+  "en": [
+   "as well as on unbelievers and agnostics"
+  ],
+  "ar": [
+   "أو جاحد أو مكذب"
+  ],
+  "body": "<p>Minor mistranslation in the al-Qurtubi quotation. <span lang=ar dir=rtl>مكذّب</span> is one who calls the message a lie, an active denier. \"Agnostic\" (one who does not claim to know) is a modern category with a different meaning. The quoted passage, <span lang=ar dir=rtl>تؤخذ الجزية من كل عابد وثن أو نار أو جاحد أو مكذب</span>, is about who pays jizya, so the change does not affect the letter's argument, but it shows the English adapting terms to a modern reader.</p>",
+  "sources": [
+   "Letter §11, quoting al-Qurtubi, Tafsir 8/110 (fn. 44); AR p. 19, page image checked"
+  ],
+  "report": "Audit Part B, Part 1 (§11)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s12-sabaya",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s12",
+  "title": "Sabaya (war captives) rendered \"concubines\"",
+  "en": [
+   "you have taken women as concubines"
+  ],
+  "ar": [
+   "واتخذتم من النساء سبايا"
+  ],
+  "body": "<p>The two versions name different acts. Lisan al-'Arab: <span lang=ar dir=rtl>السبي والسباء: الأسر … من نسوة سبايا</span> (\"sabi: taking captive... women captives are sabaya\"). A concubine is a <span lang=ar dir=rtl>سُرّيّة</span>: <span lang=ar dir=rtl>والسرية: الجارية المتخذة للملك والجماع</span> (\"a slave woman kept as property and for intercourse\").</p><p>The Arabic names the act of enslavement by capture in war, which is the classical route into slavery and the act the Qur'an and the fiqh manuals regulate. The English names a later domestic and sexual status. The Arabic reader is told ISIS took captives; the English reader is told ISIS took concubines. Neither version tells the reader that the classical law permitted both: Muslim no. 1456 reports that when Companions hesitated to have intercourse with captive women (<span lang=ar dir=rtl>سبايا</span>) whose husbands were alive, Q 4:24 made them lawful once their waiting period was over.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 14/367 (s-b-y); 4/358 (s-r-r)",
+   "Muslim no. 1456 (shamela.ws/book/1727/3535)",
+   "Letter §12 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #22; Comparison T2 (سبايا / سُرّيّة); Audit A, Finding 10",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s12-tashawwuf",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"The Law longed to be rid of\" is a manumission maxim",
+  "en": [
+   "You have resuscitated something that the Shari’ah has worked tirelessly to undo and has been considered forbidden by consensus for over a century.",
+   "Indeed all the Muslim countries in the world are signatories of anti-slavery conventions."
+  ],
+  "ar": [
+   "تشوّف الشرع إلى الخلاص منه ومحرم بالإجماع من نحو مائة سنة وبتوقيع جميع الدول الإسلامية على معاهدات منع الرق"
+  ],
+  "body": "<p>The Arabic says more than the English, and what it says weakens the claim. <span lang=ar dir=rtl>تشوّف الشرع إلى الخلاص منه</span> (\"the Law longed to be rid of it\") echoes the classical maxim that the Lawgiver favours freedom (<span lang=ar dir=rtl>الشارع متشوف إلى الحرية</span>). That maxim, used for instance by Bahram on Khalil, encourages manumission inside a lawful system of slavery whose rules the manuals of every school set out. It is not abolition. \"Worked tirelessly to undo\" overstates even the maxim.</p><p>The Arabic also grounds the consensus <span lang=ar dir=rtl>وبتوقيع جميع الدول الإسلامية</span>, \"by the signing of anti-slavery treaties by all Muslim states\". In usul, ijma' is the agreement of the mujtahids, not of governments, and it cannot abrogate a text. Ibn Qudama: <span lang=ar dir=rtl>ولا ينسخ بالإجماع: لأن النسخ إنما يكون لنص</span> (\"nothing is abrogated by consensus, because abrogation is only of a text\"). A consensus dated a hundred years back concedes thirteen centuries of the opposite.</p>",
+  "sources": [
+   "Letter §12 (AR p. 20)",
+   "Ibn Qudama, Rawdat al-nazir 1/265 (shamela.ws/book/12010/283)"
+  ],
+  "report": "Comparison T1 #23; Comparison §5.5; Audit A, Finding 10",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s12-freed-all",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"Freed all\" in the body; \"some\" in Ibn Kathir",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him",
+   "The Prophet ﷺ freed male and female slaves ... and after the Prophet ﷺ died, there were absolutely no slaves of his to be inherited."
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه",
+   "من إمائه وعبيده"
+  ],
+  "body": "<p>The body overstates its own footnote, and only the Arabic shows it. The body says Mohammed <span lang=ar dir=rtl>أعتق كل عبد وأمّة</span>, freed \"every male and female slave\". Footnote 45 quotes Ibn Kathir: <span lang=ar dir=rtl>وأعتق ﷺ من إمائه وعبيده … إلا أنه لم يخلف من ذلك شيئاً يورث عنه قطعاً</span>. The <span lang=ar dir=rtl>مِن</span> is partitive: \"he freed <i>some</i> of his slave women and slaves... but he certainly left none of them to be inherited\". The English footnote, \"freed male and female slaves\", drops the partitive and so matches the body. Leaving no slave at death (which al-Bukhari no. 2739 does report) is a different claim from freeing all. Muslim no. 1602 reports that Mohammed bought a slave who had pledged to emigrate <span lang=ar dir=rtl>فاشتراه بعبدين أسودين</span> (\"for two black slaves\").</p>",
+  "sources": [
+   "Letter §12 and fn. 45, citing Ibn Kathir, al-Bidaya wa-l-nihaya 5/284 (AR p. 20)",
+   "al-Bukhari no. 2739 (shamela.ws/book/735/4393)",
+   "Muslim no. 1602 (shamela.ws/book/1727/4047)"
+  ],
+  "report": "Comparison T1 #24; Audit Part C, Finding 7",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s13-private",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s13",
+  "title": "Objection to coercion in private devotion made general",
+  "en": [
+   "You also coerce everyone living under your control in every matter, great or small, even in matters which are between the individual and God"
+  ],
+  "ar": [
+   "على كل صغيرة وكبيرة هي بين العبد وربه"
+  ],
+  "body": "<p>The English widens the objection. The Arabic objects to coercing people <span lang=ar dir=rtl>على كل صغيرة وكبيرة هي بين العبد وربه</span>, \"in every matter, small or large, <i>that lies between the servant and his Lord</i>\". It condemns coercion in private devotion and leaves untouched the classical hisba over public acts (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler. The English adds \"even in\", which turns it into an objection to coercion in every matter, private devotion included as the extreme case.</p>",
+  "sources": [
+   "Letter §13 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #25",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s13-jabr",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s13",
+  "title": "Ajbara (compel) rendered \"obliged\"",
+  "en": [
+   "He would have obliged them over the minutest details of His religion"
+  ],
+  "ar": [
+   "لأجبر الناس على أدق تفاصيل دينه"
+  ],
+  "body": "<p>The English changes the theological term. <span lang=ar dir=rtl>أجبر</span> comes from the root j-b-r, jabr (compulsion), the key term of the qadar debate: had God wanted this, he would have <i>compelled</i> people against their will (<span lang=ar dir=rtl>رغماً عنهم</span>). \"Obliged\" belongs to taklif, the imposing of legal duties, a different concept. In fact God, on the tradition's own account, has obliged people to every detail of his religion; the Arabic says he has not forced them, which is a different point.</p>",
+  "sources": [
+   "Letter §13 (AR p. 21)"
+  ],
+  "report": "Comparison T1 #26",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s16-qaswa",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s16",
+  "title": "Hudud not applied \"in hardship\" vs \"in a cruel manner\"",
+  "en": [
+   "they are not to be applied in a cruel manner"
+  ],
+  "ar": [
+   "فلا تطبق في ظروف القسوة"
+  ],
+  "body": "<p>The English turns a rule about <i>when</i> hudud apply into a rule about <i>how</i>. The Arabic reads <span lang=ar dir=rtl>واستيفاء شروط الوجوب، فلا تطبق في ظروف القسوة</span>, \"once the conditions that make them due are met; they are not applied in <i>circumstances</i> of harshness\": famine, destitution, as in 'Umar's famine year, which the next sentence cites. \"Not in a cruel manner\" is a rule about the way the penalty is carried out, and says nothing about suspending it.</p><p>The comparison report rates this a change in the ruling's scope. The audit's Part B calls the Arabic ambiguous and the change minor. Both agree the English picks the reading the next sentence does not support.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22)"
+  ],
+  "report": "Comparison T1 #27; Audit Part B, Part 1 (§16)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s16-famine",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s16",
+  "title": "'Umar's famine year: theft only, \"lifted\" vs \"suspended\"",
+  "en": [
+   "Omar ibn Al-Khattab suspended the hudud during a famine"
+  ],
+  "ar": [
+   "وعمر ابن الخطاب رفع الحدود في عام المجاعة"
+  ],
+  "body": "<p>Both versions generalise. The report about 'Umar's famine year concerns the penalty for theft, not all hudud; both versions say \"the hudud\". The Arabic <span lang=ar dir=rtl>رفع</span> (\"lifted\") is also stronger than the English \"suspended\". Neither changes the argument much, but both turn one ruling on theft in hunger into a general licence. \"Suspended\" suggests a pause in enforcement; \"lifted\" suggests the penalties were removed for that year.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22)"
+  ],
+  "report": "Comparison T1 #28",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s16-shubha",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s16",
+  "title": "Shubha is a defined category, not \"any doubt\"",
+  "en": [
+   "if there is any doubt whatsoever, the hudud punishment cannot be implemented"
+  ],
+  "ar": [
+   "إذا وجد أي شك فلا يطبق الحد"
+  ],
+  "body": "<p>Overstated in both versions. The maxim that hudud are averted by shubuhat is real, but <span lang=ar dir=rtl>شبهة</span> is a technical category in the fiqh manuals, with defined kinds. It is not \"any doubt whatsoever\" (<span lang=ar dir=rtl>أي شك</span>). The letter states it as a general rule that would make hudud almost impossible, which is not how the schools apply it. (The comparison report notes this point without a full source check in that pass.)</p>",
+  "sources": [
+   "Letter §16"
+  ],
+  "report": "Comparison §5.5",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s17-knives",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s17",
+  "title": "The objection is to knives, not to beheading",
+  "en": [
+   "You have decapitated people with knives, which is one of the cruellest forms of torture"
+  ],
+  "ar": [
+   "وقطع الرؤوس بالسكاكين هو من أشد أنواع التعذيب"
+  ],
+  "body": "<p>Both versions place the wrong in the instrument. The sentence condemns <span lang=ar dir=rtl>قطع الرؤوس بالسكاكين</span>, \"cutting off heads <i>with knives</i>\", as torture. Beheading as such, the classical method of execution in the fiqh manuals, is left untouched. A reader of the English may take the letter to condemn beheading; it does not. (Noted in the comparison report, not fully sourced in that pass.)</p>",
+  "sources": [
+   "Letter §17 (AR p. 22)"
+  ],
+  "report": "Comparison §5.5",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s18-hujja",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s18",
+  "title": "\"The conclusive proof against Islam\" became \"a stick\"",
+  "en": [
+   "You have given the world a stick with which to beat Islam"
+  ],
+  "ar": [
+   "وأعطيتم للعالم الحجة البالغة ضد الإسلام"
+  ],
+  "body": "<p>The Arabic concedes far more than the English. <span lang=ar dir=rtl>الحجة البالغة</span> is the Qur'anic phrase (Q 6:149) for a decisive, conclusive proof. The Arabic says ISIS has handed the world the conclusive argument against Islam. The English \"a stick with which to beat Islam\" turns this into an unfair weapon in the hands of Islam's enemies, which is the opposite rhetorical effect.</p>",
+  "sources": [
+   "Letter §18 (AR p. 22); Q 6:149"
+  ],
+  "report": "Comparison T1 #29",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s20-masjid",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s20",
+  "title": "\"Masjid\" over graves hidden as \"a place of worship\"",
+  "en": [
+   "We will verily set up over them, a place of worship"
+  ],
+  "ar": [
+   "لنتخذن عليهم مسجدا"
+  ],
+  "body": "<p>The English hides the word that ties the letter's proof-text to a hadith that condemns it. Q 18:21 reads <span lang=ar dir=rtl>لنتخذن عليهم مسجدا</span>, \"we will surely build a <i>masjid</i> over them\". Bukhari records, as a chapter heading before no. 437: <span lang=ar dir=rtl>لعنة الله على اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد</span> (\"God's curse on the Jews and Christians: they took the graves of their prophets as masjids\"). The letter never quotes it.</p><p>So the verse the letter cites for building over graves describes, in its key word, the very practice the hadith curses. \"Place of worship\" keeps the English reader from seeing this. In the verse the speakers are \"those who prevailed over their affair\", whose act is reported, not commanded.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Salat, heading before no. 437",
+   "Letter §20 (AR p. 23)"
+  ],
+  "report": "Comparison T1 #30",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s21-bawah",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s21",
+  "title": "Kufr bawah: consensus moved from the act to the person",
+  "en": [
+   "disbelief that he himself admits to openly and where all Muslims are in consensus regarding such a person being a non-Muslim"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به"
+  ],
+  "body": "<p>The English raises an already raised bar. The Arabic: <span lang=ar dir=rtl>أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به</span>, kufr he has openly admitted, of a kind on which Muslims agree by consensus <i>that it is kufr</i>. In the English the consensus is about the <i>person</i> being a non-Muslim, a test that can hardly ever be met.</p><p>Both versions add a condition the hadith lacks. Lisan al-'Arab: <span lang=ar dir=rtl>إلا أن يكون كفرا بواحا أي جهارا</span> (\"i.e. public\"). Ibn Hajar, quoting al-Khattabi: bawah means <span lang=ar dir=rtl>ظاهرا باديا</span> (\"manifest, evident\"), and \"proof from God\" means <span lang=ar dir=rtl>نص آية أو خبر صحيح لا يحتمل التأويل</span> (\"a verse or sound report that admits no other interpretation\"). Bawah describes how visible the act is, not a confession. Both versions also state only the prohibition. The view Ibn Hajar reports as correct is that once the ruler commits kufr <span lang=ar dir=rtl>فيجب الخروج عليه</span>: rebellion becomes <i>obligatory</i>.</p><p>Best defence: \"admits no interpretation\" is close to a consensus test, and Ibn Hajar bars rebellion while the act admits interpretation. The self-admission condition has no support in the passages read.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/416 (b-w-h)",
+   "Ibn Hajar, Fath al-Bari 13/8 (shamela.ws/book/1673/7439)",
+   "al-Bukhari, kufr bawah hadith, before no. 7057"
+  ],
+  "report": "Comparison T1 #31; Comparison T2 (بَواح); Audit Part B, Part 2 #10",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s21-sultaniyya",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s21",
+  "title": "Al-ahkam al-sultaniyya rendered \"matters of sovereignty\"",
+  "en": [
+   "the implementation of Shari’ah is restricted due to matters of sovereignty on which national security depends, and this is permissible"
+  ],
+  "ar": [
+   "أحكام سلطانية مبنية على تحقيق أمن البلد وهذا جائز"
+  ],
+  "body": "<p>The Arabic uses a classical term the English replaces with modern political language. <span lang=ar dir=rtl>الأحكام السلطانية</span> is a classical genre of siyasa law, best known as the title of al-Mawardi's book on government. The Arabic places the restriction of Sharia rulings by modern states inside classical authority: governmental ordinances of the kind the jurists recognised. \"Matters of sovereignty on which national security depends\" is the vocabulary of the modern state and carries no such claim.</p><p>In both versions the sentence declares it permissible for a state to restrict Sharia rulings, in the section that also says a ruler who \"prevents the Shari'ah from being practiced at all\" is a kafir.</p>",
+  "sources": [
+   "Letter §21 (AR p. 24)"
+  ],
+  "report": "Comparison T1 #32",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s22-umar-taghirra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "\"Has fooled himself\" is not in 'Umar's words",
+  "en": [
+   "has fooled himself",
+   "for he has risked both their lives"
+  ],
+  "ar": [
+   "تغرة أن يُقتلا"
+  ],
+  "body": "<p>The English adds a phrase. The Arabic quotes 'Umar: <span lang=ar dir=rtl>فمن بايع رجلاً على غير مشورة من المسلمين فلا يُتابَع هو ولا الذي بايعه تغرّةَ أن يُقتلا</span>, \"whoever pledges allegiance to a man without consulting the Muslims: neither he nor the one he pledged to is to be followed, lest both expose themselves to being killed\". \"Has fooled himself\" has no basis in the text or the word. Lisan al-'Arab: <span lang=ar dir=rtl>التغرة مصدر غررته إذا ألقيته في الغرر … تقديره خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل</span> (\"exposing someone to danger... i.e. for fear of both being killed\"). \"Risked both their lives\" is close.</p><p>The Arabic reads <span lang=ar dir=rtl>فلا يُتابَع</span> where the edition of Bukhari checked reads <span lang=ar dir=rtl>فلا يبايع</span>. Both readings are reported, and the difference does not affect the point.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Hudud, no. 6830 (letter fn. 53)",
+   "Ibn Manzur, Lisan al-'Arab 5/13 (gh-r-r)"
+  ],
+  "report": "Comparison T1 #34; Comparison T2 (تغرّة)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s22-falta",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s22",
+  "title": "Same speech: Abu Bakr's pledge was a falta",
+  "en": [
+   "Whosoever pledges allegiance to a man without due consultation with Muslims",
+   "a new caliphate requires consensus from Muslims and not just from those in some small corner of the world"
+  ],
+  "ar": [
+   "فمن بايع رجلاً على غير مشورة من المسلمين"
+  ],
+  "body": "<p>The letter's own proof-text refutes its condition of \"consensus from all Muslims\". The same sentence of the same speech in Bukhari 6830 reads: <span lang=ar dir=rtl>فلا يغترن امرؤ أن يقول: إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها</span> (\"Let no one be deceived into saying: Abu Bakr's pledge was a <i>falta</i> that was completed. Indeed it was so, but God averted its harm\"). Lisan al-'Arab: <span lang=ar dir=rtl>الفلتة كل شيء فعل من غير روية</span> (\"anything done without reflection\"), citing this very hadith.</p><p>The speech goes on: <span lang=ar dir=rtl>وإن الأنصار خالفونا … وخالف عنا علي والزبير ومن معهما</span> (\"the Ansar opposed us... and Ali and al-Zubayr and those with them opposed us\"). By 'Umar's own account the first caliphate, which both versions hold up as the model, was made without consultation and over the opposition of the Ansar and of Ali. Internal critique: the letter quotes the line that suits it from a passage that contradicts it, the selective quotation its &sect;1 forbids.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Hudud, no. 6830 (OpenITI 0256Bukhari.Sahih.Shamela0001681)",
+   "Ibn Manzur, Lisan al-'Arab 2/67 (f-l-t)"
+  ],
+  "report": "Comparison §5.3; Comparison T2 (فلتة); Audit A, Finding 6",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s22-size",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s22",
+  "title": "ISIS: \"tens of thousands\" in Arabic, \"several thousand\" in English",
+  "en": [
+   "a group of no more than several thousand"
+  ],
+  "ar": [
+   "جماعة لا يزيد عددها على عشرات الآلاف"
+  ],
+  "body": "<p>The two versions give different sizes for ISIS, by an order of magnitude, and they cannot both be right. The Arabic: <span lang=ar dir=rtl>جماعة لا يزيد عددها على عشرات الآلاف</span>, \"a group numbering no more than a few tens of thousands\". The English: \"no more than several thousand\". The English figure sharpens the contrast with \"over a billion and a half Muslims\".</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)"
+  ],
+  "report": "Comparison T1 #33; Audit Part B, Part 1 (§22)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s22-mosul-imams",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "English adds that ISIS killed the imams of Mosul",
+  "en": [
+   "when the Sunni imams of Mosul did not pledge allegiance to you and you killed them"
+  ],
+  "ar": [
+   "وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم"
+  ],
+  "body": "<p>The English makes a charge the Arabic does not. The Arabic sentence, checked on the page image, ends with the imams' refusal: <span lang=ar dir=rtl>وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم</span> (\"the beginning of this discord appeared with the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The signatories did not put that accusation to their Arabic readers.</p>",
+  "sources": [
+   "Letter §22 (AR p. 25, page image checked)"
+  ],
+  "report": "Audit Part B, Part 1 (§22)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s22-ijma-triple",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "Ijma' redefined as consensus of states, bodies and public",
+  "en": [
+   "the caliphate must emerge from a consensus of Muslim countries, organizations of Islamic scholars and Muslims across the globe"
+  ],
+  "ar": [
+   "فالخلافة يجب أن تأتي من خلال إجماع من الدول الإسلامية"
+  ],
+  "body": "<p>The Arabic redefines the term it relies on. It reads <span lang=ar dir=rtl>إجماع من الدول الإسلامية وإجماع من منظمات علماء الدول الإسلامية وإجماع من المسلمين</span>: the <i>ijma'</i> of Muslim states, the <i>ijma'</i> of the scholarly bodies of Muslim states, and the <i>ijma'</i> of Muslims. In usul, ijma' is the agreement of the mujtahids of an age on a ruling. Applied three times to governments, organisations and the general public, it is no longer the usul term. The English \"a consensus\" hides that the Arabic is using a technical word.</p><p>No classical caliphate met this condition, the first included (see the note on 'Umar's speech).</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)"
+  ],
+  "report": "Comparison T1 #35; Audit A, Finding 6",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s23-watan",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s23",
+  "title": "\"Love of the homeland is part of faith\": a saying with no source",
+  "en": [
+   "loving one’s country stems from faith, being both instinctual and a Sunnah"
+  ],
+  "ar": [
+   "بل حب الوطن من الإيمان"
+  ],
+  "body": "<p>The Arabic echoes a saying that circulates as a hadith; the English hides the echo. <span lang=ar dir=rtl>حب الوطن من الإيمان</span> is the exact wording an Arabic reader recognises as a \"hadith\", placed beside Mohammed's address to Mecca. The English \"stems from faith\" reads as the authors' own comment. The letter does not call it a hadith in either version.</p><p>Its own tradition's specialist found no source for it. Al-Sakhawi: <span lang=ar dir=rtl>حديث: حب الوطن من الإيمان، لم أقف عليه، ومعناه صحيح</span> (\"'Love of the homeland is part of faith': I have not found it; its meaning is sound\"). He accepts the meaning, and that must be stated. Later critics called it fabricated (mawdu'), but those gradings were not checked in their books.</p>",
+  "sources": [
+   "al-Sakhawi, al-Maqasid al-hasana, no. 386 (OpenITI 0902Sakhawi.MaqasidHasana.Shamela0023177)",
+   "Letter §23 (AR p. 26, page image checked)"
+  ],
+  "report": "Comparison T1 #36; Comparison §5.4; Audit Part B, Part 1 (§23)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-s23-fn57",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s23",
+  "title": "Anas hadith: Bukhari in Arabic, Fath al-Bari in English",
+  "en": [
+   "Fath Al-Bari, Ibn Hajar (Vol. 3, p. 621)."
+  ],
+  "ar": [
+   "رواه البخاري (١٨٨٦) في كتاب الحج"
+  ],
+  "body": "<p>The two versions cite different sources for the same report. The Arabic footnote 57 cites the hadith of Anas on Mohammed hastening his camel at the sight of Medina to al-Bukhari, Kitab al-Hajj, the primary collection. The English footnote cites Ibn Hajar's commentary, Fath al-Bari 3/621. Both point to the same report; the Arabic reference is the stronger one. In the English, footnotes 57 and 58 now give the same page of Fath al-Bari for the hadith and for Ibn Hajar's comment on it.</p>",
+  "sources": [
+   "Letter §23 fn. 57 (AR p. 26; EN fn. 57)"
+  ],
+  "report": "Audit Part B, Part 1 (Footnotes)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-concl-11-119",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "conclusion",
+  "title": "Q 11:119: one report from Ibn 'Abbas, against al-Tabari's verdict",
+  "en": [
+   "Linguistically, ‘that’ refers back to the closest noun, which is ‘mercy’, not ‘differ’. This is the opinion of Ibn Abbas"
+  ],
+  "ar": [
+   "وهذا رأي ابن عباس"
+  ],
+  "body": "<p>One-sided, in both versions. Al-Tabari gives two reports from Ibn 'Abbas. Via 'Ikrima: <span lang=ar dir=rtl>للرحمة خلقهم ولم يخلقهم للعذاب</span> (\"for mercy he created them\"). Via 'Ali b. Abi Talha: <span lang=ar dir=rtl>خلقهم فريقين: فريقا يرحم فلا يختلف، وفريقا لا يرحم يختلف</span> (\"he created them as two groups: one shown mercy which does not differ, one not shown mercy which differs\"). Al-Tabari's own verdict: <span lang=ar dir=rtl>وأولى القولين في ذلك بالصواب، قول من قال: وللاختلاف بالشقاء والسعادة خلقهم</span> (\"the more correct view is that he created them for difference, in damnation and bliss\").</p><p>The letter gives one of the two reports and presents the \"nearest noun\" argument as settled grammar. The leading early tafsir weighs the evidence and rules the other way. The mercy reading is defensible as <i>a</i> view, not as <i>the</i> reading.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 15/536-537 (shamela.ws/book/43/8697, /8698)"
+  ],
+  "report": "Audit Part B, Part 2 #11",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-ali-hijra",
+  "cat": "diff",
+  "severity": 1,
+  "section": "ali",
+  "title": "\"Do not emigrate to them\" becomes \"do not join them\"",
+  "en": [
+   "stay where you are, O Muslims, and do not join them"
+  ],
+  "ar": [
+   "ابقوا يا مسلمين في مكانكم ولا تهاجروا إليهم"
+  ],
+  "body": "<p>The Arabic ties the report to hijra; the English loses the link. The Arabic glosses \"keep to the ground\" as <span lang=ar dir=rtl>ابقوا يا مسلمين في مكانكم ولا تهاجروا إليهم</span>, \"stay where you are, Muslims, and do not <i>emigrate</i> to them\". That connects the appendix to &sect;24, where ISIS called Muslims to emigrate. \"Do not join them\" is a general word with no echo of hijra.</p>",
+  "sources": [
+   "Letter, appendix on the saying attributed to Ali (AR p. 28)"
+  ],
+  "report": "Comparison T1 #37",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-ali-envoys",
+  "cat": "diff",
+  "severity": 2,
+  "section": "ali",
+  "title": "Arabic calls the kidnapped journalists \"envoys sent\" to ISIS",
+  "en": [
+   "indeed the ‘Islamic State’ slaughtered them by the hundreds. They also killed journalists."
+  ],
+  "ar": [
+   "أو بحرمة عهد الرسل الموفدين إليها كالصحفيين"
+  ],
+  "body": "<p>Each version says something the other does not. The Arabic says ISIS did not honour <span lang=ar dir=rtl>حرمة عهد الرسل الموفدين إليها كالصحفيين</span>, \"the sanctity owed to envoys <i>sent to it</i>, such as journalists\". The journalists were not sent to ISIS; Foley and Sotloff were kidnapped. The phrasing is made to fit &sect;7's argument that journalists are envoys. The English drops it and says only \"they also killed journalists\".</p><p>The English, for its part, adds that ISIS \"slaughtered\" the Sha'etat \"by the hundreds\", a charge not in the Arabic appendix (though the body, &sect;8d, gives a figure for Sha'etat captives killed in both versions).</p>",
+  "sources": [
+   "Letter, appendix (AR p. 28)"
+  ],
+  "report": "Comparison T1 #38; Audit Part B, Part 1 (Appendix)",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-ali-numbers",
+  "cat": "diff",
+  "severity": 1,
+  "section": "ali",
+  "title": "\"State of Islam\" and \"more than ten thousand\": small shifts",
+  "en": [
+   "no one has claimed to be an Islamic Caliphate",
+   "around ten thousand deaths"
+  ],
+  "ar": [
+   "لم يدع أحد أنه دولة الإسلام",
+   "أكثر من عشرة آلاف قتيل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says no one for a century has claimed to be <span lang=ar dir=rtl>دولة الإسلام</span> (\"the State of Islam\"); the English says \"an Islamic Caliphate\". The Arabic counts <span lang=ar dir=rtl>أكثر من عشرة آلاف قتيل</span> (\"more than ten thousand dead\") in the fighting between ISIS and al-Nusra; the English says \"around ten thousand\". Neither figure is sourced. The appendix as a whole is present in both versions, so it is not an Arabic-only addition.</p>",
+  "sources": [
+   "Letter, appendix (AR pp. 28-29)"
+  ],
+  "report": "Comparison T1 #39",
+  "src": "cmp"
+ },
+ {
+  "id": "cmp-accurate-renderings",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Renderings checked and found accurate",
+  "en": [
+   "Did you see inside his heart to know whether or not he meant it?"
+  ],
+  "ar": [
+   "أفلا شققت عن قلبه"
+  ],
+  "body": "<p>Credit where due. The audit checked a number of the letter's renderings against the Arabic and found them accurate or the difference immaterial: Usama's report, <span lang=ar dir=rtl>أفلا شققت عن قلبه</span> (\"did you split open his heart?\"), rendered \"did you see inside his heart\"; Ibn Mas'ud's <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span>, \"the Sunnah continues that emissaries are never killed\"; <span lang=ar dir=rtl>ارحموا ترحموا</span>, \"have mercy and you will be shown mercy\"; Q 2:190; Q 60:8; and al-Tabari's <span lang=ar dir=rtl>مع إقرارهم بالصغار</span> in footnote 41, rendered \"agree to being subdued\" (consistent with the letter's rendering of 9:29, which is itself softened). The rendering \"do not loot\" for <span lang=ar dir=rtl>ولا تغلل</span> in Abu Bakr's orders is also correct.</p><p>No pattern of softening was found in the force of the rulings: the Arabic <span lang=ar dir=rtl>لا يجوز</span> and <span lang=ar dir=rtl>حرام</span> map onto \"forbidden\" and \"not permissible\" throughout.</p>",
+  "sources": [
+   "Audit Part B, Part 2 (closing list); Part 1 (closing paragraph)"
+  ],
+  "report": "Audit Part B, Part 2 ('Other renderings checked and found accurate'); Part 1 ('No difference was found in')",
+  "src": "cmp"
+ },
+ {
+  "id": "sira-badr-two",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "Badr: the two executions and the stated reason",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr",
+   "They were leaders of war and war criminals"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "وجميع مَنْ قتلوا هم قادة ومجرمو حرب"
+  ],
+  "body": "<p><b>The sources give no war crime and no trial for these two killings, and the letter's account of them rests on an unnamed informant.</b> Ibn Isḥāq (Ibn Hishām, <i>al-Sīra</i> 1/644) reports al-Naḍr's killing «<span lang=ar dir=rtl>كَمَا أَخْبَرَنِي بَعْضُ أَهْلِ الْعِلْمِ مِنْ أَهْلِ مَكَّةَ</span>» (\"as some people of knowledge from Mecca told me\"). Of ʿUqba: «<span lang=ar dir=rtl>فَمَنْ لِلصِّبْيَةِ يَا مُحَمَّدُ؟ قَالَ: النَّارُ</span>» (\"'Then who will look after my children, Mohammed?' He said: 'The Fire.'\").</p>\n<p>Both men were bound captives, killed on the march home days after the battle. Their offence in the sīra is what they did in Mecca. \"War criminal\" and the Nuremberg comparison are the letter's own framing.</p>\n<p><b>The Arabic says more than the English.</b> It adds «<span lang=ar dir=rtl>وجميع مَنْ قتلوا هم قادة ومجرمو حرب</span>» (\"all who were killed were leaders and war criminals\"). That concedes there were more than two, and then says every one of them was a leader. The next notes test that.</p>",
+  "sources": [
+   "Ibn Hishām, al-Sīra al-nabawiyya 1/644 (shamela.ws/book/23833/667)"
+  ],
+  "report": "Audit Part C, intro (wording check) and Finding 1(a); symmetry table row 3",
+  "src": "sira"
+ },
+ {
+  "id": "sira-regular-soldier",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "\"Not a single regular soldier\": captives and others killed",
+  "en": [
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "واحدا من المقاتلين العاديين"
+  ],
+  "body": "<p><b>The claim holds only if \"regular soldier\" is defined to exclude every case the sources record.</b></p>\n<ul><li><b>Khaybar.</b> Abū Dāwūd 3006 (Ibn ʿUmar): «<span lang=ar dir=rtl>فقَتل ابنَ أبي الحقَيقِ وسَبَى نساءهم وذراريَهم</span>» (\"so he killed Ibn Abī al-Ḥuqayq and took their women and children captive\"); al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده صحيح</span>» (Arnaʾūṭ ed. 4/621). Ibn Isḥāq adds that Mohammed first said «<span lang=ar dir=rtl>عَذِّبْهُ حَتَّى تَسْتَأْصِلَ مَا عِنْدَهُ</span>» (\"Torture him until you root out what he has\") (Ibn Hishām 2/336–337). The torture detail has no separate isnād; the execution of a man who had surrendered under terms is graded <i>ṣaḥīḥ</i>.</li>\n<li><b>Kaʿb ibn al-Ashraf</b> (Bukhārī, Bughā no. 3811): «<span lang=ar dir=rtl>مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ</span>», killed after being lured out at night.</li>\n<li><b>Abū Rāfiʿ</b> (Bukhārī, Bughā no. 3813), killed in a night entry because he «<span lang=ar dir=rtl>يُؤْذِي رَسُولَ اللَّهِ ﷺ وَيُعِينُ عَلَيْهِ</span>».</li></ul>\n<p>Best defence: Kaʿb and Abū Rāfiʿ were inciters, and Kināna broke his terms by hiding treasure. That explains a breach about property; it does not make him a \"war criminal\". The reason the sources give for several killings is <i>adhā</i>, offending Mohammed, not fighting.</p>",
+  "sources": [
+   "Abū Dāwūd no. 3006, Arnaʾūṭ ed. 4/621 (shamela.ws/book/117359/2508)",
+   "Ibn Hishām 2/336–337 (shamela.ws/book/23833/1073-1074)",
+   "Bukhārī (Bughā) nos. 3811, 3813 (shamela.ws/book/735/6089, 6092)"
+  ],
+  "report": "Audit Part C, Finding 1(c), 1(d), best defence; symmetry table row 3",
+  "src": "sira"
+ },
+ {
+  "id": "sira-mecca-amnesty",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Conquest of Mecca: amnesty with a kill list",
+  "en": [
+   "the true Sunnah of the Prophet ﷺ regarding captives is pardon and amnesty, as was demonstrated during the Conquest of Mecca"
+  ],
+  "ar": [
+   "في الأسرى هي سنة فتح مكة وهي العفو"
+  ],
+  "body": "<p><b>The amnesty at Mecca had named exceptions marked for death, and some of them were killed; the letter gives the rule without the exceptions.</b> Ibn Isḥāq, three pages before his \"go, you are free\" (Ibn Hishām 2/409–411): «<span lang=ar dir=rtl>إلَّا أَنَّهُ قَدْ عَهِدَ فِي نَفَرٍ سَمَّاهُمْ أَمَرَ بِقَتْلِهِمْ وَإِنْ وُجِدُوا تَحْتَ أَسْتَارِ الْكَعْبَةِ</span>» (\"except that he had named a group whom he ordered to be killed even if they were found beneath the curtains of the Kaʿba\").</p>\n<p>The list includes Ibn Khaṭal's two singing girls, «<span lang=ar dir=rtl>وَكَانَتَا تُغَنِّيَانِ بِهِجَاءِ رَسُولِ اللَّهِ</span>» (\"they used to sing satire against the Messenger of God\"), and al-Ḥuwayrith, «<span lang=ar dir=rtl>وَكَانَ مِمَّنْ يُؤْذِيهِ بِمَكَّةَ</span>». Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed.</p>\n<p>With a better chain, Abū Dāwūd 2683, under the heading «<span lang=ar dir=rtl>بَابُ قَتْلِ الْأَسِيرِ وَلَا يُعْرَضُ عَلَيْهِ الْإِسْلَامُ</span>» (\"killing the captive without offering him Islam\"): «<span lang=ar dir=rtl>أمَّنَ رسولُ الله ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>» (\"he gave safety to the people except four men and two women\"). Al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده حسن</span>» (4/318–319).</p>\n<p>Best defence: amnesty was the rule, the killings the exception. True, but the letter uses the rule alone to argue that killing prisoners is forbidden.</p>",
+  "sources": [
+   "Ibn Hishām 2/409–411 (shamela.ws/book/23833/1146-1148)",
+   "Abū Dāwūd no. 2683, Arnaʾūṭ ed. 4/318–319 (shamela.ws/book/117359/2207-2208)"
+  ],
+  "report": "Audit Part C, Finding 2 and Finding 1(b)",
+  "src": "sira"
+ },
+ {
+  "id": "sira-go-free-grading",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Go, you are free\": weaker than what it leaves out",
+  "en": [
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p><b>The letter's proof-text for amnesty has a weaker chain than the report it leaves out.</b> Ibn Isḥāq introduces «<span lang=ar dir=rtl>اذْهَبُوا فَأَنْتُمْ الطُّلَقَاءُ</span>» with «<span lang=ar dir=rtl>فَحَدَّثَنِي بَعْضُ أَهْلِ الْعِلْمِ</span>» (\"some people of knowledge told me\": an unnamed informant, no chain to a witness; Ibn Hishām 2/412). The project's earlier report cites al-Albānī grading it weak; that grading was not re-read for this audit.</p>\n<p>Against it: Saʿd ibn Abī Waqqāṣ in Abū Dāwūd 2683, «<span lang=ar dir=rtl>أمَّنَ ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>», graded «<span lang=ar dir=rtl>إسناده حسن</span>» by al-Arnaʾūṭ. Ibn Isḥāq's own kill list stands in the same narrative on the same footing as the amnesty line.</p>\n<p>Internal critique: a reader who takes an unnamed informant for mercy cannot reject a <i>ḥasan</i> report for killing on chain grounds. The letter cites al-Bayhaqī 9/118 and Fayḍ al-Qadīr for the line; neither was checked here.</p>",
+  "sources": [
+   "Ibn Hishām 2/412 (shamela.ws/book/23833/1149)",
+   "Abū Dāwūd no. 2683, al-Arnaʾūṭ's note (shamela.ws/book/117359/2208)"
+  ],
+  "report": "Audit Part C, Finding 2; isnād symmetry table rows 1 and 4",
+  "src": "sira"
+ },
+ {
+  "id": "sira-thirteen-years",
+  "cat": "sira",
+  "severity": 1,
+  "section": "s8",
+  "title": "\"Murder\" in Mecca: thinly attested",
+  "en": [
+   "These two verses were revealed after the Prophet ﷺ and his companions suffered torture, murder, and persecution for thirteen years"
+  ],
+  "ar": [
+   "وهاتان الآيتان نزلتا بعد ثلاثة عشر عاما"
+  ],
+  "body": "<p><b>Torture in Mecca is well attested; killing is attested for very few named people, and the standard case rests on a <i>mursal</i>.</b> Ibn Saʿd, <i>al-Ṭabaqāt</i> 3/176, on Sumayya: «<span lang=ar dir=rtl>طعنها فقتلها فهي أول شهيد استشهد في الإسلام</span>» (\"he stabbed her and killed her; she was the first martyr in Islam\"), given without isnād. Ibn Abī Shayba no. 38515 has it from Mujāhid, a Successor, so <i>mursal</i>. Torture of Bilāl and others is on the same page of Ibn Saʿd.</p>\n<p>So the word \"murder\" is defensible. A picture of thirteen years of killing is not supported by the named cases the audit found. The dating of 22:39–40 itself was not tested.</p>",
+  "sources": [
+   "Ibn Saʿd, al-Ṭabaqāt 3/176 (shamela.ws/book/1686/854)",
+   "Ibn Abī Shayba, al-Muṣannaf no. 38515 (shamela.ws/book/333/43949)"
+  ],
+  "report": "Audit Part C, Finding 3(a)",
+  "src": "sira"
+ },
+ {
+  "id": "sira-caravan-raids",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Who struck first: Nakhla and the Badr caravan",
+  "en": [
+   "Thus, jihad is tied to safety, freedom of religion, having been wronged, and eviction from one’s land."
+  ],
+  "ar": [
+   "فالجهاد مرتبط بالأمن"
+  ],
+  "body": "<p><b>The letter moves from persecution in Mecca to \"no offensive jihad\" and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started.</b> Nakhla, Ibn Hishām 1/603–605: «<span lang=ar dir=rtl>فِي آخِرِ يَوْمٍ مِنْ رَجَبٍ ... وَأَجْمَعُوا عَلَى قَتْلِ مَنْ قَدَرُوا عَلَيْهِ مِنْهُمْ، وَأَخْذِ مَا مَعَهُمْ</span>» (\"the last day of Rajab [a sacred month] ... they agreed to kill whomever of them they could and take what they had\"). Ibn Hishām: «<span lang=ar dir=rtl>وَهِيَ أَوَّلُ غَنِيمَةٍ غَنِمَهَا الْمُسْلِمُونَ. وَعَمْرُو بْنُ الْحَضْرَمِيِّ أَوَّلُ مَنْ قَتَلَهُ الْمُسْلِمُونَ</span>». Chain: a <i>mursal</i> of ʿUrwa.</p>\n<p>Badr began as a caravan interception. Kaʿb ibn Mālik, Bukhārī (Bughā) 3735: «<span lang=ar dir=rtl>إِنَّمَا خَرَجَ رَسُولُ اللَّهِ ﷺ يُرِيدُ عِيرَ قُرَيْشٍ</span>» (\"The Messenger of God only went out intending the Quraysh caravan\"). And Bukhārī (Bughā) 2403: he «<span lang=ar dir=rtl>أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ</span>» (\"raided Banū al-Muṣṭaliq while they were unaware\").</p>\n<p>Best defence: Quraysh had expelled the Muslims, so this continued an existing war. Inside the tradition that holds, but it is not what the letter tells its reader.</p>",
+  "sources": [
+   "Ibn Hishām 1/603–605, 1/607 (shamela.ws/book/23833/626-630)",
+   "Bukhārī (Bughā) no. 3735 (shamela.ws/book/735/6004)",
+   "Bukhārī (Bughā) no. 2403 (shamela.ws/book/735/4088)"
+  ],
+  "report": "Audit Part C, Finding 3(b) and Finding 1(e)",
+  "src": "sira"
+ },
+ {
+  "id": "sira-abubakr-chain",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "Abū Bakr's army orders: a broken chain",
+  "en": [
+   "when Abu Bakr Al-Siddiq prepared an army and sent it to the Levant"
+  ],
+  "ar": [
+   "حينما جهز جيشاً وبعثه للشام"
+  ],
+  "body": "<p><b>The letter presents a report graded weak for a broken chain as settled conduct.</b> Its Arabic matches word for word al-Bayhaqī, <i>al-Sunan al-kubrā</i> no. 18150 (9/153), from Ibn Isḥāq ← Ṣāliḥ ibn Kaysān, a Successor who did not witness Abū Bakr. The Mālik route (<i>Muwaṭṭaʾ</i> no. 1627) is Yaḥyā ibn Saʿīd ← Abū Bakr, with the hedge «<span lang=ar dir=rtl>فَزَعَمُوا</span>».</p>\n<p>Ḥallāq, editor of <i>Nayl al-awṭār</i> 14/120: «<span lang=ar dir=rtl>إسناده ضعيف، لانقطاعه، فإن يحيى بن سعيد لم يدرك أبا بكر، وبه أعله البيهقي</span>» (\"its chain is weak because it is broken; Yaḥyā ibn Saʿīd did not meet Abū Bakr, and al-Bayhaqī identified this defect\"). The editor of <i>Jāmiʿ al-uṣūl</i> 2/598: «<span lang=ar dir=rtl>وفيه انقطاع</span>». No contrary grading was found. Al-Bayhaqī's own words were not read; the attribution to him is Ḥallāq's.</p>\n<p>Symmetry: the same caliph ordering a man burned alive comes through an equally broken Ibn Isḥāq route (see the next note).</p>",
+  "sources": [
+   "al-Bayhaqī, al-Sunan al-kubrā no. 18150, 9/153 (shamela.ws/book/7861/20650)",
+   "Mālik, al-Muwaṭṭaʾ no. 1627, 3/635 (shamela.ws/book/28107/2044)",
+   "al-Shawkānī, Nayl al-awṭār 14/120, Ḥallāq's note (shamela.ws/book/1218/6812)",
+   "Ibn al-Athīr, Jāmiʿ al-uṣūl 2/598, editor's note (shamela.ws/book/25800/1291)"
+  ],
+  "report": "Audit Part C, Finding 4(a); isnād symmetry table row 2",
+  "src": "sira"
+ },
+ {
+  "id": "sira-deacons",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed deacons\": a gloss the sources do not give",
+  "en": [
+   "whose heads are seats for devils (i.e. armed deacons",
+   "so strike their necks",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "قد اتخذ الشيطان على رؤوسهم مقاعد",
+   "فاضربوا تلك الأعناق",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p><b>The order targets a clerical class marked by its tonsure; \"armed, combatant\" is the letter's addition.</b> Mālik's version: «<span lang=ar dir=rtl>وَسَتَجِدُ قَوْمًا فَحَصُوا عَنْ أَوْسَاطِ رُؤُوسِهِمْ مِنَ الشَّعَرِ، فَاضْرِبْ مَا فَحَصُوا عَنْهُ بِالسَّيْفِ</span>» (\"you will find people who have shaved the middle of their heads: strike what they have shaved with the sword\"). ʿAbd al-Razzāq, quoted by Ibn ʿAbd al-Barr: «<span lang=ar dir=rtl>الذين فحصوا عن رؤوسهم الشَّمَامِسَةُ</span>».</p>\n<p>Best defence: al-Bayhaqī no. 18151, Ibn Isḥāq from Muḥammad ibn Jaʿfar ibn al-Zubayr: «<span lang=ar dir=rtl>وَلَكِنَّ الشَّمَامِسَةَ يَلْقَوْنَ الْقِتَالَ فَيُقَاتِلُونَ</span>» (\"but the deacons meet the fighting and fight\"). That is a Successor's explanation, not Abū Bakr's words. Ibn ʿAbd al-Barr's reason is «<span lang=ar dir=rtl>وَفِيهِمُ الرَّأْيُ وَالْمَكِيدَةُ وَالْعَوْنُ</span>» (\"among them are counsel, scheming and assistance\"), not weapons. The order is against a class, not individuals caught fighting.</p>",
+  "sources": [
+   "Mālik, al-Muwaṭṭaʾ no. 1627 (shamela.ws/book/28107/2044)",
+   "Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (shamela.ws/book/1722/1908)",
+   "al-Bayhaqī, al-Sunan al-kubrā no. 18151 (shamela.ws/book/7861/20651)"
+  ],
+  "report": "Audit Part C, Finding 4(b) and best defence",
+  "src": "sira"
+ },
+ {
+  "id": "sira-abubakr-burning",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "The same caliph had a man burned alive",
+  "en": [
+   "do not burn or"
+  ],
+  "ar": [
+   "ولا تحرقن نخلا"
+  ],
+  "body": "<p><b>Abū Bakr's ban on burning palms sits beside a report, of the same chain type, of him burning a man.</b> Al-Ṭabarī, <i>Taʾrīkh</i> 3/265, Ibn Ḥumayd ← Salama ← Ibn Isḥāq ← ʿAbd Allāh ibn Abī Bakr: «<span lang=ar dir=rtl>اخرج بِهِ إلى هذا البقيع فحرّقه فيه بالنار</span>» (\"Take him out to this Baqīʿ and burn him there with fire\"). The man was al-Fujāʾa, a Muslim who had turned to robbery and killing. A second version through Sayf ibn ʿUmar (3/264): «<span lang=ar dir=rtl>ثُمَّ رمي بِهِ فيها مقموطا</span>» (\"then he was thrown into it with his hands and feet tied\").</p>\n<p>Both chains are weak: the Ibn Isḥāq route is <i>mursal</i>, and no grading of Ibn Ḥumayd or Sayf was read. The point is symmetry: the letter's own Abū Bakr report is also broken, so chain grounds cannot keep one and drop the other.</p>",
+  "sources": [
+   "al-Ṭabarī, Taʾrīkh 3/264–265 (shamela.ws/book/9783/1537-1538)"
+  ],
+  "report": "Audit Part C, Finding 4(c); isnād symmetry table row 2",
+  "src": "sira"
+ },
+ {
+  "id": "sira-christians-byzantines",
+  "cat": "sira",
+  "severity": 2,
+  "section": "s10",
+  "title": "Christian Arabs in Mohammed's army: no source found",
+  "en": [
+   "Some of their ancestors fought alongside the Prophet’s ﷺ army against the Byzantines; and thus have been citizens of the State of Medina since that time."
+  ],
+  "ar": [
+   "فمنهم من حارب مع جيش رسول الله",
+   "فهم يعتبرون مواطنين في دولة المدينة"
+  ],
+  "body": "<p><b>The audit found no report of Christian Arabs fighting in Mohammed's army against Byzantium; the letter cites none.</b> This is a negative result, not proof that none exists. What the sīra records about Christian Arabs on that frontier points the other way:</p>\n<ul><li><b>Ukaydir of Dūmat al-Jandal</b> (Ibn Hishām 2/526): «<span lang=ar dir=rtl>وَكَانَ نَصْرَانِيًّا ... وَقَتَلُوا أَخَاهُ ... وَصَالَحَهُ عَلَى الْجِزْيَةِ</span>» (\"he was a Christian ... they killed his brother ... he made terms with him on the basis of jizya\"). Subjection, not alliance.</li>\n<li><b>Muslim 1767</b>: «<span lang=ar dir=rtl>لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما</span>» (\"I will expel the Jews and the Christians from the Arabian Peninsula until I leave none but Muslims\"). The letter quotes the parallel about idolaters (fn. 22) and leaves this one out.</li>\n<li><b>Najrān</b>: asked to undo what ʿUmar did to them, ʿAlī answers «<span lang=ar dir=rtl>لستُ برادٍّ على عمر شيئًا صنَعَه</span>» (Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/277; no grading read).</li></ul>\n<p>Best defence: perhaps an allusion to Christian Arabs such as Taghlib in later conquest armies. That does not reach \"alongside the Prophet's army\".</p>",
+  "sources": [
+   "Ibn Hishām 2/526 (shamela.ws/book/23833/1263)",
+   "Muslim no. 1767 (shamela.ws/book/1727/4534)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/277 (shamela.ws/book/218/922)"
+  ],
+  "report": "Audit Part C, Finding 5",
+  "src": "sira"
+ },
+ {
+  "id": "sira-pact-of-umar",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "\"Agreements guaranteed by Omar\": the Pact of ʿUmar",
+  "en": [
+   "Others are under agreements that were guaranteed to them by Omar ibn Al-Khattab"
+  ],
+  "ar": [
+   "ومنهم من هو تحت العهود التي أخذها هؤلاء من عمر بن الخطاب"
+  ],
+  "body": "<p><b>The agreement the jurists actually attribute to ʿUmar and applied is the Pact of ʿUmar, and its terms are not what the letter implies.</b> Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/272–274: the Christians bind themselves «<span lang=ar dir=rtl>ولا نجدِّد ما خرب من كنائسنا ... ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام ... ولا نتخذ شيئًا من السلاح</span>» (\"nor repair those of our churches that have fallen into ruin ... nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam ... we will not acquire any weapon\"), and if they break it «<span lang=ar dir=rtl>فلا ذِمَّة لنا</span>» (\"we have no protection\").</p>\n<p>Standing: the chain runs to unnamed informants; the editor says the named narrators are reliable except one <i>mastūr</i>, and «<span lang=ar dir=rtl>ولكتاب الشروط طرق أخرى وشواهد تعضده</span>». Ibn al-Qayyim: «<span lang=ar dir=rtl>وشهرة هذه الشروط تغني عن إسنادها، فإنَّ الأئمة تلقَّوها بالقبول</span>» (\"the fame of these conditions makes their chain unnecessary: the imams received them with acceptance\"). If \"agreements guaranteed by Omar\" bind today, this is the one the jurists used.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/272–274, 2/277 (shamela.ws/book/218/917-919, 922)"
+  ],
+  "report": "Audit Part C, Finding 6(c); isnād symmetry table row 5",
+  "src": "sira"
+ },
+ {
+  "id": "sira-taghlib-sadaqa",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "ʿUmar's \"charity\": double rate, no baptism",
+  "en": [
+   "Omar ibn Al-Khattab agreed to call it ‘charity’ (sadaqah)",
+   "which is higher in percentage than the jizyah"
+  ],
+  "ar": [
+   "وقد وافق عمر بن الخطاب بتسميتها صدقة",
+   "ونسبتها أقل من نسبة الزكاة"
+  ],
+  "body": "<p><b>The letter takes half a report: ʿUmar allowed the name <i>ṣadaqa</i> for Banū Taghlib, but doubled the rate and banned baptising their children.</b> Abū ʿUbayd, <i>al-Amwāl</i> no. 71 (pp. 36–37): «<span lang=ar dir=rtl>فَصَالَحَهُمْ عُمَرُ بْنُ الْخَطَّابِ، عَلَى أَنْ أَضْعَفَ عَلَيْهِمُ الصَّدَقَةَ، وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span>» (\"ʿUmar made terms with them on condition that he would double the ṣadaqa on them, and he stipulated that they not baptise their children as Christians\"). The reason: when he meant to take jizya «<span lang=ar dir=rtl>فَتَفَرَّقُوا فِي الْبِلَادِ</span>» (\"they scattered across the land\").</p>\n<p>Ibn al-Humām, <i>Fatḥ al-qadīr</i> 2/201, gives the other wording: «<span lang=ar dir=rtl>هِيَ جِزْيَةٌ سَمُّوهَا مَا شِئْتُمْ</span>» (\"it is jizya; call it whatever you like\").</p>\n<p>So the name changed, not the substance; the amount was double what Muslims pay, which contradicts the letter's own claim in this sentence that zakat is higher than jizya; and it was a concession to one tribe threatening to leave. No overall grading of the chain was read. The same report carries both halves, so no chain argument can keep one and drop the other.</p>",
+  "sources": [
+   "Abū ʿUbayd, al-Amwāl pp. 36–37, no. 71 (shamela.ws/book/12999/69)",
+   "Ibn al-Humām, Fatḥ al-qadīr 2/201 (shamela.ws/book/21744/721)"
+  ],
+  "report": "Audit Part C, Finding 6(a); isnād symmetry table row 6",
+  "src": "sira"
+ },
+ {
+  "id": "sira-umar-old-dhimmi",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s10",
+  "title": "\"As Omar did\": the likely source is graded weak",
+  "en": [
+   "including needy Christian citizens as Omar did during his caliphate"
+  ],
+  "ar": [
+   "للنصارى المواطنين من بيت المال عند الحاجة"
+  ],
+  "body": "<p><b>The letter cites nothing here; the report it most likely relies on, ʿUmar and the old dhimmī, is graded weak.</b> (The identification is the audit's.) Āl ʿĪsā, <i>Dirāsa naqdiyya fī al-marwiyyāt al-wārida fī shakhṣiyyat ʿUmar</i> 2/1057, on «<span lang=ar dir=rtl>ما أنصفناه أن أكلنا شبيبته ثم نخذله عند الهرم</span>»: «<span lang=ar dir=rtl>رواه أبو يوسف / الخراج ص: ١٣٦ ... ومداره على عمر بن نافع الثقفي، كوفي ضعيف ... فالأثر ضعيف</span>» (\"it turns on ʿUmar ibn Nāfiʿ al-Thaqafī, a weak Kūfan ... so the report is weak\"), citing Ibn Ḥajar's <i>Taqrīb</i>. No opposing grading was found.</p>\n<p>Symmetry: the Pact of ʿUmar, which the letter leaves out, is received by the jurists «<span lang=ar dir=rtl>بالقبول</span>» (Ibn al-Qayyim) and so stands higher by the tradition's own standard than the report the letter leans on.</p>",
+  "sources": [
+   "ʿAbd al-Salām Āl ʿĪsā, Dirāsa naqdiyya ... ʿUmar 2/1057 (shamela.ws/book/12012/1016)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/277 (shamela.ws/book/218/922)"
+  ],
+  "report": "Audit Part C, Finding 6(b); isnād symmetry table rows 4–5",
+  "src": "sira"
+ },
+ {
+  "id": "sira-freed-all-slaves",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s12",
+  "title": "\"Freed all ... given to him\": Shīrīn, Māriya, Rayḥāna",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him"
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له"
+  ],
+  "body": "<p><b>The sīra, including the author the letter cites, records slaves given to Mohammed who were kept or passed on, not freed.</b> Ibn Kathīr, <i>al-Sīra</i> 4/600: «<span lang=ar dir=rtl>كَانَت لَهُ عَلَيْهِ السَّلَام سُرِّيَّتَانِ؛ إِحْدَاهُمَا مَارِيَةُ ... وَأهْدى مَعهَا أُخْتهَا شيرين ... وَغُلَامًا خَصِيًّا ... وَأَمَّا أُخْتهَا شيرين فَوَهَبَهَا رَسُولُ اللَّهِ ... لِحَسَّانَ بْنِ ثَابِتٍ</span>» (\"He had two concubines; one was Māriya ... [the ruler of Alexandria] sent her sister Shīrīn with her ... and a castrated slave boy ... as for Shīrīn, the Messenger of God gave her to Ḥassān ibn Thābit\").</p>\n<p>Ibn Isḥāq (Ibn Hishām 2/245), no separate isnād: captive Qurayẓa women were taken to Najd «<span lang=ar dir=rtl>فَابْتَاعَ لَهُمْ بِهَا خَيْلًا وَسِلَاحًا</span>» (\"and he bought horses and weapons with them\"); Rayḥāna «<span lang=ar dir=rtl>فَكَانَتْ عِنْدَ رَسُولِ اللَّهِ ... حَتَّى تُوُفِّيَ عَنْهَا وَهِيَ فِي مِلْكِهِ</span>» (\"remained with him until he died, while she was his property\"). Other reports say he freed and married her; those were not read.</p>\n<p>Best defence: he left no slave to be inherited (Bukhārī 2739), and Māriya was freed at his death as <i>umm walad</i>. That supports \"no slaves at death\", not \"freed all ... given to him\".</p>",
+  "sources": [
+   "Ibn Kathīr, al-Sīra al-nabawiyya 4/600 (shamela.ws/book/930/2378)",
+   "Ibn Hishām 2/245 (shamela.ws/book/23833/982)"
+  ],
+  "report": "Audit Part C, Finding 7",
+  "src": "sira"
+ },
+ {
+  "id": "sira-coercion-pressure",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s4",
+  "title": "\"Not through coercion\": the letter's own ʿUmar sources",
+  "en": [
+   "and not through severity and coercion"
+  ],
+  "ar": [
+   "وليس بالشدة والإكراه"
+  ],
+  "body": "<p><b>The main historical claim here was not tested against classical sources; two items found elsewhere in the audit bear on it.</b> Both come from ʿUmar, whose agreements the letter invokes in §10.</p>\n<ul><li>The Pact of ʿUmar binds Christians «<span lang=ar dir=rtl>ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام</span>» (\"nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam\") (Ibn al-Qayyim, <i>Aḥkām ahl al-dhimma</i> 2/272–274).</li>\n<li>ʿUmar's terms with Banū Taghlib: «<span lang=ar dir=rtl>وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span>» (\"he stipulated that they not baptise their children as Christians\") (Abū ʿUbayd, <i>al-Amwāl</i> no. 71).</li></ul>\n<p>These are legal pressures toward conversion, recorded in the sources the letter itself appeals to. They do not show forced conversion, and they do not settle how fast the conquered lands became Muslim.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/272–274 (shamela.ws/book/218/917-919)",
+   "Abū ʿUbayd, al-Amwāl no. 71 (shamela.ws/book/12999/69)"
+  ],
+  "report": "Audit Part C, Finding 8 (side note only; main claim out of scope)",
+  "src": "sira"
+ },
+ {
+  "id": "ref-anbiya-22-107",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English cites a non-existent verse, 22:107",
+  "en": [
+   "Al-Anbiya’, 22: 107"
+  ],
+  "ar": [
+   "(الأنبياء،٢١ :١٠٧)"
+  ],
+  "body": "<p>The English gives the wrong sura number. Al-Anbiyaʾ is sura 21, and sura 22 (al-Hajj) has only 78 verses, so “22: 107” points to nothing. The Arabic original cites it correctly as (الأنبياء ٢١: ١٠٧).</p><p>The quoted words are Q 21:107: <span lang=ar dir=rtl>وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ</span> (“We did not send you except as a mercy to the worlds”). This is the verse the whole opening argument against al-Adnani rests on, so the English reader who checks the reference finds nothing. It is a typesetting slip, not a misquotation: the wording matches the verse.</p>",
+  "sources": [
+   "Q 21:107 and sura 22 verse count, quranjson (semarketir/quranjson, surah_21.json, surah_22.json)"
+  ],
+  "report": "new: verified against fetched Qur'an text (quranjson) and the Arabic transcription p-04",
+  "src": "ref"
+ },
+ {
+  "id": "ref-an-am-6-12-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English drops the second verse the Arabic cites (6:12)",
+  "en": [
+   "Your Lord has prescribed for Himself mercy"
+  ],
+  "ar": [
+   "قُل لِّلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ"
+  ],
+  "body": "<p>The Arabic quotes two verses on God writing mercy upon Himself; the English keeps only one. The Arabic cites Q 6:54 and then Q 6:12, <span lang=ar dir=rtl>قُلْ لِلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ</span> (“Say: To God. He has prescribed mercy for Himself”). The English gives only 6:54 (“Your Lord has prescribed for Himself mercy”), and that citation is correct: the word “your Lord” (ربكم) is in 6:54, not in 6:12.</p><p>Nothing in the argument changes. It is one of several places where the English thins out the Arabic's proof-texts.</p>",
+  "sources": [
+   "Q 6:12 and 6:54, quranjson surah_6.json"
+  ],
+  "report": "new: verified against fetched Qur'an text and Arabic transcription p-04",
+  "src": "ref"
+ },
+ {
+  "id": "ref-nahl-16-43-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s3",
+  "title": "English drops the parallel citation 16:43",
+  "en": [
+   "Ask the People of the Remembrance if you do not know."
+  ],
+  "ar": [
+   "و(النحل،١٦ :٤٣)"
+  ],
+  "body": "<p>The English drops one of the two references the Arabic gives. The words “ask the people of the Remembrance if you do not know” occur twice in the Qur'an, and the Arabic cites both places: (الأنبياء ٢١: ٧) and (النحل ١٦: ٤٣). The English keeps only 21:7.</p><p>Both references are right. Q 16:43 reads <span lang=ar dir=rtl>فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ</span>, with the same wording as 21:7. Nothing is lost in substance. The note only records that the two versions do not cite the same verses.</p>",
+  "sources": [
+   "Q 16:43 and 21:7, quranjson surah_16.json, surah_21.json"
+  ],
+  "report": "new: verified against fetched Qur'an text and Arabic transcription p-05",
+  "src": "ref"
+ },
+ {
+  "id": "ref-bukhari-4369-usama",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s9",
+  "title": "Usama hadith is Bukhari 4269, not 4369",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Maghazi, no. 4369"
+  ],
+  "ar": [
+   "رواها البخاري (٤٣٦٩) في كتاب المغازي"
+  ],
+  "body": "<p>Both versions give the wrong number for al-Bukhari's report of Usama b. Zayd killing a man who had said “there is no god but God”. In the standard (Fath al-Bari) numbering the Usama report in Kitab al-Maghazi is no. 4269. It begins: “Allah's Messenger sent us towards al-Huraqa ... he said <i>La ilaha illa Allah</i> ... I killed him by stabbing him with my spear”. No. 4369 is the report on the delegation of ʿAbd al-Qays (Ibn ʿAbbas).</p><p>The Muslim reference in the same note (Kitab al-Iman, no. 96) is correct. The slip is one digit, and the hadith is real and says what the letter says it does.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, nos. 4269 and 4369 (fawazahmed0/hadith-api, ara-/eng-bukhari)",
+   "Muslim, Sahih, no. 96 (same dataset, Abd al-Baqi numbering)"
+  ],
+  "report": "new: verified in hadith-api dataset (Fath al-Bari numbering)",
+  "src": "ref"
+ },
+ {
+  "id": "ref-tarikh-baghdad-vol",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s8",
+  "title": "“Greater jihad” report: Tarikh Baghdad vol. 13, and graded weak",
+  "en": [
+   "We have returned from the lesser jihad to the greater jihad",
+   "Tarikh Baghdad, (Vol. 3, p. 523)"
+  ],
+  "ar": [
+   "«رجعنا من الجهاد الأصغر إلى الجهاد الأكبر»",
+   "تاريخ بغداد (٣/ ٥٢٣)"
+  ],
+  "body": "<p>The volume number is wrong, and the note leaves out what both cited sources contain. In al-Khatib's <i>Tarikh Baghdad</i> (Dar al-Kutub al-ʿIlmiyya, 14 vols) the report is at 13/523, at the end of the letter nun, so “Vol. 3” has lost a digit. The page number is right.</p><p>Neither source has the wording the letter quotes (“We have returned…”). Al-Bayhaqi has “You have come back with the best return, from the lesser jihad to the greater jihad”: <span lang=ar dir=rtl>قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر</span>. Al-Khatib has nearly the same words: <span lang=ar dir=rtl>قدمتم خير مقدم وقدمتم من الجهاد الأصغر إلى الجهاد الأكبر</span>. The chain runs through Layth b. Abi Sulaym, from ʿAtaʾ, from Jabir. Al-Bayhaqi, the letter's first source, grades it straight after citing it: <span lang=ar dir=rtl>هذا إسناد ضعيف</span> (“this chain is weak”). The letter calls it a saying of Mohammed and does not mention its own source's grading.</p>",
+  "sources": [
+   "al-Khatib al-Baghdadi, Tarikh Baghdad 13/523 (Dar al-Kutub al-ʿIlmiyya; OpenITI 0463KhatibBaghdadi.TarikhBaghdad.JK000885)",
+   "al-Bayhaqi, al-Zuhd al-kabir, no. 373 (ed. ʿAmir Ahmad Haydar; OpenITI Shamela0013025, no page markers)"
+  ],
+  "report": "new: verified in OpenITI files; 'Vol. 2, p. 165' for al-Zuhd not checkable (file has no page markers)",
+  "src": "ref"
+ },
+ {
+  "id": "ref-muwatta-abu-darda",
+  "cat": "reference",
+  "severity": 2,
+  "section": "s8",
+  "title": "Muwatta' version is Abu al-Darda's own words, wrong book",
+  "en": [
+   "better than going up in arms against your enemy",
+   "Narrated by Imam Malik in Al-Muwatta’; Kitab al-Nida’ Lissalah, no. 490"
+  ],
+  "ar": [
+   "رواه الإمام مالك في الموطأ (٤٩٠) في كتاب النداء للصلاة"
+  ],
+  "body": "<p>The first source the letter cites does not give this as a saying of Mohammed. In Malik's <i>Muwattaʾ</i> (Yahya's recension) the report is the words of Abu al-Darda: <span lang=ar dir=rtl>عن زياد بن أبي زياد أنه قال قال أبو الدرداء ألا أخبركم بخير أعمالكم ... قال ذكر الله تعالى</span> (“Ziyad b. Abi Ziyad said: Abu al-Darda said: Shall I not tell you the best of your deeds ...? ... Remembrance of God”). It is <i>mawquf</i>, attributed to a Companion and not to Mohammed. It also sits in the Book of the Qur'an (book 15, chapter on the remembrance of God), not in “Kitab al-Nidaʾ li-l-Salah”.</p><p>The Prophetic version is in al-Tirmidhi no. 3377 (Kitab al-Daʿawat; the Arabic gives the number, the English drops it) and Ibn Majah no. 3790. Al-Albani grades it sahih, and Shuʿayb al-Arnaʾut grades the Ibn Majah chain daʿif. The sequential number 490 depends on the edition and was not confirmed; in the sunnah.com numbering this report is 493.</p>",
+  "sources": [
+   "Malik, al-Muwattaʾ, Kitab al-Qurʾan, no. 493 in sunnah.com numbering (fawazahmed0/hadith-api ara-malik)",
+   "al-Tirmidhi no. 3377; Ibn Majah no. 3790 with gradings (same dataset)"
+  ],
+  "report": "new: verified in hadith-api dataset",
+  "src": "ref"
+ },
+ {
+  "id": "ref-ahmad-6-306-emissaries",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s7",
+  "title": "Ibn Mas'ud on emissaries: Musnad 1/396, not 6/306",
+  "en": [
+   "The Sunnah continues that emissaries are never killed",
+   "Narrated by Imam Ahmad in his Musnad, (Vol. 6, p. 306)."
+  ],
+  "ar": [
+   "رواه الإمام أحمد في مسنده (٦/ ٣٠٦)"
+  ],
+  "body": "<p>The page reference does not lead to the report. In the standard Maymaniyya pagination of Ahmad's <i>Musnad</i> (6 vols, reproduced by Muʾassasat Qurtuba), page 6/306 is in the reports of the wives of Mohammed (Umm Salama), and nothing on it concerns envoys. Ibn Masʿud's words, <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> (“so the Sunna was established that envoys are not killed”), come at the end of his report on Musaylima's two envoys, at 1/396.</p><p>The report is real and supports the letter's point. In it Mohammed tells the envoys “if I were to kill an envoy I would have killed you two”. Only the reference is wrong.</p>",
+  "sources": [
+   "Ahmad, al-Musnad 1/396 and 6/306 (Maymaniyya pagination; Muʾassasat Qurtuba; OpenITI 0241IbnHanbal.Musnad.JK000145)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ {
+  "id": "ref-ahmad-2-160-mercy",
+  "cat": "reference",
+  "severity": 1,
+  "section": "conclusion",
+  "title": "“Have mercy and you will be shown mercy”: Musnad 2/165",
+  "en": [
+   "Have mercy and you will be shown mercy",
+   "Narrated by Ahmad in his Musnad (Vol. 2, p. 160)."
+  ],
+  "ar": [
+   "رواه أحمد (٢/ ١٦٠)"
+  ],
+  "body": "<p>The page is off. In the Maymaniyya pagination of Ahmad's <i>Musnad</i>, ʿAbd Allah b. ʿAmr's report <span lang=ar dir=rtl>ارحموا ترحموا واغفروا يغفر الله لكم</span> (“Have mercy and you will be shown mercy; forgive and God will forgive you”) is at 2/165, with a second chain at 2/219. It is not on 2/160.</p><p>The report itself exists and reads as the letter quotes it. This is a page slip of the kind any reader looking it up in the printed <i>Musnad</i> would hit.</p>",
+  "sources": [
+   "Ahmad, al-Musnad 2/165 and 2/219 (Maymaniyya pagination; OpenITI 0241IbnHanbal.Musnad.JK000145)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ {
+  "id": "ref-fn57-bukhari-replaced",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s23",
+  "title": "English replaces the Bukhari reference with a duplicate",
+  "en": [
+   "out of love for [Medina]"
+  ],
+  "ar": [
+   "رواه البخاري (١٨٨٦) في كتاب الحج"
+  ],
+  "body": "<p>The English has lost the hadith's source. Its note 57 reads “Fath al-Bari, Ibn Hajar (Vol. 3, p. 621)”, word for word the same as note 58. The Arabic note 57 gives the real source: al-Bukhari no. 1886. That is Anas's report that Mohammed, coming back from a journey, “looked at the walls of Medina and hurried his mount ... out of love for it” (<span lang=ar dir=rtl>حركها من حبها</span>). It sits in the Book of the Virtues of Medina, which follows the Hajj books, so the Arabic's “Kitab al-Hajj” is loose but not wrong.</p><p>Ibn Hajar's sentence on love of the homeland is correctly cited at <i>Fath al-Bari</i> 3/621 (Dar al-Maʿrifa). He makes it on the parallel report in the chapters on ʿUmra (al-Bukhari no. 1802), where al-Harith b. ʿUmayr adds “out of love for it”.</p>",
+  "sources": [
+   "al-Bukhari nos. 1886 and 1802 (hadith-api)",
+   "Ibn Hajar, Fath al-Bari 3/621 (Dar al-Maʿrifa 1379; OpenITI Shamela0001673)"
+  ],
+  "report": "new: verified in hadith-api dataset and OpenITI Fath al-Bari",
+  "src": "ref"
+ }
+]
