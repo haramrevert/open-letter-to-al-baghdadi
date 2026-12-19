@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Open Letter to al-Baghdadi, annotated: Arabic and English side by side</title>
+<meta name="claude:search" content="An annotated parallel-text edition of the 2014 Open Letter to al-Baghdadi, with the English and Arabic versions in two columns. Coloured highlights link matching passages across the languages and open notes that fact-check the letter against classical Islamic legal and historical sources. Includes a glossary, a citation-check table and the signatory lists.">
+<style>
+/*FONTS*/
+:root{
+  --bg:#fbfaf7; --panel:#ffffff; --ink:#1d1d1f; --muted:#5f6368; --line:#e4e1da; --soft:#f3f1ec; --accent:#8a3b12;
+  --serif:'Source Serif 4', Amiri, Georgia, 'Times New Roman', serif; --sans:Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --arabic:Amiri, 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+  --fs:17px; --tint:20%;
+  --c-false:#c62828; --c-omitted:#d9730d; --c-misquote:#b0287f; --c-diff:#1f63c6; --c-translation:#6a3fc8;
+  --c-grading:#0b8a7a; --c-sira:#8a5a1f; --c-reference:#53647a; --c-accurate:#2e8b3e; --c-context:#7d7d7d;
+}
+html[data-theme=dark]{
+  --bg:#15161a; --panel:#1d1f24; --ink:#e8e6e1; --muted:#a3a7ad; --line:#30333a; --soft:#23262c; --accent:#e39a6c; --tint:30%;
+  --c-false:#ff6b6b; --c-omitted:#ffa54f; --c-misquote:#ef6fc4; --c-diff:#6aa5ff; --c-translation:#a98bff;
+  --c-grading:#3fd1bd; --c-sira:#d6a464; --c-reference:#9fb0c6; --c-accurate:#6bd17c; --c-context:#b3b3b3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:70px}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:var(--fs); line-height:1.6}
+a{color:var(--accent)}
+button{font-family:var(--sans)}
+.c-false{--c:var(--c-false)} .c-omitted{--c:var(--c-omitted)} .c-misquote{--c:var(--c-misquote)} .c-diff{--c:var(--c-diff)}
+.c-translation{--c:var(--c-translation)} .c-grading{--c:var(--c-grading)} .c-sira{--c:var(--c-sira)} .c-reference{--c:var(--c-reference)}
+.c-accurate{--c:var(--c-accurate)} .c-context{--c:var(--c-context)}
+/* priority: later wins for multi-category marks */
+mark.c-context{--c:var(--c-context)} mark.c-accurate{--c:var(--c-accurate)} mark.c-reference{--c:var(--c-reference)} mark.c-sira{--c:var(--c-sira)}
+mark.c-grading{--c:var(--c-grading)} mark.c-translation{--c:var(--c-translation)} mark.c-diff{--c:var(--c-diff)} mark.c-misquote{--c:var(--c-misquote)}
+mark.c-omitted{--c:var(--c-omitted)} mark.c-false{--c:var(--c-false)}
+
+/* top bar */
+.topbar{position:sticky; top:0; z-index:30; display:flex; align-items:center; gap:10px; padding:8px 16px; background:color-mix(in srgb,var(--bg) 92%,transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); font-family:var(--sans); font-size:14px}
+.topbar .brand{font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.topbar .brand span{color:var(--muted); font-weight:400}
+.topbar .sp{flex:1}
+.seg{display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden}
+.seg button{border:0; background:var(--panel); color:var(--ink); padding:6px 10px; cursor:pointer; font-size:13px}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink); color:var(--bg)}
+.ibtn{border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:8px; padding:6px 10px; cursor:pointer; font-size:13px}
+.ibtn:hover,.seg button:hover{filter:brightness(.96)}
+#tocbtn{display:none}
+
+/* layout */
+.layout{display:grid; grid-template-columns:250px minmax(0,1fr); gap:0; max-width:1600px; margin:0 auto}
+nav.toc{position:sticky; top:52px; height:calc(100vh - 52px); overflow:auto; padding:18px 10px 40px 16px; font-family:var(--sans); font-size:13px; border-right:1px solid var(--line)}
+nav.toc h2{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:6px 8px 8px}
+nav.toc ol{list-style:none; margin:0; padding:0}
+nav.toc a{display:grid; grid-template-columns:34px 1fr auto; gap:4px; align-items:baseline; padding:4px 8px; border-radius:6px; color:var(--ink); text-decoration:none}
+nav.toc a:hover{background:var(--soft)}
+nav.toc a.active{background:var(--soft); font-weight:600}
+nav.toc .tn{color:var(--muted); font-variant-numeric:tabular-nums}
+nav.toc .tc{color:var(--muted); font-size:11px; background:var(--soft); border-radius:10px; padding:0 6px}
+nav.toc .tc:empty{display:none}
+nav.toc .tocsep{border-top:1px solid var(--line); margin:10px 8px}
+main{padding:0 28px 120px; min-width:0}
+
+/* hero */
+.hero{max-width:980px; padding:36px 0 18px}
+.hero .kicker{font-family:var(--sans); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:600}
+.hero h1{font-size:clamp(28px,3.4vw,42px); line-height:1.15; margin:.25em 0 .2em; font-weight:600}
+.hero h1 .ar{font-family:var(--arabic); font-weight:700; display:block; font-size:.8em; color:var(--muted); margin-top:.15em}
+.hero p.lede{font-size:1.12em; color:var(--muted); margin:.4em 0 1em}
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:18px 0}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px}
+.card h3{font-family:var(--sans); font-size:13px; text-transform:uppercase; letter-spacing:.06em; margin:0 0 6px; color:var(--muted)}
+.card ol,.card ul{margin:0; padding-left:1.2em} .card li{margin:.25em 0}
+.card p{margin:.3em 0}
+.legend{display:flex; flex-wrap:wrap; gap:6px 8px; font-family:var(--sans); font-size:13px}
+.lg{display:inline-flex; align-items:center; gap:6px; border:1px solid var(--line); background:var(--panel); padding:4px 9px 4px 7px; border-radius:20px; cursor:pointer; user-select:none}
+.lg input{position:absolute; opacity:0; pointer-events:none}
+.lg .sw{width:12px; height:12px; border-radius:3px; background:color-mix(in srgb,var(--c) 35%,transparent); border-bottom:2px solid var(--c)}
+.lg .cnt{color:var(--muted); font-size:11px}
+.lg:has(input:not(:checked)){opacity:.45; text-decoration:line-through}
+.legendrow{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:6px 0 4px}
+.legendrow .ibtn{font-size:12px; padding:4px 8px}
+
+/* sections */
+.lsec{border-top:1px solid var(--line); padding:26px 0 18px}
+.sec-head h2{margin:0 0 10px; font-size:1.45em; font-weight:600; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px}
+.secnum{font-family:var(--sans); color:var(--accent); font-size:.75em; font-weight:600}
+.t-ar{font-family:var(--arabic); color:var(--muted); font-weight:700; margin-inline-start:auto}
+.verdict{background:var(--soft); border-left:4px solid var(--accent); border-radius:8px; padding:10px 14px; margin:0 0 14px; max-width:1100px; font-size:.95em}
+.vlabel{font-family:var(--sans); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:700; margin-right:6px}
+.placement{font-family:var(--sans); font-size:13px; color:var(--muted); margin:-4px 0 12px}
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:34px}
+.col{min-width:0}
+.col-ar{font-family:var(--arabic); font-size:1.22em; line-height:1.95}
+.col-en .lp{text-align:left; hyphens:auto}
+.lp{margin:0 0 .85em}
+h3.lp{font-size:1.05em; margin:.2em 0 .6em}
+.pg{float:inline-end; font-family:var(--sans); font-size:10.5px; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 4px; margin-inline-start:8px; line-height:1.6; direction:ltr}
+.col-ar .pg{direction:rtl}
+.hon{font-size:.8em; color:var(--muted)}
+.qr{color:color-mix(in srgb,var(--ink) 80%,#0b6b3a)}
+html[data-theme=dark] .qr{color:#bfe3c9}
+.empty{color:var(--muted); font-style:italic; font-family:var(--sans); font-size:13px}
+sup.lfn{font-family:var(--sans); font-size:.62em; line-height:0}
+sup.lfn a{text-decoration:none; padding:0 1px}
+details.lfns{margin-top:12px; border-top:1px dashed var(--line); padding-top:6px; font-size:.82em; line-height:1.55}
+.col-ar details.lfns{font-size:.8em}
+details.lfns summary{font-family:var(--sans); font-size:12px; color:var(--muted); cursor:pointer}
+ol.lfnlist{list-style:none; padding:0; margin:6px 0}
+ol.lfnlist li{margin:.35em 0}
+.fnback{font-family:var(--sans); font-size:.85em; font-weight:600; text-decoration:none; margin-inline-end:4px}
+:target{animation:flash 1.6s ease}
+@keyframes flash{0%{background:color-mix(in srgb,var(--accent) 30%,transparent)}100%{background:transparent}}
+
+/* highlights */
+mark.hl{background:color-mix(in srgb,var(--c) var(--tint),transparent); color:inherit; border-bottom:2px solid var(--c); padding:0 .5px; border-radius:2px; cursor:pointer; transition:background .12s, box-shadow .12s}
+mark.hl.sev1{border-bottom-style:dotted}
+mark.hl:hover, mark.hl.lit{background:color-mix(in srgb,var(--c) 45%,transparent); box-shadow:0 0 0 1px var(--c)}
+mark.hl.dim{background:transparent; border-bottom-color:transparent; cursor:text; box-shadow:none}
+mark.hl.pulse{animation:pulse 1.4s ease 2}
+@keyframes pulse{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 50%,transparent)}}
+a.nref{display:inline-block; font-family:var(--sans); font-size:10.5px; font-weight:700; line-height:16px; min-width:16px; height:16px; padding:0 4px; border-radius:8px; background:var(--c); color:#fff; text-decoration:none; vertical-align:super; margin:0 1px; direction:ltr}
+html[data-theme=dark] a.nref{color:#111}
+a.nref.dim{display:none}
+body.hide-refs a.nref{display:none}
+
+/* notes */
+.secnotes{margin-top:16px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:6px 18px 10px}
+body.hide-notes .secnotes{display:none}
+.nh{font-family:var(--sans); font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:10px 0 4px}
+.nh .cnt{background:var(--soft); border-radius:10px; padding:0 7px; font-size:11px}
+ol.notes{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(420px,1fr)); gap:4px 26px}
+li.note{border-top:1px solid var(--line); padding:12px 0 10px; font-size:.9em; line-height:1.55}
+li.note.dimmed{display:none}
+.nhead{display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px}
+.nhead h4{flex-basis:100%; margin:4px 0 0; font-size:1.06em}
+.nnum{font-family:var(--sans); font-size:11px; font-weight:700; background:var(--c); color:#fff; border-radius:9px; padding:1px 7px}
+html[data-theme=dark] .nnum{color:#111}
+.chip{font-family:var(--sans); font-size:11px; font-weight:600; color:var(--c); border:1px solid color-mix(in srgb,var(--c) 50%,transparent); background:color-mix(in srgb,var(--c) 10%,transparent); border-radius:10px; padding:1px 8px}
+.sev{font-family:var(--sans); font-size:10.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+.sev3{color:var(--c-false); font-weight:700}
+.nbody p{margin:.45em 0}
+.nbody [lang=ar]{font-family:var(--arabic); font-size:1.15em; line-height:1.7}
+.nbody ul{margin:.3em 0; padding-left:1.2em}
+details.srcs{font-family:var(--sans); font-size:12px; color:var(--muted); margin-top:4px}
+details.srcs summary{cursor:pointer}
+details.srcs ul{margin:4px 0; padding-left:1.2em}
+.nfoot{display:flex; gap:6px; margin-top:6px}
+.jump{font-size:11.5px; border:1px solid var(--line); background:var(--soft); color:var(--ink); border-radius:6px; padding:3px 8px; cursor:pointer}
+
+/* side panel */
+#panel{position:fixed; top:0; right:0; height:100vh; width:min(460px,100vw); background:var(--panel); border-left:1px solid var(--line); box-shadow:-12px 0 30px rgba(0,0,0,.12); transform:translateX(105%); transition:transform .2s ease; z-index:50; display:flex; flex-direction:column}
+#panel.open{transform:none}
+#panel .ph{display:flex; align-items:center; gap:8px; padding:12px 14px; border-bottom:1px solid var(--line); font-family:var(--sans); font-size:13px}
+#panel .ph b{flex:1}
+#panel .pb{overflow:auto; padding:0 18px 30px}
+#panel .pb ol{list-style:none; padding:0; margin:0}
+#panel li.note{display:block !important; font-size:.92em}
+#panel .tolist{font-family:var(--sans); font-size:12px}
+
+/* appendices */
+.app{border-top:2px solid var(--line); padding:28px 0}
+.app h2{font-size:1.4em; margin:0 0 12px; font-weight:600}
+.app h2 .sub{display:block; font-family:var(--sans); font-size:13px; font-weight:400; color:var(--muted); margin-top:4px}
+ol.sig{columns:2 280px; column-gap:28px; font-size:.86em; line-height:1.4; padding-inline-start:2.2em}
+ol.sig li{break-inside:avoid; margin:0 0 .6em}
+ol.sig li span{color:var(--muted)}
+ol.sig.ar{list-style:arabic-indic}
+.sigcols .col-ar{font-size:1.05em}
+dl.gloss{display:grid; grid-template-columns:repeat(auto-fill,minmax(360px,1fr)); gap:10px 26px; margin:0}
+.gi{border-top:1px solid var(--line); padding-top:8px}
+.gi dt{font-weight:600}
+.gar{font-family:var(--arabic); font-size:1.25em; margin-inline-end:6px}
+.gen{font-weight:400; color:var(--muted)}
+.gi dd{margin:.2em 0 0; font-size:.92em}
+.tablewrap{overflow:auto; border:1px solid var(--line); border-radius:10px; max-height:70vh}
+table.reftab{border-collapse:collapse; width:100%; font-family:var(--sans); font-size:12.5px}
+.reftab th{position:sticky; top:0; background:var(--soft); text-align:left; padding:7px 10px; border-bottom:1px solid var(--line)}
+.reftab td{padding:6px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+.reftab .st{font-weight:700}
+.st-ok .st{color:var(--c-accurate)} .st-wrong .st{color:var(--c-false)} .st-unchecked .st{color:var(--muted)}
+.reftab tr.hidden{display:none}
+.filterrow{font-family:var(--sans); font-size:13px; margin:0 0 8px; display:flex; gap:14px}
+.method{max-width:900px}
+.method h3{font-size:1.05em; margin:1.2em 0 .3em}
+footer{font-family:var(--sans); font-size:12px; color:var(--muted); padding:30px 0}
+
+/* view modes */
+body.view-en .col-ar, body.view-ar .col-en{display:none}
+body.view-en .cols, body.view-ar .cols{grid-template-columns:1fr; max-width:900px}
+body.view-ar .cols{margin-inline-start:auto}
+
+/* responsive */
+@media (max-width:1100px){ ol.notes{grid-template-columns:1fr} }
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  nav.toc{position:fixed; top:52px; left:0; width:280px; background:var(--panel); z-index:40; transform:translateX(-105%); transition:transform .2s; box-shadow:10px 0 30px rgba(0,0,0,.15)}
+  body.toc-open nav.toc{transform:none}
+  #tocbtn{display:inline-block}
+  main{padding:0 14px 100px}
+  .cols{grid-template-columns:1fr; gap:10px}
+  .col-ar{border-top:1px dashed var(--line); padding-top:10px}
+  .topbar .brand span{display:none}
+  .hide-sm{display:none}
+  .topbar{gap:6px; padding:8px 10px} .topbar .ibtn,.seg button{padding:5px 8px}
+  #smaller,#bigger{display:none}
+}
+@media (max-width:600px){
+  #panel{top:auto; bottom:0; height:72vh; width:100vw; border-left:0; border-top:1px solid var(--line); border-radius:14px 14px 0 0; transform:translateY(105%)}
+  #panel.open{transform:none}
+}
+/* print */
+@media print{
+  .topbar, nav.toc, #panel, .legendrow, .nfoot, .filterrow{display:none !important}
+  .layout{display:block} main{padding:0}
+  body{font-size:10.5pt; background:#fff}
+  .lsec{break-before:page}
+  details{display:block} details > summary{display:none}
+  details:not([open]) > *{display:block}
+  mark.hl{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  .tablewrap{max-height:none; overflow:visible}
+}
+</style>
+</head>
+<body class="view-both">
+<div class="topbar">
+  <button class="ibtn" id="tocbtn" aria-label="Contents">☰</button>
+  <div class="brand">Open Letter to al-Baghdadi <span>· annotated, Arabic and English side by side</span></div>
+  <div class="sp"></div>
+  <div class="seg" role="group" aria-label="Columns">
+    <button data-view="both" aria-pressed="true">Both</button><button data-view="en" aria-pressed="false">English</button><button data-view="ar" aria-pressed="false">العربية</button>
+  </div>
+  <button class="ibtn hide-sm" id="notesbtn" aria-pressed="true" title="Show or hide the notes under each section">Notes: on</button>
+  <button class="ibtn" id="smaller" title="Smaller text" aria-label="Smaller text">A−</button>
+  <button class="ibtn" id="bigger" title="Larger text" aria-label="Larger text">A+</button>
+  <button class="ibtn" id="themebtn" title="Dark or light" aria-label="Dark or light">☾</button>
+</div>
+<div class="layout">
+<nav class="toc" aria-label="Contents">
+  <h2>The letter</h2>
+  <ol><!--TOC--></ol>
+</nav>
+<main>
+<section class="hero">
+  <div class="kicker">Annotated edition · internal critique</div>
+  <h1>The Open Letter to al-Baghdadi, annotated<span class="ar" lang="ar" dir="rtl">الرسالة المفتوحة إلى البغدادي، مع التعليقات</span></h1>
+  <p class="lede">The English and Arabic texts of the 2014 open letter to Abu Bakr al-Baghdadi, side by side. Every place where the two versions differ is marked, and the letter's legal, historical and textual claims are tested against the classical sources it names as its own authority. <!--NNOTES--> notes in all.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>The finding in brief</h3>
+      <p>The letter is accurate on some ḥadīth citations and on several points where the schools really are divided. On the central legal questions it presents positions that contradict the relied-upon manuals of the four schools as if they were the view of "the overwhelming majority of Sunni scholars".</p>
+      <ol>
+        <li>Rules stated as absolutes where the manuals say the opposite: prisoners, defensive-only jihad, emigration, slavery, the caliphate.</li>
+        <li>One school's view given as the Sharia, and gradings reported from one side only.</li>
+        <li>Sources cut before their own example or qualifier (al-Ghazālī, al-Ṭabarī, Ibn Taymiyya).</li>
+        <li>Related rules left out, such as the apostasy ruling in the section on "no compulsion".</li>
+        <li>An Arabic version that is stricter and more technical than the English it was presented with.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>How to read this page</h3>
+      <ul>
+        <li><b>Hover</b> a highlighted passage: its counterpart in the other language lights up.</li>
+        <li><b>Click</b> it, or a numbered badge, to open the note at the side.</li>
+        <li>All notes are also listed under each section, with sources.</li>
+        <li>A solid underline marks a central or significant point; a dotted one marks a minor point.</li>
+        <li>Use the colour key to show or hide kinds of note. <kbd>Esc</kbd> closes the note; <kbd>J</kbd>/<kbd>K</kbd> step through highlights.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="legendrow"><div class="legend"><!--LEGEND--></div>
+    <button class="ibtn" id="allon">All</button><button class="ibtn" id="alloff">None</button></div>
+</section>
+
+<!--SECTIONS-->
+
+<!--APPENDICES-->
+
+<section class="app method" id="app-method" data-sec="app-method">
+  <h2>Method and sources</h2>
+  <h3>The texts</h3>
+  <p>Both versions are the letter's own PDFs as published at LetterToBaghdadi.com: the English edition (40 pages, dated 24 Dhū al-Qaʿda 1435 / 19 September 2014) and the Arabic edition (44 pages). The English text comes from the PDF's text layer. The Arabic PDF has no usable text layer, so the Arabic was transcribed from the page images, with Qurʾān quotations checked word by word against the Qurʾān text, and then checked a second time line by line against high-resolution images. Page badges give the PDF page. The letter's own footnotes are shown under each section, in each language.</p>
+  <p>The two versions are aligned by the letter's own section numbers. The Arabic places the executive summary at the end; here it is shown beside the English summary.</p>
+  <h3>The notes</h3>
+  <p>The notes come from three studies made for this edition: a comparison of the Arabic and English letters, with the Qurʾān and ḥadīth terms checked against the classical dictionaries (Lisān al-ʿArab, al-Qāmūs al-Muḥīṭ, Maqāyīs al-Lugha); an audit of the letter's legal claims against the relied-upon books of the four Sunni schools, and of its sīra claims against the sīra sources; and a check of every Qurʾān, ḥadīth and book reference the letter gives. Each note was then reviewed by a second reader against the same sources, and duplicates were merged.</p>
+  <p>The mode is internal critique (ilzām): the letter is held to the classical texts and schools it names as its own authority. Nothing here defends ISIS; the test is whether the letter's statements about the tradition are true. "Contradicted by the texts" means a statement departs from what the cited texts say. Whether its authors knew it was false is a separate question that the notes do not try to answer.</p>
+  <h3>What is not covered yet</h3>
+  <p>References marked "not reached" in the citation table could not be opened. The qualifications of the 126 signatories, the occasions of revelation (asbāb al-nuzūl) of the verses the letter uses, and the scholars who refused or opposed the letter are being researched separately and will be added.</p>
+</section>
+<footer>Annotated edition prepared from the letter's published PDFs. Works offline: this file contains its text, fonts and scripts.</footer>
+</main>
+</div>
+
+<aside id="panel" aria-hidden="true" aria-label="Note">
+  <div class="ph"><b id="ptitle">Note</b><button class="ibtn" id="pprev" title="Previous highlight (K)">↑</button><button class="ibtn" id="pnext" title="Next highlight (J)">↓</button><button class="ibtn" id="pclose" aria-label="Close">✕</button></div>
+  <div class="pb" id="pbody"></div>
+</aside>
+
+<script>
+(function(){
+const NOTES = /*NOTES_JSON*/null;
+const $ = (s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const store = {get(k,d){try{return localStorage.getItem(k)??d}catch(e){return d}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const root=document.documentElement, body=document.body;
+
+/* theme & size */
+const t0=store.get('lb-theme', matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); root.dataset.theme=t0;
+$('#themebtn').onclick=()=>{root.dataset.theme = root.dataset.theme==='dark'?'light':'dark'; store.set('lb-theme',root.dataset.theme)};
+let fs=+store.get('lb-fs',17); const setfs=()=>{root.style.setProperty('--fs',fs+'px'); store.set('lb-fs',fs)}; setfs();
+$('#smaller').onclick=()=>{fs=Math.max(13,fs-1);setfs()}; $('#bigger').onclick=()=>{fs=Math.min(24,fs+1);setfs()};
+
+/* view */
+function setView(v){body.classList.remove('view-both','view-en','view-ar'); body.classList.add('view-'+v);
+  $$('.seg [data-view]').forEach(b=>b.setAttribute('aria-pressed', b.dataset.view===v)); store.set('lb-view',v)}
+$$('.seg [data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view)); setView(store.get('lb-view','both'));
+const nb=$('#notesbtn'); function setNotes(on){body.classList.toggle('hide-notes',!on); nb.textContent='Notes: '+(on?'on':'off'); nb.setAttribute('aria-pressed',on); store.set('lb-notes',on?'1':'0')}
+nb.onclick=()=>setNotes(body.classList.contains('hide-notes')); setNotes(store.get('lb-notes','1')==='1');
+$('#tocbtn').onclick=()=>body.classList.toggle('toc-open');
+$$('nav.toc a').forEach(a=>a.addEventListener('click',()=>body.classList.remove('toc-open')));
+
+/* category filter */
+const marks=$$('mark.hl'); const ids=m=>m.dataset.ids.split(' ');
+function applyFilter(){
+  const on=new Set($$('.legend input').filter(i=>i.checked).map(i=>i.dataset.cat));
+  marks.forEach(m=>{const any=ids(m).some(id=>on.has(NOTES[id].cat)); m.classList.toggle('dim',!any)});
+  $$('a.nref').forEach(a=>a.classList.toggle('dim',!on.has(NOTES[a.dataset.id].cat)));
+  $$('main li.note').forEach(li=>li.classList.toggle('dimmed',!on.has(NOTES[li.dataset.id].cat)));
+  store.set('lb-cats',[...on].join(','));
+}
+const saved=store.get('lb-cats',null);
+if(saved!==null){const s=new Set(saved.split(',')); $$('.legend input').forEach(i=>i.checked=s.has(i.dataset.cat))}
+$$('.legend input').forEach(i=>i.addEventListener('change',applyFilter));
+$('#allon').onclick=()=>{$$('.legend input').forEach(i=>i.checked=true);applyFilter()};
+$('#alloff').onclick=()=>{$$('.legend input').forEach(i=>i.checked=false);applyFilter()};
+applyFilter();
+
+/* hover linking */
+const byId={}; marks.forEach(m=>ids(m).forEach(id=>(byId[id]=byId[id]||[]).push(m)));
+let lit=[];
+function light(idl){lit.forEach(m=>m.classList.remove('lit')); lit=[]; idl.forEach(id=>(byId[id]||[]).forEach(m=>{m.classList.add('lit');lit.push(m)}))}
+document.addEventListener('mouseover',e=>{const m=e.target.closest('mark.hl:not(.dim)'); if(m) light(ids(m)); else if(lit.length && !e.target.closest('#panel')) light(pinned)});
+document.addEventListener('focusin',e=>{const m=e.target.closest('mark.hl'); if(m) light(ids(m))});
+
+/* panel */
+const panel=$('#panel'), pbody=$('#pbody'); let pinned=[], cur=null;
+function openNotes(idl, from){
+  idl=idl.filter(id=>NOTES[id]);
+  idl.sort((a,b)=>NOTES[a].num-NOTES[b].num);
+  pinned=idl; cur=from||null;
+  pbody.innerHTML='';
+  const ol=document.createElement('ol');
+  idl.forEach(id=>{const li=$('#note-'+CSS.escape(id)); if(!li) return; const c=li.cloneNode(true); c.removeAttribute('id'); ol.appendChild(c);
+    const a=document.createElement('div'); a.className='tolist'; a.innerHTML='<a href="#note-'+id+'">Go to this note in the section list</a>'; c.appendChild(a)});
+  pbody.appendChild(ol);
+  $('#ptitle').textContent = idl.length>1 ? idl.length+' notes on this passage' : 'Note '+NOTES[idl[0]].num;
+  panel.classList.add('open'); panel.setAttribute('aria-hidden','false'); light(idl); pbody.scrollTop=0;
+}
+function closePanel(){panel.classList.remove('open'); panel.setAttribute('aria-hidden','true'); pinned=[]; light([])}
+$('#pclose').onclick=closePanel;
+document.addEventListener('click',e=>{
+  const m=e.target.closest('mark.hl:not(.dim)');
+  if(m && !e.target.closest('a')){ if(window.getSelection().toString()) return; openNotes(ids(m), m); return; }
+  const r=e.target.closest('a.nref'); if(r){e.preventDefault(); openNotes([r.dataset.id], r); return;}
+  const j=e.target.closest('button.jump'); if(j){jumpTo(j.dataset.id,j.dataset.lang); return;}
+  const t=e.target.closest('.tolist a'); if(t){closePanel(); return;}
+});
+function jumpTo(id,lang){
+  if(lang==='ar' && body.classList.contains('view-en')) setView('both');
+  if(lang==='en' && body.classList.contains('view-ar')) setView('both');
+  const m=(byId[id]||[]).find(m=>m.closest('.col-'+lang)); if(!m) return;
+  const d=m.closest('details'); if(d) d.open=true;
+  m.scrollIntoView({behavior:'smooth',block:'center'}); m.classList.remove('pulse'); void m.offsetWidth; m.classList.add('pulse'); light([id]);
+}
+/* step through highlights */
+function step(dir){
+  const vis=marks.filter(m=>!m.classList.contains('dim') && m.offsetParent!==null);
+  if(!vis.length) return;
+  let i = cur ? vis.indexOf(cur.closest ? (cur.closest('mark.hl')||cur) : cur) : -1;
+  if(i<0){ const y=0; i = dir>0 ? vis.findIndex(m=>m.getBoundingClientRect().top>80)-1 : vis.findIndex(m=>m.getBoundingClientRect().top>80); }
+  // skip marks that share the same note set as the current one
+  let k=i; const same=s=>vis[k] && cur && vis[k].dataset.ids===s;
+  const curIds = cur && cur.dataset ? cur.dataset.ids : null;
+  do{ k+=dir } while(k>=0 && k<vis.length && curIds && vis[k].dataset.ids===curIds);
+  k=Math.max(0,Math.min(vis.length-1,k));
+  const m=vis[k]; m.scrollIntoView({behavior:'smooth',block:'center'}); openNotes(ids(m), m);
+  m.classList.remove('pulse'); void m.offsetWidth; m.classList.add('pulse');
+}
+$('#pnext').onclick=()=>step(1); $('#pprev').onclick=()=>step(-1);
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('input,textarea')) return;
+  if(e.key==='Escape') closePanel();
+  else if(e.key==='j'||e.key==='J') step(1);
+  else if(e.key==='k'||e.key==='K') step(-1);
+});
+
+/* toc active section */
+const tocLinks={}; $$('nav.toc a[data-sec]').forEach(a=>tocLinks[a.dataset.sec]=a);
+const io=new IntersectionObserver(es=>{es.forEach(en=>{ if(en.isIntersecting){ $$('nav.toc a.active').forEach(a=>a.classList.remove('active')); const a=tocLinks[en.target.dataset.sec]; if(a){a.classList.add('active'); a.scrollIntoView({block:'nearest'})} } })},{rootMargin:'-45% 0px -50% 0px'});
+$$('section.lsec,section.app').forEach(s=>io.observe(s));
+
+/* citation table filter */
+$$('.rt-f').forEach(c=>c.addEventListener('change',()=>{const on=new Set($$('.rt-f').filter(x=>x.checked).map(x=>x.value)); $$('.reftab tbody tr').forEach(tr=>{const st=[...tr.classList].find(x=>x.startsWith('st-')).slice(3); tr.classList.toggle('hidden',!on.has(st))})}));
+
+/* make marks keyboard reachable */
+marks.forEach(m=>{m.tabIndex=0; m.setAttribute('role','button')});
+document.addEventListener('keydown',e=>{ if(e.key==='Enter' && e.target.matches && e.target.matches('mark.hl')) openNotes(ids(e.target), e.target) });
+})();
+</script>
+</body>
+</html>

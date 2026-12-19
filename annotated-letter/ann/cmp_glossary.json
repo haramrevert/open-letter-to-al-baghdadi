@@ -1,0 +1,242 @@
+[
+ {
+  "term_ar": "اجتهاد",
+  "translit": "ijtihad",
+  "en": "independent legal reasoning",
+  "def": "A qualified jurist's own derivation of a ruling from the sources. The letter's Arabic summary makes the conditions of ijtihad the bar for giving any fatwa, which is the standard of the mujtahid."
+ },
+ {
+  "term_ar": "مجتهد",
+  "translit": "mujtahid",
+  "en": "jurist qualified for ijtihad",
+  "def": "A jurist who meets the conditions for deriving rulings directly from the sources. In usul, ijma' is the agreement of the mujtahids of an age."
+ },
+ {
+  "term_ar": "تقليد",
+  "translit": "taqlid",
+  "en": "following a school",
+  "def": "Following the rulings of a school or jurist without deriving them oneself. Every school has the muqallid mufti, who relays his school's rulings without being a mujtahid."
+ },
+ {
+  "term_ar": "فتوى",
+  "translit": "fatwa",
+  "en": "legal opinion",
+  "def": "A jurist's answer to a question of law. It is not binding in itself, unlike a judge's ruling."
+ },
+ {
+  "term_ar": "أصول الفقه",
+  "translit": "usul al-fiqh",
+  "en": "legal theory",
+  "def": "The discipline that sets out the sources of law (Qur'an, Sunna, ijma', qiyas) and the rules for deriving rulings from them."
+ },
+ {
+  "term_ar": "إجماع",
+  "translit": "ijma'",
+  "en": "consensus",
+  "def": "The agreement of the mujtahids of one age on a ruling. In usul it cannot abrogate a text; the letter applies the word to states, organisations and the public."
+ },
+ {
+  "term_ar": "اتفاق",
+  "translit": "ittifaq",
+  "en": "agreement",
+  "def": "Agreement of the scholars on a point, used close to ijma'. The Arabic of §7 claims ittifaq that killing the journalists is forbidden; the English drops it."
+ },
+ {
+  "term_ar": "الأصل",
+  "translit": "al-asl",
+  "en": "default presumption",
+  "def": "The usul term for a rule that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" leaves the nullifiers of Islam in force."
+ },
+ {
+  "term_ar": "نواقض الإسلام",
+  "translit": "nawaqid al-islam",
+  "en": "nullifiers of Islam",
+  "def": "Words, acts or beliefs that the jurists hold take a Muslim out of Islam. Muhammad ibn 'Abd al-Wahhab's list of ten is the best known; the third concerns anyone who doubts the kufr of polytheists."
+ },
+ {
+  "term_ar": "تكفير",
+  "translit": "takfir",
+  "en": "declaring someone a kafir",
+  "def": "Judging a person who professes Islam to be an unbeliever, with the legal consequences of apostasy. The schools set conditions and impediments for it; they do not forbid it."
+ },
+ {
+  "term_ar": "كفر بواح",
+  "translit": "kufr bawah",
+  "en": "manifest unbelief",
+  "def": "Unbelief in a ruler that is open and proved by an unambiguous text, in the hadith on rebellion. Al-Khattabi glosses bawah as \"manifest, evident\"; it says nothing of the ruler's own admission."
+ },
+ {
+  "term_ar": "شرك",
+  "translit": "shirk",
+  "en": "associating others with God",
+  "def": "Worshipping or ascribing divinity to anything besides God, the gravest sin in the tradition. Al-Tabari reads the fitna of Q 2:193 as shirk."
+ },
+ {
+  "term_ar": "فتنة",
+  "translit": "fitna",
+  "en": "trial; unbelief; civil strife",
+  "def": "A word with several senses: trial, temptation, civil strife. For Q 2:193 Lisan al-'Arab and al-Tabari give \"unbelief\" or \"shirk\", not \"sedition\"."
+ },
+ {
+  "term_ar": "جهاد",
+  "translit": "jihad",
+  "en": "war against unbelievers; striving",
+  "def": "In the fiqh manuals, fighting unbelievers to make the religion of God prevail. The \"greater jihad\" against the ego rests on a report whose weakness the letter itself anticipates."
+ },
+ {
+  "term_ar": "فرض كفاية",
+  "translit": "fard kifaya",
+  "en": "communal obligation",
+  "def": "A duty that falls from everyone once enough people perform it. Offensive jihad is classed so in the schools; it becomes fard 'ayn when the enemy invades."
+ },
+ {
+  "term_ar": "فرض عين",
+  "translit": "fard 'ayn",
+  "en": "individual obligation",
+  "def": "A duty binding on every qualified individual, such as prayer. When jihad becomes fard 'ayn, the schools drop the requirement of parental consent."
+ },
+ {
+  "term_ar": "حرابة",
+  "translit": "hiraba",
+  "en": "armed brigandage",
+  "def": "The hadd crime of Q 5:33, armed robbery or terror on the roads, with fixed penalties: killing, crucifixion, amputation of hand and foot from opposite sides, or banishment. The Arabic letter calls ISIS's fighting hiraba."
+ },
+ {
+  "term_ar": "حدود",
+  "translit": "hudud",
+  "en": "fixed penalties",
+  "def": "Penalties fixed by the Qur'an or hadith for specific crimes, such as theft, zina, false accusation of zina, drinking wine and hiraba. They are averted by shubha, a technical category of doubt."
+ },
+ {
+  "term_ar": "شبهة",
+  "translit": "shubha",
+  "en": "legal doubt",
+  "def": "A defined category of uncertainty in fact or law that averts a hadd penalty. It is not \"any doubt whatsoever\", as the letter puts it."
+ },
+ {
+  "term_ar": "جزية",
+  "translit": "jizya",
+  "en": "poll tax on non-Muslims",
+  "def": "The tax taken from non-Muslim subjects under Q 9:29, paid \"while they are saghirun\", abased in the gloss of the lexicons and of al-Tabari."
+ },
+ {
+  "term_ar": "صاغرون",
+  "translit": "saghirun",
+  "en": "abased, humbled",
+  "def": "Those paying jizya in Q 9:29. Lisan al-'Arab, al-Qamus, Maqayis and al-Tabari all gloss it as abasement; the letter renders it \"readily being subdued\"."
+ },
+ {
+  "term_ar": "ذمة",
+  "translit": "dhimma",
+  "en": "protected status",
+  "def": "The pact under which non-Muslim subjects keep life, property and religion in return for jizya and submission to Muslim rule. Its holders are the dhimmis."
+ },
+ {
+  "term_ar": "أهل الكتاب",
+  "translit": "ahl al-kitab",
+  "en": "People of the Book",
+  "def": "Jews and Christians, from whom jizya is taken and whose women and slaughter are lawful to Muslims. Magians are \"treated as\" People of the Book for jizya by a hadith that presupposes they are not."
+ },
+ {
+  "term_ar": "مجوس",
+  "translit": "majus",
+  "en": "Magians, Zoroastrians",
+  "def": "Followers of the Persian religion. A hadith says \"treat them as the People of the Book are treated\"; the letter, without a source, counts the Yazidis among them."
+ },
+ {
+  "term_ar": "سبايا",
+  "translit": "sabaya",
+  "en": "women taken captive in war",
+  "def": "Plural of sabiyya, from sabi, taking captive. The Arabic letter uses it; the English renders it \"concubines\", which is a different word (surriyya)."
+ },
+ {
+  "term_ar": "سرية",
+  "translit": "surriyya",
+  "en": "concubine",
+  "def": "In Lisan al-'Arab, \"a slave woman kept as property and for intercourse\". The status that a captive woman could be placed in under the classical law."
+ },
+ {
+  "term_ar": "ذراري",
+  "translit": "dharari",
+  "en": "children, offspring",
+  "def": "Plural of dhurriyya, a man's children. In the hadith on night raids, the dharari of the polytheists are the children killed with their women; the English renders the word \"bystanders\"."
+ },
+ {
+  "term_ar": "طلقاء",
+  "translit": "tulaqa'",
+  "en": "spared captives",
+  "def": "Captives released without being enslaved, the name given to the Meccans at the conquest. Tha'lab also glosses it as \"those brought into Islam by force\"."
+ },
+ {
+  "term_ar": "غلول",
+  "translit": "ghulul",
+  "en": "stealing from the spoils",
+  "def": "Embezzling from the booty before it is divided, \"specifically\" so in Lisan al-'Arab. The hadith \"do not commit ghulul\" is rendered in the letter as \"do not be severe\"."
+ },
+ {
+  "term_ar": "حسبة",
+  "translit": "hisba",
+  "en": "enforcement of public morals",
+  "def": "The duty to command the right and forbid the wrong, and the office (muhtasib) that enforces it in markets and public life. ISIS called its armed morality patrols al-hisba."
+ },
+ {
+  "term_ar": "هجرة",
+  "translit": "hijra",
+  "en": "emigration",
+  "def": "Moving from a land where one cannot practise Islam to Muslim rule. Ibn Qudama reports that the generality of scholars hold the duty remains until the Day of Resurrection."
+ },
+ {
+  "term_ar": "استخلاف",
+  "translit": "istikhlaf",
+  "en": "making successor",
+  "def": "Appointing someone in another's place. Lisan al-'Arab: istakhlafahu means \"he made him khalifa\", and khilafa means rule."
+ },
+ {
+  "term_ar": "خلافة",
+  "translit": "khilafa",
+  "en": "caliphate",
+  "def": "Succession to Mohammed in rule over the Muslims. Abu Bakr's pledge, the model, was by 'Umar's own account a falta, made without deliberation and over the Ansar's opposition."
+ },
+ {
+  "term_ar": "فلتة",
+  "translit": "falta",
+  "en": "hasty, unplanned act",
+  "def": "\"Anything done without reflection\" (Lisan al-'Arab). 'Umar's word for the pledge to Abu Bakr in Bukhari 6830, the speech the letter quotes."
+ },
+ {
+  "term_ar": "الحاكمية",
+  "translit": "al-hakimiyya",
+  "en": "God's sovereignty as political programme",
+  "def": "The modern Islamist doctrine, associated with Mawdudi and Sayyid Qutb, that only God's law may govern. The Arabic letter names it; the English renders it \"rulership\"."
+ },
+ {
+  "term_ar": "الأحكام السلطانية",
+  "translit": "al-ahkam al-sultaniyya",
+  "en": "ordinances of government",
+  "def": "Classical siyasa law on the ruler's powers, best known as the title of al-Mawardi's book. The Arabic letter uses it for modern states restricting Sharia rulings."
+ },
+ {
+  "term_ar": "استصلاح",
+  "translit": "istislah",
+  "en": "appeal to unattested public interest",
+  "def": "Adopting a ruling for a public benefit that no specific text attests. Al-Ghazali allows it for a certain necessity affecting all Muslims, with the human-shield case as his example."
+ },
+ {
+  "term_ar": "مقاصد الشريعة",
+  "translit": "maqasid al-shari'a",
+  "en": "purposes of the law",
+  "def": "The aims the jurists infer behind the rulings, chiefly the protection of religion, life, mind, lineage and property. Al-Ghazali's necessity passage argues from them."
+ },
+ {
+  "term_ar": "أهل الحل والعقد",
+  "translit": "ahl al-hall wa-l-'aqd",
+  "en": "those who bind and loose",
+  "def": "The notables and scholars whose pledge installs or removes a caliph on behalf of the community."
+ },
+ {
+  "term_ar": "حديث موضوع",
+  "translit": "mawdu'",
+  "en": "fabricated report",
+  "def": "A hadith judged forged by the critics. Al-Sakhawi says of \"love of the homeland is part of faith\" only that he found no source; later critics called it mawdu'."
+ }
+]
