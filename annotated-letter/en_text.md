@@ -1,5 +1,6 @@
+@section cover
 @p1 Open Letter
-@p1 <b>To Dr. Ibrahim Awwad Al-Badri, alias ‘Abu Bakr Al-Baghdadi’, ———————————————</b>
+@p1 <b>To Dr. Ibrahim Awwad Al-Badri, alias ‘Abu Bakr Al-Baghdadi’,</b>
 @p1 <b> And to the fighters and followers of the self-declared ‘Islamic State’</b>
 @p1 24<sup>th</sup> Dhul-Qi’da 1435 AH / 19<sup>th</sup> September 2014 CE
 

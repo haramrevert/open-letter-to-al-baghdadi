@@ -130,6 +130,16 @@ class Para:
         self.norm = ''.join(nm); self.idx = idx
         self.ann = [set() for _ in self.text]
         self.after = collections.defaultdict(list)  # char index -> note refs
+        self.strike = {}  # char index -> note id
+        self.fixes = collections.defaultdict(list)  # char index -> (note id, text)
+
+    def find_all(self, s):
+        q = norm_str(s, self.lang); out = []
+        if not q: return out
+        j = self.norm.find(q)
+        while j >= 0:
+            out.append((self.idx[j], self.idx[j + len(q) - 1])); j = self.norm.find(q, j + len(q))
+        return out
 
     def find(self, s):
         q = norm_str(s, self.lang)
@@ -150,23 +160,30 @@ class Para:
             def flush():
                 if not run: return
                 txt = html.escape(''.join(run), quote=False)
-                if run_ids:
-                    ids = sorted(run_ids)
+                sid = run_ids[1]
+                if sid:
+                    txt = f'<del class="rl" data-id="{sid}" title="Wrong: click for the explanation">{txt}</del>'
+                ids_ = run_ids[0]
+                if ids_:
+                    ids = sorted(ids_)
                     cats = sorted({notes_meta[i]['cat'] for i in ids})
                     sev = max(notes_meta[i]['severity'] for i in ids)
                     out.append(f'<mark class="hl {" ".join("c-" + c for c in cats)} sev{sev}" data-ids="{" ".join(ids)}">{txt}</mark>')
                 else:
                     out.append(txt)
             for oi in range(len(tok)):
-                ids = frozenset(self.ann[ci])
+                ids = (frozenset(self.ann[ci]), self.strike.get(ci))
                 if ids != run_ids:
                     flush(); run = []; run_ids = ids
                 run.append(tok[oi])
-                if ci in self.after:
+                if ci in self.after or ci in self.fixes:
                     flush(); run = []
-                    for nid in self.after[ci]:
+                    for nid, ftxt in self.fixes.get(ci, []):
+                        out.append(f'<ins class="rlfix" data-id="{nid}" title="Correction: click for the explanation">{html.escape(ftxt)}</ins>')
+                    for nid in self.after.get(ci, []):
                         n = notes_meta[nid]
-                        out.append(f'<a class="nref c-{n["cat"]}" href="#note-{nid}" data-id="{nid}">{n["num"]}</a>')
+                        w = n.get('wrong_in', 'none')
+                        out.append(f'<a class="nref c-{n["cat"]} w-{w}" href="#note-{nid}" data-id="{nid}" title="{html.escape(n.get("vl",""))}">{n["num"]}</a>')
                 ci += 1
             flush()
         return ''.join(out)
@@ -180,6 +197,11 @@ def main():
     gloss = json.load(open(P('ann', 'cmp_glossary.json'), encoding='utf-8'))
     reftab = json.load(open(P('ann', 'ref_table.json'), encoding='utf-8'))
     en_sign = json.load(open(P('en_sign.json'), encoding='utf-8'))
+    WI = json.load(open(P('ann', 'wrong_in.json'), encoding='utf-8'))
+    for n in notes:
+        w = WI.get(n['id'], {})
+        n['wrong_in'] = w.get('wrong_in', 'none'); n['verdict_line'] = w.get('verdict_line', ''); n['basis'] = w.get('basis', '')
+        n['redline'] = w.get('redline', [])
 
     # paragraphs per section/lang; footnotes are paragraphs too
     paras = {}  # (lang, sec) -> list of (kind, key, Para)
@@ -233,7 +255,7 @@ def main():
     meta = {}
     for i, n in enumerate(notes, 1):
         n['num'] = i
-        meta[n['id']] = dict(cat=n['cat'], severity=n['severity'], num=i)
+        meta[n['id']] = dict(cat=n['cat'], severity=n['severity'], num=i, wrong_in=n['wrong_in'], vl=n['verdict_line'])
     for n in notes:
         for lang in ('en', 'ar'):
             for j, (sec, kind, key, para, (a, b)) in enumerate(n['hits'][lang]):
@@ -243,6 +265,22 @@ def main():
             # note marker after the last span in each paragraph group: put after every span's end
             for (sec, kind, key, para, (a, b)) in n['hits'][lang]:
                 para.after[b].append(n['id'])
+    for n in notes:
+        for rl in n['redline']:
+            lang = rl['lang']; occ = rl.get('occurrence', 1)
+            homes = [h[0] for h in n['hits'][lang]] + [n['section']]
+            cands = list(dict.fromkeys(homes + ORDER))
+            done = 0
+            for sec in cands:
+                for kind, key, para in paras[(lang, sec)]:
+                    for (a, b) in para.find_all(rl['strike']):
+                        if any(c in para.strike for c in range(a, b + 1)): continue
+                        for c in range(a, b + 1): para.strike[c] = n['id']
+                        para.fixes[b].append((n['id'], rl['fix'])); done += 1
+                        if occ != 'all': break
+                    if done and occ != 'all': break
+                if done and occ != 'all': break
+            if not done: misses.append((n['id'], 'redline-' + lang, rl['strike']))
     if misses:
         print(f'{len(misses)} unmatched spans:')
         for m in misses: print('  ', m)
@@ -327,7 +365,7 @@ def main():
         out.append('</section>')
 
     # notes data for JS panel
-    js_notes = {n['id']: dict(num=n['num'], cat=n['cat'], sev=n['severity'], title=n['title'], sec=n['home']) for n in notes}
+    js_notes = {n['id']: dict(num=n['num'], cat=n['cat'], sev=n['severity'], title=n['title'], sec=n['home'], w=n['wrong_in']) for n in notes}
 
     # ------------------------------------------------ appendices
     app = []
@@ -368,6 +406,7 @@ def main():
 
     # ------------------------------------------------ toc + legend + stats
     catcount = collections.Counter(n['cat'] for n in notes)
+    wcount = collections.Counter(n['wrong_in'] for n in notes)
     legend = ''.join(f'<label class="lg c-{k}" title="{html.escape(d)}"><input type="checkbox" data-cat="{k}" checked><span class="sw"></span>{html.escape(l)} <span class="cnt">{catcount.get(k,0)}</span></label>' for k, l, d in CATS)
     tochtml = []
     for sec, num, te, nnum, cats in toc:
@@ -380,6 +419,7 @@ def main():
     tpl = open(P('template.html'), encoding='utf-8').read()
     page = (tpl.replace('/*FONTS*/', open(P('fonts', 'inline.css'), encoding='utf-8').read())
                .replace('<!--LEGEND-->', legend)
+               .replace('<!--WLEGEND-->', ''.join(f'<label class="lg wl w-{k}"><input type="checkbox" data-w="{k}" checked><span class="sw"></span>{l} <span class="cnt">{wcount.get(k,0)}</span></label>' for k, l in (('both','Wrong in both versions'),('en','English only'),('ar','Arabic only'),('none','No error in either (difference, credit, background)'))))
                .replace('<!--TOC-->', ''.join(tochtml))
                .replace('<!--SECTIONS-->', '\n'.join(out))
                .replace('<!--APPENDICES-->', '\n'.join(app))
@@ -388,7 +428,9 @@ def main():
     os.makedirs(P('dist'), exist_ok=True)
     fn = P('dist', 'letter-to-baghdadi-annotated.html')
     open(fn, 'w', encoding='utf-8').write(page)
-    print('wrote', fn, len(page) // 1024, 'KB;', len(notes), 'notes;', dict(catcount))
+    print('wrote', fn, len(page) // 1024, 'KB;', len(notes), 'notes;', dict(catcount), dict(wcount))
+
+WLAB = {'both': '✗ Wrong in both versions', 'en': '✗ Wrong in the English only', 'ar': '✗ Wrong in the Arabic only', 'none': ''}
 
 def render_note(n):
     srcs = ''.join(f'<li>{html.escape(s)}</li>' for s in n.get('sources') or [])
@@ -400,8 +442,10 @@ def render_note(n):
     return (f'<li class="note c-{n["cat"]}" id="note-{n["id"]}" data-id="{n["id"]}" value="{n["num"]}">'
             f'<div class="nhead"><span class="nnum">{n["num"]}</span><span class="chip c-{n["cat"]}">{label}</span>'
             f'<span class="sev sev{n["severity"]}" title="Weight of this point in the letter\'s argument">{sev}</span>'
-            f'<h4>{html.escape(n["title"])}</h4></div>'
-            f'<div class="nbody">{n["body"]}</div>'
+            + (f'<span class="wchip w-{n["wrong_in"]}">{WLAB[n["wrong_in"]]}</span>' if n['wrong_in'] != 'none' else '')
+            + f'<h4>{html.escape(n["title"])}</h4></div>'
+            + (f'<div class="wline w-{n["wrong_in"]}"><b>{html.escape(n["verdict_line"])}</b>' + (f' <span class="basis">{html.escape(n["basis"])}</span>' if n['basis'] else '') + '</div>' if n['verdict_line'] else '')
+            + f'<div class="nbody">{n["body"]}</div>'
             + (f'<details class="srcs"><summary>Sources</summary><ul>{srcs}</ul></details>' if srcs else '')
             + f'<div class="nfoot">{"".join(jump)}</div></li>')
 

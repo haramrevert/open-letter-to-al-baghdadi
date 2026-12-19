@@ -2275,9 +2275,9 @@
   "ar": [
    "رواه الإمام مالك في الموطأ (٤٩٠) في كتاب النداء للصلاة"
   ],
-  "body": "<p>The first source the letter cites does not give this as a saying of Mohammed. In Mālik's <i>Muwaṭṭaʾ</i> (Yaḥyā's recension) the report is the words of Abū al-Dardāʾ: <span lang=ar dir=rtl>عن زياد بن أبي زياد أنه قال قال أبو الدرداء ألا أخبركم بخير أعمالكم ... قال ذكر الله تعالى</span> ('Ziyād ibn Abī Ziyād said: Abū al-Dardāʾ said: Shall I not tell you the best of your deeds ...? ... Remembrance of God'). It is <i>mawqūf</i>, attributed to a Companion and not to Mohammed. It also sits in the Book of the Qurʾān (chapter on the remembrance of God; no. 493 in the sunnah.com numbering), not in 'Kitab al-Nidaʾ li-l-Salah'.</p><p>The version attributed to Mohammed is in al-Tirmidhī no. 3377 (Kitāb al-Daʿawāt; the Arabic gives the number, the English drops it) and Ibn Mājah no. 3790. Al-Albānī grades it <i>ṣaḥīḥ</i>; Shuʿayb al-Arnaʾūṭ grades the Ibn Mājah chain <i>ḍaʿīf</i>.</p>",
+  "body": "<p>The first source the letter cites does not give this as a saying of Mohammed. In Mālik's <i>Muwaṭṭaʾ</i> (Yaḥyā's recension) the report is the words of Abū al-Dardāʾ: <span lang=ar dir=rtl>عن زياد بن أبي زياد أنه قال قال أبو الدرداء ألا أخبركم بخير أعمالكم ... قال ذكر الله تعالى</span> ('Ziyād ibn Abī Ziyād said: Abū al-Dardāʾ said: Shall I not tell you the best of your deeds ...? ... Remembrance of God'). It is <i>mawqūf</i>, attributed to a Companion and not to Mohammed. It also sits in the Book of the Qurʾān (chapter on the remembrance of God; no. 492 in ʿAbd al-Bāqī's edition, 493 in the sunnah.com numbering). No. 490 is a different report, Abū Hurayra on «سبحان الله وبحمده», not in 'Kitab al-Nidaʾ li-l-Salah'.</p><p>The version attributed to Mohammed is in al-Tirmidhī no. 3377 (Kitāb al-Daʿawāt; the Arabic gives the number, the English drops it) and Ibn Mājah no. 3790. Al-Albānī grades it <i>ṣaḥīḥ</i>; Shuʿayb al-Arnaʾūṭ grades the Ibn Mājah chain <i>ḍaʿīf</i>.</p>",
   "sources": [
-   "Malik, al-Muwattaʾ, Kitab al-Qurʾan, no. 493 in sunnah.com numbering (fawazahmed0/hadith-api ara-malik)",
+   "Mālik, al-Muwaṭṭaʾ, Kitāb al-Qurʾān, no. 492 (ʿAbd al-Bāqī ed.), 493 in sunnah.com numbering (fawazahmed0/hadith-api ara-malik)",
    "al-Tirmidhi no. 3377; Ibn Majah no. 3790 with gradings (same dataset)"
   ],
   "report": "new: verified in hadith-api dataset",
@@ -2285,20 +2285,20 @@
  },
  {
   "id": "ref-ahmad-6-306-emissaries",
-  "cat": "reference",
+  "cat": "accurate",
   "severity": 1,
   "section": "s7",
-  "title": "Ibn Mas'ud on emissaries: Musnad 1/396, not 6/306",
+  "title": "Ibn Masʿūd on envoys: Musnad 6/306 is right in the Risāla edition",
   "en": [
-   "The Sunnah continues that emissaries are never killed",
    "Narrated by Imam Ahmad in his Musnad, (Vol. 6, p. 306)."
   ],
   "ar": [
    "رواه الإمام أحمد في مسنده (٦/ ٣٠٦)"
   ],
-  "body": "<p>The page reference does not lead to the report. In the standard Maymaniyya pagination of Ahmad's <i>Musnad</i> (6 vols, reproduced by Muʾassasat Qurtuba), page 6/306 is in the reports of the wives of Mohammed (Umm Salama), and nothing on it concerns envoys. Ibn Masʿud's words, <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> (“so the Sunna was established that envoys are not killed”), come at the end of his report on Musaylima's two envoys, at 1/396.</p><p>The report is real and supports the letter's point. In it Mohammed tells the envoys “if I were to kill an envoy I would have killed you two”. Only the reference is wrong.</p>",
+  "body": "<p><b>The reference is correct in the edition the letter uses.</b> In the Risāla edition of Aḥmad's <i>Musnad</i> (ed. al-Arnaʾūṭ), vol. 6, p. 306 holds no. 3761, Ibn Masʿūd's report on Musaylima's two envoys, which ends <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> ('so the Sunna was established that envoys are not killed'). In the older Maymaniyya pagination the same report is at 1/396.</p><p>Al-Arnaʾūṭ grades the ḥadīth sound but this chain weak. The letter is not consistent in its editions: here it uses the Risāla volume and page, while its note 64 on «ارحموا ترحموا» uses the Maymaniyya pagination.</p>",
   "sources": [
-   "Ahmad, al-Musnad 1/396 and 6/306 (Maymaniyya pagination; Muʾassasat Qurtuba; OpenITI 0241IbnHanbal.Musnad.JK000145)"
+   "Aḥmad, al-Musnad, Risāla ed., 6/306 no. 3761 (shamela.ws/book/25794/2791)",
+   "Aḥmad, al-Musnad, Maymaniyya pagination 1/396 (OpenITI 0241IbnHanbal.Musnad.JK000145)"
   ],
   "report": "new: verified in OpenITI file with Maymaniyya page markers",
   "src": "ref"

@@ -578,8 +578,8 @@
  {
   "where": "s7 fn14",
   "cited": "Ahmad, Musnad 6/306",
-  "status": "wrong",
-  "note": "Ibn Mas'ud report is at 1/396 (Maymaniyya). Item ref-ahmad-6-306-emissaries"
+  "status": "ok",
+  "note": "Correct in the Risāla edition (6/306 no. 3761); Maymaniyya 1/396."
  },
  {
   "where": "s8 fn15",
@@ -591,13 +591,13 @@
   "where": "s8 fn16",
   "cited": "Bayhaqi, al-Zuhd 2/165; Tarikh Baghdad 3/523",
   "status": "wrong",
-  "note": "Tarikh Baghdad is 13/523 (DKI ed.); Zuhd page unchecked (one-volume ed., no page markers); Bayhaqi grades chain weak. Item ref-tarikh-baghdad-vol"
+  "note": "Taʾrīkh Baghdād is 13/523, not 3/523; al-Bayhaqī's al-Zuhd p. 165 no. 373 is right, and he grades the chain weak. Item aud-f13b-greater-jihad"
  },
  {
   "where": "s8 fn17",
   "cited": "Muwatta' 490 (K. al-Nida' li-l-Salah); Tirmidhi (Da'awat) [AR: 3377]; Ibn Majah 3790 (Adab); Hakim 1/673",
   "status": "wrong",
-  "note": "Muwatta' version is mawquf on Abu al-Darda and in Kitab al-Qur'an (no. 493 sunnah.com numbering); Tirmidhi 3377 and Ibn Majah 3790 ok; Hakim page unchecked. Item ref-muwatta-abu-darda"
+  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Item ref-muwatta-abu-darda"
  },
  {
   "where": "s8 fn18",
