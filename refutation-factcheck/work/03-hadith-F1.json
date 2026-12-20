@@ -1,0 +1,339 @@
+[
+ {
+  "item_ids": [
+   "I4293",
+   "I4294",
+   "I4295",
+   "I4299"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "3933 (Fatḥ/Sulṭāniyya) = 3718 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/5927 (Sulṭāniyya 5/68); https://shamela.ws/book/735/5978 (Bughā 3/1431)",
+  "bab": "Kitāb Manāqib al-Anṣār, «بَاب: إِقَامَةِ الْمُهَاجِرِ بِمَكَّةَ بَعْدَ قَضَاءِ نُسُكِهِ» (al-Bukhārī's own tarjama; bāb 47, Bughā 76)",
+  "collector_remark": "none (Bughā editor's footnote, not al-Bukhārī: «يرخص للمهاجر أن يقيم في مكة ثلاث ليال بعد أن يعود من منى … وكانت الإقامة في مكة قبل فتحها حراما على المهاجرين»)",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4095",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 7/267",
+    "meaning": "«الإقامة بمكة كانت حراما على من هاجر منها قبل الفتح، لكن أبيح لمن قصدها منهم بحج أو عمرة أن يقيم بعد قضاء نسكه ثلاثة أيام»; ʿIyāḍ: this is the majority view, some allowed settling after the conquest."
+   },
+   {
+    "link": "https://shamela.ws/book/1711/2001",
+    "ref": "al-Nawawī, Sharḥ Muslim 9/122 (on Muslim 1352)",
+    "meaning": "those who emigrated before the conquest were forbidden to settle in Mecca, then allowed three days after pilgrimage."
+   }
+  ],
+  "supports_page_use": "supports (as the majority reading; a minority allowed resettlement after the conquest)"
+ },
+ {
+  "item_ids": [
+   "I4293"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1352 (ʿAbd al-Bāqī)",
+  "page_link": "not opened by Agent 3 (cited via al-Nawawī 9/122)",
+  "bab": "bāb jawāz al-iqāma bi-Makka li-l-muhājir minhā baʿda farāgh al-ḥajj (per Agent 2; not opened by Agent 3; Muslim's chapter headings are by later editors)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/2001",
+    "ref": "al-Nawawī, Sharḥ Muslim 9/122",
+    "meaning": "«أن الذين هاجروا من مكة قبل الفتح … حرم عليهم استيطان مكة والإقامة بها ثم أبيح لهم … ثلاثة أيام»"
+   }
+  ],
+  "supports_page_use": "supports"
+ },
+ {
+  "item_ids": [
+   "I4300",
+   "I4301",
+   "I4307",
+   "I4308",
+   "I4309",
+   "I4310",
+   "I4315"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "1886 (Fatḥ/Sulṭāniyya) = 1787 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/3012 (Sulṭāniyya 3/23); https://shamela.ws/book/735/3025 (Bughā 2/666)",
+  "bab": "Kitāb Faḍāʾil al-Madīna, «باب» without title (Ibn Ḥajar: «كذا للأكثر بلا ترجمة، وسقط من رواية أبي ذر»)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/2388",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 4/98",
+    "meaning": "links the hadith to the preceding chapter (Medina expels impurity): Mohammed's love for Medina shows its goodness; refers to his fuller comment at the end of the ʿUmra chapters (3/621)."
+   }
+  ],
+  "supports_page_use": "supports (the love is for Medina)"
+ },
+ {
+  "item_ids": [
+   "I4291",
+   "I4298",
+   "I4306",
+   "I4312",
+   "I4313",
+   "I4314",
+   "I4316"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "1802 (Fatḥ/Sulṭāniyya) = 1708 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/2879 (Sulṭāniyya 3/7); https://shamela.ws/book/735/2891 (Bughā 2/638)",
+  "bab": "Abwāb al-ʿUmra, «باب من أسرع ناقته إذا بلغ المدينة» (al-Bukhārī's tarjama)",
+  "collector_remark": "«قال أبو عبد الله: زاد الحارث بن عمير، عن حميد: حركها من حبها» ('al-Bukhārī said: al-Ḥārith b. ʿUmayr added, from Ḥumayd: \"he spurred it on out of love for it\"'); also «تابعه الحارث بن عمير».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/2288",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 3/621",
+    "meaning": "«وفي الحديث دلالة على فضل المدينة، وعلى مشروعية حب الوطن والحنين إليه» — said of Medina; waṭan classically = the place one lives (Lisān 13/451)."
+   }
+  ],
+  "supports_page_use": "supports the note (homeland = Medina, the place of residence)"
+ },
+ {
+  "item_ids": [
+   "I4331",
+   "I4332",
+   "I4335",
+   "I4338",
+   "I4365",
+   "I4371",
+   "I4317"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "2783 (Fatḥ/Sulṭāniyya) = 2631 (al-Bughā); same wording also no. 2825 (bāb wujūb al-nafīr)",
+  "page_link": "https://shamela.ws/book/1681/4413 (Sulṭāniyya 4/15)",
+  "bab": "Kitāb al-Jihād wa-l-siyar, «باب فضل الجهاد والسير» (al-Bukhārī's tarjama)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/3198",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 6/4",
+    "meaning": "defers the explanation to bāb wujūb al-nafīr."
+   },
+   {
+    "link": "https://shamela.ws/book/1673/3233",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 6/38-39 (on no. 2825)",
+    "meaning": "al-Khaṭṭābī: the duty to emigrate to Medina lapsed after the conquest; Ibn Ḥajar: «وهذه الهجرة باقية الحكم في حق من أسلم في دار الكفر وقدر على الخروج منها»; rejects al-Ṭībī's view that flight from unbelievers ended; Ibn al-ʿArabī: emigration continued for whoever fears for himself; the hadith also makes going out to fight binding when the imam calls."
+   }
+  ],
+  "supports_page_use": "supports the refutation (undercuts the letter's use as 'no duty to emigrate')"
+ },
+ {
+  "item_ids": [
+   "I4343"
+  ],
+  "collection": "Sunan Abī Dāwūd (not a Ṣaḥīḥ)",
+  "numbers": "2479",
+  "page_link": "https://shamela.ws/book/117359/2025 (Arnaʾūṭ ed. 4/136)",
+  "bab": "Kitāb al-Jihād, «باب في الهجرة هل انقطعت» (Abū Dāwūd's heading)",
+  "collector_remark": "none",
+  "grading": "al-Arnaʾūṭ (modern editor): «حديث حسن، وهذا إسناد ضعيف لجهالة أبي هند … ولكنه متابع»",
+  "commentary": [
+   {
+    "link": "not located",
+    "ref": "ʿAwn al-maʿbūd",
+    "meaning": "not opened"
+   }
+  ],
+  "supports_page_use": "supports (as cited by Ibn Qudāma)"
+ },
+ {
+  "item_ids": [
+   "I4352"
+  ],
+  "collection": "Sunan Abī Dāwūd / al-Tirmidhī (via Ibn Ḥazm, al-Muḥallā 12/125-126)",
+  "numbers": "not checked on a page by Agent 3 (Abū Dāwūd's jihād chapter; al-Mawsūʿa 42/184 cites Abū Dāwūd 3/104 Ḥimṣ ed., al-Tirmidhī 4/155)",
+  "page_link": "https://shamela.ws/book/767/5037 (as quoted by Ibn Ḥazm)",
+  "bab": "not checked",
+  "collector_remark": "not checked",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/3233",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 6/39",
+    "meaning": "«وهذا محمول على من لم يأمن على دينه»"
+   },
+   {
+    "link": "https://shamela.ws/book/767/5037",
+    "ref": "Ibn Ḥazm, al-Muḥallā 12/126",
+    "meaning": "it means the abode of war"
+   }
+  ],
+  "supports_page_use": "supports (both read it as residence where religion is not safe / abode of war)"
+ },
+ {
+  "item_ids": [
+   "I4396",
+   "I4397",
+   "I4398",
+   "I4399",
+   "I4402"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "5997 (Fatḥ/Sulṭāniyya) = 5651 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/8982 (Sulṭāniyya 8/7); https://shamela.ws/book/735/9073 (Bughā)",
+  "bab": "Kitāb al-Adab, «باب رحمة الولد وتقبيله ومعانقته» (al-Bukhārī's tarjama)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/6190",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 10/429",
+    "meaning": "said in reply to al-Aqraʿ, who never kissed his ten children; grammar of «من» (relative vs conditional)."
+   }
+  ],
+  "supports_page_use": "supports a general use (see al-Nawawī below)"
+ },
+ {
+  "item_ids": [
+   "I4398"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "2318 (ʿAbd al-Bāqī 65-(2318))",
+  "page_link": "https://shamela.ws/book/1727/5962 (4/1808)",
+  "bab": "Kitāb al-Faḍāʾil, «باب رحمته ﷺ الصبيان والعيال» (heading added by later editors, not by Muslim)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/3348",
+    "ref": "al-Nawawī, Sharḥ Muslim 15/77",
+    "meaning": "«قال العلماء هذا عام يتناول رحمة الأطفال وغيرهم»"
+   }
+  ],
+  "supports_page_use": "supports the letter's general use; the refutation's 'correct' stands"
+ },
+ {
+  "item_ids": [
+   "I4400",
+   "I4403",
+   "I4410",
+   "I4413",
+   "I4415",
+   "I4418",
+   "I4419",
+   "I4324",
+   "I4328"
+  ],
+  "collection": "Musnad Aḥmad",
+  "numbers": "Risāla 6541 (11/99) and 7041 (11/619) = Maymaniyya 2/165 and 2/219",
+  "page_link": "https://shamela.ws/book/25794/4990 ; https://shamela.ws/book/25794/5510",
+  "bab": "Musnad ʿAbd Allāh b. ʿAmr (no chapters)",
+  "collector_remark": "none by Aḥmad",
+  "grading": "al-Arnaʾūṭ (modern editor): «إسناده حسن» (both)",
+  "commentary": [
+   {
+    "link": "none",
+    "ref": "no classical sharḥ opened",
+    "meaning": "—"
+   }
+  ],
+  "supports_page_use": "supports (wording exact; page slip; 2/160 holds the related «ارحموا أهل الأرض» per Agent 2, OpenITI)"
+ },
+ {
+  "item_ids": [
+   "I4416",
+   "I4417",
+   "I4420"
+  ],
+  "collection": "Musnad Aḥmad",
+  "numbers": "Risāla 7036 (11/610-611)",
+  "page_link": "https://shamela.ws/book/25794/5501 ; grade on https://shamela.ws/book/25794/5502",
+  "bab": "Musnad ʿAbd Allāh b. ʿAmr",
+  "collector_remark": "none by Aḥmad",
+  "grading": "al-Arnaʾūṭ: «إسناده حسن. ابن إسحاق … صرح بالتحديث»",
+  "commentary": [
+   {
+    "link": "none",
+    "ref": "not opened",
+    "meaning": "—"
+   }
+  ],
+  "supports_page_use": "supports the symmetry point (same editor, same grade)"
+ },
+ {
+  "item_ids": [
+   "I4323",
+   "I4327"
+  ],
+  "collection": "Musnad Aḥmad",
+  "numbers": "Risāla 3761 (6/306) = Maymaniyya 1/396",
+  "page_link": "https://shamela.ws/book/25794/2791",
+  "bab": "Musnad ʿAbd Allāh b. Masʿūd",
+  "collector_remark": "none by Aḥmad",
+  "grading": "al-Arnaʾūṭ: «حديث صحيح، وهذا إسناد ضعيف» (al-Masʿūdī's late memory; supported)",
+  "commentary": [
+   {
+    "link": "none",
+    "ref": "not opened",
+    "meaning": "—"
+   }
+  ],
+  "supports_page_use": "undercuts note 205: the letter's 6/306 is the correct Risāla reference"
+ },
+ {
+  "item_ids": [
+   "I4333",
+   "I4336",
+   "I4334"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "6830 (Fatḥ/Sulṭāniyya) = 6442 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/10202 ; https://shamela.ws/book/735/10283 (Bughā)",
+  "bab": "Kitāb al-Ḥudūd, «باب رجم الحبلى من الزنا إذا أحصنت» (al-Bukhārī's tarjama)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/7137",
+    "ref": "Ibn Ḥajar, Fatḥ al-bārī 12/149-150",
+    "meaning": "'falta': the pledge to Abū Bakr was made in haste without full consultation (al-Dāwūdī: «وقعت من غير مشورة مع جميع من كان ينبغي أن يشاور»); ʿUmar's warning: whoever pledges without consultation, neither he nor the one pledged to is followed («تغرة أن يقتلا»)."
+   }
+  ],
+  "supports_page_use": "supports the refutation's point that the letter omits the sermon's account of Abū Bakr's hurried pledge"
+ },
+ {
+  "item_ids": [
+   "I4326"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "letter: 4369; correct 4269 (Usāma) per note 205; 4369 = «قدم وفد عبد القيس» (https://shamela.ws/book/1681/6400, per Agent 2)",
+  "page_link": "https://shamela.ws/book/1681/6288 (per Agent 2)",
+  "bab": "not re-checked by Agent 3 (outside this chunk's notes)",
+  "collector_remark": "not checked",
+  "commentary": [],
+  "supports_page_use": "n/a (reference only)"
+ },
+ {
+  "item_ids": [
+   "I4425",
+   "I4426",
+   "I4427",
+   "I4428",
+   "I4429",
+   "I4440",
+   "I4455",
+   "I4460",
+   "I4465"
+  ],
+  "collection": "Nuʿaym b. Ḥammād, al-Fitan (not a hadith collection of the Ṣaḥīḥ type; mawqūf on ʿAlī)",
+  "numbers": "573 (1/210)",
+  "page_link": "https://shamela.ws/book/13047/575",
+  "bab": "«في خروج بني العباس» (Nuʿaym's own chapter)",
+  "collector_remark": "none",
+  "grading": "chain: al-Walīd and Rishdīn (Ibn Ḥajar: ضعيف) ← Ibn Lahīʿa (Ibn Ḥajar: صدوق، خلط بعد احتراق كتبه) ← Abū Qabīl ← Abū Rūmān ← ʿAlī; compiler Nuʿaym: al-Dhahabī «لا يجوز لأحد أن يحتج به» (Siyar 9/27), Ibn Ḥajar «صدوق يخطئ كثيرا»",
+  "commentary": [],
+  "supports_page_use": "supports the refutation (weak; compiler places it under the ʿAbbāsids)"
+ },
+ {
+  "item_ids": [
+   "I4325",
+   "I4329"
+  ],
+  "collection": "al-Khaṭīb, Taʾrīkh Baghdād (report on the 'greater jihad')",
+  "numbers": "entry Wāṣil b. Ḥamza: Cairo ed. 13/523 = Bashshār ed. 15/685 no. 7297",
+  "page_link": "https://shamela.ws/book/736/8884",
+  "bab": "n/a (biographical entry)",
+  "collector_remark": "not checked by Agent 3",
+  "commentary": [],
+  "supports_page_use": "reference only"
+ }
+]

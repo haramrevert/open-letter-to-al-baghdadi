@@ -1,0 +1,149 @@
+[
+ {
+  "item_ids": [
+   "I3008",
+   "I3014",
+   "I3009"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1767 (ʿAbd al-Bāqī); internal no. 63 of Kitāb al-Jihād wa-l-siyar",
+  "link": "https://shamela.ws/book/1727/4534",
+  "volume_page": "3/1388",
+  "bab": "«باب إخراج اليهود والنصارى من جزيرة العرب» in the ʿAbd al-Bāqī edition: editor-added (Muslim did not title his chapters); al-Nawawī heads the same material «باب إجلاء اليهود من الحجاز» (Sharḥ 12/90, https://shamela.ws/book/1711/2656).",
+  "collector_remark": "none (Muslim adds only further chains).",
+  "matn_quoted": "لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما — 'I will certainly expel the Jews and the Christians from the Arabian Peninsula, until I leave none there but Muslims.' Speaker: Mohammed, via ʿUmar, via Jābir.",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 11/93 (on the parallel «أخرجوا المشركين من جزيرة العرب», no. 1637)",
+    "link": "https://shamela.ws/book/1711/2437",
+    "meaning": "Mālik and al-Shāfiʿī made expulsion of unbelievers from the Peninsula obligatory and barred their residence there, but al-Shāfiʿī restricted the rule to the Ḥijāz (Mecca, Medina, al-Yamāma and their districts).",
+    "bearing": "Supports the page's point that Mohammed's policy for Arabia excluded Christians; undercuts any use of it as a rule for Iraq or Syria (outside the Peninsula on every view)."
+   }
+  ],
+  "related": "The letter's fn. 22 cites the idolater version: al-Bukhārī 3053 and Muslim 1637 (numbers as printed in the letter; pages not opened here)."
+ },
+ {
+  "item_ids": [
+   "I3257",
+   "I3281",
+   "I3344",
+   "I3346"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1456 (ʿAbd al-Bāqī); internal nos. 33 and 34 of Kitāb al-Raḍāʿ",
+  "link": "https://shamela.ws/book/1727/3535",
+  "volume_page": "2/1079",
+  "bab": "«باب جواز وطء المسبية بعد الاستبراء وإن كان لها زوج انفسخ نكاحها بالسبي»: editor-added heading; al-Nawawī's heading is «باب جواز وطء المسبية بعد الاستبراء» (10/35).",
+  "collector_remark": "After the second chain (no. 34): «غَيْرَ أَنَّهُ قَالَ: إِلَّا مَا مَلَكَتْ أَيْمَانُكُمْ مِنْهُنَّ فَحَلَالٌ لَكُمْ. وَلَمْ يَذْكُرْ: إِذَا انْقَضَتْ عِدَّتُهُنَّ» ('except that he said: \"except those of them your right hands possess, they are lawful to you\", and did not mention \"when their waiting period is over\"'). So the clause the page quotes is absent in one of Muslim's own chains.",
+  "matn_quoted": "«أَيْ فَهُنَّ لَكُمْ حَلَالٌ إِذَا انْقَضَتْ عِدَّتُهُنَّ» is an explanatory gloss inside Abū Saʿīd al-Khudrī's report on the Awṭās captives (introduced by «أي»), not Qur'an and not Mohammed's words. Meaning: 'that is, they are lawful to you once their waiting period is over.'",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 10/35–36",
+    "link": "https://shamela.ws/book/1711/2148 ; https://shamela.ws/book/1711/2149",
+    "meaning": "Capture dissolves the captive's marriage to her unbelieving husband; ʿidda here means istibrāʾ (delivery if pregnant, one menstruation if not). In the Shāfiʿī school a captive from a people without scripture «لا يحل وطؤها بملك اليمين حتى تسلم»; since the Awṭās captives were Arab idolaters, the hadith must be read as referring to women who had become Muslim, «وهذا التأويل لا بد منه».",
+    "bearing": "Supports the page's point that classical law allowed intercourse with captives after istibrāʾ. Undercuts the page's unqualified 'the classical law permitted both' for the Yazidi case: for non-scriptuary captives the Shāfiʿī school required conversion first."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I3327",
+   "I3391",
+   "I3403"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "2739 (Fatḥ al-Bārī / ʿAbd al-Bāqī / Sulṭāniyya numbering) = 2588 (al-Bughā)",
+  "link": "https://shamela.ws/book/1681/4335 (Sulṭāniyya 4/2–3) ; https://shamela.ws/book/735/4393 (al-Bughā 3/1005)",
+  "bab": "Kitāb al-Waṣāyā, «باب الوصايا وقول النبي ﷺ: وصية الرجل مكتوبة عنده»: al-Bukhārī's own heading (Ibn Ḥajar notes he did not find the quoted saying in that wording and takes it as a paraphrase, Fatḥ 5/356).",
+  "collector_remark": "none.",
+  "matn_quoted": "«مَا تَرَكَ رَسُولُ اللهِ ﷺ عِنْدَ مَوْتِهِ دِرْهَمًا وَلَا دِينَارًا وَلَا عَبْدًا وَلَا أَمَةً وَلَا شَيْئًا إِلَّا بَغْلَتَهُ الْبَيْضَاءَ وَسِلَاحَهُ وَأَرْضًا جَعَلَهَا صَدَقَةً» — 'At his death the Messenger of God left no dirham, no dinar, no male or female slave, nothing, except his white mule, his weapons and land he had made a charity.' Speaker: ʿAmr b. al-Ḥārith, brother of Juwayriya.",
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 5/360",
+    "link": "https://shamela.ws/book/1673/3142",
+    "meaning": "«ولا عبدا ولا أمة» means none in slavery; «وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه»; also used for the freedom of the umm walad, if Māriya outlived him.",
+    "bearing": "Supports 'no slaves at death' and gives the letter its best classical support (every slave named either died or was freed). Does not cover slaves he gave away or used as ransom (Shīrīn; Muslim 1755), so it does not establish 'freed all ... given to him'."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I3392",
+   "I3404"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1602 (ʿAbd al-Bāqī); internal no. 123 of Kitāb al-Musāqāt",
+  "link": "https://shamela.ws/book/1727/4047",
+  "volume_page": "3/1225",
+  "bab": "«باب جواز بيع الحيوان بالحيوان من جنسه متفاضلا»: editor-added; al-Nawawī uses the same heading (11/39, https://shamela.ws/book/1711/2385).",
+  "collector_remark": "none.",
+  "matn_quoted": "«فَاشْتَرَاهُ بِعَبْدَيْنِ أَسْوَدَيْنِ. ثُمَّ لَمْ يُبَايِعْ أَحَدًا بَعْدُ حَتَّى يَسْأَلَهُ: أَعَبْدٌ هُوَ؟» — 'He bought him for two black slaves, and afterwards took no one's pledge until he had asked whether he was a slave.' Speaker: Jābir.",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 11/39",
+    "link": "https://shamela.ws/book/1711/2385",
+    "meaning": "Placed under the sale of animals for animals of the same kind in unequal number (two slaves for one is lawful). Not opened in full here beyond the heading.",
+    "bearing": "Supports the page's narrow point that Mohammed owned and exchanged slaves; it does not say whether the bought slave was freed."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I3323 (proposed)"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1755 (ʿAbd al-Bāqī); internal no. 46 of Kitāb al-Jihād",
+  "link": "https://shamela.ws/book/1727/4513",
+  "volume_page": "3/1375–1376",
+  "bab": "«باب التنفيل وفداء المسلمين بالأسارى»: editor-added (same in al-Nawawī 12/67).",
+  "collector_remark": "none.",
+  "matn_quoted": "«يَا سَلَمَةُ! هَبْ لِي الْمَرْأَةَ ... فَبَعَثَ بِهَا رَسُولُ اللَّهِ ﷺ إِلَى أَهْلِ مَكَّةَ فَفَدَى بِهَا نَاسًا مِنَ الْمُسْلِمِينَ كَانُوا أُسِرُوا بِمَكَّةَ» — '\"Salama, give me the woman\" ... and the Messenger of God sent her to the people of Mecca and ransomed with her some Muslims who had been taken captive in Mecca.' Speaker: Salama b. al-Akwaʿ.",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/68",
+    "link": "https://shamela.ws/book/1711/2636",
+    "meaning": "Shows the lawfulness of tanfīl, of ransoming, and of ransoming Muslim men with unbelieving women.",
+    "bearing": "Supports note 157: a captive given to Mohammed was used as ransom, not freed. It conflicts with al-Bidāya 5/218 (girl given to his uncle Ḥazn), which the note cites instead."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I3033"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "5978 = al-Bughā 5633; 5979 = al-Bughā 5634 (also 2620 in Kitāb al-Hiba, not opened here)",
+  "link": "https://shamela.ws/book/1673/6174 (Fatḥ 10/413) ; https://shamela.ws/book/735/9046 (al-Bughā 5634)",
+  "bab": "Kitāb al-Adab, «باب صلة الوالد المشرك» (5978) and «باب صلة المرأة أمها ولها زوج» (5979): al-Bukhārī's own headings.",
+  "collector_remark": "none by al-Bukhārī; the link to 60:8 is a remark of the narrator Sufyān b. ʿUyayna: «قال ابن عيينة: فأنزل الله تعالى فيها: لا ينهاكم الله عن الذين لم يقاتلوكم في الدين».",
+  "matn_quoted": "5978: «أَتَتْنِي أُمِّي رَاغِبَةً فِي عَهْدِ النَّبِيِّ ﷺ فَسَأَلْتُ النَّبِيَّ ﷺ: أَصِلُهَا؟ قَالَ: نَعَمْ» ('My mother came to me, wanting [my help], in the Prophet's time; I asked him: \"Shall I keep ties with her?\" He said: \"Yes\"'); 5979: «قَدِمَتْ أُمِّي وَهِيَ مُشْرِكَةٌ فِي عَهْدِ قُرَيْشٍ وَمُدَّتِهِمْ» ('my mother came while still a polytheist, during the treaty with Quraysh and its term'). Speaker: Asmāʾ bint Abī Bakr.",
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 10/413",
+    "link": "https://shamela.ws/book/1673/6174",
+    "meaning": "Refers to the full commentary in Kitāb al-Hiba; on «راغبة»: since the mother was a polytheist in the treaty period, it means wanting her daughter's support, not wanting Islam (al-Ṭībī, endorsed by Ibn Ḥajar).",
+    "bearing": "Supports the page's point that the occasion of 60:8 was a non-combatant relative during the truce with Quraysh; the Qur'anic link is the narrator Ibn ʿUyayna's, not Asmāʾ's."
+   }
+  ],
+  "note": "al-Qurṭubī (18/59) gives the occasion with «وقيل» from al-Māwardī and al-Ṭayālisī; al-Bukhārī is the stronger reference."
+ },
+ {
+  "item_ids": [
+   "I3175 (letter fn. 43)"
+  ],
+  "collection": "Mālik, al-Muwaṭṭaʾ; al-Shāfiʿī, Musnad (as cited in the letter)",
+  "numbers": "al-Muwaṭṭaʾ 617; Musnad al-Shāfiʿī 1008 (letter's numbers)",
+  "link": "not opened here",
+  "bab": "not checked",
+  "collector_remark": "not checked",
+  "matn_quoted": "«سُنُّوا بِهِمْ سُنَّةَ أَهْلِ الْكِتَابِ» — 'Treat them by the practice you follow with the People of the Book' (about the Magians).",
+  "commentary": [
+   {
+    "work": "Ibn Qudāma, al-Mughnī 9/212",
+    "link": "https://shamela.ws/book/8463/4126",
+    "meaning": "Cited as the proof that Magians, 'who have a semblance of a scripture', take the People of the Book's rule for jizya, with no known disagreement.",
+    "bearing": "Supports jizya from Magians; gives no ground for counting the Yazidis as Magians. Chain grading (the report is usually called munqaṭiʿ, Muḥammad b. ʿAlī from ʿUmar) not checked on a page here."
+   }
+  ]
+ }
+]

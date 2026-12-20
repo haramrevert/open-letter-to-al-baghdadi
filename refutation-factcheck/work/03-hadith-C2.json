@@ -1,0 +1,341 @@
+[
+ {
+  "items": [
+   "I2329",
+   "I2334",
+   "I2316",
+   "I2317"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1731 (ʿAbd al-Bāqī, sub-nos. 2-4)",
+  "link": "https://shamela.ws/book/1727/4462",
+  "bab": "باب تأمير الإمام الأمراء على البعوث، ووصيته إياهم بآداب الغزو وغيرها (Kitāb al-jihād wa-l-siyar, bāb 2): heading added by later editors, not by Muslim",
+  "collector_remark": "none (no grading); only isnād notes after the hadith: «وزاد إسحاق في آخر حديثه عن يحيى بن آدم قال: فذكرت هذا الحديث لمقاتل بن حيان ... حدثني مسلم بن هيصم عن النعمان بن مقرن عن النبي ﷺ نحوه» ('Isḥāq added ... Muqātil ibn Ḥayyān told me it from Muslim ibn Hayṣam from al-Nuʿmān ibn Muqarrin from the Prophet, similarly')",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/2605",
+    "work": "al-Nawawī, Sharḥ Muslim 12/37",
+    "meaning": "Lists as agreed points (فوائد مجمع عليها): تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة. Supports the note: ghulūl = theft from spoils is forbidden; mutilation graded disapproved; boys protected only when not fighting."
+   }
+  ],
+  "supports": "supports the page's use (note 102)"
+ },
+ {
+  "items": [
+   "I2352",
+   "I2353"
+  ],
+  "collection": "Ṣaḥīḥ Muslim (via al-Bayhaqī, al-Sunan al-kubrā no. 11179, 6/56, https://shamela.ws/book/7861/12898)",
+  "numbers": "Muslim 1780 (sub-nos. 84-86)",
+  "link": "https://shamela.ws/book/1727/4563 ; /4564 ; /4565",
+  "bab": "باب فتح مكة (Kitāb al-jihād wa-l-siyar, bāb 31): editor's heading",
+  "collector_remark": "Muslim: none. al-Bayhaqī: «أخرجه مسلم في الصحيح من حديث حماد بن سلمة وسليمان بن المغيرة، عن ثابت». Version 85 adds «احصدوهم حصدا» ('mow them down'); version 84: «فما شاء أحد منا أن يقتل أحدا إلا قتله» ('none of us wished to kill anyone without killing him').",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/2696",
+    "work": "al-Nawawī, Sharḥ Muslim 12/130",
+    "meaning": "On «احصدوهم حصدا»: «استدل بهذا من يقول إن مكة فتحت عنوة»; Mālik, Abū Ḥanīfa, Aḥmad and the majority hold it was taken by force (al-Shāfiʿī: by treaty). Undercuts the letter's use of the Mecca day as a model of mercy toward fighters; the safety was a conditional grant after the order to mow down Quraysh's levies."
+   }
+  ],
+  "supports": "supports the note's restriction (grant of safety to one city), and gives it more than it uses"
+ },
+ {
+  "items": [
+   "I2523",
+   "I2544",
+   "I2534"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4121 (Fatḥ/ʿAbd al-Bāqī) = 3895 (al-Bughā); also Muslim 1768",
+  "link": "https://shamela.ws/book/735/6189",
+  "bab": "باب مرجع النبي ﷺ من الأحزاب، ومخرجه إلى بني قريظة ومحاصرته إياهم (Kitāb al-maghāzī; al-Bukhārī's own heading)",
+  "collector_remark": "none; narrator's doubt kept: «وربما قال: بحكم الملك» ('and perhaps he said: by the King's judgment')",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4240",
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 7/412",
+    "meaning": "Cites a version: «حكم أن يقتل منهم كل من جرت عليه الموسى» ('he ruled that everyone on whom the razor had passed be killed'), the difference between المقاتلة and الذرية. Supports the note: a class of adult males, not named criminals."
+   },
+   {
+    "link": "https://shamela.ws/book/1673/4242",
+    "work": "Fatḥ al-Bārī 7/414",
+    "meaning": "Counts: 600 (Ibn Isḥāq, followed by Ibn ʿAbd al-Barr), 700 (Qatāda, mursal), 800-900 (al-Suhaylī), and Jābir's 400 (al-Tirmidhī). Supports the note's count discussion."
+   }
+  ],
+  "supports": "supports the page's use"
+ },
+ {
+  "items": [
+   "I2529",
+   "I2543",
+   "I2546"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4028 (Fatḥ) = 3804 (al-Bughā); Muslim 1766",
+  "link": "https://shamela.ws/book/735/6081",
+  "bab": "باب حديث بني النضير، ومخرج رسول الله ﷺ إليهم في دية الرجلين، وما أرادوا من الغدر برسول الله ﷺ (al-Bukhārī's own heading)",
+  "collector_remark": "In the heading: «قال الزهري عن عروة: كانت على رأس ستة أشهر من وقعة بدر قبل أحد ... وجعله ابن إسحاق بعد بئر معونة وأحد». No grading.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4160",
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 7/332",
+    "meaning": "'حتى حاربت قريظة' means Qurayẓa's support of the confederates in the Trench (بمظاهرتهم الأحزاب). Supports the note's 'best reply' (treaty breach)."
+   }
+  ],
+  "supports": "supports the page's use"
+ },
+ {
+  "items": [
+   "I2508",
+   "I2516"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4037 (Fatḥ) = 3811 (al-Bughā); Muslim 1801",
+  "link": "https://shamela.ws/book/735/6089",
+  "bab": "باب قتل كعب بن الأشرف (Kitāb al-maghāzī, bāb 15; al-Bukhārī's heading). The same hadith appears under Kitāb al-jihād headings الفتك بأهل الحرب and الكذب في الحرب (per Ibn Ḥajar).",
+  "collector_remark": "none (transmission remarks of Sufyān inside the report only)",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4165",
+    "work": "Fatḥ al-Bārī 7/337",
+    "meaning": "Kaʿb «كان يهجو رسول الله ﷺ ويحرض عليه كفار قريش» (satire and incitement)."
+   },
+   {
+    "link": "https://shamela.ws/book/1673/4168",
+    "work": "Fatḥ al-Bārī 7/340",
+    "meaning": "«وصنيع المصنف في الجهاد يعطي أن كعبا كان محاربا» ('al-Bukhārī's headings in Jihād show he treated Kaʿb as a combatant'); also cites al-Suhaylī: killing a treaty-holder who insults the Lawgiver. Undercuts the note's 'adhā ... not fighting'."
+   }
+  ],
+  "supports": "undercuts the note's claim that the reason was not fighting"
+ },
+ {
+  "items": [
+   "I2509",
+   "I2516"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4039 (Fatḥ) = 3813 (al-Bughā); short version 4038 = 3812",
+  "link": "https://shamela.ws/book/735/6092",
+  "bab": "باب قتل أبي رافع عبد الله بن أبي الحقيق، ويقال سلام بن أبي الحقيق، كان بخيبر، ويقال في حصن له بأرض الحجاز. وقال الزهري: هو بعد كعب بن الأشرف (al-Bukhārī's heading)",
+  "collector_remark": "none beyond the heading",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4171",
+    "work": "Fatḥ al-Bārī 7/343",
+    "meaning": "On «يؤذي رسول الله ﷺ ويعين عليه»: from ʿUrwa, he helped Ghaṭafān and other Arab polytheists with much money against Mohammed. Undercuts 'not fighting'."
+   }
+  ],
+  "supports": "partly undercuts the note"
+ },
+ {
+  "items": [
+   "I2542",
+   "I2550"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4372 (Fatḥ) = 4114 (al-Bughā); Muslim 1764",
+  "link": "https://shamela.ws/book/735/6446",
+  "bab": "باب وفد بني حنيفة، وحديث ثمامة بن أثال (al-Bukhārī's heading)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4436",
+    "work": "Fatḥ al-Bārī 8/89",
+    "meaning": "Among its lessons: «وأسر من وجد منهم، والتخيير بعد ذلك في قتله أو الإبقاء عليه» ('the choice afterwards between killing the captive or sparing him'). Thumāma's own «إن تقتلني تقتل ذا دم». Supports the note's general point (killing was an option) while the release supports the letter's mercy theme."
+   }
+  ],
+  "supports": "supports the page's use (as counter-example on the other side)"
+ },
+ {
+  "items": [
+   "I2538",
+   "I2548"
+  ],
+  "collection": "Sunan al-Tirmidhī",
+  "numbers": "1582 (Shākir 4/144-145)",
+  "link": "https://shamela.ws/book/1435/2758",
+  "bab": "باب ما جاء في النزول على الحكم (al-Tirmidhī's heading)",
+  "collector_remark": "«وفي الباب عن أبي سعيد، وعطية القرظي. هذا حديث حسن صحيح» ('this is a ḥasan ṣaḥīḥ hadith'); al-Albānī (Shamela annotation): صحيح",
+  "commentary": [
+   {
+    "link": "not located in this pass",
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī, on no. 1582",
+    "meaning": "not read"
+   }
+  ],
+  "supports": "supports the page's use (count of 400)"
+ },
+ {
+  "items": [
+   "I2541",
+   "I2549",
+   "I2474"
+  ],
+  "collection": "Sunan Abī Dāwūd (ed. al-Arnaʾūṭ)",
+  "numbers": "2686 (4/322)",
+  "link": "https://shamela.ws/book/117359/2211",
+  "bab": "باب في قتل الأسير صبرا (Abū Dāwūd's heading)",
+  "collector_remark": "none after 2686 (the remark on the page on Ibn Khaṭal belongs to the preceding hadith). Editor al-Arnaʾūṭ: «إسناده صحيح»; his note defines صبرا: «كل من قتل في غير معركة ولا حرب ولا خطأ فإنه قتل صبر».",
+  "commentary": [
+   {
+    "link": "not located in this pass",
+    "work": "ʿAwn al-maʿbūd on 2686",
+    "meaning": "not read"
+   }
+  ],
+  "supports": "supports the page's use: Abū Dāwūd files ʿUqba's killing under 'killing the captive in custody'"
+ },
+ {
+  "items": [
+   "I2540",
+   "I2549"
+  ],
+  "collection": "Sunan Abī Dāwūd (ed. al-Arnaʾūṭ)",
+  "numbers": "4404 (6/456)",
+  "link": "https://shamela.ws/book/117359/3695",
+  "bab": "باب في الغلام يصيب الحد (Kitāb al-ḥudūd; Abū Dāwūd's heading)",
+  "collector_remark": "none; al-Arnaʾūṭ: «إسناده صحيح», quoting al-Tirmidhī: «والعمل على هذا عند بعض أهل العلم: أنهم يرون الإنبات بلوغاً»",
+  "commentary": [
+   {
+    "link": "not located in this pass",
+    "work": "ʿAwn al-maʿbūd on 4404",
+    "meaning": "not read"
+   }
+  ],
+  "supports": "supports the page's use; note that Abū Dāwūd files it under ḥudūd (age of liability), not war"
+ },
+ {
+  "items": [
+   "I2502",
+   "I2503",
+   "I2514"
+  ],
+  "collection": "Sunan Abī Dāwūd (ed. al-Arnaʾūṭ)",
+  "numbers": "3006 (4/620-621)",
+  "link": "https://shamela.ws/book/117359/2508",
+  "bab": "باب في حكم أرض خيبر (Kitāb al-kharāj; Abū Dāwūd's heading)",
+  "collector_remark": "none; Ḥammād ibn Salama's hedge «أحسبه عن نافع» in the chain; al-Arnaʾūṭ: «إسناده صحيح», notes al-Bukhārī cites it muʿallaq after no. 2730s",
+  "commentary": [
+   {
+    "link": "not located in this pass",
+    "work": "ʿAwn al-maʿbūd on 3006",
+    "meaning": "not read"
+   }
+  ],
+  "supports": "supports the fact of the killing; the reason (breach of surrender terms) is in the fuller version, Ibn Ḥibbān 5199"
+ },
+ {
+  "items": [
+   "I2505",
+   "I2506",
+   "I2507",
+   "I2517"
+  ],
+  "collection": "Ṣaḥīḥ Ibn Ḥibbān (al-Iḥsān, ed. al-Arnaʾūṭ)",
+  "numbers": "5199 (11/607-609)",
+  "link": "https://shamela.ws/book/1729/7732 ; /7733 ; /7734",
+  "bab": "Ibn Ḥibbān's own heading (al-Iḥsān keeps it): «ذكر خبر ثالث يصرح بأن الزجر عن المخابرة والمزارعة اللتين نهى عنهما إنما زجر عنه إذا كان على شرط مجهول» (he uses it for share-cropping, not war)",
+  "collector_remark": "none beyond the heading; inside the report the reason: «للنكث الذي نكثوه»; al-Arnaʾūṭ: «إسناده صحيح»",
+  "commentary": [
+   {
+    "link": "none",
+    "work": "no classical commentary on Ibn Ḥibbān",
+    "meaning": "n/a"
+   }
+  ],
+  "supports": "supports the torture point; its stated reason (breach) should be reported (I2510)"
+ },
+ {
+  "items": [
+   "I2365",
+   "I2372",
+   "I2363",
+   "I2386",
+   "I2394",
+   "I2380"
+  ],
+  "collection": "al-Bayhaqī, al-Sunan al-kubrā (Dār al-Kutub al-ʿIlmiyya); athar of Abū Bakr",
+  "numbers": "18148 (Mālik route), 18149 (Yazīd b. Abī Mālik), 18150 (Ibn Isḥāq ← Ṣāliḥ b. Kaysān), 18151 (Muḥammad b. Jaʿfar b. al-Zubayr's explanation); 9/152-153 (Hyderabad 9/89-90)",
+  "link": "https://shamela.ws/book/7861/20649 ; /20650 ; /20651",
+  "bab": "باب ترك قتل من لا قتال فيه من الرهبان والكبير وغيرهما (al-Bayhaqī's heading)",
+  "collector_remark": "After 18148: «وروينا في حديث الزهري، عن سعيد بن المسيب، عن أبي بكر الصديق ... كما مضى في مسألة التحريق» ('we have also related it via al-Zuhrī from Saʿīd ibn al-Musayyab from Abū Bakr'). No grading. 18151 cites Q 2:190 as the reason deacons are killed: they fight.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1722/1908",
+    "work": "Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (on the Muwaṭṭaʾ version)",
+    "meaning": "Explains the deacons' killing: «وفيهم الرأي والمكيدة والعون»; quotes ʿAbd al-Razzāq: «الذين فحصوا عن رؤوسهم الشمامسة»."
+   },
+   {
+    "link": "https://shamela.ws/book/1218/6812",
+    "work": "Ḥallāq, editor of al-Shawkānī's Nayl al-awṭār 14/120",
+    "meaning": "Grades the Mālik route weak (broken)."
+   }
+  ],
+  "supports": "supports the note that every route is broken; the number of routes should also be reported (I2362)"
+ },
+ {
+  "items": [
+   "I2373",
+   "I2383"
+  ],
+  "collection": "Mālik, al-Muwaṭṭaʾ (riwāyat Yaḥyā, ed. al-Aʿẓamī)",
+  "numbers": "1627 (3/635-636); ʿAbd al-Bāqī Kitāb al-jihād no. 10 (2/447)",
+  "link": "https://shamela.ws/book/28107/2044",
+  "bab": "النهي عن قتل النساء والولدان في الغزو (Mālik's chapter)",
+  "collector_remark": "none; narrator's «فزعموا»",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1722/1908",
+    "work": "al-Istidhkār 5/29",
+    "meaning": "see above"
+   }
+  ],
+  "supports": "supports the note"
+ },
+ {
+  "items": [
+   "I2388"
+  ],
+  "collection": "Aḥmad b. ʿAlī al-Marwazī, Musnad Abī Bakr",
+  "numbers": "21 (pp. 69-72)",
+  "link": "https://shamela.ws/book/13156/27 ; /28",
+  "bab": "ابن عمر عن أبي بكر",
+  "collector_remark": "none; chain via Kawthar b. Ḥakīm ← Nāfiʿ ← Ibn ʿUmar (not graded on the page)",
+  "commentary": [],
+  "supports": "supports the note (no 'deacons' in this version)"
+ },
+ {
+  "items": [
+   "I2340",
+   "I2343",
+   "I2355",
+   "I2356"
+  ],
+  "collection": "Ibn Abī Shayba, al-Muṣannaf",
+  "numbers": "33276-33277 (al-Ḥūt 6/498); 35496 (al-Shathrī 18/418)",
+  "link": "https://shamela.ws/book/9944/37759 ; /37760 ; https://shamela.ws/book/333/40754",
+  "bab": "باب في الإجهاز على الجرحى واتباع المدبر (al-Ḥūt ed.)",
+  "collector_remark": "none by Ibn Abī Shayba; al-Shathrī editors: «مرسل؛ عبيد الله بن عبد الله بن عتبة ليس صحابيا»; the ʿUbayd Allāh link is bracketed and missing in three MSS",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/8463/3909",
+    "work": "Ibn Qudāma, al-Mughnī 8/533 (rebels' chapter)",
+    "meaning": "Uses ʿAlī's Camel version (and a Prophetic report via Ibn Masʿūd) for rebels only. Supports the note."
+   }
+  ],
+  "supports": "supports the note"
+ },
+ {
+  "items": [
+   "I2569",
+   "I2570"
+  ],
+  "collection": "Ibn ʿAbd al-Barr, al-Istīʿāb (ed. al-Bajāwī), report of Yazīd b. al-Aṣamm",
+  "numbers": "2/811-812",
+  "link": "https://shamela.ws/book/12288/812 ; /813",
+  "bab": "biography of al-ʿAbbās",
+  "collector_remark": "none (no grading); mursal (Yazīd is a Successor)",
+  "commentary": [],
+  "supports": "supports the letter's sentence; mursal"
+ }
+]

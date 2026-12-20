@@ -1,0 +1,3462 @@
+[
+ {
+  "id": "I1332",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "The verdict holds (both drifts are in the English only; the Arabic fn. 3 has the Majmūʿ wording). But the body's opening claim that 'both changes suit the letter's time-bound reading' is not shown for the first change: 'as a sign of the Final Hour' does not make the report time-bound. Only the future tense 'will come' could be read so.",
+    "proposed_change": "Replace 'The English renders the report loosely, and both changes suit the letter's time-bound reading.' with 'The English renders the report loosely.'"
+   }
+  ]
+ },
+ {
+  "id": "I1333",
+  "ok": true
+ },
+ {
+  "id": "I1334",
+  "ok": true
+ },
+ {
+  "id": "I1335",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Unsupported inference: nothing on the page shows that 'as a sign of the Final Hour' serves a time-bound reading; the letter's time-bound claim rests on its own argument (preface), not on this rendering.",
+    "proposed_change": "See I1332: drop 'and both changes suit the letter's time-bound reading'."
+   }
+  ]
+ },
+ {
+  "id": "I1336",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Lisān al-ʿArab 15/425 (https://shamela.ws/book/1687/8032) confirms the gloss: «وَيُقَالُ: إِنَّ بَيْنَ يَدَيِ السَّاعَةِ أَهْوالًا أَي قُدَّامَها» ('before the Hour there are terrors, that is, ahead of it'). The same page also gives «يَثُور الرَّهَجُ بَيْنَ يَدي الْمَطَرِ» (dust rises ahead of the rain), i.e. the phrase is used for what comes just before and heralds a thing (cf. Q 34:46 نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ). So 'as a sign of the Final Hour' is a loose paraphrase rather than a wrong one; 'ahead of the Hour' is the exact sense. The note's 'not' is slightly too strong.",
+    "proposed_change": "Replace \"means 'ahead of the Hour', in the period running up to it, not 'as a sign of the Final Hour'.\" with \"means 'ahead of the Hour', in the period running up to it (Lisān al-ʿArab 15/425: «إِنَّ بَيْنَ يَدَيِ السَّاعَةِ أَهْوالًا أَي قُدَّامَها»). 'As a sign of the Final Hour' is a paraphrase that loses the time span.\" Add source: Ibn Manẓūr, Lisān al-ʿArab 15/425 (shamela.ws/book/1687/8032)."
+   }
+  ]
+ },
+ {
+  "id": "I1337",
+  "ok": true
+ },
+ {
+  "id": "I1338",
+  "ok": true
+ },
+ {
+  "id": "I1339",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "وجُعِلَ is past passive; 'have been placed' is right. Note the Musnad (Risāla 9/126 no. 5115) and al-Bukhārī's taʿlīq read الذِّلَّة, Majmūʿ 28/270 reads الذُّلّ; the letter follows the Majmūʿ. Rendering is fine.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1340",
+  "ok": true
+ },
+ {
+  "id": "I1341",
+  "ok": true
+ },
+ {
+  "id": "I1342",
+  "ok": true
+ },
+ {
+  "id": "I1343",
+  "ok": true
+ },
+ {
+  "id": "I1344",
+  "ok": true
+ },
+ {
+  "id": "I1345",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Agent 2: the hadith wording is unchanged, but inside the quotation marks the letter adds «والحديث» before Ibn Taymiyya's «رواه أحمد», and then adds its own grading «والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف». 'Keeps Ibn Taymiyya's wording unchanged' is true of the hadith, not of the whole quoted passage.",
+    "proposed_change": "Replace 'The Arabic footnote keeps Ibn Taymiyya's wording unchanged' with 'The Arabic footnote keeps the wording of the report as Ibn Taymiyya gives it'."
+   }
+  ]
+ },
+ {
+  "id": "I1346",
+  "ok": true
+ },
+ {
+  "id": "I1347",
+  "ok": true
+ },
+ {
+  "id": "I1348",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Title 'three critics graded it acceptable' and the frame 'Against them, Ibn Ḥajar' set Ibn Ḥajar on the weak side. On the page (Fatḥ 6/98, https://shamela.ws/book/1673/3292) he says only that Ibn Thawbān is «مُخْتَلَفٌ فِي تَوْثِيقِهِ» (disputed) and that Abū Munīb's name is unknown (not that he is unknown), and in the same sentence grades the mursal corroboration ḥasan. Al-Baṣṣāra (Anīs al-sārī 7/4978, https://shamela.ws/book/14317/4969) records that Ibn Ḥajar elsewhere says of Abū Dāwūd's version from this same chain «أخرجه أبو داود بسند حسن» (Fatḥ, Kitāb al-libās, bāb al-qabāʾ; Salafiyya page not located). So Ibn Ḥajar is a fourth favourable voice, not an opponent. The real weak side is the modern editors of the Risāla Musnad (al-Arnaʾūṭ et al., 9/123 and 9/126: «إسناده ضعيف»), which is the edition the letter's '2/50' points to. The verdict 'one-sided' stands, but the letter's grading is not unsupported; it matches the editors of the very edition it cites.",
+    "proposed_change": "Replace 'Against them, Ibn Ḥajar, Fatḥ al-bārī 6/98: ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability, and Abū Munīb's name is not known'.' with 'Ibn Ḥajar, Fatḥ al-bārī 6/98, notes that ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability, and Abū Munīb's name is not known', and elsewhere calls Abū Dāwūd's version from this chain ḥasan (as cited in Anīs al-sārī 7/4978). The weak grading the letter gives is that of the modern editors of the Musnad (Risāla ed. 9/123, 9/126: «إسناده ضعيف»).' Replace 'Ibn Ḥajar, who weakens the main chain, also gives' with 'Ibn Ḥajar also gives'."
+   }
+  ]
+ },
+ {
+  "id": "I1349",
+  "ok": true
+ },
+ {
+  "id": "I1350",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The note faults the letter for 'leaving out the favourable gradings' but does not say that «وإسناده ضعيف» is the verdict of the Risāla Musnad editors (9/126 no. 5115, https://shamela.ws/book/25794/4005; 9/123 no. 5114 «إسناده ضعيف على نكارة في بعض ألفاظه»), i.e. the edition behind the letter's own citation. Fair treatment requires naming the critic on the letter's side too.",
+    "proposed_change": "After the first sentence add: 'The letter's «وإسناده ضعيف» does match the modern editors of the Musnad it cites (Risāla ed. 9/123 and 9/126, nos. 5114–5115).'"
+   }
+  ]
+ },
+ {
+  "id": "I1351",
+  "ok": true
+ },
+ {
+  "id": "I1352",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Al-Dhahabī's «إسناده صالح» is taken second-hand from al-Baṣṣāra (modern compiler); he gives no reference for it on the page except that al-Dhahabī transmits the report in Siyar aʿlām al-nubalāʾ 15/509. The original page was not read. 'Ṣāliḥ' is the lower acceptable grade; 'sound enough' is a fair rendering.",
+    "proposed_change": "Write 'al-Dhahabī (as reported by al-Baṣṣāra; the report is in Siyar 15/509)'. Original page: not verified."
+   }
+  ]
+ },
+ {
+  "id": "I1353",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Same passage cited three ways in one note: 1/269–270 (para 1), 1/268–269 (para 4 and sources). The grading «وهذا إسناد جيد» is on 1/269 (https://shamela.ws/book/11620/258); the chain starts 1/268, Abū Munīb is on 1/270 (https://shamela.ws/book/11620/259).",
+    "proposed_change": "Use 'Iqtiḍāʾ 1/268–270 (ed. al-ʿAql)' everywhere, and add the links shamela.ws/book/11620/258 and /259 to the sources entry."
+   }
+  ]
+ },
+ {
+  "id": "I1354",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Al-ʿIrāqī's «سنده صحيح» is taken from al-Baṣṣāra, who cites al-Ḥaddād's compilation of al-ʿIrāqī's takhrīj of the Iḥyāʾ (2/676). Not read at source; and the Iḥyāʾ cites the hadith for «من تشبه بقوم» or the sword wording is not shown.",
+    "proposed_change": "Write 'al-ʿIrāqī (Takhrīj aḥādīth al-Iḥyāʾ, as cited by al-Baṣṣāra)'."
+   }
+  ]
+ },
+ {
+  "id": "I1355",
+  "ok": true
+ },
+ {
+  "id": "I1356",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Wording correct, but 'Abū Munīb's name is not known' is not a weakening: it says his name is unknown, not that he is an unknown narrator (al-ʿIjlī calls him thiqa; Ibn Ḥibbān lists him in al-Thiqāt; al-Dhahabī al-Kāshif and Ibn Ḥajar al-Taqrīb call him reliable, per Anīs al-sārī 7/4978 fn 3). Presenting it as a charge 'against' the report overstates.",
+    "proposed_change": "See I1348."
+   }
+  ]
+ },
+ {
+  "id": "I1357",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Correct that al-Bukhārī suspends it with «وَيُذْكَرُ» (https://shamela.ws/book/735/4685). But in the method Ibn Ḥajar himself describes, ṣīghat al-tamrīḍ means al-Bukhārī does not vouch for it by his own standard, not that he judges it weak. 'Weakening formula' is the usual label; 'the passive formula yudhkaru, by which he does not vouch for it' is more exact.",
+    "proposed_change": "Replace 'with the weakening formula yudhkaru' with 'with the passive formula yudhkaru, by which he does not vouch for it'."
+   }
+  ]
+ },
+ {
+  "id": "I1358",
+  "ok": true
+ },
+ {
+  "id": "I1359",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The letter reads 'Go, for you are free!' (en_text.md). The note drops 'for' inside quotation marks.",
+    "proposed_change": "Replace 'Go, you are free' with 'Go, for you are free'."
+   }
+  ]
+ },
+ {
+  "id": "I1360",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'Relies on weaker reports elsewhere' is asserted with no grading in this note. The ṭulaqāʾ report (al-Bayhaqī, al-Sunan al-kubrā 9/118) comes through Ibn Isḥāq without a connected chain; Nuʿaym's black-banners report (Fitan no. 573, 1/210) is mawqūf on ʿAlī with Ibn Lahīʿa and Rishdīn. The comparison needs those gradings or a cross-reference to the notes that give them.",
+    "proposed_change": "Add after the parenthesis: '(graded in the notes on §15 and on the black banners)'; or give the gradings: 'the ṭulaqāʾ report has no connected chain (al-Bayhaqī 9/118 via Ibn Isḥāq); the black-banners report is a saying of ʿAlī through Ibn Lahīʿa and Rishdīn ibn Saʿd (Nuʿaym, al-Fitan no. 573)'."
+   }
+  ]
+ },
+ {
+  "id": "I1361",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Quote verified on page. The page vocalises بِإِسْنَادِ حَسَنٍ; the note writes بِإِسْنَادٍ حَسَنٍ (vocalisation only, Arabic quotation should follow the page). Also the sentence starts 'Ibn Ḥajar, who weakens the main chain': overstated (see I1348).",
+    "proposed_change": "Restore the page vocalisation بِإِسْنَادِ حَسَنٍ; drop 'who weakens the main chain'."
+   }
+  ]
+ },
+ {
+  "id": "I1362",
+  "ok": true
+ },
+ {
+  "id": "I1363",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'Musnad 2/50' is the Maymaniyya page; the link opens the Risāla edition 9/126 no. 5115, whose editors grade the chain weak.",
+    "proposed_change": "Write 'Musnad 2/50 (Maymaniyya) = Risāla ed. 9/126, no. 5115 (shamela.ws/book/25794/4005)'."
+   }
+  ]
+ },
+ {
+  "id": "I1364",
+  "ok": true
+ },
+ {
+  "id": "I1365",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Ibn Taymiyya cites Ibn Maʿīn, Abū Zurʿa and Aḥmad ibn ʿAbd Allāh (al-ʿIjlī) for 'no harm in him', and adds Duḥaym (thiqa) and Abū Ḥātim (mustaqīm al-ḥadīth), Iqtiḍāʾ 1/269 (https://shamela.ws/book/11620/258).",
+    "proposed_change": "Replace \"Ibn Thawbān 'no harm in him' for Ibn Maʿīn and Abū Zurʿa\" with \"Ibn Thawbān 'no harm in him' for Ibn Maʿīn, Abū Zurʿa and al-ʿIjlī, reliable for Duḥaym\"."
+   }
+  ]
+ },
+ {
+  "id": "I1366",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "«هو ثقة وما علمت أحدا ذكره بسوء» (Iqtiḍāʾ 1/270, https://shamela.ws/book/11620/259): the edition has no quotation marks; 'and I know no one who spoke ill of him' may be Ibn Taymiyya's own words after quoting al-ʿIjlī. The note's wording leaves the speaker open, which is acceptable.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1367",
+  "ok": true
+ },
+ {
+  "id": "I1368",
+  "ok": true
+ },
+ {
+  "id": "I1369",
+  "ok": true
+ },
+ {
+  "id": "I1370",
+  "ok": true
+ },
+ {
+  "id": "I1371",
+  "ok": true
+ },
+ {
+  "id": "I1372",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "See I1353: page span inconsistent and no link.",
+    "proposed_change": "Ibn Taymiyya, Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/268–270 (ed. al-ʿAql) (shamela.ws/book/11620/257–259)."
+   }
+  ]
+ },
+ {
+  "id": "I1373",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Section verdict s1 is consistent with the notes, with two refinements. (1) The list before the reported formula is al-Juwaynī's abridgement of al-Ustādh's forty qualities (al-Burhān 2/869 §1483), see I1417. (2) 'Raises the bar to the conditions of ijtihād': the Arabic summary (p23-33 line 73: «إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول») matches the uṣūl usage in which the mufti is the mujtahid; al-Juwaynī's own chosen view is still a mujtahid standard, only lighter on hadith and memory. 'Raises the bar' overstates the gap.",
+    "proposed_change": "Replace \"The Arabic summary then raises the bar to 'the conditions of ijtihad', the mujtahid's level\" with \"The Arabic summary then states the bar as 'the conditions of ijtihad', as the uṣūl books do for the mufti\"."
+   }
+  ]
+ },
+ {
+  "id": "I1374",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "The letter cites al-Mustaṣfā 1/342 in §2 (EN p7; AR p01-11 line 37) only for the mufti's list of disciplines, which the note itself calls fair. The 'entire Qur'an and Hadith' phrase the note sets against it is in §1 (EN p3), a different point, and even there the preceding English sentence and the Arabic limit it to the topic: «دون إحاطةٍ بكل ما جاء في الكتاب والسنة عن الموضوع» / 'everything that the Qur'an and Hadith teach related to that matter'. Al-Ghazālī's lightening (500 verses of rulings, known by location, https://shamela.ws/book/5459/340) is not the opposite of 'consider all the texts on the matter'; on p. 342 he still requires that the mujtahid can find «الآية المحتاج إليها وقت الحاجة». So 'cited for the opposite of its point' is overstated. What holds: the chapter lowers the bar for the mufti (500 verses, partial ijtihād, pp. 344–345), which the letter does not mention, and the loose English 'entire Qur'an and Hadith' asks more than al-Ghazālī.",
+    "proposed_change": "Replace 'Accurate citation, cited for the opposite of its point.' with 'Accurate citation; the chapter it cites sets a lighter bar than the letter's English suggests.' Replace 'One nuance cuts against the executive summary' with 'One nuance cuts against the English of §1'. Replace the closing two sentences with: 'The English of §1 asks for 'the entire Qur'an and Hadith' (the Arabic, more exactly, for everything the Book and Sunna say on the topic). The authority the letter cites asks for about five hundred verses of rulings, known well enough to find them when needed.'"
+   }
+  ]
+ },
+ {
+  "id": "I1375",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1374: overstated.",
+    "proposed_change": "See I1374."
+   }
+  ]
+ },
+ {
+  "id": "I1376",
+  "ok": true
+ },
+ {
+  "id": "I1377",
+  "ok": true
+ },
+ {
+  "id": "I1378",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'Executive summary' is unclear: the phrase quoted is in §1 of the letter's English (en_text.md line 8), not in an executive summary.",
+    "proposed_change": "See I1374."
+   }
+  ]
+ },
+ {
+  "id": "I1379",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Quote verified verbatim on p. 342; no link in the body. The sentence goes on «عَنْ ظَهْرِ قَلْبِهِ بَلْ أَنْ يَكُونَ عَالِمًا بِمَوَاضِعِهَا بِحَيْثُ يَطْلُبُ فِيهَا الْآيَةَ الْمُحْتَاجَ إلَيْهَا وَقْتَ الْحَاجَةِ» (but he must know where they are, so as to look up the verse he needs when he needs it); the translation 'memorising them is not required' is accurate for the cut, but the condition after it belongs in the English to avoid overstating the lightening.",
+    "proposed_change": "Add link (shamela.ws/book/5459/340) and extend the English: '...second, memorising them is not required [only knowing where they are, so that he can find the verse he needs when he needs it]'."
+   }
+  ]
+ },
+ {
+  "id": "I1380",
+  "ok": true
+ },
+ {
+  "id": "I1381",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Quote starts at the foot of p. 344 and ends on p. 345 (https://shamela.ws/book/5459/342 and /343). Translation accurate; «منصبا لا يتجزأ» = 'a rank that cannot be divided' is good.",
+    "proposed_change": "Replace 'p. 345' with 'pp. 344–345'."
+   }
+  ]
+ },
+ {
+  "id": "I1382",
+  "ok": true
+ },
+ {
+  "id": "I1383",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The English phrase is real (en_text.md line 8), but the Arabic of the same sentence limits it to the topic («عن الموضوع»), and so does the preceding English sentence ('related to that matter'). Set against al-Ghazālī's 500 verses it compares two different things (consulting all texts on one question vs. the mujtahid's general knowledge).",
+    "proposed_change": "See I1374."
+   }
+  ]
+ },
+ {
+  "id": "I1384",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "See I1383.",
+    "proposed_change": "See I1374."
+   }
+  ]
+ },
+ {
+  "id": "I1385",
+  "ok": true
+ },
+ {
+  "id": "I1386",
+  "ok": true
+ },
+ {
+  "id": "I1387",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link in the sources entry.",
+    "proposed_change": "Add (shamela.ws/book/5459/342; /343)."
+   }
+  ]
+ },
+ {
+  "id": "I1388",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The letter cites three verses together for its method (EN p6, en_text.md line 47; AR p01-11 line 33): Q 2:85 and Q 5:13, both addressed to the People of the Book, and Q 15:91. The note faults only 15:91 for being 'turned from Jews and Christians against Muslims'; the same would apply to 2:85 and 5:13, which the refutation lets pass. Using a verse about earlier communities as a warning to Muslims is ordinary exegetical practice, and the refutation itself argues in the note on Q 24:55 that the mufassirūn apply verses beyond their first addressees. The fair point is narrower: the verse is about people who rejected the Qur'an, and the letter uses it by analogy as a rule of method without saying so.",
+    "proposed_change": "Retitle: 'Q 15:91: a verse about rejecters of the Qur'an, used by analogy'. Replace 'The letter turns it into a rule of method against Muslim jurists who quote verses selectively.' with 'The letter uses it, with 2:85 and 5:13, which are also about the People of the Book, by analogy as a rule of method for Muslim jurists. That is a common way to use such verses, but it is an extension, not what the verse says.'"
+   }
+  ]
+ },
+ {
+  "id": "I1389",
+  "ok": true
+ },
+ {
+  "id": "I1390",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The use is not [supported]' is stronger than the evidence; see I1388.",
+    "proposed_change": "See I1388."
+   }
+  ]
+ },
+ {
+  "id": "I1391",
+  "ok": true
+ },
+ {
+  "id": "I1392",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "On Lisān 15/68 (https://shamela.ws/book/1687/7680) the two phrases belong to different speakers: «جَزَّؤُوهُ أَجْزَاءً» is in Ibn ʿAbbās's hadith; «آمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» is al-Layth's gloss. But the whole statement is Ibn ʿAbbās's in al-Bukhārī no. 4705 (al-Bughā 4428), Kitāb al-Tafsīr, bāb «الذين جعلوا القرآن عضين»: «هُمْ أَهْلُ الْكِتَابِ، جَزَّءُوهُ أَجْزَاءً، فَآمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» (Fatḥ 8/382, https://shamela.ws/book/1673/4729). So the attribution is right, but not on the page cited, and al-Bukhārī is the stronger source.",
+    "proposed_change": "Replace the Lisān 15/68 citation for this quotation with al-Bukhārī: 'Ibn ʿAbbās, in al-Bukhārī no. 4705 (al-Bughā 4428): «هُمْ أَهْلُ الْكِتَابِ، جَزَّءُوهُ أَجْزَاءً، فَآمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» (\"they are the People of the Book; they split it into parts, believed in some of it and disbelieved in some\")'; keep Lisān for the lexical sense. Add source: Fatḥ al-bārī 8/382 (shamela.ws/book/1673/4729)."
+   }
+  ]
+ },
+ {
+  "id": "I1393",
+  "ok": true
+ },
+ {
+  "id": "I1394",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "On Lisān 13/516 (https://shamela.ws/book/1687/7077) «كَذِبًا وَسِحْرًا وَشِعْرًا وَكَهَانَةً» belongs to the FIRST derivation (ʿiḍa from ʿiḍwa, 'to divide': they divided their sayings about the Qur'an, calling it lies, sorcery, poetry, soothsaying). The second derivation (from ʿiḍha, al-Farrāʾ) glosses ʿiḍūn as sorcery. The note assigns the phrase to the wrong derivation. The conclusion (non-Muslim rejecters on either derivation) still holds.",
+    "proposed_change": "Replace 'A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an «كذبا وسحرا وشعرا وكهانة» (\"lies, sorcery, poetry and soothsaying\", 13/516).' with 'Lisan 13/516 gives two derivations: from ʿiḍwa (a part), applied to those who divided their sayings about the Qur'an and called it «كَذِبًا وَسِحْرًا وَشِعْرًا وَكَهَانَةً» (\"lies, sorcery, poetry and soothsaying\"), and from ʿiḍha (sorcery), as al-Farrāʾ reads it.'"
+   }
+  ]
+ },
+ {
+  "id": "I1395",
+  "ok": true
+ },
+ {
+  "id": "I1396",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "See I1388.",
+    "proposed_change": "See I1388."
+   }
+  ]
+ },
+ {
+  "id": "I1397",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page links in sources entry.",
+    "proposed_change": "Add shamela.ws/book/1687/7680 (15/68), /6394 (12/481), /7077 (13/516)."
+   }
+  ]
+ },
+ {
+  "id": "I1398",
+  "ok": true
+ },
+ {
+  "id": "I1399",
+  "ok": true
+ },
+ {
+  "id": "I1400",
+  "ok": true
+ },
+ {
+  "id": "I1401",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Body links /430 (p. 341), sources /431 (p. 342); both correct, give both.",
+    "proposed_change": "Sources: 'shamela.ws/book/8180/306, /430–431'."
+   }
+  ]
+ },
+ {
+  "id": "I1402",
+  "ok": true
+ },
+ {
+  "id": "I1403",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Gloss confirmed by Lisān al-ʿArab 4/80 (https://shamela.ws/book/1687/2040): «وجاؤوا عَلَى بَكْرَةِ أَبيهم إِذا جاؤوا جَمِيعًا عَلَى آخِرِهِمْ؛ وَقَالَ الأَصمعي: جاؤوا عَلَى طَرِيقَةٍ وَاحِدَةٍ؛ وَقَالَ أَبو عمرو: جاؤوا بأَجمعهم». 'Stronger than the English' is marginal: the English already says 'universal consensus among all usul scholars'.",
+    "proposed_change": "Replace 'The Arabic idiom is stronger than the English:' with 'The Arabic idiom says the same as the English, more emphatically:' and add the source 'Ibn Manẓūr, Lisān al-ʿArab 4/80 (shamela.ws/book/1687/2040)'."
+   }
+  ]
+ },
+ {
+  "id": "I1404",
+  "ok": true
+ },
+ {
+  "id": "I1405",
+  "ok": true
+ },
+ {
+  "id": "I1406",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Only one Ḥanafī text is shown (Ibn al-Humām with Ibn Amīr Ḥājj, 3/3, https://shamela.ws/book/21605/652). 'The Ḥanafī uṣūl works' generalises from one.",
+    "proposed_change": "Replace 'The Ḥanafī uṣūl works put' with 'Later Ḥanafī uṣūl, as codified by Ibn al-Humām, puts'."
+   }
+  ]
+ },
+ {
+  "id": "I1407",
+  "ok": true
+ },
+ {
+  "id": "I1408",
+  "ok": true
+ },
+ {
+  "id": "I1409",
+  "ok": true
+ },
+ {
+  "id": "I1410",
+  "ok": true
+ },
+ {
+  "id": "I1411",
+  "ok": true
+ },
+ {
+  "id": "I1412",
+  "ok": true
+ },
+ {
+  "id": "I1413",
+  "ok": true
+ },
+ {
+  "id": "I1414",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/21605/652."
+   }
+  ]
+ },
+ {
+  "id": "I1415",
+  "ok": true
+ },
+ {
+  "id": "I1416",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Classical sense of ينبغي: Lisān al-ʿArab 14/76–77 (https://shamela.ws/book/1687/7201): «يَنْبَغِي لَكَ أَن تَفْعَلَ كَذَا ... أَي صَلَحَ لَهُ أَن يَفْعَلَ كَذَا» ('it is fitting/proper for him'). 'He should' is right and 'it is imperative' is stronger. But for language al-Juwaynī's own chosen view two paragraphs later says «وهذا لا بد فيه من معرفة اللغة» (al-Burhān 2/870), so the English 'imperative' matches his position on language, if not his word.",
+    "proposed_change": "After 'The English renders the opening «ينبغي» ('he should') as 'it is imperative'.' add: 'Al-Juwaynī does make language indispensable in his own view («لا بد فيه من معرفة اللغة»), so the shift is in wording, not substance.'"
+   }
+  ]
+ },
+ {
+  "id": "I1417",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Al-Burhān 2/869 §1483 (OpenITI al-Dīb): «وقد عد الأستاذ فيه أربعين خصلة ونحن نذكر ذلك في عبارات وجيزة». The list is al-Juwaynī's abridgement of al-Ustādh's (Abū Isḥāq al-Isfarāyīnī's) forty qualities, not simply 'his own list'. The note quotes this line but then calls the list 'al-Juwaynī's own'.",
+    "proposed_change": "Replace 'The list of qualities the letter quotes is al-Juwaynī's own;' with 'The list of qualities the letter quotes is al-Juwaynī's abridgement, in his own words, of the forty qualities listed by al-Ustādh (Abū Isḥāq al-Isfarāyīnī);'. Same in the note on the mufti standard ('the list before it is his own')."
+   }
+  ]
+ },
+ {
+  "id": "I1418",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Verified only in OpenITI text with al-Dīb page markers; archive.org page image (n825) not reachable from this container. The edition is not on Shamela under 7439 (ʿIlmiyya ed., different pagination).",
+    "proposed_change": "none (keep; mark 'checked against OpenITI text')."
+   }
+  ]
+ },
+ {
+  "id": "I1419",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sentence is on 2/870 (archive n826), the link given is n825 (2/869).",
+    "proposed_change": "Link the sentence to archive.org/details/Pdf0881/page/n826/mode/1up."
+   }
+  ]
+ },
+ {
+  "id": "I1420",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Last clause «ولكن لا يشترط ... في حالة واحدة» is on 2/871. The ellipsis also passes over «وتيسير الوصول إلى دركه بمراجعة الكتب المرتبة المهذبة» (hadith may be found by consulting well-ordered books), which is part of the hadith lightening. Translation accurate.",
+    "proposed_change": "Replace '2/870' after the translation with '2/870–871'."
+   }
+  ]
+ },
+ {
+  "id": "I1421",
+  "ok": true
+ },
+ {
+  "id": "I1422",
+  "ok": true
+ },
+ {
+  "id": "I1423",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "Inside al-Juwaynī: for tafsīr the mufti may not rely on books (§1485), but in his chosen view hadith may be taken by taqlīd 'by consulting well-ordered books' (§1492). The note reports both but does not say they pull in different directions; not an error.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1424",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "See I1416.",
+    "proposed_change": "See I1416."
+   }
+  ]
+ },
+ {
+  "id": "I1425",
+  "ok": true
+ },
+ {
+  "id": "I1426",
+  "ok": true
+ },
+ {
+  "id": "I1427",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "§1 forbids citing part of a verse to derive a ruling without the other texts on the matter. Ending a quoted passage before the author's own chosen view is comparable but not the same thing; 'of the kind §1 itself forbids' stretches §1.",
+    "proposed_change": "Replace 'It is still a selective quotation of the kind §1 itself forbids.' with 'It is still a selective quotation, by the letter's own standard of reading a source whole.'"
+   }
+  ]
+ },
+ {
+  "id": "I1428",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources entry: 2/870 only, no link.",
+    "proposed_change": "al-Burhān 2/869–871 (ed. al-Dīb) (archive.org/details/Pdf0881/page/n825 and n826)."
+   }
+  ]
+ },
+ {
+  "id": "I1429",
+  "ok": true
+ },
+ {
+  "id": "I1430",
+  "ok": true
+ },
+ {
+  "id": "I1431",
+  "ok": true
+ },
+ {
+  "id": "I1432",
+  "ok": true
+ },
+ {
+  "id": "I1433",
+  "ok": true
+ },
+ {
+  "id": "I1434",
+  "ok": true
+ },
+ {
+  "id": "I1435",
+  "ok": true
+ },
+ {
+  "id": "I1436",
+  "ok": true
+ },
+ {
+  "id": "I1437",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Two princes sign (no. 10 Prince Bola Ajibola; no. 32 Prince Ghazi bin Muhammad), not one.",
+    "proposed_change": "Replace 'a prince' with 'two princes'."
+   }
+  ]
+ },
+ {
+  "id": "I1438",
+  "ok": true
+ },
+ {
+  "id": "I1439",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "'The list before it is his own': see I1417 (his abridgement of al-Ustādh's forty qualities).",
+    "proposed_change": "Replace 'the list before it is his own' with 'the list before it is his abridgement of al-Ustādh's list'."
+   }
+  ]
+ },
+ {
+  "id": "I1440",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "On al-Burhān (ʿIlmiyya) 2/177 (https://shamela.ws/book/7439/482) the rule is about العوام (laypeople) doing taqlīd of a Companion's madhhab, in a section on why al-Shāfiʿī's school is to be preferred. A scholar citing a Companion's practice as evidence is not a layman taking a Companion as his madhhab. The note concedes this ('Best defence') but still uses the rule as a charge. Quote omits the qualifying clause «الذين سبروا ونظروا وبوبوا الأبواب» without ellipsis.",
+    "proposed_change": "Replace 'The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author' with 'The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author; al-Juwaynī's rule, however, is about laypeople following a Companion as their school, not about scholars citing Companions as evidence.' Add «…» after «مذاهب الأئمة»."
+   }
+  ]
+ },
+ {
+  "id": "I1441",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English given.",
+    "proposed_change": "Add ('what the Imam said is to be rejected, as a whole and in detail')."
+   }
+  ]
+ },
+ {
+  "id": "I1442",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The letter says 'the more merciful, i.e. the best, opinion should be chosen' (EN p9), not 'most merciful'.",
+    "proposed_change": "Replace \"the 'most merciful' view\" with \"the 'more merciful' view\"."
+   }
+  ]
+ },
+ {
+  "id": "I1443",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "See I1440.",
+    "proposed_change": "See I1440."
+   }
+  ]
+ },
+ {
+  "id": "I1444",
+  "ok": true
+ },
+ {
+  "id": "I1445",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "A negative claim ('no source calls...') cannot be shown on a page; it rests on the internal signatories report. Bin Bayyah is often described in his own circles as a mujtahid; the claim is risky in absolute form.",
+    "proposed_change": "Replace 'No source calls any of the 126 signatories a mujtahid of any grade' with 'We found no classical-standard source that grants any of the 126 signatories the rank of mujtahid'."
+   }
+  ]
+ },
+ {
+  "id": "I1446",
+  "ok": true
+ },
+ {
+  "id": "I1447",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "Page (al-Dīb ed. p. 66, §78, https://shamela.ws/book/8323/63): «أَنَّ عَلَى الْمُسْتَفْتِي أَنْ لَا يُعَوِّلَ فِيمَا يَبْغِيهِ مِنَ الْأَحْكَامِ إِلَّا عَلَى مَنْ يَرَاهُ مُجْتَهِدًا، وَلَيْسَ لَهُ أَنْ يُحِلَّ مَسَائِلَهُ بِكُلِّ مَنْ يَتَلَقَّبُ بَاسِمِ عَالِمٍ». The note's Arabic drops أن, has ما for مَن and يتقلب for يتلقب; the English 'goes about under the name of scholar' follows the misreading. Context: chapter on the electors of the imam (الفصل الأول في صفة أهل الاختيار); the line is an a fortiori argument that electors must be mujtahids. Citation '1/51 (Dār al-Daʿwa)' does not match the linked edition.",
+    "proposed_change": "Arabic: «على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم». English: 'the one asking for a fatwa may rely, for the rulings he seeks, only on someone he considers a mujtahid; he may not put his questions to everyone who bears the title of scholar'. Citation: 'Ghiyāth al-umam p. 66, §78 (ed. al-Dīb) (shamela.ws/book/8323/63), in his chapter on the electors of the imam'."
+   }
+  ]
+ },
+ {
+  "id": "I1448",
+  "ok": true
+ },
+ {
+  "id": "I1449",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add archive.org/details/Pdf0881/page/n826."
+   }
+  ]
+ },
+ {
+  "id": "I1450",
+  "ok": true
+ },
+ {
+  "id": "I1451",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "Edition/page mismatch: sources say '1/51 (Dār al-Daʿwa 1979)', body links al-Dīb ed. p. 66.",
+    "proposed_change": "al-Juwaynī, Ghiyāth al-umam p. 66, §78 (ed. ʿAbd al-ʿAẓīm al-Dīb, 2nd ed. 1401) (shamela.ws/book/8323/63)."
+   }
+  ]
+ },
+ {
+  "id": "I1452",
+  "ok": true
+ },
+ {
+  "id": "I1453",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/7439/482."
+   }
+  ]
+ },
+ {
+  "id": "I1454",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "The list is reported from «بعضهم» (al-Itqān 4/213, https://shamela.ws/book/11728/1371), but al-Suyūṭī adopts and defends it in his own voice at 4/216 (https://shamela.ws/book/11728/1374): «قُلْتُ: وَلَعَلَّكَ تَسْتَشْكِلُ عِلْمَ الْمَوْهِبَةِ وَتَقُولُ هَذَا شَيْءٌ لَيْسَ فِي قُدْرَةِ الْإِنْسَانِ وَلَيْسَ كَمَا ظَنَنْتَ مِنَ الْإِشْكَالِ وَالطَّرِيقُ فِي تَحْصِيلِهِ ارْتِكَابُ الْأَسْبَابِ الْمُوجِبَةِ لَهُ مِنَ الْعَمَلِ وَالزُّهْدِ». 'In another author's words' is true of the words, but the view is also al-Suyūṭī's; the letter's attribution to al-Suyūṭī is therefore not wrong in substance.",
+    "proposed_change": "Add after the first quotation: 'Al-Suyūṭī endorses the list in his own voice three pages on (4/216: «قُلْتُ: وَلَعَلَّكَ تَسْتَشْكِلُ عِلْمَ الْمَوْهِبَةِ ... وَلَيْسَ كَمَا ظَنَنْتَ مِنَ الْإِشْكَالِ», 'I say: perhaps you find the knowledge of divine gift a difficulty ... it is not the difficulty you think'), so the attribution is fair in substance.'"
+   }
+  ]
+ },
+ {
+  "id": "I1455",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "See I1454.",
+    "proposed_change": "See I1454."
+   }
+  ]
+ },
+ {
+  "id": "I1456",
+  "ok": true
+ },
+ {
+  "id": "I1457",
+  "ok": true
+ },
+ {
+  "id": "I1458",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "The note says ʿilm al-mawhiba 'is not a discipline one can study'. That is the very objection al-Suyūṭī raises and rejects at 4/216 (https://shamela.ws/book/11728/1374): «وَالطَّرِيقُ فِي تَحْصِيلِهِ ارْتِكَابُ الْأَسْبَابِ الْمُوجِبَةِ لَهُ مِنَ الْعَمَلِ وَالزُّهْدِ» ('the way to obtain it is to take up the means that bring it about: practice and renunciation'). The note reads the source against its author. Also the fifteenth science is on 4/215 (https://shamela.ws/book/11728/1373), not 4/213.",
+    "proposed_change": "Replace ', which is not a discipline one can study' with '; al-Suyūṭī says it is gained not by study but by practice and renunciation (4/216)'. Cite 4/215 for the fifteenth science."
+   }
+  ]
+ },
+ {
+  "id": "I1459",
+  "ok": true
+ },
+ {
+  "id": "I1460",
+  "ok": true
+ },
+ {
+  "id": "I1461",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "al-Itqān 4/213–216 (shamela.ws/book/11728/1371, /1373, /1374)."
+   }
+  ]
+ },
+ {
+  "id": "I1462",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Section verdict s2 relies on note 65's 'weak' judgement of the black-banners report (see I1468) and on note 68's Ibn Kathīr reading (checked there). 'The linguistic claim fails' depends on note 68's lexicon argument; see the findings for note 68. Otherwise consistent with the notes.",
+    "proposed_change": "No change unless note 68 changes; see I1525 ff."
+   }
+  ]
+ },
+ {
+  "id": "I1463",
+  "ok": true
+ },
+ {
+  "id": "I1464",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The letter's English says 'black flags', the Arabic «الرايات السود». 'Black banners' in quotation marks reads as a quote of the letter.",
+    "proposed_change": "Write: its appendix on the black flags (الرايات السود), without quotation marks, or quote 'black flags'."
+   }
+  ]
+ },
+ {
+  "id": "I1465",
+  "ok": true
+ },
+ {
+  "id": "I1466",
+  "ok": true
+ },
+ {
+  "id": "I1467",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The letter frames its reading as a question: «يتساءَل البعض: هل هذا القول ... ينطبق على أصحاب الدولة الإسلامية؟ فهل يمكن فهم هذا الأثر كالتالي» (AR p23-33 lines 50–62), then glosses every clause as ISIS and ends «ثم يؤتي الله الحق من يشاء: ببيانٍ إسلاميٍّ صحيح كهذا البيان». The application is real, but fairness requires naming the hedge.",
+    "proposed_change": "Replace 'There it applies a saying of ʿAlī, transmitted by Nuʿaym ibn Ḥammād, to ISIS clause by clause.' with 'There, under the form of a question ('could this report be understood as follows?'), it applies a saying of ʿAlī, transmitted by Nuʿaym ibn Ḥammād, to ISIS clause by clause.'"
+   }
+  ]
+ },
+ {
+  "id": "I1468",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "On Siyar 9/26 (https://shamela.ws/book/22669/4867) the 'weak' verdict is al-Dawlābī reporting al-Nasāʾī, and the next line is Ibn ʿAdī: «ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي» (al-Dawlābī is suspect in what he says, from his zeal for the Ḥanafīs). Nuʿaym was also trusted by others (he is among al-Bukhārī's teachers). Quoting only the weak side repeats the one-sidedness the refutation faults in the letter (note on 'sent with the sword'). The report is in any case weak on firmer grounds: its chain runs through Rishdīn ibn Saʿd and Ibn Lahīʿa, and Abū Rūmān (al-Fitan no. 573, https://shamela.ws/book/13047/575), and it is a saying of ʿAlī, not of Mohammed.",
+    "proposed_change": "Replace 'Al-Dhahabī reports al-Nasāʾī's verdict that Nuʿaym is weak (Siyar 9/26)' with 'Its chain runs through Rishdīn ibn Saʿd and Ibn Lahīʿa, both weak, and Nuʿaym himself is disputed (al-Dhahabī reports al-Nasāʾī's \"weak\" via al-Dawlābī, and Ibn ʿAdī's doubt about al-Dawlābī, Siyar 9/26)'."
+   }
+  ]
+ },
+ {
+  "id": "I1469",
+  "ok": true
+ },
+ {
+  "id": "I1470",
+  "ok": true
+ },
+ {
+  "id": "I1471",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The a fortiori argument holds, but 'weak' should rest on the chain (see I1468).",
+    "proposed_change": "See I1468."
+   }
+  ]
+ },
+ {
+  "id": "I1472",
+  "ok": true
+ },
+ {
+  "id": "I1473",
+  "ok": true
+ },
+ {
+  "id": "I1474",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'No earlier source states this rule' is a negative claim; nothing found against it, but it should be stated as a search result.",
+    "proposed_change": "Replace 'No earlier source states this rule' with 'We found no earlier source that states this rule'."
+   }
+  ]
+ },
+ {
+  "id": "I1475",
+  "ok": true
+ },
+ {
+  "id": "I1476",
+  "ok": true
+ },
+ {
+  "id": "I1477",
+  "ok": true
+ },
+ {
+  "id": "I1478",
+  "ok": true
+ },
+ {
+  "id": "I1479",
+  "ok": true
+ },
+ {
+  "id": "I1480",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book home link; and the next entry is the same source shown as raw HTML text (rendering bug).",
+    "proposed_change": "Merge I1480/I1481 into one entry: Ibn Taymiyya, Majmūʿ al-fatāwā 18/302 (shamela.ws/book/7289/9438)."
+   }
+  ]
+ },
+ {
+  "id": "I1481",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw <a> HTML shown as text; duplicate.",
+    "proposed_change": "Delete (merged into I1480)."
+   }
+  ]
+ },
+ {
+  "id": "I1482",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The note's paraphrase of the rule drops «بشكل خاص» ('specifically'): the Arabic forbids applying a verse specifically to an event 1,400 years later (AR p01-11 line 39: «لا يجوز أن تُحمل آية من آيات القرآن الكريم بشكل خاص على حَدَثٍ ...»). The tafsīr cited partly meets even the narrow rule (Abū al-ʿĀliya's transmitter ties the return of fear to the killing of ʿUthmān; Ibn Kathīr says 'here we are' in his own century), but mostly it applies the promise generally. The verdict 'rule overstated' is fair against the English, weaker against the Arabic. (The English 'a specific verse' also misplaces بشكل خاص: it qualifies the application, not the verse.)",
+    "proposed_change": "Replace 'As a rule, \"a verse may not be applied to an event 1400 years later\" is contradicted by the tafsīr of this very verse.' with 'As a rule, \"a verse may not be applied specifically to an event 1400 years later\" (Arabic «بشكل خاص») is only partly borne out by the tafsīr of this very verse, which carries the promise forward to later ages and, in places, to particular later events.' Add: 'The English \"a specific verse\" misplaces بشكل خاص, which qualifies the application, not the verse.'"
+   }
+  ]
+ },
+ {
+  "id": "I1483",
+  "ok": true
+ },
+ {
+  "id": "I1484",
+  "ok": true
+ },
+ {
+  "id": "I1485",
+  "ok": true
+ },
+ {
+  "id": "I1486",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "Paraphrase in quotation marks; it drops 'specific' / «بشكل خاص», which is what makes the letter's rule narrower.",
+    "proposed_change": "See I1482."
+   }
+  ]
+ },
+ {
+  "id": "I1487",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1482.",
+    "proposed_change": "See I1482."
+   }
+  ]
+ },
+ {
+  "id": "I1488",
+  "ok": true
+ },
+ {
+  "id": "I1489",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Single-volume edition (al-Ḥumaydān): 'p. 328', not '1/328'.",
+    "proposed_change": "Replace 'al-Wāḥidī 1/328' with 'al-Wāḥidī p. 328'."
+   }
+  ]
+ },
+ {
+  "id": "I1490",
+  "ok": true
+ },
+ {
+  "id": "I1491",
+  "ok": true
+ },
+ {
+  "id": "I1492",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Quotes are on 6/71 and 6/72 (https://shamela.ws/book/23604/2519, /2520), not '6/70-72'.",
+    "proposed_change": "Write '6/71–72'."
+   }
+  ]
+ },
+ {
+  "id": "I1493",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Ibn Kathīr 6/72 (https://shamela.ws/book/23604/2520): the twelve are not 'still to come': «وقد وجد منهم أربعة على الولاء ... ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله، ثم قد يوجد منهم من بقي في الوقت الذي يعلمه الله تعالى. ومنهم المهدي». Four came in succession, then some after a gap, some may remain; the Mahdī is among them.",
+    "proposed_change": "Replace 'and of the twelve just caliphs still to come: «ومنهم المهدي» (\"among them is the Mahdī\")' with 'and of the twelve just caliphs, four of whom came in succession, some later after a gap, and some yet to come: «ومنهم المهدي» (\"among them is the Mahdī\")'."
+   }
+  ]
+ },
+ {
+  "id": "I1494",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Ibn Kathīr 6/72 counts later rulers among the twelve («ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله»), so 'other than the first caliphs and, in prospect, the Mahdī' is too narrow. He names none of the later ones here. The same claim is in the s2 section verdict ('what it never does is name a later claimant as its fulfilment'): it holds for 'name', not for 'count'.",
+    "proposed_change": "Replace 'What none of them does is name a later claimant as the fulfilment, other than the first caliphs and, in prospect, the Mahdī.' with 'What none of them does is name a later claimant as the fulfilment: Ibn Kathīr counts some unnamed later rulers among the twelve, and names only the first four and, in prospect, the Mahdī.'"
+   }
+  ]
+ },
+ {
+  "id": "I1495",
+  "ok": true
+ },
+ {
+  "id": "I1496",
+  "ok": true
+ },
+ {
+  "id": "I1497",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; 'p. 328' not '1/328'.",
+    "proposed_change": "al-Wāḥidī, Asbāb nuzūl al-Qurʾān p. 328 (shamela.ws/book/11314/325); delete raw-HTML duplicate I1500."
+   }
+  ]
+ },
+ {
+  "id": "I1498",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link.",
+    "proposed_change": "al-Ṭabarī 19/209 (shamela.ws/book/43/10929); delete duplicate I1501."
+   }
+  ]
+ },
+ {
+  "id": "I1499",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; pages 6/71–72.",
+    "proposed_change": "Ibn Kathīr (ʿIlmiyya) 6/71–72 (shamela.ws/book/23604/2519, /2520); delete duplicate I1502."
+   }
+  ]
+ },
+ {
+  "id": "I1500",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as text; duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I1501",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as text; duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I1502",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as text; duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I1503",
+  "ok": true
+ },
+ {
+  "id": "I1504",
+  "ok": true
+ },
+ {
+  "id": "I1505",
+  "ok": true
+ },
+ {
+  "id": "I1506",
+  "ok": true
+ },
+ {
+  "id": "I1507",
+  "ok": true
+ },
+ {
+  "id": "I1508",
+  "ok": true
+ },
+ {
+  "id": "I1509",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Gloss correct and classical: Ibn Taymiyya on the very page the letter cites contrasts «بِأَلْفَاظِ مُتَقَارِبَةٍ لَا مُتَرَادِفَةٍ» (words close in meaning, not synonymous), Majmūʿ 13/341 (https://shamela.ws/book/7289/6980). This is the technical sense (al-mutarādif: several words for one meaning), not a modern one. Citing that line would ground the gloss in the source itself.",
+    "proposed_change": "Add after the gloss: 'Ibn Taymiyya's own wording on the cited page makes this clear: «بِأَلْفَاظِ مُتَقَارِبَةٍ لَا مُتَرَادِفَةٍ» (\"in words close in meaning, not synonymous\"), Majmūʿ 13/341.'"
+   }
+  ]
+ },
+ {
+  "id": "I1510",
+  "ok": true
+ },
+ {
+  "id": "I1511",
+  "ok": true
+ },
+ {
+  "id": "I1512",
+  "ok": true
+ },
+ {
+  "id": "I1513",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Verified at Majmūʿ 13/341; no link in body.",
+    "proposed_change": "Add (shamela.ws/book/7289/6980)."
+   }
+  ]
+ },
+ {
+  "id": "I1514",
+  "ok": true
+ },
+ {
+  "id": "I1515",
+  "ok": true
+ },
+ {
+  "id": "I1516",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Majmūʿ 35/43–44 (https://shamela.ws/book/7289/16486, /16487): after the Abū Bakr example come the Prophet's deputies over Medina, the makhālīf, Q 6:165 (خلائف الأرض) and Q 10:14 (ثم جعلناكم خلائف في الأرض), and only then «ومنه قوله تعالى {وعد الله الذين آمنوا منكم ...}». The «ومنه» files 24:55 with the generational 'successors in the land' verses under the general sense «خَلَفَ مَنْ كَانَ قَبْلَهُ مِنْ الْخَلْقِ», not directly with Abū Bakr. Joining the two quotes overstates the link; on this page Ibn Taymiyya's sense is closer to the letter's 'succession'. The tie to the caliphate is real at 35/49 (Abū Bakr's caliphate).",
+    "proposed_change": "Replace the sentence 'After explaining the khalīfa «...» (...), he adds «ومنه قوله تعالى ...» (...), Majmūʿ 35/43-44.' with 'In his chapter on why the ruler is called khalīfa he defines it as one who succeeds those before (35/43), gives Abū Bakr as an example, and lists 24:55 with 6:165 and 10:14 among the verses of succession (35/44). He also cites 24:55 as the Qurʾān's evidence for Abū Bakr's caliphate (35/49).' Correct link: the Abū Bakr sentence is on 35/43 (16486), the 24:55 sentence on 35/44 (16487)."
+   }
+  ]
+ },
+ {
+  "id": "I1517",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This half is on 35/43 (16486), linked to 16487.",
+    "proposed_change": "Link 16486."
+   }
+  ]
+ },
+ {
+  "id": "I1518",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1516.",
+    "proposed_change": "See I1516."
+   }
+  ]
+ },
+ {
+  "id": "I1519",
+  "ok": true
+ },
+ {
+  "id": "I1520",
+  "ok": true
+ },
+ {
+  "id": "I1521",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Holds through 35/49; see I1516 for the 35/43–44 framing.",
+    "proposed_change": "none beyond I1516"
+   }
+  ]
+ },
+ {
+  "id": "I1522",
+  "ok": true
+ },
+ {
+  "id": "I1523",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; only 35/49 of '35/48-49' is used.",
+    "proposed_change": "Majmūʿ 35/43–44, 35/49 (shamela.ws/book/7289/16486, /16487, /16492); delete duplicate I1524."
+   }
+  ]
+ },
+ {
+  "id": "I1524",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as text; duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I1525",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Title 'Istikhlaf does mean making someone ruler' is stronger than the evidence. Lisān 9/83 (https://shamela.ws/book/1687/4390) gives «واسْتَخْلَفَ فُلَانًا مِنْ فُلَانٍ: جَعَلَهُ مَكَانَهُ» (put him in the other's place) and «اسْتَخْلَفَهُ: جَعَلَهُ خَلِيفَةً»; the khalīfa is «الَّذِي يُسْتَخْلَفُ مِمَّنْ قَبْلَهُ» (successor). 'Al-khilāfa: al-imāra' is one sense of the noun. So the lexicon shows that istikhlāf and khilāfa are the same notion (succession) and that khilāfa can mean rule; it does not show that istikhlāf as such means making a ruler. What does show rule is the exegesis of 24:55 (al-Ṭabarī 19/208 «فيجعلهم ملوكها وساستها»; Ibn Kathīr «أئمة الناس والولاة عليهم»). The note's own 'best defence' concedes 'not necessarily rule'. The verdict 'the letter's distinction between khilāfa and istikhlāf fails' is supported; the title is not.",
+    "proposed_change": "Retitle: 'Istikhlāf and khilāfa are one notion; in 24:55 the exegetes read it as rule'. Replace the first sentence 'The letter's linguistic claim is contradicted by the lexicon and by al-Ṭabarī on 24:55' with 'The letter's distinction between khilāfa and istikhlāf is not supported by the lexicon, which treats them as one notion (succession), and al-Ṭabarī reads 24:55 as rule'."
+   }
+  ]
+ },
+ {
+  "id": "I1526",
+  "ok": true
+ },
+ {
+  "id": "I1527",
+  "ok": true
+ },
+ {
+  "id": "I1528",
+  "ok": true
+ },
+ {
+  "id": "I1529",
+  "ok": true
+ },
+ {
+  "id": "I1530",
+  "ok": true
+ },
+ {
+  "id": "I1531",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1525: the lexicon does not contradict 'istikhlāf need not mean rule'; it contradicts a difference in kind between the two words.",
+    "proposed_change": "See I1525."
+   }
+  ]
+ },
+ {
+  "id": "I1532",
+  "ok": true
+ },
+ {
+  "id": "I1533",
+  "ok": true
+ },
+ {
+  "id": "I1534",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Verified (Lisān 9/83). The entry also has, before the quoted part, «واسْتَخْلَفَ فُلَانًا مِنْ فُلَانٍ: جَعَلَهُ مَكَانَهُ» and «خَلَفَه فِي قَوْمِهِ خِلافَةً» with Q 7:142 (Moses to Aaron), which is the 'succession' sense the letter relies on. Quoting only up to «الإمارة» leaves out the half that favours the letter's reading.",
+    "proposed_change": "Add before the Lisān quotation: «واسْتَخْلَفَ فُلَانًا مِنْ فُلَانٍ: جَعَلَهُ مَكَانَهُ» ('istakhlafa so-and-so: put him in the other's place'), then the existing quotation."
+   }
+  ]
+ },
+ {
+  "id": "I1535",
+  "ok": true
+ },
+ {
+  "id": "I1536",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya is a modern compilation (20th c.); its first listed sense of istikhlāf is the prayer-leader appointing a replacement; the caliphal sense is designating a successor (cross-referred to khilāfa and wilāyat al-ʿahd), not 'making someone ruler' (3/252, https://shamela.ws/book/11430/1836). It supports 'istikhlāf = appointing a successor', which includes rule when the office is rule.",
+    "proposed_change": "Write 'the modern fiqh encyclopedia (al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya)' and add 'its first sense is the prayer leader appointing a replacement'."
+   }
+  ]
+ },
+ {
+  "id": "I1537",
+  "ok": true
+ },
+ {
+  "id": "I1538",
+  "ok": true
+ },
+ {
+  "id": "I1539",
+  "ok": true
+ },
+ {
+  "id": "I1540",
+  "ok": true
+ },
+ {
+  "id": "I1541",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link at the quote.",
+    "proposed_change": "Add (al-Ṭabarī 19/208, shamela.ws/book/43/10928)."
+   }
+  ]
+ },
+ {
+  "id": "I1542",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Al-Ṭabarī here glosses 24:55's «الذين من قبلهم» as the Israelites; he does not cite 7:129 (https://shamela.ws/book/43/10928).",
+    "proposed_change": "Replace 'the Israelites of 7:129' with 'the Israelites (the people of 7:129)'."
+   }
+  ]
+ },
+ {
+  "id": "I1543",
+  "ok": true
+ },
+ {
+  "id": "I1544",
+  "ok": true
+ },
+ {
+  "id": "I1545",
+  "ok": true
+ },
+ {
+  "id": "I1546",
+  "ok": true
+ },
+ {
+  "id": "I1547",
+  "ok": true
+ },
+ {
+  "id": "I1548",
+  "ok": true
+ },
+ {
+  "id": "I1549",
+  "ok": true
+ },
+ {
+  "id": "I1550",
+  "ok": true
+ },
+ {
+  "id": "I1551",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Minhāj al-sunna 5/525 (https://shamela.ws/book/927/2833) reads «فغالب هذه المواضع ليكون الثاني خليفة عن الأول ...» ('in most of these places the second is the successor of the first'). The quote drops «فغالب», turning 'most' into 'all', the same hedge-to-absolute move the refutation faults in the letter (note on taraduf: 'The body turns a hedge into an absolute').",
+    "proposed_change": "Quote «فغالب هذه المواضع ليكون الثاني خليفة عن الأول، وإن كان الأول لم يستخلفه» ('in most of these places the second is the successor of the first, even if the first did not appoint him')."
+   }
+  ]
+ },
+ {
+  "id": "I1552",
+  "ok": true
+ },
+ {
+  "id": "I1553",
+  "ok": true
+ },
+ {
+  "id": "I1554",
+  "ok": true
+ },
+ {
+  "id": "I1555",
+  "ok": true
+ },
+ {
+  "id": "I1556",
+  "ok": true
+ },
+ {
+  "id": "I1557",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The letter cites al-Rāghib (AR fn 06-5) for a book on «الألفاظ المترادفة على المعنى الواحد وما بينها من الفروق الغامضة», i.e. fine differences between synonyms. That presupposes synonyms; calling him 'the letter's second authority for \"no synonymy\"' misstates what the letter quotes him for.",
+    "proposed_change": "Replace \"the letter's second authority for 'no synonymy'\" with \"whom the letter cites for fine differences between near-synonyms\"."
+   }
+  ]
+ },
+ {
+  "id": "I1558",
+  "ok": true
+ },
+ {
+  "id": "I1559",
+  "ok": true
+ },
+ {
+  "id": "I1560",
+  "ok": true
+ },
+ {
+  "id": "I1561",
+  "ok": true
+ },
+ {
+  "id": "I1562",
+  "ok": true
+ },
+ {
+  "id": "I1563",
+  "ok": true
+ },
+ {
+  "id": "I1564",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'The letter's 9/28 is another edition': plausible, not verified.",
+    "proposed_change": "Write 'the letter's 9/28 refers to another edition (not checked)'."
+   }
+  ]
+ },
+ {
+  "id": "I1565",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Al-Suyūṭī quotes Ibn Kathīr (Tārīkh al-khulafāʾ p. 77, https://shamela.ws/book/30183/79). Ibn Kathīr's own words can be cited directly from his Tafsīr on 24:55.",
+    "proposed_change": "none required (speaker already given)."
+   }
+  ]
+ },
+ {
+  "id": "I1566",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "'Al-Mahdī' here is ʿAbd al-Raḥmān ibn ʿAbd al-Ḥamīd al-Mahdī, via Ibn Abī Ḥātim's Tafsīr, quoted by al-Suyūṭī; bare 'al-Mahdī' can be read as the Abbasid caliph or the eschatological Mahdī (named in the note on 24:55 a few notes earlier).",
+    "proposed_change": "Replace 'and al-Mahdī:' with 'and, via Ibn Abī Ḥātim, ʿAbd al-Raḥmān ibn ʿAbd al-Ḥamīd al-Mahdī:'."
+   }
+  ]
+ },
+ {
+  "id": "I1567",
+  "ok": true
+ },
+ {
+  "id": "I1568",
+  "ok": true
+ },
+ {
+  "id": "I1569",
+  "ok": true
+ },
+ {
+  "id": "I1570",
+  "ok": true
+ },
+ {
+  "id": "I1571",
+  "ok": true
+ },
+ {
+  "id": "I1572",
+  "ok": true
+ },
+ {
+  "id": "I1573",
+  "ok": true
+ },
+ {
+  "id": "I1574",
+  "ok": true
+ },
+ {
+  "id": "I1575",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/927/2833."
+   }
+  ]
+ },
+ {
+  "id": "I1576",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/23636/276."
+   }
+  ]
+ },
+ {
+  "id": "I1577",
+  "ok": true
+ },
+ {
+  "id": "I1578",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "الحاكمية is not a classical lexicon word in the political sense; as 'God's exclusive sovereignty' it is a modern coinage (Mawdūdī, Quṭb). In the letter's sentence («معنى الاستخلاف هنا ليس الحاكمية، وإنما السُكنى في أرضهم», AR p01-11 line 39) it stands without لله and is contrasted with 'living in their land', i.e. ruling versus dwelling. In Modern Standard Arabic حاكمية also just means 'rule, the quality of governing'. 'Rulership' renders that contrast correctly. The note's reading (that the Arabic names the Quṭbist ideology) is possible, since the word carries that echo, but it is an interpretation; 'loses the target' is overstated, and severity 2 / 'diff' is too high.",
+    "proposed_change": "Retitle: '\"Rulership\" for al-ḥākimiyya: correct, but loses an echo'. Replace 'The Arabic names an ideology that the English does not.' with 'The Arabic word also echoes an ideology that the English does not.' Replace 'The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.' with 'Read with that echo, the Arabic also says that Q 24:55 gives no support to the ḥākimiyya programme. \"Rulership\" gives the plain contrast (rule versus dwelling) but loses the echo.' Lower severity to 1."
+   }
+  ]
+ },
+ {
+  "id": "I1579",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "Redline 'not rulership -> not ḥākimiyya' replaces a correct rendering with a transliteration; see I1578.",
+    "proposed_change": "Redline fix: 'not rulership (ḥākimiyya)'."
+   }
+  ]
+ },
+ {
+  "id": "I1580",
+  "ok": true
+ },
+ {
+  "id": "I1581",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1578.",
+    "proposed_change": "See I1578."
+   }
+  ]
+ },
+ {
+  "id": "I1582",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The letter has «،» not «؛» (quotation should follow the source): «ليس الحاكمية، وإنما السُكنى في أرضهم».",
+    "proposed_change": "Correct punctuation in the quotation."
+   }
+  ]
+ },
+ {
+  "id": "I1583",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "See I1578: the gloss 'God's exclusive sovereignty as a political programme' is the modern ideological sense of a modern coinage, applied to a word that in this sentence also reads plainly as 'rule'. The note should mark the term as modern and the reading as one possibility.",
+    "proposed_change": "Replace '«الحاكمية» (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word.' with '«الحاكمية» means rule; in modern Islamist usage (Mawdūdī, Quṭb), as ḥākimiyyat Allāh, it is the slogan for God's exclusive sovereignty.'"
+   }
+  ]
+ },
+ {
+  "id": "I1584",
+  "ok": true
+ },
+ {
+  "id": "I1585",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1578.",
+    "proposed_change": "See I1578."
+   }
+  ]
+ },
+ {
+  "id": "I1586",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1578.",
+    "proposed_change": "See I1578."
+   }
+  ]
+ },
+ {
+  "id": "I1587",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "Depends on the note on istikhlāf, whose title overstates (see I1525).",
+    "proposed_change": "Replace 'The linguistic claim itself fails in both versions' with 'The claim that istikhlāf here excludes rule fails in both versions'."
+   }
+  ]
+ },
+ {
+  "id": "I1588",
+  "ok": true
+ },
+ {
+  "id": "I1589",
+  "ok": true
+ },
+ {
+  "id": "I1590",
+  "ok": true
+ },
+ {
+  "id": "I1591",
+  "ok": true
+ },
+ {
+  "id": "I1592",
+  "ok": true
+ },
+ {
+  "id": "I1593",
+  "ok": true
+ },
+ {
+  "id": "I1594",
+  "ok": true
+ },
+ {
+  "id": "I1595",
+  "ok": true
+ },
+ {
+  "id": "I1596",
+  "ok": true
+ },
+ {
+  "id": "I1597",
+  "ok": true
+ },
+ {
+  "id": "I1598",
+  "ok": true
+ },
+ {
+  "id": "I1599",
+  "ok": true
+ },
+ {
+  "id": "I1600",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English next to the Arabic.",
+    "proposed_change": "Add ('so ask the people of the Remembrance, if you do not know')."
+   }
+  ]
+ },
+ {
+  "id": "I1601",
+  "ok": true
+ },
+ {
+  "id": "I1602",
+  "ok": true
+ },
+ {
+  "id": "I1603",
+  "ok": true
+ },
+ {
+  "id": "I1604",
+  "ok": true
+ },
+ {
+  "id": "I1605",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Lubb in classical Arabic is both 'kernel' and 'intellect' (Lisān, l-b-b: «اللُّبُّ: العقل»; page not opened here). أولو الألباب = 'people of understanding'. The calque point holds.",
+    "proposed_change": "Write (lubb, 'kernel', and by extension 'intellect')."
+   }
+  ]
+ },
+ {
+  "id": "I1606",
+  "ok": true
+ },
+ {
+  "id": "I1607",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The Arabic quotes the classical sources in full with editions' holds for some footnotes only (e.g. AR fn 09-11 'طبع مؤسسة الرسالة').",
+    "proposed_change": "Replace 'the Arabic quotes the classical sources in full with editions' with 'the Arabic often quotes the classical sources at greater length, sometimes naming editions'."
+   }
+  ]
+ },
+ {
+  "id": "I1608",
+  "ok": true
+ },
+ {
+  "id": "I1609",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "Agent 2 (contradicted), checked: the Arabic has aid workers (AR §7, p01-11 line 66: «وكذلك العاملون بالمساعدات الخيرية فهم أيضاً رُسل ... فكذلك قتلتم العامل بالمساعدات الخيرية (ديفيد هينز)»), YouTube (AR fns 03-2, 16-36) and BBC (AR fns 25-54, 26-59). Only the summary's position (front in EN, after the appendix in AR) and full URLs are English-specific.",
+    "proposed_change": "Replace 'The English also adds Western-facing material the Arabic lacks (the summary moved to the front, YouTube addresses, BBC references, 'aid workers').' with 'The English moves the summary to the front and gives full web addresses where the Arabic names only the site.'"
+   }
+  ]
+ },
+ {
+  "id": "I1610",
+  "ok": true
+ },
+ {
+  "id": "I1611",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "Not a slip by classical usage: Lisān al-ʿArab 10/247 (https://shamela.ws/book/1687/4916) quotes al-Jawharī: «العِراقُ بِلَادٌ تُذَكَّرُ وَتُؤَنَّثُ» ('al-ʿIrāq is a land; it is treated as masculine and as feminine'), though Ibn Sīda on the same page calls it masculine. Also ليس is a verb but the note's 'feminine verb' is accurate for ليست. The example does not show a slip.",
+    "proposed_change": "Delete 'and a few slips («والعراق ليست للعراقيين», with a feminine verb for a masculine noun)', or replace with an actual slip if one is found."
+   }
+  ]
+ },
+ {
+  "id": "I1612",
+  "ok": true
+ },
+ {
+  "id": "I1613",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Section verdict s4 depends on note 74 (merciful-opinion method); see findings there (I1654 ff.). Consistent with the notes as written.",
+    "proposed_change": "Adjust only if note 74 changes."
+   }
+  ]
+ },
+ {
+  "id": "I1614",
+  "ok": true
+ },
+ {
+  "id": "I1615",
+  "ok": true
+ },
+ {
+  "id": "I1616",
+  "ok": true
+ },
+ {
+  "id": "I1617",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The one that cuts against it' is interpretation, not shown: the letter quotes 'sent with the sword' from Ibn Taymiyya itself and then grades it; it is not clear the report 'cuts against' the letter, which treats it as time-bound.",
+    "proposed_change": "Replace 'The letter flags one report as weak, the one that cuts against it, and cites others' with 'The letter flags one report as weak, one that ISIS uses, and cites others'."
+   }
+  ]
+ },
+ {
+  "id": "I1618",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The hadith starts on 7/264 (https://shamela.ws/book/117359/4153); the link 4154 is 7/265 (end of hadith and grading).",
+    "proposed_change": "Link both: 117359/4153–4154."
+   }
+  ]
+ },
+ {
+  "id": "I1619",
+  "ok": true
+ },
+ {
+  "id": "I1620",
+  "ok": true
+ },
+ {
+  "id": "I1621",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "Checked: Sunan al-Tirmidhī (Shākir ed.) 5/199 no. 2950 (https://shamela.ws/book/1435/5031) reads «هَذَا حَدِيثٌ حَسَنٌ», not «حسن صحيح». Al-Suyūṭī (Jamʿ al-jawāmiʿ 9/702) records «ت صحيح»; copies differ. The note's source is the hadith-api dataset. Aḥmad Shākir's ḍaʿīf grading was not found on a page.",
+    "proposed_change": "Replace 'is graded ḥasan ṣaḥīḥ by al-Tirmidhī himself and ḍaʿīf by al-Albānī and Aḥmad Shākir' with 'is graded ḥasan by al-Tirmidhī himself in the Shākir edition (5/199; some copies read ḥasan ṣaḥīḥ, and al-Suyūṭī cites him as ṣaḥīḥ) and ḍaʿīf by al-Albānī (Ḍaʿīf al-Jāmiʿ no. 5737)'. Drop Aḥmad Shākir unless a page is found. In the sources entry replace «هذا حديث حسن صحيح» with «هذا حديث حسن» (Shākir ed.)."
+   }
+  ]
+ },
+ {
+  "id": "I1622",
+  "ok": true
+ },
+ {
+  "id": "I1623",
+  "ok": true
+ },
+ {
+  "id": "I1624",
+  "ok": true
+ },
+ {
+  "id": "I1625",
+  "ok": true
+ },
+ {
+  "id": "I1626",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "'Three critics grade good or sound': Ibn Taymiyya's 'good' is in Iqtiḍāʾ for the short version of the same chain; the letter's 'weak' matches the Risāla Musnad editors. See I1348/I1350.",
+    "proposed_change": "Replace 'which three critics grade good or sound' with 'which several critics grade good or sound, and the modern Musnad editors weak'."
+   }
+  ]
+ },
+ {
+  "id": "I1627",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The same footnote of al-Arnaʾūṭ (7/265, https://shamela.ws/book/117359/4154) also reports al-Haythamī calling Ibn Abī al-ʿAmyāʾ «ثقة» (Majmaʿ 6/390) and «وصحح إسناده البوصيري» (Itḥāf 5/258). The note lists three 'ḍaʿīf' graders (from a dataset, not checked on a page) and al-Arnaʾūṭ's ḥasan li-ghayrih, but omits the two favourable gradings on the very page it cites: the one-sidedness it faults in the letter. Overall the report is disputed (ḍaʿīf / ḥasan li-ghayrih / ṣaḥīḥ al-isnād), not simply weak.",
+    "proposed_change": "After the al-Arnaʾūṭ sentence add: 'The same footnote notes that al-Haythamī called Ibn Abī al-ʿAmyāʾ reliable and that al-Būṣīrī graded the chain sound. The grading is disputed.' Change the heading claim 'Weak reports cited without comment' to 'Disputed reports cited without comment'."
+   }
+  ]
+ },
+ {
+  "id": "I1628",
+  "ok": true
+ },
+ {
+  "id": "I1629",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "«يعني عند المتابعة، إلا فلَين الحديث» is the editors' explanation («قلنا»), not Ibn Ḥajar's words; the page has «إلا» without و.",
+    "proposed_change": "Write: noting that Ibn Ḥajar's Taqrīb calls him «مقبول», which the editors explain as «يعني عند المتابعة، إلا فلَين الحديث»."
+   }
+  ]
+ },
+ {
+  "id": "I1630",
+  "ok": true
+ },
+ {
+  "id": "I1631",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 1,
+    "finding": "'The finding is the double standard' holds; but the note applies the same selective grading itself (I1627).",
+    "proposed_change": "See I1627."
+   }
+  ]
+ },
+ {
+  "id": "I1632",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "Dataset, not a page; the gradings by Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī were not verified on any page.",
+    "proposed_change": "Replace with 'Abū Dāwūd no. 4904, al-Arnaʾūṭ ed. 7/264–265 (shamela.ws/book/117359/4153–4154)'; drop the two unverified gradings or mark them 'as reported in the hadith-api dataset'."
+   }
+  ]
+ },
+ {
+  "id": "I1633",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "See I1621.",
+    "proposed_change": "al-Tirmidhī no. 2950, Shākir ed. 5/199, «هذا حديث حسن» (shamela.ws/book/1435/5031)."
+   }
+  ]
+ },
+ {
+  "id": "I1634",
+  "ok": true
+ },
+ {
+  "id": "I1635",
+  "ok": true
+ },
+ {
+  "id": "I1636",
+  "ok": true
+ },
+ {
+  "id": "I1637",
+  "ok": true
+ },
+ {
+  "id": "I1638",
+  "ok": true
+ },
+ {
+  "id": "I1639",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Verified (al-Risāla §1672, https://shamela.ws/book/8180/645). Context: answer to «فهل يسعهم ذلك؟» ('is that permissible for them?'); the frame is permissibility, which supports the note.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1640",
+  "ok": true
+ },
+ {
+  "id": "I1641",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Page (§1675): «... لم أقل أنه يضيق [عليه] ضيقَ الخلاف في المنصوص» (Shamela text garbled as «يضيق الخلاق في المنصوص»). Al-Shāfiʿī says it is not as narrow as difference over explicit texts; the cut quote reads as unqualified permission.",
+    "proposed_change": "Translate: 'I do not say it is as narrow as difference over what is explicitly stated', and extend the quote or add '…'."
+   }
+  ]
+ },
+ {
+  "id": "I1642",
+  "ok": true
+ },
+ {
+  "id": "I1643",
+  "ok": true
+ },
+ {
+  "id": "I1644",
+  "ok": true
+ },
+ {
+  "id": "I1645",
+  "ok": true
+ },
+ {
+  "id": "I1646",
+  "ok": true
+ },
+ {
+  "id": "I1647",
+  "ok": true
+ },
+ {
+  "id": "I1648",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "On p. 562 (§1682), not 561–562; no link. 'Seldom' for «قلّ ما» is right.",
+    "proposed_change": "Write 'p. 562 (shamela.ws/book/8180/647)'."
+   }
+  ]
+ },
+ {
+  "id": "I1649",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Answer on p. 597 (§1806); no link.",
+    "proposed_change": "Add shamela.ws/book/8180/680–681."
+   }
+  ]
+ },
+ {
+  "id": "I1650",
+  "ok": true
+ },
+ {
+  "id": "I1651",
+  "ok": true
+ },
+ {
+  "id": "I1652",
+  "ok": true
+ },
+ {
+  "id": "I1653",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'561–562' should be '562'; no links.",
+    "proposed_change": "al-Risāla pp. 562, 596–597 (shamela.ws/book/8180/647, /680, /681)."
+   }
+  ]
+ },
+ {
+  "id": "I1654",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Two framing problems. (1) Al-Rāzī reports the view («قال قوم») and does not refute it: he says it 'reduces to the principle that the default for benefits is permissibility and for harms prohibition, discussed earlier' («واعلم أن هذا المذهب يرجع حاصله إلى أن الأصل في الملاذ الإباحة وفي الآلام الحرمة وقد تقدم الكلام فيه»), a principle he himself holds; he rejects only the 'lighter = smaller amount' argument and the opposite rule 'take the heavier' (al-Maḥṣūl 6/159–160, https://shamela.ws/book/2022/2152, /2153). So in al-Maḥṣūl the akhaff rule is not treated as a fringe error. (2) Al-Rāzī's and al-Shāṭibī's question is the mujtahid's choice between two views or evidences; the letter's sentence ('when there is a difference of opinion among eminent scholars, the more merciful, i.e. the best, opinion should be chosen') is addressed to those issuing rulings, not to laypeople. The layman's tatabbuʿ al-rukhaṣ is a related but separate question; the note links them ('applied by a layperson') and says so, which is fair, but the section verdict s4 presents it as what the letter's method 'becomes'.",
+    "proposed_change": "After the al-Rāzī quotation add: 'Al-Rāzī does not reject it: he traces it to the rule that benefits are permitted and harms forbidden by default (6/159–160), and rejects only the opposite rule, taking the heavier.' Keep 'disputed'; replace 'a minority uṣūl view' with 'a disputed uṣūl view (rejected by al-Shāṭibī, traced by al-Rāzī to a principle he accepts)'."
+   }
+  ]
+ },
+ {
+  "id": "I1655",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Letter AR: «فينبغي الأخذ بالأرحم، أي بالأحسن، ولا يشدد» ('one should take the more merciful, i.e. the better, view and not be severe'). ينبغي = 'should' (Lisān 14/77 «صلح له»); the English 'should be chosen' is right. Note that the Arabic glosses أرحم by أحسن ('better'), echoing Q 39:18/55 'follow the best'; it is not the same as akhaff ('lighter'). The note equates 'more merciful' with 'lighter' without remark.",
+    "proposed_change": "Add: 'The letter glosses the more merciful as the better (أي بالأحسن), drawing on Q 39:18 and 39:55; in practice it works as the lighter view.'"
+   }
+  ]
+ },
+ {
+  "id": "I1656",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'Minority' is not shown by a count: al-Muwāfaqāt 5/104 (editor's note) attributes the akhaff view to the Ẓāhirīs; al-Rāzī reports it without rejecting it (see I1654).",
+    "proposed_change": "See I1654."
+   }
+  ]
+ },
+ {
+  "id": "I1657",
+  "ok": true
+ },
+ {
+  "id": "I1658",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "Al-Rāzī's own position (6/159–160) is not given; it is closer to the view than the note suggests. See I1654.",
+    "proposed_change": "See I1654."
+   }
+  ]
+ },
+ {
+  "id": "I1659",
+  "ok": true
+ },
+ {
+  "id": "I1660",
+  "ok": true
+ },
+ {
+  "id": "I1661",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Quote on 5/105 (https://shamela.ws/book/11435/2396), cited 5/104–105; the English adds the following clause «فإن التكاليف كلها شاقة ثقيلة» outside the Arabic quoted.",
+    "proposed_change": "Cite 5/105 and extend the Arabic: «إلى إيجاب إسقاط التكليف جملة؛ فإن التكاليف كلها شاقة ثقيلة»."
+   }
+  ]
+ },
+ {
+  "id": "I1662",
+  "ok": true
+ },
+ {
+  "id": "I1663",
+  "ok": true
+ },
+ {
+  "id": "I1664",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya is a modern compilation; label it so when it is used as 'the fiqh encyclopedia' for the schools' positions.",
+    "proposed_change": "Write 'the modern Kuwaiti fiqh encyclopedia'."
+   }
+  ]
+ },
+ {
+  "id": "I1665",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "On 32/29 (https://shamela.ws/book/11430/20142), not 6/93: «... أيهما أقرب إلى الأدلة أو قواعد مذهبه فيعمل به». The quote drops «أو قواعد مذهبه» without marking the cut, and the rule concerns the muqallid mufti of a school.",
+    "proposed_change": "Quote «بل عليه أن ينظر أيهما أقرب إلى الأدلة أو قواعد مذهبه» ('he must look for the one closer to the proofs or to the rules of his school'); link 11430/20142 at this quote."
+   }
+  ]
+ },
+ {
+  "id": "I1666",
+  "ok": true
+ },
+ {
+  "id": "I1667",
+  "ok": true
+ },
+ {
+  "id": "I1668",
+  "ok": true
+ },
+ {
+  "id": "I1669",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English given. Speaker chain correct (al-Mardāwī quoting Ibn ʿAbd al-Barr).",
+    "proposed_change": "Add ('it is not permitted, by consensus, for a layman to hunt out concessions')."
+   }
+  ]
+ },
+ {
+  "id": "I1670",
+  "ok": true
+ },
+ {
+  "id": "I1671",
+  "ok": true
+ },
+ {
+  "id": "I1672",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Rawḍat al-ṭālibīn 11/117 (https://shamela.ws/book/499/4435): 'the aṣḥāb' require the layman to adopt one school («هذا كلام الأصحاب»); the permission to ask whom he likes 'without picking out the concessions' is al-Nawawī's own preference («والذي يقتضيه الدليل»). 'Within the Shāfiʿī school al-Nawawī lets...' hides that the school's stated view is stricter, which would strengthen the note.",
+    "proposed_change": "Replace 'Within the Shāfiʿī school al-Nawawī lets a layman ask whom he likes' with 'The Shāfiʿī aṣḥāb require the layman to adopt one school; al-Nawawī, on his own view, lets him ask whom he likes'."
+   }
+  ]
+ },
+ {
+  "id": "I1673",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn al-Humām's «جواز اتباعه رخص المذاهب» is a derivation («ويتخرج منه») for one who has not committed to a school, with the condition that he has not already acted on another view in the same case (al-Taqrīr 3/351, https://shamela.ws/book/21605/1000).",
+    "proposed_change": "Add: '(as a derivation, for one not bound to a school, and only in cases he has not already acted on)'."
+   }
+  ]
+ },
+ {
+  "id": "I1674",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "«للإنسان أن يسلك الأخف عليه» stands in the commentary's gloss (after «أي»), so it is Ibn Amīr Ḥājj's wording explaining Ibn al-Humām (or quoting his Fatḥ al-qadīr), and the note drops its condition «إذا كان له إليه سبيل بأن لم يكن عمل بآخر فيه».",
+    "proposed_change": "Replace 'since «للإنسان أن يسلك الأخف عليه» ('a person may take the path lighter on him')' with 'since, as the commentary explains, «للإنسان أن يسلك الأخف عليه إذا كان له إليه سبيل» ('a person may take the path lighter on him when it is open to him')'."
+   }
+  ]
+ },
+ {
+  "id": "I1675",
+  "ok": true
+ },
+ {
+  "id": "I1676",
+  "ok": true
+ },
+ {
+  "id": "I1677",
+  "ok": true
+ },
+ {
+  "id": "I1678",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Al-Shāṭibī 5/277 puts the two extremes (severity, laxity) on the same footing; 'always the lighter view' is the refutation's equation of the letter's 'more merciful' with «طرف الانحلال». Al-Shāṭibī's laxity is following desire; the letter's sentence is about the better of scholars' views. The equation is an inference, not al-Shāṭibī's words.",
+    "proposed_change": "Replace \"But he puts 'always the lighter view' on the same footing as severity\" with \"But he treats the lax extreme, which a rule of always taking the lighter view risks, as no better than severity\"."
+   }
+  ]
+ },
+ {
+  "id": "I1679",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Add the next page with al-Rāzī's own comment.",
+    "proposed_change": "al-Rāzī, al-Maḥṣūl 6/159–160 (shamela.ws/book/2022/2152, /2153)."
+   }
+  ]
+ },
+ {
+  "id": "I1680",
+  "ok": true
+ },
+ {
+  "id": "I1681",
+  "ok": true
+ },
+ {
+  "id": "I1682",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/499/4435."
+   }
+  ]
+ },
+ {
+  "id": "I1683",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/21605/1000."
+   }
+  ]
+ },
+ {
+  "id": "I1684",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link.",
+    "proposed_change": "Add shamela.ws/book/11435/2564, /2565."
+   }
+  ]
+ },
+ {
+  "id": "I1685",
+  "ok": true
+ },
+ {
+  "id": "I1686",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "The note's lexicon evidence is on the wrong page and for the wrong usage. Lisān 15/74 (https://shamela.ws/book/1687/7686) «وَالْعَفْوُ: الْمَعْرُوفُ، وَالْعَفْوُ: الْفَضْلُ» glosses the verb ʿafāhu ('came to him seeking his bounty'), not Q 7:199. The gloss for the verse is on 15/75 (https://shamela.ws/book/1687/7687), introduced as one view: «وَقَوْلُهُ تَعَالَى: خُذِ الْعَفْوَ؛ قِيلَ: الْعَفْوُ الْفَضْلُ الَّذِي يَجِيءُ بِغَيْرِ كُلْفَةٍ، وَالْمَعْنَى اقْبَلِ الْمَيْسُورَ مِنْ أَخْلَاقِ النَّاسِ وَلَا تَسْتَقْصِ عَلَيْهِمْ», with Ibn al-Zubayr: «أَمَرَ اللَّهُ نَبِيَّهُ أَنْ يَأْخُذَ الْعَفْوَ مِنْ أَخْلَاقِ النَّاسِ ... هُوَ السَّهْلُ الْمُيَسَّرُ». 'Forgiveness' (pardon) is also a sense of the root in the same entry. So 'not the one Lisān gives for this usage' is too strong; the stronger and correct point is that the gloss Lisān gives for the verse is about how Mohammed bears with people's characters, not a method for choosing opinions.",
+    "proposed_change": "Replace the first sentence with: '\"Forgiveness\" is one sense of «العفو». For this verse Lisān al-ʿArab gives (as one view) «الْعَفْوُ الْفَضْلُ الَّذِي يَجِيءُ بِغَيْرِ كُلْفَةٍ، وَالْمَعْنَى اقْبَلِ الْمَيْسُورَ مِنْ أَخْلَاقِ النَّاسِ وَلَا تَسْتَقْصِ عَلَيْهِمْ» (\"al-ʿafw is what comes without effort; the meaning is: accept what people's characters readily give, and do not exact everything from them\"), 15/75.' Change the sources entry to 15/74–75 with links 1687/7686, /7687."
+   }
+  ]
+ },
+ {
+  "id": "I1687",
+  "ok": true
+ },
+ {
+  "id": "I1688",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "«فينبغي الأخذ بالأرحم، أي بالأحسن» glosses 'more merciful' as 'better'; see I1655.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1689",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "See I1686.",
+    "proposed_change": "See I1686."
+   }
+  ]
+ },
+ {
+  "id": "I1690",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "Wrong page and wrong usage (see I1686). The 15/74 words also do not mean 'kindness; surplus' as a gloss of the verse; there المعروف is 'bounty/favour sought'.",
+    "proposed_change": "Replace the quotation with the 15/75 gloss (I1686)."
+   }
+  ]
+ },
+ {
+  "id": "I1691",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Paraphrase in quotation marks; letter: 'the more merciful, i.e. the best, opinion should be chosen'.",
+    "proposed_change": "Write: (\"the more merciful, i.e. the best, opinion should be chosen\")."
+   }
+  ]
+ },
+ {
+  "id": "I1692",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The Arabic letter uses خذ العفو as proof without any rendering; 'needs \"forgiveness\"' applies to the English only. The misuse (a command about character used as a rule for choosing opinions) is in both.",
+    "proposed_change": "Replace 'The letter needs \"forgiveness\" to turn the verse into a rule of method' with 'The English rendering \"forgiveness\" makes it easier to turn the verse into a rule of method'."
+   }
+  ]
+ },
+ {
+  "id": "I1693",
+  "ok": true
+ },
+ {
+  "id": "I1694",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Cited 15/74 only; verse gloss on 15/75; no links.",
+    "proposed_change": "Ibn Manẓūr, Lisān al-ʿArab 15/74–75 (shamela.ws/book/1687/7686, /7687)."
+   }
+  ]
+ },
+ {
+  "id": "I1695",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Al-Amwāl no. 70 (https://shamela.ws/book/12999/68), the report of Dāwūd ibn Kurdūs who negotiated the same Taghlib settlement, includes «وَلَا يُكْرَهُوا عَلَى دِينٍ غَيْرِ دِينِهِمْ» ('and they are not to be forced into a religion other than their own'). The note quotes no. 71 (the pressure clause) from the next report and omits the explicit no-coercion clause in the same settlement, which supports the letter's wording. The note's 'one-sided' verdict is then itself one-sided.",
+    "proposed_change": "After the Taghlib sentence add: 'The same settlement, as reported by Dāwūd ibn Kurdūs who negotiated it, also states «وَلَا يُكْرَهُوا عَلَى دِينٍ غَيْرِ دِينِهِمْ» (\"and they are not to be forced into a religion other than their own\"), al-Amwāl no. 70. So ʿUmar's terms combine a ban on forced conversion with pressure on the next generation.' Retitle: '\"Not through coercion\": true of ʿUmar's terms, with pressure left out'."
+   }
+  ]
+ },
+ {
+  "id": "I1696",
+  "ok": true
+ },
+ {
+  "id": "I1697",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "See I1695.",
+    "proposed_change": "See I1695."
+   }
+  ]
+ },
+ {
+  "id": "I1698",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The Shurūṭ are written in the first person by the Christians of al-Jazīra to ʿAbd al-Raḥmān ibn Ghanm; ʿUmar approved them and added two clauses (Aḥkām ahl al-dhimma 2/272–274, https://shamela.ws/book/218/917–919). The editors (2/272 fn 1) note one transmitter, ʿĪsā ibn Khālid al-Ḥimṣī, is «مستور لم أجد من وثَّقه», with other routes in support. 'Binds Christians' is right; 'ʿUmar's own terms' should say approved by ʿUmar. Grading not mentioned.",
+    "proposed_change": "Replace 'The Pact of ʿUmar binds Christians' with 'The Pact of ʿUmar, written by the Christians of al-Jazīra in their own name and approved by ʿUmar, binds them'. Add '(one transmitter unconfirmed, with supporting routes, per the editors, 2/272 n. 1)'."
+   }
+  ]
+ },
+ {
+  "id": "I1699",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "See I1695 (no. 70 no-coercion clause omitted).",
+    "proposed_change": "See I1695."
+   }
+  ]
+ },
+ {
+  "id": "I1700",
+  "ok": true
+ },
+ {
+  "id": "I1701",
+  "ok": true
+ },
+ {
+  "id": "I1702",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "See I1695.",
+    "proposed_change": "See I1695."
+   }
+  ]
+ },
+ {
+  "id": "I1703",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'917-919' is not a page URL; give three links.",
+    "proposed_change": "shamela.ws/book/218/917, /918, /919."
+   }
+  ]
+ },
+ {
+  "id": "I1704",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Add no. 70.",
+    "proposed_change": "Abū ʿUbayd, al-Amwāl nos. 70–71 (shamela.ws/book/12999/68, /69)."
+   }
+  ]
+ },
+ {
+  "id": "I1705",
+  "ok": true
+ },
+ {
+  "id": "I1706",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Correct, and well grounded by the parallel on the same page: «الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ» two lines earlier (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173). Classical وَقَعَ = to fall, occur, come to be in. Note: الواقع as 'what is actually the case' is not purely modern (later scholastic usage: الصدق مطابقة الخبر للواقع), but 'fiqh al-wāqiʿ' is a modern term and the sense does not apply here. Also: the letter drops «مجتهد» from «اجتهادُ مجتهدٍ», widening 'the ijtihād of a mujtahid' to 'independent reasoning'.",
+    "proposed_change": "Add: 'The same page uses the word the same way two lines earlier: «الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ» (\"what falls within the last two ranks\"). The letter also drops «مجتهد» from al-Ghazālī's «اجتهاد مجتهد».' Add link shamela.ws/book/5459/173."
+   }
+  ]
+ },
+ {
+  "id": "I1707",
+  "ok": true
+ },
+ {
+  "id": "I1708",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Letter drops «مجتهد» after «اجتهاد» (al-Mustaṣfā p. 175: «فَلَا بُعْدَ فِي أَنْ يُؤَدِّيَ إلَيْهِ اجْتِهَادُ مُجْتَهِدٍ»).",
+    "proposed_change": "See I1706."
+   }
+  ]
+ },
+ {
+  "id": "I1709",
+  "ok": true
+ },
+ {
+  "id": "I1710",
+  "ok": true
+ },
+ {
+  "id": "I1711",
+  "ok": true
+ },
+ {
+  "id": "I1712",
+  "ok": true
+ },
+ {
+  "id": "I1713",
+  "ok": true
+ },
+ {
+  "id": "I1714",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The letter's English heading is 'Practical Jurisprudence (fiqh al-waq'i)'; 'jurisprudence of reality' is the refutation's rendering and should not read as the letter's.",
+    "proposed_change": "Write: under fiqh al-wāqiʿ (in the English heading 'Practical Jurisprudence'; literally 'jurisprudence of reality')."
+   }
+  ]
+ },
+ {
+  "id": "I1715",
+  "ok": true
+ },
+ {
+  "id": "I1716",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'Linked only by the look of the word' is an inference; the letter may file it under fiqh al-wāqiʿ because the passage concerns acting on necessities in real circumstances (the human-shield case). The misreading of الواقع is clear; the motive is not.",
+    "proposed_change": "Replace 'to which it is linked only by the look of the word' with 'and the English rendering reads الواقع as if it meant reality'."
+   }
+  ]
+ },
+ {
+  "id": "I1717",
+  "ok": true
+ },
+ {
+  "id": "I1718",
+  "ok": true
+ },
+ {
+  "id": "I1719",
+  "ok": true
+ },
+ {
+  "id": "I1720",
+  "ok": true
+ },
+ {
+  "id": "I1721",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Shamela 5459 is single-volume: 'p. 175', and the link exists.",
+    "proposed_change": "al-Ghazālī, al-Mustaṣfā p. 175 (ʿIlmiyya; = 1/420 in the edition the letter cites) (shamela.ws/book/5459/173)."
+   }
+  ]
+ },
+ {
+  "id": "I1722",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The cut is real (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173: «ومثاله» follows directly). But the note's first sentence calls the example 'a licence to kill innocent Muslims' before giving its conditions. On the page al-Ghazālī voices it as «فَيَجُوزُ أَنْ يَقُولَ قَائِلٌ» ('a speaker may say'), accepts it only for a necessity that is «ضرورة قطعية كلية» (certain and general), refuses it for a single fortress (p. 176, https://shamela.ws/book/5459/174), and records the case as disputed (p. 179, «فِيهِ خِلَافٌ»). Category 'misquote' / severity 3: the quoted words are accurate; the fault is an omission of context. 'Omitted' with severity 2 fits the evidence better.",
+    "proposed_change": "Replace 'The letter stops one clause before al-Ghazālī's example, which is a licence to kill innocent Muslims.' with 'The letter stops one clause before al-Ghazālī's example, which allows killing innocent Muslim captives used as a shield when the whole Muslim community is otherwise certain to be destroyed.' Change category to 'omitted', severity 2."
+   }
+  ]
+ },
+ {
+  "id": "I1723",
+  "ok": true
+ },
+ {
+  "id": "I1724",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1722.",
+    "proposed_change": "See I1722."
+   }
+  ]
+ },
+ {
+  "id": "I1725",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Verified (page reads «أَنَّ» for «إن»); no link at the quote.",
+    "proposed_change": "Restore «أن» per the page; add (p. 175, shamela.ws/book/5459/173)."
+   }
+  ]
+ },
+ {
+  "id": "I1726",
+  "ok": true
+ },
+ {
+  "id": "I1727",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Voiced as «فَيَجُوزُ أَنْ يَقُولَ قَائِلٌ» and then adopted under conditions (p. 176, https://shamela.ws/book/5459/174).",
+    "proposed_change": "Replace 'He concludes that' with 'He lets \"a speaker\" argue, and then accepts under conditions, that'. Add link p. 176."
+   }
+  ]
+ },
+ {
+  "id": "I1728",
+  "ok": true
+ },
+ {
+  "id": "I1729",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Two errors. (1) §6 follows §5 directly on the same page (EN p10; AR p01-11 lines 58–60), not 'two pages later'. (2) The letter does not say 'without exception': §6 quotes Q 17:33 'except with due cause' and Q 6:151 'except rightfully'; its summary says 'It is forbidden in Islam to kill the innocent'. The tension with al-Ghazālī's shield case is real but must be stated against the letter's actual words.",
+    "proposed_change": "Replace 'and two pages later (§6) declares the killing of innocents forbidden without exception' with 'and in the next section (§6) and its summary declares that killing the innocent is forbidden'."
+   }
+  ]
+ },
+ {
+  "id": "I1730",
+  "ok": true
+ },
+ {
+  "id": "I1731",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The line that opens the classical case for killing innocent Muslims in war': the shield case is one disputed case (p. 179 «فيه خلاف»), not 'the classical case'.",
+    "proposed_change": "Replace 'the line that opens the classical case for killing innocent Muslims in war' with 'the line that introduces his disputed case for shooting through Muslim captives used as a shield'."
+   }
+  ]
+ },
+ {
+  "id": "I1732",
+  "ok": true
+ },
+ {
+  "id": "I1733",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The sentence's main clause is restrictive: «الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ لَا يَجُوزُ الْحُكْمُ بِمُجَرَّدِهِ إنْ لَمْ يَعْتَضِدْ بِشَهَادَةِ أَصْلٍ، إلَّا أَنَّهُ يَجْرِي مَجْرَى وَضْعِ الضَّرُورَاتِ ...» ('what falls within the last two ranks may not ground a ruling by itself without a supporting aṣl, unless it functions like a necessity'). It covers both lower ranks (needs and embellishments), not 'a need-level interest'. The note quotes only the exception and reads it as a permission. Citation mixes '1/420' with a link to p. 175 of another edition.",
+    "proposed_change": "Replace 'lets a need-level interest reach ijtihād too, when it «...»' with 'forbids ruling on an interest of the two lower ranks alone without a supporting principle, unless it «يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد»'. Cite 'p. 175 (single-volume ed.; 1/420 in the letter's edition)'."
+   }
+  ]
+ },
+ {
+  "id": "I1734",
+  "ok": true
+ },
+ {
+  "id": "I1735",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "On p. 179 of the single-volume ed. (https://shamela.ws/book/5459/177); '1/430' is the letter's edition, not checked.",
+    "proposed_change": "Cite 'p. 179 (single-volume ed.)'."
+   }
+  ]
+ },
+ {
+  "id": "I1736",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Add p. 179 used in the body.",
+    "proposed_change": "Add shamela.ws/book/5459/177."
+   }
+  ]
+ },
+ {
+  "id": "I1737",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 3,
+    "finding": "The title says Ibn al-Qayyim 'excludes obligations and the ḥudūd' from change. In the very book the letter cites, Iʿlām al-muwaqqiʿīn, his own chapter on the change of fatwa («تغيير الفتوى واختلافها», 3/11 ff., ʿIlmiyya) gives as its examples: Mohammed's ban on cutting hands during campaigns, «فَهَذَا حَدٌّ مِنْ حُدُودِ اللَّهِ تَعَالَى، وَقَدْ نَهَى عَنْ إقَامَتِهِ فِي الْغَزْوِ» ('this is one of God's ḥudūd, and he forbade carrying it out on campaign'), 3/13 (https://shamela.ws/book/11496/609), and «أَنَّ عُمَرَ بْنَ الْخَطَّابِ أَسْقَطَ الْقَطْعَ عَنْ السَّارِقِ فِي عَامِ الْمَجَاعَةِ» (ʿUmar dropped amputation for theft in the famine year), 3/17 (https://shamela.ws/book/11496/613). So Ibn al-Qayyim keeps the ḥadd itself fixed (Ighātha 1/330–331) but lets its application be delayed or dropped by circumstance. The note presents only the fixed side, the same one-sidedness it charges the letter with. The letter's §16 point (ḥudūd not applied in hardship) has support in Ibn al-Qayyim.",
+    "proposed_change": "Retitle: \"'Fatwas change': Ibn al-Qayyim keeps the ḥudūd fixed, but lets their application wait on circumstances\". Add after the Ighātha quotation: 'In the chapter of Iʿlām on the change of fatwa, he gives the ḥudūd themselves as examples of application changing with circumstances: Mohammed's ban on amputation during campaigns («فَهَذَا حَدٌّ مِنْ حُدُودِ اللَّهِ تَعَالَى، وَقَدْ نَهَى عَنْ إقَامَتِهِ فِي الْغَزْوِ», 3/13) and ʿUmar's dropping of amputation in the famine year (3/17). The rule changes nothing in the ḥadd; it governs when it is applied.' Replace 'Defensible, but one-sided.' with 'Defensible: the letter's use fits Ibn al-Qayyim's examples, though it omits his distinction between the fixed ruling and its application.' Add sources: Iʿlām (ʿIlmiyya) 3/13, 3/17 (shamela.ws/book/11496/609, /613)."
+   }
+  ]
+ },
+ {
+  "id": "I1738",
+  "ok": true
+ },
+ {
+  "id": "I1739",
+  "ok": true
+ },
+ {
+  "id": "I1740",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 3,
+    "finding": "See I1737: the 'limit' exists, but Ibn al-Qayyim's own chapter on change in Iʿlām shows the ḥudūd's application changing by circumstance.",
+    "proposed_change": "See I1737."
+   }
+  ]
+ },
+ {
+  "id": "I1741",
+  "ok": true
+ },
+ {
+  "id": "I1742",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Introduced by «فقالوا» (the party that excused ʿUmar over the triple divorce, Ighātha 1/330, https://shamela.ws/book/11688/334); there is no explicit «قلت»; the following pages (to 1/333) read as his own voice. Also, he uses the two-kinds rule to justify a change ʿUmar made (making the triple divorce binding as a taʿzīr): the rule is a theory of change as much as a limit.",
+    "proposed_change": "Replace 'then argues it at length as his own' with 'then develops it at length in what reads as his own voice, to justify a change ʿUmar made'."
+   }
+  ]
+ },
+ {
+  "id": "I1743",
+  "ok": true
+ },
+ {
+  "id": "I1744",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "See I1737; also the note on §16 (cmp-s16-qaswa) should be read with Iʿlām 3/13–17.",
+    "proposed_change": "See I1737."
+   }
+  ]
+ },
+ {
+  "id": "I1745",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "See I1737.",
+    "proposed_change": "See I1737."
+   }
+  ]
+ },
+ {
+  "id": "I1746",
+  "ok": true
+ },
+ {
+  "id": "I1747",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Could extend to 1/333.",
+    "proposed_change": "Add shamela.ws/book/11688/337 (1/333) and Iʿlām 3/13, 3/17."
+   }
+  ]
+ },
+ {
+  "id": "I1748",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Section verdict s6 inherits note 78's framing; the 'ban on killing innocents' in §6 quotes verses with their exception ('except with due cause'); see I1729.",
+    "proposed_change": "Replace 'This section's ban on killing innocents' with 'This section's statement that killing the innocent is forbidden'."
+   }
+  ]
+ },
+ {
+  "id": "I1749",
+  "ok": true
+ },
+ {
+  "id": "I1750",
+  "ok": true
+ },
+ {
+  "id": "I1751",
+  "ok": true
+ },
+ {
+  "id": "I1752",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The reason it gives is how the killing would look, not that it was unlawful' is true of the words of the hadith, but the standard commentary gives a second reason that is legal. Al-Nawawī on this hadith (Sharḥ Muslim 16/138–139, https://shamela.ws/book/1711/3629 and /3630): «وَلَمْ يَقْتُلِ الْمُنَافِقِينَ لِهَذَا الْمَعْنَى وَلِإِظْهَارِهِمُ الْإِسْلَامَ وَقَدْ أُمِرَ بِالْحُكْمِ بِالظَّاهِرِ وَاَللَّهُ يَتَوَلَّى السَّرَائِرَ» ('he did not kill the hypocrites for this reason, and because they professed Islam outwardly; he was commanded to judge by the outward, and God takes charge of what is hidden'). So for al-Nawawī killing a professing Muslim was not lawful, which supports the letter. The note gives only the reading that weakens the letter.",
+    "proposed_change": "Replace 'The reason it gives is how the killing would look, not that it was unlawful.' with 'The reason the hadith gives is how the killing would look. Al-Nawawī adds a legal reason: they professed Islam, and Mohammed was to judge by the outward («وَلِإِظْهَارِهِمُ الْإِسْلَامَ وَقَدْ أُمِرَ بِالْحُكْمِ بِالظَّاهِرِ», Sharḥ Muslim 16/139).' Add source: al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 16/138–139 (shamela.ws/book/1711/3629, /3630)."
+   }
+  ]
+ },
+ {
+  "id": "I1753",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Verified (Ibn Kathīr 8/129). 'Kills his companions': Ibn Ḥajar (Fatḥ 8/649) glosses أصحابه as «أَيْ أَتْبَاعَهُ» ('his followers'). The Arabic quotation opens « but closes only one of two »; fix the inner quotation mark.",
+    "proposed_change": "English: '... lest people say that Muhammad kills his followers'. Fix quotation marks."
+   }
+  ]
+ },
+ {
+  "id": "I1754",
+  "ok": true
+ },
+ {
+  "id": "I1755",
+  "ok": true
+ },
+ {
+  "id": "I1756",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "ʿUmar's request shows that ʿUmar thought it permissible; Mohammed refused. 'Was thought permissible' should name ʿUmar.",
+    "proposed_change": "Replace 'which shows that killing the man was thought permissible' with 'which shows that ʿUmar thought killing the man permissible'."
+   }
+  ]
+ },
+ {
+  "id": "I1757",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No links. Al-Bukhārī 4907 is the Fatḥ/ʿAbd al-Bāqī number (al-Bughā number not confirmed; same story also no. 4905).",
+    "proposed_change": "al-Bukhārī no. 4907 (also 4905) (Fatḥ 8/652, shamela.ws/book/1673/4999); Muslim no. 2584 (shamela.ws/book/1727/6518)."
+   }
+  ]
+ },
+ {
+  "id": "I1758",
+  "ok": true
+ },
+ {
+  "id": "I1759",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Title and body leave out why Ibn Masʿūd had Ibn al-Nawwāḥa killed. Abū Dāwūd no. 2762 (al-Arnaʾūṭ ed. 4/390, https://shamela.ws/book/117359/2279): Ḥāritha ibn Muḍarrib found a mosque of Banū Ḥanīfa «فإذا هم يؤمنون بمسيلمة»; Ibn Masʿūd had them brought, asked them to repent («فاستتابهم»), except Ibn al-Nawwāḥa, whom he had executed. The execution was for following Musaylima (apostasy) after the envoy status had ended, not for anything done as an envoy. The conclusion 'the immunity lasts only for the mission' holds, but the reader needs the charge.",
+    "proposed_change": "In the Abū Dāwūd sentence, before 'Ibn Masʿūd had them brought', add: 'Ḥāritha ibn Muḍarrib reported a mosque of Banū Ḥanīfa whose people «يؤمنون بمسيلمة» (\"believed in Musaylima\");'. Retitle: 'Envoy immunity: Ibn Masʿūd later executed the same man as an apostate, \"today you are not an envoy\"'."
+   }
+  ]
+ },
+ {
+  "id": "I1760",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Musnad 3761 reads «قَالَ عَبْدُ اللهِ: قَالَ: فَمَضَتِ السُّنَّةُ» (https://shamela.ws/book/25794/2791); the extra «قال» leaves the speaker open, which is why Aḥmad was asked (I1765). Aḥmad answered that this is how the hadith is.",
+    "proposed_change": "See I1765."
+   }
+  ]
+ },
+ {
+  "id": "I1761",
+  "ok": true
+ },
+ {
+  "id": "I1762",
+  "ok": true
+ },
+ {
+  "id": "I1763",
+  "ok": true
+ },
+ {
+  "id": "I1764",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Editors (Musnad 6/306 n. 2): «حديث صحيح، وهذا إسناد ضعيف», the weakness (al-Masʿūdī after his confusion) offset by corroboration, and the hadith is in the Musnad with a sound chain at no. 3642. 'Sound hadith, weak chain' is accurate but should add that it is sound through other chains.",
+    "proposed_change": "Replace 'Al-Arnaʾūṭ: sound hadith, weak chain.' with 'Al-Arnaʾūṭ: sound hadith; this chain is weak, but the report comes with a sound chain at no. 3642.'"
+   }
+  ]
+ },
+ {
+  "id": "I1765",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "al-Jāmiʿ li-ʿulūm al-imām Aḥmad 15/116 no. 581 (https://shamela.ws/book/20868/590): «قيل له: هو في الحديث عن عبد الله بن مسعود، أو من كلام أبي وائل؟ قال الإمام أحمد: كذا الحديث». The note reports the question and omits Aḥmad's answer ('that is how the hadith is'), leaving a doubt Aḥmad did not endorse.",
+    "proposed_change": "Replace \"Aḥmad was asked whether the closing sentence is Ibn Masʿūd's «أو من كلام أبي وائل» ('or Abū Wāʾil's own words'), al-Jāmiʿ li-ʿulūm al-imām Aḥmad 15/116.\" with \"Aḥmad was asked whether the closing sentence is Ibn Masʿūd's «أو من كلام أبي وائل» ('or Abū Wāʾil's own words'); he answered «كذا الحديث» ('that is how the hadith is'), al-Jāmiʿ li-ʿulūm al-imām Aḥmad 15/116.\""
+   }
+  ]
+ },
+ {
+  "id": "I1766",
+  "ok": true
+ },
+ {
+  "id": "I1767",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I1759. The ellipsis passes over «قال له: سمعتُ رسولَ الله ﷺ يقول: لولا أنك رسولٌ لضربتُ عُنقَك», which is the link between the earlier immunity and the later execution and supports the note's point.",
+    "proposed_change": "Quote the omitted sentence: «قال له: سمعتُ رسولَ الله ﷺ يقول: لولا أنك رسولٌ لضربتُ عُنقَك، فأنتَ اليومَ لستَ برَسُولٍ» ('he said to him: I heard the Messenger of God say \"were you not an envoy I would strike off your head\"; today you are not an envoy')."
+   }
+  ]
+ },
+ {
+  "id": "I1768",
+  "ok": true
+ },
+ {
+  "id": "I1769",
+  "ok": true
+ },
+ {
+  "id": "I1770",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Al-Mughnī 9/244 (https://shamela.ws/book/8463/4158) grounds envoy amān first in the Prophet's practice and the Musaylima hadith, then in need/reciprocity. 'Grounds the immunity in a guarantee of safety and in reciprocity' is fair; the hadith ground could be named.",
+    "proposed_change": "none required."
+   }
+  ]
+ },
+ {
+  "id": "I1771",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "Letter AR §7 (p01-11 line 66): «وما فعلتموه حرام بالاتفاق» ('what you have done is forbidden by [scholarly] agreement'); the English has 'unquestionably forbidden'. In fiqh usage بالاتفاق means agreement of the scholars (a consensus claim), not 'by agreement' in the sense of a pact. Set next to 'a status given by contract', the note's gloss 'by agreement' can be read as contractual. The real objection is that the letter claims scholarly agreement without a source.",
+    "proposed_change": "Replace \"and the Arabic's بالاتفاق ('by agreement') for the journalist case has no source\" with \"and the Arabic's claim that the killing is forbidden بالاتفاق ('by agreement of the scholars') has no source\"."
+   }
+  ]
+ },
+ {
+  "id": "I1772",
+  "ok": true
+ },
+ {
+  "id": "I1773",
+  "ok": true
+ },
+ {
+  "id": "I1774",
+  "ok": true
+ },
+ {
+  "id": "I1775",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "The Mawsūʿa (modern) is cited as one of 'the fiqh dictionaries'; label it modern. Its definition matches the letter's own («الأشخاص الذين يُرْسَلونَ من قوم لآخرين لأداء مهمة نبيلة كالصلح أو كإبلاغ رسالة ما»).",
+    "proposed_change": "Write 'the modern fiqh encyclopedia'."
+   }
+  ]
+ },
+ {
+  "id": "I1776",
+  "ok": true
+ },
+ {
+  "id": "I1777",
+  "ok": true
+ },
+ {
+  "id": "I1778",
+  "ok": true
+ },
+ {
+  "id": "I1779",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Al-Shaybānī's ruling (Sharḥ al-Siyar p. 296 §401, https://shamela.ws/book/5434/296) is that a man who merely claims to be the king's envoy «لَمْ يُصَدَّقْ، وَكَانَ فَيْئًا» (is not believed and becomes booty) unless he carries a letter (§402). Saying so strengthens the note's point that the status depends on carrying a message.",
+    "proposed_change": "Replace 'Al-Shaybānī's case is a man who says he is the king's envoy to the caliph;' with 'Al-Shaybānī's case is a man who says he is the king's envoy to the caliph, and who is not believed without a letter;'."
+   }
+  ]
+ },
+ {
+  "id": "I1780",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "«حَتَّى يُبَلِّغَ رِسَالَتَهُ وَيَرْجِعَ» (Mawsūʿa 37/179, https://shamela.ws/book/11430/23896) is the Ḥanafī and Ḥanbalī position; the Shāfiʿīs believe a claimed envoy even without a letter. 'The encyclopedia's summary of the schools' overstates.",
+    "proposed_change": "Replace \"The encyclopedia's summary of the schools adds\" with \"The encyclopedia, for the Ḥanafīs and Ḥanbalīs, adds\"."
+   }
+  ]
+ },
+ {
+  "id": "I1781",
+  "ok": true
+ },
+ {
+  "id": "I1782",
+  "ok": true
+ },
+ {
+  "id": "I1783",
+  "ok": true
+ },
+ {
+  "id": "I1784",
+  "ok": true
+ },
+ {
+  "id": "I1785",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Same page (al-Mughnī 13/236, https://shamela.ws/book/6910/6924): «وَكَذَلِكَ مُدَّعِي الرِّسَالَةِ إذَا لَمْ يَكُنْ مَعَهُ رِسَالَةٌ يُؤَدِّيهَا أَوْ كَانَ مِمَّنْ لَا يَكُونُ مِثْلُهُ رَسُولًا» (the claimed envoy who carries no message, or is not the kind of man who would be an envoy, is not believed). This line answers the journalist analogy directly and is not used.",
+    "proposed_change": "Add after the merchant sentence: 'On the same page, a man who claims to be an envoy is not believed «إذَا لَمْ يَكُنْ مَعَهُ رِسَالَةٌ يُؤَدِّيهَا» (\"if he carries no message to deliver\").'"
+   }
+  ]
+ },
+ {
+  "id": "I1786",
+  "ok": true
+ },
+ {
+  "id": "I1787",
+  "ok": true
+ },
+ {
+  "id": "I1788",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Verified (10/166). The same page goes on to the dhimmī and mustaʾman spy (disputed) and the Muslim spy (taʿzīr per Abū Yūsuf and Muḥammad). 'By everyone's account' applies to the ḥarbī spy only; the note's use is correct for an enemy national.",
+    "proposed_change": "none"
+   }
+  ]
+ },
+ {
+  "id": "I1789",
+  "ok": true
+ },
+ {
+  "id": "I1790",
+  "ok": true
+ },
+ {
+  "id": "I1791",
+  "ok": true
+ },
+ {
+  "id": "I1792",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Give the Shamela link; 9/8 not checked.",
+    "proposed_change": "Ibn Qudāma, al-Mughnī (Cairo) 9/244 (shamela.ws/book/8463/4158); verify or drop 9/8."
+   }
+  ]
+ },
+ {
+  "id": "I1793",
+  "ok": true
+ },
+ {
+  "id": "I1794",
+  "ok": true
+ },
+ {
+  "id": "I1795",
+  "ok": true
+ },
+ {
+  "id": "I1796",
+  "ok": true
+ }
+]
