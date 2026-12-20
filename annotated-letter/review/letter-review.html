@@ -219,6 +219,7 @@ aside{position:sticky;top:46px;height:calc(100vh - 46px);overflow:auto;border-le
 dialog{max-width:min(900px,92vw);width:100%;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}
 dialog textarea{width:100%;height:50vh;font-family:ui-monospace,monospace;font-size:12px}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}aside{position:fixed;left:0;right:0;bottom:0;top:auto;height:55vh;border-left:0;border-top:2px solid var(--line);z-index:30;display:none}aside.show{display:block}.cols{grid-template-columns:1fr}}
+.jump{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px}.jump input{width:11em;max-width:45vw;padding:4px 6px;font:inherit}.jump select{max-width:60vw;padding:4px;font:inherit}.cm.flash{outline:3px solid #e0a800;outline-offset:2px;transition:outline-color 1.5s}
 </style>
 </head>
 <body>
@@ -231,6 +232,8 @@ dialog textarea{width:100%;height:50vh;font-family:ui-monospace,monospace;font-s
     <button id="b-import">Import</button>
     <button id="b-draft">Final draft list</button>
   </div>
+  <div class="jump" role="search"><input id="jq" list="jlist" placeholder="Go to id: C-377, K-09, 41…" autocomplete="off" enterkeyhint="go" aria-label="Go to a comment by id"><button id="jgo">Go</button><select id="jsec" aria-label="Jump to section"><option value="">Jump to section…</option></select><button id="jnext" title="Open the next undecided severity-3 item">Next open ●●●</button></div>
+  <datalist id="jlist"></datalist>
 </header>
 <div class="wrap">
 <main>
@@ -1197,6 +1200,33 @@ document.getElementById('b-draft').onclick=()=>{const g={ok:[],later:[],no:[]};f
  const cm=Object.keys(NOTE).map(i=>`- ${i} · ${C[i]?.title||''}\n  Comment: ${NOTE[i].text}`).join('\n');show('Final draft list','What goes into the final draft (✓), what is held for the next draft (~), what is left out (✗), and your comments.',`# Into the final draft (${g.ok.length})\n${L('ok')}\n\n# Next draft (${g.later.length})\n${L('later')}\n\n# Left out (${g.no.length})\n${L('no')}\n\n# Your comments (${Object.keys(NOTE).length})\n${cm}\n`,'final-draft-list.md')};
 document.getElementById('dlg-copy').onclick=()=>{const t=document.getElementById('dlg-t');t.select();navigator.clipboard?.writeText(t.value)};
 document.getElementById('dlg-close').onclick=()=>dlg.close();
+// quick jump
+function normId(q){q=(q||'').trim().replace(/^#/,'');if(!q)return null;if(C[q])return q;const Q=q.toUpperCase().replace(/\s+/g,'');if(C[Q])return Q;
+ let m=Q.match(/^([CKM])-?(\d+)(\.R(\d+))?$/);if(m){const w={C:3,K:2,M:4}[m[1]];const id=m[1]+'-'+m[2].padStart(w,'0')+(m[3]?'.r'+m[4]:'');if(C[id])return id}
+ m=Q.match(/^(\d+)(\.R(\d+))?$/);if(m){const id='C-'+m[1].padStart(3,'0')+(m[2]?'.r'+m[3]:'');if(C[id])return id}
+ if(C['N:'+q])return 'N:'+q;if(C['V:'+q])return 'V:'+q;
+ const lq=q.toLowerCase();return Object.keys(C).find(k=>k.toLowerCase()===lq)||null}
+function showCard(id,tries){const el=document.querySelector(`#pbody .cm[data-id="${CSS.escape(id)}"]`);
+ if(!el){if((tries||0)<6)setTimeout(()=>showCard(id,(tries||0)+1),500);return}
+ openCard(el);el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2500)}
+function unitEl(u){if(u.startsWith('S-'))return document.querySelector(`section[data-s="${u}"] h2.sh`);return (EL[u]||[])[0]||(PEL[u]||[])[0]||null}
+function jumpTo(q,quiet){const id=normId(q);if(!id){if(!quiet)alert('No comment with the id "'+q+'". Try C-377, K-09, M-0123 or a note id.');return false}
+ const r=root(id)[0];filt='all';
+ const us=Object.keys(U).filter(u=>U[u].c.includes(id)||U[u].c.includes(r)).sort((a,b)=>U[a].z.en-U[b].z.en);
+ const el=us.length?unitEl(us[0]):null;
+ if(!el){document.getElementById('b-gen').click()}
+ else{el.scrollIntoView({behavior:'smooth',block:'center'});clickLang=langOf(el);el.dispatchEvent(new MouseEvent('click',{bubbles:true}));const ix=chain.indexOf(us[0]);if(ix>0)select(chain,ix)}
+ document.getElementById('panel').classList.add('show');
+ try{history.replaceState(null,'','#'+encodeURIComponent(id))}catch(e){}
+ document.getElementById('jq').value=id;showCard(id);return true}
+(function(){const dl=document.getElementById('jlist');dl.innerHTML=Object.keys(C).filter(k=>!/^M-/.test(k)).map(k=>`<option value="${esc(k)}">${esc((C[k].title||'').slice(0,70))}</option>`).join('');
+ const sel=document.getElementById('jsec');document.querySelectorAll('section.lsec').forEach(s=>{const h=s.querySelector('h2.sh');const o=document.createElement('option');o.value=s.id;o.textContent=(h?h.textContent:s.id).replace(/\s+/g,' ').trim().slice(0,60);sel.appendChild(o)});
+ sel.onchange=()=>{const s=document.getElementById(sel.value);if(s)s.scrollIntoView({behavior:'smooth',block:'start'});sel.value=''};
+ const go=()=>jumpTo(document.getElementById('jq').value);document.getElementById('jgo').onclick=go;
+ document.getElementById('jq').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go()}});
+ document.getElementById('jnext').onclick=()=>{const cur=document.getElementById('jq').value;const ids=sortIds(Object.keys(C).filter(i=>C[i].sev===3&&!DEC[i]&&C[i].type!=='minor'));if(!ids.length){alert('No undecided severity-3 items left.');return}const k=ids.indexOf(cur);jumpTo(ids[(k+1)%ids.length])};
+ const fromHash=()=>{if(location.hash.length>1)jumpTo(decodeURIComponent(location.hash.slice(1)),true)};
+ window.addEventListener('hashchange',fromHash);setTimeout(fromHash,400)})();
 tally();paintAll();
 </script>
 </body>
