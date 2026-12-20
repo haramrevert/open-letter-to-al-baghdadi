@@ -14,13 +14,13 @@ Line numbers are those of /mnt/project-files/isis-method/isis-method-vs-letter.m
   «وإن حرقه، فقال بعض أصحابنا: لا يحرق؛ لأن التحريق محرم لحق الله تعالى ... وهذا مذهب أبي حنيفة. **وقال القاضي: الصحيح أن فيه روايتين، كالتغريق؛ إحداهما، يحرق. وهو مذهب الشافعي**؛ لما روى البراء بن عازب ... «من حرق حرقناه، ومن غرق غرقناه». وحملوا الحديث الأول على غير القصاص في المحرق»
   ("If he burned him, some of our colleagues say: he is not burned ... this is Abū Ḥanīfa's school. **Al-Qāḍī said: the sound view is that there are two reports on it, as with drowning; one of them is that he is burned, which is al-Shāfiʿī's school** ... They read the first hadith as being about something other than retaliation against a burner.")
   The same book, 8/301 and 8/304, gives Aḥmad's second report that retaliation copies the killer's method («إنه لأهل أن يفعل به كما فعل»).
-- **What this does and does not change.** The *Mughnī* 9/286 rule on a captured enemy still stands, and so do the withdrawn order (al-Bukhārī 3016) and the point that qiṣāṣ belongs to the next of kin against a specific killer. What falls is the claim that ISIS "had to go outside its school". A Ḥanbalī report, as transmitted by Abū Yaʿlā, allowed burning a burner in retaliation. ISIS's fatwa took the reciprocity route without citing it.
-- **Proposed fix.** Headline: "*al-Mughnī* 9/286 forbids burning a captured enemy and says no disagreement remains today; in retaliation the manual's rule is the sword, though Abū Yaʿlā records a second Ḥanbalī report allowing a burner to be burned (*Mughnī* 8/304)". In Part 3, point 17, change "Broken" to "Broken against the muʿtamad and the captive rule; a minority Ḥanbalī report on retaliation was available and not invoked". Keep the qiṣāṣ point (the pilot is not shown to be a specific killer).
+- **What this does and does not change.** The *Mughnī* 9/286 rule ([al-Mughnī 9/286](https://shamela.ws/book/8463/4200)) on a captured enemy still stands, and so do the withdrawn order (al-Bukhārī 3016) ([al-Bukhārī 3016 (Sulṭāniyya 4/61)](https://shamela.ws/book/1681/4780)) and the point that qiṣāṣ belongs to the next of kin against a specific killer. What falls is the claim that ISIS "had to go outside its school". A Ḥanbalī report, as transmitted by Abū Yaʿlā, allowed burning a burner in retaliation. ISIS's fatwa took the reciprocity route without citing it.
+- **Proposed fix.** Headline: "*al-Mughnī* 9/286 forbids ([al-Mughnī 9/286](https://shamela.ws/book/8463/4200)) burning a captured enemy and says no disagreement remains today; in retaliation the manual's rule is the sword, though Abū Yaʿlā records a second Ḥanbalī report allowing a burner to be burned (*Mughnī* 8/304) ([al-Mughnī 8/304](https://shamela.ws/book/8463/3680))". In Part 3, point 17, change "Broken" to "Broken against the muʿtamad and the captive rule; a minority Ḥanbalī report on retaliation was available and not invoked". Keep the qiṣāṣ point (the pilot is not shown to be a specific killer).
 
 ### 2. "Takfīr by suspicion" is cited to the wrong source, and the founder is made the speaker. MUST-FIX
-- **Location.** Headline line 11: refuses takfīr "by suspicion" (*al-Durar* 1/104). Part 4, entry 11 (line 1929): "Muḥammad b. ʿAbd al-Wahhāb: «لا نكفره بالظن»".
+- **Location.** Headline line 11: refuses takfīr "by suspicion" (*al-Durar* 1/104) ([al-Rasāʾil al-shakhṣiyya p. 24](https://shamela.ws/book/7629/15); *source check 20 Dec 2026: al-Durar 1/104 (https://shamela.ws/book/3055/98) does not say 'by suspicion': it calls the charge «إنا نكفر بالعموم» (that we excommunicate wholesale) a slander. The 'no takfīr by suspicion' rule is in al-Rasāʾil al-shakhṣiyya p. 24, a correspondent's statement the founder endorses.*). Part 4, entry 11 (line 1929): "Muḥammad b. ʿAbd al-Wahhāb: «لا نكفره بالظن»".
 - **What is wrong.** Neither «بالظن» nor any phrase about suspicion is on *al-Durar* 1/104 ([Shamela 3055/98](https://shamela.ws/book/3055/98)). The adjacent pages 97 and 99 were also checked. The phrase comes from *al-Rasāʾil al-shakhṣiyya* 1/24 ([Shamela 7629/15](https://shamela.ws/book/7629/15)), and the speaker there is the correspondent, Muḥammad b. ʿAbbād of Tharmadāʾ. Muḥammad b. ʿAbd al-Wahhāb then endorses it: «وما قررتم: هو الصواب الذي يجب على كل مسلم اعتقاده» ("what you have laid down is correct, and every Muslim must believe it"). Part 2, point 9 (lines 818-824) gets this right. The headline and Part 4 do not.
-- **Proposed fix.** Headline: "... a slander (*al-Durar* 1/104), and endorses a correspondent's rule against takfīr 'on suspicion' (*al-Rasāʾil al-shakhṣiyya* 1/24)". In Part 4, entry 11: "(a correspondent's rule that Muḥammad b. ʿAbd al-Wahhāb endorsed)".
+- **Proposed fix.** Headline: "... a slander (*al-Durar* 1/104) ([al-Durar al-saniyya 1/104](https://shamela.ws/book/3055/98)), and endorses a correspondent's rule against takfīr 'on suspicion' (*al-Rasāʾil al-shakhṣiyya* 1/24) ([al-Rasāʾil al-shakhṣiyya p. 24](https://shamela.ws/book/7629/15))". In Part 4, entry 11: "(a correspondent's rule that Muḥammad b. ʿAbd al-Wahhāb endorsed)".
 
 ### 3. The rule on separating mothers from children is about sale, and the UN evidence is not a sale. SHOULD-FIX
 - **Location.** Headline line 13. Part 2, point 12 (line 949): "ISIS broke the rule it had published itself". Part 4, entry 5 (DEPARTS).
@@ -53,7 +53,7 @@ Line numbers are those of /mnt/project-files/isis-method/isis-method-vs-letter.m
 
 ### 7. Part 3, point 17 also leaves out Ibn Taymiyya's own reading of retaliation in kind. SHOULD-FIX (follows from finding 1)
 - **Location.** Part 3, point 17, section 4 ("its usual move (Ibn Taymiyya over the manual): here it left both the manual and ... Ibn Taymiyya").
-- **What is wrong.** In *al-Mughnī* 8/301, retaliation in kind is Aḥmad's second report and also the view of Mālik and al-Shāfiʿī. The report presents the sword rule as the whole school. Ibn Taymiyya's own choice on qiṣāṣ by the same method was not checked in this review. The authors should check it in *al-Ikhtiyārāt*, inside *al-Fatāwā al-kubrā* vol. 5, before saying that ISIS left Ibn Taymiyya here.
+- **What is wrong.** In *al-Mughnī* 8/301 ([al-Mughnī 8/301](https://shamela.ws/book/8463/3677)), retaliation in kind is Aḥmad's second report and also the view of Mālik and al-Shāfiʿī. The report presents the sword rule as the whole school. Ibn Taymiyya's own choice on qiṣāṣ by the same method was not checked in this review. The authors should check it in *al-Ikhtiyārāt*, inside *al-Fatāwā al-kubrā* vol. 5, before saying that ISIS left Ibn Taymiyya here.
 - **Proposed fix.** Check it, and state Ibn Taymiyya's position or list it under Not verified.
 
 ### 8. Part 4, entry 12 relies on ʿAṣmāʾ bint Marwān, which the project excludes. SHOULD-FIX
@@ -68,21 +68,21 @@ Line numbers are those of /mnt/project-files/isis-method/isis-method-vs-letter.m
   - Unbold the numbers.
   - Note "the number is unchained in Ibn Isḥāq; Ibn Qudāma repeats 600-700; the project uses 400 as the sound figure".
   - Remove "market of Medina" from the translation, or extend the cut to include it.
-  - In the classical reading, add the dissent recorded on the same page: «وحكي عن الحسن، وعطاء، وسعيد بن جبير، كراهة قتل الأسرى» ("al-Ḥasan, ʿAṭāʾ and Saʿīd b. Jubayr are reported to have disliked killing captives").
+  - In the classical reading, add the dissent recorded on the same page: «وحكي عن الحسن، وعطاء، وسعيد بن جبير، كراهة قتل الأسرى» ([al-Mughnī 9/221](https://shamela.ws/book/8463/4135)) ("al-Ḥasan, ʿAṭāʾ and Saʿīd b. Jubayr are reported to have disliked killing captives").
 
 ### 10. Part 4, entry 2 (Yazidis): ISIS's best precedent-side text is missing. SHOULD-FIX
 - **Location.** Part 4, entry 2: "For ISIS: the Ḥanbalī and Shāfiʿī manual" only, and "Killing men who refused conversion has no recorded precedent ...".
 - **What is wrong.** The ISIS side has more than the manual:
   - Mohammed's "I have been ordered to fight people until they testify" (al-Bukhārī 25, already quoted in entry 1);
-  - the Barāʾa proclamation, which gave polytheists four months and then no covenant (Mohammed-precedents §8 item 7, Ibn Hishām 2/546).
+  - the Barāʾa proclamation, which gave polytheists four months and then no covenant (Mohammed-precedents §8 item 7, Ibn Hishām 2/546 ([Ibn Hishām 2/546](https://shamela.ws/book/23833/1283))).
   The manual's "Islam or death" for non-scriptuaries rests on these, and the review corrections in the precedents report added the Barāʾa for exactly this purpose.
-  The *Mughnī* 9/221 page also shows that the muʿtamad does not allow enslaving male idolaters (three options, not four). Entry 4 should say this where ISIS enslaved Yazidi males.
+  The *Mughnī* 9/221 page ([al-Mughnī 9/221](https://shamela.ws/book/8463/4135)) also shows that the muʿtamad does not allow enslaving male idolaters (three options, not four). Entry 4 should say this where ISIS enslaved Yazidi males.
 - **Proposed fix.** Add al-Bukhārī 25 and the Barāʾa to the ISIS side of entry 2. The CONTESTED verdict stays, and becomes better founded.
 
 ### 11. Point 22: Part 1 and Part 3 do not agree. SHOULD-FIX
 - **Location.** Part 1, charge 5 (lines 326-374) against Part 3, point 22 (about lines 1415-1445).
 - **What is wrong.**
-  - Part 1 reads Abū Yaʿlā as requiring "the jumhur of ahl al-ḥall wa-l-ʿaqd". It also gives Aḥmad's Isḥāq report («الإمام الذي يجتمع ... عليه كلهم», "the imam is the one on whom they all agree") as the first Ḥanbalī route, and it calls ISIS inconsistent on election.
+  - Part 1 reads Abū Yaʿlā as requiring "the jumhur of ahl al-ḥall wa-l-ʿaqd". It also gives Aḥmad's Isḥāq report («الإمام الذي يجتمع ... عليه كلهم» ([Abū Yaʿlā, al-Aḥkām al-sulṭāniyya p. 23](https://shamela.ws/book/22877/6)), "the imam is the one on whom they all agree") as the first Ḥanbalī route, and it calls ISIS inconsistent on election.
   - Part 3 says "Binʿalī is right, by his school and the classical ones" and endorses his label of "all ahl al-ḥall wa-l-ʿaqd" as "the Muʿtazila's view". It never mentions Abū Yaʿlā.
   - Aḥmad's own Isḥāq report is a Ḥanbalī requirement of all, or the body, of the electors. So Binʿalī's label is wrong for his own school, and Part 3's endorsement of it contradicts Part 1.
   - The headline's "(d) available on election" depends on Part 1 alone.
@@ -101,11 +101,11 @@ Line numbers are those of /mnt/project-files/isis-method/isis-method-vs-letter.m
 - **(a) Part 4 Summary, "What the comparison shows".** It says ISIS "departs ... in method (burning, the knife, disinterment)". The knife and disinterment are graded EXCEEDS, not DEPARTS. Reword as "goes beyond or departs".
 - **(b) Part 4, entry 1.** "Abū Sufyān on the night before the conquest". Mohammed-precedents §8 item 2 corrects this: he was brought in the morning («فلما أصبح غدوت به»).
 - **(c) Part 4, entry 14.** It cites al-Zuhrī's dating of the ban after al-Ṣaʿb's report. It leaves out Aḥmad's opposite dating on the *Mughnī* page it links: «وحديث الصعب بعد نهيه عن قتل النساء» ("al-Ṣaʿb's report came after his ban on killing women") ([Shamela 8463/4201](https://shamela.ws/book/8463/4201)). Give both.
-- **(d) The non-fighters verdicts (Part 2, point 6; Part 4, entry 14).** Ibn Taymiyya 28/354 itself records the opposing view, that everyone except women and children may be killed for unbelief alone. Part 2 quotes this. Part 4's "contradicts Ibn Taymiyya" should add that ISIS's rule for adult men matches the view he records and rejects, so it is a choice inside the tradition, not a rule with no advocate.
+- **(d) The non-fighters verdicts (Part 2, point 6; Part 4, entry 14).** Ibn Taymiyya 28/354 itself ([Majmūʿ al-fatāwā 28/354](https://shamela.ws/book/7289/13945)) records the opposing view, that everyone except women and children may be killed for unbelief alone. Part 2 quotes this. Part 4's "contradicts Ibn Taymiyya" should add that ISIS's rule for adult men matches the view he records and rejects, so it is a choice inside the tradition, not a rule with no advocate.
 - **(e) Part 4, entry 19 (MATCHES).** It compares a stated rule with no sourced ISIS act. Under the report's own definitions this is a comparison of a rule, so say "MATCHES (as a rule)".
-- **(f) Part 4, entry 7.** The Zād al-mustaqniʿ sword rule is a qiṣāṣ rule, not a rule on executing captives. Say so, or cite a rule on the execution of captives instead.
+- **(f) Part 4, entry 7.** The Zād al-mustaqniʿ sword rule ([Zād al-mustaqniʿ p. 209](https://shamela.ws/book/11230/268)) is a qiṣāṣ rule, not a rule on executing captives. Say so, or cite a rule on the execution of captives instead.
 - **(g) Part 1, charge 1, horn B.** It paraphrases the memo as condemning "whoever does not excommunicate the idol-worshipper «إلا بعد التعريف»". In the memo's OCR the target is the one who will not excommunicate **the hesitator about** the idol-worshipper except after informing («فلا يكفر عنده من توقف في عابد الصنم ... إلا بعد التعريف»). The charge still holds through one more step, which is Binʿalī's own argument, but the paraphrase should be exact.
-- **(h) Addendum A.** *Mughnī* 9/221 states enslavement as the consequence of capture, not as the reason for sparing women and children; the reason given is the prohibition report. The cleaner text for the "property" reason is Ibn Taymiyya 28/354: «لكونهم مالا للمسلمين» ("because they are property for the Muslims"), which he gives as the reason of the minority view.
+- **(h) Addendum A.** *Mughnī* 9/221 states ([al-Mughnī 9/221](https://shamela.ws/book/8463/4135)) enslavement as the consequence of capture, not as the reason for sparing women and children; the reason given is the prohibition report. The cleaner text for the "property" reason is Ibn Taymiyya 28/354: «لكونهم مالا للمسلمين» ([Majmūʿ al-fatāwā 28/354](https://shamela.ws/book/7289/13945)) ("because they are property for the Muslims"), which he gives as the reason of the minority view.
 
 ## Checked and found correct
 
@@ -116,9 +116,9 @@ Line numbers are those of /mnt/project-files/isis-method/isis-method-vs-letter.m
 - **Ibn Qudāma, *al-Mughnī* 9/286-287** ([Shamela 8463/4200](https://shamela.ws/book/8463/4200) and 4201). Accurate, and it includes Abū Bakr and Khālid and «فأما اليوم» ("but today"). Part 4's "no dissent remains" is the right reading. The headline's "records no dispute" should read "no surviving dispute".
 - **Muḥammad b. ʿAbd al-Wahhāb, *al-Durar* 1/104** ([Shamela 3055/98](https://shamela.ws/book/3055/98)). The slander passage, «لأجل جهلهم» ("because of their ignorance") and the "four kinds" caveat are all on the page.
 - **Ibn al-Qayyim, *Zād al-maʿād* 5/83-84** ([Shamela 21713/1971](https://shamela.ws/book/21713/1971) and 1972). «وهذا القول أصح في الدليل كما ترى» ("this view is the sounder by the evidence, as you see") is on 5/84.
-- **Abū Yaʿlā, *al-Aḥkām al-sulṭāniyya* p. 23.** Accurate, as in finding 11.
-- **Ibn Qudāma, *al-Mughnī* 9/221.** The four options are quoted accurately. They are for scriptuary men only; see finding 10.
-- **Ibn Taymiyya, *al-Fatāwā al-kubrā* 5/540.** The quotation is accurate.
+- **Abū Yaʿlā, *al-Aḥkām al-sulṭāniyya* p. 23 ([Abū Yaʿlā, al-Aḥkām al-sulṭāniyya p. 23](https://shamela.ws/book/22877/6)).** Accurate, as in finding 11.
+- **Ibn Qudāma, *al-Mughnī* 9/221 ([al-Mughnī 9/221](https://shamela.ws/book/8463/4135)).** The four options are quoted accurately. They are for scriptuary men only; see finding 10.
+- **Ibn Taymiyya, *al-Fatāwā al-kubrā* 5/540 ([al-Fatāwā al-kubrā 5/540](https://shamela.ws/book/9690/2436)).** The quotation is accurate.
 - **The ISIS documents checked:**
   - The 17 May 2017 memo: the Najdi-state passage («وعلى مثل ذلك قامت») and «من أصول الدين الظاهرة ... قبل معرفة الصلاة» are both in the archive.org OCR (affah).
   - The rescission (15 Sept 2017, "terminated", "errors of knowledge"), Binʿalī's letter (19 May 2017), his death (31 May 2017, Mayadin), the 29 May 2016 Central Office statement, and the execution of al-Waḍʿānī (June 2018): all match Bunzel, *Perspectives on Terrorism* 2019.

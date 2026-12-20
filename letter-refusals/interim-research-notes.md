@@ -5,7 +5,7 @@ Working notes, not the final lists. Status: VERIFIED = statement read on the pag
 ## Round 1 result: approached and declined / withdrew
 Nothing found in English, French, German, Arabic, Urdu, Indonesian, Malay, Turkish, Persian, Bosnian or Bengali searches.
 - MuslimMatters (1 Oct 2014) notes "the absence of some important figures" but deliberately names none. VERIFIED. https://muslimmatters.org/2014/10/01/muslim-scholars-letter-to-al-baghdadi-of-isis-or-isil-a-missed-opportunity/
-- The list grew after launch: America Magazine (4 Mar 2015) "several Muslims have added their names since"; Hazim Fouad (c. 2015) gives 174 signatories. VERIFIED. Which names were added or removed needs the Wayback snapshot of lettertobaghdadi.com (2015-06-05 exists; web.archive.org not yet allowed in this environment).
+- The list grew after launch: America Magazine (4 Mar 2015) "several Muslims have added their names since" ([America, 4 Mar 2015 (Elias D. Mallon)](https://www.americamagazine.org/politics-society/2015/03/04/who-speaks-islam-muslim-authorities-call-end-militant-violence/)); Hazim Fouad (c. 2015) gives 174 signatories. VERIFIED. Which names were added or removed needs the Wayback snapshot of lettertobaghdadi.com (2015-06-05 exists; web.archive.org not yet allowed in this environment).
 - Reuters/VOA (26 Sep 2014): "The 126 signatories are all Sunni men"; "Including Shi'ite or women signatories could have discredited the appeal in the eyes of the hardline Islamists it addresses." (reporter's explanation, not organisers'). VERIFIED. https://www.voanews.com/a/reu-muslim-scholars-rebuttal-islamic-state/2463725.html
 - MEMRI/Landau-Tasseron (24 Nov 2015): "the letter did not spark public debate in the Muslim world." VERIFIED.
 
@@ -22,18 +22,18 @@ Nothing found in English, French, German, Arabic, Urdu, Indonesian, Malay, Turki
 10. Kul al-Salafiyyin forum thread «نقد رسالة بعض الدعاة "المفتوحة" إلى ذاك الخارجي الخبيث "البغدادي"» – LEAD, host blocked. https://www.kulalsalafiyeen.com/vb/showthread.php?t=63406
 
 ## ISIS / jihadi replies to the letter
-None found. ISIS attacked signatories later on other grounds (Dabiq 14 on Hamza Yusuf; Dabiq 7 on Yasir Qadhi re Charlie Hebdo, LEAD; 2017 videos on Ali Gomaa, al-Kubaisi). Full Dabiq text check not done (archive hosts blocked).
+None found. ISIS attacked signatories later on other grounds (Dabiq 14 on Hamza Yusuf; Dabiq 7 on Yasir Qadhi re Charlie Hebdo, LEAD ([Campus Watch (MEF), 2 Mar 2015](https://www.meforum.org/campus-watch/isis-targets-us-professors-for-condemning-charlie)); 2017 videos on Ali Gomaa, al-Kubaisi). Full Dabiq text check not done (archive hosts blocked).
 
 ## Round 2: top non-signers alive Sept 2014 – statement on the letter
 None found for anyone. Their own separate 2014 positions (NOT about the letter):
 - Abd al-Aziz Al al-Shaykh (d. 23 Sep 2025): 19 Aug 2014 ISIS "enemy number one". VERIFIED.
 - Hay'at Kibar al-Ulama: statement 17 Sep 2014 (two days before the letter). VERIFIED (AP/KSL).
 - Salih al-Fawzan: nothing individual found; under-searched.
-- Sa'd al-Shathri: Sep 2014 "ISIS more kafir than Jews and Christians". VERIFIED (metadata).
+- Sa'd al-Shathri: Sep 2014 "ISIS more kafir than Jews and Christians" ([al-Muwāṭin, Sep 2014](https://www.almowaten.net/2014/09/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%B4%D8%AB%D8%B1%D9%8A-%D9%85%D9%86-%D9%8A%D9%86%D8%AA%D9%85%D9%8A-%D9%84%D9%80%D8%AF%D8%A7%D8%B9%D8%B4-%D9%85%D8%B1%D8%AA/)). VERIFIED (metadata).
 - Ahmad al-Tayyeb: 8 Sep 2014 speech; Dec 2014 al-Azhar conference; al-Azhar declined takfir of ISIS. VERIFIED.
 - Yusuf al-Qaradawi / IUMS: 5–6 Jul 2014 caliphate declaration "void under Sharia". VERIFIED.
-- AMSI (Harith al-Dari): 1 Jul 2014 bay'a not binding. VERIFIED.
-- Syrian Islamic Council: 6 Jul 2014. VERIFIED.
+- AMSI (Harith al-Dari): 1 Jul 2014 bay'a not binding ([al-Muwāṭin, Jul 2014](https://www.almowaten.net/2014/07/%D9%87%D9%8A%D8%A6%D8%A9-%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84/)). VERIFIED.
+- Syrian Islamic Council: 6 Jul 2014. VERIFIED. *(no page source found in the 20 Dec 2026 source check)*
 - Mehmet Görmez (Diyanet): Jul 2014 caliphate illegitimate. LEAD (headlines).
 - Ali al-Sistani: 13 Jun 2014 call to arms. VERIFIED.
 - Under-searched: Khudayr, Mutlaq, Mani', Arifi, Abbad, Barrak, Awda, Hawali, Nasir al-Umar, Rabi' al-Madkhali (d. Jul 2025), Dedew, Zuhayli (d. Aug 2015), Nabulsi, Itr, Sabuni, Zindani, Umar bin Hafiz, Jifri, Khalili, Taqi Usmani, Rafi Usmani, Deoband, Nadwa, Akhtar Raza Khan, Said Aqil Siradj, Ma'ruf Amin, Karaman, Khamenei, Makarem Shirazi, Sobhani.
