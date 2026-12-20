@@ -508,7 +508,7 @@ Ibn Bāz, [*Majmūʿ fatāwā* 1/285](https://shamela.ws/book/21537/300) (from h
 >
 > "**It is known by necessity in the religion of Islam that the call to Arab nationalism, or to any other nationalism, is a false call**, a grave error, a manifest wrong, **jāhiliyya**, and an open plot against Islam and its people."
 
-On loyalty, the Najdi texts tie walāʾ to religion (al-Dalāʾil, point 24). On the natural love of one's homeland, the senior Salafi bodies allow it (Permanent Committee 5845; al-Albānī «شيء يجوز»; ES 23).
+On loyalty, the Najdi texts tie walāʾ to religion (al-Dalāʾil, point 24). On the homeland, the senior Salafi bodies allow belonging within limits (Permanent Committee 5845 Q2 allows saying «أنا وطني» when it only states one's nationality, and condemns national zeal that means boasting over Muslims of other nations; it does not speak of love of the homeland as such; corrected 20 Dec 2026; al-Albānī «شيء يجوز»; ES 23).
 
 **4. Internal consistency.**
 - *Consistent:* rejecting nationalism as an ideology, the one-umma principle, and walāʾ by religion are in the Najdi mainstream (Ibn Bāz) and in ISIS's creed.
@@ -529,7 +529,7 @@ On loyalty, the Najdi texts tie walāʾ to religion (al-Dalāʾil, point 24). On
 
 **1. The letter's claim.** EN: "After the death of the Prophet, Islam does not require anyone to emigrate anywhere." AR: «لا هجرة بالضرورة بعد النبي ﷺ في الإسلام» ("not necessarily"). Body §24: "It suffices to repeat" «لا هجرة بعد الفتح ولكن جهاد ونية وإذا استنفرتم فانفروا».
 
-**2. ISIS's own position.** Al-Baghdādī, Ramaḍān message (1 July 2014; English only, via CEP): "hijrah to the land of Islam is obligatory"; he called scholars, judges, doctors, engineers and administrators to come (Meir Amit Center summary, 24 September 2015). Dabiq 3 (Shawwal 1435), "A Call to Hijrah", was not read (fetch failed; Not verified).
+**2. ISIS's own position.** Al-Baghdādī, Ramaḍān message (1 July 2014; English only, via CEP): "hijrah to the land of Islam is obligatory"; he called clerics, military men, administrators, academics, doctors and engineers to join the Islamic State (Meir Amit Center summary, 24 September 2015; no judges are named, corrected 20 Dec 2026). Dabiq 3 (Shawwal 1435), "A Call to Hijrah", was not read (fetch failed; Not verified).
 
 **3. ISIS's claimed basis, checked.**
 
