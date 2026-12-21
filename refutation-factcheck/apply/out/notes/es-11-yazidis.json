@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "es-11-yazidis",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 11: the hadith cited implies the Magians have no book (Ibn Qudāma, Ibn ʿAbd al-Barr); only Abū Thawr read it otherwise",
+  "en": [
+   "obligatory to consider Yazidis"
+  ],
+  "ar": [
+   "يجب اعتبار اليزيديين"
+  ],
+  "body": "<p><b>Misrepresents its proofs. The schools read the hadith the letter cites as proof that the Magians have no book, and we found no classical source that counts the Yazidis as Magians; the letter names none.</b></p><p>Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/2941\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/131</a>: <span lang=ar dir=rtl>وَلَيْسَ لِلْمَجُوسِ كِتَابٌ، وَلَا تَحِلُّ ذَبَائِحُهُمْ، وَلَا نِكَاحُ نِسَائِهِمْ. نَصَّ عَلَيْهِ أَحْمَدُ. وَهُوَ قَوْلُ عَامَّةِ الْعُلَمَاءِ، إلَّا أَبَا ثَوْرٍ</span> ('the Magians have no book; their slaughter is not lawful, nor is marrying their women. Aḥmad stated it, and it is the view of the generality of scholars, except Abū Thawr'). Of 'treat them with the practice of the People of the Book' he says it is <span lang=ar dir=rtl>دَلِيلٌ عَلَى أَنَّهُ لَا كِتَابَ لَهُمْ، وَإِنَّمَا أَرَادَ بِهِ النَّبِيُّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - فِي حَقْنِ دِمَائِهِمْ، وَإِقْرَارِهِمْ بِالْجِزْيَةِ لَا غَيْرُ</span> ('a proof that they have no book; he meant by it only sparing their blood and letting them stay by paying jizya, nothing else').</p><p>The other side exists. A report from ʿAlī, which Ibn Ḥajar grades good and Aḥmad calls <span lang=ar dir=rtl>باطل</span> ('false', <a class=\"bk\" href=\"https://shamela.ws/book/8463/2941\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/131</a>), says the Magians had a book (<a class=\"bk\" href=\"https://shamela.ws/book/1673/3455\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/261-262</a>). Abū Thawr allowed their women and meat, citing the same hadith the letter cites. That is the minority. The body's fallback, that jizya may be taken from them (the body cites Mālik and al-Awzāʿī through al-Qurṭubī; Abū Ḥanīfa holds it too, <a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/212</a>), is the defensible claim, and the summary drops it to make the minority view an obligation. Both versions say «يجب». See also the notes on §11.</p><p><b>Mohammed's own record.</b> It decides less than the letter claims. ʿUmar took no jizya from the Magians <span lang=ar dir=rtl>حَتَّى شَهِدَ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ: أَنَّ رَسُولَ اللَّهِ ﷺ أَخَذَهَا مِنْ مَجُوسِ هَجَرَ</span> ('until ʿAbd al-Raḥmān ibn ʿAwf testified that the Messenger of God had taken it from the Magians of Hajar'), <a class=\"bk\" href=\"https://shamela.ws/book/735/5048\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3157</a> (al-Bughā no. 2987), sound by its compiler's grading. That is jizya, not a book. Of 'treat them as you treat the People of the Book', Ibn Ḥajar says <span lang=ar dir=rtl>وَهَذَا مُنْقَطِعٌ مَعَ ثِقَةِ رِجَالِهِ</span> ('this is broken, though its men are trustworthy'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/3455\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/261</a>. For non-scriptuaries Ibn Qudāma, reading 'I have been commanded to fight people', gives his school's and al-Shāfiʿī's rule: <span lang=ar dir=rtl>فَلَا تُقْبَلُ مِنْهُمْ الْجِزْيَةُ، وَلَا يُقْبَلُ مِنْهُمْ سِوَى الْإِسْلَامِ</span> ('no jizya is accepted from them, and nothing but Islam'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/212</a>. So the classification decides the outcome, and the letter assumes the one that helps it.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/8463/2941\">Ibn Qudāma, al-Mughnī 7/131</a>; <a href=\"https://shamela.ws/book/8463/4126\">9/212</a>",
+   "<a href=\"https://shamela.ws/book/1673/3455\">Ibn Ḥajar, Fatḥ al-bārī 6/261-262</a>",
+   "<a href=\"https://shamela.ws/book/1719/517\">Ibn ʿAbd al-Barr, al-Tamhīd 2/119</a>",
+   "<a href=\"https://shamela.ws/book/735/5048\">al-Bukhārī no. 3157 (al-Bughā no. 2987)</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 11",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «يجب اعتبار اليزيديين من أهل الكتاب» states the same obligation.",
+  "redline": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "ef-f-muthla",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s18",
+  "title": "Mutilation of corpses: the Ḥanafī manual forbids it",
+  "en": [
+   "Not only have you mutilated corpses"
+  ],
+  "ar": [
+   "أما بالنسبة للمثلة وهي التمثيل بالجثث"
+  ],
+  "body": "<p><b>Accurate on mutilation: the <i>Hidāya</i> forbids it and treats the one report of mutilation in Mohammed's time as abrogated.</b></p><p>Al-Marghīnānī, <a class=\"bk\" href=\"https://shamela.ws/book/11820/510\" target=\"_blank\" rel=\"noopener\"><i>al-Hidāya</i> 2/380</a>: <span lang=ar dir=rtl>وينبغي للمسلمين أن لا يغدروا ولا يغلوا ولا يمثلوا ... والمثلة المروية في قصة العرنيين منسوخة بالنهي المتأخر</span> ('the Muslims should not act treacherously, steal from the spoils, or mutilate ... the mutilation reported in the story of the ʿUranīs is abrogated by the later prohibition'). <span lang=ar dir=rtl>ينبغي</span> alone can mean a recommendation in later fiqh usage; here the prohibition is carried by the hadith he cites (<span lang=ar dir=rtl>النهي</span>), so 'should not' is the right translation and 'forbids' is fair.</p><p><i>Muthla</i> is mutilation: <span lang=ar dir=rtl>ومثل بالقتيل: جدعه</span> ('he mutilated the slain man: cut off his nose, ears and the like'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/5793\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 11/615</a>. The letter's gloss <span lang=ar dir=rtl>التمثيل بالجثث</span> ('mutilating corpses') is correct, but classically <i>muthla</i> also covers mutilating the living as punishment, as in the ʿUranī report.</p><p>The <i>Hidāya</i>'s restraint is narrow. The same page permits burning the enemy, flooding them and cutting their trees, <span lang=ar dir=rtl>وأرسلوا عليهم الماء وقطعوا أشجارهم وأفسدوا زروعهم</span> ('send water on them, cut their trees and ruin their crops'), and shooting at them when they shield themselves with Muslim children or captives: <span lang=ar dir=rtl>وإن تترسوا بصبيان المسلمين أو بالأسارى لم يكفوا عن رميهم</span> ('if they shield themselves with Muslim children or captives, they do not hold back from shooting them'), <a class=\"bk\" href=\"https://shamela.ws/book/11820/510\" target=\"_blank\" rel=\"noopener\">2/380</a>.</p><p>The ʿUranī report concedes that mutilation occurred under Mohammed; the Ḥanafī answer is abrogation, not denial. The other answer in the sources is retaliation. Anas: <span lang=ar dir=rtl>إنما سمل النبي أعين أولئك، لأنهم سملوا أعين الرعاء</span> ('Mohammed put out those men's eyes only because they had put out the herdsmen's eyes'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4300\" target=\"_blank\" rel=\"noopener\">Muslim 1671, 3/1298</a>.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11820/510\">al-Marghīnānī, al-Hidāya 2/380</a>",
+   "<a href=\"https://shamela.ws/book/1687/5793\">Ibn Manẓūr, Lisān al-ʿArab 11/615</a>",
+   "<a href=\"https://shamela.ws/book/1727/4300\">Muslim, Ṣaḥīḥ (ʿAbd al-Bāqī ed.) 3/1298, no. 1671</a>"
+  ],
+  "report": "Audit Part F §3 (muthla)",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions",
+  "basis": "Both versions condemn mutilation (AR «أما بالنسبة للمثلة وهي التمثيل بالجثث»); the Ḥanafī Hidāya forbids it.",
+  "redline": []
+ }
+}

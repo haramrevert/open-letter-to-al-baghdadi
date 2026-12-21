@@ -1,0 +1,36 @@
+{
+ "note": {
+  "id": "cmp-s8-hiraba",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "Hiraba, a hadd crime, softened to \"warmongering\"",
+  "en": [
+   "is not jihad at all, but rather, warmongering and criminality"
+  ],
+  "ar": [
+   "ليس جهاداً، بل حرابة وإجرام",
+   "بل حرابة وإجرام"
+  ],
+  "body": "<p>This is the largest legal change in the translation. The Arabic calls ISIS's fighting <span lang=ar dir=rtl>حرابة</span> (hiraba). Hiraba is a defined hadd crime, armed brigandage under Q 5:33, with fixed penalties: killing, crucifixion, amputation of hand and foot from opposite sides, or banishment. To call the fighting hiraba is, in fiqh terms, to class the fighters as muḥāribūn, who are liable to those penalties.</p><p>\"Warmongering\" is a moral word with no legal effect. A Western reader of the English cannot see that the signatories, in Arabic, use the jurists' word for the crime whose Qurʾānic penalties include crucifixion.</p><p>If the Arabic means the fiqh term, it is a contested classification. Ibn Qudāma classes those who rise without a taʾwīl, or a small band without strength, as brigands; on the Khawārij he reports three views: rebels (bughāt), as the later Ḥanbalīs, Abū Ḥanīfa, al-Shāfiʿī and, he says, 'the majority of jurists' hold; Mālik's, that they are asked to repent and otherwise killed for their corruption, not their unbelief; and a group of the hadith scholars who hold them «<span lang=ar dir=rtl>كفار مرتدون</span>» ('apostate unbelievers'), who become people of war if they hold territory with strength (<a class=\"bk\" href=\"https://shamela.ws/book/8463/3900\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 8/524</a>). The letter itself grants ISIS 'the intent of jihad'. The Mawsūʿa, summarising the majority's definition (<a class=\"bk\" href=\"https://shamela.ws/book/11430/27372\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 41/380</a>, under the entry <i>nahb</i>, where the elided words are «<span lang=ar dir=rtl>عند جمهور الفقهاء</span>»): <span lang=ar dir=rtl>الْحِرَابَةُ اصْطِلاَحًا ... - وَتُسَمَّى قَطْعَ الطَّرِيقِ - الْبُرُوزُ لأَِخْذِ مَالٍ أَوْ لِقَتْلٍ أَوْ لإِِرْعَابٍ عَلَى سَبِيل الْمُجَاهَرَةِ مُكَابَرَةً اعْتِمَادًا عَلَى الْقُوَّةِ مَعَ الْبُعْدِ عَنِ الْغَوْثِ</span> ('going out openly to take property, kill or terrorise, relying on force, away from help'). Either way the English loses a legal category the Arabic names.</p>",
+  "sources": [
+   "Letter §8 (AR p. 11); Q 5:33",
+   "<a href=\"https://shamela.ws/book/8463/3900\">Ibn Qudāma, al-Mughnī 8/524</a>",
+   "<a href=\"https://shamela.ws/book/11430/27372\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 41/380 (modern)</a>"
+  ],
+  "report": "Comparison T1 #12",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says بل حرابة وإجرام, a defined hadd crime; 'warmongering' drops the legal category.",
+  "verdict_line": "Wrong in the English only: the Arabic says «حرابة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "warmongering",
+    "fix": "ḥirāba (armed brigandage)"
+   }
+  ]
+ }
+}

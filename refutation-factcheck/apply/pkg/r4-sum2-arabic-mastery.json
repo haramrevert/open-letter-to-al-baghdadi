@@ -1,0 +1,73 @@
+{
+ "note": {
+  "id": "r4-sum2-arabic-mastery",
+  "cat": "context",
+  "severity": 2,
+  "section": "summary",
+  "title": "Mastery of Arabic: six signatories have none on record",
+  "en": [
+   "It is forbidden in Islam to issue legal rulings about anything without mastery of the Arabic language."
+  ],
+  "ar": [
+   "لا يجوز الحكم الشرعي في الإسلام دون إتقان اللغة العربية"
+  ],
+  "body": "<p><b>By this rule, at least six signatories put their names to rulings that no recorded training of theirs qualifies them to issue.</b> Point 2 in the body defines the mastery it means: grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis. Speaking Arabic is not the bar, and without these sciences, the letter says, error is 'likely, indeed inevitable'.</p><p>Six signatories have published biographies that list their education with no Arabic or Sharia study in it: the Sultan of Sokoto (Barewa College and the Nigerian Defence Academy), the president of ISNA (a finance degree and an MBA), the president of ICNA ('a student of Islam', with units of clinical pastoral education), the director of Pakistan's Iqbal Academy (secular degrees from Lahore and Punjab), Omar Abboud of Buenos Aires ('I am only a Muslim believer') and the Nigerian jurist Bola Ajibola (an LLB from London). Fifteen native Arabic speakers on the list have training wholly outside the Arabic sciences, among them CAIR's director (civil engineering), a member of the International Islamic Fiqh Academy whose doctorate is in computer science, and al-Sadiq al-Mahdi (Oxford PPE). By point 2's own definition, native speech is not mastery.</p><p>The letter is a list of rulings on blood, takfīr, jihad, slavery and the caliphate, and each signatory puts his name to them. If signing is instead read as following the qualified scholars, the signatures add numbers but no juristic weight. That dilemma is our own reasoning from the letter's words.</p><p>The two Arabic passages also differ. This summary demands <span lang=ar dir=rtl>إتقان</span> ('mastery'); point 2 in the body says <span lang=ar dir=rtl>فهم اللغة العربية</span> ('understanding of the Arabic language'). The English says 'mastery' in both places.</p><p>See the appendix <a href=\"#app-arabic\">Mastery of Arabic</a>.</p>",
+  "sources": [
+   "Letter, executive summary 2 (AR p. 30) and point 2",
+   "https://en.wikipedia.org/wiki/Saad_Abubakar",
+   "https://nabic.org/?p=2338",
+   "https://parliamentofreligions.org/speakers/naeem-baig/",
+   "https://berkleycenter.georgetown.edu/people/muhammad-suheyl-umar",
+   "https://www.lanacion.com.ar/el-mundo/omar-abboud-la-invitacion-es-un-gesto-que-tiene-escala-universal-nid1693396",
+   "https://en.wikipedia.org/wiki/Bola_Ajibola",
+   "Signatories report §9"
+  ],
+  "report": "signatories-and-baghdadi-qualifications.md §9 (Point 2: mastery of Arabic), with review-signatories.md part 3 fixes",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; several signatories have no recorded training to meet it",
+  "basis": "EN summary 2 ('without mastery of the Arabic language') and AR «دون إتقان اللغة العربية» state the same rule; the note concerns the signatories' records. The body's Arabic «فهم» against the English 'mastery' is noted, not marked as an error.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-017",
+   "approved_version": "C-017",
+   "apply_text": "· severity 2 · application · Mastery of Arabic: six signatories have none on record (r4-sum2-arabic-mastery, note 8)  \n*Items: I0128, I0133, I0134, I0149, I0150*\n\n- **Problem:** Two of the six do not fit 'published biographies that list their education'. Suheyl Umar's page (https://berkleycenter.georgetown.edu/people/muhammad-suheyl-umar) lists BA/MA Government College Lahore, M.Phil AIOU, PhD Punjab University with no subjects, and says he 'specializes in Sufism and the intellectual history of the Indian subcontinent'; 'secular degrees' is not on it. La Nación gives no education for Omar Abboud, and his words are «Yo tan sólo soy un creyente islámico que acompaña a Su Santidad» ('I am only an Islamic believer who accompanies His Holiness'), said about his role beside the Pope, not about his training.\n- **Now:** By this rule, at least six signatories put their names to rulings that no recorded training of theirs qualifies them to issue. || Six signatories have published biographies that list their education with no Arabic or Sharia study in it: ... the director of Pakistan's Iqbal Academy (secular degrees from Lahore and Punjab), Omar Abboud of Buenos Aires ('I am only a Muslim believer') and the Nigerian jurist Bola Ajibola (an LLB from London).\n- **Proposed:** By this rule, at least four signatories, and probably six, put their names to rulings that no recorded training of theirs qualifies them to issue. || Four signatories have published biographies that list their education with no Arabic or Sharia study in it: the Sultan of Sokoto (Barewa College and the Nigerian Defence Academy), the president of ISNA (a finance degree and an MBA), the president of ICNA ('a student of Islam', with units of clinical pastoral education) and the Nigerian jurist Bola Ajibola (an LLB from London). For two more we found no such training on record: the director of Pakistan's Iqbal Academy (degrees from Lahore and Punjab with no subject given; he specialises in Sufism and the intellectual history of the subcontinent) and Omar Abboud of Buenos Aires (no education given; asked about his place beside Pope Francis he said 'I am only an Islamic believer who accompanies His Holiness').",
+   "original_proposal": "**C-017** · severity 2 · application · Mastery of Arabic: six signatories have none on record (r4-sum2-arabic-mastery, note 8)  \n*Items: I0128, I0133, I0134, I0149, I0150*\n\n- **Problem:** Two of the six do not fit 'published biographies that list their education'. Suheyl Umar's page (https://berkleycenter.georgetown.edu/people/muhammad-suheyl-umar) lists BA/MA Government College Lahore, M.Phil AIOU, PhD Punjab University with no subjects, and says he 'specializes in Sufism and the intellectual history of the Indian subcontinent'; 'secular degrees' is not on it. La Nación gives no education for Omar Abboud, and his words are «Yo tan sólo soy un creyente islámico que acompaña a Su Santidad» ('I am only an Islamic believer who accompanies His Holiness'), said about his role beside the Pope, not about his training.\n- **Now:** By this rule, at least six signatories put their names to rulings that no recorded training of theirs qualifies them to issue. || Six signatories have published biographies that list their education with no Arabic or Sharia study in it: ... the director of Pakistan's Iqbal Academy (secular degrees from Lahore and Punjab), Omar Abboud of Buenos Aires ('I am only a Muslim believer') and the Nigerian jurist Bola Ajibola (an LLB from London).\n- **Proposed:** By this rule, at least four signatories, and probably six, put their names to rulings that no recorded training of theirs qualifies them to issue. || Four signatories have published biographies that list their education with no Arabic or Sharia study in it: the Sultan of Sokoto (Barewa College and the Nigerian Defence Academy), the president of ISNA (a finance degree and an MBA), the president of ICNA ('a student of Islam', with units of clinical pastoral education) and the Nigerian jurist Bola Ajibola (an LLB from London). For two more we found no such training on record: the director of Pakistan's Iqbal Academy (degrees from Lahore and Punjab with no subject given; he specialises in Sufism and the intellectual history of the subcontinent) and Omar Abboud of Buenos Aires (no education given; asked about his place beside Pope Francis he said 'I am only an Islamic believer who accompanies His Holiness').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-018",
+   "approved_version": "C-018.r1",
+   "apply_text": "Point 2 in the body defines the mastery it means: grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis. Even al-Shatibi, the strict voice this refutation cites, leaves out of the mujtahid's required Arabic rare vocabulary, applied morphology and «ما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية» ('what concerns poetry as poetry, such as prosody and rhyme'), al-Muwafaqat 5/52 (https://shamela.ws/book/11435/2343).",
+   "original_proposal": "**C-018** · severity 1 · lexicon · Mastery of Arabic (r4-sum2-arabic-mastery, note 8)  \n*Items: I0129*\n\n- **Problem:** Not an error but a missing point. Even al-Shāṭibī, the strict voice the refutation cites, leaves out of the mujtahid's required Arabic «الغريب، والتصريف المسمى بالفعل، وما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية» (al-Muwāfaqāt 5/52, https://shamela.ws/book/11435/2343). The letter's point 2 lists الشعر among the required sciences. Also the Arabic list has seven items (القواعد and النحو both); the note gives six.\n- **Now:** Point 2 in the body defines the mastery it means: grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis.\n- **Proposed:** Point 2 in the body defines the mastery it means: grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis. Even al-Shāṭibī, the strictest classical voice on this, does not require rare vocabulary, applied morphology or «ما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية» ('what concerns poetry as poetry, such as prosody and rhyme'), al-Muwāfaqāt 5/52 (https://shamela.ws/book/11435/2343).",
+   "evidence": [
+    {
+     "text": "«ما عدا الغريب، والتصريف المسمى بالفعل، وما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية، فإن هذا غير مفتقر إليه هنا»",
+     "url": "https://shamela.ws/book/11435/2343"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0018",
+   "approved_version": "M-0018",
+   "apply_text": "The Arabic list is «فهم علوم اللغة والقواعد والنحو والصرف والبلاغة والشعر وأصل الكلمات والتفسير» (seven items, 'understanding', not mastery). The note follows the English list and says 'mastery'.",
+   "original_proposal": "**M-0018** (I0129, translation): The Arabic list is «فهم علوم اللغة والقواعد والنحو والصرف والبلاغة والشعر وأصل الكلمات والتفسير» (seven items, 'understanding', not mastery). The note follows the English list and says 'mastery'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0019",
+   "approved_version": "M-0019",
+   "apply_text": "Rests on the internal signatories report §9; underlying profile links not printed in the note.",
+   "original_proposal": "**M-0019** (I0135, link): Rests on the internal signatories report §9; underlying profile links not printed in the note.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

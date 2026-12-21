@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "ref-muwatta-abu-darda",
+  "cat": "reference",
+  "severity": 2,
+  "section": "s8",
+  "title": "Muwatta' version is Abu al-Darda's own words; book and number not traced",
+  "en": [
+   "better than going up in arms against your enemy",
+   "Narrated by Imam Malik in Al-Muwatta’; Kitab al-Nida’ Lissalah, no. 490"
+  ],
+  "ar": [
+   "رواه الإمام مالك في الموطأ (٤٩٠) في كتاب النداء للصلاة"
+  ],
+  "body": "<p>The first source the letter cites does not give this as a saying of Mohammed. In Mālik's <i>Muwaṭṭaʾ</i> (Yaḥyā's recension) the report is the words of Abū al-Dardāʾ: <span lang=ar dir=rtl>عن زياد بن أبي زياد أنه قال قال أبو الدرداء ألا أخبركم بخير أعمالكم ... قال ذكر الله تعالى</span> ('Ziyād ibn Abī Ziyād said: Abū al-Dardāʾ said: Shall I not tell you the best of your deeds ...? ... Remembrance of God'). It is <i>mawqūf</i>, attributed to a Companion and not to Mohammed. It also sits in the Book of the Qurʾān (chapter on the remembrance of God; <a class=\"bk\" href=\"https://shamela.ws/book/1699/645\" target=\"_blank\" rel=\"noopener\">Kitāb al-Qurʾān no. 24, 1/211, in ʿAbd al-Bāqī's edition</a>; no. 492 in running numbering, 493 in the sunnah.com numbering). ʿAbd al-Bāqī's edition has no book called \"Kitab al-Nidaʾ li-l-Salah\", and the letter's no. 490 does not match this report there; the edition the letter used was not traced.</p><p>The version attributed to Mohammed is in <a class=\"bk\" href=\"https://shamela.ws/book/1435/5573\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3377</a> (Kitāb al-Daʿawāt; the Arabic gives the number, the English drops it) and <a class=\"bk\" href=\"https://shamela.ws/book/1198/5245\" target=\"_blank\" rel=\"noopener\">Ibn Mājah no. 3790</a>. Al-Albānī (modern) grades it <i>ṣaḥīḥ</i> (on both pages); Shuʿayb al-Arnaʾūṭ (modern) grades the Ibn Mājah chain <i>ḍaʿīf</i> (as reported in the hadith-api dataset; not seen on a page).</p><p>Ibn al-Athīr confirms the split: <span lang=ar dir=rtl>أخرجه الموطأ والترمذي، إلا أن الموطأ وقفه على أبي الدرداء</span> ('the Muwaṭṭaʾ and al-Tirmidhī report it, except that the Muwaṭṭaʾ stops it at Abū al-Dardāʾ', <a class=\"bk\" href=\"https://shamela.ws/book/25800/7467\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-uṣūl</i> 9/513</a>). Al-Tirmidhī notes <span lang=ar dir=rtl>وَرَوَى بَعْضُهُمْ عَنْهُ فَأَرْسَلَهُ</span> ('some transmitted it as mursal'), <a class=\"bk\" href=\"https://shamela.ws/book/1435/5573\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī 5/459</a>. <a class=\"bk\" href=\"https://shamela.ws/book/2266/1859\" target=\"_blank\" rel=\"noopener\">Al-Ḥākim 1/673</a> is correctly cited: <span lang=ar dir=rtl>هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ</span> ('this hadith has a sound chain'). The larger problem is the inference: the report ranks remembrance of God above fighting, but says nothing of a 'jihad against the ego' or a 'greater jihad', which is what the letter draws from it.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1699/645\">Mālik, al-Muwaṭṭaʾ (ʿAbd al-Bāqī) Kitāb al-Qurʾān no. 24, 1/211</a>",
+   "<a href=\"https://shamela.ws/book/1435/5573\">al-Tirmidhī no. 3377 (ed. Shākir 5/459, with al-Albānī's grading)</a>",
+   "<a href=\"https://shamela.ws/book/1198/5245\">Ibn Mājah no. 3790 (ed. ʿAbd al-Bāqī 2/1245, with al-Albānī's grading)</a>",
+   "<a href=\"https://shamela.ws/book/25800/7467\">Ibn al-Athīr, Jāmiʿ al-uṣūl 9/513</a>",
+   "<a href=\"https://shamela.ws/book/2266/1859\">al-Ḥākim, al-Mustadrak 1/673 no. 1825</a>"
+  ],
+  "report": "new: verified in hadith-api dataset",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same Muwaṭṭaʾ citation (كتاب النداء للصلاة); it gives al-Tirmidhī's number (٣٣٧٧), which the English drops.",
+  "verdict_line": "Wrong in both versions: Abū al-Dardāʾ's words, not Mohammed's; the Muwaṭṭaʾ citation not traced",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Kitab al-Nida’ Lissalah, no. 490",
+    "fix": "Kitab al-Qur’an, no. 24 in ʿAbd al-Bāqī’s edition (words of Abu al-Darda’)"
+   },
+   {
+    "lang": "ar",
+    "strike": "(٤٩٠) في كتاب النداء للصلاة",
+    "fix": "(٢٤) في كتاب القرآن، من قول أبي الدرداء"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "aud-p16-noncombatants",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "'Only combatants may be killed': not the Shāfiʿī rule",
+  "en": [
+   "one of the most important principles when it comes to the manner of jihad is that only combatants may be killed",
+   "It is not permissible to kill any Muslim, (nor indeed any human being), who is unarmed and a non-combatant."
+  ],
+  "ar": [
+   "غير مسلح وغير مقاتل"
+  ],
+  "body": "<p><b>One-sided: the rule is not the relied-upon Shāfiʿī position.</b> Al-Nawawī, <i>Minhāj</i> (in al-Shirbīnī, <a class=\"bk\" href=\"https://shamela.ws/book/11444/2758\" target=\"_blank\" rel=\"noopener\"><i>Mughnī al-muḥtāj</i> 6/30</a>), by the 'more apparent' (<i>al-aẓhar</i>) view: <span lang=ar dir=rtl>ويحل قتل راهب وأجير وشيخ وأعمى وزمن لا قتال فيهم ولا رأي في الأظهر</span> ('it is lawful to kill a monk, a hired man, an old man, a blind man and a chronically ill man who have no fighting in them and no counsel, on the more apparent view'). The sentence continues «<span lang=ar dir=rtl>فيسترقون وتسبى نساؤهم وأموالهم</span>» ('[if spared] they are enslaved, and their women and property are taken'). Al-Shirbīnī notes that the dispute applies only when they do not fight: «<span lang=ar dir=rtl>محل الخلاف إذا لم يقاتلوا</span>».</p><p>The letter's rule does have real support. Ibn Taymiyya reports that women, children, monks and the very old are not killed 'according to the majority of scholars' and calls that view correct (<a class=\"bk\" href=\"https://shamela.ws/book/7289/13945\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 28/354</a>). But it is disputed, and the letter states it as settled.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11444/2758\">al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/30</a>",
+   "<a href=\"https://shamela.ws/book/7289/13945\">Ibn Taymiyya, Majmūʿ al-fatāwā 28/354</a>"
+  ],
+  "report": "Audit A, §4 #16",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic states the same rule as settled (غير مسلح وغير مقاتل).",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "note": {
+  "id": "aud-f9c-maliki-only",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s11",
+  "title": "A split jizya rule offered as the Sharia",
+  "en": [
+   "Even if you doubt that they are People of the Scripture",
+   "This is also the Maliki position, for Imam Malik’s opinion was that jizyah is levied on all idol worshippers and unbelievers"
+  ],
+  "ar": [
+   "فإنه رأى أن الجزية تؤخذ من جميع أجناس الشرك والجحد",
+   "إلا المرتد"
+  ],
+  "body": "<p><b>The fallback is the view of two schools, the Mālikī named and the Ḥanafī. The letter omits that the Shāfiʿī school and the main Ḥanbalī position accept only Islam from idol-worshippers.</b> Ibn Qudāma: <span lang=ar dir=rtl>فلا تقبل منهم الجزية، ولا يقبل منهم سوى الإسلام. هذا ظاهر المذهب وهو مذهب الشافعي</span> ('jizya is not accepted from them, and nothing but Islam is accepted from them. This is the apparent position of the [Ḥanbalī] school, and it is the school of al-Shāfiʿī'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/212</a>.</p><p>The same page records that a report from Aḥmad, and Abū Ḥanīfa's school, accept jizya from all unbelievers except Arab idol-worshippers. It also records that Mālik accepts it from all except the unbelievers of Quraysh. That is the Mālikī relied-upon view, not only Ibn Qudāma's report of it: the matn of al-Dardīr gives jizya to <span lang=ar dir=rtl>(إذن الإمام لكافر) ، ولو قرشيا (صح سباؤه)</span> ('any unbeliever, even a Qurashī, whose capture is valid'), <a class=\"bk\" href=\"https://shamela.ws/book/21604/751\" target=\"_blank\" rel=\"noopener\">al-Dasūqī 2/201</a>. The Ḥanafī al-Sarakhsī accepts it from <span lang=ar dir=rtl>عبدة الأوثان من العجم</span> ('non-Arab idol-worshippers'), <a class=\"bk\" href=\"https://shamela.ws/book/5423/2012\" target=\"_blank\" rel=\"noopener\"><i>al-Mabsūṭ</i> 10/7</a>. So two schools accept jizya from non-Arab non-scriptuaries such as the Kurdish Yazidis, and two refuse: <span lang=ar dir=rtl>فلا يقرون بالجزية، سواء فيهم العربي والعجمي</span> ('they are not allowed to remain [in their religion] by paying jizya, whether Arab or non-Arab'), al-Shirbīnī, <a class=\"bk\" href=\"https://shamela.ws/book/11444/2791\" target=\"_blank\" rel=\"noopener\"><i>Mughnī al-muḥtāj</i> 6/63</a>. So the picture is split, not settled. The letter's own al-Qurṭubī quotation ends 'except for apostates', an exception it never discusses.</p><p><b>The quotation itself is accurate</b> (<a class=\"bk\" href=\"https://shamela.ws/book/20855/3052\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 8/110</a>). The same passage continues where the letter stops: <span lang=ar dir=rtl>وأما عبدة الأوثان من العرب فلم يستن الله فيهم جزية، ولا يبقى على الأرض منهم أحد، وإنما لهم القتال أو الإسلام</span> (\"as for the idol-worshippers of the Arabs, God laid down no jizya for them, none of them is to remain on earth, and for them there is only fighting or Islam\"), from Ibn al-Qāsim, Ashhab and Saḥnūn. Just before it al-Qurṭubī gives al-Shāfiʿī's view that jizya is accepted only from the People of the Book, and from the Majūs by Sunna.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/212 (shamela.ws/book/8463/4126)",
+   "Letter fn. 44, quoting al-Qurṭubī, Tafsīr 8/110",
+   "al-Qurṭubī, al-Jāmiʿ 8/110 (shamela.ws/book/20855)",
+   "al-Dardīr/al-Dasūqī, al-Sharḥ al-kabīr with Ḥāshiya 2/201 (OpenITI Shamela0021604)",
+   "al-Sarakhsī, al-Mabsūṭ 10/7 (OpenITI Shamela0005423)",
+   "al-Shirbīnī, Mughnī al-muḥtāj 6/62–63 (OpenITI Shamela0011444)",
+   "(<a href=\"https://shamela.ws/book/20855/3052\">al-Qurṭubī 8/110</a>)",
+   "(<a href=\"https://shamela.ws/book/21604/751\">al-Sharḥ al-kabīr 2/201</a>)",
+   "(<a href=\"https://shamela.ws/book/5423/2012\">al-Mabsūṭ 10/7</a>)",
+   "(<a href=\"https://shamela.ws/book/11444/2791\">Mughnī al-muḥtāj 6/63</a>)"
+  ],
+  "report": "Audit A, Finding 9(c)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same Mālikī fallback and the same unexplained إلا المرتد.",
+  "verdict_line": "A disputed rule offered as the Sharia in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-283",
+   "approved_version": "C-283",
+   "apply_text": "· severity 2 · speaker · note 154 (aud-f9c-maliki-only), second paragraph  \n*Items: I3230*\n\n- **Problem:** On al-Sharḥ al-kabīr 2/201 (https://shamela.ws/book/21604/751) the bracketed words «(إذن الإمام لكافر) ... (صح سباؤه)» are Khalīl's Mukhtaṣar; «ولو قرشيا» is al-Dardīr's gloss. Al-Dasūqī: «أي فتؤخذ الجزية منهم على الراجح قال المازري إنه ظاهر المذهب ... ولابن رشد طريقة أخرى لا تؤخذ منهم إجماعا». So it is the relied-upon view, with a dissenting Mālikī route the note does not mention.\n- **Now:** the matn of al-Dardīr gives jizya to\n- **Proposed:** Khalīl's Mukhtaṣar, with al-Dardīr's gloss 'even a Qurashī' (which al-Dasūqī calls the preferred view, against Ibn Rushd's route), gives jizya to",
+   "original_proposal": "**C-283** · severity 2 · speaker · note 154 (aud-f9c-maliki-only), second paragraph  \n*Items: I3230*\n\n- **Problem:** On al-Sharḥ al-kabīr 2/201 (https://shamela.ws/book/21604/751) the bracketed words «(إذن الإمام لكافر) ... (صح سباؤه)» are Khalīl's Mukhtaṣar; «ولو قرشيا» is al-Dardīr's gloss. Al-Dasūqī: «أي فتؤخذ الجزية منهم على الراجح قال المازري إنه ظاهر المذهب ... ولابن رشد طريقة أخرى لا تؤخذ منهم إجماعا». So it is the relied-upon view, with a dissenting Mālikī route the note does not mention.\n- **Now:** the matn of al-Dardīr gives jizya to\n- **Proposed:** Khalīl's Mukhtaṣar, with al-Dardīr's gloss 'even a Qurashī' (which al-Dasūqī calls the preferred view, against Ibn Rushd's route), gives jizya to",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0755",
+   "approved_version": "M-0755",
+   "apply_text": "al-Qurṭubī 8/110 (the page the note relies on) ascribes al-Shāfiʿī's narrow view to «أبي حنيفة وأصحابه», against al-Sarakhsī. The note uses al-Sarakhsī for the Ḥanafīs without noting al-Qurṭubī's conflicting report.",
+   "original_proposal": "**M-0755** (I3225, consistency): al-Qurṭubī 8/110 (the page the note relies on) ascribes al-Shāfiʿī's narrow view to «أبي حنيفة وأصحابه», against al-Sarakhsī. The note uses al-Sarakhsī for the Ḥanafīs without noting al-Qurṭubī's conflicting report.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0756",
+   "approved_version": "M-0756",
+   "apply_text": "The next sentence on 8/110 reads «ويوجد لابن القاسم: أن الجزية تؤخذ منهم، كما يقول مالك»: Ibn al-Qāsim is also reported with Mālik's wider view.",
+   "original_proposal": "**M-0756** (I3237, symmetry): The next sentence on 8/110 reads «ويوجد لابن القاسم: أن الجزية تؤخذ منهم، كما يقول مالك»: Ibn al-Qāsim is also reported with Mālik's wider view.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0757",
+   "approved_version": "M-0757",
+   "apply_text": "Book home or OpenITI id instead of page.",
+   "original_proposal": "**M-0757** (I3241, link): Book home or OpenITI id instead of page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0758",
+   "approved_version": "M-0758",
+   "apply_text": "Book home or OpenITI id instead of page.",
+   "original_proposal": "**M-0758** (I3242, link): Book home or OpenITI id instead of page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0759",
+   "approved_version": "M-0759",
+   "apply_text": "Book home or OpenITI id instead of page.",
+   "original_proposal": "**M-0759** (I3243, link): Book home or OpenITI id instead of page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0760",
+   "approved_version": "M-0760",
+   "apply_text": "Book home or OpenITI id instead of page.",
+   "original_proposal": "**M-0760** (I3244, link): Book home or OpenITI id instead of page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0761",
+   "approved_version": "M-0761.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Qurṭubī 8/110' gets shamela.ws/book/20855/3052.",
+   "original_proposal": "**M-0761** (I3245, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0762",
+   "approved_version": "M-0762.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Sharḥ al-kabīr 2/201' gets shamela.ws/book/21604/751.",
+   "original_proposal": "**M-0762** (I3246, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0763",
+   "approved_version": "M-0763.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Mabsūṭ 10/7' gets shamela.ws/book/5423/2012.",
+   "original_proposal": "**M-0763** (I3247, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0764",
+   "approved_version": "M-0764.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Mughnī al-muḥtāj 6/62–63' gets shamela.ws/book/11444/2791.",
+   "original_proposal": "**M-0764** (I3248, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

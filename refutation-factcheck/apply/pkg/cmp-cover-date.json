@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "cmp-cover-date",
+  "cat": "diff",
+  "severity": 1,
+  "section": "cover",
+  "title": "Arabic cover carries the sermon date, not the letter's",
+  "en": [
+   "24th Dhul-Qi’da 1435 AH / 19th September 2014 CE"
+  ],
+  "ar": [
+   "٦ رمضان ١٤٣٥ هـ"
+  ],
+  "body": "<p>The two covers give different dates. The English cover and both closing lines read 24 Dhu al-Qaʿda 1435 / 19 September 2014. The Arabic cover reads <span lang=ar dir=rtl>٦ رمضان ١٤٣٥ هـ الموافق ٤/ ٧/ ٢٠١٤م</span> (6 Ramadan 1435 / 4 July 2014), which is the date the letter's own body gives for al-Baghdadi's sermon in the Great Nuri Mosque. The Arabic closing line (AR p. 27) has the September date.</p><p>So the Arabic edition carries two dates, and its cover, taken at face value, dates the letter about ten weeks before signature and before the killings of Foley, Sotloff and Haines that it condemns. The closing line shows the September date is the letter's own; the cover repeats the sermon date.</p>",
+  "sources": [
+   "Letter, Arabic PDF p. 1 (cover) and p. 27 (closing line), page images checked"
+  ],
+  "report": "Comparison T1 #1; Audit Part B, Part 1 (Cover / date)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "basis": "The English cover has 24 Dhu al-Qaʿda 1435 / 19 September 2014; the Arabic cover repeats the sermon date ٦ رمضان ١٤٣٥ هـ, while its own closing line has the September date.",
+  "verdict_line": "Wrong in the Arabic only: the cover carries the sermon's date",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "٦ رمضان ١٤٣٥ هـ الموافق ٤/ ٧/ ٢٠١٤م",
+    "fix": "٢٤ ذو القعدة ١٤٣٥ هـ الموافق ١٩/ ٩/ ٢٠١٤م"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0008",
+   "approved_version": "M-0008",
+   "apply_text": "4 July to 19 September 2014 is 77 days, eleven weeks.",
+   "original_proposal": "**M-0008** (I0040, other): 4 July to 19 September 2014 is 77 days, eleven weeks.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "note": {
+  "id": "es-12-slavery",
+  "cat": "false",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 12: 'abolished by universal consensus' is false",
+  "en": [
+   "universal consensus"
+  ],
+  "ar": [
+   "بعد انتهائه بالإجماع"
+  ],
+  "body": "<p><b>False. The manuals of every school regulate enslavement, and senior authorities inside the letter's own 'century' reject the consensus it claims.</b></p><p>Saudi Arabia's Permanent Committee, fatwa 8263, signed by Ibn Bāz, <a class=\"bk\" href=\"https://shamela.ws/book/8381/12555\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā al-Lajna al-Dāʾima</i> 16/575</a>: <span lang=ar dir=rtl>ويجوز استرقاق الأسرى الكفار في الحروب التي تقع بين مسلمين وكفار في أي عصر</span> ('it is permitted to enslave unbelieving captives in wars between Muslims and unbelievers, in any era'). A dissent of this rank inside the claimed century defeats the claim of consensus by the tradition's own rule.</p><p>The body dates the consensus to 'over a century' and grounds it in the treaties Muslim states signed and in Q 17:34 on keeping covenants. That is a real argument, and it is not what the summary says. The summary drops the date, so the reader does not see the thirteen centuries in which, by the letter's own dating, enslavement was lawful. The English adds 'universal' to a bare Arabic «بالإجماع», and 're-introduction' is not in the Arabic, which says slavery is not permitted <span lang=ar dir=rtl>بعد انتهائه</span> ('after its ending'). See also the notes on §12.</p><p><b>Mohammed's own record.</b> The page of Ibn Kathīr the letter cites says he freed some of his slaves, not all (see the notes on §12). Sound reports show slaves kept and captives used. Midʿam was <span lang=ar dir=rtl>عَبْدٌ لَهُ يُقَالُ لَهُ مِدْعَمٌ، أَهْدَاهُ لَهُ أَحَدُ بَنِي الضِّبَابِ</span> ('a slave of his called Midʿam, whom a man of Banū al-Ḍibāb had given him'), killed by a stray arrow after Khaybar while still his slave, <a class=\"bk\" href=\"https://shamela.ws/book/735/6295\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4234</a>. Of the women taken from Banū al-Muṣṭaliq, Companions said <span lang=ar dir=rtl>فَاشْتَهَيْنَا النِّسَاءَ، وَاشْتَدَّتْ عَلَيْنَا الْعُزْبَةُ</span> ('we desired the women, and going without wives was hard on us'), and asked about withdrawal; he answered <span lang=ar dir=rtl>مَا عَلَيْكُمْ أَنْ لَا تَفْعَلُوا</span> ('it makes no difference whether you do it or not'), <a class=\"bk\" href=\"https://shamela.ws/book/735/6203\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4138</a>. Both are sound by their compiler's grading. For the letter: his marriage to Juwayriya led the Muslims to free a hundred households of her tribe (<a class=\"bk\" href=\"https://shamela.ws/book/117359/3315\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 3931</a>, ḥasan per al-Arnaʾūṭ), and he left no slave at his death.</p>",
+  "sources": [
+   "Permanent Committee, fatwa 8263 Q1, Fatāwā al-Lajna al-Dāʾima 16/575 (shamela.ws/book/8381/12555)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 12; executive-summary/review-executive-summary.md, point 12",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the English adds 'universal'",
+  "basis": "The Arabic «لا يجوز الرق في الإسلام بعد انتهائه بالإجماع» claims the same consensus without 'universal'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-093",
+   "approved_version": "C-093.r1",
+   "apply_text": "guesses («فلعله») that he gave much of it away and freed some of his slaves and slave women in his lifetime, and adds that nothing of it was inherited from him («لم يخلف من ذلك شيئا يورث عنه»)",
+   "original_proposal": "**C-093** · severity 1 · application · Point 12: 'abolished by universal consensus' is false (es-12-slavery, note 26)  \n*Items: I0685*\n\n- **Problem:** Ibn Kathīr's sentence is a conjecture: «فلعله ﵊ تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده ... إلا أنه لم يخلف من ذلك شيئا يورث عنه قطعا» (al-Bidāya 8/184, Dār Hajar, https://shamela.ws/book/4445/4361). 'Some, not all' suggests others stayed slaves; the page says he left none to inherit.\n- **Now:** says he freed some of his slaves, not all\n- **Proposed:** guesses («فلعله») that he freed some of his slaves and disposed of the rest in his lifetime, leaving none to inherit",
+   "evidence": [
+    {
+     "text": "فلعله تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده ... إلا أنه لم يخلف من ذلك شيئا يورث عنه قطعا; لما سنذكره قريبا",
+     "url": "https://shamela.ws/book/4445/4361"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0101",
+   "approved_version": "M-0101.r1",
+   "apply_text": "After 'The manuals of every school regulate enslavement' add '(e.g. al-Nawawī, Minhāj, in Mughnī al-muḥtāj 6/38, https://shamela.ws/book/11444/2766; al-Qudūrī, https://shamela.ws/book/124336/222; see the §12 note)'.",
+   "original_proposal": "**M-0101** (I0673, other): 'The manuals of every school regulate enslavement' has no page in this note.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0102",
+   "approved_version": "M-0102",
+   "apply_text": "Link is al-Bughā (3993); printed number is Fatḥ 4234.",
+   "original_proposal": "**M-0102** (I0687, link): Link is al-Bughā (3993); printed number is Fatḥ 4234.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0103",
+   "approved_version": "M-0103",
+   "apply_text": "Link is al-Bughā (3907); printed number is Fatḥ 4138.",
+   "original_proposal": "**M-0103** (I0688, link): Link is al-Bughā (3907); printed number is Fatḥ 4138.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0104",
+   "approved_version": "M-0104",
+   "apply_text": "The answer continues «ما من نسمة كائنة إلى يوم القيامة إلا وهي كائنة»; the answer concerns withdrawal and conception.",
+   "original_proposal": "**M-0104** (I0689, translation): The answer continues «ما من نسمة كائنة إلى يوم القيامة إلا وهي كائنة»; the answer concerns withdrawal and conception.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0105",
+   "approved_version": "M-0105",
+   "apply_text": "Abū Dāwūd 3931: Juwayriya was herself a captive allotted to Thābit ibn Qays. 'He left no slave at his death' is unlinked; source al-Bukhārī 2739 «ما ترك رسول الله ﷺ عند موته ... ولا عبدا ولا أمة» (https://shamela.ws/book/1681/4335).",
+   "original_proposal": "**M-0105** (I0691, application): Abū Dāwūd 3931: Juwayriya was herself a captive allotted to Thābit ibn Qays. 'He left no slave at his death' is unlinked; source al-Bukhārī 2739 «ما ترك رسول الله ﷺ عند موته ... ولا عبدا ولا أمة» (https://shamela.ws/book/1681/4335).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

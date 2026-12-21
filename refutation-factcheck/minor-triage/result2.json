@@ -1,0 +1,763 @@
+[
+ {
+  "id": "M-0049",
+  "v": "revise",
+  "why": "MF 28/354 has the line, but 'by agreement of the Muslims' is Ibn Taymiyya's own claim of consensus (rule 1). 'signed Siyāsa' is unclear: it means his authenticated al-Siyāsa al-sharʿiyya, as against the abridged Qāʿida whose attribution is disputed.",
+  "fix": "Replace 'Ibn Taymiyya's signed Siyāsa' with 'Ibn Taymiyya's al-Siyāsa al-sharʿiyya, whose attribution is not disputed (unlike the abridged Qāʿida)', and cite MF 28/349 and 28/354: «فمن امتنع من هذا قوتل باتفاق المسلمين» ('whoever refuses this is fought, he claims, by agreement of the Muslims').",
+  "evidence": [
+   {
+    "text": "MF 28/354: فمن امتنع من هذا قوتل باتفاق المسلمين",
+    "url": "https://shamela.ws/book/7289/13945"
+   }
+  ]
+ },
+ {
+  "id": "M-0051",
+  "v": "ok",
+  "why": "Muslim 1731 goes on after «فاستعن بالله وقاتلهم» to the siege instructions (وإذا حاصرت أهل حصن), so 'without its end' should read 'without the clause that follows'.",
+  "evidence": [
+   {
+    "text": "Muslim 1731",
+    "url": "https://shamela.ws/book/1727/4462"
+   }
+  ]
+ },
+ {
+  "id": "M-0069",
+  "v": "revise",
+  "why": "Verified: Muslim 1731 is addressed to a commander meeting «عدوك من المشركين». The note's sentence sets it against protection of Christians under covenant, so the setting should be named. It still stands against 'in any way' for anyone ISIS treats as at war.",
+  "fix": "After 'The three choices of Muslim no. 1731 are the ones the letter condemns ISIS for offering' add: ', though the hadith gives them to commanders facing «عدوك من المشركين» (\"your enemy among the polytheists\") in war, not to people already under a covenant.'",
+  "evidence": [
+   {
+    "text": "Muslim 1731: وإذا لقيت عدوك من المشركين فادعهم إلى ثلاث خصال",
+    "url": "https://shamela.ws/book/1727/4462"
+   }
+  ]
+ },
+ {
+  "id": "M-0072",
+  "v": "ok",
+  "why": "Verified on Fatḥ 6/261: the Abū ʿAlī al-Ḥanafī route is connected only if «جده» refers to Muḥammad ibn ʿAlī's grandfather, and Ibn Ḥajar names a supporting report in al-Ṭabarānī. Add it as conditional ('may be connected'). The Muwaṭṭaʾ report the letter uses stays broken.",
+  "evidence": [
+   {
+    "text": "Fatḥ 6/261: فإن كان الضمير ... فيكون متصلا ... وله شاهد ... أخرجه الطبراني",
+    "url": "https://shamela.ws/book/1673/3455"
+   }
+  ]
+ },
+ {
+  "id": "M-0092",
+  "v": "ok",
+  "why": "Verified: Mawsūʿa 2/48 opens with «جمهور أهل السنة على أن...». Present it as the (modern) Kuwaiti encyclopedia's report of the majority view, not as settled doctrine (rules 1 and 5).",
+  "evidence": [
+   {
+    "text": "Mawsūʿa 2/48",
+    "url": "https://shamela.ws/book/11430/650"
+   }
+  ]
+ },
+ {
+  "id": "M-0105",
+  "v": "ok",
+  "why": "Verified: Abū Dāwūd 3931 has «وقعت جويرية ... في سهم ثابت بن قيس», so she was herself a captive. Al-Bukhārī 2739 has «ما ترك رسول الله ﷺ عند موته ... ولا عبدا ولا أمة». Add both.",
+  "evidence": [
+   {
+    "text": "Abū Dāwūd 3931",
+    "url": "https://shamela.ws/book/117359/3315"
+   },
+   {
+    "text": "al-Bukhārī 2739",
+    "url": "https://shamela.ws/book/1681/4335"
+   }
+  ]
+ },
+ {
+  "id": "M-0112",
+  "v": "ok",
+  "why": "Verified: al-Mabsūṭ 24/84 limits the forced convert's Islam to worldly rulings: «وهذا في أحكام الدنيا، فأما فيما بينه، وبين ربه إذا لم يكن يعتقد ... لا يكون مسلما». This is honest context and should be added.",
+  "evidence": [
+   {
+    "text": "al-Mabsūṭ 24/84",
+    "url": "https://shamela.ws/book/5423/4875"
+   }
+  ]
+ },
+ {
+  "id": "M-0139",
+  "v": "ok",
+  "why": "Verified: Mawāhib 5/275 gives the three views as reported: «لا يؤخذ ... لأنه مكره», held only if he names the item, and Saḥnūn's. Saḥnūn's reason: «إن ذلك الإكراه كان بوجه جائز».",
+  "evidence": [
+   {
+    "text": "Mawāhib al-jalīl 5/275",
+    "url": "https://shamela.ws/book/569/2473"
+   }
+  ]
+ },
+ {
+  "id": "M-0141",
+  "v": "ok",
+  "why": "Verified: Rawḍa 9/229 says «ويستثنى عن هذه القاعدة ثلاث صور»: sorcery, sodomy, and forcing wine down the throat (أوجره خمرا). The note lists only two.",
+  "evidence": [
+   {
+    "text": "Rawḍa 9/229",
+    "url": "https://shamela.ws/book/499/3778"
+   }
+  ]
+ },
+ {
+  "id": "M-0152",
+  "v": "ok",
+  "why": "Verified: Ibn Isḥāq gives two routes: Muḥammad ibn Kaʿb al-Quraẓī (a Successor) and «من لا أتهم، عن ابن عباس». Name both and weigh the chain: one is mursal and the other has an unnamed informant.",
+  "evidence": [
+   {
+    "text": "al-Sīra 2/96",
+    "url": "https://shamela.ws/book/23833/833"
+   }
+  ]
+ },
+ {
+  "id": "M-0154",
+  "v": "revise",
+  "why": "The note does say 'ISIS's wording', and adding al-Khaṭṭābī's «وإلى الفاعلين لهما من عباده فعلا واكتسابا» is fair context. But the claim that the letter's paraphrase 'He did it and not you', read literally, would be jabr is wrong. Q 8:17 itself says «فلم تقتلوهم ولكن الله قتلهم», and al-Ṭabarī says God «نفاه عن المؤمنين». So do not add that sentence.",
+  "fix": "Add only: 'The same passage keeps the human as doer: «وإلى الفاعلين لهما من عباده فعلا واكتسابا» (\"and to the servants who do them as doing and acquiring\").' Do not add the jabr remark; 'He did it and not you' is the form of Q 8:17.",
+  "evidence": [
+   {
+    "text": "Sharḥ Muslim 1/154",
+    "url": "https://shamela.ws/book/1711/154"
+   },
+   {
+    "text": "al-Ṭabarī 13/441: وأضاف جل ثناؤه قتلهم إلى نفسه، ونفاه عن المؤمنين",
+    "url": "https://shamela.ws/book/43/7436"
+   }
+  ]
+ },
+ {
+  "id": "M-0159",
+  "v": "ok",
+  "why": "The sentence rests on al-Muzanī's reading, which is the second of five (al-Nawawī, Sharḥ Muslim 6/59). The conclusion about victory holds on every reading. Keep it with a qualifier, e.g. 'On al-Muzanī's reading, that rule forbids...'.",
+  "evidence": [
+   {
+    "text": "Sharḥ Muslim 6/59",
+    "url": "https://shamela.ws/book/1711/1235"
+   }
+  ]
+ },
+ {
+  "id": "M-0160",
+  "v": "raise",
+  "why": "Verified: the quote is cut before «به وصلوا إليها» with no ellipsis (fix that). More important: al-Ṭabarī grounds God's ascription of the killing on two things, causation and «وعن أمره كان قتال المؤمنين إياهم». On his reading, ascribing a killing to God as in 8:17 presupposes that God commanded it. That brings the letter's proof about command (Q 7:28) back into play and weakens note 35's verdict 'a verse about command, used against a claim about agency' (and note 34's headline).",
+  "fix": "Complete the quote: «... أن يكون لله في أفعال خلقه صنع به وصلوا إليها», and add: 'al-Ṭabarī grounds the ascription in both causation and command: «إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم» (\"since he caused their killing, and it was at his command that the believers fought them\"). On that reading the question again becomes whether the killing was commanded, which is the letter's point.' Then reconsider whether note 35's verdict should be softened from 'misapplied' to 'partly misapplied'.",
+  "evidence": [
+   {
+    "text": "al-Ṭabarī, Jāmiʿ al-bayān 13/441",
+    "url": "https://shamela.ws/book/43/7436"
+   }
+  ]
+ },
+ {
+  "id": "M-0162",
+  "v": "ok",
+  "why": "Verified: al-Nawawī lists five readings. The first, «لا يتقرب به إليك», is attributed to al-Khalīl, al-Naḍr, Isḥāq, Ibn Maʿīn, Ibn Khuzayma and al-Azharī. Al-Muzanī's reading is the second, and al-Nawawī prefers none.",
+  "evidence": [
+   {
+    "text": "Sharḥ Muslim 6/59",
+    "url": "https://shamela.ws/book/1711/1235"
+   }
+  ]
+ },
+ {
+  "id": "M-0167",
+  "v": "ok",
+  "why": "Verified: Ibn Kathīr reports from Ibn Jarīr the two views (Muslims or polytheists) and says «هل هم محمودون أم لا؟ فيه نظر» because of the curse hadith. This is a tafsir split, which rule 6 wants shown. Present the Daniel report as 'روينا' with its chain, not as a firm fact.",
+  "evidence": [
+   {
+    "text": "Tafsīr Ibn Kathīr 5/147",
+    "url": "https://shamela.ws/book/8473/2557"
+   }
+  ]
+ },
+ {
+  "id": "M-0172",
+  "v": "ok",
+  "why": "Verified: the removal-by-the-state wording is Ibn Bāz's individual answer («وعلى الدولة والحكام أن يزيلوه، أما الأفراد فليس لهم...»). Fatwa 8263 Q4 says only that the dome is forbidden and gives sadd al-dharāʾiʿ. Attribute each line to its source, and mark both as modern.",
+  "evidence": [
+   {
+    "text": "Ibn Bāz, Nūr ʿalā al-darb 2/353",
+    "url": "https://shamela.ws/book/107/862"
+   },
+   {
+    "text": "Permanent Committee 9/83",
+    "url": "https://shamela.ws/book/8381/6297"
+   }
+  ]
+ },
+ {
+  "id": "M-0176",
+  "v": "ok",
+  "why": "Verified: Rawḍa 2/136 continues «وإن كان القبر في ملكه، فلا». Add the exception, or at least an ellipsis plus the clause, since it separates the Shāfiʿī rule from blanket demolition.",
+  "evidence": [
+   {
+    "text": "Rawḍa 2/136",
+    "url": "https://shamela.ws/book/499/536"
+   }
+  ]
+ },
+ {
+  "id": "M-0177",
+  "v": "ok",
+  "why": "Same fix as M-0176, applied to the quotation itself.",
+  "evidence": [
+   {
+    "text": "Rawḍa 2/136",
+    "url": "https://shamela.ws/book/499/536"
+   }
+  ]
+ },
+ {
+  "id": "M-0183",
+  "v": "ok",
+  "why": "Verified: al-Māwardī p. 42 speaks of the imamate lapsing («خرج منها»), not of armed revolt, and then reports «وقال بعض المتكلمين: يعود إلى الإمامة بعوده إلى العدالة». This fits rule 2 (deposition is not revolt). State it.",
+  "evidence": [
+   {
+    "text": "al-Aḥkām al-sulṭāniyya p. 42",
+    "url": "https://shamela.ws/book/22881/37"
+   }
+  ]
+ },
+ {
+  "id": "M-0184",
+  "v": "ok",
+  "why": "Verified: al-Fiṣal 4/132 lists al-Ḥasan al-Baṣrī among those who rose against al-Ḥajjāj, and Ibn Taymiyya (Minhāj 4/529) counts him among those who forbade it. Note the source-level tension and the opposite camp; do not settle it silently.",
+  "evidence": [
+   {
+    "text": "al-Fiṣal 4/132",
+    "url": "https://shamela.ws/book/6521/579"
+   }
+  ]
+ },
+ {
+  "id": "M-0187",
+  "v": "revise",
+  "why": "Verified: the sentence spans two Shamela pages and is introduced by «أجمع العلماء على أن الإمام إذا كان عدلا تجب طاعته». If that line is added, it must be framed as the modern encyclopedia's claim of consensus (rules 1 and 5).",
+  "fix": "Link both pages (11430/11524 and /11525). If the opening line is quoted, write: 'the (modern) Kuwaiti encyclopedia claims consensus that a just imam must be obeyed (أجمع العلماء...), then says of an unjust imam «فقد اختلف الفقهاء فيه على أقوال»'.",
+  "evidence": [
+   {
+    "text": "Mawsūʿa 19/113 (a)",
+    "url": "https://shamela.ws/book/11430/11524"
+   },
+   {
+    "text": "Mawsūʿa 19/113 (b)",
+    "url": "https://shamela.ws/book/11430/11525"
+   }
+  ]
+ },
+ {
+  "id": "M-0199",
+  "v": "ok",
+  "why": "Verified: Fatḥ 13/8 continues «ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل» and quotes al-Nawawī «المراد بالكفر هنا المعصية». Add both: one raises the bar and the other lowers it.",
+  "evidence": [
+   {
+    "text": "Fatḥ 13/8",
+    "url": "https://shamela.ws/book/1673/7439"
+   }
+  ]
+ },
+ {
+  "id": "M-0202",
+  "v": "ok",
+  "why": "Verified: al-Arnaʾūṭ: «حديث صحيح دون ذكر السيف، وهذا إسناد حسن». Al-Albānī: ḥasan. The hadith continues «وإلا فمت وأنت عاض بجذل شجرة».",
+  "evidence": [
+   {
+    "text": "Abū Dāwūd 4244 (Arnaʾūṭ note)",
+    "url": "https://shamela.ws/book/117359/3536"
+   },
+   {
+    "text": "al-Albānī",
+    "url": "https://shamela.ws/book/1726/5856"
+   }
+  ]
+ },
+ {
+  "id": "M-0206",
+  "v": "ok",
+  "why": "Verified: Rawḍa 10/46: «فإذا مات الإمام، فتصدى للإمامة ... وقهر الناس بشوكته وجنوده، انعقدت خلافته لينتظم شمل المسلمين». Add both conditions. This does not touch the anti-consensus point.",
+  "evidence": [
+   {
+    "text": "Rawḍa 10/46",
+    "url": "https://shamela.ws/book/499/3975"
+   }
+  ]
+ },
+ {
+  "id": "M-0216",
+  "v": "ok",
+  "why": "Verified: al-Mughnī 12/243 has «حتى أقروا له، وأذعنوا بطاعته، وبايعوه». The short form is fair. The first-route point is handled by C-132.",
+  "evidence": [
+   {
+    "text": "al-Mughnī 12/243",
+    "url": "https://shamela.ws/book/6910/6380"
+   }
+  ]
+ },
+ {
+  "id": "M-0218",
+  "v": "ok",
+  "why": "Verified: the sentence continues «باختيار من حضرها ولم ينتظر ببيعته قدوم غائب عنها». Quote it; it is the substance of the rebuttal.",
+  "evidence": [
+   {
+    "text": "al-Aḥkām al-sulṭāniyya p. 23",
+    "url": "https://shamela.ws/book/22881/16"
+   }
+  ]
+ },
+ {
+  "id": "M-0220",
+  "v": "ok",
+  "why": "Same as M-0206: name the two conditions (after the imam's death; he subdues the people).",
+  "evidence": [
+   {
+    "text": "Rawḍa 10/46",
+    "url": "https://shamela.ws/book/499/3975"
+   }
+  ]
+ },
+ {
+  "id": "M-0230",
+  "v": "ok",
+  "why": "Verified: «هذا حديث حسن صحيح غريب من هذا الوجه». The hadith continues «ولولا أن قومي أخرجوني منك ما سكنت غيرك», which counts for the letter; add it (rule 9).",
+  "evidence": [
+   {
+    "text": "al-Tirmidhī 3926",
+    "url": "https://shamela.ws/book/1435/6427"
+   }
+  ]
+ },
+ {
+  "id": "M-0231",
+  "v": "ok",
+  "why": "Verified (3933, bāb title). In the lexicons al-ṣadar is the departure from Minā («يوم الصدر»). By meaning, render 'three days for the emigrant after the departure from Minā'. Note that the bāb title is al-Bukhārī's own reading.",
+  "evidence": [
+   {
+    "text": "al-Bukhārī 3933",
+    "url": "https://shamela.ws/book/1681/5927"
+   }
+  ]
+ },
+ {
+  "id": "M-0232",
+  "v": "revise",
+  "why": "Verified. But the definition of the Peninsula after 3053 is not al-Bukhārī's own: Yaʿqūb ibn Muḥammad asked al-Mughīra ibn ʿAbd al-Raḥmān (rule 9). 4028 says «وأجلى يهود المدينة كلهم».",
+  "fix": "'After no. 3053 al-Bukhārī adds Yaʿqūb ibn Muḥammad's report that al-Mughīra ibn ʿAbd al-Raḥmān defined the Peninsula as «مكة والمدينة واليمامة واليمن». No. 4028 says he expelled «يهود المدينة كلهم», not only Banū al-Naḍīr.'",
+  "evidence": [
+   {
+    "text": "al-Bukhārī 3053",
+    "url": "https://shamela.ws/book/1681/4838"
+   },
+   {
+    "text": "al-Bukhārī 4028",
+    "url": "https://shamela.ws/book/1681/6037"
+   }
+  ]
+ },
+ {
+  "id": "M-0236",
+  "v": "ok",
+  "why": "Depends on the reading of «بالضرورة», which is C-137 (sev-2) in the main list. Apply whatever is decided there.",
+  "evidence": []
+ },
+ {
+  "id": "M-0239",
+  "v": "ok",
+  "why": "Verified: ʿĀʾisha says «لا هجرة اليوم ... ولكن جهاد ونية» with no word of recommendation. Separate her athar from the commentators' 'recommended' reading (rule 1), and name the single Ḥanafī source.",
+  "evidence": [
+   {
+    "text": "al-Bukhārī 3900",
+    "url": "https://shamela.ws/book/1681/5894"
+   }
+  ]
+ },
+ {
+  "id": "M-0240",
+  "v": "ok",
+  "why": "Follows C-137 (hedge reading of بالضرورة).",
+  "evidence": []
+ },
+ {
+  "id": "M-0241",
+  "v": "ok",
+  "why": "Verified: Fatḥ 7/229 continues «ومن ثم قال الماوردي: إذا قدر على إظهار الدين في بلد من بلاد الكفر فقد صارت البلد به دار إسلام، فالإقامة فيها أفضل». Add it as al-Māwardī's opinion.",
+  "evidence": [
+   {
+    "text": "Fatḥ 7/229",
+    "url": "https://shamela.ws/book/1673/4057"
+   }
+  ]
+ },
+ {
+  "id": "M-0253",
+  "v": "ok",
+  "why": "Strengthens the point against ISIS's universal call. Agent 2 read it via WebFetch; I could not re-read it (binbaz.org.sa is blocked here). Quote it only after reading, and mark it modern.",
+  "evidence": []
+ },
+ {
+  "id": "M-0254",
+  "v": "ok",
+  "why": "Follows C-137.",
+  "evidence": []
+ },
+ {
+  "id": "M-0255",
+  "v": "ok",
+  "why": "Verified: Fatḥ 6/39: «وقال ابن العربي: الهجرة ... كانت فرضا في عهد النبي ﷺ واستمرت بعده لمن خاف على نفسه». Add it as the Mālikī Ibn al-ʿArabī's opinion.",
+  "evidence": [
+   {
+    "text": "Fatḥ 6/39",
+    "url": "https://shamela.ws/book/1673/3233"
+   }
+  ]
+ },
+ {
+  "id": "M-0257",
+  "v": "ok",
+  "why": "Matches C-137's finding that both versions date the end 'after the Prophet'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0259",
+  "v": "ok",
+  "why": "Verified: al-Arnaʾūṭ: «حديث حسن، وهذا إسناد ضعيف لجهالة أبي هند ... ولكنه متابع». Al-Albānī: ṣaḥīḥ. Give both gradings.",
+  "evidence": [
+   {
+    "text": "Abū Dāwūd 2479 (Arnaʾūṭ)",
+    "url": "https://shamela.ws/book/117359/2025"
+   },
+   {
+    "text": "al-Albānī",
+    "url": "https://shamela.ws/book/1726/3342"
+   }
+  ]
+ },
+ {
+  "id": "M-0275",
+  "v": "ok",
+  "why": "Verified: the Arabic also states the sourcing method («كما ينشرونه هم أو ينقله عنهم شهود عيان مسلمون»). What it lacks is the claim of diligence. Reword to 'The English claims a diligence the Arabic does not.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0278",
+  "v": "ok",
+  "why": "Same conditions as M-0206/M-0216; the note should carry them.",
+  "evidence": [
+   {
+    "text": "Rawḍa 10/46",
+    "url": "https://shamela.ws/book/499/3975"
+   }
+  ]
+ },
+ {
+  "id": "M-0282",
+  "v": "ok",
+  "why": "Follows C-144, which adds the grading half.",
+  "evidence": []
+ },
+ {
+  "id": "M-0287",
+  "v": "revise",
+  "why": "'Suit' asserts fit, not motive, but the fit is not shown: 'sign of the Hour' does not plainly serve 'expired after the Prophet'. Keep the lexical facts and drop the inference.",
+  "fix": "Replace 'The English renders the report loosely, and both changes suit the letter's time-bound reading.' with 'The English renders the report loosely.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0293",
+  "v": "ok",
+  "why": "Verified («ويذكر», Bughā ed.). By Ibn Ḥajar's own method, ṣīghat al-tamrīḍ means al-Bukhārī does not vouch for the report by his standard; it is not a verdict of weakness. The more exact wording is better.",
+  "evidence": [
+   {
+    "text": "al-Bukhārī, bāb mā qīla fī al-rimāḥ",
+    "url": "https://shamela.ws/book/735/4685"
+   }
+  ]
+ },
+ {
+  "id": "M-0303",
+  "v": "ok",
+  "why": "Follows C-148.",
+  "evidence": []
+ },
+ {
+  "id": "M-0305",
+  "v": "ok",
+  "why": "Follows C-149.",
+  "evidence": []
+ },
+ {
+  "id": "M-0310",
+  "v": "ok",
+  "why": "Verified: only Ibn al-Humām / Ibn Amīr Ḥājj 3/3 is shown («النسخ إن علم المتأخر ... ف الترجيح ... ثم الجمع»). Name the work instead of 'the Ḥanafī uṣūl works'.",
+  "evidence": [
+   {
+    "text": "al-Taqrīr wa-l-taḥbīr 3/3",
+    "url": "https://shamela.ws/book/21605/652"
+   }
+  ]
+ },
+ {
+  "id": "M-0318",
+  "v": "revise",
+  "why": "Fair: §1 is about verses. The analogy holds in kind, not in letter.",
+  "fix": "'It is still a selective quotation, the same fault §1 condemns when the text is a verse.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0324",
+  "v": "ok",
+  "why": "Follows C-151.",
+  "evidence": []
+ },
+ {
+  "id": "M-0325",
+  "v": "revise",
+  "why": "An absolute negative rests on one internal report, and Bin Bayyah is called a mujtahid in his own circles. State it as a search result.",
+  "fix": "'The sources checked for the signatories report (see the note on the list) call none of the 126 a mujtahid of any grade; admirers of Bin Bayyah do use the word.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0331",
+  "v": "ok",
+  "why": "Verified in the Arabic (p. 28): «يتساءل البعض ... فهل يمكن فهم هذا الأثر كالتالي», then a gloss of every clause ending «ببيان إسلامي صحيح كهذا البيان». Name the hedge; the application stands.",
+  "evidence": []
+ },
+ {
+  "id": "M-0332",
+  "v": "ok",
+  "why": "Follows C-154 (chain via Ibn Lahīʿa; a saying of ʿAlī).",
+  "evidence": []
+ },
+ {
+  "id": "M-0333",
+  "v": "ok",
+  "why": "Restate as a search result ('no earlier source found').",
+  "evidence": []
+ },
+ {
+  "id": "M-0348",
+  "v": "ok",
+  "why": "Follows C-157.",
+  "evidence": []
+ },
+ {
+  "id": "M-0355",
+  "v": "revise",
+  "why": "Verified (AR fn 06-5): al-Rāghib is cited for «الفروق الغامضة» between «الألفاظ المترادفة». That supports the letter's point that near-synonyms differ, but it is not 'no synonymy'.",
+  "fix": "'Al-Rāghib, whom the letter cites for fine differences between near-synonyms, defines the one by the other: ...'",
+  "evidence": []
+ },
+ {
+  "id": "M-0365",
+  "v": "ok",
+  "why": "Correct: full editions appear only in some footnotes. Reword to 'the Arabic often quotes the classical sources more fully, sometimes with editions'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0367",
+  "v": "no",
+  "why": "The report ('sent with the sword ... humiliation on whoever opposes my command') plainly cuts against the letter's defensive-jihad thesis. The letter itself argues it has expired, which it would not need to do otherwise. 'Cuts against it' is a fair description.",
+  "evidence": []
+ },
+ {
+  "id": "M-0377",
+  "v": "ok",
+  "why": "Follows C-165 ('disputed' for 'minority').",
+  "evidence": []
+ },
+ {
+  "id": "M-0383",
+  "v": "revise",
+  "why": "Verified, but the proposal misstates the condition. Ibn al-Humām derives it («ويتخرج منه») from his view that a muqallid's commitment to one school does not bind him («كونه كمن لم يلتزم»), not only for one who never committed. The condition is «بأن لم يكن عمل بآخر فيه», and he adds that he knows nothing in reason or revelation that forbids it.",
+  "fix": "'... Ibn al-Humām derives it from his view that committing to one school does not bind («ويتخرج منه»), on condition that he has not already acted on another view in the same case, and says «وأنا لا أدري ما يمنع هذا من العقل والسمع», al-Taqrīr 3/351.'",
+  "evidence": [
+   {
+    "text": "al-Taqrīr wa-l-taḥbīr 3/351",
+    "url": "https://shamela.ws/book/21605/1000"
+   }
+  ]
+ },
+ {
+  "id": "M-0384",
+  "v": "revise",
+  "why": "Verified: 5/277 puts «طرف الانحلال» on a par with severity because it is «مظنة للمشي مع الهوى». The equation with 'always the lighter view' is the refutation's own, but al-Shāṭibī makes it himself at 5/99 («تتبع الرخص ميل مع أهواء النفوس»), which the page already cites.",
+  "fix": "'But he puts laxity on the same footing as severity (... 5/277), and he calls picking the concessions of the schools «ميل مع أهواء النفوس» (5/99).' Remove the quotation marks from 'always the lighter view' (they are not his words).",
+  "evidence": [
+   {
+    "text": "al-Muwāfaqāt 5/277",
+    "url": "https://shamela.ws/book/11435/2565"
+   },
+   {
+    "text": "al-Muwāfaqāt 5/99",
+    "url": "https://shamela.ws/book/11435/2390"
+   }
+  ]
+ },
+ {
+  "id": "M-0390",
+  "v": "revise",
+  "why": "Partly right: the Arabic has no rendering. But the Arabic still reads العفو as clemency to get «فينبغي الأخذ بالأرحم», so the misreading is in both versions.",
+  "fix": "'The letter reads العفو as clemency (the English: \"forgiveness\") to turn the verse into a rule of method ...'",
+  "evidence": []
+ },
+ {
+  "id": "M-0398",
+  "v": "ok",
+  "why": "The misreading is clear; the motive is not. Write 'apparently linked by the word alone'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0402",
+  "v": "revise",
+  "why": "The page itself quotes al-Ghazālī: «في مسألة الترس؟ فيه خلاف» (1/430).",
+  "fix": "'... the line that opens al-Ghazālī's case for shooting through Muslim captives used as a shield, a case he himself records as disputed ...'",
+  "evidence": []
+ },
+ {
+  "id": "M-0409",
+  "v": "ok",
+  "why": "Name ʿUmar: 'ʿUmar's request, which shows that ʿUmar thought killing the man permissible'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0412",
+  "v": "ok",
+  "why": "Verified: al-Arnaʾūṭ: «حديث صحيح، وهذا إسناد ضعيف ... فإنه متابع ... وتقدم بإسناد صحيح برقم (٣٦٤٢)». Add 'sound through other chains, incl. no. 3642'.",
+  "evidence": [
+   {
+    "text": "Musnad (Risāla) 6/306",
+    "url": "https://shamela.ws/book/25794/2791"
+   }
+  ]
+ },
+ {
+  "id": "M-0413",
+  "v": "ok",
+  "why": "Verified: al-Mughnī 9/244 cites Mohammed's practice and the Musaylima hadith before the need/reciprocity reason. Name the hadith ground (rule 1: the athar comes first).",
+  "evidence": [
+   {
+    "text": "al-Mughnī 9/244",
+    "url": "https://shamela.ws/book/8463/4158"
+   }
+  ]
+ },
+ {
+  "id": "M-0415",
+  "v": "ok",
+  "why": "Verified: §401 «لم يصدق وكان فيئا» and §402 (the letter). Speakers: the base text is al-Shaybānī's, the explanation al-Sarakhsī's.",
+  "evidence": [
+   {
+    "text": "Sharḥ al-Siyar p. 296",
+    "url": "https://shamela.ws/book/5434/296"
+   }
+  ]
+ },
+ {
+  "id": "M-0420",
+  "v": "revise",
+  "why": "Correct, but note 81 already quotes Abū Dāwūd 2762 in full. Do not repeat it; cross-refer.",
+  "fix": "In note 82 add: '(Ibn Masʿūd himself later had Ibn al-Nawwāḥa beheaded once he was no longer an envoy; see the note on the envoys' sequel.)'",
+  "evidence": [
+   {
+    "text": "Abū Dāwūd 2762",
+    "url": "https://shamela.ws/book/1726/3789"
+   }
+  ]
+ },
+ {
+  "id": "M-0423",
+  "v": "ok",
+  "why": "Consistent with aud-p22-refs ('2/160 for 2/165'). Based on OpenITI, not re-read on Shamela; fine to add with that source named.",
+  "evidence": []
+ },
+ {
+  "id": "M-0425",
+  "v": "ok",
+  "why": "Verified (EN §8b): 'to fight those who fight them, not to fight anyone who does not fight them'. Quote it, or drop the quotation marks.",
+  "evidence": []
+ },
+ {
+  "id": "M-0426",
+  "v": "revise",
+  "why": "Verified: AR/EN §8b ground the rule on 22:39-40; 2:190 is quoted earlier in §8. But the rule's wording («ولا يعتدوا على أحد لم يعتد عليهم») echoes 2:190, so the note keeps its point.",
+  "fix": "Basis line: 'The Arabic states the same rule in §8b (هو أن يقاتل المسلمون من يقاتلهم ...), on 22:39-40; its wording echoes 2:190, which the letter quotes a few lines earlier.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0444",
+  "v": "revise",
+  "why": "Verified: 9/208 gives only «لأن بر الوالدين فرض عين، والجهاد فرض كفاية». '(offensive)' is the refutation's gloss and should be marked as such.",
+  "fix": "'So consent applies only to the voluntary, communal jihad, which in the manuals is the campaign not forced by an enemy attack (9/197).'",
+  "evidence": [
+   {
+    "text": "al-Mughnī 9/208",
+    "url": "https://shamela.ws/book/8463/4122"
+   }
+  ]
+ },
+ {
+  "id": "M-0455",
+  "v": "ok",
+  "why": "Verified: three views on 22:78. First «فعل جميع الطاعات، هذا قول الأكثرين», then al-Ḍaḥḥāk (fighting unbelievers), then Ibn al-Mubārak. Give all three, with 'the majority' as Ibn al-Jawzī's claim.",
+  "evidence": [
+   {
+    "text": "Zād al-masīr 3/252",
+    "url": "https://shamela.ws/book/23619/1435"
+   },
+   {
+    "text": "Zād al-masīr 3/253",
+    "url": "https://shamela.ws/book/23619/1436"
+   }
+  ]
+ },
+ {
+  "id": "M-0464",
+  "v": "ok",
+  "why": "Verified: §8 uses 2:193 for 'a means to peace'; §8c uses it for 'the goal of jihad once war has been waged'. Reword 'twice ... for exactly that claim' to 'once for that claim (§8), and once for the goal of a war already under way (§8c)'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0466",
+  "v": "ok",
+  "why": "Verified: Bukhārī 4513-4514 is set in the fitna of Ibn al-Zubayr, with the wording «إما قتلوه، وإما يعذبونه». Add the context; keep the يوثقوه wording attributed to Ibn Kathīr's route.",
+  "evidence": [
+   {
+    "text": "Fatḥ 8/184",
+    "url": "https://shamela.ws/book/1673/4531"
+   }
+  ]
+ },
+ {
+  "id": "M-0497",
+  "v": "ok",
+  "why": "Verified: 'no such thing as offensive, aggressive jihad just because people have different religions or opinions' (AR «فلا جهاد هجوميا عدوانيا بسبب اختلاف الرأي أو الدين»). Quote it in full.",
+  "evidence": []
+ },
+ {
+  "id": "M-0516",
+  "v": "revise",
+  "why": "Verified: the next words are the verse «حتى لا تكون فتنة ويكون الدين كله لله», and 28/354 has «قوتل باتفاق المسلمين». Add both, with the consensus line as Ibn Taymiyya's claim (rule 1).",
+  "fix": "Extend the quote to «... فإنه يجب قتاله {حتى لا تكون فتنة ويكون الدين كله لله}» and add: 'and on 28/354 he claims agreement: «فمن امتنع من هذا قوتل باتفاق المسلمين»'.",
+  "evidence": [
+   {
+    "text": "MF 28/349",
+    "url": "https://shamela.ws/book/7289/13940"
+   },
+   {
+    "text": "MF 28/354",
+    "url": "https://shamela.ws/book/7289/13945"
+   }
+  ]
+ },
+ {
+  "id": "M-0521",
+  "v": "ok",
+  "why": "Verified (EN §8c): 'What is meant here must be the Arabian Peninsula' refers to where the promise of 48:28/61:9 was fulfilled; 6:92 and 9:123 are its proofs. Reword the summary.",
+  "evidence": []
+ }
+]

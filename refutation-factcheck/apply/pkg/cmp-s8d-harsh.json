@@ -1,0 +1,119 @@
+{
+ "note": {
+  "id": "cmp-s8d-harsh",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "9:123 \"during war\", but a standing duty in al-Tabari",
+  "en": [
+   "this is during war, not after it",
+   "O you who believe, fight those of the disbelievers who are near to you"
+  ],
+  "ar": [
+   "فهذا أثناء القتال وليس بعده"
+  ],
+  "body": "<p>Partly defensible, but the letter's wider use of 9:123 runs against the tafsir it relies on elsewhere. Al-Tabari ties the harshness to <span lang=ar dir=rtl>هؤلاء الكفار الذين تقاتلونهم</span> (\"these unbelievers whom you fight\"), which supports \"during war\". But in &sect;8c the letter uses 9:123 to show that the aims of jihad were limited to Arabia and fulfilled there. Al-Tabari reads it as a standing duty after the conquests: <span lang=ar dir=rtl>فإن الفرض على أهل كل ناحية، قتال من وليهم من الأعداء دون الأبعد منهم</span> (\"the duty on the people of every region is to fight the enemies nearest them rather than those farther away\"). Ibn Zayd, quoted by al-Tabari on 25:52, calls 9:73 and 9:123 \"the great jihad\".</p><p><b>9:73 is aimed at the hypocrites too, who were not at war.</b> Ibn ʿAbbās: <span lang=ar dir=rtl>فأمره الله بجهاد الكفار بالسيف، والمنافقين باللسان</span> (\"God commanded him to wage jihad on the unbelievers with the sword and on the hypocrites with the tongue\"); al-Ḥasan: <span lang=ar dir=rtl>والمنافقين بالحدود، أقم عليهم حدود الله</span> (\"and on the hypocrites with the ḥadd penalties: impose God's ḥadd penalties on them\"); Qatāda the same, <a class=\"bk\" href=\"https://shamela.ws/book/43/7930\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 14/359-360</a>. al-Ṭabarī's own gloss: <span lang=ar dir=rtl>واشدد عليهم بالجهاد والقتال والإرهاب</span> (\"be severe with them by jihad, fighting and intimidation\"). Ibn al-Qayyim: <span lang=ar dir=rtl>جهاد المنافقين إنما هو بتبليغ الحجة</span> (\"jihad against the hypocrites is only by conveying the proof\"), <a class=\"bk\" href=\"https://shamela.ws/book/21713/911\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 3/5</a>. So the harshness of 9:73 runs in peacetime, by speech or by penalties. For 9:123 the letter's \"during war\" is close to al-Ṭabarī. The letter's real point, that harshness does not license killing non-combatants on purpose, is not touched by these glosses.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 14/574-576 (shamela.ws/book/43/8145, /8146, /8147)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 14/359-360 (on 9:73) (shamela.ws/book/43)",
+   "Ibn al-Qayyim, Zād al-maʿād 3/5 (shamela.ws/book/21713)",
+   "(<a href=\"https://shamela.ws/book/43/7930\">al-Ṭabarī 14/359</a>)",
+   "(<a href=\"https://shamela.ws/book/21713/911\">Zād al-maʿād 3/5</a>)"
+  ],
+  "report": "Audit Part B, Part 2 #9",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same 'during war' claim (فهذا أثناء القتال وليس بعده) and the same use of 9:123.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-221",
+   "approved_version": "C-221",
+   "apply_text": "· severity 2 · application · note 100 (cmp-s8d-harsh), second paragraph  \n*Items: I2285*\n\n- **Problem:** al-Ṭabarī reports three views on jihad against the hypocrites and prefers Ibn Masʿūd's: «وأولى الأقوال في تأويل ذلك عندي بالصواب، ما قال ابن مسعود: من أن الله أمر نبيه ﷺ من جهاد المنافقين، بنحو الذي أمره به من جهاد المشركين» (14/359, https://shamela.ws/book/43/7930), against those who openly persist in unbelief (14/360, https://shamela.ws/book/43/7931). 'Speech' and 'penalties' are views he reports and does not prefer.\n- **Now:** So the harshness of 9:73 runs in peacetime, by speech or by penalties.\n- **Proposed:** Ibn ʿAbbās, al-Ḥasan and Qatāda put that jihad in speech or in ḥadd penalties; al-Ṭabarī himself prefers Ibn Masʿūd's view that it is waged as against the polytheists, against those who openly persist in unbelief (14/359-360). On either reading the harshness of 9:73 is not limited to wartime.",
+   "original_proposal": "**C-221** · severity 2 · application · note 100 (cmp-s8d-harsh), second paragraph  \n*Items: I2285*\n\n- **Problem:** al-Ṭabarī reports three views on jihad against the hypocrites and prefers Ibn Masʿūd's: «وأولى الأقوال في تأويل ذلك عندي بالصواب، ما قال ابن مسعود: من أن الله أمر نبيه ﷺ من جهاد المنافقين، بنحو الذي أمره به من جهاد المشركين» (14/359, https://shamela.ws/book/43/7930), against those who openly persist in unbelief (14/360, https://shamela.ws/book/43/7931). 'Speech' and 'penalties' are views he reports and does not prefer.\n- **Now:** So the harshness of 9:73 runs in peacetime, by speech or by penalties.\n- **Proposed:** Ibn ʿAbbās, al-Ḥasan and Qatāda put that jihad in speech or in ḥadd penalties; al-Ṭabarī himself prefers Ibn Masʿūd's view that it is waged as against the polytheists, against those who openly persist in unbelief (14/359-360). On either reading the harshness of 9:73 is not limited to wartime.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0534",
+   "approved_version": "M-0534",
+   "apply_text": "Quote on 14/576 has no link in the body.",
+   "original_proposal": "**M-0534** (I2268, link): Quote on 14/576 has no link in the body.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0535",
+   "approved_version": "M-0535",
+   "apply_text": "'the great jihad' = Ibn Zayd's هذا الجهاد الكبير, al-Ṭabarī 19/281 on 25:52 (https://shamela.ws/book/43/11005), filed under وقال آخرون; al-Ṭabarī's own reading of 25:52 is jihad 'with this Qurʾān'. No citation in the note.",
+   "original_proposal": "**M-0535** (I2273, link): 'the great jihad' = Ibn Zayd's هذا الجهاد الكبير, al-Ṭabarī 19/281 on 25:52 (https://shamela.ws/book/43/11005), filed under وقال آخرون; al-Ṭabarī's own reading of 25:52 is jihad 'with this Qurʾān'. No citation in the note.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0536",
+   "approved_version": "M-0536.r1",
+   "apply_text": "Ibn ʿAbbās, in a group al-Ṭabarī files under 'others said' (وقال آخرون): فأمره الله بجهاد الكفار بالسيف، والمنافقين باللسان، وأذهب الرفق عنهم ('... and on the hypocrites with the tongue, and took gentleness away from them'). Al-Ṭabarī's own preference is Ibn Masʿūd's view: بيده، فإن لم يستطع فبلسانه، فإن لم يستطع فبقلبه ('with his hand; if he cannot, with his tongue; if he cannot, with his heart'), 14/358-360.",
+   "original_proposal": "**M-0536** (I2280, application): Ibn ʿAbbās's report is filed by al-Ṭabarī under وقال آخرون, a view he does not prefer; quote stops before وأذهب الرفق عنهم.",
+   "evidence": [
+    {
+     "text": "وقال آخرون: بل أمره بجهادهم باللسان ... عن ابن عباس ... فأمره الله بجهاد الكفار بالسيف، والمنافقين باللسان، وأذهب الرفق عنهم",
+     "url": "https://shamela.ws/book/43/7930"
+    },
+    {
+     "text": "ابن مسعود ... قال: بيده، فإن لم يستطع فبلسانه، فإن لم يستطع فبقلبه",
+     "url": "https://shamela.ws/book/43/7929"
+    },
+    {
+     "text": "وأولى الأقوال في تأويل ذلك عندي بالصواب، ما قال ابن مسعود",
+     "url": "https://shamela.ws/book/43/7930"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0537",
+   "approved_version": "M-0537",
+   "apply_text": "The gloss واشدد عليهم بالجهاد والقتال والإرهاب is on 14/360 (https://shamela.ws/book/43/7931), not /7930. Lexicon: الإرهاب here is the classical 'frightening' (أرهب = أخاف); 'intimidation' is right and avoids the modern sense; Shākir's note corrects the printed الإرعاب.",
+   "original_proposal": "**M-0537** (I2282, link): The gloss واشدد عليهم بالجهاد والقتال والإرهاب is on 14/360 (https://shamela.ws/book/43/7931), not /7930. Lexicon: الإرهاب here is the classical 'frightening' (أرهب = أخاف); 'intimidation' is right and avoids the modern sense; Shākir's note corrects the printed الإرعاب.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0538",
+   "approved_version": "M-0538",
+   "apply_text": "Range should start at 14/358 (Ibn Masʿūd's view) and the gloss is on 14/360; link is to book home.",
+   "original_proposal": "**M-0538** (I2291, link): Range should start at 14/358 (Ibn Masʿūd's view) and the gloss is on 14/360; link is to book home.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0539",
+   "approved_version": "M-0539",
+   "apply_text": "Book-home link.",
+   "original_proposal": "**M-0539** (I2292, link): Book-home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0540",
+   "approved_version": "M-0540",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0540** (I2293, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0541",
+   "approved_version": "M-0541",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0541** (I2294, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

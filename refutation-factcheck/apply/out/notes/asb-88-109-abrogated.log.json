@@ -1,0 +1,97 @@
+[
+ {
+  "id": "C-296",
+  "status": "applied",
+  "detail": "First sentence now says \"by the sword verse\" and adds the non-abrogation readings (al-Qurṭubī 20/37 istithnāʾ muttaṣil with ʿAlī; 20/229 \"khabar\"), both checked on the page."
+ },
+ {
+  "id": "C-297",
+  "status": "applied",
+  "detail": "Unrendered {AR(\"مكية كلها بإجماعهم\")} replaced by an Arabic span."
+ },
+ {
+  "id": "M-0791",
+  "status": "applied",
+  "detail": "Non-abrogation readings added (same text as C-296); verdict line unchanged as the change confirms it."
+ },
+ {
+  "id": "M-0792",
+  "status": "already",
+  "detail": "No change required: proposal confirms \"controller\" is acceptable; al-Qurṭubī's gloss added under M-0797."
+ },
+ {
+  "id": "M-0794",
+  "status": "already",
+  "detail": "Speaker already Ibn al-Jawzī; the only fix (raw AR call) done under C-297."
+ },
+ {
+  "id": "M-0793",
+  "status": "applied",
+  "detail": "Revision r1: al-Kāfirūn Meccan per Ibn Masʿūd, al-Ḥasan and \"Ibn al-Jawzī says\" the majority; Qatāda's Madanī report added; raw AR call fixed."
+ },
+ {
+  "id": "M-0795",
+  "status": "applied",
+  "detail": "مسلط rendered \"set over them with authority\"; note that al-Ṭabarī's own gloss states no abrogation (Ibn Zayd's report) added."
+ },
+ {
+  "id": "M-0796",
+  "status": "applied",
+  "detail": "\"kill him unless he becomes Muslim\"; Ibn Zayd's «والتذكرة كما هي لم تنسخ» added (checked on 43/14293)."
+ },
+ {
+  "id": "M-0797",
+  "status": "applied",
+  "detail": "al-Qurṭubī's full gloss «أي بمسلط عليهم فتقتلهم. ثم نسختها آية السيف» quoted; the qīla reading added under C-296."
+ },
+ {
+  "id": "M-0798",
+  "status": "already",
+  "detail": "Quote and translation confirmed correct; no change."
+ },
+ {
+  "id": "M-0799",
+  "status": "applied",
+  "detail": "Revision r1: Ibn al-Jawzī reports the abrogation and rejects it, with his conditional quoted and the editor's reading noted."
+ },
+ {
+  "id": "M-0800",
+  "status": "applied",
+  "detail": "al-Ṭabarī source linked to 43/14293."
+ },
+ {
+  "id": "M-0801",
+  "status": "applied",
+  "detail": "al-Qurṭubī source linked to 20855/7226 (20/37) and 7418 (20/229)."
+ },
+ {
+  "id": "M-0802",
+  "status": "applied",
+  "detail": "Nawāsikh source linked to 2176/581."
+ },
+ {
+  "id": "M-0803",
+  "status": "applied",
+  "detail": "Zād source linked to 23619/2196 (4/434) and 2261 (4/499)."
+ },
+ {
+  "id": "M-0804",
+  "status": "applied",
+  "detail": "Raw al-Ṭabarī entry merged into the clean entry."
+ },
+ {
+  "id": "M-0805",
+  "status": "applied",
+  "detail": "Raw al-Qurṭubī entry merged; labels 20/37 and 20/229 replace \"p. 2\"."
+ },
+ {
+  "id": "M-0806",
+  "status": "applied",
+  "detail": "Raw Nawāsikh entry merged into the clean entry."
+ },
+ {
+  "id": "M-0807",
+  "status": "applied",
+  "detail": "Raw Zād entry merged; labels 4/434 and 4/499 replace \"p. 2\"."
+ }
+]

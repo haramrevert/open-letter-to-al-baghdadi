@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "cq-A4-suyuti-itqan",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Suyūṭī, al-Itqān 4/213: the exegete's sciences, in another author's words",
+  "en": [
+   "as did Al-Suyuti in Al-Itqan fi Ulum Al-Qur’an (Vol. 4, p.213)"
+  ],
+  "ar": [
+   "والحافظ جلال الدين السيوطي في ”الإتقان في علوم القرآن“ (٤/ ٢١٣)"
+  ],
+  "body": "<p><b>The page is right, but it does not give the mufti's conditions: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete, a list al-Suyūṭī then adopts in his own voice.</b> The passage opens <span lang=ar dir=rtl>وقال بعضهم: اختلف الناس في تفسير القرآن هل يجوز لكل أحد الخوض فيه؟</span> ('someone said: people differed on whether anyone may engage in interpreting the Qurʾān'), and the list belongs to one side of that dispute: <span lang=ar dir=rtl>ومنهم من قال: يجوز تفسيره لمن كان جامعا للعلوم التي يحتاج المفسر إليها وهي خمسة عشر علما</span> ('others said: it is permitted to interpret it for whoever combines the sciences the exegete needs, which are fifteen'), <a class=\"bk\" href=\"https://shamela.ws/book/11728/1371\" target=\"_blank\" rel=\"noopener\"><i>al-Itqān</i> 4/213</a>. The fifteenth is <span lang=ar dir=rtl>علم الموهبة</span>, knowledge God bestows on whoever acts on what he knows (<a class=\"bk\" href=\"https://shamela.ws/book/11728/1373\" target=\"_blank\" rel=\"noopener\">4/215</a>), which al-Suyūṭī says is gained not by study but by practice and renunciation. He answers in his own voice: <span lang=ar dir=rtl>قلت: ولعلك تستشكل علم الموهبة ... وليس كما ظننت من الإشكال</span> ('I say: perhaps you find the knowledge of divine gift a difficulty ... it is not the difficulty you think'), <a class=\"bk\" href=\"https://shamela.ws/book/11728/1374\" target=\"_blank\" rel=\"noopener\"><i>al-Itqān</i> 4/216</a>.</p><p>'Similar things' is loose rather than false: the list overlaps with al-Juwaynī's, but it answers who may interpret the Qurʾān, not who may issue fatwas.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11728/1371\">al-Suyūṭī, al-Itqān fī ʿulūm al-Qurʾān 4/213 (ed. Abū al-Faḍl Ibrāhīm, al-Hayʾa al-Miṣriyya 1974)</a>",
+   "<a href=\"https://shamela.ws/book/11728/1373\">al-Suyūṭī, al-Itqān 4/215</a>",
+   "<a href=\"https://shamela.ws/book/11728/1374\">al-Suyūṭī, al-Itqān 4/216</a>"
+  ],
+  "report": "classical-quotes-audit.md A4",
+  "src": "r4-cq"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Citation correct in both versions; the list is the exegete's, reported from another author",
+  "basis": "Both versions cite al-Itqān 4/213 as 'similar things'; the page is right, its subject is the mufassir.",
+  "redline": []
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "note": {
+  "id": "NEW-unflagged-weak-reports",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s4",
+  "title": "Weak reports cited without comment",
+  "en": [
+   "Do not be severe with yourselves lest God be severe towards you",
+   "Whoever speaks about the Qur’an without knowledge should await his seat in the Fire"
+  ],
+  "ar": [
+   "لا تشددوا على أنفسكم فيشدد عليكم",
+   "من قال في القرآن بغير علم فليتبوأ مقعده من النار"
+  ],
+  "body": "<p><b>The letter flags one report as weak, the one that cuts against it, and cites others that critics grade weak without a word.</b> Its proof for avoiding severity, 'Do not be severe with yourselves lest God be severe towards you' (<a class=\"bk\" href=\"https://shamela.ws/book/117359/4154\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4904</a>), is graded <i>ḍaʿīf</i> by al-Albānī, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and by Zubayr ʿAlī Zaʾī. Its warning against speaking on the Qurʾān without knowledge (<a class=\"bk\" href=\"https://shamela.ws/book/1435/5031\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 2950</a>) is graded <i>ḥasan ṣaḥīḥ</i> by al-Tirmidhī himself and <i>ḍaʿīf</i> by al-Albānī and Aḥmad Shākir.</p><p>Neither grading is mentioned. 'I was sent with the sword', which three critics grade good or sound, is dismissed in one line for its chain (see the note on footnote 3).</p><p>For <a class=\"bk\" href=\"https://shamela.ws/book/117359/4154\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 4904</a>, al-Arnaʾūṭ grades it <span lang=ar dir=rtl>حسن لغيره</span> ('good through corroboration'), noting that Ibn Abī al-ʿAmyāʾ is <span lang=ar dir=rtl>مقبول</span> in Ibn Ḥajar's <i>Taqrīb</i>, <span lang=ar dir=rtl>يعني عند المتابعة، وإلا فلَين الحديث</span> ('that is, when corroborated; otherwise his hadith is somewhat weak'). For <a class=\"bk\" href=\"https://shamela.ws/book/1435/5031\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī 2950</a>, al-Suyūṭī records al-Tirmidhī's <span lang=ar dir=rtl>صحيح</span> (<a class=\"bk\" href=\"https://shamela.ws/book/127677/7160\" target=\"_blank\" rel=\"noopener\"><i>Jamʿ al-jawāmiʿ</i> 9/702</a>), against al-Albānī's <a class=\"bk\" href=\"https://shamela.ws/book/1663/5683\" target=\"_blank\" rel=\"noopener\"><i>Ḍaʿīf al-Jāmiʿ</i> no. 5737</a>. Each citation is defensible taken alone; the finding is the double standard.</p>",
+  "sources": [
+   "Abū Dāwūd no. 4904, with gradings (fawazahmed0/hadith-api, ara-/eng-abudawud)",
+   "al-Tirmidhī no. 2950, with al-Tirmidhī's own verdict «هذا حديث حسن صحيح» and later gradings (same dataset)",
+   "Abū Dāwūd, Arnaʾūṭ ed. 7/265 (shamela.ws/book/117359/4154)",
+   "al-Suyūṭī, Jamʿ al-jawāmiʿ 9/702 (shamela.ws/book/127677/7160)",
+   "al-Albānī, Ḍaʿīf al-Jāmiʿ no. 5737 (shamela.ws/book/1663/5683)"
+  ],
+  "report": "new: ref_table s3 fn7 and s4 fn9; gradings re-read by the reviewer in the hadith-api dataset"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic cites both reports (لا تشددوا على أنفسكم; من قال في القرآن بغير علم) with no grading either.",
+  "verdict_line": "Weak reports unflagged in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-163",
+   "approved_version": "C-163.r1",
+   "apply_text": "is graded hasan by al-Tirmidhi himself in the Shakir edition (5/199; some copies read hasan sahih) and daʿif by al-Albani (his grading as printed with the Shamela text). | Sources: al-Tirmidhi no. 2950, Shakir ed. 5/199, «هذا حديث حسن», with al-Albani's «ضعيف» (shamela.ws/book/1435/5031)",
+   "original_proposal": "**C-163** · severity 2 · other · note 72 (NEW-unflagged-weak-reports), body and sources[2]  \n*Items: I1621, I1633*\n\n- **Problem:** Sunan al-Tirmidhī (Shākir ed.) 5/199 no. 2950 (https://shamela.ws/book/1435/5031) reads «هذا حديث حسن», not «حسن صحيح». Al-Suyūṭī (Jamʿ al-jawāmiʿ 9/702) records «ت صحيح», so copies differ. The note's reading comes from the hadith-api dataset. Aḥmad Shākir's ḍaʿīf grading was not found on any page.\n- **Now:** is graded ḥasan ṣaḥīḥ by al-Tirmidhī himself and ḍaʿīf by al-Albānī and Aḥmad Shākir. | Sources: al-Tirmidhī no. 2950, with al-Tirmidhī's own verdict «هذا حديث حسن صحيح» and later gradings (same dataset)\n- **Proposed:** is graded ḥasan by al-Tirmidhī himself in the Shākir edition (5/199; some copies read ḥasan ṣaḥīḥ, and al-Suyūṭī cites him as ṣaḥīḥ) and ḍaʿīf by al-Albānī (Ḍaʿīf al-Jāmiʿ no. 5737). | Sources: al-Tirmidhī no. 2950, Shākir ed. 5/199, «هذا حديث حسن» (shamela.ws/book/1435/5031)",
+   "evidence": [
+    {
+     "text": "Tirmidhi 5/199 no. 2950: «هذا حديث حسن» [حكم الألباني]: ضعيف",
+     "url": "https://shamela.ws/book/1435/5031"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-164",
+   "approved_version": "C-164",
+   "apply_text": "· severity 2 · symmetry · note 72 (NEW-unflagged-weak-reports), al-Arnaʾūṭ paragraph and sources[1]  \n*Items: I1627, I1632*\n\n- **Problem:** The al-Arnaʾūṭ footnote the note cites (Abū Dāwūd 7/265, https://shamela.ws/book/117359/4154) also reports «وقال الهيثمي ... وهو ثقة» (al-Haythamī calls Ibn Abī al-ʿAmyāʾ reliable) and «وصحح إسناده البوصيري» (al-Būṣīrī graded the chain sound). The note lists three ḍaʿīf graders from a dataset (Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī not checked on any page) and leaves out the two favourable gradings on the page it cites: the one-sidedness it faults in the letter. The grading is disputed, not simply weak.\n- **Now:** is graded ḍaʿīf by al-Albānī, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and by Zubayr ʿAlī Zaʾī. | Title: 'Weak reports cited without comment' | Sources: Abū Dāwūd no. 4904, with gradings (fawazahmed0/hadith-api, ara-/eng-abudawud)\n- **Proposed:** is graded ḍaʿīf by al-Albānī (and, as reported in the hadith-api dataset, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī). After the al-Arnaʾūṭ sentence add: 'The same footnote notes that al-Haythamī called Ibn Abī al-ʿAmyāʾ reliable and that al-Būṣīrī graded the chain sound. The grading is disputed.' | Title: 'Disputed reports cited without comment' | Sources: Abū Dāwūd no. 4904, al-Arnaʾūṭ ed. 7/264-265 (shamela.ws/book/117359/4153, /4154)",
+   "original_proposal": "**C-164** · severity 2 · symmetry · note 72 (NEW-unflagged-weak-reports), al-Arnaʾūṭ paragraph and sources[1]  \n*Items: I1627, I1632*\n\n- **Problem:** The al-Arnaʾūṭ footnote the note cites (Abū Dāwūd 7/265, https://shamela.ws/book/117359/4154) also reports «وقال الهيثمي ... وهو ثقة» (al-Haythamī calls Ibn Abī al-ʿAmyāʾ reliable) and «وصحح إسناده البوصيري» (al-Būṣīrī graded the chain sound). The note lists three ḍaʿīf graders from a dataset (Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī not checked on any page) and leaves out the two favourable gradings on the page it cites: the one-sidedness it faults in the letter. The grading is disputed, not simply weak.\n- **Now:** is graded ḍaʿīf by al-Albānī, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and by Zubayr ʿAlī Zaʾī. | Title: 'Weak reports cited without comment' | Sources: Abū Dāwūd no. 4904, with gradings (fawazahmed0/hadith-api, ara-/eng-abudawud)\n- **Proposed:** is graded ḍaʿīf by al-Albānī (and, as reported in the hadith-api dataset, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī). After the al-Arnaʾūṭ sentence add: 'The same footnote notes that al-Haythamī called Ibn Abī al-ʿAmyāʾ reliable and that al-Būṣīrī graded the chain sound. The grading is disputed.' | Title: 'Disputed reports cited without comment' | Sources: Abū Dāwūd no. 4904, al-Arnaʾūṭ ed. 7/264-265 (shamela.ws/book/117359/4153, /4154)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0368",
+   "approved_version": "M-0368",
+   "apply_text": "The hadith starts on 7/264 (https://shamela.ws/book/117359/4153); the link 4154 is 7/265 (end of hadith and grading).",
+   "original_proposal": "**M-0368** (I1618, link): The hadith starts on 7/264 (https://shamela.ws/book/117359/4153); the link 4154 is 7/265 (end of hadith and grading).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0369",
+   "approved_version": "M-0369",
+   "apply_text": "'Three critics grade good or sound': Ibn Taymiyya's 'good' is in Iqtiḍāʾ for the short version of the same chain; the letter's 'weak' matches the Risāla Musnad editors. See I1348/I1350.",
+   "original_proposal": "**M-0369** (I1626, consistency): 'Three critics grade good or sound': Ibn Taymiyya's 'good' is in Iqtiḍāʾ for the short version of the same chain; the letter's 'weak' matches the Risāla Musnad editors. See I1348/I1350.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0370",
+   "approved_version": "M-0370",
+   "apply_text": "«يعني عند المتابعة، إلا فلَين الحديث» is the editors' explanation («قلنا»), not Ibn Ḥajar's words; the page has «إلا» without و.",
+   "original_proposal": "**M-0370** (I1629, speaker): «يعني عند المتابعة، إلا فلَين الحديث» is the editors' explanation («قلنا»), not Ibn Ḥajar's words; the page has «إلا» without و.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0371",
+   "approved_version": "M-0371",
+   "apply_text": "'The finding is the double standard' holds; but the note applies the same selective grading itself (I1627).",
+   "original_proposal": "**M-0371** (I1631, symmetry): 'The finding is the double standard' holds; but the note applies the same selective grading itself (I1627).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

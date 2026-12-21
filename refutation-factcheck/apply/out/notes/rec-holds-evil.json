@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "rec-holds-evil",
+  "cat": "context",
+  "severity": 2,
+  "section": "s19",
+  "title": "God does not command indecency: true, but not the charge §19 makes",
+  "en": [
+   "It is forbidden in Islam to attribute evil acts to God",
+   "God does not enjoin indecency"
+  ],
+  "ar": [
+   "لا يجوز في الإسلام نسبة الأفعال المحرمة والفاحشة إلى الله تعالى",
+   "قل إن الله لا يأمر بالفحشاء"
+  ],
+  "body": "<p><b>No Sunni authority holds that God commands evil, but that is not what §19 charges. The body faults ISIS for ascribing the deed to God's agency, 'that He did it and not you', and on agency the creed of the schools the signers follow sides with ISIS's wording. Only the proof-text, Q 7:28, is about command.</b></p><p>The doctrine, common to Ashʿarīs, Māturīdīs and Ḥanbalīs, in al-Nawawī's <a class=\"bk\" href=\"https://shamela.ws/book/1711/154\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Ṣaḥīḥ Muslim</i> 1/154</a>, quoting al-Khaṭṭābī (a Shāfiʿī traditionist, not an Ashʿarī theologian); al-Nawawī calls it <span lang=ar dir=rtl>مذهب أهل الحق</span> (\"the doctrine of the people of truth\") and adopts it: <span lang=ar dir=rtl>والله سبحانه وتعالى خالق الخير والشر جميعا لا يكون شيء منهما إلا بمشيئته</span> (\"God is the creator of both good and evil; neither comes to be except by his will\"), <span lang=ar dir=rtl>فهما مضافان إليه سبحانه وتعالى خلقا وإيجادا وإلى الفاعلين لهما من عباده فعلا واكتسابا</span> (\"so both are attributed to him as creation and bringing into being, and to the servants who do them as doing and acquiring\"). The same passage keeps the human as doer: «<span lang=ar dir=rtl>وإلى الفاعلين لهما من عباده فعلا واكتسابا</span>» (\"and to the servants who do them as doing and acquiring\").</p><p>ISIS said <span lang=ar dir=rtl>نبرأ إلى الله من حولنا وقوتنا</span> ('we disclaim before God our own might and power'; the letter's English, 'We seek refuge in God from our might and power', mistranslates <span lang=ar dir=rtl>برئ إلى</span>, 'to declare oneself free of', as 'seek refuge'): it ascribed a victory, not an evil, to God, and disowned its own power. Read as a rule of courtesy, the headline has classical support. On the words <span lang=ar dir=rtl>والشر ليس إليك</span> al-Nawawī reports, from <span lang=ar dir=rtl>قال الخطابي وغيره</span> ('al-Khaṭṭābī and others said'), <span lang=ar dir=rtl>الإرشاد إلى الأدب في الثناء على الله تعالى ومدحه بأن يضاف إليه محاسن الأمور دون مساويها</span> ('guidance to courtesy in praising God: good things are ascribed to him, not bad ones') and, as the second of five readings he lists without choosing (the first, held by the most names, is <span lang=ar dir=rtl>لا يتقرب به إليك</span>, 'it is not a means of drawing near to you'), a reading reported from al-Muzanī, <span lang=ar dir=rtl>لا يضاف إليك على انفراده</span> ('it is not ascribed to you on its own'). Al-Nawawī himself says the phrase <span lang=ar dir=rtl>فمما يجب تأويله</span> ('must be interpreted'), because <span lang=ar dir=rtl>مذهب أهل الحق أن كل المحدثات فعل الله تعالى وخلقه سواء خيرها وشرها</span> ('the doctrine of the people of truth is that all things that come to be are God's act and creation, good and bad alike'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/1235\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 6/59</a>. On al-Muzanī's reading, that rule forbids calling God the author of evil on its own; on every reading it does not forbid saying that God gave a victory. On the verse, see the note on Q 7:28.</p>",
+  "sources": [
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim <a href=\"https://shamela.ws/book/1711/154\">1/154</a>, quoting al-Khaṭṭābī",
+   "<a href=\"https://shamela.ws/book/1711/1235\">al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 6/59</a>"
+  ],
+  "report": "Refusals report §4c (point 19) and §4b no. 1 (al-Nawawī, point 19, partial); quote re-read on the page Dec 2026"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "The rule is sound; the charge it is used for in §19 is not, in both versions",
+  "basis": "The Arabic body makes the same charge («فنسبتم هذه الجريمة البشعة إلى الله تعالى») on the same proof (Q 7:28, which concerns command).",
+  "redline": []
+ }
+}

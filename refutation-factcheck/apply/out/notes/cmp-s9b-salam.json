@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "cmp-s9b-salam",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s9",
+  "title": "Q 4:90 is about enemies who surrender, not converts",
+  "en": [
+   "God ﷻ has warned, in the strongest terms, against killing anyone who verbally declares his Islam"
+  ],
+  "ar": [
+   "وألقوا إليكم السلم"
+  ],
+  "body": "<p>Misapplied in both versions. <a class=\"bk\" href=\"https://shamela.ws/book/1687/6206\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 12/293</a>: <span lang=ar dir=rtl>والسلم: الاستسلام</span> (\"salam is surrender\"), and al-Khaṭṭābī, quoted there by way of Ibn al-Athīr: <span lang=ar dir=rtl>كقوله تعالى: وألقوا إليكم السلم، أي الانقياد</span> (\"as in 'and they offer you salam', i.e. submission\"). Al-Ṭabarī reads the verse as about hypocrites who had professed Islam, whom 4:89 orders to be seized and killed, unless they join a people in treaty with the Muslims or withdraw and stop fighting. Of <span lang=ar dir=rtl>وألقوا إليكم السلم</span> he says: <span lang=ar dir=rtl>يقول: وصالحوكم ... و\"السلم\"، هو الاستسلام</span> ('that is, they made peace with you ... salam is surrender'), <a class=\"bk\" href=\"https://shamela.ws/book/43/4698\" target=\"_blank\" rel=\"noopener\">Jāmiʿ al-bayān 8/23</a>. What protects them is the truce, not their profession of Islam. Al-Ṭabarī adds that the whole ruling of this verse was later abrogated by 9:1-5: <span lang=ar dir=rtl>ثم نسخ الله جميع حكم هذه الآية والتي بعدها</span> ('then God abrogated the whole ruling of this verse and the one after it'), <a class=\"bk\" href=\"https://shamela.ws/book/43/4699\" target=\"_blank\" rel=\"noopener\">8/24-25</a>. \"Offer you peace\" is an acceptable rendering; using the verse as a warning against killing anyone who professes Islam is not.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/6206\">Ibn Manẓūr, Lisān al-ʿArab 12/293 (s-l-m)</a>",
+   "<a href=\"https://shamela.ws/book/43/4698\">al-Ṭabarī, Jāmiʿ al-bayān 8/23</a>",
+   "<a href=\"https://shamela.ws/book/43/4699\">al-Ṭabarī, Jāmiʿ al-bayān 8/24-25</a>"
+  ],
+  "report": "Comparison T2 (السَّلَم Q 4:90)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic applies وألقوا إليكم السلم to professing Islam in the same way.",
+  "verdict_line": "Misapplied in both versions",
+  "redline": []
+ }
+}

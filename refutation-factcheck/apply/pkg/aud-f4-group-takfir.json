@@ -1,0 +1,70 @@
+{
+ "note": {
+  "id": "aud-f4-group-takfir",
+  "cat": "false",
+  "severity": 2,
+  "section": "s9",
+  "title": "'Forbidden to declare an entire group non-Muslim': false as an absolute",
+  "en": [
+   "It is forbidden to declare an entire group of people non-Muslim."
+  ],
+  "ar": [
+   "كما لا يجوز التكفير بالجملة"
+  ],
+  "body": "<p><b>False as an absolute: the Mālikī al-Qāḍī ʿIyāḍ declares whole groups kāfir by consensus.</b> In <a class=\"bk\" href=\"https://shamela.ws/book/23645/1338\" target=\"_blank\" rel=\"noopener\"><i>al-Shifā</i> 2/610</a>: <span lang=ar dir=rtl>فلا شك في كفر هؤلاء الطوائف كلها قطعا إجماعا وسمعا</span> (\"there is no doubt about the kufr of all these groups, definitively, by consensus and by revealed text\").</p><p>The groups he means are those who claim prophethood after Mohammed or deny that he is the last prophet. So the classical texts do pass group takfīr where a group's defining doctrine is kufr in their view.</p><p>The letter states the cautious end of a real debate as the only position and leaves out the rest.</p>",
+  "sources": [
+   "al-Qāḍī ʿIyāḍ, al-Shifā 2/610 (shamela.ws/book/23645/1338)"
+  ],
+  "report": "Audit A, Finding 4(b)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic states the same absolute: كما لا يجوز التكفير بالجملة.",
+  "verdict_line": "Wrong in both versions as an absolute",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0694",
+   "approved_version": "M-0694",
+   "apply_text": "The letter's Arabic is كما لا يجوز التكفير بالجملة لأناس معينين ('nor is wholesale takfīr of particular people permitted'); the note's basis quote stops before لأناس معينين. بالجملة = 'en bloc, wholesale' (classical). The English 'an entire group of people' is a fair rendering. Verdict holds: ʿIyāḍ declares whole sects kāfir (2/609-610).",
+   "original_proposal": "**M-0694** (I2922, translation): The letter's Arabic is كما لا يجوز التكفير بالجملة لأناس معينين ('nor is wholesale takfīr of particular people permitted'); the note's basis quote stops before لأناس معينين. بالجملة = 'en bloc, wholesale' (classical). The English 'an entire group of people' is a fair rendering. Verdict holds: ʿIyāḍ declares whole sects kāfir (2/609-610).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0695",
+   "approved_version": "M-0695.r1",
+   "apply_text": "False as an absolute: the Mālikī al-Qāḍī ʿIyāḍ declares whole groups kāfir, claiming consensus and citing revealed text: فلا شك في كفر هؤلاء الطوائف كلها قطعا إجماعا وسمعا (al-Shifā 2/610). His list (2/609) names Muslim-identifying sects: أكثر الرافضة القائلين بمشاركة علي في الرسالة, the Bazīʿiyya and Bayāniyya, and philosophers and extreme Sufis who hold prophethood can be acquired. On the same page: ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين من الملل أو وقف فيهم أو شك ('so we declare a kāfir whoever does not declare a kāfir one who follows a religion other than the Muslims', or hesitates about them, or doubts'). That runs directly against the letter's doubter rule.",
+   "original_proposal": "**M-0695** (I2926, application): ʿIyāḍ's list (2/609, https://shamela.ws/book/23645/1337) also names 'most of the Rāfiḍa who hold that ʿAlī shared in the message', philosophers and extreme Sufis who hold prophethood can be acquired: Muslim-identifying sects, which makes the point stronger. On 2/610 he also states: ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين ... أو شك ('we declare a kāfir whoever does not declare a kāfir one who follows another religion ... or doubts'), directly against the letter's doubter rule.",
+   "evidence": [
+    {
+     "text": "وكأكثر الرافضة القائلين بمشاركة علي في الرسالة ... أو جوز اكتسابها والبلوغ بصفاء القلب إلى مرتبتها كالفلاسفة وغلاة المتصوفة",
+     "url": "https://shamela.ws/book/23645/1337"
+    },
+    {
+     "text": "فلا شك في كفر هؤلاء الطوائف كلها قطعا إجماعا وسمعا ... ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين من الملل.. أو وقف فيهم، أو شك",
+     "url": "https://shamela.ws/book/23645/1338"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0696",
+   "approved_version": "M-0696",
+   "apply_text": "ʿIyāḍ himself recognises a disputed zone (his section distinguishes what is kufr, what is suspended or disputed, and what is not), so 'the cautious end of a real debate' is fair.",
+   "original_proposal": "**M-0696** (I2928, application): ʿIyāḍ himself recognises a disputed zone (his section distinguishes what is kufr, what is suspended or disputed, and what is not), so 'the cautious end of a real debate' is fair.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0697",
+   "approved_version": "M-0697",
+   "apply_text": "Add 2/609.",
+   "original_proposal": "**M-0697** (I2929, link): Add 2/609.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

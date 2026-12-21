@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "es-03-oversimplify",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "summary",
+  "title": "Point 3: the letter's own method is the shortcut it condemns",
+  "en": [
+   "to oversimplify"
+  ],
+  "ar": [
+   "الاستسهال في الأمور الشرعية"
+  ],
+  "body": "<p><b>Accurate but incomplete. No school allows ignoring the Sharia sciences, but the letter's own method in §4 is the kind of shortcut this point condemns.</b></p><p>That the layman asks the learned and follows them is the position of the four schools. Al-Ghazālī claims the Companions' consensus for it: <span lang=ar dir=rtl>فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد</span> ('they gave fatwas to the common people and did not order them to reach the rank of ijtihad'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/370\" target=\"_blank\" rel=\"noopener\"><i>al-Mustaṣfā</i> p. 372</a>. Even the Ẓāhirī Ibn Ḥazm, who forbids following anyone's opinion, requires the layman to ask the most learned person what God and the Messenger said (<a class=\"bk\" href=\"https://shamela.ws/book/767/65\" target=\"_blank\" rel=\"noopener\"><i>al-Muḥallā</i> 1/85</a>). No school endorses Abū al-Barāʾ al-Hindī's 'Open the Qur'an and read the verses on jihad ... forget everyone and read the Qur'an', as the letter quotes him in §3.</p><p>The letter's §4 rule, that 'the more merciful, i.e. the best, opinion should be chosen', is taking the lighter of two views. The Mālikī al-Shāṭibī calls that following desire (in the <i>Kitāb al-adilla</i> of <i>al-Muwāfaqāt</i>, as its editor cites it), and, answering al-Rāzī, says in his own words that it leads <span lang=ar dir=rtl>إِلَى إِيجَابِ إِسْقَاطِ التَّكْلِيفِ جُمْلَةً</span> ('to requiring that legal obligation be dropped altogether'), <a class=\"bk\" href=\"https://shamela.ws/book/11435/2396\" target=\"_blank\" rel=\"noopener\"><i>al-Muwāfaqāt</i> 5/105</a>. It is a minority method, with one Ḥanafī advocate, Ibn al-Humām. Footnote 7 cites 'whoever speaks about the Qur'an without knowledge' without saying that al-Albānī grades it weak (<a class=\"bk\" href=\"https://shamela.ws/book/1663/5683\" target=\"_blank\" rel=\"noopener\"><i>Ḍaʿīf al-Jāmiʿ</i> 5737</a>), while al-Tirmidhī himself calls it <span lang=ar dir=rtl>حسن</span> (<a class=\"bk\" href=\"https://shamela.ws/book/1435/5031\" target=\"_blank\" rel=\"noopener\">no. 2950</a>). The Arabic <span lang=ar dir=rtl>الاستسهال</span> and the English 'oversimplify' match. See also the notes on §3 and §4.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/767/65\">Ibn Ḥazm, al-Muḥallā 1/85</a>",
+   "<a href=\"https://shamela.ws/book/5459/370\">al-Ghazālī, al-Mustaṣfā p. 372</a>",
+   "<a href=\"https://shamela.ws/book/11435/2396\">al-Shāṭibī, al-Muwāfaqāt 5/105</a>",
+   "<a href=\"https://shamela.ws/book/1663/5683\">al-Albānī (modern), Ḍaʿīf al-Jāmiʿ no. 5737</a>",
+   "<a href=\"https://shamela.ws/book/1435/5031\">al-Tirmidhī no. 2950 (Shākir ed.)</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 3",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «الاستسهال في الأمور الشرعية بعدم اعتبار العلوم الشرعية» and the English state the same rule; the note concerns the letter's own §4 method.",
+  "redline": []
+ }
+}

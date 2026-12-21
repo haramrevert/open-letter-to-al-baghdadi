@@ -1,0 +1,436 @@
+[
+ {
+  "id": "K-01",
+  "v": "raise",
+  "why": "The conflict is real (rec3 'survives on the classical test' vs the Baghdadi appendix and note 202 'our own reasoning'), but the proposed fix resolves it by making the classical texts void ISIS's caliphate, which reverses the appendix's verdict and overclaims. al-Nawawi's 'qahara al-nas' names no extent and 'li-yantazima shaml al-muslimin' is a purpose, not a condition; Abu Ya'la's limit is his own reconciliation («ويمكن أن يحمل») of two Ahmad reports about a ruler's probity, not territory; Rida is a modern opinion.",
+  "fix": "Recommended (owner to choose): keep 'None of these texts sets a threshold of territory ... our own reasoning' in sig.baghdadi_html and note 202. Add, labelled as opinion: 'Abu Ya'la records a contrary report from Ahmad (via Hanbal) and suggests («ويمكن أن يحمل») that the ʿAbdus report applies when people have settled on the ruler and turning from him would bring bloodshed (al-Ahkam al-sultaniyya p. 20)'; after Ibn al-Humam: 'Rida (modern) calls rule by conquest a necessity like eating carrion and pork, to be removed whenever possible (al-Khilafa p. 45)'. Note 42 and note 54: after 'taken by force' add 'once the conqueror has subdued the people (al-Nawawi, Rawda 10/46, after the imam's death)'. Then make rec3 agree with the appendix: 'its verdict on ISIS's caliphate survives on the classical test' -> 'its verdict on ISIS's caliphate rests on a reading of the conquest rule (that it needs rule over the Muslims at large) which the classical texts do not state'. Alternative: accept Agent 4's wording, which reverses the appendix.",
+  "evidence": [
+   {
+    "text": "al-Nawawi, Rawda 10/46: «فإذا مات الإمام، فتصدى للإمامة من جمع شرائطها ... وقهر الناس بشوكته وجنوده، انعقدت خلافته لينتظم شمل المسلمين»",
+    "url": "https://shamela.ws/book/499/3975"
+   },
+   {
+    "text": "Abu Ya'la p. 20: «وقد روى عنه ما يعارض هذا» ... «ويمكن أن يحمل ما قاله في رواية عبدوس وغيره، على أنه إذا كان هناك عارض يمنع من نصبة العدل العالم الفاضل وهو أن تكون النفوس قد سكنت إليهم»",
+    "url": "https://shamela.ws/book/22877/3"
+   },
+   {
+    "text": "Rida, al-Khilafa p. 45: «ومعنى هذا أن سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... ومقتضاه أنه يجب السعي دائما لإزالتها عند الإمكان»",
+    "url": "https://shamela.ws/book/9682/39"
+   }
+  ]
+ },
+ {
+  "id": "K-02",
+  "v": "ok",
+  "why": "Page-internal consistency. Notes 46, 47, 48 and 49 (and the origins table) already treat the Arabic «لا هجرة بالضرورة» as a hedge and only the English as absolute; note 214, note 54 and the summary are the odd ones out. The fix keeps the omission charge (Ibn Qudama's continuing duty left out) in both versions.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn Qudama, al-Mughni 9/294 (continuing duty, 'the generality of the people of knowledge'), as cited in note 214",
+    "url": "https://shamela.ws/book/8463/4208"
+   }
+  ]
+ },
+ {
+  "id": "K-03",
+  "v": "revise",
+  "why": "Right on substance: al-Tabari's own preferred reading restricts 2:256 to those from whom jizya is taken (5/414), and he accepts the Ansar report (5/415); only the dating reports are weak. But the verdict line and severity were already decided in M-0842.r1: 'Disputed in both versions: a weak minority dating stated as known', severity 2 for both notes. Keep that, not 'Wrong in both versions'.",
+  "fix": "late-origin-2-256 (note 165): verdict_line and severity as M-0842.r1 ('Disputed in both versions: a weak minority dating stated as known', severity 2; same for aud-f7-dating, note 164). Title -> \"'After the Conquest': a weak minority dating, made explicit by Ibn ʿAshur, made 'known'\". Body: 'but it is a weak minority report, and it ties the verse to jizya-payers' -> 'but the dating rests on weak, minority reports; the restriction to jizya-payers they carry is al-Tabari's own preferred reading: «لا إكراه في الدين لأحد ممن حل قبول الجزية منه بأدائه الجزية» (5/414), so the verse does not reach the apostate, from whom no jizya is taken'. Note 164: 'The late placements are a minority report group' -> 'The late placements are a minority of the reports and rest on weak chains', and add the 5/414-415 sentence as proposed. Origins row and s13: as proposed.",
+  "evidence": [
+   {
+    "text": "al-Tabari 5/414: «وأولى هذه الأقوال بالصواب قول من قال: نزلت هذه الآية في خاص من الناس ... أهل الكتابين والمجوس وكل من جاء إقراره على دينه المخالف دين الحق، وأخذ الجزية منه»",
+    "url": "https://shamela.ws/book/43/2721"
+   },
+   {
+    "text": "al-Tabari 5/415: «لا إكراه في الدين لأحد ممن حل قبول الجزية منه بأدائه الجزية» ... «ذلك غير مدفوعة صحته، ولكن الآية قد تنزل في خاص من الأمر، ثم يكون حكمها عاما»",
+    "url": "https://shamela.ws/book/43/2722"
+   }
+  ]
+ },
+ {
+  "id": "K-04",
+  "v": "revise",
+  "why": "The double standard is real, but the fix to note 115 targets text that C-236.r1 (approved) replaces: the approved note shows the amnesty came after the order «احصدوهم حصدا» and was a conditional surrender, and already cites al-Bayhaqi's «إنما أطلقهم بالأمان الأول الذي عقده على شرط قبولهم». The additions must not present the release as a plain guarantee of safety, and Abu Dawud's chapter title is his classification (opinion), not a report.",
+  "fix": "Note 117 (cmp-s8d-tulaqa): 'The Meccans were addressed as captives ...' -> 'The word treats the Meccans as captives who could have been enslaved and were spared; al-Bayhaqi reads the release instead as the earlier conditional guarantee of safety, granted after the order to mow them down (see note 115). On either reading \"free\" hides the status.' Note 115 (as revised by C-236.r1): after al-Bayhaqi's sentence add 'Abu Dawud, by contrast, files the Mecca exceptions under «باب قتل الأسير ولا يعرض عليه الإسلام» (no. 2683), and the word tulaqa' itself means released captives; the classification is disputed.' Drop 'A conquest settlement on terms, not a ruling on prisoners of war' if it survives. Note 116 and the glossary: as proposed, with 'conditional' before 'guarantee of safety'.",
+  "evidence": [
+   {
+    "text": "Abu Dawud, chapter heading before no. 2683: «١٢٥ - باب قتل الأسير ولا يعرض عليه الإسلام» ... «أمن رسول الله الناس إلا أربعة نفر وامرأتين»",
+    "url": "https://shamela.ws/book/117359/2207"
+   }
+  ]
+ },
+ {
+  "id": "K-05",
+  "v": "revise",
+  "why": "Ibn al-Qayyim does give both cases in his chapter on changing fatwas, but the proposal overstates them as 'application yielding to circumstance'. He calls the campaign case a delay of the hadd («تأخير الحد لمصلحة راجحة»), and the famine case a strong doubt that averts amputation from the needy thief («شبهة قوية تدرأ القطع عن المحتاج»). Neither changes the hadd by time. Keep 'One-sided'; the note's charge stands for summary point 5 and §5.",
+  "fix": "Title -> \"'Fatwas change': Ibn al-Qayyim keeps the hudud fixed; he only delays them on campaign and lets doubt avert amputation in famine\". Keep verdict_line 'One-sided in both versions; the quotation itself is accurate'. Body, after the Ighatha quotation add: 'In the Iʿlam chapter on change he gives two hudud cases: Mohammed's ban on cutting hands on campaign («فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو», 3/13), which he calls a delay for an outweighing interest (3/14), and ʿUmar's dropping of amputation in the famine year, which Ahmad accepted («إي لعمري», 3/17), because need is «شبهة قوية تدرأ القطع عن المحتاج» (3/18). Both are about when and on whom the fixed hadd falls, not a change in it.' Replace 'without this rule. Defensible, but one-sided.' -> 'without this rule; for §16 its famine example is one Ibn al-Qayyim uses, but on the ground of doubt for the needy thief, not a change of the hadd.' Note 177: add 'Ibn al-Qayyim gives the report with a chain (al-Juzajani: Yahya b. Abi Kathir, Hassan b. Zahir, Ibn Hudayr, ʿUmar) and Ahmad's acceptance (Iʿlam 3/17).' Agent 4's correction of A3 I3726 (do not print 'broken' unqualified) stands.",
+  "evidence": [
+   {
+    "text": "Iʿlam 3/13: «نهى أن تقطع الأيدي في الغزو ... فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو»",
+    "url": "https://shamela.ws/book/11496/609"
+   },
+   {
+    "text": "Iʿlam 3/14: «وأكثر ما فيه تأخير الحد لمصلحة راجحة»",
+    "url": "https://shamela.ws/book/11496/610"
+   },
+   {
+    "text": "Iʿlam 3/17: «حدثني حسان بن زاهر أن ابن حدير حدثه عن عمر قال: لا تقطع اليد في عذق ولا عام سنة ... فقلت لأحمد: تقول به؟ فقال: إي لعمري»",
+    "url": "https://shamela.ws/book/11496/613"
+   },
+   {
+    "text": "Iʿlam 3/18: «وهذه شبهة قوية تدرأ القطع عن المحتاج»",
+    "url": "https://shamela.ws/book/11496/614"
+   }
+  ]
+ },
+ {
+  "id": "K-06",
+  "v": "revise",
+  "why": "The note-19 part is already settled by C-069.r1 (approved), which answers the school's reply with the fatwa/doctrine split, al-ʿAbbas at Badr, and individual vs group takfir. Use that text, not Agent 4's paragraph. The one-line reference in notes 20 and 129 is fine if it carries the same limits.",
+  "fix": "aud-f4-intention (note 19): no change beyond C-069.r1. es-09-takfir (note 20) and ef-origin-intention (note 129): add 'Ibn Nujaym's own fatwa rule on the next page bars a fatwa of unbelief against a Muslim whose words can bear a good sense or whose unbelief is disputed, «ولو رواية ضعيفة» (al-Bahr al-ra'iq 5/135). It governs the mufti's fatwa on a named individual, not the doctrine (deliberate words make a kafir «عند الكل», 5/134) and not the takfir of groups (see note 19).'",
+  "evidence": [
+   {
+    "text": "al-Bahr al-ra'iq 5/135: «والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة»",
+    "url": "https://shamela.ws/book/12227/1707"
+   }
+  ]
+ },
+ {
+  "id": "K-07",
+  "v": "ok",
+  "why": "Ibn al-Qayyim's warning is on the page, and al-Tabari files the view under «لا يجوز قتل الأسير». Reading an early 'yakrahu' by the later technical sense breaks the owner's rule on classical usage. The fix keeps the counter-evidence, al-Hasan's allowing it in war.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Iʿlam 1/32: «وقد غلط كثير من المتأخرين من أتباع الأئمة على أئمتهم بسبب ذلك ... فنفى المتأخرون التحريم عما أطلق عليه الأئمة الكراهة»",
+    "url": "https://shamela.ws/book/11496/30"
+   },
+   {
+    "text": "Iʿlam 1/34: «فالسلف كانوا يستعملون الكراهة في معناها الذي استعملت فيه في كلام الله ورسوله، ولكن المتأخرون اصطلحوا على تخصيص الكراهة بما ليس بمحرم»",
+    "url": "https://shamela.ws/book/11496/32"
+   }
+  ]
+ },
+ {
+  "id": "K-08",
+  "v": "revise",
+  "why": "Symmetry is the owner's own standard, and the checked gradings are on the page: al-Tirmidhi's «هذا حديث حسن» (with al-Albani: weak), al-Arna'ut's «حديث حسن لغيره» for Abu Dawud 4904, and al-Haythami's forger in the «والجهاد ماض» report. Two parts need changing. (1) Nuʿaym: Siyar 9/26 confirms the al-Dawlabi route and Ibn ʿAdi's remark, but al-ʿIjli's 'reliable' is not on the pages read. (2) rd-sword-expired: do not drop the point; rest it on a sound text.",
+  "fix": "As proposed for the citation-table rows s3 fn7 and s4 fn9 (link /4153), NEW-unflagged-weak-reports, rd-knowledge-grading and rd-hudud-doubts. Nuʿaym (sections_final 'ali' and note 65): '(weak per al-Nasa'i)' -> '(al-Nasa'i's \"weak\" comes through al-Dawlabi, whom Ibn ʿAdi called suspect in what he says of Nuʿaym; the chain is weak on firmer grounds: Rishdin, Ibn Lahiʿa)'. Add al-ʿIjli only after reading it on a page. rd-sword-expired: after «والجهاد ماض إلى يوم القيامة» add 'al-Haythami: «وفيه إسماعيل بن يحيى التيمي كان يضع الحديث», so this wording is unsound'; replace 'The letter's own source thus works against its claim' -> 'The sound text for the same point is Muslim no. 1922: «لن يبرح هذا الدين قائما، يقاتل عليه عصابة من المسلمين، حتى تقوم الساعة» (\"this religion will not cease to stand, with a band of Muslims fighting for it, until the Hour comes\"), against the letter's claim that the sword belongs to an expired time.'",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 2950: «هذا حديث حسن» [حكم الألباني]: ضعيف",
+    "url": "https://shamela.ws/book/1435/5031"
+   },
+   {
+    "text": "Abu Dawud 4904, al-Arna'ut: «حديث حسن لغيره، وهذا إسناد محتمل للتحسين»",
+    "url": "https://shamela.ws/book/117359/4154"
+   },
+   {
+    "text": "Majmaʿ al-zawa'id: «رواه الطبراني في الأوسط وفيه إسماعيل بن يحيى التيمي كان يضع الحديث»",
+    "url": "https://shamela.ws/book/96615/624"
+   },
+   {
+    "text": "Siyar 9/26: «وقال ابن حماد - يعني: الدولابي: نعيم ضعيف. قاله أحمد بن شعيب ... ثم قال ابن عدي: ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي»",
+    "url": "https://shamela.ws/book/22669/4867"
+   },
+   {
+    "text": "Muslim 1922: «لن يبرح هذا الدين قائما، يقاتل عليه عصابة من المسلمين، حتى تقوم الساعة»",
+    "url": "https://shamela.ws/book/1727/4886"
+   }
+  ]
+ },
+ {
+  "id": "K-11",
+  "v": "revise",
+  "why": "Ibn Baz's page confirms both points: no early scholar held jihad defensive-only after the verse of the sword, and a treatise was forged in Ibn Taymiyya's name. But the 'some Kufans' report is Sulayman b. Hamdan's, which Ibn Baz relays, so the speaker must be named (rule 9). Ibn Baz must also be marked modern (rule 5), and his 'forged' is his opinion.",
+  "fix": "s8 and aud-f1-ibn-taymiyya: as proposed, with 'Ibn Baz (modern) calls it a treatise forged in his name, Majmuʿ 3/196'. rec3.summary_html and rec-onrecord-jihad: -> 'Ibn Baz (modern) knew of no early scholar who held that, after the verse of the sword, jihad was for defence only; he cites Sulayman b. Hamdan that the view is transmitted from some Kufans (Majmuʿ 3/196)'.",
+  "evidence": [
+   {
+    "text": "Ibn Baz, Majmuʿ 3/196: «فهذا القول ما علمته لأحد من العلماء القدامى، أن الجهاد شرع في الإسلام بعد آية السيف للدفاع فقط ... وفي الرد على رسالة افتراها بعض الناس على شيخ الإسلام ابن تيمية ... الشيخ سليمان بن حمدان رسالة ذكر فيها أن هذا القول منقول عن بعض أهل الكوفة»",
+    "url": "https://shamela.ws/book/21537/1158"
+   }
+  ]
+ },
+ {
+  "id": "K-12",
+  "v": "revise",
+  "why": "Quoting the Mawsuʿa's exception without the same sentence's majority statement is selective, so add it. But note 39 is rewritten by C-122.r1 (approved), which keeps deposition separate from revolt and treats 'the majority' as a claim (al-Qurtubi counts the majority the other way). The new heading 'against the majority view' would let a majority claim settle the question, against rule 1 and C-122.r1/C-351.r1.",
+  "fix": "Note 39 (as revised by C-122.r1): where the Mawsuʿa 31/227 exception is quoted, add before it: 'The same sentence gives the encyclopedia's claim for the majority: «لكن الجمهور على عدم اشتراط العدالة في دوام الإمامة، فلا ينعزل السلطان بالظلم والفسق» (\"the majority do not require probity for remaining imam, so the ruler is not removed for injustice and sin\"); al-Qurtubi reports the majority the other way (al-Jamiʿ 1/271).' Keep C-122.r1's heading; do not adopt 'against the majority view'.",
+  "evidence": [
+   {
+    "text": "al-Mawsuʿa 31/227: «لكن الجمهور على عدم اشتراط العدالة في دوام الإمامة، فلا ينعزل السلطان بالظلم والفسق وتعطيل الحقوق ... إلا أن يقوم عليه إمام عدل فيجوز الخروج عليه»",
+    "url": "https://shamela.ws/book/11430/19857"
+   }
+  ]
+ },
+ {
+  "id": "K-13",
+  "v": "revise",
+  "why": "The Rayhana point is right: al-Waqidi calls the freed-and-married report the firmer one, and Ibn Ishaq has her owned at his death. But dropping Mariya from the title weakens the note. She stayed his concubine all his life; freedom at the owner's death as umm walad is the jurists' rule, not an act of freeing by him. Al-Waqidi's 'firmer' is his own judgement.",
+  "fix": "Title -> \"'Freed all ... given to him': Shirin given away, Mariya kept as a concubine, Qurayza captives sold\". Rayhana sentence: 'Ibn Ishaq has her in his ownership at his death («فكانت عنده حتى توفي عنها وهي في ملكه»); al-Waqidi, giving both reports, judges the one that he freed and married her the firmer (al-Bidaya 5/305), and Ibn Kathir also reports ...'. Use one edition of al-Bidaya in notes 157 and 160. Note 160: as A3 I3396.",
+  "evidence": [
+   {
+    "text": "al-Bidaya 5/305: «سألت الزهري عن ريحانة فقال: كانت أمة رسول الله فأعتقها وتزوجها ... قال الواقدي: وهذا أثبت الحديثين عندنا»",
+    "url": "https://shamela.ws/book/23708/1718"
+   }
+  ]
+ },
+ {
+  "id": "K-14",
+  "v": "revise",
+  "why": "All five conflicts are real, and the notes are right; checked al-Insaf 8/55, al-Zuhayli 8/6166 and the Hidaya. Ijbar agrees with the owner's ruling for note 170 (the relied-upon view of three of the four schools allows forcing an adult virgin). It needs the grandfather from M-0880.r1. Al-Zuhayli must be marked modern. Muthla must not drop the counter-evidence the notes carry (the ʿUrani case, retaliation in kind).",
+  "fix": "إجبار -> 'The guardian's right to marry off a virgin daughter, even an adult one, without her consent: in the relied-upon view of the Maliki, Shafiʿi and Hanbali schools (al-Insaf 8/55: «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»); for the Shafiʿis the grandfather too when there is no father (Minhaj p. 206); the Hanafis give it over minors only.' تغلب: as proposed, with 'recorded by al-Zuhayli (modern) for all four schools (8/6166)'. حديث موضوع: as proposed, 'al-Sakhawi found no source but judged its meaning sound (his opinion)'. فتنة: as proposed. مثلة: as proposed, plus 'Mohammed had the ʿUrani raiders' hands and feet cut off and their eyes put out (al-Bukhari 6804), which the Hidaya calls abrogated, and Malik and al-Shafiʿi allow retaliation in kind (al-Mughni 8/304).'",
+  "evidence": [
+   {
+    "text": "al-Insaf 8/55: «البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»",
+    "url": "https://shamela.ws/book/21609/3598"
+   },
+   {
+    "text": "al-Zuhayli 8/6166: «رأى فقهاء المذاهب الأربعة وغيرهم أن الإمامة تنعقد بالتغلب والقهر»",
+    "url": "https://shamela.ws/book/384/5977"
+   },
+   {
+    "text": "al-Hidaya: «وينبغي للمسلمين أن لا يغدروا ولا يغلوا ولا يمثلوا»",
+    "url": "https://shamela.ws/book/11820/510"
+   },
+   {
+    "text": "Fath 8/310, Ibn ʿUmar: «إذ كان الإسلام قليلا، فكان الرجل يفتن في دينه»",
+    "url": "https://shamela.ws/book/1673/4657"
+   }
+  ]
+ },
+ {
+  "id": "K-15",
+  "v": "revise",
+  "why": "The verdict line does contradict itself, and the hadith's «ولا تمثلوا» is a prohibition; al-Nawawi's «كراهة» is his reading, and ʿIyad reports the mere-dislike view from 'some'. But the proposed title and verdict drop what the note's body rightly holds against the letter's absolute ban: the ʿUrani case and retaliation in kind (Malik, al-Shafiʿi). Rule 9: keep counter-evidence.",
+  "fix": "es-18-mutilation (note 33) verdict_line -> 'Defensible in both versions: the hadith forbids it, but the ʿUrani case and retaliation in kind are left out; the Arabic is wider'. Title -> \"Point 18: 'do not mutilate' is in the hadith; the ʿUrani case and retaliation in kind are left out\". Body: 'the letter's own proof-text, as al-Nawawi reads it, makes mutilation disliked, not forbidden' -> 'the letter's proof-text says «ولا تمثلوا»; al-Nawawi words it as «كراهة» (12/37), while elsewhere (11/154) he reports through al-Qadi ʿIyad that only \"some\" read the ban as mere dislike'.",
+  "evidence": [
+   {
+    "text": "al-Nawawi 12/37: «تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة»",
+    "url": "https://shamela.ws/book/1711/2605"
+   },
+   {
+    "text": "al-Nawawi 11/154: «وقال بعضهم النهي عن المثلة نهي تنزيه ليس بحرام»",
+    "url": "https://shamela.ws/book/1711/2497"
+   }
+  ]
+ },
+ {
+  "id": "K-16",
+  "v": "revise",
+  "why": "The al-Nadr/Abu ʿAzza asymmetry in note 112 is real. ʿUqba's killing is graded «إسناده صحيح» by al-Arna'ut, with al-Hakim and al-Dhahabi agreeing. The rd-heads-displayed part is already settled by C-327.r1 (approved), which lists al-Zuhri under F (opinions): a later Successor, from an unnamed man.",
+  "fix": "aud-f2-single-soldier (note 112): add as proposed, citing 'Abu Dawud no. 2686, al-Arna'ut: «إسناده صحيح»'. rd-heads-displayed (note 183): no separate change; apply C-327.r1. aud-f2-amnesty: no change.",
+  "evidence": [
+   {
+    "text": "Abu Dawud 2686: «أن النبي لما أراد قتل أبيك قال: من للصبية؟ قال: النار»; al-Arna'ut: «إسناده صحيح»",
+    "url": "https://shamela.ws/book/117359/2211"
+   },
+   {
+    "text": "Same, continued: «وصححه الحاكم ووافقه الذهبي»",
+    "url": "https://shamela.ws/book/117359/2212"
+   }
+  ]
+ },
+ {
+  "id": "K-17",
+  "v": "ok",
+  "why": "All four checked on the page. Muslim 96: al-Nawawi says «الفاعل في قوله أقالها هو القلب». Ibn ʿAshur's paragraph speaks of «الدخول تحت سلطان الإسلام». Al-ʿAjluni quotes al-Qari («كذا نقله القاري»), so the speaker is al-Qari (as C-374.r1). «مضت السنة» has no 'never'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muslim 96: «أفلا شققت عن قلبه حتى تعلم أقالها أم لا»",
+    "url": "https://shamela.ws/book/1727/238"
+   },
+   {
+    "text": "al-Nawawi, Sharh Muslim 2/104: «الفاعل في قوله أقالها هو القلب»",
+    "url": "https://shamela.ws/book/1711/348"
+   },
+   {
+    "text": "Ibn ʿAshur 3/26: «أبطل الله القتال على الدين وأبقى القتال على توسيع سلطانه» ... «بالدخول تحت سلطان الإسلام»",
+    "url": "https://shamela.ws/book/9776/1282"
+   },
+   {
+    "text": "al-Qari, al-Asrar p. 181: «ثم الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة»",
+    "url": "https://shamela.ws/book/6056/181"
+   },
+   {
+    "text": "Kashf al-khafa' 1/399: «كذا نقله القاري ثم عقبه بقوله»",
+    "url": "https://shamela.ws/book/9576/416"
+   }
+  ]
+ },
+ {
+  "id": "K-18",
+  "v": "ok",
+  "why": "Mujahid's gloss is prohibitive and attached to 'if they desist' (2:193); on 2:190 he reads «أمروا بقتال الكفار». The fix states both.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 3/574: «عن مجاهد: فإن انتهوا فلا عدوان إلا على الظالمين يقول: لا تقاتلوا إلا من قاتلكم»",
+    "url": "https://shamela.ws/book/43/1710"
+   },
+   {
+    "text": "al-Tabari 3/562: «عن مجاهد في قول الله: وقاتلوا في سبيل الله الذين يقاتلونكم، لأصحاب محمد، أمروا بقتال الكفار»",
+    "url": "https://shamela.ws/book/43/1697"
+   }
+  ]
+ },
+ {
+  "id": "K-19",
+  "v": "ok",
+  "why": "Speaker fix, verified: al-Razi reports the view from «قوم», ties it to his own principle on pleasures and pains, and rejects one argument for it.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mahsul 6/159: «قال قوم بوجوب الأخذ بالأخف» ... «واعلم أن هذا المذهب يرجع حاصله إلى أن الأصل في الملاذ»",
+    "url": "https://shamela.ws/book/2022/2152"
+   },
+   {
+    "text": "al-Mahsul 6/160: «الإباحة وفي الآلام الحرمة»",
+    "url": "https://shamela.ws/book/2022/2153"
+   }
+  ]
+ },
+ {
+  "id": "K-20",
+  "v": "revise",
+  "why": "Muslim 1855 is read: the prayer answer is to «أفلا ننابذهم بالسيف؟», so it is a bar on armed revolt only. As worded, the fix would read as a test for removing a ruler, which breaks rule 2 and C-351.r1 (removal of a ruler who does not rule by the Sharia, whatever the kufr label; Muslim 1838).",
+  "fix": "rec-onrecord-rebellion (note 191), after the first paragraph: 'The prayer test itself has a text, but only for armed revolt: asked «أفلا ننابذهم بالسيف؟» (\"shall we not fight them with the sword?\"), Mohammed answered «لا، ما أقاموا فيكم الصلاة» (\"no, as long as they establish the prayer among you\"), Muslim no. 1855. It does not address deposition, and obedience itself is tied to rule by God's book: «يقودكم بكتاب الله» (Muslim no. 1838; see note 39). The Saudi rulings read here do not use it.'",
+  "evidence": [
+   {
+    "text": "Muslim 1855: «قيل: يا رسول الله! أفلا ننابذهم بالسيف؟ فقال: لا. ما أقاموا فيكم الصلاة»",
+    "url": "https://shamela.ws/book/1727/4742"
+   },
+   {
+    "text": "Muslim 1838 (Umm al-Husayn): «يقودكم بكتاب الله»",
+    "url": "https://shamela.ws/book/1727/4700"
+   }
+  ]
+ },
+ {
+  "id": "K-21",
+  "v": "ok",
+  "why": "§5 and §6 are adjacent on letter page 10, and §6 quotes the 'except by right' verses. The fix keeps the self-contradiction charge ('any soul') and drops only the inaccurate 'two pages later'.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "K-22",
+  "v": "ok",
+  "why": "The letter's rule is about applying a Qur'an verse, and the appendix applies a saying of ʿAli. The charge holds a fortiori, as note 65 already argues; 'exactly' overstates.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "K-23",
+  "v": "ok",
+  "why": "Mechanical: the verdict line and wrong_in=none disagree. The first option is right until a source for ISIS's 2014 numbers is read.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "K-24",
+  "v": "revise",
+  "why": "Read al-Albani on the page. He calls the saying mawduʿ, and on 4/18 he uses Q 4:66 to show that attachment to one's land is instinctive, not part of faith. The exact page is /1582, not /1581. Mark him modern (rule 5).",
+  "fix": "rd-q4-66-hypocrites (note 210): add 'Al-Albani (modern), quoted in note 208, calls the saying fabricated and uses the same verse to show that love of one's land is instinctive and not part of faith: «فإذن حب الوطن أمر غريزي في الناس؛ ولذلك قال تعالى في حق اليهود: {ولو أنا كتبنا عليهم ...}» (Jamiʿ turath al-Albani 4/17-18).' Link https://shamela.ws/book/36190/1582.",
+  "evidence": [
+   {
+    "text": "al-Albani 4/17: «حب الوطن من الإيمان» (موضوع) ... «حب الوطن كحب النفس والمال ونحوه، كل ذلك غريزي»",
+    "url": "https://shamela.ws/book/36190/1581"
+   },
+   {
+    "text": "al-Albani 4/18: «فإذن حب الوطن أمر غريزي في الناس؛ ولذلك قال تعال في حق اليهود: {ولو أنا كتبنا عليهم أن اقتلوا أنفسكم أو اخرجوا من دياركم ما فعلوه}»",
+    "url": "https://shamela.ws/book/36190/1582"
+   }
+  ]
+ },
+ {
+  "id": "R1",
+  "v": "revise",
+  "why": "Already decided by M-0740.r1: saghirun = 'humiliated', and the redline is 'from the hand [in submission], while humiliated', which also keeps ʿan yad. Agent 4's 'in abasement' softens saghar, against the owner's ruling.",
+  "fix": "Both occurrences (Q 9:29 and «الجزية التي تؤخذ عن يد وهم صاغرون»): 'readily being subdued' -> 'from the hand [in submission], while humiliated' (M-0740.r1).",
+  "evidence": []
+ },
+ {
+  "id": "R2",
+  "v": "ok",
+  "why": "«تقوّلاً عليكم» means putting words in someone's mouth (cf. Q 69:44), and the note's body already renders it so. The redline should match the body.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "R3",
+  "v": "ok",
+  "why": "Ibn ʿUmar's persecution gloss is a Companion report with a chain (al-Bukhari 4513/4514), so under rule 1 it is counter-evidence that must stand beside the shirk reading. Rule 6 asks for the tafsir split where it matters, and the page's own notes already give both.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 8/310, Ibn ʿUmar on 2:193: «قد فعلنا على عهد رسول الله إذ كان الإسلام قليلا، فكان الرجل يفتن في دينه: إما يقتلوه وإما يوثقوه»",
+    "url": "https://shamela.ws/book/1673/4657"
+   }
+  ]
+ },
+ {
+  "id": "R4",
+  "v": "ok",
+  "why": "'only' turns a plain conditional (إذا كان) into an exclusive one; 'when' is literal.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "R5",
+  "v": "ok",
+  "why": "«رغما عنهم» is what makes it compulsion; the redline should carry it.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "R6",
+  "v": "ok",
+  "why": "Classically the jahid denies what he knows, and the mukadhdhib calls the message a lie. The proposed rendering keeps the two apart.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "B-1",
+  "v": "ok",
+  "why": "Confirmed: 139 escaped «&lt;a href=» strings in the page. One build fix replaces about 100 minor items.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "B-2",
+  "v": "ok",
+  "why": "Confirmed: 6 '(corrected 20 Dec ...' remarks and 'The person's two examples are weaker.' are visible to readers.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "B-3",
+  "v": "ok",
+  "why": "Confirmed: one literal '{AR(' template call in the page.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "B-4",
+  "v": "ok",
+  "why": "Mechanical (rule 7: every book quote links to its exact page); the pages are listed in minor-changes.md.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "B-5",
+  "v": "revise",
+  "why": "Ordering is right, but do not renumber. The owner's rulings and approved revisions refer to notes by number (note 14, 16, 19, 39, 115, 170 ...), so renumbering would break those references.",
+  "fix": "Move notes 7, 40 and 205 to their numeric positions and keep every note's number.",
+  "evidence": []
+ },
+ {
+  "id": "B-6",
+  "v": "ok",
+  "why": "Confirmed: 8 range links of the form /book/N/A-B in the page. Link the first page and print the range.",
+  "fix": "",
+  "evidence": []
+ }
+]

@@ -1,0 +1,96 @@
+{
+ "note": {
+  "id": "aud-f7-scope-apostasy",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s13",
+  "title": "'No compulsion': al-Ṭabarī limits it, and apostasy goes unmentioned",
+  "en": [
+   "It is forbidden in Islam to force people to convert.",
+   "whoever will, let him believe, and whoever will, let him disbelieve"
+  ],
+  "ar": [
+   "الإكراه على الدين",
+   "فمن شاء فليؤمن ومن شاء فليكفر"
+  ],
+  "body": "<p><b>The absolute ban on forced conversion contradicts al-Ṭabarī's reading of the verse, and the whole section never mentions the apostasy ruling.</b> Al-Ṭabarī's preferred view is that 2:256 covers <span lang=ar dir=rtl>أهل الكتابين والمجوس وكل من جاء إقراره على دينه المخالف دين الحق، وأخذ الجزية منه</span> ('the People of the two Books, the Magians, and everyone allowed to remain in his religion with jizya taken from him'), <a class=\"bk\" href=\"https://shamela.ws/book/43/2721\" target=\"_blank\" rel=\"noopener\">5/414–415</a>.</p><p>He adds that the Muslims all transmitted that Mohammed <span lang=ar dir=rtl>أكره على الإسلام قوما فأبى أن يقبل منهم إلا الإسلام، وحكم بقتلهم إن امتنعوا منه، وذلك كعبدة الأوثان من مشركي العرب، وكالمرتد عن دينه</span> ('compelled some peoples to Islam, refusing to accept anything from them but Islam, and ruled that they be killed if they refused, such as the idol-worshippers among the Arab polytheists, and the apostate'). The Ḥanbalī matn agrees: non-scriptuaries 'are fought until they become Muslim' (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/212</a>).</p><p><a class=\"bk\" href=\"https://shamela.ws/book/735/4843\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 3017</a>: <span lang=ar dir=rtl>من بدل دينه فاقتلوه</span> ('whoever changes his religion, kill him'). The letter cites Q 18:29 ('whoever will, let him disbelieve') and says nothing of this ruling.</p><p><b>The \"specific\" reading states plainly what it keeps.</b> Qatāda, <a class=\"bk\" href=\"https://shamela.ws/book/43/2720\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī no. 5828, 5/413</a>: <span lang=ar dir=rtl>هو هذا الحي من العرب، أكرهوا على الدين، لم يقبل منهم إلا القتل أو الإسلام، وأهل الكتاب قبلت معهم الجزية</span> (\"it is this tribe of the Arabs: they were forced into the religion; nothing was accepted from them but death or Islam; and from the People of the Book jizya was accepted\"). Ibn Kathīr sums up the other camp: whoever refuses Islam and the jizya <span lang=ar dir=rtl>قوتل حتى يقتل، وهذا معنى الإكراه</span> (\"is fought until he is killed. This is what compulsion means\"), <a class=\"bk\" href=\"https://shamela.ws/book/23604/519\" target=\"_blank\" rel=\"noopener\">1/522</a>. In fairness, a reading without restriction exists: Ibn al-Anbārī, quoted in Ibn al-Jawzī's <a class=\"bk\" href=\"https://shamela.ws/book/2176/270\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 1/299</a>, <span lang=ar dir=rtl>إنما الدين هو المعتقد بالقلب</span> (\"religion is only what the heart believes\"). The apostate stays outside every reading found.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 5/414–415 (shamela.ws/book/43/2721)",
+   "al-Bukhārī no. 3017 (al-Bughā 2854) (shamela.ws/book/735/4843)",
+   "Ibn Qudāma, al-Mughnī 9/212 (shamela.ws/book/8463/4126)",
+   "al-Ṭabarī, Jāmiʿ al-bayān no. 5828, 5/413 (shamela.ws/book/43)",
+   "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 1/522 (shamela.ws/book/23604)",
+   "Ibn al-Jawzī, Nawāsikh al-Qurʾān 1/299 (shamela.ws/book/2176)",
+   "(<a href=\"https://shamela.ws/book/43/2720\">al-Ṭabarī no. 5828, 5/413</a>)",
+   "(<a href=\"https://shamela.ws/book/23604/519\">Ibn Kathīr (ʿIlmiyya) 1/522</a>)",
+   "(<a href=\"https://shamela.ws/book/2176/270\">Nawāsikh al-Qurʾān 1/299</a>)"
+  ],
+  "report": "Audit A, Finding 7 ('The silence')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic forbids الإكراه على الدين absolutely and is equally silent on apostasy.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-094",
+   "approved_version": "C-094.r1",
+   "apply_text": "(\"is fought until he is killed. This is what compulsion means\"), 1/522. Ibn Kathīr's own gloss, a page earlier, is general but speaks only of entering the religion: «لا تكرهوا أحدا على الدخول في دين الإسلام، فإنه بين واضح» ('do not compel anyone to enter the religion of Islam, for it is clear'), 1/521 (https://shamela.ws/book/23604/518). After reporting the abrogation view he cites the verses of fighting (48:16, 9:123) and «عجب ربك من قوم يقادون إلى الجنة في السلاسل», which he explains as captives brought in chains who then become Muslim, and he does not answer that view, 1/522.",
+   "original_proposal": "**C-094** · severity 2 · speaker · 'No compulsion': al-Ṭabarī limits it (aud-f7-scope-apostasy, note 27)  \n*Items: I0706*\n\n- **Problem:** Ibn Kathīr reports the abrogation camp («وقال آخرون»); his own reading a page earlier is general: «أي لا تكرهوا أحدا على الدخول في دين الإسلام ... وإن كان حكمها عاما» (Tafsīr, ʿIlmiyya 1/521, https://shamela.ws/book/23604/518). His own view supports the letter.\n- **Now:** (\"is fought until he is killed. This is what compulsion means\"), 1/522.\n- **Proposed:** (\"is fought until he is killed. This is what compulsion means\"), 1/522. Ibn Kathīr's own reading, a page earlier, is general: «لا تكرهوا أحدا على الدخول في دين الإسلام» ('do not compel anyone to enter Islam'), 1/521 (https://shamela.ws/book/23604/518).",
+   "evidence": [
+    {
+     "text": "أي لا تكرهوا أحدا على الدخول في دين الإسلام، فإنه بين واضح ... وإن كان حكمها عاما",
+     "url": "https://shamela.ws/book/23604/518"
+    },
+    {
+     "text": "وقال آخرون: بل هي منسوخة بآية القتال ... قوتل حتى يقتل، وهذا معنى الإكراه ... عجب ربك من قوم يقادون إلى الجنة في السلاسل يعني الأسارى",
+     "url": "https://shamela.ws/book/23604/519"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0106",
+   "approved_version": "M-0106",
+   "apply_text": "Quote spans 5/414-415; no link.",
+   "original_proposal": "**M-0106** (I0697, link): Quote spans 5/414-415; no link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0107",
+   "approved_version": "M-0107",
+   "apply_text": "Link is al-Bughā 2854; printed Fatḥ 3017.",
+   "original_proposal": "**M-0107** (I0700, link): Link is al-Bughā 2854; printed Fatḥ 3017.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0108",
+   "approved_version": "M-0108",
+   "apply_text": "Book home link.",
+   "original_proposal": "**M-0108** (I0712, link): Book home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0109",
+   "approved_version": "M-0109",
+   "apply_text": "Book home link.",
+   "original_proposal": "**M-0109** (I0713, link): Book home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0110",
+   "approved_version": "M-0110",
+   "apply_text": "Book home link.",
+   "original_proposal": "**M-0110** (I0714, link): Book home link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

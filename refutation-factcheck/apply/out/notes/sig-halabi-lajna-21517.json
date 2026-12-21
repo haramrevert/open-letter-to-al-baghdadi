@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "sig-halabi-lajna-21517",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s21",
+  "title": "Saudi Permanent Committee banned a signatory's books on this point",
+  "en": [
+   "Ibn Abbas said that ruling by other than God’s commandments is ‘disbelief short of disbelief.’"
+  ],
+  "ar": [
+   "قال ابن عباس رضي الله عنهما بأن الحكم بغير ما أنزل الله تعالى هو"
+  ],
+  "body": "<p><b>The letter presents its reading of 'disbelief short of disbelief' as settled. Saudi Arabia's highest fatwa body censured Ali al-Halabi, himself a signatory of the letter (EN no. 49, AR no. 65), for his position on this question.</b></p><p>Fatwa no. 21517 of the Permanent Committee for Scholarly Research and Ifta (<i>Fatāwā al-Lajna al-Dāʾima</i>, second collection, <a class=\"bk\" href=\"https://shamela.ws/book/21772/930\" target=\"_blank\" rel=\"noopener\">2/137</a>-<a class=\"bk\" href=\"https://shamela.ws/book/21772/932\" target=\"_blank\" rel=\"noopener\">139</a>, ʿaqīda) was signed by ʿAbd al-ʿAzīz Āl al-Shaykh, the Grand Mufti, with ʿAbdullāh al-Ghudayyān, Ṣāliḥ al-Fawzān and Bakr Abū Zayd. It rules on al-Halabi's <i>al-Taḥdhīr min Fitnat al-Takfīr</i> and <i>Ṣayḥat Nadhīr</i>. It says the first rests on the Murjiʾa doctrine of limiting kufr to denial, belying and istiḥlāl of the heart (<span lang=ar dir=rtl>يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي</span>). It also charges him with misquoting Ibn Kathīr, and with falsely attributing to Ibn Taymiyya the view that ruling by other than God's law is not kufr without istiḥlāl. Neither book may be printed, published or distributed.</p><p>The letter goes further than al-Halabi in one respect: it calls a ruler who blocks the Sharia entirely a disbeliever. Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is not the doctrine the Committee named, since the letter counts blocking the Sharia entirely as kufr by act. But on a ruler who replaces part of the Sharia it sides with al-Halabi against the Committee, whose fatwa 10684 calls whoever prefers man-made law an unbeliever even if he prays and fasts (<i>Fatāwā al-Lajna</i> I <a class=\"bk\" href=\"https://shamela.ws/book/8381/1145\" target=\"_blank\" rel=\"noopener\">2/70</a>). The letter does not mention the other side.</p>",
+  "sources": [
+   "Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, second collection 2/137-139: <a href=\"https://shamela.ws/book/21772/930\">2/137</a>, <a href=\"https://shamela.ws/book/21772/931\">2/138</a>, <a href=\"https://shamela.ws/book/21772/932\">2/139</a>; English translation (secondary): <a href=\"https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html\">salafi-dawah.com</a>",
+   "<a href=\"https://shamela.ws/book/8381/1145\">Permanent Committee, fatwa no. 10684, Fatāwā al-Lajna al-Dāʾima, first collection 2/70</a>"
+  ],
+  "report": "Signatories report §4, no. 49 Ali al-Halabi, item 6 (translation page fetched; paraphrased, not quoted)",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Same claim in both versions; the opposing fatwa goes unmentioned",
+  "basis": "EN and AR §21 both give Ibn Abbas's 'kufr duna kufr' («كفر دون كفر») with no mention of the opposing view; no wording error.",
+  "redline": []
+ }
+}

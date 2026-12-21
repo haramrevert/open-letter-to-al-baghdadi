@@ -1,0 +1,52 @@
+[
+ {
+  "id": "C-001",
+  "status": "applied",
+  "detail": "\"No teacher ... is known\" replaced by \"We found no named teacher of his in fiqh or usul and no juristic work by him.\""
+ },
+ {
+  "id": "C-002",
+  "status": "applied",
+  "detail": "\"the schools relax it\" limited to \"the Shāfiʿī and Ḥanafī sources below\"."
+ },
+ {
+  "id": "C-003",
+  "status": "applied",
+  "detail": "Rawḍa: «وإن كان عاصيا بفعله» and the vacancy case «فإذا مات الإمام» added (499/3975, checked)."
+ },
+ {
+  "id": "C-004",
+  "status": "applied",
+  "detail": "Ibn al-Humām's narrower condition quoted; source line now credits Riḍā's own report, then Ibn al-Humām quoted, pp. 44-45 (9682/38-39, checked)."
+ },
+ {
+  "id": "C-005",
+  "status": "applied",
+  "detail": "Closing sentence replaced: accepted only as a necessity of a sinful act; Riḍā's carrion comparison and «يجب السعي دائما لإزالتها» (p. 45, checked)."
+ },
+ {
+  "id": "M-0003",
+  "status": "applied",
+  "detail": "Dissertation title credited to McCants as cited in Wikipedia; note that it is not on the Newsweek page."
+ },
+ {
+  "id": "M-0004",
+  "status": "applied",
+  "detail": "Rawḍa passage described as al-Nawawī's abridgement of al-Rāfiʿī's main text, adopted by him, not a «قلت» addition."
+ },
+ {
+  "id": "M-0005",
+  "status": "applied",
+  "detail": "فاسقا rendered \"a fāsiq [one whose probity is void through grave sin]\" instead of \"a sinner\"."
+ },
+ {
+  "id": "M-0006",
+  "status": "applied",
+  "detail": "Wikipedia's \"studied Islamic law\" acknowledged in the body."
+ },
+ {
+  "id": "M-0007",
+  "status": "applied",
+  "detail": "Source links rendered as https anchors (Rawḍa and Riḍā entries had no https)."
+ }
+]

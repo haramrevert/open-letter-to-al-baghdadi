@@ -1,0 +1,51 @@
+{
+ "note": {
+  "id": "cmp-s13-private",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s13",
+  "title": "Objection to coercion in private devotion made general",
+  "en": [
+   "You also coerce everyone living under your control in every matter, great or small, even in matters which are between the individual and God"
+  ],
+  "ar": [
+   "على كل صغيرة وكبيرة هي بين العبد وربه"
+  ],
+  "body": "<p>The English widens the objection. The Arabic objects to coercing people <span lang=ar dir=rtl>على كل صغيرة وكبيرة هي بين العبد وربه</span>, \"in every matter, small or large, <i>that lies between the servant and his Lord</i>\". It condemns coercion in private devotion and leaves untouched the classical hisba over public acts (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler. The English adds \"even in\", which turns it into an objection to coercion in every matter, private devotion included as the extreme case.</p>",
+  "sources": [
+   "Letter §13 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #25",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic objects only to coercion على كل صغيرة وكبيرة هي بين العبد وربه; the English 'even in' widens it.",
+  "verdict_line": "Wrong in the English only: the Arabic limits it to private devotion",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "great or small, even in matters which are",
+    "fix": "great or small, in matters which are"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-309",
+   "approved_version": "C-309",
+   "apply_text": "· severity 2 · verdict · Note cmp-s13-private (s13), 'Objection to coercion in private devotion made general', verdict and body  \n*Items: I3583*\n\n- **Problem:** The Arabic على كل صغيرة وكبيرة هي بين العبد وربه (indefinite noun plus a describing clause) most naturally means 'every matter, small or large, that is between the servant and his Lord', so the verdict that the English widens it holds. But the note then says the Arabic 'leaves untouched the classical hisba over public acts'; the very next Arabic sentences attack ISIS's armed 'ḥisba' as a whole (سلطتم على الناس مسلحين ... يسمون أنفسهم الحسبة ... ولا يعهد عن أي من الصحابة فعل ذلك, letter §13, AR pp. 20-21). So the letter does not leave public ḥisba untouched; it attacks its present form.\n- **Now:** It condemns coercion in private devotion and leaves untouched the classical hisba over public acts\n- **Proposed:** On its face it condemns coercion in private devotion and does not name the classical hisba over public acts. But the next sentences attack ISIS's armed 'ḥisba' patrols as a whole, so the letter does not in fact leave public enforcement aside. (Verdict line unchanged.)",
+   "original_proposal": "**C-309** · severity 2 · verdict · Note cmp-s13-private (s13), 'Objection to coercion in private devotion made general', verdict and body  \n*Items: I3583*\n\n- **Problem:** The Arabic على كل صغيرة وكبيرة هي بين العبد وربه (indefinite noun plus a describing clause) most naturally means 'every matter, small or large, that is between the servant and his Lord', so the verdict that the English widens it holds. But the note then says the Arabic 'leaves untouched the classical hisba over public acts'; the very next Arabic sentences attack ISIS's armed 'ḥisba' as a whole (سلطتم على الناس مسلحين ... يسمون أنفسهم الحسبة ... ولا يعهد عن أي من الصحابة فعل ذلك, letter §13, AR pp. 20-21). So the letter does not leave public ḥisba untouched; it attacks its present form.\n- **Now:** It condemns coercion in private devotion and leaves untouched the classical hisba over public acts\n- **Proposed:** On its face it condemns coercion in private devotion and does not name the classical hisba over public acts. But the next sentences attack ISIS's armed 'ḥisba' patrols as a whole, so the letter does not in fact leave public enforcement aside. (Verdict line unchanged.)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-310",
+   "approved_version": "C-310",
+   "apply_text": "· severity 2 · application · Note cmp-s13-private (s13), sentence on the classical hisba  \n*Items: I3588*\n\n- **Problem:** The list 'enforcing public prayer, fasting, dress and market morals' has no source. In al-Māwardī's own words the muḥtasib must make a settled community hold the Friday prayer: فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها (al-Aḥkām al-sulṭāniyya p. 354, https://shamela.ws/book/22881/351), and he may discipline a man seen eating in Ramaḍān after asking his excuse (p. 361, https://shamela.ws/book/22881/358). Agent 3 missed the fasting passage and wrongly dropped fasting. 'Dress' is not found in this chapter. al-Māwardī also says the muḥtasib does not act on suspicion that a man skips prayer or fasting (p. 360, https://shamela.ws/book/22881/357), which supports the private/public line the note draws.\n- **Now:** (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler.\n- **Proposed:** (enforcing public prayer, public fasting and market morals), which the jurists assign to the ruler and his muḥtasib. al-Māwardī: the muḥtasib, of a community that neglects the Friday prayer, فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها ('must make them hold it, order them to perform it, and discipline them for neglecting it'), al-Aḥkām al-sulṭāniyya p. 354; he disciplines open eating in Ramaḍān (p. 361), but does not act on mere suspicion that a man skips prayer or fasting (p. 360). Add to sources: al-Māwardī, al-Aḥkām al-sulṭāniyya pp. 354, 360-361 (https://shamela.ws/book/22881/351, https://shamela.ws/book/22881/357, https://shamela.ws/book/22881/358).",
+   "original_proposal": "**C-310** · severity 2 · application · Note cmp-s13-private (s13), sentence on the classical hisba  \n*Items: I3588*\n\n- **Problem:** The list 'enforcing public prayer, fasting, dress and market morals' has no source. In al-Māwardī's own words the muḥtasib must make a settled community hold the Friday prayer: فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها (al-Aḥkām al-sulṭāniyya p. 354, https://shamela.ws/book/22881/351), and he may discipline a man seen eating in Ramaḍān after asking his excuse (p. 361, https://shamela.ws/book/22881/358). Agent 3 missed the fasting passage and wrongly dropped fasting. 'Dress' is not found in this chapter. al-Māwardī also says the muḥtasib does not act on suspicion that a man skips prayer or fasting (p. 360, https://shamela.ws/book/22881/357), which supports the private/public line the note draws.\n- **Now:** (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler.\n- **Proposed:** (enforcing public prayer, public fasting and market morals), which the jurists assign to the ruler and his muḥtasib. al-Māwardī: the muḥtasib, of a community that neglects the Friday prayer, فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها ('must make them hold it, order them to perform it, and discipline them for neglecting it'), al-Aḥkām al-sulṭāniyya p. 354; he disciplines open eating in Ramaḍān (p. 361), but does not act on mere suspicion that a man skips prayer or fasting (p. 360). Add to sources: al-Māwardī, al-Aḥkām al-sulṭāniyya pp. 354, 360-361 (https://shamela.ws/book/22881/351, https://shamela.ws/book/22881/357, https://shamela.ws/book/22881/358).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

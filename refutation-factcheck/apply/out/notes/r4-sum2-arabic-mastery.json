@@ -1,0 +1,34 @@
+{
+ "note": {
+  "id": "r4-sum2-arabic-mastery",
+  "cat": "context",
+  "severity": 2,
+  "section": "summary",
+  "title": "Mastery of Arabic: six signatories have none on record",
+  "en": [
+   "It is forbidden in Islam to issue legal rulings about anything without mastery of the Arabic language."
+  ],
+  "ar": [
+   "لا يجوز الحكم الشرعي في الإسلام دون إتقان اللغة العربية"
+  ],
+  "body": "<p><b>By this rule, at least four signatories, and probably six, put their names to rulings that no recorded training of theirs qualifies them to issue.</b> Point 2 in the body defines the mastery it means. The English lists grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis; the Arabic has seven items and asks for understanding, not mastery: <span lang=ar dir=rtl>فهم علوم اللغة والقواعد والنحو والصرف والبلاغة والشعر وأصل الكلمات والتفسير</span> ('understanding of the sciences of language, its rules, grammar, morphology, rhetoric, poetry, word origins and exegesis'). Even al-Shāṭibī, the strict voice this refutation cites, leaves out of the mujtahid's required Arabic rare vocabulary, applied morphology and <span lang=ar dir=rtl>ما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية</span> ('what concerns poetry as poetry, such as prosody and rhyme'), <a class=\"bk\" href=\"https://shamela.ws/book/11435/2343\" target=\"_blank\" rel=\"noopener\">al-Shāṭibī, <i>al-Muwāfaqāt</i> 5/52</a>. Speaking Arabic is not the bar, and without these sciences, the letter says, error is 'likely, indeed inevitable'.</p><p>Four signatories have published biographies that list their education with no Arabic or Sharia study in it: <a href=\"https://en.wikipedia.org/wiki/Saad_Abubakar\">the Sultan of Sokoto</a> (Barewa College and the Nigerian Defence Academy), <a href=\"https://nabic.org/?p=2338\">the president of ISNA</a> (a finance degree and an MBA), <a href=\"https://parliamentofreligions.org/speakers/naeem-baig/\">the president of ICNA</a> ('a student of Islam', with units of clinical pastoral education) and <a href=\"https://en.wikipedia.org/wiki/Bola_Ajibola\">the Nigerian jurist Bola Ajibola</a> (an LLB from London). For two more we found no such training on record: <a href=\"https://berkleycenter.georgetown.edu/people/muhammad-suheyl-umar\">the director of Pakistan's Iqbal Academy</a> (degrees from Lahore and Punjab with no subject given; he specialises in Sufism and the intellectual history of the subcontinent) and <a href=\"https://www.lanacion.com.ar/el-mundo/omar-abboud-la-invitacion-es-un-gesto-que-tiene-escala-universal-nid1693396\">Omar Abboud of Buenos Aires</a> (no education given; asked about his place beside Pope Francis he said 'I am only an Islamic believer who accompanies His Holiness'). Fifteen native Arabic speakers on the list have training wholly outside the Arabic sciences, among them CAIR's director (civil engineering), a member of the International Islamic Fiqh Academy whose doctorate is in computer science, and al-Sadiq al-Mahdi (Oxford PPE). By point 2's own definition, native speech is not mastery.</p><p>The letter is a list of rulings on blood, takfīr, jihad, slavery and the caliphate, and each signatory puts his name to them. If signing is instead read as following the qualified scholars, the signatures add numbers but no juristic weight. That dilemma is our own reasoning from the letter's words.</p><p>The two Arabic passages also differ. This summary demands <span lang=ar dir=rtl>إتقان</span> ('mastery'); point 2 in the body says <span lang=ar dir=rtl>فهم اللغة العربية</span> ('understanding of the Arabic language'). The English says 'mastery' in both places.</p><p>See the appendix <a href=\"#app-arabic\">Mastery of Arabic</a>.</p>",
+  "sources": [
+   "Letter, executive summary 2 (AR p. 30) and point 2",
+   "<a href=\"https://en.wikipedia.org/wiki/Saad_Abubakar\">Saad Abubakar, Sultan of Sokoto (Wikipedia)</a>",
+   "<a href=\"https://nabic.org/?p=2338\">President of ISNA, biography (NABIC)</a>",
+   "<a href=\"https://parliamentofreligions.org/speakers/naeem-baig/\">Naeem Baig, president of ICNA (Parliament of the World's Religions)</a>",
+   "<a href=\"https://berkleycenter.georgetown.edu/people/muhammad-suheyl-umar\">Muhammad Suheyl Umar (Berkley Center, Georgetown)</a>",
+   "<a href=\"https://www.lanacion.com.ar/el-mundo/omar-abboud-la-invitacion-es-un-gesto-que-tiene-escala-universal-nid1693396\">Omar Abboud, interview (La Nación)</a>",
+   "<a href=\"https://en.wikipedia.org/wiki/Bola_Ajibola\">Bola Ajibola (Wikipedia)</a>",
+   "<a href=\"https://shamela.ws/book/11435/2343\">al-Shāṭibī, al-Muwāfaqāt 5/52</a>"
+  ],
+  "report": "signatories-and-baghdadi-qualifications.md §9 (Point 2: mastery of Arabic), with review-signatories.md part 3 fixes",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; several signatories have no recorded training to meet it",
+  "basis": "EN summary 2 ('without mastery of the Arabic language') and AR «دون إتقان اللغة العربية» state the same rule; the note concerns the signatories' records. The body's Arabic «فهم» against the English 'mastery' is noted, not marked as an error.",
+  "redline": []
+ }
+}

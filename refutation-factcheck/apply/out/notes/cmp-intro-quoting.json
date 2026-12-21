@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "cmp-intro-quoting",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"Quoting\" vs \"paraphrasing\"; the mosque named only in Arabic",
+  "en": [
+   "you said, paraphrasing Abu Bakr Al-Siddiq (r)"
+  ],
+  "ar": [
+   "مقتبساً من كلام سيدنا أبي بكر الصديق",
+   "الجامع النوري الكبير في الموصل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says al-Baghdadi was <span lang=ar dir=rtl>مقتبساً</span> (\"drawing on the words of\", between quoting and paraphrasing; Lisān: «<span lang=ar dir=rtl>واقتبست منه علما أيضا أي استفدته</span>», 'I drew knowledge from him', <a class=\"bk\" href=\"https://shamela.ws/book/1687/3179\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 6/167</a>) <span lang=ar dir=rtl>سيدنا أبي بكر الصديق</span> (\"our master Abu Bakr al-Siddiq\") and names the place, the Great Nuri Mosque in Mosul. The English says \"paraphrasing\", which is close, and names no mosque. The Arabic also uses the honorific <span lang=ar dir=rtl>سيدنا</span> throughout, a register aimed at a traditional Sunni readership. No effect on the argument.</p><p>The sermon date given here, 6 Ramadan 1435 / 4 July 2014, is the date printed on the Arabic cover.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #7; Comparison §4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "مقتبساً ('quoting, adapting') against 'paraphrasing', and the mosque named only in the Arabic: both are fair descriptions; no error.",
+  "verdict_line": "Cosmetic difference; neither version wrong",
+  "redline": []
+ }
+}

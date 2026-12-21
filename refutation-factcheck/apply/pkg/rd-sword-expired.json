@@ -1,0 +1,77 @@
+{
+ "note": {
+  "id": "rd-sword-expired",
+  "cat": "false",
+  "severity": 3,
+  "section": "intro",
+  "title": "'Sent with the sword' expired? The commentary says it lasts forever",
+  "en": [
+   "the phrase, ‘sent with the sword’ is part of a Hadith that is specific to a certain time and place which have since expired"
+  ],
+  "ar": [
+   "خاص في مكان واحد وزمان واحد وظرف معين قد انتهى"
+  ],
+  "body": "<p>False against the classical commentary, and the letter gives no source for the restriction. Ibn Ḥajar, explaining the report in <a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/98</a>, reads it as permanent: <span lang=ar dir=rtl>وَفِي قَوْلِهِ: تَحْتَ ظِلِّ رُمْحِي إِشَارَةٌ إِلَى أَنَّ ظِلَّهُ مَمْدُودٌ إِلَى أَبَدِ الْآبَادِ</span> ('his words \"under the shade of my spear\" indicate that its shade extends to the end of all time'). He explains the 'humiliation' clause as <span lang=ar dir=rtl>بَذْلُ الْجِزْيَةِ</span> ('paying the jizya'), a standing institution, not a past event.</p><p>Ibn Taymiyya, whom the letter quotes for the report (fn. 3), uses it as a general proof in seven other places in <i>Majmūʿ al-fatāwā</i> (<a class=\"bk\" href=\"https://shamela.ws/book/7289/157\" target=\"_blank\" rel=\"noopener\">1/155</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/3768\" target=\"_blank\" rel=\"noopener\">8/53</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4252\" target=\"_blank\" rel=\"noopener\">8/537</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4633\" target=\"_blank\" rel=\"noopener\">10/53</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4758\" target=\"_blank\" rel=\"noopener\">10/178</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/9621\" target=\"_blank\" rel=\"noopener\">19/104</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/16810\" target=\"_blank\" rel=\"noopener\">35/367</a>) and never limits it in time. The letter's own footnote citation is accurate: the report is at <a class=\"bk\" href=\"https://shamela.ws/book/7289/13861\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ</i> 28/270</a>, with <span lang=ar dir=rtl>رَوَاهُ أَحْمَد فِي الْمُسْنَدِ عَنْ ابْنِ عُمَرَ وَاسْتَشْهَدَ بِهِ الْبُخَارِيُّ</span>, and Ibn Ḥajar's <a class=\"bk\" href=\"https://shamela.ws/book/12220/6721\" target=\"_blank\" rel=\"noopener\"><i>Iṭrāf al-musnad</i> 3/612</a> confirms Musnad 2/50.</p><p>Best defence: the point that 'mercy to the worlds' (Q 21:107) is not conditional on the sword is defensible. But 'specific ... expired' is a claim about the hadith, and the hadith's commentator says the opposite.</p>",
+  "sources": [
+   "Ibn Ḥajar, Fatḥ al-bārī (Salafiyya) 6/98 (shamela.ws/book/1673/3292)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/270 (shamela.ws/book/7289/13861)",
+   "Ibn Ḥajar, Iṭrāf al-musnad 3/612 (shamela.ws/book/12220/6721)"
+  ],
+  "report": "Audit Part D, Finding 5; D §3 (verified accurate: fn 3)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: the commentary reads the report as permanent",
+  "basis": "The Arabic preface (خاص في مكان واحد وزمان واحد وظرف معين قد انتهى) and the English make the same time-bound claim with no source.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-144",
+   "approved_version": "C-144.r1",
+   "apply_text": "and the letter gives no source for the restriction. Its second point, in footnote 3, that the chain is weak, is disputed: on the same page Ibn Ḥajar notes only that Abū Munīb's name is not known (al-ʿIjlī calls him trustworthy) and that ʿAbd al-Raḥmān ibn Thābit ibn Thawbān's reliability is disputed, and he adds a mursal witness with a good chain; elsewhere he calls Abū Dāwūd's version from this chain «بسند حسن», and al-Dhahabī, Ibn Taymiyya and al-ʿIrāqī accept it. Al-Bukhārī cites part of it, without 'with the sword', under «ويذكر». See the note on footnote 3.",
+   "original_proposal": "**C-144** · severity 2 · application · note 56 (rd-sword-expired)  \n*Items: I1305*\n\n- **Problem:** The letter makes two claims: the report was time-bound (no source), and, in fn 3, «وإسناده ضعيف». The note answers only the first. On the page it cites, Ibn Ḥajar (Fatḥ 6/98, https://shamela.ws/book/1673/3292) says «وأبو منيب لا يعرف اسمه. وفي الإسناد عبد الرحمن بن ثابت بن ثوبان مختلف في توثيقه، وله شاهد مرسل بإسناد حسن». Agent 3's 'one narrator is unknown' mistranslates «لا يعرف اسمه», which says only that his name is not known, not that he is an unknown narrator. Al-Bukhārī gives only part of it, without 'with the sword', under «ويذكر».\n- **Now:** and the letter gives no source for the restriction.\n- **Proposed:** and the letter gives no source for the restriction. Its second point, in footnote 3, that the chain is weak, is a separate question with some support: on the same page Ibn Ḥajar notes that Abū Munīb's name is not known and that ʿAbd al-Raḥmān ibn Thābit ibn Thawbān's reliability is disputed, though a mursal report with a good chain supports it; al-Bukhārī cites part of it, without 'with the sword', in the weakened form «ويذكر». The grading is disputed (see the note on footnote 3).",
+   "evidence": [
+    {
+     "text": "وأبو منيب لا يعرف اسمه. وفي الإسناد عبد الرحمن بن ثابت بن ثوبان مختلف في توثيقه، وله شاهد مرسل بإسناد حسن",
+     "url": "https://shamela.ws/book/1673/3292"
+    },
+    {
+     "text": "وأبو منيب الجرشي قال العجلي: هو ثقة ... قلت: أبو منيب ذكره ابن حبان في الثقات",
+     "url": "https://shamela.ws/book/14317/4969"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0280",
+   "approved_version": "M-0280.r1",
+   "apply_text": "... (1/155, 8/53, 8/537, 10/53, 10/178, 19/104 (without «بالسيف»), 35/367) and never limits it in time.",
+   "original_proposal": "**M-0280** (I1313, other): Majmūʿ 19/104 (https://shamela.ws/book/7289/9621) has the report without بالسيف (بعثت بين يدي الساعة حتى يعبد الله ...). So the places where Ibn Taymiyya uses the sword wording are six, not seven, unless 'the report' in any wording is meant.",
+   "evidence": [
+    {
+     "text": "بعثت بين يدي الساعة حتى يعبد الله وحده لا شريك له وجعل رزقي تحت ظل رمحي وجعلت الذلة والصغار على من خالف أمري",
+     "url": "https://shamela.ws/book/7289/9621"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0281",
+   "approved_version": "M-0281",
+   "apply_text": "Verified (Majmūʿ 28/270; Iṭrāf 3/612). واستشهد به البخاري is Ibn Taymiyya's statement; what al-Bukhārī actually has is a chainless part of the report in a bāb heading, introduced with ويذكر (weakening form), without 'with the sword' (Fatḥ 6/98 heading). 'The letter's own footnote citation is accurate' is true of the quotation, but the letter's English 'and Bukhari cites it' overstates al-Bukhārī's use.",
+   "original_proposal": "**M-0281** (I1315, speaker): Verified (Majmūʿ 28/270; Iṭrāf 3/612). واستشهد به البخاري is Ibn Taymiyya's statement; what al-Bukhārī actually has is a chainless part of the report in a bāb heading, introduced with ويذكر (weakening form), without 'with the sword' (Fatḥ 6/98 heading). 'The letter's own footnote citation is accurate' is true of the quotation, but the letter's English 'and Bukhari cites it' overstates al-Bukhārī's use.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0282",
+   "approved_version": "M-0282",
+   "apply_text": "See I1305: the note rebuts only the time-restriction, not the letter's grading claim.",
+   "original_proposal": "**M-0282** (I1320, application): See I1305: the note rebuts only the time-restriction, not the letter's grading claim.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

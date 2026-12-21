@@ -1,0 +1,103 @@
+{
+ "note": {
+  "id": "asb-18-29-cut",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s13",
+  "title": "18:29 quoted without its threat clause",
+  "en": [
+   "And say, “The truth [that comes] from your Lord"
+  ],
+  "ar": [
+   "وقل الحق من ربكم"
+  ],
+  "body": "<p><b>The letter stops 18:29 at \"let him disbelieve\"; the verse goes on to the fire prepared for the wrongdoers, and the tafsīr reads the whole as a threat, not a permission.</b> <a class=\"bk\" href=\"https://shamela.ws/book/43/10008\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī, 18/10</a>: <span lang=ar dir=rtl>وليس هذا بإطلاق من الله الكفر لمن شاء، والإيمان لمن أراد، وإنما هو تهديد ووعيد</span> (\"this is not God granting free choice of unbelief to whoever wishes and of belief to whoever wants; it is only a threat and a warning\"), and he names the next words, <span lang=ar dir=rtl>إنا أعتدنا للظالمين نارا</span> (\"We have prepared for the wrongdoers a fire\"), as the proof. Ibn Zayd, same page: <span lang=ar dir=rtl>هذا كله وعيد ليس مصانعة ولا مراشاة ولا تفويضا</span> (\"all of this is a threat; not accommodation, nor indulgence, nor leaving the matter to them\"). Ibn al-Jawzī: <span lang=ar dir=rtl>وإنما هو وعيد وتهديد، وليس بأمر</span> (\"it is a warning and a threat, not a command\"), <a class=\"bk\" href=\"https://shamela.ws/book/2176/469\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/505</a>.</p><p>In fairness: the letter does not claim the verse permits unbelief, and al-Ṭabarī's paraphrase puts the sanction with God in the hereafter, which fits a use against human coercion. What the cut hides is the clause the tafsīr treats as the key to the verse.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 18/10 (on 18:29) (shamela.ws/book/43)",
+   "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/505 (shamela.ws/book/2176)",
+   "(<a href=\"https://shamela.ws/book/43/10008\">al-Ṭabarī 18/10</a>)",
+   "(<a href=\"https://shamela.ws/book/2176/469\">Nawāsikh al-Qurʾān 2/505</a>)"
+  ],
+  "report": "Asbab findings, table row 18:29; asbab-compulsion §2 and Corrections #5",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Verse cut before its threat clause in both versions",
+  "basis": "The Arabic quotes the same portion and ends it with an ellipsis: فمن شاء فليؤمن ومن شاء فليكفر...",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0816",
+   "approved_version": "M-0816.r1",
+   "apply_text": "'al-Ṭabarī, 18/10: «وليس هذا بإطلاق ... وإنما هو تهديد ووعيد» (it follows directly on Ibn ʿAbbās's report «من شاء الله له الإيمان آمن ومن شاء الله له الكفر كفر», and may be al-Ṭabarī's comment or the end of that report). He then cites Mujāhid, «وعيد من الله», and Ibn Zayd, «هذا كله وعيد ليس مصانعة ولا مراشاة ولا تفويضا», each with a chain.'",
+   "original_proposal": "**M-0816** (I3452, speaker): On al-Ṭabarī 18/10 (https://shamela.ws/book/43/10008) the sentence 'وليس هذا بإطلاق ...' stands in the same paragraph as, and directly after, the Ibn ʿAbbās report via ʿAlī b. Abī Ṭalḥa ('من شاء الله له الإيمان آمن ومن شاء الله له الكفر كفر'). It may be al-Ṭabarī's comment or the end of the Ibn ʿAbbās report; the next sentence ('وقد بين أن ذلك كذلك ...') is al-Ṭabarī's. The Ibn ʿAbbās report itself reads the verse as predestination, not threat. Translation correct.",
+   "evidence": [
+    {
+     "text": "عن ابن عباس ... يقول: من شاء الله له الإيمان آمن، ومن شاء الله له الكفر كفر ... وليس هذا بإطلاق من الله الكفر لمن شاء ... عن مجاهد ... قال: وعيد من الله ... قال ابن زيد ... هذا كله وعيد",
+     "url": "https://shamela.ws/book/43/10008"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0817",
+   "approved_version": "M-0817",
+   "apply_text": "مصانعة = flattery/accommodation; مراشاة = coaxing, cajoling (from رشا, to win over with gifts); تفويض = handing the matter over (to them). 'Indulgence' for مراشاة is loose.",
+   "original_proposal": "**M-0817** (I3454, translation): مصانعة = flattery/accommodation; مراشاة = coaxing, cajoling (from رشا, to win over with gifts); تفويض = handing the matter over (to them). 'Indulgence' for مراشاة is loose.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0818",
+   "approved_version": "M-0818",
+   "apply_text": "Nawāsikh 2/505 (https://shamela.ws/book/2176/469): Ibn al-Jawzī answers al-Suddī's claim of abrogation and credits the explanation to others: 'وإنما هو وعيد وتهديد، وليس بأمر (كذلك قال الزجاج وغيره) ولا وجه للنسخ'. He adopts it.",
+   "original_proposal": "**M-0818** (I3455, speaker): Nawāsikh 2/505 (https://shamela.ws/book/2176/469): Ibn al-Jawzī answers al-Suddī's claim of abrogation and credits the explanation to others: 'وإنما هو وعيد وتهديد، وليس بأمر (كذلك قال الزجاج وغيره) ولا وجه للنسخ'. He adopts it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0819",
+   "approved_version": "M-0819",
+   "apply_text": "Book-home link; exact page https://shamela.ws/book/43/10008.",
+   "original_proposal": "**M-0819** (I3458, link): Book-home link; exact page https://shamela.ws/book/43/10008.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0820",
+   "approved_version": "M-0820",
+   "apply_text": "Book-home link; exact page https://shamela.ws/book/2176/469 (ج2 ص505).",
+   "original_proposal": "**M-0820** (I3459, link): Book-home link; exact page https://shamela.ws/book/2176/469 (ج2 ص505).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0821",
+   "approved_version": "M-0821.r1",
+   "apply_text": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+   "original_proposal": "**M-0821** (I3460, other): Raw-HTML duplicate in Sources list (escaped by build.py line 511).",
+   "evidence": [
+    {
+     "text": "data-page-num matches al-Ṭabarī 18/10",
+     "url": "https://shamela.ws/book/43/10008"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0822",
+   "approved_version": "M-0822.r1",
+   "apply_text": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+   "original_proposal": "**M-0822** (I3461, other): Raw-HTML duplicate in Sources list.",
+   "evidence": [
+    {
+     "text": "data-page-num matches Nawāsikh al-Qurʾān 2/505",
+     "url": "https://shamela.ws/book/2176/469"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

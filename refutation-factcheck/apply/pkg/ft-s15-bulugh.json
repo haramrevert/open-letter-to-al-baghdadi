@@ -1,0 +1,108 @@
+{
+ "note": {
+  "id": "ft-s15-bulugh",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s15",
+  "title": "'Not legally responsible': the right term, with the line of adulthood left out",
+  "en": [
+   "These are crimes against innocents who are so young they are not even morally accountable."
+  ],
+  "ar": [
+   "هذه كلها جرائم ضد الأبرياء، لأن هؤلاء الأطفال غير مكلفين"
+  ],
+  "body": "<p><b>The Arabic uses the right term, but neither version says where childhood ends, and in three schools' fatwa views it ends at fifteen lunar years at the latest.</b> The Arabic grounds the charge in <span lang=ar dir=rtl>لأن هؤلاء الأطفال غير مكلفين</span> ('because these children are not legally responsible'). In fiqh the line of responsibility is <i>bulūgh</i>, legal puberty: <span lang=ar dir=rtl>انْتِهَاءُ حَدِّ الصِّغَرِ فِي الإِْنْسَانِ، لِيَكُونَ أَهْلاً لِلتَّكَالِيفِ الشَّرْعِيَّةِ</span> ('the end of minority, at which a person becomes subject to the obligations of the Law'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/4950\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 8/186</a>. The English 'so young they are not even morally accountable' makes age the test. The schools make it puberty.</p><p>Puberty comes with the first natural sign: emission of semen, for girls also menstruation or pregnancy, and pubic hair for the Mālikīs and Ḥanbalīs. With no sign, the Shāfiʿīs, the Ḥanbalīs and Abū Ḥanīfa's two companions put it <span lang=ar dir=rtl>بِتَمَامِ خَمْسَ عَشْرَةَ سَنَةً قَمَرِيَّةً لِلذَّكَرِ وَالأُْنْثَى</span> ('at the completion of fifteen lunar years, for boy and girl alike'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/4962\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 8/192</a>. The Ḥanafī manual, al-Ḥaṣkafī's <i>al-Durr al-mukhtār</i>, gives the same age and adds <span lang=ar dir=rtl>بِهِ يُفْتَى</span> ('this is the view on which fatwas are given'); Ibn ʿĀbidīn records Abū Ḥanīfa's own view, <span lang=ar dir=rtl>حَتَّى يَتِمَّ لَهُ ثَمَانِيَ عَشْرَةَ سَنَةً وَلَهَا سَبْعَ عَشْرَةَ سَنَةً</span> ('until he completes eighteen years and she seventeen'), <a class=\"bk\" href=\"https://shamela.ws/book/21613/3595\" target=\"_blank\" rel=\"noopener\"><i>al-Durr al-mukhtār</i> with <i>Radd al-muḥtār</i> 6/153</a>. The Mālikī well-known view is eighteen (<a class=\"bk\" href=\"https://shamela.ws/book/569/2257\" target=\"_blank\" rel=\"noopener\"><i>Mawāhib al-jalīl</i> 5/59</a>). A recruit of fifteen, or a younger boy who shows a sign, is an adult and legally responsible in three of the four schools' fatwa views, and answerable for fighting and killing.</p><p>Below that line the letter has support, and more than it uses. No manual makes jihad a duty before <i>bulūgh</i>. On executions it is right: Ibn Qudāma says the imam may not kill a captured enemy child who has not reached puberty, <span lang=ar dir=rtl>بغيرِ خلافٍ</span> ('without disagreement'), <a class=\"bk\" href=\"https://shamela.ws/book/6910/6863\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> (al-Turkī ed.) 13/175</a>. But the Shāfiʿī manual lets the commander take boys to war: <span lang=ar dir=rtl>وَأَنْ يَسْتَصْحِبَ الْمُرَاهِقِينَ إِذَا كَانَ فِيهِمْ جَلَادَةٌ وَغَنَاءٌ فِي الْقِتَالِ</span> ('and he may bring along adolescents if they are tough and of use in fighting'), <a class=\"bk\" href=\"https://shamela.ws/book/499/4169\" target=\"_blank\" rel=\"noopener\">al-Nawawī, <i>Rawḍat al-ṭālibīn</i> 10/240</a>; and the adolescent here is still legally a child: <span lang=ar dir=rtl>وَبِهَذَا تَكُونُ الْمُرَاهَقَةُ وَالْبُلُوغُ لَفْظَيْنِ مُتَبَايِنَيْنِ</span> ('so adolescence and puberty are two distinct terms'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/4952\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 8/187</a>. The charge holds against arming young children. Against boys near puberty it fails for the Shāfiʿīs, and boys past it are not children in fiqh at all.</p>",
+  "sources": [
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 8/186, 8/187, 8/192 (shamela.ws/book/11430/4950, /4952, /4962)",
+   "al-Ḥaṣkafī, al-Durr al-mukhtār with Ibn ʿĀbidīn, Radd al-muḥtār 6/153 (shamela.ws/book/21613/3595)",
+   "al-Ḥaṭṭāb, Mawāhib al-jalīl 5/59 (shamela.ws/book/569/2257)",
+   "Ibn Qudāma, al-Mughnī (al-Turkī ed.) 13/175 (shamela.ws/book/6910/6863)",
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/240 (shamela.ws/book/499/4169)"
+  ],
+  "report": "letter-fiqh-terms-dictionary-check.md Part 5 T1, T3, T5, T6 (with R19)",
+  "src": "r4-ft"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Incomplete in both versions: the line between child and adult is never drawn",
+  "basis": "The Arabic «هؤلاء الأطفال غير مكلفين» uses the right term but never states where taklīf begins; the English 'so young they are not even morally accountable' makes age the test, where the schools use puberty or, without a sign, 15 lunar years (three fatwa views).",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0900",
+   "approved_version": "M-0900.r1",
+   "apply_text": "Footnote: 'The age of bulugh is disputed between the schools: fifteen for the Shafi'is, Hanbalis and the Hanafi fatwa (Abu Hanifa himself: eighteen for boys, seventeen for girls); eighteen in the well-known Maliki view (Mawahib al-jalil 5/59). Ibn 'Abidin credits fifteen to \"the three imams\" (Radd al-muhtar 6/153), which the Malikis' own manual does not bear out.'",
+   "original_proposal": "**M-0900** (I3685, consistency): Source tension the note does not mention: Ibn ʿĀbidīn (Radd al-muḥtār 6/153, https://shamela.ws/book/21613/3595) says fifteen is also the view of 'the three imams', while the Mālikī well-known view in Mawāhib al-jalīl 5/59 (https://shamela.ws/book/569/2257) is eighteen. The note follows the Mālikī source on the Mālikīs, which is right (a school's own manual over an outsider's report).",
+   "evidence": [
+    {
+     "text": "Ibn 'Abidin, Radd al-muhtar 6/153",
+     "url": "https://shamela.ws/book/21613/3595"
+    },
+    {
+     "text": "al-Hattab, Mawahib al-jalil 5/59",
+     "url": "https://shamela.ws/book/569/2257"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0901",
+   "approved_version": "M-0901",
+   "apply_text": "غير مكلفين = 'not legally obligated / not subject to the Law's obligations' (taklīf). 'Not legally responsible' is right. The letter's English 'not even morally accountable' turns a legal status into a moral one, which the note notices only as 'makes age the test'.",
+   "original_proposal": "**M-0901** (I3686, translation): غير مكلفين = 'not legally obligated / not subject to the Law's obligations' (taklīf). 'Not legally responsible' is right. The letter's English 'not even morally accountable' turns a legal status into a moral one, which the note notices only as 'makes age the test'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0902",
+   "approved_version": "M-0902",
+   "apply_text": "The definition is from al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern, 20th c.); it is accurate, but the classical lexicon says the same and could carry it: Lisān al-ʿArab 8/420 (https://shamela.ws/book/1687/4268): 'وبلغ الغلام: احتلم، كأنه بلغ وقت الكتاب عليه والتكليف، وكذلك بلغت الجارية'.",
+   "original_proposal": "**M-0902** (I3687, lexicon): The definition is from al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern, 20th c.); it is accurate, but the classical lexicon says the same and could carry it: Lisān al-ʿArab 8/420 (https://shamela.ws/book/1687/4268): 'وبلغ الغلام: احتلم، كأنه بلغ وقت الكتاب عليه والتكليف، وكذلك بلغت الجارية'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0903",
+   "approved_version": "M-0903.r1",
+   "apply_text": "Replace 'No manual makes jihad a duty before bulūgh.' with: 'No manual read makes jihad a duty before bulūgh. Ibn Qudāma lists it among the conditions of the duty, ويشترط لوجوب الجهاد سبعة شروط؛ الإسلام، والبلوغ، والعقل ... and cites Ibn ʿUmar: عرضت على رسول الله يوم أحد وأنا ابن أربع عشرة، فلم يجزني في المقاتلة (\"I was presented to the Messenger of God on the day of Uḥud at fourteen, and he did not let me fight\"), al-Mughnī 13/8 (shamela.ws/book/6910/6696).'",
+   "original_proposal": "**M-0903** (I3700, other): Universal negative ('No manual makes jihad a duty before bulūgh') with no citation. True as far as checked, and al-Mughnī 13/175's matn makes the same line for killing; a citation of a manual listing bulūgh among the conditions of the duty of jihad would carry it.",
+   "evidence": [
+    {
+     "text": "ويشترط لوجوب الجهاد سبعة شروط؛ الإسلام، والبلوغ، والعقل ... وقد روى ابن عمر، قال: عرضت على رسول الله يوم أحد وأنا ابن أربع عشرة، فلم يجزنى في المقاتلة. متفق عليه",
+     "url": "https://shamela.ws/book/6910/6696"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0904",
+   "approved_version": "M-0904.r1",
+   "apply_text": "After بغير خلاف add: Ibn Qudama's reasons are the agreed hadith banning the killing of women and children, and ولأن الصبي يصير رقيقا بنفس السبي، ففي قتله إتلاف المال ('because the boy becomes a slave by the capture itself, so killing him destroys property'). Who counts as a boy is set by al-Khiraqi's matn, which Ibn Qudama explains: لم يقتل من لم يحتلم، أو ينبت، أو يبلغ خمس عشرة سنة ('one who has not had an emission, grown [pubic] hair or reached fifteen is not killed'), so a boy past any of these may be. Fifteen is the Hanbali age; the age of bulugh is disputed between the schools (see the bulugh footnote). Ibn Qudama's 'without disagreement' is his claim.",
+   "original_proposal": "**M-0904** (I3701, application): Verified (al-Mughnī 13/175, https://shamela.ws/book/6910/6863): 'لم يجز أن يقتل صبيا [لم يبلغ]، بغير خلاف'. Ibn Qudāma's reasons are the prohibition hadith and that a captured child 'becomes a slave by capture, so killing him destroys property'. The matn also sets the test: a boy who has had an emission, grown pubic hair or reached fifteen may be killed. Both points cut against reading this as a principle of child innocence.",
+   "evidence": [
+    {
+     "text": "مسألة؛ قال: (وإذا فتح حصن، لم يقتل من لم يحتلم، أو ينبت، أو يبلغ خمس عشرة سنة) وجملة ذلك أن الإمام إذا ظفر بالكفار، لم يجز أن يقتل صبيا [لم يبلغ] ، بغير خلاف ... ولأن الصبى يصير رقيقا بنفس السبى، ففى قتله إتلاف المال",
+     "url": "https://shamela.ws/book/6910/6863"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0905",
+   "approved_version": "M-0905",
+   "apply_text": "Rawḍat al-ṭālibīn 10/240 (https://shamela.ws/book/499/4169): the passage is 'يجوز الاستعانة بالعبد إذا أذن سيده، وأن يستصحب المراهقين إذا كان فيهم جلادة وغناء في القتال، وكذا لمصلحة سقي الماء ومداواة الجرحى'. 'Of use in fighting' fits; 'lets the commander take boys to war' is right. Speaker is al-Nawawī.",
+   "original_proposal": "**M-0905** (I3702, application): Rawḍat al-ṭālibīn 10/240 (https://shamela.ws/book/499/4169): the passage is 'يجوز الاستعانة بالعبد إذا أذن سيده، وأن يستصحب المراهقين إذا كان فيهم جلادة وغناء في القتال، وكذا لمصلحة سقي الماء ومداواة الجرحى'. 'Of use in fighting' fits; 'lets the commander take boys to war' is right. Speaker is al-Nawawī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0906",
+   "approved_version": "M-0906",
+   "apply_text": "This note uses the al-Turkī edition of al-Mughnī (Shamela 6910); rd-forced-marriage uses Maktabat al-Qāhira (8463). Both fine; volumes differ between them, which may confuse readers.",
+   "original_proposal": "**M-0906** (I3709, link): This note uses the al-Turkī edition of al-Mughnī (Shamela 6910); rd-forced-marriage uses Maktabat al-Qāhira (8463). Both fine; volumes differ between them, which may confuse readers.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "asb-10-99",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s13",
+  "title": "10:99: not abrogated, as the letter implies",
+  "en": [
+   "Would you then compel people until they are believers?"
+  ],
+  "ar": [
+   "أفأنت تكره الناس حتى يكونوا مؤمنين"
+  ],
+  "body": "<p><b>The leading naskh author is on the letter's side for 10:99, though the tafsīr reads the verse as about predestination.</b> Ibn al-Jawzī rejects Muqātil b. Sulaymān's claim that the sword verse abrogated it: <span lang=ar dir=rtl>والصحيح أنها محكمة</span> (\"the correct view is that it is in force\"), because <span lang=ar dir=rtl>الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل</span> (\"faith is not valid under compulsion, being an act of the heart; compulsion can only be conceived over utterance, not over the mind\"), <a class=\"bk\" href=\"https://shamela.ws/book/2176/444\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/479</a>. The printed word is <span lang=ar dir=rtl>العقل</span> (\"the mind\"); it may be a misprint for <span lang=ar dir=rtl>العقد</span> (\"conviction\"). The editor adds that most authors on abrogation did not even raise the claim for 10:99: «<span lang=ar dir=rtl>ولم يتعرض لدعوى النسخ هنا معظم من ألف في النسخ</span>» (\"most who wrote on abrogation did not address the claim of abrogation here\"), same page.</p><p>His reasoning concerns belief only: compulsion can reach the tongue, and he says nothing here against compelling a profession, so the verse, read his way, does not settle that question. al-Qurṭubī gives Ibn ʿAbbās's reading: God told Mohammed <span lang=ar dir=rtl>أنه لا يؤمن إلا من سبقت له السعادة في الذكر الأول</span> (\"that none believes except one for whom felicity was decreed beforehand in the First Record\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/3327\" target=\"_blank\" rel=\"noopener\">8/385</a>.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/2176/444\">Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/479</a>",
+   "<a href=\"https://shamela.ws/book/20855/3327\">al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān 8/385</a>"
+  ],
+  "report": "Asbab findings, table row 10:99; asbab-compulsion §2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Defensible in both versions; the verse concerns belief, not profession",
+  "basis": "Both versions cite 10:99 without comment; the non-abrogation it presupposes is Ibn al-Jawzī's view.",
+  "redline": []
+ }
+}

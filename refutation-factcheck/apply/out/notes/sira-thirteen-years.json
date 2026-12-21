@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "sira-thirteen-years",
+  "cat": "sira",
+  "severity": 1,
+  "section": "s8",
+  "title": "\"Murder\" in Mecca: thinly attested",
+  "en": [
+   "These two verses were revealed after the Prophet ﷺ and his companions suffered torture, murder, and persecution for thirteen years"
+  ],
+  "ar": [
+   "وهاتان الآيتان نزلتا بعد ثلاثة عشر عاما"
+  ],
+  "body": "<p><b>Torture in Mecca is well attested; killing is recorded for very few named people, and the standard case rests on a <i>mursal</i>.</b> Ibn Saʿd, <a class=\"bk\" href=\"https://shamela.ws/book/1686/854\" target=\"_blank\" rel=\"noopener\"><i>al-Ṭabaqāt</i> 3/176</a>, on Sumayya: <span lang=ar dir=rtl>طعنها فقتلها فهي أول شهيد استشهد في الإسلام</span> ('he stabbed her and killed her; she was the first martyr in Islam'), from Mujāhid, a Successor, so <i>mursal</i>, as also in <a class=\"bk\" href=\"https://shamela.ws/book/333/43949\" target=\"_blank\" rel=\"noopener\">Ibn Abī Shayba no. 38515</a> (same chain). Torture of Bilāl and others is on the same page of Ibn Saʿd.</p><p>So the word 'murder' is defensible. A picture of thirteen years of killing is not what these sources record.</p><p><b>The dating itself is right.</b> Ibn ʿAbbās ties 22:39 to Mohammed's departure from Mecca: <span lang=ar dir=rtl>وهي أول آية نزلت</span> (\"and it is the first verse revealed [on fighting]\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/10665\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 18/644</a>. Ibn al-Qayyim likewise has Mohammed preach <span lang=ar dir=rtl>بضع عشرة سنة بمكة</span> (\"ten-odd years in Mecca\") before he was permitted to fight (<a class=\"bk\" href=\"https://shamela.ws/book/21713/1970\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 5/82</a>). Abū al-ʿĀliya claims \"first\" for 2:190 instead (al-Suyūṭī, <a class=\"bk\" href=\"https://shamela.ws/book/11728/92\" target=\"_blank\" rel=\"noopener\"><i>al-Itqān</i> 1/99</a>), but both place the permission after the Hijra.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1686/854\">Ibn Saʿd, al-Ṭabaqāt 3/176</a>",
+   "<a href=\"https://shamela.ws/book/333/43949\">Ibn Abī Shayba, al-Muṣannaf no. 38515</a>",
+   "<a href=\"https://shamela.ws/book/43/10665\">al-Ṭabarī, Jāmiʿ al-bayān 18/644 (on 22:39)</a>",
+   "<a href=\"https://shamela.ws/book/21713/1970\">Ibn al-Qayyim, Zād al-maʿād 5/82</a>",
+   "<a href=\"https://shamela.ws/book/11728/92\">al-Suyūṭī, al-Itqān 1/99</a>"
+  ],
+  "report": "Audit Part C, Finding 3(a)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic says the same: بعد ثلاثة عشر عاما من التعذيب والقتل والاضطهاد.",
+  "verdict_line": "Overstated in both versions",
+  "redline": []
+ }
+}

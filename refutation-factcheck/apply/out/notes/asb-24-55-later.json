@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "asb-24-55-later",
+  "cat": "asbab",
+  "severity": 2,
+  "section": "s2",
+  "title": "24:55: the mufassirūn did apply it to later ages",
+  "en": [
+   "as applying to an event that has occurred 1400 years after the verse was revealed",
+   "he should have said: ‘this is of God’s promise’"
+  ],
+  "ar": [
+   "على حدث حصل بعد ١٤٠٠ عام من نزول القرآن",
+   "كان عليه أن يقول"
+  ],
+  "body": "<p><b>As a rule, \"a verse may not be applied specifically to an event 1400 years later\" (Arabic <span lang=ar dir=rtl>بشكل خاص</span>) is only partly borne out by the tafsīr of this very verse, which carries the promise forward to later ages and, in places, to particular later events. The letter's narrower objection, that no group may name itself <i>the</i> fulfilment, is defensible.</b> The English \"a specific verse\" misplaces <span lang=ar dir=rtl>بشكل خاص</span>, which qualifies the applying, not the verse.</p><p>The occasion is the early Medinan fear: <span lang=ar dir=rtl>رمتهم العرب عن قوس واحدة</span> (\"the Arabs united against them as one [lit. shot at them from a single bow]\"), Ubayy b. Kaʿb in <a class=\"bk\" href=\"https://shamela.ws/book/11314/325\" target=\"_blank\" rel=\"noopener\">al-Wāḥidī p. 328</a>. The mufassirūn carry it past that moment. Abū al-ʿĀliya, in <a class=\"bk\" href=\"https://shamela.ws/book/43/10929\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 19/209</a>, says God later brought the fear back, and a transmitter names the occasion: <span lang=ar dir=rtl>بقتلهم عثمان بن عفان</span> (\"by their killing of ʿUthmān\"). Ibn Kathīr, after listing the conquests to al-Andalus and China: <span lang=ar dir=rtl>فها نحن نتقلب فيما وعدنا الله ورسوله</span> (\"here we are, enjoying what God and his Messenger promised us\"), <a class=\"bk\" href=\"https://shamela.ws/book/23604/2519\" target=\"_blank\" rel=\"noopener\">6/71</a>. Of the twelve just caliphs he says four came in succession, then some after a gap, and some may remain: «<span lang=ar dir=rtl>وقد وجد منهم أربعة على الولاء ... ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله، ثم قد يوجد منهم من بقي في الوقت الذي يعلمه الله تعالى. ومنهم المهدي</span>» (\"four of them have come in succession ... then after them there was a gap, then some of them came, as God willed, then some who remain may come at the time God knows. Among them is the Mahdī\"), <a class=\"bk\" href=\"https://shamela.ws/book/23604/2520\" target=\"_blank\" rel=\"noopener\">6/72</a>.</p><p>What none of them does is name a later claimant as the fulfilment: Ibn Kathīr counts some unnamed later rulers among the twelve, and names only the first four and, in prospect, the Mahdī. That supports the letter's \"this is <i>of</i> God's promise\", which is an argument about conditions, not about dates.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11314/325\">al-Wāḥidī, Asbāb nuzūl al-Qurʾān p. 328</a>",
+   "<a href=\"https://shamela.ws/book/43/10929\">al-Ṭabarī, Jāmiʿ al-bayān 19/209 (on 24:55)</a>",
+   "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) <a href=\"https://shamela.ws/book/23604/2519\">6/71</a>, <a href=\"https://shamela.ws/book/23604/2520\">6/72</a>"
+  ],
+  "report": "Asbab findings, table row 24:55; asbab-compulsion §5 and Corrections #7",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Rule overstated in both versions; the narrower point holds",
+  "basis": "The Arabic states the same rule (لكن لا يجوز أن تحمل آية ... على حدث حصل بعد ١٤٠٠ عام) and the same \"هذا من وعد الله\".",
+  "redline": []
+ }
+}

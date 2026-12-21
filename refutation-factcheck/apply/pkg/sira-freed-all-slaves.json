@@ -1,0 +1,79 @@
+{
+ "note": {
+  "id": "sira-freed-all-slaves",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s12",
+  "title": "\"Freed all ... given to him\": Shīrīn, Māriya, Rayḥāna",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him"
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له"
+  ],
+  "body": "<p><b>The sīra, including the author the letter cites, records slaves given to Mohammed who were passed on, not freed, and captives sold.</b> Ibn Kathīr, <a class=\"bk\" href=\"https://shamela.ws/book/930/2378\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 4/600</a>: <span lang=ar dir=rtl>كَانَت لَهُ عَلَيْهِ السَّلَام سُرِّيَّتَانِ؛ إِحْدَاهُمَا مَارِيَةُ ... وَأهْدى مَعهَا أُخْتهَا شيرين ... وَغُلَامًا خَصِيًّا ... وَأَمَّا أُخْتهَا شيرين فَوَهَبَهَا رَسُولُ اللَّهِ ... لِحَسَّانَ بْنِ ثَابِتٍ</span> ('he had two concubines; one was Māriya ... [the ruler of Alexandria] sent her sister Shīrīn with her ... and a castrated slave boy ... as for Shīrīn, the messenger of God gave her to Ḥassān ibn Thābit').</p><p>Ibn Isḥāq (<a class=\"bk\" href=\"https://shamela.ws/book/23833/982\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/245</a>): captive Qurayẓa women were taken to Najd <span lang=ar dir=rtl>فَابْتَاعَ لَهُمْ بِهَا خَيْلًا وَسِلَاحًا</span> ('and he bought horses and weapons with them').</p><p><i>Al-Bidāya</i> (Dār al-Fikr) adds Umm Qirfa's daughter, whom he asked of Salama ibn al-Akwaʿ and <span lang=ar dir=rtl>فوهبها رسول الله لخاله حزن بن أبي وهب</span> ('the Messenger of God gave her to his uncle Ḥazn ibn Abī Wahb'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1631\" target=\"_blank\" rel=\"noopener\">5/218</a>, and Midʿam, a slave given to him who <span lang=ar dir=rtl>قتل في حياة النبي صلى الله عليه وسلم</span> ('was killed in the Prophet's lifetime'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1732\" target=\"_blank\" rel=\"noopener\">5/319</a>. A slave given away is not a slave freed. On Rayḥāna the reports differ: Ibn Isḥāq has her in his ownership at his death, while Ibn Kathīr also reports that Rayḥāna of Qurayẓa <span lang=ar dir=rtl>أسلمت ثم أعتقها فلحقت بأهلها</span> ('became Muslim, then he freed her and she joined her people'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1705\" target=\"_blank\" rel=\"noopener\">5/292</a>.</p><p>Best defence: he left no slave to be inherited (<a class=\"bk\" href=\"https://shamela.ws/book/1681/4335\" target=\"_blank\" rel=\"noopener\">al-Bukhārī 2739</a>), and Māriya became free at his death as <i>umm walad</i>. That supports 'no slaves at death', not 'freed all ... given to him'.</p>",
+  "sources": [
+   "Ibn Kathīr, al-Sīra al-nabawiyya 4/600 (shamela.ws/book/930/2378)",
+   "Ibn Hishām 2/245 (shamela.ws/book/23833/982)",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (Dār al-Fikr 1986) 5/218, 5/292, 5/319 (OpenITI Shamela0023708)"
+  ],
+  "report": "Audit Part C, Finding 7",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic says the same: أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له.",
+  "verdict_line": "Wrong in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-289",
+   "approved_version": "C-289",
+   "apply_text": "· severity 2 · application · note 157 (sira-freed-all-slaves), third paragraph  \n*Items: I3323*\n\n- **Problem:** Ṣaḥīḥ Muslim 1755 (https://shamela.ws/book/1727/4513): Mohammed asked Salama for the Fazārī captive girl, «فبعث بها رسول الله ... إلى أهل مكة. ففدى بها ناسا من المسلمين، كانوا أسروا بمكة». Al-Bidāya 5/218 (Ibn Kathīr's own summary, no chain) has her given to his uncle Ḥazn. The Ṣaḥīḥ is the stronger source; either way she was not freed. The sources line says 'Dār al-Fikr 1986' but the link is the al-Saʿāda print (same pagination).\n- **Now:** Al-Bidāya (Dār al-Fikr) adds Umm Qirfa's daughter, whom he asked of Salama ibn al-Akwaʿ and فوهبها رسول الله لخاله حزن بن أبي وهب ('the Messenger of God gave her to his uncle Ḥazn ibn Abī Wahb'), 5/218,\n- **Proposed:** Muslim no. 1755: he asked Salama ibn al-Akwaʿ for a captive girl and فبعث بها ... إلى أهل مكة. ففدى بها ناسا من المسلمين ('sent her to the people of Mecca and ransomed Muslims with her') (https://shamela.ws/book/1727/4513); al-Bidāya 5/218 names her as Umm Qirfa's daughter and has her given to his uncle Ḥazn instead,",
+   "original_proposal": "**C-289** · severity 2 · application · note 157 (sira-freed-all-slaves), third paragraph  \n*Items: I3323*\n\n- **Problem:** Ṣaḥīḥ Muslim 1755 (https://shamela.ws/book/1727/4513): Mohammed asked Salama for the Fazārī captive girl, «فبعث بها رسول الله ... إلى أهل مكة. ففدى بها ناسا من المسلمين، كانوا أسروا بمكة». Al-Bidāya 5/218 (Ibn Kathīr's own summary, no chain) has her given to his uncle Ḥazn. The Ṣaḥīḥ is the stronger source; either way she was not freed. The sources line says 'Dār al-Fikr 1986' but the link is the al-Saʿāda print (same pagination).\n- **Now:** Al-Bidāya (Dār al-Fikr) adds Umm Qirfa's daughter, whom he asked of Salama ibn al-Akwaʿ and فوهبها رسول الله لخاله حزن بن أبي وهب ('the Messenger of God gave her to his uncle Ḥazn ibn Abī Wahb'), 5/218,\n- **Proposed:** Muslim no. 1755: he asked Salama ibn al-Akwaʿ for a captive girl and فبعث بها ... إلى أهل مكة. ففدى بها ناسا من المسلمين ('sent her to the people of Mecca and ransomed Muslims with her') (https://shamela.ws/book/1727/4513); al-Bidāya 5/218 names her as Umm Qirfa's daughter and has her given to his uncle Ḥazn instead,",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-290",
+   "approved_version": "C-290",
+   "apply_text": "· severity 2 · symmetry · note 157 (sira-freed-all-slaves), 'Best defence'  \n*Items: I3330*\n\n- **Problem:** The strongest classical defence is left out: Ibn Ḥajar on al-Bukhārī 2739, Fatḥ al-Bārī 5/360 (https://shamela.ws/book/1673/3142): «وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه». His generalisation does not account for slaves given away or exchanged, which the note can say.\n- **Now:** That supports 'no slaves at death', not 'freed all ... given to him'.\n- **Proposed:** That supports 'no slaves at death', not 'freed all ... given to him'. Ibn Ḥajar goes further and reads the hadith as showing that every slave of his named in the reports either died or was freed (Fatḥ al-Bārī 5/360, https://shamela.ws/book/1673/3142); that leaves out the slaves he gave away or exchanged, such as Shīrīn and the Fazārī captive.",
+   "original_proposal": "**C-290** · severity 2 · symmetry · note 157 (sira-freed-all-slaves), 'Best defence'  \n*Items: I3330*\n\n- **Problem:** The strongest classical defence is left out: Ibn Ḥajar on al-Bukhārī 2739, Fatḥ al-Bārī 5/360 (https://shamela.ws/book/1673/3142): «وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه». His generalisation does not account for slaves given away or exchanged, which the note can say.\n- **Now:** That supports 'no slaves at death', not 'freed all ... given to him'.\n- **Proposed:** That supports 'no slaves at death', not 'freed all ... given to him'. Ibn Ḥajar goes further and reads the hadith as showing that every slave of his named in the reports either died or was freed (Fatḥ al-Bārī 5/360, https://shamela.ws/book/1673/3142); that leaves out the slaves he gave away or exchanged, such as Shīrīn and the Fazārī captive.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0777",
+   "approved_version": "M-0777",
+   "apply_text": "«سبايا» is captives (women and children), not specifically women.",
+   "original_proposal": "**M-0777** (I3322, translation): «سبايا» is captives (women and children), not specifically women.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0778",
+   "approved_version": "M-0778",
+   "apply_text": "Checked on the page: 5/292 (Saʿāda, https://shamela.ws/book/23708/1705) does read «وريحانة بنت (١) شمعون القرظية أسلمت ثم أعتقها فلحقت بأهلها» (Agent 2's 'wrong page / wording differs' is mistaken). The editor's margin says 'bint Shamʿūn' is an error. But note 157 says only 'the reports differ', while note 160 says al-Wāqidī calls the freeing report the firmer (5/305, https://shamela.ws/book/23708/1718). The two notes should give the same picture.",
+   "original_proposal": "**M-0778** (I3326, consistency): Checked on the page: 5/292 (Saʿāda, https://shamela.ws/book/23708/1705) does read «وريحانة بنت (١) شمعون القرظية أسلمت ثم أعتقها فلحقت بأهلها» (Agent 2's 'wrong page / wording differs' is mistaken). The editor's margin says 'bint Shamʿūn' is an error. But note 157 says only 'the reports differ', while note 160 says al-Wāqidī calls the freeing report the firmer (5/305, https://shamela.ws/book/23708/1718). The two notes should give the same picture.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0779",
+   "approved_version": "M-0779",
+   "apply_text": "Give both numberings.",
+   "original_proposal": "**M-0779** (I3327, link): Give both numberings.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0780",
+   "approved_version": "M-0780",
+   "apply_text": "Shamela 23708 is the al-Saʿāda print (Dār al-Fikr reprints its pagination); 5/292 is correct.",
+   "original_proposal": "**M-0780** (I3333, link): Shamela 23708 is the al-Saʿāda print (Dār al-Fikr reprints its pagination); 5/292 is correct.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

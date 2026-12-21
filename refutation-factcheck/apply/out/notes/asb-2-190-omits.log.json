@@ -1,0 +1,82 @@
+[
+ {
+  "id": "C-181",
+  "status": "applied",
+  "detail": "lede and 4th paragraph: first reading is the letter's rule as an abrogated stage; 'as the rule in force'"
+ },
+ {
+  "id": "C-182.r1",
+  "status": "applied",
+  "detail": "ʿUmar's report (women, children, monks), 3/562 'ومن لم ينصب لك الحرب منهم', al-Ṭabarī's gloss with أموال وخول reason"
+ },
+ {
+  "id": "C-183",
+  "status": "conflict",
+  "detail": "overlaps M-0429.r1 on the ʿAbduh sentence: Mujāhid/al-Thawrī parts applied, ʿAbduh sentence taken from M-0429.r1 (revision wins); the requested addition in note cmp-s8-fitna is outside this note and was not made here"
+ },
+ {
+  "id": "C-184.r1",
+  "status": "applied",
+  "detail": "al-Naḥḥās p. 107 with Ibn ʿAbbās 'ولا من ألقى إليكم السلم وكف يده'; source linked 13073/62"
+ },
+ {
+  "id": "M-0425",
+  "status": "applied",
+  "detail": "lede now quotes the letter's own words instead of the paraphrase"
+ },
+ {
+  "id": "M-0426.r1",
+  "status": "applied",
+  "detail": "wrong_in basis replaced"
+ },
+ {
+  "id": "M-0427",
+  "status": "applied",
+  "detail": "3/563 link placed after the حتى ينيبوا quote"
+ },
+ {
+  "id": "M-0428",
+  "status": "applied",
+  "detail": "Sharḥ al-Siyar labelled p. 187 (no volume)"
+ },
+ {
+  "id": "M-0429.r1",
+  "status": "applied",
+  "detail": "al-Manār step: 2/168 unmarked (Riḍā's write-up), ʿAbduh's marked passage from 2/172, quote on 2/173; all linked"
+ },
+ {
+  "id": "M-0430",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0431",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0432",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0434",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0435",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0436",
+  "status": "applied",
+  "detail": "sources rewritten as page-linked HTML anchors, raw entries merged"
+ },
+ {
+  "id": "M-0433",
+  "status": "applied",
+  "detail": "raw source merged; «أمر فيها» linked to 3/561 (43/1696)"
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "note": {
+  "id": "cmp-s12-sabaya",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s12",
+  "title": "Sabaya (war captives) rendered \"concubines\"",
+  "en": [
+   "you have taken women as concubines"
+  ],
+  "ar": [
+   "واتخذتم من النساء سبايا"
+  ],
+  "body": "<p>The two versions name different acts. <a class=\"bk\" href=\"https://shamela.ws/book/1687/7491\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>السبي والسباء: الأسر … من نسوة سبايا</span> (\"sabi: taking captive... women captives are sabaya\"). A concubine is a <span lang=ar dir=rtl>سُرّيّة</span>: <span lang=ar dir=rtl>والسرية: الجارية المتخذة للملك والجماع</span> (\"a slave woman kept as property and for intercourse\").</p><p>The Arabic names the act of enslavement by capture in war, which is the classical route into slavery and the act the Qur'an and the fiqh manuals regulate. The English names a later domestic and sexual status. The Arabic reader is told ISIS took captives; the English reader is told ISIS took concubines. Neither version tells the reader that the classical law permitted both: <a class=\"bk\" href=\"https://shamela.ws/book/1727/3535\" target=\"_blank\" rel=\"noopener\">Muslim no. 1456</a> reports that when Companions hesitated to have intercourse with captive women (<span lang=ar dir=rtl>سبايا</span>) whose husbands were alive, Q 4:24 made them lawful once their waiting period was over.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 14/367 (s-b-y); 4/358 (s-r-r)",
+   "Muslim no. 1456 (shamela.ws/book/1727/3535)",
+   "Letter §12 (AR p. 20)"
+  ],
+  "report": "Comparison T1 #22; Comparison T2 (سبايا / سُرّيّة); Audit A, Finding 10",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says واتخذتم من النساء سبايا ('war captives'); the English names a different status.",
+  "verdict_line": "Wrong in the English only: the Arabic says «سبايا», war captives",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "concubines",
+    "fix": "war captives (sabaya)"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-291",
+   "approved_version": "C-291.r1",
+   "apply_text": "As proposed: 'The English narrows the Arabic.' plus the Lisan 14/367 sentence; 'Wrong in the English only' stays; severity 3 -> 2. Keep C-292.r1's Awtas text unchanged in the same note.",
+   "original_proposal": "**C-291** · severity 2 · verdict · note 158 (cmp-s12-sabaya), first and second paragraphs  \n*Items: I3334*\n\n- **Problem:** Severity 3 and 'different acts' overstate. Lisān 14/367 (https://shamela.ws/book/1687/7491), on the very root: «ابن الأعرابي: سبى غير مهموز إذا ملك، وسبى إذا تمتع بجاريته شبابها كله» ('sabā: when he owns; sabā: when he enjoys his slave girl all her youth'). Capture brought ownership, and ownership brought intercourse; the letter's Arabic also speaks of «الفحشاء». So 'concubines' narrows سبايا but does not name a different act. Agent 3's claim that الفحشاء implies sexual use is not taken: in the letter it attaches to the resumption of slavery as such.\n- **Now:** The two versions name different acts. | The Arabic reader is told ISIS took captives; the English reader is told ISIS took concubines.\n- **Proposed:** The English narrows the Arabic. | سبايا are women taken captive, and in the classical law capture brought ownership and with it the right of intercourse; Ibn al-Aʿrābī, in Lisān al-ʿArab 14/367, gives both senses of the verb: سبى ... إذا ملك، وسبى إذا تمتع بجاريته شبابها كله ('to own; and to enjoy one's slave girl all her youth'). 'Concubines' names one use of the captives; 'war captives' is the exact rendering. Severity 3 -> 2.",
+   "evidence": [
+    {
+     "text": "Lisan 14/367: «ابن الأعرابي: سبى غير مهموز إذا ملك، وسبى إذا تمتع بجاريته شبابها كله»",
+     "url": "https://shamela.ws/book/1687/7491"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-292",
+   "approved_version": "C-292.r1",
+   "apply_text": "Q 4:24 made them lawful once their waiting period was over, and Mohammed set only one condition: «لا توطأ حامل حتى تضع، ولا غير ذات حمل حتى تحيض حيضة» ('no pregnant woman is to be had until she gives birth, nor one not pregnant until she has had one menstrual cycle'), Abu Dawud 2157. The Awtas captives were idolaters, and no report says they converted. Most of the schools forbid intercourse with a captive who has no scripture until she becomes Muslim; to fit the hadith to that rule al-Nawawi reads the Awtas women as having converted, and says why: «فيؤول هذا الحديث وشبهه على أنهن أسلمن وهذا التأويل لا بد منه» ('so this hadith and its like are interpreted as their having become Muslim, and this interpretation is unavoidable'), Sharh Muslim 10/36. That is a ta'wil made to save the school's rule, not a report. Ahmad, asked the same question, said «لا أدري، أكانوا أسلموا أم لا» ('I do not know whether they had become Muslim or not'). Ibn al-Qayyim takes the hadith at its word: «وكان أكثر سبايا الصحابة في عصر النبي من العرب، وكانوا يطؤوهن بإذن النبي، ولم يشترط في الوطء غير استبرائهن، لم يشترط إسلامهن، وتأخير البيان عن وقت الحاجة لا يجوز» ('most of the Companions' captives in Mohammed's time were Arabs, and they had intercourse with them with his permission; he set no condition but the waiting cycle and did not require them to be Muslim, and delaying a needed clarification is not allowed'), and rejects Ibn ʿAbd al-Barr's claim that Q 2:221 abrogated it as «في غاية الضعف», since that verse is about marriage (Tahdhib Sunan Abi Dawud 1/478); and again: «فجوز وطأهن بعد الاستبراء ولم يشترط الإسلام» ('he allowed intercourse with them after the waiting cycle and did not require Islam'), Ahkam ahl al-dhimma 1/23. Ibn al-Qayyim says the same in Zad al-maʿad 3/134: «ولم يكونوا يتوقفون في وطء سبايا العرب على الإسلام، بل كانوا يطؤونهن بعد الاستبراء، وأباح الله لهم ذلك ولم يشترط الإسلام» ('they did not wait for the Arab captives to become Muslim before intercourse; they had intercourse with them after the waiting cycle, God allowed it and did not require Islam'). Ibn Taymiyya: «الصحابة سبوا العربيات والوثنيات ووطئوهن» ('the Companions took Arab and idolater women captive and had intercourse with them'); he reports that the four imams hold this was only after conversion (Majmuʿ al-fatawa 31/382), but records the dissent: «وحكي عن أبي ثور أنه قال: يباح وطء الإماء بملك اليمين على أي دين كن» ('Abu Thawr is reported to have said intercourse with slave women by right of possession is lawful whatever their religion'), and concludes «فقد تبين أن في وطء الأمة الوثنية نزاعا» ('so it is clear that intercourse with an idolater slave woman is disputed'), 32/182-183. Among the Successors, Ibn al-Mundhir lists those who allowed intercourse with a Magian slave woman: «وأباحت طائفة وطأها بملك اليمين، وممن أباح ذلك: طاوس. وحكي ذلك عن عطاء، وعمرو بن دينار» ('a group allowed it by right of possession, among them Tawus; it is also reported from ʿAta' and ʿAmr b. Dinar'), with Saʿid b. al-Musayyab reported both ways (al-Awsat 8/590); ʿAbd al-Razzaq has Ibn al-Musayyab: 'there is no harm in a man having intercourse with his Magian slave girl' (Musannaf no. 12760, as cited there). Even Ibn Hazm, who forbids it, concedes the facts: «أن سبي أوطاس كانوا وثنيين لا كتابيين، لا يختلف في ذلك اثنان» ('the Awtas captives were idolaters, not People of the Book; no two people disagree on that'), and admits Islam «لم يذكر هاهنا» ('is not mentioned here'), reading it in only from Q 2:221 (al-Muhalla 9/16). The other side has opinions, not reports: al-Zuhri said she may not be had until she converts, but cites no report that the Awtas women converted; Ibn ʿAbd al-Barr's case is only deference to al-Zuhri as an expert on the campaigns, and al-Qurtubi's «شاذ مهجور» is a judgment on who held the view, not evidence (al-Istidhkar 5/495; Tafsir 5/140 as quoted by al-Awsat's editor). The one athar they bring is al-Hasan al-Basri's, with a chain (Abu ʿUbayd, from Hushaym, from Yunus): on the Persian front «كنا نوجهها إلى القبلة ونأمرها أن تسلم» ('we would turn her to the qibla and tell her to become Muslim') before intercourse (al-Istidhkar 5/495). It describes the practice of a later generation on another front, says nothing of Awtas, and quotes nothing from Mohammed; against it stand the Awtas hadith itself, which names only the waiting cycle, and the Companions' practice that Ibn Taymiyya and Ibn al-Qayyim report. So the hadith's plain sense allows what ISIS did with Yazidi captives; only the schools' later rule, saved by an unsupported ta'wil, forbids it, and the letter cites neither.",
+   "original_proposal": "**C-292** · severity 3 · application · note 158 (cmp-s12-sabaya), last sentence  \n*Items: I3344*\n\n- **Problem:** On this very hadith al-Nawawī, Sharḥ Muslim 10/36 (https://shamela.ws/book/1711/2149): «... من الكفار الذين لا كتاب لهم لا يحل وطؤها بملك اليمين حتى تسلم فما دامت على دينها فهي محرمة وهؤلاء المسبيات كن من مشركي العرب عبدة الأوثان فيؤول هذا الحديث وشبهه على أنهن أسلمن وهذا التأويل لا بد منه». On the refutation's own view that the Yazidis are not People of the Book, the Shāfiʿī rule forbade what ISIS did. Neither the letter nor the refutation says so. Only the Shāfiʿī position was read on the page; 'and others' is left out.\n- **Now:** Q 4:24 made them lawful once their waiting period was over.\n- **Proposed:** Q 4:24 made them lawful once their waiting period was over. Al-Nawawī adds, on the same hadith, that in al-Shāfiʿī's school a captive woman from a people without a scripture may not be taken for intercourse until she becomes Muslim, and that the Awṭās captives, being idolaters, must be understood as having converted: وهذا التأويل لا بد منه ('this interpretation is unavoidable'), Sharḥ Muslim 10/36 (https://shamela.ws/book/1711/2149). On the refutation's own view that the Yazidis are not People of the Book, this rule forbade what ISIS did, a point the letter never makes.",
+   "evidence": [
+    {
+     "text": "al-Nawawi, Sharh Muslim 10/36: the school rule and his ta'wil «لا بد منه»",
+     "url": "https://shamela.ws/book/1711/2149"
+    },
+    {
+     "text": "Ibn al-Qayyim, Tahdhib Sunan Abi Dawud 1/478: no condition of Islam; Ahmad 'I do not know'",
+     "url": "https://shamela.ws/book/201/529"
+    },
+    {
+     "text": "Ibn al-Qayyim, Ahkam ahl al-dhimma 1/23: allowed after istibra' without Islam",
+     "url": "https://shamela.ws/book/218/84"
+    },
+    {
+     "text": "Ibn al-Qayyim, Zad al-maʿad 3/134: they did not wait for conversion",
+     "url": "https://shamela.ws/book/197/1510"
+    },
+    {
+     "text": "Ibn Taymiyya, Majmuʿ al-fatawa 31/382: Companions had intercourse with idolater captives; the four imams' reading",
+     "url": "https://shamela.ws/book/7289/15602"
+    },
+    {
+     "text": "Ibn Taymiyya, Majmuʿ al-fatawa 32/182: Abu Thawr, any religion",
+     "url": "https://shamela.ws/book/7289/15784"
+    },
+    {
+     "text": "Ibn Taymiyya, Majmuʿ al-fatawa 32/183: «في وطء الأمة الوثنية نزاعا»",
+     "url": "https://shamela.ws/book/7289/15785"
+    },
+    {
+     "text": "Ibn al-Mundhir, al-Awsat 8/590: Tawus, ʿAta', ʿAmr b. Dinar, Ibn al-Musayyab",
+     "url": "https://shamela.ws/book/1568/4157"
+    },
+    {
+     "text": "Ibn Hazm, al-Muhalla 9/16: Awtas idolaters 'no two disagree'; Islam not mentioned",
+     "url": "https://shamela.ws/book/767/3764"
+    },
+    {
+     "text": "Ibn ʿAbd al-Barr, al-Istidhkar 5/495: al-Zuhri and al-Hasan (counter-evidence)",
+     "url": "https://shamela.ws/book/1722/2374"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0781",
+   "approved_version": "M-0781",
+   "apply_text": "No link; Shamela's vocalisation «لِلْمَلِكِ» is a misprint for «لِلْمِلْكِ».",
+   "original_proposal": "**M-0781** (I3340, link): No link; Shamela's vocalisation «لِلْمَلِكِ» is a misprint for «لِلْمِلْكِ».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0782",
+   "approved_version": "M-0782",
+   "apply_text": "No page links.",
+   "original_proposal": "**M-0782** (I3345, link): No page links.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

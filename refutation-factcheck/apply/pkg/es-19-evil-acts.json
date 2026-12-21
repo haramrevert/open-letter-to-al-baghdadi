@@ -1,0 +1,116 @@
+{
+ "note": {
+  "id": "es-19-evil-acts",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 19: a verse about command, used against a claim about agency",
+  "en": [
+   "evil acts"
+  ],
+  "ar": [
+   "نسبة الأفعال المحرمة والفاحشة"
+  ],
+  "body": "<p><b>Misrepresents its proof. Q 7:28 condemns the claim that God commanded an indecency; the body condemns ISIS for ascribing a victory to God's agency, which Sunni creed affirms.</b></p><p>ISIS said <span lang=ar dir=rtl>نبرأ إلى الله من حولنا وقوتنا</span> ('we disclaim before God our own might and power'), and the letter answers that they made it seem 'that He did it and not you'. On agency the creed of the schools the signers follow sides with ISIS's wording: God creates all acts, good and evil (al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/154\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 1/154</a>, quoting al-Khaṭṭābī), and al-Ṭabarī reads 8:17 as <span lang=ar dir=rtl>أدلُّ الدليل على فساد قول المنكرين أن يكون لله في أفعال خلقه صُنْعٌ</span> ('the clearest proof that those who deny God any part in making the acts of his creatures are wrong'), <a class=\"bk\" href=\"https://shamela.ws/book/43/7436\" target=\"_blank\" rel=\"noopener\">13/441</a>. The verse itself is about naked circumambulation (<a class=\"bk\" href=\"https://shamela.ws/book/43/6810\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 12/377</a>).</p><p>The headline can be read as the Muʿtazilī denial that God creates evil, or as a rule of courtesy. On the words <span lang=ar dir=rtl>والشر ليس إليك</span> al-Nawawī reports al-Khaṭṭābī's <span lang=ar dir=rtl>الإرشاد إلى الأدب في الثناء على الله تعالى</span> ('guidance to courtesy in praising God') and a reading reported from al-Muzanī, <span lang=ar dir=rtl>لا يضاف إليك على انفراده</span> ('it is not ascribed to you on its own'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/1235\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 6/59</a>. Both summaries say 'forbidden acts'; the Arabic <span lang=ar dir=rtl>الأفعال المحرمة والفاحشة</span> adds fāḥisha, the word of 7:28. See also the notes on §19.</p><p><b>Mohammed's own record.</b> It runs against the point as a principle. When Saʿd ibn Muʿādh ruled that the surrendered men of Banū Qurayẓa be killed and their children taken captive, Mohammed told him <span lang=ar dir=rtl>قَضَيْتَ بِحُكْمِ اللهِ</span> ('you have judged by God's judgement'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/6145\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4121</a>, sound by its compiler's grading. The letter can reply that that killing was lawful and ISIS's is not; the reply concedes that the question is which killing is lawful, not whether a killing may be ascribed to God.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 12/377, 13/441 (shamela.ws/book/43/6810, /7436)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 1/154 (shamela.ws/book/1711/154)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 6/59 (shamela.ws/book/1711/1235)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 19; executive-summary/review-executive-summary.md, point 19",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Proof misapplied in both versions; the wording differs only in register",
+  "basis": "The Arabic «نسبة الأفعال المحرمة والفاحشة إلى الله تعالى» says 'forbidden acts' as the English says 'evil acts'; both bodies rest on Q 7:28.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-113",
+   "approved_version": "C-113",
+   "apply_text": "· severity 2 · symmetry · Point 19: a verse about command, used against a claim about agency (es-19-evil-acts, note 35)  \n*Items: I0907*\n\n- **Problem:** The letter's charge (AR §19, ar/p23-33.txt l. 3) is that ISIS ascribed a crime, the beheading of bound Syrian soldiers at the 17th Division, to God. 'A victory' adopts ISIS's description. The note's point holds either way, since the creed it quotes has God create evil acts too (Sharḥ Muslim 1/154).\n- **Now:** the body condemns ISIS for ascribing a victory to God's agency, which Sunni creed affirms.\n- **Proposed:** the body condemns ISIS for ascribing to God's agency what ISIS called a victory and the letter calls a crime (the beheading of the bound prisoners); Sunni creed affirms God's creation of acts either way.",
+   "original_proposal": "**C-113** · severity 2 · symmetry · Point 19: a verse about command, used against a claim about agency (es-19-evil-acts, note 35)  \n*Items: I0907*\n\n- **Problem:** The letter's charge (AR §19, ar/p23-33.txt l. 3) is that ISIS ascribed a crime, the beheading of bound Syrian soldiers at the 17th Division, to God. 'A victory' adopts ISIS's description. The note's point holds either way, since the creed it quotes has God create evil acts too (Sharḥ Muslim 1/154).\n- **Now:** the body condemns ISIS for ascribing a victory to God's agency, which Sunni creed affirms.\n- **Proposed:** the body condemns ISIS for ascribing to God's agency what ISIS called a victory and the letter calls a crime (the beheading of the bound prisoners); Sunni creed affirms God's creation of acts either way.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-114",
+   "approved_version": "C-114",
+   "apply_text": "· severity 2 · other · es-19-evil-acts (note 35)  \n*Items: I0917*\n\n- **Problem:** The English summary says 'evil acts' (en_text.md l. 26), the Arabic «الأفعال المحرمة والفاحشة» (ar/p23-33.txt l. 91). Neither says 'forbidden acts' alone, so 'Both summaries say forbidden acts' is a factual slip.\n- **Now:** Both summaries say 'forbidden acts'; the Arabic الأفعال المحرمة والفاحشة adds fāḥisha, the word of 7:28.\n- **Proposed:** The English summary says 'evil acts'; the Arabic الأفعال المحرمة والفاحشة says 'forbidden and indecent acts', adding fāḥisha, the word of 7:28.",
+   "original_proposal": "**C-114** · severity 2 · other · es-19-evil-acts (note 35)  \n*Items: I0917*\n\n- **Problem:** The English summary says 'evil acts' (en_text.md l. 26), the Arabic «الأفعال المحرمة والفاحشة» (ar/p23-33.txt l. 91). Neither says 'forbidden acts' alone, so 'Both summaries say forbidden acts' is a factual slip.\n- **Now:** Both summaries say 'forbidden acts'; the Arabic الأفعال المحرمة والفاحشة adds fāḥisha, the word of 7:28.\n- **Proposed:** The English summary says 'evil acts'; the Arabic الأفعال المحرمة والفاحشة says 'forbidden and indecent acts', adding fāḥisha, the word of 7:28.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-115",
+   "approved_version": "C-115",
+   "apply_text": "· severity 2 · consistency · es-19-evil-acts (note 35), 'Mohammed's own record'  \n*Items: I0920*\n\n- **Problem:** The point forbids ascribing forbidden and indecent acts to God; Saʿd's «قضيت بحكم الله» (al-Bukhārī no. 4121, https://shamela.ws/book/1681/6145) ascribes a lawful judgement to God's ruling, which is the category of command the note says 7:28 covers. It does not run against the point as the letter states it, only against a broader bar the letter does not state. The note's own last sentence concedes this.\n- **Now:** It runs against the point as a principle.\n- **Proposed:** It shows that the tradition does ascribe a mass killing to God's ruling, so the point cannot be a general bar on ascribing killings to God.",
+   "original_proposal": "**C-115** · severity 2 · consistency · es-19-evil-acts (note 35), 'Mohammed's own record'  \n*Items: I0920*\n\n- **Problem:** The point forbids ascribing forbidden and indecent acts to God; Saʿd's «قضيت بحكم الله» (al-Bukhārī no. 4121, https://shamela.ws/book/1681/6145) ascribes a lawful judgement to God's ruling, which is the category of command the note says 7:28 covers. It does not run against the point as the letter states it, only against a broader bar the letter does not state. The note's own last sentence concedes this.\n- **Now:** It runs against the point as a principle.\n- **Proposed:** It shows that the tradition does ascribe a mass killing to God's ruling, so the point cannot be a general bar on ascribing killings to God.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0160",
+   "approved_version": "M-0160.r1",
+   "apply_text": "Complete the quote: «... أن يكون لله في أفعال خلقه صنع به وصلوا إليها», and add: 'al-Ṭabarī grounds the ascription in both causation and command: «إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم» (\"since he caused their killing, and it was at his command that the believers fought them\"). On that reading the question again becomes whether the killing was commanded, which is the letter's point.' Then reconsider whether note 35's verdict should be softened from 'misapplied' to 'partly misapplied'.",
+   "original_proposal": "**M-0160** (I0910, application): Quote exact (al-Ṭabarī's own words, 13/441, https://shamela.ws/book/43/7436), cut before به وصلوا إليها without ellipsis. Note that al-Ṭabarī grounds the ascription on two things: God caused the killing and وعن أمره كان قتال المؤمنين إياهم ('it was at his command that the believers fought them'). So his reading joins agency to command; it does not cleanly separate them as the note's headline does.",
+   "evidence": [
+    {
+     "text": "al-Ṭabarī, Jāmiʿ al-bayān 13/441",
+     "url": "https://shamela.ws/book/43/7436"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0161",
+   "approved_version": "M-0161",
+   "apply_text": "Page says قال الخطابي وغيره ('al-Khaṭṭābī and others'). https://shamela.ws/book/1711/1235",
+   "original_proposal": "**M-0161** (I0914, speaker): Page says قال الخطابي وغيره ('al-Khaṭṭābī and others'). https://shamela.ws/book/1711/1235",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0162",
+   "approved_version": "M-0162",
+   "apply_text": "Same as I0896: second of five readings; al-Nawawī prefers none; the first and best-attested is لا يتقرب به إليك. https://shamela.ws/book/1711/1235",
+   "original_proposal": "**M-0162** (I0915, application): Same as I0896: second of five readings; al-Nawawī prefers none; the first and best-attested is لا يتقرب به إليك. https://shamela.ws/book/1711/1235",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0163",
+   "approved_version": "M-0163",
+   "apply_text": "Verified on the page (al-Bukhārī 4121, same number in Fatḥ and Sulṭāniyya; bāb marjiʿ al-nabī min al-aḥzāb, https://shamela.ws/book/1681/6145). The verdict reads تقتل مقاتلتهم وتسبي ذراريهم: muqātila are 'their fighting men' (those of fighting age), not simply 'the surrendered men'; the narration adds وربما قال بحكم الملك ('or he said: by the judgement of the King'). The same story is al-Bukhārī 3043 with لقد حكمت فيهم بحكم الملك. 'sound by its compiler's grading' is redundant for al-Bukhārī.",
+   "original_proposal": "**M-0163** (I0921, translation): Verified on the page (al-Bukhārī 4121, same number in Fatḥ and Sulṭāniyya; bāb marjiʿ al-nabī min al-aḥzāb, https://shamela.ws/book/1681/6145). The verdict reads تقتل مقاتلتهم وتسبي ذراريهم: muqātila are 'their fighting men' (those of fighting age), not simply 'the surrendered men'; the narration adds وربما قال بحكم الملك ('or he said: by the judgement of the King'). The same story is al-Bukhārī 3043 with لقد حكمت فيهم بحكم الملك. 'sound by its compiler's grading' is redundant for al-Bukhārī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0164",
+   "approved_version": "M-0164",
+   "apply_text": "Links printed without https:// and the second as a bare '/7436'.",
+   "original_proposal": "**M-0164** (I0923, link): Links printed without https:// and the second as a bare '/7436'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0165",
+   "approved_version": "M-0165",
+   "apply_text": "Link printed without https://.",
+   "original_proposal": "**M-0165** (I0924, link): Link printed without https://.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0166",
+   "approved_version": "M-0166",
+   "apply_text": "Link printed without https://.",
+   "original_proposal": "**M-0166** (I0925, link): Link printed without https://.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

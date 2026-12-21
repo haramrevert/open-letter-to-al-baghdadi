@@ -1,0 +1,76 @@
+{
+ "note": {
+  "id": "aud-f8-hisba",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s13",
+  "title": "'Not a single Companion' patrolled: one graded report says otherwise",
+  "en": [
+   "Yet, not a single one of the Companions did this."
+  ],
+  "ar": [
+   "ولا يعهد عن أي من الصحابة فعل ذلك"
+  ],
+  "body": "<p><b>The absolute claim meets one report graded good. The charge stands, but it is weak.</b> Al-Ṭabarānī, <a class=\"bk\" href=\"https://shamela.ws/book/1733/25657\" target=\"_blank\" rel=\"noopener\"><i>al-Muʿjam al-kabīr</i> 24/311</a> no. 785, describes Samrāʾ bint Nahīk, who had lived in Mohammed's time: <span lang=ar dir=rtl>بيدها سوط تؤدب الناس، وتأمر بالمعروف، وتنهى عن المنكر</span> ('with a whip in her hand, disciplining people, commanding the right and forbidding the wrong').</p><p>Al-Albānī grades its chain <span lang=ar dir=rtl>إسناده جيد</span> ('good'), <a class=\"bk\" href=\"https://shamela.ws/book/314/212\" target=\"_blank\" rel=\"noopener\"><i>al-Radd al-mufḥim</i> p. 155</a>.</p><p>The report concerns one woman, not an armed group, so it does not show organised patrols. It does break 'not a single one'.</p><p>The office the manuals describe does not help ISIS either. Al-Māwardī separates the appointed <i>muḥtasib</i> from the volunteer: <span lang=ar dir=rtl>وليس للمتطوع أن يندب لذلك أعوانًا</span> ('the volunteer may not appoint aides for it') and <span lang=ar dir=rtl>وليس للمتطوع أن يعزر على منكر</span> ('the volunteer may not punish a wrong'), <a class=\"bk\" href=\"https://shamela.ws/book/22881/347\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 350</a>. The office is a later one, a ruler's appointment, so it says nothing against the letter's claim about the Companions. And if the caliphate that sends out ISIS's patrols is invalid, as the letter argues, the patrols are volunteers by al-Māwardī's own terms.</p>",
+  "sources": [
+   "al-Ṭabarānī, al-Muʿjam al-kabīr 24/311 no. 785 (shamela.ws/book/1733/25657)",
+   "al-Albānī, al-Radd al-mufḥim p. 155 (shamela.ws/book/314/212)",
+   "al-Māwardī, al-Aḥkām al-sulṭāniyya p. 350 (shamela.ws/book/22881/347)"
+  ],
+  "report": "Audit A, Finding 8",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same claim: ولا يعهد عن أي من الصحابة فعل ذلك.",
+  "verdict_line": "Overstated in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-311",
+   "approved_version": "C-311",
+   "apply_text": "· severity 2 · verdict · Note aud-f8-hisba (s13), ''Not a single Companion' patrolled: one graded report says otherwise', verdict basis and body  \n*Items: I3592, I3593, I3600*\n\n- **Problem:** (1) يعهد: Lisān al-ʿArab 3/313 (https://shamela.ws/book/1687/1755): وعهد الشيء عهدا: عرفه and عهدته بمكان كذا أي لقيته, so لا يعهد = 'it is not known/met with'. Agent 3's quoted phrase 'العهد: المعرفة' is not on that page. The Arabic claims no known case; the English 'not a single one ... did this' is a flat denial. A known report bears on both, so the gap is small and the 'both versions' verdict can stand. (2) The real problem: ذلك refers to armed men patrolling and taking people to account (letter AR p. 20-21). The note itself says the Samrāʾ report 'does not show organised patrols', then says 'It does break not a single one'. The two sentences pull against each other.\n- **Now:** The report concerns one woman, not an armed group, so it does not show organised patrols. It does break 'not a single one'.\n- **Proposed:** The report concerns one woman, not an armed group, so it does not show organised patrols. It answers 'not a single one' only if 'this' is read loosely as any one person disciplining people in public; the letter's 'this' is armed men patrolling and taking people to account. The Arabic says ولا يعهد ('it is not known'; عهد الشيء: عرفه, Lisān al-ʿArab 3/313), a claim about the record, which the report also meets only on the loose reading.",
+   "original_proposal": "**C-311** · severity 2 · verdict · Note aud-f8-hisba (s13), ''Not a single Companion' patrolled: one graded report says otherwise', verdict basis and body  \n*Items: I3592, I3593, I3600*\n\n- **Problem:** (1) يعهد: Lisān al-ʿArab 3/313 (https://shamela.ws/book/1687/1755): وعهد الشيء عهدا: عرفه and عهدته بمكان كذا أي لقيته, so لا يعهد = 'it is not known/met with'. Agent 3's quoted phrase 'العهد: المعرفة' is not on that page. The Arabic claims no known case; the English 'not a single one ... did this' is a flat denial. A known report bears on both, so the gap is small and the 'both versions' verdict can stand. (2) The real problem: ذلك refers to armed men patrolling and taking people to account (letter AR p. 20-21). The note itself says the Samrāʾ report 'does not show organised patrols', then says 'It does break not a single one'. The two sentences pull against each other.\n- **Now:** The report concerns one woman, not an armed group, so it does not show organised patrols. It does break 'not a single one'.\n- **Proposed:** The report concerns one woman, not an armed group, so it does not show organised patrols. It answers 'not a single one' only if 'this' is read loosely as any one person disciplining people in public; the letter's 'this' is armed men patrolling and taking people to account. The Arabic says ولا يعهد ('it is not known'; عهد الشيء: عرفه, Lisān al-ʿArab 3/313), a claim about the record, which the report also meets only on the loose reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0872",
+   "approved_version": "M-0872",
+   "apply_text": "The description is by the eyewitness Abū Balj Yaḥyā b. Abī Sulaym (al-Ṭabarānī 24/311 no. 785, https://shamela.ws/book/1733/25657); the note's wording ('describes Samrāʾ') is neutral and fine. 'Who had lived in Mohammed's time': al-Albānī counts her a Companion (al-Radd al-mufḥim p. 155 fn, citing al-Dhahabī's Tajrīd).",
+   "original_proposal": "**M-0872** (I3596, speaker): The description is by the eyewitness Abū Balj Yaḥyā b. Abī Sulaym (al-Ṭabarānī 24/311 no. 785, https://shamela.ws/book/1733/25657); the note's wording ('describes Samrāʾ') is neutral and fine. 'Who had lived in Mohammed's time': al-Albānī counts her a Companion (al-Radd al-mufḥim p. 155 fn, citing al-Dhahabī's Tajrīd).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0873",
+   "approved_version": "M-0873",
+   "apply_text": "إسناده جيد = 'its chain is good' (jayyid, between ṣaḥīḥ and ḥasan). Rendering ''good'' is right; the grading is al-Albānī's (20th c.); al-Haythamī says its men are trustworthy.",
+   "original_proposal": "**M-0873** (I3597, translation): إسناده جيد = 'its chain is good' (jayyid, between ṣaḥīḥ and ḥasan). Rendering ''good'' is right; the grading is al-Albānī's (20th c.); al-Haythamī says its men are trustworthy.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0874",
+   "approved_version": "M-0874",
+   "apply_text": "يعزر = to impose a discretionary punishment (taʿzīr), not just 'punish'. Acceptable; 'impose discretionary punishment' is more exact.",
+   "original_proposal": "**M-0874** (I3603, translation): يعزر = to impose a discretionary punishment (taʿzīr), not just 'punish'. Acceptable; 'impose discretionary punishment' is more exact.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0875",
+   "approved_version": "M-0875.r1",
+   "apply_text": "The muḥtasib of the manuals is an appointee (هو له منصوب وإليه مندوب, 'he is appointed and delegated to it'), so the office says nothing against the letter's claim about the Companions.",
+   "original_proposal": "**M-0875** (I3605, application): 'The office is a later one' is not on al-Māwardī's page (Agent 2). The page supports only that the muḥtasib is appointed (منصوب).",
+   "evidence": [
+    {
+     "text": "إن له أن يتخذ على إنكاره أعوانا؛ لأنه عمل هو له منصوب وإليه مندوب",
+     "url": "https://shamela.ws/book/22881/347"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-hudud-doubts",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s16",
+  "title": "'Doubts avert the ḥudūd': a maxim whose soundest form is Ibn Masʿūd's",
+  "en": [
+   "suspicions or doubts avert hudud; i.e. if there is any doubt whatsoever, the hudud punishment cannot be implemented"
+  ],
+  "ar": [
+   "والحدود تُدْرَأ بالشبهات، أي إذا وجد أي شك فلا يطبق الحد"
+  ],
+  "body": "<p>The maxim is accepted across the schools, but its form as a saying of Mohammed is weak, and 'any doubt whatsoever' is the letter's own gloss on a technical notion. Al-Tirmidhī (no. 1424) gives the version traced to Mohammed and then Wakīʿ's version, which stops short of him, and says: <span lang=ar dir=rtl>ورواية وكيع أصح</span> ('Wakīʿ's version is more correct') and <span lang=ar dir=rtl>ويزيد بن زياد الدمشقي ضعيف في الحديث</span> ('Yazīd b. Ziyād al-Dimashqī is weak in hadith'), <a class=\"bk\" href=\"https://shamela.ws/book/1435/2464\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 1424</a>. Al-Shawkānī, <a class=\"bk\" href=\"https://shamela.ws/book/1218/6413\" target=\"_blank\" rel=\"noopener\"><i>Nayl al-awṭār</i> 13/269</a>–<a class=\"bk\" href=\"https://shamela.ws/book/1218/6414\" target=\"_blank\" rel=\"noopener\">270</a>, collects further gradings: of its narrator Yazīd b. Ziyād al-Dimashqī (al-Shawkānī misnames him Ibn Abī Ziyād, a different and stronger narrator according to al-Tirmidhī), al-Bukhārī says <span lang=ar dir=rtl>إنه منكر الحديث</span> ('his hadith are rejected'); al-Bukhārī says the same of al-Mukhtār b. Nāfiʿ in ʿAlī's route; and al-Bukhārī: <span lang=ar dir=rtl>وأصحُّ ما فيه حديث سفيان الثوريِّ عن عاصم، عن أبي وائل، عن عبد الله بن مسعود</span> ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd'), which reads <span lang=ar dir=rtl>ادرءوا الحدود بالشبهات، ادفعوا القتل عن المسلمين ما استطعتم</span> ('avert the ḥudūd by doubts; ward off killing from the Muslims as far as you can'). Al-Ḥākim did call the ʿĀʾisha version sound in its chain (<i>al-Mustadrak</i> 4/384–385), and al-Dhahabī answered with al-Nasāʾī's verdict on its narrator, <span lang=ar dir=rtl>شامي متروك</span> ('a Syrian, abandoned'), both per the editor of <i>Nayl</i> 13/270.</p><p>One route listed there runs through Rishdīn ibn Saʿd (so identified by the editor), of whom al-Bayhaqī, as al-Shawkānī reports him, says <span lang=ar dir=rtl>ورشدين ضعيف</span> ('Rishdīn is weak'); the same Rishdīn is in the chain of ʿAlī's black-banners saying in Nuʿaym's <i>al-Fitan</i> no. 573 (see the appendix note).</p><p>In the lexicon <i>shubha</i> is simply 'confusion, ambiguity' (<span lang=ar dir=rtl>والشبهة: الالتباس</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1687/7065\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 13/504</a>), but as a legal term it is defined narrowly, not as any doubt. In the modern Kuwaiti fiqh encyclopedia: <span lang=ar dir=rtl>وَالشُّبْهَةُ مَا يُشْبِهُ الثَّابِتَ وَلَيْسَ بِثَابِتٍ</span> ('a <i>shubha</i> is what resembles the established but is not established'), found in the doer, in the object, or in the legal basis, as when an act is forbidden by some scholars and allowed by others, <a class=\"bk\" href=\"https://shamela.ws/book/11430/10250\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 17/134</a> (a modern fiqh encyclopedia). On the letter's 'any doubt' no ḥadd could ever be carried out, which is more than the jurists claim.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1435/2464\">al-Tirmidhī no. 1424</a>",
+   "al-Shawkānī, Nayl al-awṭār (Ḥallāq ed.) <a href=\"https://shamela.ws/book/1218/6413\">13/269</a>, <a href=\"https://shamela.ws/book/1218/6414\">13/270</a>",
+   "<a href=\"https://shamela.ws/book/1687/7065\">Ibn Manẓūr, Lisān al-ʿArab 13/504</a>",
+   "<a href=\"https://shamela.ws/book/11430/10250\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 17/134 (modern)</a>"
+  ],
+  "report": "Audit Part D2, Finding F8 (Evidence 1)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Real maxim; its prophetic form is weak",
+  "basis": "Both versions state the maxim with the same gloss (أي إذا وجد أي شك); neither calls it a hadith.",
+  "redline": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "note": {
+  "id": "cmp-s12-freed-all",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"Freed all\" in the body; \"some\" in Ibn Kathir",
+  "en": [
+   "The Prophet ﷺ freed male and female slaves ... and after the Prophet ﷺ died, there were absolutely no slaves of his to be inherited."
+  ],
+  "ar": [
+   "من إمائه وعبيده"
+  ],
+  "body": "<p>The body overstates its own footnote, and only the Arabic shows it. The body says Mohammed <span lang=ar dir=rtl>أعتق كل عبد وأمّة</span>, freed 'every male and female slave'. Footnote 45 quotes Ibn Kathīr: <span lang=ar dir=rtl>وأعتق ﷺ من إمائه وعبيده … إلا أنه لم يخلف من ذلك شيئاً يورث عنه قطعاً</span>. The <span lang=ar dir=rtl>مِن</span> is partitive: 'he freed <i>some</i> of his slave women and slaves ... but he certainly left none of them to be inherited'. The English footnote, 'freed male and female slaves', drops the partitive and so matches the body.</p><p>The footnote's closing clause, 'no slaves of his to be inherited', is supported: two pages earlier Ibn Kathīr's chapter heading reads <span lang=ar dir=rtl>باب بيان أن النبي صلى الله عليه وسلم لم يترك دينارا ولا درهما ولا عبدا ولا أمة ولا شاة ولا بعيرا ولا شيئا يورث عنه</span> ('chapter: Mohammed left no dinar, no dirham, no slave, no slave woman, no sheep, no camel, nothing to be inherited from him'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1695\" target=\"_blank\" rel=\"noopener\"><i>al-Bidāya</i> 5/282</a> (Dār al-Fikr). The fault is the body's 'freed all'.</p><p>Leaving no slave at death, which <a class=\"bk\" href=\"https://shamela.ws/book/1681/4335\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2739</a> does report, is a different claim from freeing all. <a class=\"bk\" href=\"https://shamela.ws/book/1727/4047\" target=\"_blank\" rel=\"noopener\">Muslim no. 1602</a> reports that Mohammed bought a slave who had pledged to emigrate <span lang=ar dir=rtl>فاشتراه بعبدين أسودين</span> ('for two black slaves'): he gave slaves in exchange.</p><p><b>The full sentence in Ibn Kathīr is a guess, and partitive.</b> <span lang=ar dir=rtl>فلعله عليه الصلاة والسلام تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده</span> ('it is likely, then, that he gave much of it away in charity during his lifetime, and freed some of his slave-women and slaves'), <a class=\"bk\" href=\"https://shamela.ws/book/4445/4361\" target=\"_blank\" rel=\"noopener\"><i>al-Bidāya</i> 8/184</a> (Dār Hajar; <a class=\"bk\" href=\"https://shamela.ws/book/23708/1697\" target=\"_blank\" rel=\"noopener\">5/284</a> in the al-Saʿāda/Dār al-Fikr edition the letter cites, which is the correct page). The same sentence lists slave-women and slaves among his possessions. The letter's Arabic footnote drops <span lang=ar dir=rtl>فلعله</span> ('it is likely, then, that') and shortens <span lang=ar dir=rtl>أعتق من أعتق من إمائه</span> to <span lang=ar dir=rtl>أعتق من إمائه</span>, which is still partitive; the body then turns it into 'every slave'. 'Left nothing to be inherited' is explained in the next chapter by the report that a prophet's estate is charity (<a class=\"bk\" href=\"https://shamela.ws/book/4445/4362\" target=\"_blank\" rel=\"noopener\">8/185</a>).</p><p>The same book, quoting Ibn Isḥāq, says Rayḥāna of Qurayẓa stayed <span lang=ar dir=rtl>حتى توفي عنها وهي في ملكه</span> ('until he died, while she was in his ownership'), <a class=\"bk\" href=\"https://shamela.ws/book/4445/2973\" target=\"_blank\" rel=\"noopener\">6/96-97</a>. Al-Wāqidī reports from al-Zuhrī that he freed and married her, and calls that the firmer report (<a class=\"bk\" href=\"https://shamela.ws/book/4445/4411\" target=\"_blank\" rel=\"noopener\">8/234</a>).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/23708/1697\">Letter §12 and fn. 45, citing Ibn Kathīr, al-Bidāya wa-l-nihāya 5/284 (AR p. 20)</a>",
+   "<a href=\"https://shamela.ws/book/1681/4335\">al-Bukhārī no. 2739</a> (<a href=\"https://shamela.ws/book/735/4393\">al-Bughā ed. no. 2588</a>)",
+   "<a href=\"https://shamela.ws/book/1727/4047\">Muslim no. 1602</a>",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (Dār Hajar, ed. al-Turkī): <a href=\"https://shamela.ws/book/4445/2973\">6/97</a>, <a href=\"https://shamela.ws/book/4445/4361\">8/184</a>, <a href=\"https://shamela.ws/book/4445/4362\">8/185</a>, <a href=\"https://shamela.ws/book/4445/4411\">8/234</a>",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (al-Saʿāda/Dār al-Fikr 1986): <a href=\"https://shamela.ws/book/23708/1695\">5/282</a>, <a href=\"https://shamela.ws/book/23708/1697\">5/284</a>"
+  ],
+  "report": "Comparison T1 #24; Audit A, Finding 10 and §4 #19",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both bodies say he freed every slave (Arabic أعتق كل عبد وأمّة); the Arabic fn. 45 keeps Ibn Kathīr's partitive من إمائه وعبيده, which the English footnote drops.",
+  "verdict_line": "Overstated in both; the English footnote also drops 'some of'",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "The Prophet ﷺ freed male and female slaves",
+    "fix": "The Prophet ﷺ freed some of his male and female slaves"
+   }
+  ]
+ }
+}

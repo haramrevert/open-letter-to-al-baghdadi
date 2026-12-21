@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "es-02-arabic-mastery",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 2: the letter's own authorities set a lower bar than 'mastery'",
+  "en": [
+   "legal rulings about anything"
+  ],
+  "ar": [
+   "الحكم الشرعي"
+  ],
+  "body": "<p><b>Contradicted by the letter's own body. The requirement is sound for a mujtahid, but the authorities the letter quotes ask for less than 'mastery', and its own language arguments fall short of the standard.</b></p><p>The strict form has a classical advocate. The Mālikī al-Shāṭibī, <a class=\"bk\" href=\"https://shamela.ws/book/11435/2344\" target=\"_blank\" rel=\"noopener\"><i>al-Muwāfaqāt</i> 5/53</a>: <span lang=ar dir=rtl>فلا بد من أن يبلغ في العربية مبلغ الأئمة فيها؛ كالخليل، وسيبويه</span> ('he must reach in Arabic the level of its imams, such as al-Khalīl and Sībawayh'; the list goes on, <span lang=ar dir=rtl>والأخفش، والجرمي، والمازني ومن سواهم</span>). The sentence concludes a conditional about the mujtahid whose understanding is a proof, and the editor, Darrāz, adds in a footnote that Arabic alone does not make one a mujtahid. The same section (<a class=\"bk\" href=\"https://shamela.ws/book/11435/2343\" target=\"_blank\" rel=\"noopener\">5/52</a>) leaves out of the required Arabic rare vocabulary, applied morphology and prosody. The letter's own authorities say less. Al-Juwaynī: <span lang=ar dir=rtl>ثم لا يشترط أن يكون غواصا في بحور اللغة متعمقا فيها</span> ('it is not required that he be a diver in the seas of language, going deep into it'), words the letter drops from inside its ellipsis in §1 (<a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> 2/869, ¶1484</a>). Al-Ghazālī: <span lang=ar dir=rtl>لا يشترط أن يبلغ درجة الخليل والمبرد</span> ('he need not reach the rank of al-Khalīl and al-Mubarrad'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/342\" target=\"_blank\" rel=\"noopener\"><i>al-Mustaṣfā</i> p. 344</a>.</p><p>The body's own arguments fail the test it sets. It turns Ibn Taymiyya's <span lang=ar dir=rtl>فإما نادر وإما معدوم</span> ('either rare or non-existent', <a class=\"bk\" href=\"https://shamela.ws/book/7289/6980\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 13/341</a>) on synonymy into 'none' in its text, though its own footnote quotes the full sentence. It reads 24:55 through 7:129 and leaves out al-Ṭabarī's reading of 24:55 as rule (see the note on istikhlāf). Its rule that a verse may not be applied to an event 1400 years later is broken in §19, which applies 7:28 to a 2014 video. The English adds 'about anything'; the Arabic says <span lang=ar dir=rtl>الحكم الشرعي</span>, 'a legal ruling'.</p><p>The signatories measured against this rule are in the note on mastery of Arabic. See also the notes on §2.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11435/2344\">al-Shāṭibī, al-Muwāfaqāt 5/53</a>; <a href=\"https://shamela.ws/book/11435/2343\">5/52</a>",
+   "<a href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\">al-Juwaynī, al-Burhān 2/869, ¶1484</a>",
+   "<a href=\"https://shamela.ws/book/5459/342\">al-Ghazālī, al-Mustaṣfā p. 344</a>",
+   "<a href=\"https://shamela.ws/book/7289/6980\">Ibn Taymiyya, Majmūʿ al-fatāwā 13/341</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 2",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; the letter's own body falls short of it",
+  "basis": "The Arabic «دون إتقان اللغة العربية» and the English 'without mastery of the Arabic language' state the same rule; the English adds 'about anything'. The fault is in the body's arguments, not in the sentence.",
+  "redline": []
+ }
+}

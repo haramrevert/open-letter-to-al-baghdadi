@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "cmp-concl-11-119",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "conclusion",
+  "title": "Q 11:119: one report from Ibn 'Abbas, against al-Tabari's verdict",
+  "en": [
+   "Linguistically, ‘that’ refers back to the closest noun, which is ‘mercy’, not ‘differ’. This is the opinion of Ibn Abbas"
+  ],
+  "ar": [
+   "وهذا رأي ابن عباس"
+  ],
+  "body": "<p>One-sided, in both versions. Al-Tabari gives two reports from Ibn 'Abbas. Via 'Ikrima: <span lang=ar dir=rtl>للرحمة خلقهم ولم يخلقهم للعذاب</span> (\"for mercy he created them, and he did not create them for punishment\"). Via 'Ali b. Abi Talha: <span lang=ar dir=rtl>خلقهم فريقين: فريقا يرحم فلا يختلف، وفريقا لا يرحم يختلف</span> (\"he created them as two groups: one shown mercy which does not differ, one not shown mercy which differs\"). Al-Tabari's own verdict: <span lang=ar dir=rtl>وأولى القولين في ذلك بالصواب، قول من قال: وللاختلاف بالشقاء والسعادة خلقهم</span> (\"the more correct view is that he created them for difference, in damnation and bliss\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/8698\" target=\"_blank\" rel=\"noopener\">Jāmiʿ al-bayān (Shākir ed.) 15/537</a>.</p><p>The letter gives one of the two reports and presents the \"closest noun\" argument as settled grammar. The leading early tafsir weighs the evidence and rules the other way. The mercy reading is defensible as <i>a</i> view, not as <i>the</i> reading.</p><p>The page the letter itself cites, <a class=\"bk\" href=\"https://shamela.ws/book/23635/3137\" target=\"_blank\" rel=\"noopener\">al-Rāzī 18/412</a>, credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most of the Muʿtazila, and prefers a third reading. <span lang=ar dir=rtl>الْقَوْلُ الْأَوَّلُ: قَالَ ابْنُ عَبَّاسٍ: وَلِلرَّحْمَةِ خَلَقَهُمْ، وَهَذَا اخْتِيَارُ جُمْهُورِ الْمُعْتَزِلَةِ ... وَالْقَوْلُ الثَّالِثُ: وَهُوَ الْمُخْتَارُ أَنَّهُ خَلَقَ أَهْلَ الرَّحْمَةِ لِلرَّحْمَةِ وَأَهْلَ الِاخْتِلَافِ لِلِاخْتِلَافِ</span> ('the first view: Ibn ʿAbbās said \"for mercy he created them\", and this is the choice of the majority of the Muʿtazila ... the third view, which is the chosen one: he created the people of mercy for mercy and the people of difference for difference'). On the same page al-Rāzī gives a second Ibn ʿAbbās report, by the route of Abū Ṣāliḥ: <span lang=ar dir=rtl>خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا، وخلق الجنة وخلق لها أهلا، وخلق النار وخلق لها أهلا</span> ('God created the people of mercy so that they would not differ, and the people of punishment so that they would differ; He created Paradise and created people for it, and created the Fire and created people for it'), as support for his chosen view. By the standard applied to the letter's report, that route is weak: Abū Ṣāliḥ Bādhām is <span lang=ar dir=rtl>يكتب حديثه ولا يحتج به</span> ('his hadith is written down but not used as proof') for Abū Ḥātim and <span lang=ar dir=rtl>ليس بثقة</span> ('not reliable') for al-Nasāʾī, and Ibn Ḥibbān says <span lang=ar dir=rtl>يحدث عن ابن عباس ولم يسمع منه</span> ('he narrates from Ibn ʿAbbās but did not hear from him'); only al-ʿIjlī declared him reliable (<a class=\"bk\" href=\"https://shamela.ws/book/3310/417\" target=\"_blank\" rel=\"noopener\">Tahdhīb al-Tahdhīb 1/416-417</a>). Al-Rāzī also cites the verse's continuation, 'I will fill Hell with jinn and men all together', where the letter's quotation stops. The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.</p><p>The mercy reading is early, not a late invention: al-Ṭabarī reports <span lang=ar dir=rtl>عن مجاهد: (ولذلك خلقهم) ، قال: للرحمة</span> ('from Mujāhid: for mercy'). The same page gives Mālik's reading: <span lang=ar dir=rtl>خلقهم ليكونوا فريقين: فريقٌ في الجنة، وفريقٌ في السعير</span> ('he created them to be two parties: a party in Paradise and a party in the Blaze'), <a class=\"bk\" href=\"https://shamela.ws/book/43/8697\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> (Shākir ed.) 15/536</a>. The letter's fault is presenting one early reading as plain grammar and the only one.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān (Shākir ed.): <a href=\"https://shamela.ws/book/43/8697\">15/536</a>, <a href=\"https://shamela.ws/book/43/8698\">15/537 (ʿIkrima report no. 18738 and al-Ṭabarī's verdict)</a>",
+   "<a href=\"https://shamela.ws/book/23635/3137\">al-Rāzī, Mafātīḥ al-ghayb 18/412</a>",
+   "<a href=\"https://shamela.ws/book/3310/417\">Ibn Ḥajar, Tahdhīb al-Tahdhīb (Indian ed.) 1/416-417 (Bādhām)</a>"
+  ],
+  "report": "Audit Part B, Part 2 #11",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same single report (وهذا رأي ابن عباس) and the same grammar argument.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ }
+}

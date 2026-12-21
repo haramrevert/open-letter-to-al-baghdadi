@@ -1,0 +1,101 @@
+{
+ "note": {
+  "id": "rec-holds-caliphate",
+  "cat": "context",
+  "severity": 2,
+  "section": "s22",
+  "title": "A group's pledge makes no caliph; conquest is another question",
+  "en": [
+   "This begs the question: who gave you authority over the Ummah? Was it your group?"
+  ],
+  "ar": [
+   "فالسؤال هنا من الذي ولاكم على الأمة؟ هل هي جماعتكم؟"
+  ],
+  "body": "<p><b>On the route of pledge the letter's conclusion holds, though its stated premise does not: on the classical test a self-appointed group's pledge makes no caliph. On the route of conquest the classical books are more lenient than the letter implies.</b></p><p>Ibn Taymiyya, whom the letter claims on other points, <a class=\"bk\" href=\"https://shamela.ws/book/927/528\" target=\"_blank\" rel=\"noopener\"><i>Minhāj al-sunna</i> 1/529 to 530</a>: had ʿUmar and a group with him pledged to Abū Bakr while the other Companions refused, <span lang=ar dir=rtl>لم يصر إماما بذلك، وإنما صار إماما بمبايعة جمهور الصحابة، الذين هم أهل القدرة والشوكة</span> (\"he would not have become imam by that; he became imam by the pledge of the majority of the Companions, who were the people of power and strength\"). And: <span lang=ar dir=rtl>فمن قال إنه يصير إماما بموافقة واحد أو اثنين أو أربعة، وليسوا هم ذوي القدرة والشوكة، فقد غلط</span> (\"whoever says he becomes imam by the agreement of one, two or four who are not the holders of power and strength is mistaken\").</p><p>The test is the majority of those who hold power, not the consensus of all Muslims (see the notes on the consensus condition). By that test the pledge of a group that the letter puts at \"several thousand\" (the Arabic says \"tens of thousands\") could not by itself appoint a caliph over the Muslims of 2014.</p><p>Conquest is a separate route. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/3975\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-ṭālibīn</i> 10/46</a>, holds the caliphate contracted for one who seizes it by force after the imam's death, and on the soundest Shāfiʿī view even for one who is <span lang=ar dir=rtl>فاسقا، أو جاهلا</span> ('a sinner or ignorant'), 'even though he sins by doing it'. None of the texts quoted in these notes sets a threshold of territory. Al-Juwaynī's own test, <a class=\"bk\" href=\"https://shamela.ws/book/8323/67\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-Umam</i> 1/55-56</a>, is power so evident that the imam's followers would not be crushed if opposition arose, and Ibn al-Humām holds that a conqueror whom another overpowers is deposed. That a faction holding part of Iraq and Syria could not claim a caliphate over all Muslims is our own reasoning, not a rule stated in these texts (see the appendix 'Al-Baghdadi by the same books').</p>",
+  "sources": [
+   "Ibn Taymiyya, Minhāj al-sunna al-nabawiyya 1/529–530 (https://shamela.ws/book/927/527; https://shamela.ws/book/927/528)",
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975)",
+   "al-Juwaynī, Ghiyāth al-Umam 1/55-56 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)",
+   "Rashīd Riḍā, al-Khilāfa, quoting Ibn al-Humām, al-Musāyara (shamela.ws/book/9682/38; https://shamela.ws/book/9682/39)"
+  ],
+  "report": "Refusals report §4c (point 22: Ibn Taymiyya's \"majority of those with power\"); quote re-read on the page Dec 2026"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Holds for the route of pledge in both versions",
+  "basis": "The Arabic asks the same question (من الذي ولاكم على الأمة؟ هل هي جماعتكم؟) as the English; the question concerns a group's pledge, and the note adds that conquest is judged differently.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-364",
+   "approved_version": "C-364",
+   "apply_text": "· severity 2 · speaker · Note rec-holds-caliphate (s22), source entry for Rashīd Riḍā quoting Ibn al-Humām  \n*Items: I4141*\n\n- **Problem:** The quoted text is Ibn al-Humām (following al-Ghazālī), quoted by Riḍā. Riḍā's own view right after differs: ومعنى هذا أن سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... ومقتضاه أنه يجب السعي دائما لإزالتها عند الإمكان (al-Khilāfa p. 45, https://shamela.ws/book/9682/39). The note should say so, since Riḍā's view weighs against a lenient reading of rule by conquest.\n- **Now:** Rashīd Riḍā, al-Khilāfa, quoting Ibn al-Humām, al-Musāyara (shamela.ws/book/9682/38; https://shamela.ws/book/9682/39)\n- **Proposed:** In the body, after the Ibn al-Humām sentence, add: '(Riḍā, who quotes him, adds that rule by conquest is like eating carrion in necessity and that one must always strive to remove it when possible: سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... يجب السعي دائما لإزالتها عند الإمكان, al-Khilāfa p. 45.)'",
+   "original_proposal": "**C-364** · severity 2 · speaker · Note rec-holds-caliphate (s22), source entry for Rashīd Riḍā quoting Ibn al-Humām  \n*Items: I4141*\n\n- **Problem:** The quoted text is Ibn al-Humām (following al-Ghazālī), quoted by Riḍā. Riḍā's own view right after differs: ومعنى هذا أن سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... ومقتضاه أنه يجب السعي دائما لإزالتها عند الإمكان (al-Khilāfa p. 45, https://shamela.ws/book/9682/39). The note should say so, since Riḍā's view weighs against a lenient reading of rule by conquest.\n- **Now:** Rashīd Riḍā, al-Khilāfa, quoting Ibn al-Humām, al-Musāyara (shamela.ws/book/9682/38; https://shamela.ws/book/9682/39)\n- **Proposed:** In the body, after the Ibn al-Humām sentence, add: '(Riḍā, who quotes him, adds that rule by conquest is like eating carrion in necessity and that one must always strive to remove it when possible: سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... يجب السعي دائما لإزالتها عند الإمكان, al-Khilāfa p. 45.)'",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1004",
+   "approved_version": "M-1004.r1",
+   "apply_text": "In the consensus notes add: 'Al-Juwaynī claims consensus against the condition: وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع (\"we have established that consensus is not a condition: the condition of consensus is excluded by consensus\"), Ghiyāth al-umam p. 70 (https://shamela.ws/book/8323/67). He says it while setting out al-Bāqillānī's view that one elector suffices; his own test, on the same page, is a following with evident power (شوكة ظاهرة).' Keep the page citation consistent with the existing '1/55-56' citation of the same link, or name both editions.",
+   "original_proposal": "**M-1004** (I4123, application): Supported. A stronger classical text for the notes on consensus is on the al-Juwaynī page already cited: وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع ('we have established that consensus is not a condition: consensus is excluded by consensus'), Ghiyāth al-umam (Shamela ed.) p. 70, https://shamela.ws/book/8323/67 (Agent 2).",
+   "evidence": [
+    {
+     "text": "وأقرب المذاهب ما ارتضاه القاضي أبو بكر ... ووجه هذا المذهب أنه تقرر أن الإجماع ليس شرطا في عقد الإمامة",
+     "url": "https://shamela.ws/book/8323/66"
+    },
+    {
+     "text": "وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع ... فالوجه عندي في ذلك أن يعتبر في البيعة حصول مبلغ من الأتباع ... تحصل بهم شوكة ظاهرة",
+     "url": "https://shamela.ws/book/8323/67"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1005",
+   "approved_version": "M-1005",
+   "apply_text": "Quote is on 1/531 (https://shamela.ws/book/927/529), not 1/529-530. The same page continues وأبو بكر بايعه المهاجرون والأنصار ('Abū Bakr was pledged to by the Muhājirūn and the Anṣār'), which also bears on note 199's claim about the Anṣār.",
+   "original_proposal": "**M-1005** (I4126, link): Quote is on 1/531 (https://shamela.ws/book/927/529), not 1/529-530. The same page continues وأبو بكر بايعه المهاجرون والأنصار ('Abū Bakr was pledged to by the Muhājirūn and the Anṣār'), which also bears on note 199's claim about the Anṣār.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1006",
+   "approved_version": "M-1006.r1",
+   "apply_text": "'Al-Nawawī's Rawḍat al-ṭālibīn 10/46 (abridging al-Rāfiʿī, without objection) holds the caliphate contracted ...'",
+   "original_proposal": "**M-1006** (I4132, speaker): The conquest passage in Rawḍat al-ṭālibīn 10/46 stands after al-Nawawī's own inserted remark (قلت ... والله أعلم) ends, so it is al-Rāfiʿī's text as abridged by al-Nawawī, left without objection. https://shamela.ws/book/499/3975. Crediting it to al-Nawawī is the usual convention, but the note says 'holds'.",
+   "evidence": [
+    {
+     "text": "والله أعلم. فصل وأما الطريق الثالث، فهو القهر والاستيلاء ... فإن لم يكن جامعا للشرائط بأن كان فاسقا، أو جاهلا، فوجهان، أصحهما: انعقادها",
+     "url": "https://shamela.ws/book/499/3975"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1007",
+   "approved_version": "M-1007",
+   "apply_text": "The Shamela edition (ed. al-Dīb) has the passage on pp. 70-71, https://shamela.ws/book/8323/67, /68 (Agent 2). Give both paginations.",
+   "original_proposal": "**M-1007** (I4135, link): The Shamela edition (ed. al-Dīb) has the passage on pp. 70-71, https://shamela.ws/book/8323/67, /68 (Agent 2). Give both paginations.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1008",
+   "approved_version": "M-1008",
+   "apply_text": "Add /529 (1/531).",
+   "original_proposal": "**M-1008** (I4138, link): Add /529 (1/531).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1009",
+   "approved_version": "M-1009",
+   "apply_text": "OpenITI reference instead of a page link.",
+   "original_proposal": "**M-1009** (I4140, link): OpenITI reference instead of a page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

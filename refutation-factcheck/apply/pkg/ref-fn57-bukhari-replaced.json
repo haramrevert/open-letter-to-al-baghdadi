@@ -1,0 +1,86 @@
+{
+ "note": {
+  "id": "ref-fn57-bukhari-replaced",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s23",
+  "title": "English replaces the Bukhari reference with a duplicate",
+  "en": [
+   "Fath Al-Bari, Ibn Hajar (Vol. 3, p. 621)."
+  ],
+  "ar": [
+   "رواه البخاري (١٨٨٦) في كتاب الحج"
+  ],
+  "body": "<p>The English has lost the hadith's source. Its note 57 reads “Fath al-Bari, Ibn Hajar (Vol. 3, p. 621)”, word for word the same as note 58. The Arabic note 57 gives the real source: <a class=\"bk\" href=\"https://shamela.ws/book/735/3025\" target=\"_blank\" rel=\"noopener\">al-Bukhari no. 1886</a>. That is Anas's report that Mohammed, coming back from a journey, “looked at the walls of Medina and hurried his mount ... out of love for it” (<span lang=ar dir=rtl>حركها من حبها</span>). It sits in the Book of the Virtues of Medina, which follows the Hajj books, so the Arabic's “Kitab al-Hajj” is loose but not wrong.</p><p>Ibn Hajar's sentence on love of the homeland is correctly cited at <a class=\"bk\" href=\"https://shamela.ws/book/1673/2288\" target=\"_blank\" rel=\"noopener\"><i>Fath al-Bari</i> 3/621</a> (Dar al-Maʿrifa). He makes it on the parallel report in the chapters on ʿUmra (<a class=\"bk\" href=\"https://shamela.ws/book/735/2891\" target=\"_blank\" rel=\"noopener\">al-Bukhari no. 1802</a>), where al-Harith b. ʿUmayr adds “out of love for it”.</p>",
+  "sources": [
+   "al-Bukhari nos. 1886 and 1802 (hadith-api)",
+   "Ibn Hajar, Fath al-Bari 3/621 (Dar al-Maʿrifa 1379; OpenITI Shamela0001673)"
+  ],
+  "report": "new: verified in hadith-api dataset and OpenITI Fath al-Bari; Audit Part B, Part 1 (Footnotes)",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic note 57 gives رواه البخاري (١٨٨٦); the English note 57 duplicates note 58.",
+  "verdict_line": "Wrong in the English only: note 57 should be al-Bukhārī no. 1886",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Fath Al-Bari, Ibn Hajar (Vol. 3, p. 621).",
+    "fix": "Narrated by Al-Bukhari, no. 1886 (Kitab Fada’il al-Madina)",
+    "occurrence": 1,
+    "where": "footnote 57 only (the same string is also footnote 58, which is correct)"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-1047",
+   "approved_version": "M-1047",
+   "apply_text": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "original_proposal": "**M-1047** (I4301, link): The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1048",
+   "approved_version": "M-1048",
+   "apply_text": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "original_proposal": "**M-1048** (I4307, link): The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1049",
+   "approved_version": "M-1049",
+   "apply_text": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "original_proposal": "**M-1049** (I4308, link): The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1051",
+   "approved_version": "M-1051",
+   "apply_text": "Link 735/2891 is the Bughā page (no. 1708); give both numbers. Sulṭāniyya: https://shamela.ws/book/1681/2879. The addition «حركها من حبها» is al-Bukhārī's own remark after the hadith («قال أبو عبد الله: زاد الحارث بن عمير»).",
+   "original_proposal": "**M-1051** (I4313, link): Link 735/2891 is the Bughā page (no. 1708); give both numbers. Sulṭāniyya: https://shamela.ws/book/1681/2879. The addition «حركها من حبها» is al-Bukhārī's own remark after the hadith («قال أبو عبد الله: زاد الحارث بن عمير»).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1052",
+   "approved_version": "M-1052",
+   "apply_text": "Sources entry says 'hadith-api' with no page link.",
+   "original_proposal": "**M-1052** (I4315, link): Sources entry says 'hadith-api' with no page link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1053",
+   "approved_version": "M-1053",
+   "apply_text": "Sources entry has no URL.",
+   "original_proposal": "**M-1053** (I4316, link): Sources entry has no URL.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

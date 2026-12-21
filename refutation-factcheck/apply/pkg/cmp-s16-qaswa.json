@@ -1,0 +1,51 @@
+{
+ "note": {
+  "id": "cmp-s16-qaswa",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s16",
+  "title": "Hudud not applied \"in hardship\" vs \"in a cruel manner\"",
+  "en": [
+   "they are not to be applied in a cruel manner"
+  ],
+  "ar": [
+   "فلا تطبق في ظروف القسوة"
+  ],
+  "body": "<p>The English turns a rule about <i>when</i> hudud apply into a rule about <i>how</i>. The Arabic reads <span lang=ar dir=rtl>واستيفاء شروط الوجوب، فلا تطبق في ظروف القسوة</span>, 'once the conditions that make them due are met; they are not applied in <i>circumstances</i> of harshness'. The next sentence cites ʿUmar's famine year, which fits the reading 'circumstances' (famine, destitution). 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22)"
+  ],
+  "report": "Comparison T1 #27; Audit Part B, Part 1 (§16)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic reads فلا تطبق في ظروف القسوة ('in circumstances of harshness').",
+  "verdict_line": "Wrong in the English only: the Arabic says «في ظروف القسوة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "in a cruel manner",
+    "fix": "in circumstances of hardship"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-319",
+   "approved_version": "C-319",
+   "apply_text": "· severity 2 · translation · Note cmp-s16-qaswa (s16), 'Hudud not applied in hardship vs in a cruel manner'  \n*Items: I3716*\n\n- **Problem:** The same English sentence of the letter renders واستيفاء شروط الوجوب ('and the fulfilment of the conditions that make them due') as 'and meeting the burden of proof' (letter §16, EN p. 17; AR p. 22). Conditions of liability (sanity, majority, custody, minimum value, etc.) are wider than proof. The note quotes the Arabic correctly but does not flag this second mistranslation.\n- **Now:** 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it.\n- **Proposed:** 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it. The same English sentence renders واستيفاء شروط الوجوب ('fulfilment of the conditions that make them due') as 'meeting the burden of proof', which narrows a set of legal conditions to evidence. Add redline (EN): 'meeting the burden of proof' -> 'meeting the conditions that make them due'.",
+   "original_proposal": "**C-319** · severity 2 · translation · Note cmp-s16-qaswa (s16), 'Hudud not applied in hardship vs in a cruel manner'  \n*Items: I3716*\n\n- **Problem:** The same English sentence of the letter renders واستيفاء شروط الوجوب ('and the fulfilment of the conditions that make them due') as 'and meeting the burden of proof' (letter §16, EN p. 17; AR p. 22). Conditions of liability (sanity, majority, custody, minimum value, etc.) are wider than proof. The note quotes the Arabic correctly but does not flag this second mistranslation.\n- **Now:** 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it.\n- **Proposed:** 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it. The same English sentence renders واستيفاء شروط الوجوب ('fulfilment of the conditions that make them due') as 'meeting the burden of proof', which narrows a set of legal conditions to evidence. Add redline (EN): 'meeting the burden of proof' -> 'meeting the conditions that make them due'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0907",
+   "approved_version": "M-0907",
+   "apply_text": "القسوة classically is hardness, harshness (Lisān, root q-s-w: 'القسوة: الصلابة في كل شيء', esp. hardness of heart), not 'hardship'; and ظروف in the sense 'circumstances' is modern usage. The letter is modern Arabic, so 'in harsh circumstances' (modern: ظروف قاسية) is the right reading; the redline's 'hardship' leans toward famine more than the word does.",
+   "original_proposal": "**M-0907** (I3713, lexicon): القسوة classically is hardness, harshness (Lisān, root q-s-w: 'القسوة: الصلابة في كل شيء', esp. hardness of heart), not 'hardship'; and ظروف in the sense 'circumstances' is modern usage. The letter is modern Arabic, so 'in harsh circumstances' (modern: ظروف قاسية) is the right reading; the redline's 'hardship' leans toward famine more than the word does.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

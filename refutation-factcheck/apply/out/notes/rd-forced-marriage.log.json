@@ -1,0 +1,47 @@
+[
+ {
+  "id": "C-312.r1",
+  "status": "conflict",
+  "detail": "Revision applied (husband's power not a ruler's; Q 33:33 and al-Qurṭubī 14/179). Its opening 'for confinement, the Ḥanbalī manual ...' overlaps C-315.r1's rewrite of the same summary sentence; kept C-315.r1's summary sentence and placed C-312.r1's text right after it."
+ },
+ {
+  "id": "C-313",
+  "status": "applied",
+  "detail": "Suitable-match condition (فوضعها في كفاءة) and al-Inṣāf «فعلى المذهب: يستحب إذنها. وكذا إذن أمها» added; quote presented as the first of Aḥmad's two reports."
+ },
+ {
+  "id": "C-314.r1",
+  "status": "applied",
+  "detail": "Revision applied after the 7/295 quote: Aḥmad's words, Ibn Baṭṭa's unchained Anas report, Ibn Qudāma's limit on parents, mosques (al-Qāḍī vs Ibn Qudāma)."
+ },
+ {
+  "id": "C-315.r1",
+  "status": "applied",
+  "detail": "Summary made conditional and named the three schools' relied-upon views; Qur'an 33:33 added for confinement."
+ },
+ {
+  "id": "C-316.r1",
+  "status": "conflict",
+  "detail": "Its last-line rewrite clashes with M-0879.r2's last line for the same sentence. Used M-0879.r2's last line; C-316.r1's dissent list (Aḥmad's other report, al-Awzāʿī, al-Thawrī, Abū ʿUbayd, Abū Thawr, Ibn al-Mundhir) is kept in the new dissent paragraph."
+ },
+ {
+  "id": "M-0878",
+  "status": "already",
+  "detail": "Translation 'most of the school's authorities' and 'without qualification' kept as is."
+ },
+ {
+  "id": "M-0879.r2",
+  "status": "applied",
+  "detail": "Lead line and three-school list (Mālikī 2/222, Shāfiʿī Minhāj p. 206, Ḥanbalī Inṣāf 8/55, Ḥanafī consent), dissent paragraph with the hadith (al-Bukhārī 5136 linked; Muslim 1419) and new last line."
+ },
+ {
+  "id": "M-0880.r1",
+  "status": "applied",
+  "detail": "Guardian gloss: grandfather for the Shāfiʿīs when there is no father, with the Minhāj quote."
+ },
+ {
+  "id": "M-0881",
+  "status": "applied",
+  "detail": "'how can that be right' changed to 'how can that be valid?', noting it continues with Q 4:1 and a hadith."
+ }
+]

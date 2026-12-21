@@ -1,0 +1,69 @@
+{
+ "note": {
+  "id": "cmp-s1-idin",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s1",
+  "title": "Q 15:91 turned from Jews and Christians against Muslims",
+  "en": [
+   "those who have reduced the Recitation, to parts"
+  ],
+  "ar": [
+   "عضين"
+  ],
+  "body": "<p>The rendering is supported, the use is not. <span lang=ar dir=rtl>عضين</span> is glossed in Lisan al-'Arab, citing Ibn 'Abbas, as dividing the Qur'an into parts: <span lang=ar dir=rtl>جزؤوه أجزاء … آمنوا ببعضه وكفروا ببعضه</span> (\"they split it into parts... believed in some and disbelieved in some\", <a class=\"bk\" href=\"https://shamela.ws/book/1687/7680\" target=\"_blank\" rel=\"noopener\">15/68</a>). But Lisan names the people: <span lang=ar dir=rtl>قال ابن عباس: هم اليهود والنصارى الذين جعلوا القرآن عضين</span> (\"Ibn 'Abbas said: they are the Jews and Christians who made the Qur'an into parts\", <a class=\"bk\" href=\"https://shamela.ws/book/1687/6394\" target=\"_blank\" rel=\"noopener\">12/481</a>). A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an <span lang=ar dir=rtl>كذبا وسحرا وشعرا وكهانة</span> (\"lies, sorcery, poetry and soothsaying\", <a class=\"bk\" href=\"https://shamela.ws/book/1687/7077\" target=\"_blank\" rel=\"noopener\">13/516</a>).</p><p>On either derivation the verse concerns non-Muslims who rejected the Qur'an. The letter turns it into a rule of method against Muslim jurists who quote verses selectively.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/68, 12/481, 13/516 (Dar Sadir; Shamela 1687)"
+  ],
+  "report": "Comparison T2 (عضين)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic applies Q 15:91 (عضين) to Muslim jurists in the same way; the English rendering itself is supported.",
+  "verdict_line": "Misapplied in both versions; the rendering is fine",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-149",
+   "approved_version": "C-149",
+   "apply_text": "· severity 2 · symmetry · note 60 (cmp-s1-idin), title and last sentence  \n*Items: I1388, I1396*\n\n- **Problem:** The letter cites Q 2:85, Q 5:13 and Q 15:91 together for its method (EN §1, en_text.md l.47; AR p01-11 l.33). Q 2:85 and 5:13 are also addressed to the People of the Book, yet the note faults only 15:91. Applying a verse about earlier communities as a warning to Muslims is ordinary exegetical practice. The fair point is narrower: 15:91 is about people who rejected the Qur'an, and the letter extends it by analogy without saying so.\n- **Now:** [title] Q 15:91 turned from Jews and Christians against Muslims  ||  The letter turns it into a rule of method against Muslim jurists who quote verses selectively.\n- **Proposed:** [title] Q 15:91: a verse about rejecters of the Qur'an, used by analogy  ||  The letter uses it, with 2:85 and 5:13, which also speak of the People of the Book, as a rule of method for Muslim jurists. That is a common way to apply such verses, but it is an extension by analogy, not what the verse says.",
+   "original_proposal": "**C-149** · severity 2 · symmetry · note 60 (cmp-s1-idin), title and last sentence  \n*Items: I1388, I1396*\n\n- **Problem:** The letter cites Q 2:85, Q 5:13 and Q 15:91 together for its method (EN §1, en_text.md l.47; AR p01-11 l.33). Q 2:85 and 5:13 are also addressed to the People of the Book, yet the note faults only 15:91. Applying a verse about earlier communities as a warning to Muslims is ordinary exegetical practice. The fair point is narrower: 15:91 is about people who rejected the Qur'an, and the letter extends it by analogy without saying so.\n- **Now:** [title] Q 15:91 turned from Jews and Christians against Muslims  ||  The letter turns it into a rule of method against Muslim jurists who quote verses selectively.\n- **Proposed:** [title] Q 15:91: a verse about rejecters of the Qur'an, used by analogy  ||  The letter uses it, with 2:85 and 5:13, which also speak of the People of the Book, as a rule of method for Muslim jurists. That is a common way to apply such verses, but it is an extension by analogy, not what the verse says.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-150",
+   "approved_version": "C-150",
+   "apply_text": "· severity 2 · lexicon · note 60 (cmp-s1-idin), Lisān 13/516  \n*Items: I1394*\n\n- **Problem:** Lisān al-ʿArab 13/516 (https://shamela.ws/book/1687/7077): «كذبا وسحرا وشعرا وكهانة» belongs to the first derivation (ʿiḍa from ʿiḍwa, «من عضيت الشيء إذا فرقته»: they split up their sayings about the Qur'an). The second derivation (from ʿiḍha) is al-Farrāʾ's «العضون في كلام العرب السحر». The note gives the phrase to the wrong derivation; its conclusion still holds.\n- **Now:** A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an «كذبا وسحرا وشعرا وكهانة» (\"lies, sorcery, poetry and soothsaying\", 13/516).\n- **Proposed:** Lisan 13/516 gives two derivations: from ʿiḍwa ('a part'), applied to those who split up their sayings about the Qur'an and called it «كذبا وسحرا وشعرا وكهانة» (\"lies, sorcery, poetry and soothsaying\"), and from ʿiḍha, which al-Farrāʾ reads as sorcery: «العضون في كلام العرب السحر» (\"ʿiḍūn in the speech of the Arabs is sorcery\").",
+   "original_proposal": "**C-150** · severity 2 · lexicon · note 60 (cmp-s1-idin), Lisān 13/516  \n*Items: I1394*\n\n- **Problem:** Lisān al-ʿArab 13/516 (https://shamela.ws/book/1687/7077): «كذبا وسحرا وشعرا وكهانة» belongs to the first derivation (ʿiḍa from ʿiḍwa, «من عضيت الشيء إذا فرقته»: they split up their sayings about the Qur'an). The second derivation (from ʿiḍha) is al-Farrāʾ's «العضون في كلام العرب السحر». The note gives the phrase to the wrong derivation; its conclusion still holds.\n- **Now:** A second derivation, from 'idah (sorcery, lying), applies it to those who called the Qur'an «كذبا وسحرا وشعرا وكهانة» (\"lies, sorcery, poetry and soothsaying\", 13/516).\n- **Proposed:** Lisan 13/516 gives two derivations: from ʿiḍwa ('a part'), applied to those who split up their sayings about the Qur'an and called it «كذبا وسحرا وشعرا وكهانة» (\"lies, sorcery, poetry and soothsaying\"), and from ʿiḍha, which al-Farrāʾ reads as sorcery: «العضون في كلام العرب السحر» (\"ʿiḍūn in the speech of the Arabs is sorcery\").",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0305",
+   "approved_version": "M-0305",
+   "apply_text": "'The use is not [supported]' is stronger than the evidence; see I1388.",
+   "original_proposal": "**M-0305** (I1390, application): 'The use is not [supported]' is stronger than the evidence; see I1388.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0306",
+   "approved_version": "M-0306",
+   "apply_text": "On Lisān 15/68 (https://shamela.ws/book/1687/7680) the two phrases belong to different speakers: «جَزَّؤُوهُ أَجْزَاءً» is in Ibn ʿAbbās's hadith; «آمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» is al-Layth's gloss. But the whole statement is Ibn ʿAbbās's in al-Bukhārī no. 4705 (al-Bughā 4428), Kitāb al-Tafsīr, bāb «الذين جعلوا القرآن عضين»: «هُمْ أَهْلُ الْكِتَابِ، جَزَّءُوهُ أَجْزَاءً، فَآمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» (Fatḥ 8/382, https://shamela.ws/book/1673/4729). So the attribution is right, but not on the page cited, and al-Bukhārī is the stronger source.",
+   "original_proposal": "**M-0306** (I1392, speaker): On Lisān 15/68 (https://shamela.ws/book/1687/7680) the two phrases belong to different speakers: «جَزَّؤُوهُ أَجْزَاءً» is in Ibn ʿAbbās's hadith; «آمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» is al-Layth's gloss. But the whole statement is Ibn ʿAbbās's in al-Bukhārī no. 4705 (al-Bughā 4428), Kitāb al-Tafsīr, bāb «الذين جعلوا القرآن عضين»: «هُمْ أَهْلُ الْكِتَابِ، جَزَّءُوهُ أَجْزَاءً، فَآمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ» (Fatḥ 8/382, https://shamela.ws/book/1673/4729). So the attribution is right, but not on the page cited, and al-Bukhārī is the stronger source.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0307",
+   "approved_version": "M-0307",
+   "apply_text": "No page links in sources entry.",
+   "original_proposal": "**M-0307** (I1397, link): No page links in sources entry.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

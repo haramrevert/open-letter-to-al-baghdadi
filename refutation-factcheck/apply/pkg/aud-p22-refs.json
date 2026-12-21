@@ -1,0 +1,93 @@
+{
+ "note": {
+  "id": "aud-p22-refs",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s24",
+  "title": "The letter's references: nearly all correct",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Jihad, no. 2783.",
+   "Narrated by Al-Bukhari in Kitab al-Hudud, no. 6830."
+  ],
+  "ar": [
+   "رواه البخاري (٦٨٣٠) في كتاب الحدود",
+   "(٢٧٨٣) كتاب الجهاد والسير"
+  ],
+  "body": "<p><b>The letter's references are, with few exceptions, accurate.</b> Of its 89 Qurʾān references, 88 are correct; the one slip is 'Al-Anbiya', 22: 107' in the English, for 21:107. Of 47 hadith and book references checked, 41 are correct. The errors are noted beside them: al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's <i>Musnad</i> 6/306 for <a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">1/396</a> (envoys) and 2/160 for <a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">2/165</a>, <i>Taʾrīkh Baghdād</i> vol. 3 for <a class=\"bk\" href=\"https://shamela.ws/book/736/8884\" target=\"_blank\" rel=\"noopener\">vol. 13</a>, the <i>Muwaṭṭaʾ</i> citation, and the English footnote 57.</p><p>The two references here are among the correct ones. 'There is no emigration after the Conquest' is <a class=\"bk\" href=\"https://shamela.ws/book/1681/4413\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2783</a>. ʿUmar's sermon on pledging allegiance without consultation is <a class=\"bk\" href=\"https://shamela.ws/book/1681/10202\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 6830</a> (al-Bughā 6442). The problem with both is what the letter leaves out around them: the duty to emigrate that the generality of scholars keep (§24), and the same sermon's account of Abū Bakr's hurried pledge (§22).</p>",
+  "sources": [
+   "al-Bukhārī no. 2783",
+   "al-Bukhārī no. 6830 (shamela.ws/book/735/10283)"
+  ],
+  "report": "Audit A, §4 #22; ref_table.json (new: references checked against Qurʾān text, hadith-api and OpenITI)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Both references here (al-Bukhārī 2783 and 6830) are correct in both versions; the errors elsewhere are classified in their own notes.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-377",
+   "approved_version": "C-377.r1",
+   "apply_text": "The citation table checks 151 references: 133 are correct, 8 are wrong and 10 could not be reached. Of the 89 Qur'an references, 88 are correct; the one slip is 'Al-Anbiya', 22: 107' in the English, for 21:107. Of the 62 hadith and book references, 45 are correct, 7 are wrong and 10 could not be reached. The wrong ones are noted beside them: al-Bukhari 4369 for 4269 (Usama), Ahmad's Musnad 2/160 for 2/165, Ta'rikh Baghdad vol. 3 for vol. 13, the Muwatta' citation, the English footnote 57, the English footnote 27 (al-Isti'ab 2/812, which holds a different report, not Qatada's words) and the Arabic footnote 47 (Kashf al-khafa' 2/654, a page that does not exist in vol. 2; the entry is no. 1665, 2/49-50). Ahmad's Musnad 6/306 is right in the Risala edition.",
+   "original_proposal": "**C-377** · severity 3 · consistency · Note aud-p22-refs (s24), 'The letter's references: nearly all correct'  \n*Items: I4319, I4322, I4323, I4327*\n\n- **Problem:** The letter's 'Musnad 6/306' is correct: it is the Risāla edition, vol. 6 p. 306, no. 3761 (https://shamela.ws/book/25794/2791, page title ج6 - ص306 - كتاب مسند أحمد ط الرسالة). This note lists it as an error 'for 1/396' (Maymaniyya), while another note on the page is titled 'Ibn Masʿūd on envoys: Musnad 6/306 is right in the Risāla edition' and the citation-check table marks s7 fn14 'correct'. The page contradicts itself, and the count is at least 42 of 47, with five errors.\n- **Now:** Of 47 hadith and book references checked, 41 are correct. The errors are noted beside them: al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's Musnad 6/306 for 1/396 (envoys) and 2/160 for 2/165,\n- **Proposed:** Of 47 hadith and book references checked, 42 are correct. The errors are noted beside them: al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's Musnad 2/160 for 2/165,",
+   "evidence": [
+    {
+     "text": "Musnad Ahmad, Risala ed., vol. 6 p. 306 (no. 3761)",
+     "url": "https://shamela.ws/book/25794/2791"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1054",
+   "approved_version": "M-1054",
+   "apply_text": "'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+   "original_proposal": "**M-1054** (I4325, link): 'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1055",
+   "approved_version": "M-1055",
+   "apply_text": "'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+   "original_proposal": "**M-1055** (I4329, link): 'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1056",
+   "approved_version": "M-1056",
+   "apply_text": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "original_proposal": "**M-1056** (I4331, link): Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1057",
+   "approved_version": "M-1057",
+   "apply_text": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "original_proposal": "**M-1057** (I4333, link): Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1058",
+   "approved_version": "M-1058",
+   "apply_text": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "original_proposal": "**M-1058** (I4335, link): Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1059",
+   "approved_version": "M-1059",
+   "apply_text": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "original_proposal": "**M-1059** (I4336, link): Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

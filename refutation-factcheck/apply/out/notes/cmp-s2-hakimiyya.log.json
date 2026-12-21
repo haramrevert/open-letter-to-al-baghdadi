@@ -1,0 +1,17 @@
+[
+ {
+  "id": "C-160",
+  "status": "applied",
+  "detail": "Title, body and redline 1 fix replaced as proposed; severity lowered to 1; verdict_line aligned ('correct but loses the echo')."
+ },
+ {
+  "id": "M-0361",
+  "status": "applied",
+  "detail": "Quotation punctuation follows the letter: «،» not «؛»."
+ },
+ {
+  "id": "M-0362",
+  "status": "applied",
+  "detail": "Cross-reference reworded to match the corrected istikhlāf note (C-158): no longer 'the linguistic claim fails'."
+ }
+]

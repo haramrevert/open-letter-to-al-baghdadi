@@ -1,0 +1,67 @@
+{
+ "note": {
+  "id": "aud-f13c-black-banners",
+  "cat": "grading",
+  "severity": 2,
+  "section": "ali",
+  "title": "A weak saying of ʿAlī, filed under the ʿAbbāsids, applied to ISIS",
+  "en": [
+   "Nu’aym ibn Hammad narrates in Al-Fitan, that the 4th Caliph, Ali ibn Abi Talib said",
+   "that is related by Al-Bukhari’s teacher (Nu’aym bin Hamad)",
+   "through a clear and correct Islamic proclamation (like this open letter)"
+  ],
+  "ar": [
+   "روى نعيم بن حماد في كتابه الفتن",
+   "ورواه شيخ البخاري (نعيم بن حماد)",
+   "ببيان إسلامي صحيح كهذا البيان"
+  ],
+  "body": "<p><b>A weakly transmitted saying of ʿAlī, which its own compiler files under the ʿAbbāsid revolt, is applied line by line to ISIS.</b> Nuʿaym ibn Ḥammād, <a class=\"bk\" href=\"https://shamela.ws/book/13047/575\" target=\"_blank\" rel=\"noopener\"><i>al-Fitan</i> no. 573</a>. The chain is <span lang=ar dir=rtl>حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي</span>. It is a saying of ʿAlī, not of Mohammed. Nuʿaym places it in the chapter <span lang=ar dir=rtl>في خروج بني العباس</span> ('on the emergence of the Banū al-ʿAbbās').</p><p>The letter presents Nuʿaym as 'al-Bukhārī's teacher'. Al-Dhahabī, <a class=\"bk\" href=\"https://shamela.ws/book/22669/4867\" target=\"_blank\" rel=\"noopener\"><i>Siyar</i> 9/26</a> (Dār al-Ḥadīth ed.): <span lang=ar dir=rtl>نعيم ضعيف. قاله أحمد بن شعيب</span> ('Nuʿaym is weak; al-Nasāʾī said so'). The same passage reports a charge that he forged hadith to strengthen the Sunna, which Ibn ʿAdī rejects there. Ibn Ḥajar's <i>Tahdhīb</i> gives both sides: al-ʿIjlī <span lang=ar dir=rtl>نعيم بن حماد مروزي ثقة</span> ('reliable'), and Abū Dāwūd <span lang=ar dir=rtl>عند نعيم نحو عشرين حديثا عن النبي صلى الله عليه وسلم ليس لها أصل</span> ('Nuʿaym has about twenty hadiths from the Prophet with no basis'), <a class=\"bk\" href=\"https://shamela.ws/book/3310/4750\" target=\"_blank\" rel=\"noopener\">10/460–461</a>. Al-Bukhārī used him only alongside another narrator: <span lang=ar dir=rtl>روى عنه البخاري مقرونا</span>, <a class=\"bk\" href=\"https://shamela.ws/book/3310/4748\" target=\"_blank\" rel=\"noopener\">10/458</a>.</p><p>In §2 the letter forbids applying a Qurʾān verse 'to an event that has occurred 1400 years after' it. Here it does exactly that with a weak report, ending with itself as the 'truth' God brings forth.</p>",
+  "sources": [
+   "Nuʿaym ibn Ḥammād, al-Fitan no. 573 (shamela.ws/book/13047/575)",
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ 9/26, Dār al-Ḥadīth ed. (shamela.ws/book/22669/4867)",
+   "Ibn Ḥajar, Tahdhīb al-tahdhīb 10/458–462 (Hyderabad 1326; Shamela 3310)"
+  ],
+  "report": "Audit A, Finding 13(c)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic appendix gives the same report, the same 'teacher of al-Bukhārī' (شيخ البخاري) and the same self-application (ببيان إسلامي صحيح كهذا البيان).",
+  "verdict_line": "Weak report applied to ISIS in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-384",
+   "approved_version": "C-384",
+   "apply_text": "· severity 2 · application · Note aud-f13c-black-banners (appendix on ʿAlī's saying), chain  \n*Items: I4425*\n\n- **Problem:** 'Weakly transmitted' rests in the note only on Nuʿaym, but the chain (حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي, al-Fitan no. 573) has more weak links: Ibn Lahīʿa, Ibn Ḥajar صدوق، خلط بعد احتراق كتبه, al-Dhahabī العمل على تضعيف حديثه (https://shamela.ws/narrator/3868); Rishdīn b. Saʿd, Ibn Ḥajar ضعيف (https://shamela.ws/narrator/2001), though paired with al-Walīd. Abū Rūmān was not identified.\n- **Now:** It is a saying of ʿAlī, not of Mohammed.\n- **Proposed:** It is a saying of ʿAlī, not of Mohammed. Besides Nuʿaym, the chain runs through Ibn Lahīʿa, whose transmission became confused after his books burned (Ibn Ḥajar: صدوق، خلط بعد احتراق كتبه), and, beside al-Walīd, Rishdīn b. Saʿd, whom Ibn Ḥajar calls ضعيف ('weak').",
+   "original_proposal": "**C-384** · severity 2 · application · Note aud-f13c-black-banners (appendix on ʿAlī's saying), chain  \n*Items: I4425*\n\n- **Problem:** 'Weakly transmitted' rests in the note only on Nuʿaym, but the chain (حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي, al-Fitan no. 573) has more weak links: Ibn Lahīʿa, Ibn Ḥajar صدوق، خلط بعد احتراق كتبه, al-Dhahabī العمل على تضعيف حديثه (https://shamela.ws/narrator/3868); Rishdīn b. Saʿd, Ibn Ḥajar ضعيف (https://shamela.ws/narrator/2001), though paired with al-Walīd. Abū Rūmān was not identified.\n- **Now:** It is a saying of ʿAlī, not of Mohammed.\n- **Proposed:** It is a saying of ʿAlī, not of Mohammed. Besides Nuʿaym, the chain runs through Ibn Lahīʿa, whose transmission became confused after his books burned (Ibn Ḥajar: صدوق، خلط بعد احتراق كتبه), and, beside al-Walīd, Rishdīn b. Saʿd, whom Ibn Ḥajar calls ضعيف ('weak').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-385",
+   "approved_version": "C-385",
+   "apply_text": "· severity 2 · speaker · Note aud-f13c-black-banners (appendix on ʿAlī's saying), Siyar 9/26 quote and sources[2]  \n*Items: I4432, I4441*\n\n- **Problem:** The words نعيم ضعيف. قاله أحمد بن شعيب are not al-Dhahabī's. On Siyar 9/26 (https://shamela.ws/book/22669/4867) al-Dhahabī quotes Ibn ʿAdī, who quotes al-Dawlābī (وقال ابن حماد -يعني: الدولابي), reporting al-Nasāʾī. al-Dhahabī's own verdict is on 9/27 (https://shamela.ws/book/22669/4868) and is stronger and aimed at this very book: قلت: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير.\n- **Now:** Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.): نعيم ضعيف. قاله أحمد بن شعيب ('Nuʿaym is weak; al-Nasāʾī said so').\n- **Proposed:** Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.), reports through Ibn ʿAdī and al-Dawlābī: نعيم ضعيف. قاله أحمد بن شعيب ('Nuʿaym is weak; al-Nasāʾī said so'). His own verdict, 9/27: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير ('no one may use him as proof; he compiled Kitāb al-Fitan and put oddities and disowned reports in it'). Sources: add https://shamela.ws/book/22669/4868.",
+   "original_proposal": "**C-385** · severity 2 · speaker · Note aud-f13c-black-banners (appendix on ʿAlī's saying), Siyar 9/26 quote and sources[2]  \n*Items: I4432, I4441*\n\n- **Problem:** The words نعيم ضعيف. قاله أحمد بن شعيب are not al-Dhahabī's. On Siyar 9/26 (https://shamela.ws/book/22669/4867) al-Dhahabī quotes Ibn ʿAdī, who quotes al-Dawlābī (وقال ابن حماد -يعني: الدولابي), reporting al-Nasāʾī. al-Dhahabī's own verdict is on 9/27 (https://shamela.ws/book/22669/4868) and is stronger and aimed at this very book: قلت: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير.\n- **Now:** Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.): نعيم ضعيف. قاله أحمد بن شعيب ('Nuʿaym is weak; al-Nasāʾī said so').\n- **Proposed:** Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.), reports through Ibn ʿAdī and al-Dawlābī: نعيم ضعيف. قاله أحمد بن شعيب ('Nuʿaym is weak; al-Nasāʾī said so'). His own verdict, 9/27: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير ('no one may use him as proof; he compiled Kitāb al-Fitan and put oddities and disowned reports in it'). Sources: add https://shamela.ws/book/22669/4868.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-386",
+   "approved_version": "C-386",
+   "apply_text": "· severity 2 · speaker · Note aud-f13c-black-banners (appendix on ʿAlī's saying), Tahdhīb sentence and link  \n*Items: I4434, I4435, I4442*\n\n- **Problem:** 'Ibn Ḥajar's Tahdhīb gives both sides' presents only critics he quotes. Ibn Ḥajar's own verdict (Taqrīb): صدوق يخطئ كثيرا، فقيه عارف بالفرائض (https://shamela.ws/narrator/6581). On Tahdhīb 10/462 (https://shamela.ws/book/3310/4752) Maslama b. Qāsim: كان صدوقا وهو كثير الخطأ وله أحاديث منكرة في الملاحم انفرد بها, aimed at exactly this genre. Abū Dāwūd's line is on 10/461 (https://shamela.ws/book/3310/4751), not the linked page.\n- **Now:** Ibn Ḥajar's Tahdhīb gives both sides: al-ʿIjlī نعيم بن حماد مروزي ثقة ('reliable'), and Abū Dāwūd عند نعيم نحو عشرين حديثا عن النبي صلى الله عليه وسلم ليس لها أصل ('Nuʿaym has about twenty hadiths from Mohammed with no basis'), 10/460–461.\n- **Proposed:** Ibn Ḥajar's Tahdhīb quotes both sides: al-ʿIjlī نعيم بن حماد مروزي ثقة ('reliable'), and Abū Dāwūd عند نعيم نحو عشرين حديثا عن النبي صلى الله عليه وسلم ليس لها أصل ('Nuʿaym has about twenty hadiths from Mohammed with no basis'), 10/460–461; and Maslama b. Qāsim says he has أحاديث منكرة في الملاحم انفرد بها ('disowned reports on the end-time battles that he alone transmits'), 10/462. Ibn Ḥajar's own verdict is صدوق يخطئ كثيرا ('truthful, makes many mistakes'), Taqrīb al-tahdhīb. Links: 10/460 https://shamela.ws/book/3310/4750, 10/461 /4751, 10/462 /4752. Change sources[3] to 'Ibn Ḥajar, Tahdhīb al-tahdhīb 10/458–462 (Hyderabad 1326; shamela.ws/book/3310/4748 to 3310/4752)'. Note: Maslama's line comes after Ibn Ḥajar's own 'قلت', so it is his addition, not part of the material he inherited from al-Mizzī.",
+   "original_proposal": "**C-386** · severity 2 · speaker · Note aud-f13c-black-banners (appendix on ʿAlī's saying), Tahdhīb sentence and link  \n*Items: I4434, I4435, I4442*\n\n- **Problem:** 'Ibn Ḥajar's Tahdhīb gives both sides' presents only critics he quotes. Ibn Ḥajar's own verdict (Taqrīb): صدوق يخطئ كثيرا، فقيه عارف بالفرائض (https://shamela.ws/narrator/6581). On Tahdhīb 10/462 (https://shamela.ws/book/3310/4752) Maslama b. Qāsim: كان صدوقا وهو كثير الخطأ وله أحاديث منكرة في الملاحم انفرد بها, aimed at exactly this genre. Abū Dāwūd's line is on 10/461 (https://shamela.ws/book/3310/4751), not the linked page.\n- **Now:** Ibn Ḥajar's Tahdhīb gives both sides: al-ʿIjlī نعيم بن حماد مروزي ثقة ('reliable'), and Abū Dāwūd عند نعيم نحو عشرين حديثا عن النبي صلى الله عليه وسلم ليس لها أصل ('Nuʿaym has about twenty hadiths from Mohammed with no basis'), 10/460–461.\n- **Proposed:** Ibn Ḥajar's Tahdhīb quotes both sides: al-ʿIjlī نعيم بن حماد مروزي ثقة ('reliable'), and Abū Dāwūd عند نعيم نحو عشرين حديثا عن النبي صلى الله عليه وسلم ليس لها أصل ('Nuʿaym has about twenty hadiths from Mohammed with no basis'), 10/460–461; and Maslama b. Qāsim says he has أحاديث منكرة في الملاحم انفرد بها ('disowned reports on the end-time battles that he alone transmits'), 10/462. Ibn Ḥajar's own verdict is صدوق يخطئ كثيرا ('truthful, makes many mistakes'), Taqrīb al-tahdhīb. Links: 10/460 https://shamela.ws/book/3310/4750, 10/461 /4751, 10/462 /4752. Change sources[3] to 'Ibn Ḥajar, Tahdhīb al-tahdhīb 10/458–462 (Hyderabad 1326; shamela.ws/book/3310/4748 to 3310/4752)'. Note: Maslama's line comes after Ibn Ḥajar's own 'قلت', so it is his addition, not part of the material he inherited from al-Mizzī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1086",
+   "approved_version": "M-1086",
+   "apply_text": "«روى عنه البخاري مقرونا» is al-Mizzī's line (Tahdhīb al-kamāl) abridged by Ibn Ḥajar; no English given.",
+   "original_proposal": "**M-1086** (I4436, speaker): «روى عنه البخاري مقرونا» is al-Mizzī's line (Tahdhīb al-kamāl) abridged by Ibn Ḥajar; no English given.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

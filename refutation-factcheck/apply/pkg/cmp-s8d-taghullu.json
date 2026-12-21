@@ -1,0 +1,72 @@
+{
+ "note": {
+  "id": "cmp-s8d-taghullu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Do not steal from the spoils\" became \"do not be severe\"",
+  "en": [
+   "Wage war but do not be severe",
+   "and do not loot"
+  ],
+  "ar": [
+   "اغزوا ولا تغلّوا",
+   "ولا تغلل"
+  ],
+  "body": "<p>Mistranslation, and it runs one way. <span lang=ar dir=rtl>ولا تَغُلُّوا</span> is from ghulul, which Lisan al-'Arab defines as <span lang=ar dir=rtl>الخيانة في المغنم خاصة</span>, \"embezzlement from the spoils specifically\" (<a class=\"bk\" href=\"https://shamela.ws/book/1687/5679\" target=\"_blank\" rel=\"noopener\">11/501</a>). The Ḥanafī glossary of legal terms, explaining this very hadith, gives the same: <span lang=ar dir=rtl>الْغُلُولُ ... هُوَ الْخِيَانَةُ فِي الْمَغْنَمِ</span> ('<i>ghulūl</i> ... is embezzlement from the spoils'), <a class=\"bk\" href=\"https://shamela.ws/book/6039/79\" target=\"_blank\" rel=\"noopener\">al-Nasafī, <i>Ṭilbat al-ṭalaba</i> p. 80</a>. The English turns a rule about property into a general rule of mildness that the hadith does not contain, and the letter then makes mildness its theme. \"Be severe\" would need a different root, ghala yaghlu (excess), whose imperative <span lang=ar dir=rtl>تَغْلُوا</span> has no shadda. The letter's Arabic carries the shadda, and the same paragraph renders the same verb in Abu Bakr's orders (<span lang=ar dir=rtl>ولا تغلل</span>) correctly as \"do not loot\".</p><p>Three further points. The letter starts the hadith after <span lang=ar dir=rtl>قاتلوا من كفر بالله</span> (\"fight whoever disbelieves in God\"), the clause naming unbelief as the object of the raid, in a paragraph arguing that jihad is only defensive. Al-Nawawi on the same hadith grades mutilation <span lang=ar dir=rtl>كراهة المثلة</span>, disapproved (makruh), not forbidden, though summary point 18 calls it forbidden. And he limits the ban on killing boys to <span lang=ar dir=rtl>إذا لم يقاتلوا</span>, \"when they do not fight\".</p><p>Best defence: unvocalised, the word can be misread. That explains the error but sits badly with a letter whose second point forbids rulings without mastery of Arabic.</p>",
+  "sources": [
+   "Muslim no. 1731, in al-Nawawi, Sharh Muslim 12/37 (shamela.ws/book/1711/2605)",
+   "Ibn Manzur, Lisan al-'Arab 11/500-501 (shamela.ws/book/1687/5678, /5679)",
+   "al-Nawawi, Sharh Muslim 16/130 (shamela.ws/book/1711/3621)",
+   "al-Nasafī, Ṭilbat al-ṭalaba p. 80 (shamela.ws/book/6039/79)"
+  ],
+  "report": "Audit Part B, Part 2 #1; Part B, Part 1 (§8d)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic hadith is correct (اغزوا ولا تغلّوا), but it starts at the same place as the English, omitting قاتلوا من كفر بالله; 'do not be severe' is English-only.",
+  "verdict_line": "English mistranslates «تغلّوا»; both cut the opening clause",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "do not be severe",
+    "fix": "do not steal from the spoils"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0548",
+   "approved_version": "M-0548",
+   "apply_text": "'whose imperative تَغْلُوا': with لا it is the prohibitive (jussive), not an imperative. The listed source al-Nawawī 16/130 (https://shamela.ws/book/1711/3621) shows exactly this form: فلا تغلوا ولا تقصروا ('do not go to excess and do not fall short'), but the body never cites it.",
+   "original_proposal": "**M-0548** (I2324, lexicon): 'whose imperative تَغْلُوا': with لا it is the prohibitive (jussive), not an imperative. The listed source al-Nawawī 16/130 (https://shamela.ws/book/1711/3621) shows exactly this form: فلا تغلوا ولا تقصروا ('do not go to excess and do not fall short'), but the body never cites it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0549",
+   "approved_version": "M-0549",
+   "apply_text": "The hadith's opening قاتلوا من كفر بالله is in Muslim 1731 (https://shamela.ws/book/1727/4462); the note links only al-Nawawī.",
+   "original_proposal": "**M-0549** (I2329, link): The hadith's opening قاتلوا من كفر بالله is in Muslim 1731 (https://shamela.ws/book/1727/4462); the note links only al-Nawawī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0550",
+   "approved_version": "M-0550",
+   "apply_text": "In al-Nawawī's list (12/37, https://shamela.ws/book/1711/2605) كراهة المثلة stands beside تحريم الغدر ... تحريم الغلول, so 'disapproved' as against 'forbidden' is the right reading in his usage; he calls the whole list فوائد مجمع عليها. The sentence reads as if al-Nawawī were the only word; other jurists call mutilation forbidden.",
+   "original_proposal": "**M-0550** (I2330, lexicon): In al-Nawawī's list (12/37, https://shamela.ws/book/1711/2605) كراهة المثلة stands beside تحريم الغدر ... تحريم الغلول, so 'disapproved' as against 'forbidden' is the right reading in his usage; he calls the whole list فوائد مجمع عليها. The sentence reads as if al-Nawawī were the only word; other jurists call mutilation forbidden.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0551",
+   "approved_version": "M-0551",
+   "apply_text": "Sources entry 16/130 is not used in the body.",
+   "original_proposal": "**M-0551** (I2336, link): Sources entry 16/130 is not used in the body.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

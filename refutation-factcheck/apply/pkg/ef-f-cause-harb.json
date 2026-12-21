@@ -1,0 +1,91 @@
+{
+ "note": {
+  "id": "ef-f-cause-harb",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Cause of jihad': a state of war, not a first attack",
+  "en": [
+   "The reason behind jihad for Muslims is to fight those who fight them, not to fight anyone who does not fight them"
+  ],
+  "ar": [
+   "هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم"
+  ],
+  "body": "<p><b>The letter uses the schools' term <i>sabab al-jihād</i> ('cause of jihad') but changes its content. For the Ḥanafīs the cause is that unbelievers are <i>ḥarb</i>, a status of being at war, and the same lines say Muslims start the fighting.</b></p><p>Ibn Nujaym, <a class=\"bk\" href=\"https://shamela.ws/book/12227/1648\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/76</a>: <span lang=ar dir=rtl>وَسَبَبُ الْجِهَادِ عِنْدَنَا كَوْنُهُمْ حَرْبًا عَلَيْنَا وَعِنْدَ الشَّافِعِيِّ هُوَ كُفْرُهُمْ</span> ('the cause of jihad in our school is their being at war with us, and for al-Shāfiʿī their unbelief'), followed by <span lang=ar dir=rtl>الْجِهَادُ فَرْضُ كِفَايَةٍ ابْتِدَاء</span> ('jihad is a communal obligation, to be undertaken at our initiative'). Ibn al-Humām, <a class=\"bk\" href=\"https://shamela.ws/book/21744/2501\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 5/441</a>: <span lang=ar dir=rtl>وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا لِأَنَّ الْأَدِلَّةَ الْمُوجِبَةَ لَهُ لَمْ تُقَيِّدْ الْوُجُوبَ بِبَدَاءَتِهِمْ</span> ('obligatory even if they do not start the fighting, because the proofs that make it obligatory did not make the obligation depend on their starting it').</p><p>The definitions agree. Ḥanafī: <span lang=ar dir=rtl>الدُّعَاءُ إلَى الدِّينِ الْحَقِّ وَالْقِتَالُ مَعَ مَنْ امْتَنَعَ عَنْ الْقَبُولِ</span> ('summoning to the true religion and fighting those who refuse it'), <a class=\"bk\" href=\"https://shamela.ws/book/9403/2495\" target=\"_blank\" rel=\"noopener\"><i>al-ʿInāya</i> 5/437</a>. Mālikī: <span lang=ar dir=rtl>قتال مسلم كافراً غير ذي عهد؛ لإعلاء كلمة الله</span> ('a Muslim's fighting an unbeliever who has no covenant, to make the word of God supreme'), <a class=\"bk\" href=\"https://shamela.ws/book/16968/971\" target=\"_blank\" rel=\"noopener\">Ibn ʿArafa 3/5</a>.</p><p><b>The letter's formula is Ibn Taymiyya's, without its condition.</b> In <i>al-Siyāsa al-sharʿiyya</i> he first says <span lang=ar dir=rtl>فمن امتنع من هذا قوتل باتفاق المسلمين</span> ('whoever refuses this [that religion be God's] is fought by agreement of the Muslims'), then spares non-combatants <span lang=ar dir=rtl>لأن القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله</span> ('because fighting is for those who fight us when we seek to make God's religion prevail'), citing 2:190, <a class=\"bk\" href=\"https://shamela.ws/book/7289/13945\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 28/354</a>. The letter's <span lang=ar dir=rtl>أن يقاتل المسلمون من يقاتلهم</span> drops 'when we seek to make God's religion prevail', and so turns a rule on whom to fight in a war for religion into a rule against starting one. Al-Zuḥaylī, the letter's fn. 20 source, gives the same shortened form and cites Ibn Taymiyya for it (<a class=\"bk\" href=\"https://shamela.ws/book/384/6236\" target=\"_blank\" rel=\"noopener\"><i>al-Fiqh al-islāmī</i> 8/6425</a>, n. 1).</p><p><b>Best reply</b> (Ibn al-Qayyim, <a class=\"bk\" href=\"https://shamela.ws/book/218/87\" target=\"_blank\" rel=\"noopener\"><i>Aḥkām ahl al-dhimma</i> 1/26</a>): 'we fight whoever wars against us'. <b>Answer:</b> on the same page that war ends only when the enemy <span lang=ar dir=rtl>يدخل في دينه أو يُهادِنَه أو يدخل تحت قهره بالجزية</span> ('enters his religion, makes a truce, or comes under his subjugation through the jizya').</p>",
+  "sources": [
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/76 (shamela.ws/book/12227/1648)",
+   "Ibn al-Humām, Fatḥ al-qadīr 5/441 (shamela.ws/book/21744/2501)",
+   "al-Bābartī, al-ʿInāya 5/437 (shamela.ws/book/9403/2495)",
+   "Ibn ʿArafa, al-Mukhtaṣar al-fiqhī 3/5 (shamela.ws/book/16968/971)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 1/26 (shamela.ws/book/218/87)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/354 (shamela.ws/book/7289/13945)",
+   "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/6425 (shamela.ws/book/384/6236)"
+  ],
+  "report": "Audit Part F §1 rows 4–6, 8; §2 Ḥanafī, Ḥanbalī; §3 (cause of jihad); §4 Charge 1",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: the schools' term given a new meaning",
+  "basis": "Arabic «سبب الجهاد: هو أن يقاتل المسلمون من يقاتلهم» and the English 'reason behind jihad' make the same definition.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-202",
+   "approved_version": "C-202",
+   "apply_text": "· severity 1 · lexicon · note 94 (ef-f-cause-harb), first paragraph  \n*Items: I2091*\n\n- **Problem:** The note's reading of «كونهم حربا علينا» as a status, not an act of attack, is right, and the classical lexicon supports it directly: «وفلان حرب لي أي عدو محارب، وإن لم يكن محاربا» ('X is ḥarb to me: an enemy at war with me, even if he is not actually fighting'), and «ودار الحرب: بلاد المشركين الذين لا صلح بينهم وبين المسلمين» (Lisān al-ʿArab 1/303, https://shamela.ws/book/1687/303). Adding it strengthens the note; severity 1.\n- **Now:** For the Ḥanafīs the cause is that unbelievers are ḥarb, a status of being at war,\n- **Proposed:** For the Ḥanafīs the cause is that unbelievers are ḥarb, a status of being at war (the lexicon: فلان حرب لي أي عدو محارب، وإن لم يكن محاربا, 'X is ḥarb to me: an enemy at war with me, even if he is not actually fighting', Lisān al-ʿArab 1/303),",
+   "original_proposal": "**C-202** · severity 1 · lexicon · note 94 (ef-f-cause-harb), first paragraph  \n*Items: I2091*\n\n- **Problem:** The note's reading of «كونهم حربا علينا» as a status, not an act of attack, is right, and the classical lexicon supports it directly: «وفلان حرب لي أي عدو محارب، وإن لم يكن محاربا» ('X is ḥarb to me: an enemy at war with me, even if he is not actually fighting'), and «ودار الحرب: بلاد المشركين الذين لا صلح بينهم وبين المسلمين» (Lisān al-ʿArab 1/303, https://shamela.ws/book/1687/303). Adding it strengthens the note; severity 1.\n- **Now:** For the Ḥanafīs the cause is that unbelievers are ḥarb, a status of being at war,\n- **Proposed:** For the Ḥanafīs the cause is that unbelievers are ḥarb, a status of being at war (the lexicon: فلان حرب لي أي عدو محارب، وإن لم يكن محاربا, 'X is ḥarb to me: an enemy at war with me, even if he is not actually fighting', Lisān al-ʿArab 1/303),",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-203",
+   "approved_version": "C-203",
+   "apply_text": "· severity 1 · speaker · note 94 (ef-f-cause-harb), second paragraph  \n*Items: I2092*\n\n- **Problem:** Ibn Nujaym closes the sentence «كذا في النهاية»: he is quoting al-Sighnāqī's al-Nihāya (al-Baḥr al-rāʾiq 5/76, https://shamela.ws/book/12227/1648). He agrees.\n- **Now:** Ibn Nujaym, al-Baḥr al-rāʾiq 5/76:\n- **Proposed:** Ibn Nujaym, quoting al-Nihāya, al-Baḥr al-rāʾiq 5/76:",
+   "original_proposal": "**C-203** · severity 1 · speaker · note 94 (ef-f-cause-harb), second paragraph  \n*Items: I2092*\n\n- **Problem:** Ibn Nujaym closes the sentence «كذا في النهاية»: he is quoting al-Sighnāqī's al-Nihāya (al-Baḥr al-rāʾiq 5/76, https://shamela.ws/book/12227/1648). He agrees.\n- **Now:** Ibn Nujaym, al-Baḥr al-rāʾiq 5/76:\n- **Proposed:** Ibn Nujaym, quoting al-Nihāya, al-Baḥr al-rāʾiq 5/76:",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-204",
+   "approved_version": "C-204",
+   "apply_text": "· severity 2 · link · note 94 (ef-f-cause-harb), fourth paragraph  \n*Items: I2103*\n\n- **Problem:** al-Fiqh al-islāmī wa-adillatuh 8/6425 (https://shamela.ws/book/384/6236) is not the book the letter cites (fn 20: al-Zuḥaylī's war book). Its footnote cites «رسالة القتال لابن تيمية: ١ ص ١١٨، زاد المعاد لابن قيم: ٢/ ٥٨», not al-Siyāsa al-sharʿiyya. So 'the letter's formula is Ibn Taymiyya's' presents a likely route as fact.\n- **Now:** The letter's formula is Ibn Taymiyya's, without its condition. | Al-Zuḥaylī, the letter's fn. 20 source, gives the same shortened form and cites Ibn Taymiyya for it (al-Fiqh al-islāmī 8/6425, n. 1).\n- **Proposed:** The letter's formula matches a sentence of Ibn Taymiyya's, without its condition. | Al-Zuḥaylī, the author of the letter's fn. 20 source, gives the same shortened form in another work (إذ القتال لمن قاتلنا) and cites for it the Risālat al-qitāl attributed to Ibn Taymiyya and Ibn al-Qayyim's Zād al-maʿād (al-Fiqh al-islāmī 8/6425, n. 1).",
+   "original_proposal": "**C-204** · severity 2 · link · note 94 (ef-f-cause-harb), fourth paragraph  \n*Items: I2103*\n\n- **Problem:** al-Fiqh al-islāmī wa-adillatuh 8/6425 (https://shamela.ws/book/384/6236) is not the book the letter cites (fn 20: al-Zuḥaylī's war book). Its footnote cites «رسالة القتال لابن تيمية: ١ ص ١١٨، زاد المعاد لابن قيم: ٢/ ٥٨», not al-Siyāsa al-sharʿiyya. So 'the letter's formula is Ibn Taymiyya's' presents a likely route as fact.\n- **Now:** The letter's formula is Ibn Taymiyya's, without its condition. | Al-Zuḥaylī, the letter's fn. 20 source, gives the same shortened form and cites Ibn Taymiyya for it (al-Fiqh al-islāmī 8/6425, n. 1).\n- **Proposed:** The letter's formula matches a sentence of Ibn Taymiyya's, without its condition. | Al-Zuḥaylī, the author of the letter's fn. 20 source, gives the same shortened form in another work (إذ القتال لمن قاتلنا) and cites for it the Risālat al-qitāl attributed to Ibn Taymiyya and Ibn al-Qayyim's Zād al-maʿād (al-Fiqh al-islāmī 8/6425, n. 1).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-205",
+   "approved_version": "C-205",
+   "apply_text": "· severity 2 · speaker · note 94 (ef-f-cause-harb), last paragraph  \n*Items: I2104*\n\n- **Problem:** The Aḥkām ahl al-dhimma passage (1/26, https://shamela.ws/book/218/87) is introduced by «قالوا» (those who take jizya from all unbelievers, whom Ibn al-Qayyim supports in this section) and opens «ولأن القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر» ('killing is due in return for ḥirāb, not for unbelief'). That is the strongest classical sentence for the letter, and the note's 'best reply' paraphrase understates it. The answer is that ḥirāb there means being of the fighting kind: the same sentence exempts «النساء ولا الصبيان ولا الزمنى والعميان ولا الرهبان الذين لا يقاتلون».\n- **Now:** Best reply (Ibn al-Qayyim, Aḥkām ahl al-dhimma 1/26): 'we fight whoever wars against us'. Answer: on the same page\n- **Proposed:** Best reply: Ibn al-Qayyim, presenting the view he supports (قالوا), writes ولأن القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر ... بل نقاتل من حاربنا ('killing is due in return for waging war, not for unbelief ... rather we fight whoever wars against us'), Aḥkām ahl al-dhimma 1/26. Answer: his examples of those without ḥirāb are women, children, the chronically ill, the blind and monks who do not fight, so ḥirāb means being of the fighting kind; and on the same page",
+   "original_proposal": "**C-205** · severity 2 · speaker · note 94 (ef-f-cause-harb), last paragraph  \n*Items: I2104*\n\n- **Problem:** The Aḥkām ahl al-dhimma passage (1/26, https://shamela.ws/book/218/87) is introduced by «قالوا» (those who take jizya from all unbelievers, whom Ibn al-Qayyim supports in this section) and opens «ولأن القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر» ('killing is due in return for ḥirāb, not for unbelief'). That is the strongest classical sentence for the letter, and the note's 'best reply' paraphrase understates it. The answer is that ḥirāb there means being of the fighting kind: the same sentence exempts «النساء ولا الصبيان ولا الزمنى والعميان ولا الرهبان الذين لا يقاتلون».\n- **Now:** Best reply (Ibn al-Qayyim, Aḥkām ahl al-dhimma 1/26): 'we fight whoever wars against us'. Answer: on the same page\n- **Proposed:** Best reply: Ibn al-Qayyim, presenting the view he supports (قالوا), writes ولأن القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر ... بل نقاتل من حاربنا ('killing is due in return for waging war, not for unbelief ... rather we fight whoever wars against us'), Aḥkām ahl al-dhimma 1/26. Answer: his examples of those without ḥirāb are women, children, the chronically ill, the blind and monks who do not fight, so ḥirāb means being of the fighting kind; and on the same page",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0494",
+   "approved_version": "M-0494",
+   "apply_text": "Letter EN renders سبب الجهاد as 'The Reason behind Jihad'; the note's 'cause of jihad' is the fiqh sense. Fine, but say the English heading is 'reason'.",
+   "original_proposal": "**M-0494** (I2087, translation): Letter EN renders سبب الجهاد as 'The Reason behind Jihad'; the note's 'cause of jihad' is the fiqh sense. Fine, but say the English heading is 'reason'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0495",
+   "approved_version": "M-0495",
+   "apply_text": "«الجهاد فرض كفاية ابتداء» is the Kanz matn (al-Nasafī). 'at our initiative' is borne out by Ibn Nujaym's own explanation on the next page: «الثالث افتراضه، وإن لم يبدؤنا للعمومات. وأما قوله تعالى {فإن قاتلوكم فاقتلوهم} فمنسوخ» (5/77, https://shamela.ws/book/12227/1649).",
+   "original_proposal": "**M-0495** (I2093, translation): «الجهاد فرض كفاية ابتداء» is the Kanz matn (al-Nasafī). 'at our initiative' is borne out by Ibn Nujaym's own explanation on the next page: «الثالث افتراضه، وإن لم يبدؤنا للعمومات. وأما قوله تعالى {فإن قاتلوكم فاقتلوهم} فمنسوخ» (5/77, https://shamela.ws/book/12227/1649).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0496",
+   "approved_version": "M-0496",
+   "apply_text": "al-Bābartī introduces the definition with «قيل» (reported).",
+   "original_proposal": "**M-0496** (I2096, speaker): al-Bābartī introduces the definition with «قيل» (reported).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "rd-shirk-moot",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s9",
+  "title": "'Shirk among the Arabs is moot': a promise about Satan's despair, not a guarantee",
+  "en": [
+   "the issue of shirk among the Arabs is moot"
+  ],
+  "ar": [
+   "فموضوع الشرك هنا غير وارد عند العرب"
+  ],
+  "body": "<p>The cited report and its reading are accurate, but a sound report on the other side is left out. <a class=\"bk\" href=\"https://shamela.ws/book/1727/7037\" target=\"_blank\" rel=\"noopener\">Muslim no. 2812</a>, with al-Nawawī: <span lang=ar dir=rtl>مَعْنَاهُ أَيِسَ أَنْ يَعْبُدَهُ أَهْلُ جَزِيرَةِ الْعَرَبِ وَلَكِنَّهُ سَعَى فِي التَّحْرِيشِ بَيْنَهُمْ</span> <span lang=ar dir=rtl>بِالْخُصُومَاتِ وَالشَّحْنَاءِ وَالْحُرُوبِ وَالْفِتَنِ</span> ('it means he despaired of being worshipped by the people of the Peninsula, but worked to sow discord among them with quarrels, hatred, wars and strife'); al-Nawawī's 'the people of the Peninsula' glosses the hadith's <span lang=ar dir=rtl>المصلون</span> ('those who pray'), and he calls the hadith one of the miracles of prophethood, <a class=\"bk\" href=\"https://shamela.ws/book/1711/3871\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 17/156</a>.</p><p>Al-Bukhārī has a chapter, under his own heading, <a class=\"bk\" href=\"https://shamela.ws/book/735/10697\" target=\"_blank\" rel=\"noopener\"><span lang=ar dir=rtl>باب تغيير الزمان حتى تعبد الأوثان</span></a> ('Time will change until idols are worshipped'), with the report <span lang=ar dir=rtl>لَا تَقُومُ السَّاعَةُ حَتَّى تَضْطَرِبَ أَلَيَاتُ نِسَاءِ دَوْسٍ عَلَى ذِي الْخَلَصَةِ</span> ('the Hour will not come until the buttocks of the women of Daws sway around Dhū al-Khalaṣa'), which a narrator glosses in the report as «<span lang=ar dir=rtl>طاغية دوس التي كانوا يعبدون في الجاهلية</span>» ('the idol of Daws that they worshipped before Islam') (<a class=\"bk\" href=\"https://shamela.ws/book/735/10698\" target=\"_blank\" rel=\"noopener\">no. 7116 Fatḥ, al-Bughā 6699</a>; also Muslim no. 2906). Ibn Ḥajar, citing Muslim's report from ʿĀʾisha, places this after God sends a wind that takes everyone with a grain of faith: «<span lang=ar dir=rtl>فيبقى من لا خير فيه، فيرجعون إلى دين آبائهم</span>» ('those with no good in them remain, and they return to the religion of their fathers'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/7508\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 13/77</a>.</p><p>The letter's own hadith says Satan has despaired (<span lang=ar dir=rtl>أيس</span>) of being worshipped by <span lang=ar dir=rtl>المصلون</span> ('those who pray') in the Peninsula. It reports his despair; it does not make unbelief among Arabs who pray impossible. Within months of Mohammed's death «<span lang=ar dir=rtl>وكفر من كفر من العرب</span>» ('those of the Arabs who disbelieved, disbelieved'), <a class=\"bk\" href=\"https://shamela.ws/book/735/2269\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1399 (al-Bughā 1335)</a>.</p><p>'Moot' is too strong as a rule; the hadith speaks of Satan's despair, not of what Arabs who pray cannot do.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1727/7037\">Muslim no. 2812</a>",
+   "<a href=\"https://shamela.ws/book/1711/3871\">al-Nawawī, Sharḥ Muslim 17/156</a>",
+   "al-Bukhārī no. 7116 (al-Bughā 6699): <a href=\"https://shamela.ws/book/735/10697\">chapter heading</a>, <a href=\"https://shamela.ws/book/735/10698\">report</a>",
+   "<a href=\"https://shamela.ws/book/1673/7508\">Ibn Ḥajar, Fatḥ al-bārī 13/77</a>",
+   "<a href=\"https://shamela.ws/book/735/2269\">al-Bukhārī no. 1399 (al-Bughā 1335)</a>"
+  ],
+  "report": "Audit Part D, Finding 16; D §3 (fn 40 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions",
+  "basis": "The Arabic says the same (فموضوع الشرك هنا غير وارد عند العرب) with the same proof, Muslim 2812.",
+  "redline": []
+ }
+}

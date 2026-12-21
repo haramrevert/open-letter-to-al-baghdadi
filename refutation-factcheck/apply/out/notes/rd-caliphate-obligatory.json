@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "rd-caliphate-obligatory",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s22",
+  "title": "A caliphate is obligatory by agreement; lost in 1924: accurate",
+  "en": [
+   "There is agreement (ittifaq) among scholars that a caliphate is an obligation upon the Ummah.",
+   "The Ummah has lacked a caliphate since 1924 CE."
+  ],
+  "ar": [
+   "الخلافة أمر واجب على الأمة باتفاق",
+   "وقد افتقدت الأمة الخلافة بعد سقوطها عام ١٩٢٤م"
+  ],
+  "body": "<p>Accurate. Al-Māwardī, <a class=\"bk\" href=\"https://shamela.ws/book/22881/8\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 15</a>, on appointing an imam: <span lang=ar dir=rtl>وَاجِبٌ بِالْإِجْمَاعِ وَإِنْ شَذَّ عَنْهُمْ الْأَصَمُّ</span> ('obligatory by consensus, though al-Aṣamm dissented'). The letter's word 'agreement' (<i>ittifāq</i>) is no softer: in <i>uṣūl</i> consensus is itself defined as agreement, al-Jurjānī: <span lang=ar dir=rtl>الإجماع ... اتفاق المجتهدين</span> ('consensus ... is the agreement of the mujtahids'), and a bare <span lang=ar dir=rtl>باتفاق</span> ('by agreement') is the ordinary way to report a consensus. The Ottoman caliphate was abolished in March 1924.</p><p>What does not follow is the next step, that a new caliphate needs 'consensus from Muslims'; no school of law sets that condition (see the note beside it).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/22881/8\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 15</a>"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate) and inventory nos. 25–26",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions state the obligation by agreement (باتفاق) and the 1924 date.",
+  "redline": []
+ }
+}

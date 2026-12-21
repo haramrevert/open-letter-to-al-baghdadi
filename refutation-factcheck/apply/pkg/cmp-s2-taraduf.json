@@ -1,0 +1,99 @@
+{
+ "note": {
+  "id": "cmp-s2-taraduf",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s2",
+  "title": "Taraduf is synonymy, not tautology; footnote overstated",
+  "en": [
+   "According to Ibn Taymiyyah, there is no tautology in the Qur’an",
+   "Tautology in [the Arabic] language is rare and in the Qur’an, it is even rarer or nonexistent."
+  ],
+  "ar": [
+   "لا ترادف في القرآن"
+  ],
+  "body": "<p>Two faults, one of them in both versions. <span lang=ar dir=rtl>ترادف</span> means synonymy (two words with the same meaning), not tautology (saying the same thing twice). The English mistranslates the term in the body and in footnote 5.</p><p>Both versions also overstate their own footnote. The body says that on Ibn Taymiyya's view there is <span lang=ar dir=rtl>لا ترادف</span>, no synonymy in the Qur'an. The footnoted quotation from Majmu' al-Fatawa says synonymy in the Qur'an is <span lang=ar dir=rtl>إما نادر وإما معدوم</span>, \"either rare or non-existent\". The body turns a hedge into an absolute.</p><p><b>Ibn Taymiyya himself files the istikhlāf of 24:55 under khilāfa.</b> After explaining the khalīfa <span lang=ar dir=rtl>كما كان أبو بكر الصديق خليفة رسول الله صلى الله عليه وسلم لأنه خلفه على أمته بعد موته</span> ('as Abū Bakr was the caliph of the Messenger, because he succeeded him over his community after his death'), he adds <span lang=ar dir=rtl>ومنه قوله تعالى {وعد الله الذين آمنوا منكم وعملوا الصالحات ليستخلفنهم في الأرض</span> ('and of this is: God has promised those of you who believe ... that he will make them successors in the land'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/16487\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ</i> 35/43-44</a>. He also cites 24:55 as the Qurʾān's evidence for Abū Bakr's caliphate (<a class=\"bk\" href=\"https://shamela.ws/book/7289/16492\" target=\"_blank\" rel=\"noopener\">35/49</a>). The footnote's principle cannot carry the split between khilāfa and istikhlāf that the body hangs on it.</p>",
+  "sources": [
+   "Letter §2 and fn. 5 (Ibn Taymiyya, Majmu' al-Fatawa 13/341, as cited by the letter)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 35/43-44, 35/48-49 (shamela.ws/book/7289)",
+   "(<a href=\"https://shamela.ws/book/7289/16486\">Majmūʿ al-fatāwā 35/43 | 35/44 | 35/49</a>, <a href=\"https://shamela.ws/book/7289/16487\">p. 2</a>, <a href=\"https://shamela.ws/book/7289/16492\">p. 3</a>)"
+  ],
+  "report": "Audit Part B, Part 1 (§2 Language)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both versions turn the footnote's 'rare or non-existent' into لا ترادف; only the English mistranslates ترادف as 'tautology'.",
+  "verdict_line": "Overstated in both; the English also mistranslates ترادف",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "there is no tautology in the Qur’an",
+    "fix": "there is no synonymy in the Qur’an"
+   },
+   {
+    "lang": "en",
+    "strike": "Tautology in [the Arabic] language",
+    "fix": "Synonymy in [the Arabic] language"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-157",
+   "approved_version": "C-157",
+   "apply_text": "· severity 2 · application · note 67 (cmp-s2-taraduf), 'Taraduf is synonymy, not tautology'  \n*Items: I1516, I1518*\n\n- **Problem:** Majmūʿ 35/43-44 (https://shamela.ws/book/7289/16486, /16487): after the Abū Bakr example come Mohammed's deputies over Medina, the makhālīf, Q 6:165 and Q 10:14, and only then «ومنه قوله تعالى {وعد الله الذين آمنوا منكم ...}». The «ومنه» files 24:55 with the 'successors in the land' verses under the general sense «خلف من كان قبله من الخلق», not directly with Abū Bakr. Joining the two quotes overstates the link. The tie to Abū Bakr's caliphate is real at 35/49.\n- **Now:** After explaining the khalīfa كما كان أبو بكر الصديق خليفة رسول الله صلى الله عليه وسلم لأنه خلفه على أمته بعد موته ('as Abū Bakr was the caliph of the Messenger, because he succeeded him over his community after his death'), he adds ومنه قوله تعالى {وعد الله الذين آمنوا منكم وعملوا الصالحات ليستخلفنهم في الأرض ('and of this is: God has promised those of you who believe ... that he will make them successors in the land'), Majmūʿ 35/43-44.\n- **Proposed:** In the chapter headed 'why the ruler is called khalīfa' he defines the khalīfa as one who succeeds those before him, «والمراد بالخليفة أنه خلف من كان قبله من الخلق» ('what is meant by khalīfa is that he succeeds those of creation who came before him'), gives Abū Bakr as an example, then Mohammed's deputies over Medina, and lists 24:55 with 6:165 and 10:14 among the verses of succession: «ومنه قوله تعالى {وعد الله الذين آمنوا منكم ...}» ('and of this is: God has promised those of you who believe ...'), Majmūʿ 35/43-44. Links: 35/43 https://shamela.ws/book/7289/16486, 35/44 https://shamela.ws/book/7289/16487.",
+   "original_proposal": "**C-157** · severity 2 · application · note 67 (cmp-s2-taraduf), 'Taraduf is synonymy, not tautology'  \n*Items: I1516, I1518*\n\n- **Problem:** Majmūʿ 35/43-44 (https://shamela.ws/book/7289/16486, /16487): after the Abū Bakr example come Mohammed's deputies over Medina, the makhālīf, Q 6:165 and Q 10:14, and only then «ومنه قوله تعالى {وعد الله الذين آمنوا منكم ...}». The «ومنه» files 24:55 with the 'successors in the land' verses under the general sense «خلف من كان قبله من الخلق», not directly with Abū Bakr. Joining the two quotes overstates the link. The tie to Abū Bakr's caliphate is real at 35/49.\n- **Now:** After explaining the khalīfa كما كان أبو بكر الصديق خليفة رسول الله صلى الله عليه وسلم لأنه خلفه على أمته بعد موته ('as Abū Bakr was the caliph of the Messenger, because he succeeded him over his community after his death'), he adds ومنه قوله تعالى {وعد الله الذين آمنوا منكم وعملوا الصالحات ليستخلفنهم في الأرض ('and of this is: God has promised those of you who believe ... that he will make them successors in the land'), Majmūʿ 35/43-44.\n- **Proposed:** In the chapter headed 'why the ruler is called khalīfa' he defines the khalīfa as one who succeeds those before him, «والمراد بالخليفة أنه خلف من كان قبله من الخلق» ('what is meant by khalīfa is that he succeeds those of creation who came before him'), gives Abū Bakr as an example, then Mohammed's deputies over Medina, and lists 24:55 with 6:165 and 10:14 among the verses of succession: «ومنه قوله تعالى {وعد الله الذين آمنوا منكم ...}» ('and of this is: God has promised those of you who believe ...'), Majmūʿ 35/43-44. Links: 35/43 https://shamela.ws/book/7289/16486, 35/44 https://shamela.ws/book/7289/16487.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0345",
+   "approved_version": "M-0345",
+   "apply_text": "Gloss correct and classical: Ibn Taymiyya on the very page the letter cites contrasts «بِأَلْفَاظِ مُتَقَارِبَةٍ لَا مُتَرَادِفَةٍ» (words close in meaning, not synonymous), Majmūʿ 13/341 (https://shamela.ws/book/7289/6980). This is the technical sense (al-mutarādif: several words for one meaning), not a modern one. Citing that line would ground the gloss in the source itself.",
+   "original_proposal": "**M-0345** (I1509, lexicon): Gloss correct and classical: Ibn Taymiyya on the very page the letter cites contrasts «بِأَلْفَاظِ مُتَقَارِبَةٍ لَا مُتَرَادِفَةٍ» (words close in meaning, not synonymous), Majmūʿ 13/341 (https://shamela.ws/book/7289/6980). This is the technical sense (al-mutarādif: several words for one meaning), not a modern one. Citing that line would ground the gloss in the source itself.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0346",
+   "approved_version": "M-0346",
+   "apply_text": "Verified at Majmūʿ 13/341; no link in body.",
+   "original_proposal": "**M-0346** (I1513, link): Verified at Majmūʿ 13/341; no link in body.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0347",
+   "approved_version": "M-0347",
+   "apply_text": "This half is on 35/43 (16486), linked to 16487.",
+   "original_proposal": "**M-0347** (I1517, link): This half is on 35/43 (16486), linked to 16487.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0348",
+   "approved_version": "M-0348",
+   "apply_text": "Holds through 35/49; see I1516 for the 35/43–44 framing.",
+   "original_proposal": "**M-0348** (I1521, application): Holds through 35/49; see I1516 for the 35/43–44 framing.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0349",
+   "approved_version": "M-0349",
+   "apply_text": "Book-home link; only 35/49 of '35/48-49' is used.",
+   "original_proposal": "**M-0349** (I1523, link): Book-home link; only 35/49 of '35/48-49' is used.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0350",
+   "approved_version": "M-0350",
+   "apply_text": "Raw HTML shown as text; duplicate.",
+   "original_proposal": "**M-0350** (I1524, link): Raw HTML shown as text; duplicate.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

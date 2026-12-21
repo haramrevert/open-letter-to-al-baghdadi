@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "asb-88-109-abrogated",
+  "cat": "asbab",
+  "severity": 2,
+  "section": "s13",
+  "title": "88:22 and 109:6: Meccan verses held abrogated by the sword verse",
+  "en": [
+   "you are not a taskmaster over them",
+   "You have your religion and I have my religion"
+  ],
+  "ar": [
+   "لست عليهم بمصيطر",
+   "لكم دينكم ولي دين"
+  ],
+  "body": "<p><b>The letter cites 88:22 and 109:6 as standing law against coercion and does not mention that the tafsīr it appeals to records both as abrogated by the sword verse.</b> The same tafsīrs also record the view that neither is abrogated, but on grounds that give the letter no support: for 88:22, because the verse already excepts \"whoever turns away and disbelieves\" and so licenses jihad against them, «<span lang=ar dir=rtl>فأنت مسلط عليه بالجهاد</span>» (\"you have power over him by jihad\"), with ʿAlī reciting it as he executed an apostate (al-Qurṭubī <a class=\"bk\" href=\"https://shamela.ws/book/20855/7226\" target=\"_blank\" rel=\"noopener\">20/37</a>); for 109:6, because it is a statement, not a ruling: «<span lang=ar dir=rtl>وقيل: ما نسخ منها شيء لأنها خبر</span>» (\"it is said: nothing of it was abrogated, because it is a statement\"), al-Qurṭubī <a class=\"bk\" href=\"https://shamela.ws/book/20855/7418\" target=\"_blank\" rel=\"noopener\">20/229</a>. Both sūras are Meccan: al-Ghāshiya <span lang=ar dir=rtl>مكية كلها بإجماعهم</span> (\"Meccan in its entirety, by their consensus\"); al-Kāfirūn: Meccan per Ibn Masʿūd, al-Ḥasan and, Ibn al-Jawzī says, the majority; Madanī in a report from Qatāda (Ibn al-Jawzī, <a class=\"bk\" href=\"https://shamela.ws/book/23619/2196\" target=\"_blank\" rel=\"noopener\"><i>Zād al-masīr</i> 4/434</a>, <a class=\"bk\" href=\"https://shamela.ws/book/23619/2261\" target=\"_blank\" rel=\"noopener\">4/499</a>).</p><p><b>88:22.</b> Ibn Zayd, in <a class=\"bk\" href=\"https://shamela.ws/book/43/14293\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 24/390</a>: <span lang=ar dir=rtl>لست عليهم بمسلط أن تكرههم على الإيمان</span> (\"you are not set over them with authority to force them into faith\"), then 9:73 and 9:5 came, <span lang=ar dir=rtl>فنسخت (لست عليهم بمسيطر) قال: جاء اقتله أو يسلم</span> (\"so 'you are not a controller over them' was abrogated. What came was: kill him unless he becomes Muslim\"). He adds «<span lang=ar dir=rtl>والتذكرة كما هي لم تنسخ</span>» (\"the reminding stands as it was, not abrogated\"): only the bar on coercion was abrogated. al-Ṭabarī's own gloss of the verse states no abrogation; the abrogation is Ibn Zayd's report. al-Qurṭubī, <a class=\"bk\" href=\"https://shamela.ws/book/20855/7226\" target=\"_blank\" rel=\"noopener\">20/37</a>: <span lang=ar dir=rtl>أي بمسلط عليهم فتقتلهم. ثم نسختها آية السيف</span> (\"that is, set over them so that you kill them. Then the verse of the sword abrogated it\"): what was abrogated is the bar on killing them.</p><p><b>109:6.</b> al-Qurṭubī, <a class=\"bk\" href=\"https://shamela.ws/book/20855/7418\" target=\"_blank\" rel=\"noopener\">20/229</a>: <span lang=ar dir=rtl>فيه معنى التهديد</span> (\"it carries the sense of a threat\") ... <span lang=ar dir=rtl>وكان هذا قبل الأمر بالقتال، فنسخ بآية السيف</span> (\"this was before the command to fight, and it was abrogated by the verse of the sword\"). Ibn al-Jawzī reports <span lang=ar dir=rtl>قال كثير من المفسرين هو منسوخ بآية السيف</span> (\"many exegetes said it is abrogated by the verse of the sword\") and rejects it: «<span lang=ar dir=rtl>وإنما يصح هذا إذا كان المعنى، قد أقررتم على دينكم</span>» (\"this holds only if the meaning were: you have been confirmed in your religion\"), which he does not take to be the verse's sense (<a class=\"bk\" href=\"https://shamela.ws/book/2176/581\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/627</a>; the editor reads it as a rebuttal). On his reading the verse was never a grant of tolerance, so there was nothing to abrogate.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/43/14293\">al-Ṭabarī, Jāmiʿ al-bayān 24/390 (on 88:22)</a>",
+   "al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān <a href=\"https://shamela.ws/book/20855/7226\">20/37</a>, <a href=\"https://shamela.ws/book/20855/7418\">20/229</a>",
+   "<a href=\"https://shamela.ws/book/2176/581\">Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/627</a>",
+   "Ibn al-Jawzī, Zād al-masīr <a href=\"https://shamela.ws/book/23619/2196\">4/434</a>, <a href=\"https://shamela.ws/book/23619/2261\">4/499</a>"
+  ],
+  "report": "Asbab findings, table row 88:22, 109:6; asbab-compulsion §2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Abrogation views omitted in both versions",
+  "basis": "The Arabic cites the same verses (لست عليهم بمصيطر; لكم دينكم ولي دين) with the same lack of comment.",
+  "redline": []
+ }
+}

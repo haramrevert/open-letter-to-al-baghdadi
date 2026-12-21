@@ -1,0 +1,66 @@
+{
+ "note": {
+  "id": "cmp-s8-hiraba",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s8",
+  "title": "Hiraba, a hadd crime, softened to \"warmongering\"",
+  "en": [
+   "is not jihad at all, but rather, warmongering and criminality"
+  ],
+  "ar": [
+   "ليس جهاداً، بل حرابة وإجرام",
+   "بل حرابة وإجرام"
+  ],
+  "body": "<p>This is the largest legal change in the translation. The Arabic calls ISIS's fighting <span lang=ar dir=rtl>حرابة</span> (hiraba). Hiraba is a defined hadd crime, armed brigandage under Q 5:33, with fixed penalties: killing, crucifixion, amputation of hand and foot from opposite sides, or banishment. To call the fighting hiraba is to classify the fighters as muharibun and to place them under those penalties.</p><p>\"Warmongering\" is a moral word with no legal effect. A Western reader of the English cannot see that the signatories, in Arabic, have put ISIS fighters in the category whose punishment includes crucifixion.</p><p>Here the Arabic uses the term in its proper fiqh sense. <a class=\"bk\" href=\"https://shamela.ws/book/11430/27372\" target=\"_blank\" rel=\"noopener\"><i>Al-Mawsūʿa al-fiqhiyya</i> 41/380</a>: <span lang=ar dir=rtl>الْحِرَابَةُ اصْطِلاَحًا ... - وَتُسَمَّى قَطْعَ الطَّرِيقِ - الْبُرُوزُ لأَِخْذِ مَالٍ أَوْ لِقَتْلٍ أَوْ لإِِرْعَابٍ عَلَى سَبِيل الْمُجَاهَرَةِ مُكَابَرَةً اعْتِمَادًا عَلَى الْقُوَّةِ مَعَ الْبُعْدِ عَنِ الْغَوْثِ</span> ('going out openly to take property, kill or terrorise, relying on force, away from help'). So the Arabic charge is legally coherent; only the English loses it.</p>",
+  "sources": [
+   "Letter §8 (AR p. 11); Q 5:33",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 41/380 (shamela.ws/book/11430/27372)"
+  ],
+  "report": "Comparison T1 #12",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says بل حرابة وإجرام, a defined hadd crime; 'warmongering' drops the legal category.",
+  "verdict_line": "Wrong in the English only: the Arabic says «حرابة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "warmongering",
+    "fix": "ḥirāba (armed brigandage)"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-201",
+   "approved_version": "C-201.r1",
+   "apply_text": "To call the fighting hiraba is, in fiqh terms, to class the fighters as muharibun, who are liable to those penalties. | use the jurists' word for the crime whose Qur'anic penalties include crucifixion. | If the Arabic means the fiqh term, it is a contested classification. Ibn Qudama classes those who rise without a ta'wil, or a small band without strength, as brigands; on the Khawarij he reports three views: rebels (bughat), as the later Hanbalis, Abu Hanifa, al-Shafiʿi and, he says, 'the majority of jurists' hold; Malik's, that they are asked to repent and otherwise killed for their corruption, not their unbelief; and a group of the hadith scholars who hold them «كفار مرتدون» ('apostate unbelievers'), who become people of war if they hold territory with strength (al-Mughni 8/524). The letter itself grants ISIS 'the intent of jihad'. | Either way the English loses a legal category the Arabic names. Add source: Ibn Qudama, al-Mughni 8/524 (shamela.ws/book/8463/3900).",
+   "original_proposal": "**C-201** · severity 2 · application · note 93 (cmp-s8-hiraba)  \n*Items: I2076, I2079*\n\n- **Problem:** The letter grants ISIS 'the intent of jihad' (ونية الجهاد) in the same paragraph (AR p01-11 line 75), i.e. a religious claim. In the manuals an armed group with a taʾwīl and strength is classed as rebels (bughāt), and the Khawārij are put with them by Abū Ḥanīfa, al-Shāfiʿī and the majority; only those without taʾwīl, or a tiny band, are brigands: «قوم امتنعوا من طاعته، وخرجوا عن قبضته بغير تأويل، فهؤلاء قطاع طريق ... فظاهر قول الفقهاء من أصحابنا المتأخرين، أنهم بغاة ... وهذا قول أبي حنيفة، والشافعي، وجمهور الفقهاء» (al-Mughnī 8/524, https://shamela.ws/book/8463/3900). The letter names no penalties and pairs the word with إجرام. So 'proper fiqh sense' and 'legally coherent' are contestable, and 'place them under those penalties' is the refutation's inference.\n- **Now:** To call the fighting hiraba is to classify the fighters as muharibun and to place them under those penalties. | have put ISIS fighters in the category whose punishment includes crucifixion. | Here the Arabic uses the term in its proper fiqh sense. | So the Arabic charge is legally coherent; only the English loses it.\n- **Proposed:** To call the fighting hiraba is, in fiqh terms, to class the fighters as muḥāribūn, who are liable to those penalties. | use the jurists' word for the crime whose Qurʾānic penalties include crucifixion. | If the Arabic means the fiqh term, it is a contested classification: the manuals put armed groups with a religious claim (taʾwīl) among the rebels (bughāt), and Abū Ḥanīfa, al-Shāfiʿī and the majority put the Khawārij there too; only those without a taʾwīl are brigands (al-Mughnī 8/524). The letter itself grants ISIS \"the intent of jihad\". | Either way the English loses a legal category the Arabic names. Add source: Ibn Qudāma, al-Mughnī 8/524 (shamela.ws/book/8463/3900).",
+   "evidence": [
+    {
+     "text": "al-Mughni 8/524: «قوم امتنعوا من طاعته، وخرجوا عن قبضته بغير تأويل، فهؤلاء قطاع طريق ... أنهم بغاة ... وهذا قول أبي حنيفة، والشافعي، وجمهور الفقهاء ... ومالك يرى استتابتهم ... وذهبت طائفة من أهل الحديث إلى أنهم كفار مرتدون»",
+     "url": "https://shamela.ws/book/8463/3900"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0492",
+   "approved_version": "M-0492",
+   "apply_text": "Redline fix 'ḥirāba (armed brigandage)' is fine as a gloss of the fiqh term; given I2079, keep the word and gloss it neutrally.",
+   "original_proposal": "**M-0492** (I2070, lexicon): Redline fix 'ḥirāba (armed brigandage)' is fine as a gloss of the fiqh term; given I2079, keep the word and gloss it neutrally.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0493",
+   "approved_version": "M-0493",
+   "apply_text": "Elided words are «عند جمهور الفقهاء»: the definition is the Mawsūʿa's summary of the majority, under the entry نهب (41/380).",
+   "original_proposal": "**M-0493** (I2080, speaker): Elided words are «عند جمهور الفقهاء»: the definition is the Mawsūʿa's summary of the majority, under the entry نهب (41/380).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

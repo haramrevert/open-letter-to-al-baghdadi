@@ -1,0 +1,75 @@
+{
+ "note": {
+  "id": "late-origin-hindus",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s11",
+  "title": "'Umayyads considered Hindus dhimmis': one treaty, without the massacres",
+  "en": [
+   "The Umayyads even considered Hindus and Buddhists to be dhimmis"
+  ],
+  "ar": [
+   "والأمويون اعتبروا الهندوس والبوذيين أهل ذمة"
+  ],
+  "body": "<p><b>The source behind this is one capitulation treaty in al-Balādhurī's account of the conquest of Sind. The same pages record mass killing and enslavement by the same commander.</b></p><p>At al-Rūr, Muḥammad b. al-Qāsim took the town by treaty and said: <span lang=ar dir=rtl>ما البد إلا ككنائس النصارى واليهود وبيوت نيران المجوس</span> ('the temple is no different from the churches of the Christians and Jews and the fire-temples of the Magians'), and imposed kharāj, <a class=\"bk\" href=\"https://shamela.ws/book/12221/420\" target=\"_blank\" rel=\"noopener\"><i>Futūḥ al-buldān</i> 1/422-423</a>.</p><p>At Brahmanābād: <span lang=ar dir=rtl>ففتحها محمد عنوة وقتل بها ثمانية آلاف وقيل ستة وعشرين ألفا</span> ('he took it by force and killed eight thousand there, or it is said twenty-six thousand'). At Multān: <span lang=ar dir=rtl>فقتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف</span> ('Muḥammad killed the fighting men, took the children captive, and took the temple custodians captive, six thousand of them').</p><p>This is a field commander's treaty practice where a town surrendered. Al-Balādhurī attributes no legal ruling on Hindus or Buddhists to 'the Umayyads', and the letter cites no source.</p>",
+  "sources": [
+   "al-Balādhurī, Futūḥ al-buldān 1/422-423 (Shamela 12221)"
+  ],
+  "report": "Where the claims come from §10; trace-misc.md §2c",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: one clause generalised, the rest left out",
+  "basis": "Arabic «والأمويون اعتبروا الهندوس والبوذيين أهل ذمة» and the English 'The Umayyads even considered Hindus and Buddhists to be dhimmis' say the same.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-282",
+   "approved_version": "C-282.r1",
+   "apply_text": "Title: 'Umayyads considered Hindus dhimmis': treaty practice, without the massacres | The source behind this is the capitulation treaties of al-Balādhurī's account of the Sind campaign under al-Ḥajjāj, some made with Buddhist monks (Futūḥ al-buldān pp. 421–423). | ('the idol-house is no different from the churches of the Christians and Jews and the fire-temples of the Magians'), and imposed kharāj, Futūḥ al-buldān pp. 422–423. Al-budd is a house of idols and images (Lisān al-ʿArab 3/82). The analogy is the nearest thing in the source to the letter's claim, but the protection is a treaty term (صلحا على أن لا يقتلهم ولا يعرض لبدهم, 'by treaty, on condition that he would not kill them or touch their idol-house'), not a status. On the same page, where a town did not make terms, قتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف ('Muḥammad killed the fighting men, enslaved the offspring, and enslaved the idol-house's attendants, six thousand').",
+   "original_proposal": "**C-282** · severity 2 · application · note 152 (late-origin-hindus), title, first and second paragraphs  \n*Items: I3206, I3208*\n\n- **Problem:** (1) Futūḥ al-buldān pp. 421–423 (https://shamela.ws/book/12221/418, /419, /420) record several treaties in the Sind campaign under al-Ḥajjāj: al-Bīrūn sent «سمنيين» (Buddhist monks) to al-Ḥajjāj and made terms; «سمنية سريبدس» made terms and kharāj was set; Sāwandarī and Basmad were given amān; al-Rūr surrendered on terms. 'One capitulation treaty' understates. (2) البُدّ is «بيت فيه أصنام وتصاوير», and Ibn Durayd: «البد الصنم نفسه» (Lisān 3/82, https://shamela.ws/book/1687/1524); 'the temple' drops the idols. The commander's analogy of an idol-house to protected churches and fire-temples is the nearest thing in the source to the letter's claim, and the note should say so. Citation '1/422-423': this edition has one volume.\n- **Now:** Title: 'Umayyads considered Hindus dhimmis': one treaty, without the massacres | The source behind this is one capitulation treaty in al-Balādhurī's account of the conquest of Sind. | ('the temple is no different from the churches of the Christians and Jews and the fire-temples of the Magians'), and imposed kharāj, Futūḥ al-buldān 1/422-423.\n- **Proposed:** Title: 'Umayyads considered Hindus dhimmis': treaty practice, without the massacres | The source behind this is the capitulation treaties of al-Balādhurī's account of the Sind campaign under al-Ḥajjāj, some made with Buddhist monks (Futūḥ al-buldān pp. 421–423). | ('the idol-house is no different from the churches of the Christians and Jews and the fire-temples of the Magians'), and imposed kharāj, Futūḥ al-buldān pp. 422–423. Al-budd is a house of idols and images (Lisān al-ʿArab 3/82). The analogy puts an idol-temple on a par with protected churches and fire-temples, which is the nearest thing in the source to the letter's claim.",
+   "evidence": [
+    {
+     "text": "Futūḥ al-buldān p. 423: «ففتحها صلحا على أن لا يقتلهم ولا يعرض لبدهم وقال: ما البد إلا ككنائس النصارى واليهود وبيوت نيران المجوس ... فقتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف»",
+     "url": "https://shamela.ws/book/12221/420"
+    },
+    {
+     "text": "p. 421: «وكان أهلها بعثوا سمنيين ... سمنية سريبدس فصالحوه»",
+     "url": "https://shamela.ws/book/12221/418"
+    },
+    {
+     "text": "Lisān 3/82: «والبد: بيت فيه أصنام وتصاوير ... وقال ابن دريد: البد الصنم نفسه»",
+     "url": "https://shamela.ws/book/1687/1524"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0752",
+   "approved_version": "M-0752.r1",
+   "apply_text": "At Brahmanābād, where the remnant of Dāhir's routed army (فل داهر) fought him: ففتحها محمد عنوة وقتل بها ثمانية آلاف وقيل ستة وعشرين ألفا. At Multān the townspeople, their water cut off, surrendered at his discretion (نزلوا على الحكم): فقتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف.",
+   "original_proposal": "**M-0752** (I3209, application): The Brahmanābād defenders were Dāhir's routed army («فل داهر») who fought; Multān surrendered «على الحكم» (at discretion), not by treaty.",
+   "evidence": [
+    {
+     "text": "وكان فل داهر ببرهمناباذ هذه فقاتلوه ففتحها محمد عنوة وقتل بها ثمانية آلاف",
+     "url": "https://shamela.ws/book/12221/419"
+    },
+    {
+     "text": "فلما عطشوا نزلوا على الحكم فقتل محمد المقاتلة وسبى الذرية",
+     "url": "https://shamela.ws/book/12221/420"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0753",
+   "approved_version": "M-0753",
+   "apply_text": "No page link.",
+   "original_proposal": "**M-0753** (I3214, link): No page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+[
+ {
+  "id": "K-02",
+  "target": "sections_final summary",
+  "status": "applied",
+  "detail": "'no duty to emigrate (24)' -> '(24, in the English)'"
+ },
+ {
+  "id": "K-03",
+  "target": "extras late.origins_table_add (2:256)",
+  "status": "conflict",
+  "detail": "Row already carries C-414.r1's wording (phase 2A): 'Weakly transmitted reports, a minority dating ... the jizya-payers reading itself, without the date, is the one al-Ṭabarī prefers (5/414)', which meets K-03.r1's first change. Second change merged with C-414.r1 ('the minority status of the date'): now 'dropped the jizya frame and the weakness and minority status of the dating'"
+ },
+ {
+  "id": "K-03",
+  "target": "sections_final s13",
+  "status": "already",
+  "detail": "s13 already reads 'The only explicit \"after the Conquest\" dating of 2:256 found is a 20th-century inference (Ibn ʿĀshūr); two weakly transmitted classical reports place the verse late ...' (phase 2A, C-303/C-295.r1)"
+ },
+ {
+  "id": "K-04",
+  "target": "cmp_glossary طلقاء",
+  "status": "applied",
+  "detail": "Added: 'Al-Bayhaqī holds that they were released under the earlier conditional guarantee of safety.'"
+ },
+ {
+  "id": "K-07",
+  "target": "cmp_glossary كراهة",
+  "status": "conflict",
+  "detail": "Definition replaced with K-07's text; merged with C-424 (phase 2A), whose ʿAṭāʾ quote and al-Ḥasan clause (21/185-186) are kept. The glossary renders plain text, so the Iʿlām page links (11496/30, /32) cannot be shown as links there; the citation is given as text"
+ },
+ {
+  "id": "K-07",
+  "target": "extras ef.origins_table (killing prisoners)",
+  "status": "applied",
+  "detail": "ʿAṭāʾ 'disliked' (filed by al-Ṭabarī under those who forbade it); al-Ḥasan reported both ways (al-Ṭabarī 21/186; al-Qurṭubī 16/227), with page links"
+ },
+ {
+  "id": "K-08",
+  "target": "ref_table s3 fn7",
+  "status": "applied",
+  "detail": "grading -> 'al-Tirmidhī: «حسن»; weak per al-Albānī and others' (link 1435/5031 unchanged)"
+ },
+ {
+  "id": "K-08",
+  "target": "ref_table s4 fn9",
+  "status": "already",
+  "detail": "Grading and link /117359/4153 already as asked"
+ },
+ {
+  "id": "K-08",
+  "target": "ref_table s14 fn47",
+  "status": "applied",
+  "detail": "Added al-ʿIrāqī and Ibn Ḥajar with Kashf al-khafāʾ 2/49, linked (build.py now renders note_links in the citation table)"
+ },
+ {
+  "id": "K-08",
+  "target": "sections_final ali",
+  "status": "conflict",
+  "detail": "'(weak per al-Nasāʾī)' no longer exists: C-383.r1 (phase 2A) replaced it with al-Dhahabī's own verdict, which K-08.r1's point needs no longer qualify. Kept C-383.r1 and added K-08.r1's firmer grounds: 'through a chain weak on firmer grounds (Rishdīn, Ibn Lahīʿa)'"
+ },
+ {
+  "id": "K-10",
+  "target": "extras sig (Bakkay Marzouq row, summary_html) and sections_final signatories",
+  "status": "already",
+  "detail": "Done by phase 2A under C-387: row unranked, 114 / 41 / 12, verdict 114 identified"
+ },
+ {
+  "id": "K-11",
+  "target": "sections_final s8",
+  "status": "applied",
+  "detail": "List of names now Ibn Taymiyya's (Majmūʿ 20/101-102), 'repeated in a Qāʿida attributed to him, which Ibn Bāz (modern) calls a treatise forged in his name, Majmūʿ 3/196'"
+ },
+ {
+  "id": "K-11",
+  "target": "extras rec3.summary_html",
+  "status": "applied",
+  "detail": "Wording and Majmūʿ 3/196 link were already in (phase 2A); added '(modern)' after Ibn Bāz"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary إجبار",
+  "status": "applied",
+  "detail": "K-14.r1 text (supersedes C-423 wording, same substance plus Minhāj p. 206)"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary تغلب",
+  "status": "applied",
+  "detail": "K-14.r1 text; M-1201's tail 'alongside election ... designation by the previous ruler' kept"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary حديث موضوع",
+  "status": "applied",
+  "detail": "K-14.r1 '(his opinion)' wording; C-425's editor attribution and al-Qārī kept"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary فتنة",
+  "status": "already",
+  "detail": "Ibn ʿUmar's persecution reading (al-Bukhārī 4514; Lisān 13/319) already added by phase 2A (C-421/M-1200)"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary مثلة",
+  "status": "applied",
+  "detail": "K-14.r1 text, with the ʿUranī and retaliation sentence"
+ },
+ {
+  "id": "K-17",
+  "target": "app_ibnashur.html",
+  "status": "applied",
+  "detail": "Rendering -> 'God abolished fighting [people] over religion and kept fighting to extend its dominion [Islam's]'"
+ },
+ {
+  "id": "K-19",
+  "target": "sections_final s4",
+  "status": "applied",
+  "detail": "'a recorded minority uṣūl view (al-Rāzī)' -> 'a minority uṣūl view, reported by al-Rāzī from \"some\" and allowed by the Ḥanafī Ibn al-Humām'"
+ },
+ {
+  "id": "K-22",
+  "target": "sections_final s2",
+  "status": "applied",
+  "detail": "'is broken by its own appendix' -> 'is broken, by its own logic, in its appendix'"
+ },
+ {
+  "id": "K-21",
+  "target": "sections_final s5",
+  "status": "applied",
+  "detail": "-> 'the ban on killing \"any soul\" in the next section'"
+ },
+ {
+  "id": "C-335",
+  "target": "aud-f5-national-security",
+  "status": "applied",
+  "detail": "Note half: nearest classical text added (al-Tirmidhī no. 1450, graded «حديث غريب», al-Awzāʿī's delay of the ḥadd), linked; 'cites no text' was already in"
+ },
+ {
+  "id": "C-336",
+  "target": "late-onrecord-s21-syria",
+  "status": "applied",
+  "detail": "Note half: 'Best defence' paragraph added before 'A third signatory', followed by the 'Either ... or' sentence (moved from the paragraph above). M-0948.r1's framing sentence kept"
+ },
+ {
+  "id": "C-357",
+  "target": "ef-origin-consensus",
+  "status": "applied",
+  "detail": "Note half: his own view (موافقة الأمة ورضاها) was already in; translation of Aḥmad's sentence aligned ('every one of them saying: this is the imam') and 'the closest any source read comes to the letter' added"
+ },
+ {
+  "id": "C-358",
+  "target": "aud-f6-umar-sermon",
+  "status": "applied",
+  "detail": "Note half: al-Bukhārī 6830 quote now has ʿUmar's frame and «ولكن الله وقى شرها» with the C-358.r1 translation"
+ },
+ {
+  "id": "C-367",
+  "target": "cmp-s23-watan",
+  "status": "applied",
+  "detail": "Note half per C-367.r1: al-Qārī's reply and conclusion added; p. 182 added to the al-Asrār source"
+ },
+ {
+  "id": "C-376",
+  "target": "aud-f3-emigration",
+  "status": "applied",
+  "detail": "Note half: 'read as limited to Mecca' -> 'read as being about Mecca and any land once conquered'"
+ },
+ {
+  "id": "C-383",
+  "target": "aud-f13c-black-banners",
+  "status": "conflict",
+  "detail": "Note half applied with 'more than twelve centuries later' (C-383.r1). It replaces K-22's 'Here it does the same, a fortiori, with a weak report' in the same sentence (revision wins); K-22's s2 verdict change is unaffected"
+ },
+ {
+  "id": "C-387",
+  "target": "cmp-sum1-ijtihad",
+  "status": "applied",
+  "detail": "'7 of the 115 identified ... 42' -> '7 of the 114 identified ... 41'"
+ },
+ {
+  "id": "C-387",
+  "target": "sig-ranking-overview",
+  "status": "already",
+  "detail": "114 / 41 score 0-2 / Among the 41 / 12 unidentified already in (phase 2B, K-10)"
+ },
+ {
+  "id": "C-389",
+  "target": "sig-gomaa-kharijites-2013",
+  "status": "applied",
+  "detail": "Added after his denial: 'and said he meant the armed groups attacking the army in Sinai, a reading al-Raysuni rejected' (from the earlier record of the Al Jazeera pages; aljazeera.net not reachable here)"
+ },
+ {
+  "id": "C-390",
+  "target": "sig-hilali-inheritance-2018",
+  "status": "applied",
+  "detail": "Reporter's paraphrase out of quotation marks; his own words «مسألة حقوق، وليست واجبات مثل الصلاة والصوم» quoted; arabi21 1140089 linked and added to sources (host not reachable here to re-read)"
+ },
+ {
+  "id": "C-395",
+  "target": "sig-hilali-inheritance-2018",
+  "status": "applied",
+  "detail": "Fallback wording (arabi21 1140360 could not be checked): 'as an attempt at «العبث بها» (tampering with [the rulings of the Sharia])'; Council statement of 26 Nov 2018 added as linked source"
+ },
+ {
+  "id": "C-400",
+  "target": "r4-sum2-arabic-mastery",
+  "status": "applied",
+  "detail": "Summary sentence: 'wholly outside the Arabic sciences' -> 'outside the traditional Arabic sciences' (C-400.r1)"
+ },
+ {
+  "id": "C-414",
+  "target": "late-origin-2-256",
+  "status": "conflict",
+  "detail": "Ibn ʿĀshūr phrase set to C-414.r1's 'the jizya frame, the weak chains and minority status of the dating'; it had K-03's 'the weakness of the dating reports' (K-03.r1, as proposed, 'the weakness of the reports'). C-414.r1 is the later, more specific revision and keeps the weakness, so nothing of K-03 is lost"
+ },
+ {
+  "id": "C-419",
+  "target": "late-origin-2-256",
+  "status": "applied",
+  "detail": "Second place: 'rejects both the date and the abrogation' -> 'rejects the abrogation'"
+ },
+ {
+  "id": "M-1207",
+  "target": "cq-D5b-kashf-page",
+  "status": "applied",
+  "detail": "Note now says 'none of the three editions read', matching the citation-table row ('in three editions read')"
+ },
+ {
+  "id": "M-1224",
+  "target": "aud-p22-refs",
+  "status": "already",
+  "detail": "Note already prints 151 = 137/9/5, Qur'an 89 = 87/2, hadith and book 62 = 50/7/5 (phase 2B); ref_table recount agrees (137 ok, 9 wrong, 5 unchecked). No other 133/8/10 text found in any source file"
+ },
+ {
+  "id": "cleanup",
+  "target": "aud-f1-ibn-taymiyya",
+  "status": "applied",
+  "detail": "'the Prophet's time' -> 'Mohammed's time' (our voice)"
+ },
+ {
+  "id": "cleanup",
+  "target": "ef-origin-intention",
+  "status": "applied",
+  "detail": "'insults the Prophet' -> 'insults Mohammed' (our paraphrase)"
+ },
+ {
+  "id": "cleanup",
+  "target": "es-03-oversimplify",
+  "status": "applied",
+  "detail": "'what God and the Messenger said' -> 'what God and Mohammed said' (our paraphrase of Ibn Ḥazm)"
+ },
+ {
+  "id": "cleanup",
+  "target": "aud-f1-ibn-taymiyya",
+  "status": "applied",
+  "detail": "saghar: 'humbled' -> 'humiliated' (owner's correction of 20 Dec)"
+ },
+ {
+  "id": "cleanup",
+  "target": "aud-f9a-tabari-relocated",
+  "status": "applied",
+  "detail": "saghar: 'humbled' -> 'humiliated' in our rendering of al-Ṭabarī 2/503"
+ },
+ {
+  "id": "cleanup",
+  "target": "ef-origin-two-jizyas",
+  "status": "applied",
+  "detail": "saghar: 'humbled' -> 'humiliated' in our rendering of al-Umm"
+ },
+ {
+  "id": "cleanup",
+  "target": "asb-arabia-only",
+  "status": "applied",
+  "detail": "saghar: 'humbled' -> 'humiliated' in our rendering of al-Umm 4/180"
+ },
+ {
+  "id": "cleanup",
+  "target": "sections_final s10",
+  "status": "applied",
+  "detail": "\"he reads 'humbled' as\" -> 'he reads ṣāghirūn as' (owner: not 'humbled')"
+ },
+ {
+  "id": "cleanup",
+  "target": "cmp_glossary صاغرون",
+  "status": "applied",
+  "detail": "headword gloss 'abased, humbled' -> 'abased, humiliated'"
+ },
+ {
+  "id": "cleanup",
+  "target": "extras origins row (8c)",
+  "status": "applied",
+  "detail": "al-Thaʿlabī's phrase 'the religions around the Prophet' put in quotation marks as his wording"
+ },
+ {
+  "id": "point 3",
+  "target": "sig-ranking-overview",
+  "status": "already",
+  "detail": "Counted from extras.json sig.signatories: 126 rows; 7 score 7+, 26 score 5-6, 40 score 3-4, 41 score 0-2 (114 ranked); 12 unranked (7 not identified, 5 possible match). The note already reads '41 score 0-2', 'Among the 41', 114 identified, 12 unidentified; no '42' remains on the page"
+ },
+ {
+  "id": "B-1 follow-up",
+  "target": "build.py",
+  "status": "applied",
+  "detail": "Citation-table notes can now carry links: refnote() renders a row's optional note_links [{text,url}] as <a class=bk> (used for s14 fn47, Kashf al-khafāʾ 2/49)"
+ },
+ {
+  "id": "cleanup",
+  "target": "dist page",
+  "status": "already",
+  "detail": "After the edits: 0 em dashes outside letter text (all 38 are in the letter's English); 0 'corrected 20 Dec' (the dated 'corrected 19 Dec 2026' notice on es-23-homeland is kept by ruling); 0 'Agent '; 0 'Part D2'; 0 escaped '&lt;a href'; 0 '{AR('; 0 'humbled'. Remaining 'the Prophet' and 'Messenger' are in the letter's text, in the letter's highlight strings, or inside translations of quoted sources; honorifics (ﷺ etc.) only in the letter and in Arabic quotations"
+ }
+]

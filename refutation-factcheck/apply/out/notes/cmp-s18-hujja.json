@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "cmp-s18-hujja",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s18",
+  "title": "\"The conclusive proof against Islam\" became \"a stick\"",
+  "en": [
+   "You have given the world a stick with which to beat Islam"
+  ],
+  "ar": [
+   "وأعطيتم للعالم الحجة البالغة ضد الإسلام"
+  ],
+  "body": "<p>The Arabic concedes far more than the English. <span lang=ar dir=rtl>الحجة البالغة</span> is the Qur'anic phrase (Q 6:149, <span lang=ar dir=rtl>قل فلله الحجة البالغة</span>) for a decisive, conclusive proof: <span lang=ar dir=rtl>بالغة</span> is one that reaches its goal and leaves no excuse. In the letter's modern prose it is a set phrase for 'the strongest possible argument', used rhetorically; it does not mean the signatories think Islam is refuted. The Arabic says ISIS has handed the world the conclusive argument against Islam. The English \"a stick with which to beat Islam\" turns this into an unfair weapon in the hands of Islam's enemies. Both versions say ISIS has armed Islam's critics; the Arabic grants the argument force, the English implies a pretext, a weaker and different effect.</p>",
+  "sources": [
+   "Letter §18 (AR p. 22); Q 6:149"
+  ],
+  "report": "Comparison T1 #29",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says وأعطيتم للعالم الحجة البالغة ضد الإسلام ('the conclusive proof').",
+  "verdict_line": "Wrong in the English only: the Arabic says «الحجة البالغة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "a stick with which to beat Islam",
+    "fix": "the conclusive proof against Islam"
+   }
+  ]
+ }
+}

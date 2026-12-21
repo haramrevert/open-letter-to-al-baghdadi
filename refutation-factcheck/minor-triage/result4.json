@@ -1,0 +1,722 @@
+[
+ {
+  "id": "M-0994",
+  "v": "revise",
+  "why": "Verified: under his heading موافقة الأمة al-Zuḥaylī's own view is that a pledge is not contracted until the community's agreement and consent are complete, which is closer to the letter than the sentence implies, but he does not ask for unanimity. The sentence stays true if it says what he does require; the main fix to the al-Zuḥaylī paragraph is already in recheck R3 I4054#0.",
+  "fix": "Replace with: 'So the letter's \"consensus of all Muslims\" goes beyond its nearest modern source too: al-Zuḥaylī's own opinion is that a pledge لا تنعقد حتى تتم موافقة الأمة ورضاها (\"is not contracted until the agreement and consent of the community are complete\"), al-Fiqh al-islāmī 8/6172 (https://shamela.ws/book/384/5983), but he does not ask for unanimity.'",
+  "evidence": [
+   {
+    "text": "فإذا عقد البيعة شخص واحد لا تنعقد حتى تتم موافقة الأمة ورضاها",
+    "url": "https://shamela.ws/book/384/5983"
+   }
+  ]
+ },
+ {
+  "id": "M-1004",
+  "v": "revise",
+  "why": "Verified on Ghiyāth p. 70, but the sentence is al-Juwaynī setting out the grounds of al-Bāqillānī's view that one elector suffices (ووجه هذا المذهب أنه تقرر أن الإجماع ليس شرطا, p. 69), and right after it he says he does not hold that view certain and requires a following with evident shawka. It is also a claim of consensus, so by rule 1 it must be framed as his claim.",
+  "fix": "In the consensus notes add: 'Al-Juwaynī claims consensus against the condition: وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع (\"we have established that consensus is not a condition: the condition of consensus is excluded by consensus\"), Ghiyāth al-umam p. 70 (https://shamela.ws/book/8323/67). He says it while setting out al-Bāqillānī's view that one elector suffices; his own test, on the same page, is a following with evident power (شوكة ظاهرة).' Keep the page citation consistent with the existing '1/55-56' citation of the same link, or name both editions.",
+  "evidence": [
+   {
+    "text": "وأقرب المذاهب ما ارتضاه القاضي أبو بكر ... ووجه هذا المذهب أنه تقرر أن الإجماع ليس شرطا في عقد الإمامة",
+    "url": "https://shamela.ws/book/8323/66"
+   },
+   {
+    "text": "وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع ... فالوجه عندي في ذلك أن يعتبر في البيعة حصول مبلغ من الأتباع ... تحصل بهم شوكة ظاهرة",
+    "url": "https://shamela.ws/book/8323/67"
+   }
+  ]
+ },
+ {
+  "id": "M-1011",
+  "v": "ok",
+  "why": "Verified in the letter's Arabic: the sentence continues في كل أنحاء العالم right after the quoted words. Adding it supports the note's 'the whole public' reading.",
+  "evidence": [
+   {
+    "text": "وإجماع من منظمات علماء الدول الإسلامية وإجماع من المسلمين في كل أنحاء العالم",
+    "url": "letter §22 (AR p. 25), as shown on the page"
+   }
+  ]
+ },
+ {
+  "id": "M-1013",
+  "v": "revise",
+  "why": "Verified: al-Mawsūʿa 2/48 gives the restriction to mujtahids as the view of جمهور أهل السنة, so the note presents a majority claim as the definition. Rule 1 and rule 5: name it as the encyclopedia's report of the majority view and mark the source as modern. 'however educated' is a fair rendering by meaning.",
+  "fix": "Replace the second quote's lead-in with: 'and, as the view of the majority of Ahl al-Sunna (جمهور أهل السنة), وَلاَ عِبْرَةَ بِاتِّفَاقِ غَيْرِهِمْ مَهْمَا كَانَ مِقْدَارُ ثَقَافَتِهِمْ (\"the agreement of anyone else counts for nothing, however educated they are\")', and call the source 'the modern Kuwaiti fiqh encyclopedia, al-Mawsūʿa al-fiqhiyya 2/48'.",
+  "evidence": [
+   {
+    "text": "جمهور أهل السنة على أن الإجماع ينعقد باتفاق المجتهدين من الأمة، ولا عبرة باتفاق غيرهم مهما كان مقدار ثقافتهم",
+    "url": "https://shamela.ws/book/11430/650"
+   }
+  ]
+ },
+ {
+  "id": "M-1016",
+  "v": "revise",
+  "why": "Verified: the fatwa goes on to make residence without citizenship forbidden in principle, citing Q 4:97-98 and the hadith «أنا برئ من كل مسلم يقيم بين المشركين». Worth adding, but for honesty the same fatwa also makes an exception for people of knowledge who stay to call others to Islam, and it claims an ijmāʿ on the duty to emigrate, which rule 1 requires framing as its claim.",
+  "fix": "After the citizenship quote add: 'The same fatwa goes further: أما الإقامة بدون أخذ الجنسية فالأصل فيها المنع (\"residence without taking citizenship is in principle also forbidden\"), citing Q 4:97-98 and claiming the consensus of Muslims on the duty to emigrate when able; it excepts people of knowledge who stay to call others to Islam (Muʿjam al-tawḥīd 1/185, https://shamela.ws/book/603/182).' Mark the Permanent Committee as a modern body.",
+  "evidence": [
+   {
+    "text": "أما الإقامة بدون أخذ الجنسية فالأصل فيها المنع لقوله تعالى ... ولإجماع المسلمين على وجوب الهجرة من بلاد الشرك إلى بلاد الإسلام مع الاستطاعة لكن من أقام من أهل العلم والبصيرة في الدين بين المشركين لإبلاغهم دين الإسلام",
+    "url": "https://shamela.ws/book/603/182"
+   }
+  ]
+ },
+ {
+  "id": "M-1027",
+  "v": "ok",
+  "why": "Verified: Tirmidhī 3925, graded by him حسن صحيح غريب, has «والله إنك لخير أرض الله، وأحب أرض الله إلى الله، ولولا أني أخرجت منك ما خرجت». It ties his love of Mecca to its rank with God, a fair point against the letter's patriotism reading that the note does not use.",
+  "evidence": [
+   {
+    "text": "«والله إنك لخير أرض الله، وأحب أرض الله إلى الله، ولولا أني أخرجت منك ما خرجت»: «هذا حديث حسن صحيح غريب»",
+    "url": "https://shamela.ws/book/1435/6426"
+   }
+  ]
+ },
+ {
+  "id": "M-1032",
+  "v": "revise",
+  "why": "Verified: al-Qārī gives the Paradise reading as 'most apparent, if its wording is sound', then Mecca, return to God, and the customary homeland on condition that the love comes from ties of kinship and kindness to its poor; al-Zarkashī and al-Sakhāwī say لم أقف عليه. Rule 9: the fix should also keep al-Qārī's closing point, which is the best defence for the letter.",
+  "fix": "Replace 'On that reading it is not about one's country at all, and the step to \"a Sunnah\" has no support.' with: 'On that reading it is not about one's country at all. His last reading does allow the ordinary homeland, but only when the love comes from ties of kinship and kindness to its poor and orphans, and he adds that a sign of faith need not be found only in believers. He doubts the wording itself (إن صح مبناه), and al-Zarkashī and al-Sakhāwī say لم أقف عليه (\"I have not found it\"). None of the readings calls love of country a Sunnah.' Cite p. 182 (https://shamela.ws/book/6056/182) for the later readings.",
+  "evidence": [
+   {
+    "text": "ثم الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة",
+    "url": "https://shamela.ws/book/6056/181"
+   },
+   {
+    "text": "أو المراد به الوطن المتعارف لكن بشرط أن يكون سبب حبه صلة أرحامه وإحسانه إلى أهل بلده من فقرائه وأيتامه ثم التحقيق أنه لا يلزم من كون الشيء علامة له اختصاصه به مطلقا",
+    "url": "https://shamela.ws/book/6056/182"
+   },
+   {
+    "text": "قال الزركشي لم أقف عليه ... قال السخاوي لم أقف عليه ومعناه صحيح",
+    "url": "https://shamela.ws/book/6056/180"
+   }
+  ]
+ },
+ {
+  "id": "M-1037",
+  "v": "ok",
+  "why": "Verified in the letter (§23): 'instinctual and a Sunnah' closes the earlier sentence; the Rāzī passage follows 'Patriotism and love for one's country have many proofs from the Qur'an and Sunnah' and the Q 4:66 quote. The note should say it is offered as one of those proofs for patriotism.",
+  "evidence": [
+   {
+    "text": "... instinctual and a Sunnah. The Prophet said, addressing Mecca ... Patriotism and love for one's country have many proofs from the Qur'an and Sunnah. God says in the Qur'an: 'And had We prescribed for them ...'",
+    "url": "letter §23 (EN), as shown on the page"
+   }
+  ]
+ },
+ {
+  "id": "M-1038",
+  "v": "ok",
+  "why": "Same as M-1037: change 'one of the proofs that love of one's country is \"instinctual and a Sunnah\"' to 'one of the \"many proofs from the Qur'an and Sunnah\" for patriotism'. The following clause ('it cannot carry \"a Sunnah\"') still works.",
+  "evidence": []
+ },
+ {
+  "id": "M-1042",
+  "v": "revise",
+  "why": "Verified on Fatḥ 7/267: Ibn Ḥajar draws the ban from the three-day hadith, and ʿIyāḍ reports it as the view of the majority while a group allowed resettlement after the conquest. The page states the ban as fact; it is the jurists' reading of the hadith.",
+  "fix": "Replace 'after the conquest, the Meccan emigrants were not allowed to resettle in their native city' with 'the emigrants were allowed only three days in Mecca after the pilgrimage, and most jurists read this as a ban on their resettling in their native city (ʿIyāḍ, quoted by Ibn Ḥajar, Fatḥ al-bārī 7/267, https://shamela.ws/book/1673/4095); a group allowed it after the conquest'. Likewise 'whose companions were forbidden to stay there' becomes 'whose emigrant companions, on most jurists' reading, were forbidden to settle there'.",
+  "evidence": [
+   {
+    "text": "وفقه هذا الحديث أن الإقامة بمكة كانت حراما على من هاجر منها قبل الفتح ... وحكى عياض أنه قول الجمهور، قال: وأجازه لهم جماعة، يعني بعد الفتح",
+    "url": "https://shamela.ws/book/1673/4095"
+   }
+  ]
+ },
+ {
+  "id": "M-1050",
+  "v": "no",
+  "why": "Ibn Ḥajar himself says al-Bukhārī gives the Qutayba route (no. 1886) in the wording of al-Ḥārith b. ʿUmayr, except راحلته for ناقته. So the letter's text differs from 1886 by one synonym; it is not a blend of two versions, and the note's quoted words حركها من حبها are in 1886.",
+  "evidence": [
+   {
+    "text": "وقد أورد المصنف طريق قتيبة المذكورة في فضائل المدينة بلفظ الحارث بن عمير، إلا أنه قال: راحلته بدل ناقته",
+    "url": "https://shamela.ws/book/1673/2288"
+   },
+   {
+    "text": "١٨٨٦ ... أوضع راحلته، وإن كان على دابة حركها، من حبها",
+    "url": "https://shamela.ws/book/1681/3012"
+   }
+  ]
+ },
+ {
+  "id": "M-1062",
+  "v": "ok",
+  "why": "Verified: what al-Sarakhsī says was abrogated is the duty, before the conquest, on every Muslim in his tribe to move to Medina. Saying so makes the quote's 'that' clear.",
+  "evidence": [
+   {
+    "text": "وذلك قبل فتح مكة كان يفترض على كل مسلم في قبيلته أن يهاجر إلى المدينة ... ثم انتسخ ذلك بعد الفتح",
+    "url": "https://shamela.ws/book/5423/2011"
+   }
+  ]
+ },
+ {
+  "id": "M-1063",
+  "v": "revise",
+  "why": "Verified: 12/125 has «أنه بريء من كل مسلم يقيم بين أظهر المشركين» and 12/126 «أنا بريء من كل مسلم أقام بين أظهر المشركين»; the note's form blends the two. The reading 'about the abode of war' is on 12/126, so quote that form and link it.",
+  "fix": "Replace the quote with «أنا بريء من كل مسلم أقام بين أظهر المشركين» ('I disown every Muslim who has stayed among the polytheists') and add the link al-Muḥallā 12/126 (https://shamela.ws/book/767/5037), where he says وأنه عليه السلام إنما عنى بذلك دار الحرب.",
+  "evidence": [
+   {
+    "text": "ويبين هذا حديثه ... «أنه بريء من كل مسلم يقيم بين أظهر المشركين»",
+    "url": "https://shamela.ws/book/767/5036"
+   },
+   {
+    "text": "«أنا بريء من كل مسلم أقام بين أظهر المشركين» يبين ما قلناه، وأنه عليه السلام إنما عنى بذلك دار الحرب",
+    "url": "https://shamela.ws/book/767/5037"
+   }
+  ]
+ },
+ {
+  "id": "M-1073",
+  "v": "revise",
+  "why": "Verified: al-Rāzī gives it as «روى أبو صالح عن ابن عباس أنه قال: خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا ...», and he presents it under his chosen third view. Rule 1 asks that the route be named; the quote also needs English.",
+  "fix": "Replace with: 'On the same page al-Rāzī gives a second Ibn ʿAbbās report, by the route of Abū Ṣāliḥ: خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا، وخلق الجنة وخلق لها أهلا، وخلق النار وخلق لها أهلا (\"God created the people of mercy so that they would not differ, and the people of punishment so that they would differ; He created Paradise and created people for it, and created the Fire and created people for it\"), as support for his chosen view, and cites ...' Grade the Abū Ṣāliḥ route by the same standard applied to the letter's report.",
+  "evidence": [
+   {
+    "text": "والقول الثالث: وهو المختار ... روى أبو صالح عن ابن عباس أنه قال: خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا",
+    "url": "https://shamela.ws/book/23635/3137"
+   }
+  ]
+ },
+ {
+  "id": "M-1077",
+  "v": "no",
+  "why": "Checked in OpenITI 0241IbnHanbal.Musnad.JK000145 (Maymaniyya page marks): Maymaniyya 2/160 has no. 6494 from the same Companion, «الراحمون يرحمهم الرحمن ارحموا أهل الأرض يرحمكم أهل السماء»; «ارحموا ترحموا» (no. 6541) is on 2/165. The headline ('Musnad 2/165') stays correct; the added context belongs in the note text (see M-1082).",
+  "evidence": [
+   {
+    "text": "[2/160] ٦٤٩٤ ... عن عبد الله بن عمرو بن العاصي يبلغ به النبي صلى الله عليه وسلم قال الراحمون يرحمهم الرحمن ارحموا أهل الأرض يرحمكم أهل السماء",
+    "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P160)"
+   },
+   {
+    "text": "[2/165] ٦٥٤١ ... ارحموا ترحموا واغفروا يغفر الله لكم",
+    "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P165)"
+   }
+  ]
+ },
+ {
+  "id": "M-1078",
+  "v": "no",
+  "why": "Same check as M-1077. The redline 2/160 to 2/165 stays correct for the words the letter quotes; the context goes in the note text (M-1082).",
+  "evidence": []
+ },
+ {
+  "id": "M-1079",
+  "v": "no",
+  "why": "Same as M-1078 (Arabic redline).",
+  "evidence": []
+ },
+ {
+  "id": "M-1081",
+  "v": "no",
+  "why": "Same as M-1077: the citation item needs no change; see M-1082.",
+  "evidence": []
+ },
+ {
+  "id": "M-1082",
+  "v": "revise",
+  "why": "Checked in OpenITI 0241IbnHanbal.Musnad.JK000145 (Maymaniyya page marks): Maymaniyya 2/160 has no. 6494 from the same Companion, «الراحمون يرحمهم الرحمن ارحموا أهل الأرض يرحمكم أهل السماء»; «ارحموا ترحموا» (no. 6541) is on 2/165. 'It is not on 2/160' is true only of the quoted words; the page has the same Companion's other mercy hadith, so the letter likely mixed up two neighbouring reports. Rule 9: say so.",
+  "fix": "Replace 'It is not on 2/160.' with: 'Those words are not on 2/160; that page has the same Companion's other mercy hadith, الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء (\"the merciful are shown mercy by the Merciful; have mercy on those on earth and those in heaven will have mercy on you\"), no. 6494, so the letter probably mixed up two neighbouring reports.'",
+  "evidence": [
+   {
+    "text": "[2/160] ٦٤٩٤ ... عن عبد الله بن عمرو بن العاصي يبلغ به النبي صلى الله عليه وسلم قال الراحمون يرحمهم الرحمن ارحموا أهل الأرض يرحمكم أهل السماء",
+    "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P160)"
+   },
+   {
+    "text": "[2/165] ٦٥٤١ ... ارحموا ترحموا واغفروا يغفر الله لكم",
+    "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P165)"
+   }
+  ]
+ },
+ {
+  "id": "M-1083",
+  "v": "revise",
+  "why": "Follows M-1082: once the 2/160 hadith is named, 'a page slip of the kind any reader looking it up in the printed Musnad would hit' should say what the slip is.",
+  "fix": "Replace the sentence with: 'This is a minor slip between two reports of the same Companion five pages apart.'",
+  "evidence": []
+ },
+ {
+  "id": "M-1088",
+  "v": "revise",
+  "why": "The VOA link supports the 2001 ban, not the 1994 proclamation; KAS (already in Sources) does. VOA and KAS could not be fetched from here (host blocked), so this rests on Agent 2; that Metin Kaplan led the group by 2001 also fits the KAS entry already quoted in Sources (son succeeded in 1995).",
+  "fix": "Cite KAS for the 1994 proclamation in the sentence itself, keep VOA for the ban, and add after 'Germany banned it on 12 December 2001': ', by then led by his son Metin Kaplan'.",
+  "evidence": [
+   {
+    "text": "Konrad-Adenauer-Stiftung, 'Der Kalifatsstaat' (homage as caliph in 1994; Cemaleddin Kaplan succeeded by his son in the caliph's office in 1995), as already listed in the note's Sources",
+    "url": "https://www.kas.de/en/web/extremismus/islamismus/der-kalifatsstaat"
+   }
+  ]
+ },
+ {
+  "id": "M-1089",
+  "v": "no",
+  "why": "Sources-list entry; the VOA entry itself is right for the ban. Fix lives in M-1088. Separately, this list also shows raw <a href> HTML and duplicate entries (same build glitch as M-0083 to M-0088).",
+  "evidence": []
+ },
+ {
+  "id": "M-1104",
+  "v": "revise",
+  "why": "The blog could not be fetched from here (host blocked), so this rests on Agent 2's reading. If it lists two non-sharīf associations, 'only' is wrong.",
+  "fix": "Replace 'His own blog lists only offices in sharif-descent associations, and no education' with 'His own blog lists offices in associations, most of them of sharif descent, and no education'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1107",
+  "v": "no",
+  "why": "Sources-list entry; nothing to change there. Fix lives in M-1104.",
+  "evidence": []
+ },
+ {
+  "id": "M-1109",
+  "v": "ok",
+  "why": "Fair wording fix: 'and lists no doctorate' says what the record shows. The point that the 2023 bio postdates the letter does not weaken the claim (a later bio with no doctorate means none in 2014), but the wording change is right.",
+  "evidence": []
+ },
+ {
+  "id": "M-1111",
+  "v": "no",
+  "why": "Sources-list entry; fix lives in M-1109.",
+  "evidence": []
+ },
+ {
+  "id": "M-1113",
+  "v": "ok",
+  "why": "Not re-read (Wikipedia blocked here). Adding 'He served as the association's imam' is fair (rule 9) and does not change 'no Islamic training on record'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1114",
+  "v": "no",
+  "why": "Sources-list entry; fix lives in M-1113.",
+  "evidence": []
+ },
+ {
+  "id": "M-1129",
+  "v": "ok",
+  "why": "A takfīr resting on Wikipedia that cites a partisan e-book should be hedged: 'is reported to have declared him a kafir in 2014', with the report's source named.",
+  "evidence": []
+ },
+ {
+  "id": "M-1130",
+  "v": "revise",
+  "why": "Could not fetch the declaration (islamqa.org blocked). The page's own quote from it reads 'It is necessary to support the Syrian resistance, materially and morally' and, separately, 'We call on people to support the Free Syrian Army'. Quote those exact sentences and the issue goes away. Resignation date and 'urged urgent action' need a source on the page.",
+  "fix": "Replace 'calls for supporting the Free Syrian Army \"materially and morally\"' with 'calls on people \"to support the Free Syrian Army\" and says \"It is necessary to support the Syrian resistance, materially and morally\"'; write 'he resigned in September 2013 (some sources say 2014)'; source 'urged urgent action on Syria' or cut it.",
+  "evidence": []
+ },
+ {
+  "id": "M-1131",
+  "v": "revise",
+  "why": "Same as M-1130 (the I4789 sentence is where the fix goes).",
+  "fix": "As in M-1130.",
+  "evidence": []
+ },
+ {
+  "id": "M-1132",
+  "v": "ok",
+  "why": "The letter's bar (Arabic summary point 1, quoted on the page itself) is about giving fatwas: لا يجوز ... الإفتاء إلا بعد استكمال الشخص المفتي لشروط الاجتهاد. 'confines issuing fatwas to' is accurate.",
+  "evidence": [
+   {
+    "text": "إلا بعد استكمال الشخص المفتي لشروط الاجتهاد المنصوص عليها في كتب الأصول",
+    "url": "letter, Arabic summary point 1 (AR p. 30), as quoted on the page"
+   }
+  ]
+ },
+ {
+  "id": "M-1133",
+  "v": "ok",
+  "why": "Not re-read (MEE blocked here). Hedging to 'is reported to have endorsed' and giving 'mass trials' its own source is right for a claim from unnamed sources.",
+  "evidence": []
+ },
+ {
+  "id": "M-1139",
+  "v": "ok",
+  "why": "Verified: fatwa 8263 Q1 allows enslaving unbelieving captives in wars between Muslims and unbelievers «في أي عصر» and forbids enslaving Muslims; 'lawful war' (حروب شرعية) is fatwa 515's wording. The proposed rewording is exact.",
+  "evidence": [
+   {
+    "text": "لا يجوز استرقاق المسلمين في حرب وقعت بين طائفتين من المسلمين في أي عصر من العصور، ويجوز استرقاق الأسرى الكفار في الحروب التي تقع بين مسلمين وكفار في أي عصر",
+    "url": "https://shamela.ws/book/8381/12555"
+   },
+   {
+    "text": "فإن وجدت اليوم حروب شرعية بين المسلمين والكفار",
+    "url": "https://shamela.ws/book/8381/12550"
+   }
+  ]
+ },
+ {
+  "id": "M-1146",
+  "v": "ok",
+  "why": "Not re-read (Agent 2's reading of the article). The rewording to 'finds no hadith basis for its treatment of Christians' and 'Turkish version posted by Erdem Uygan' is more exact.",
+  "evidence": []
+ },
+ {
+  "id": "M-1147",
+  "v": "revise",
+  "why": "The hedge is right, but the same label appears in the page intro ('a pseudonymous Madkhalī forum author'), which must change too.",
+  "fix": "Row 9: 'apparently of the Madkhalī camp (he invokes Rabīʿ al-Madkhalī with a blessing); the forum's own moderators attack him'. Page intro: replace 'a pseudonymous Madkhalī forum author' with 'a pseudonymous Salafi forum author'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1148",
+  "v": "ok",
+  "why": "Not re-read (firstthings blocked). 'seems to affirm the caliphate, with restrictions' follows Ibrahim's own wording as Agent 2 read it.",
+  "evidence": []
+ },
+ {
+  "id": "M-1149",
+  "v": "ok",
+  "why": "Not re-read (firstthings blocked). Do not credit a critic with a word he does not use; 'does not object to the dhimma and the jizya as such' is the safer summary.",
+  "evidence": []
+ },
+ {
+  "id": "M-1151",
+  "v": "ok",
+  "why": "Not re-read (gulfnews blocked). Adding '(as a tactic, not a reproach)' keeps the critics table honest.",
+  "evidence": []
+ },
+ {
+  "id": "M-1157",
+  "v": "revise",
+  "why": "Right: al-Māwardī rejects the milder view (a majority of electors from every land), not al-Aṣamm's by name. The prose should keep 'even a milder form', which strengthens the point. It should also carry the al-Zuḥaylī correction from M-0994 and mark him as modern.",
+  "fix": "Replace with: 'A caliphate needing all Muslims' consensus is, as a condition, the view of the Muʿtazilī al-Aṣamm; al-Māwardī rejects even a milder form, a majority of electors from every land (وهذا مذهب مدفوع ببيعة أبي بكر). The modern al-Zuḥaylī asks for the community's consent but records conquest as valid in all four schools.'",
+  "evidence": [
+   {
+    "text": "لا تنعقد إلا بجمهور أهل العقد والحل من كل بلد ... وهذا مذهب مدفوع ببيعة أبي بكر",
+    "url": "https://shamela.ws/book/22881/16"
+   }
+  ]
+ },
+ {
+  "id": "M-1158",
+  "v": "revise",
+  "why": "Verified: al-Kawākibī reports a 'friend' (لي صديق من علماء العرب المسلمين) who says the Sharia's aim is إبطال الرق أساسا بالتدريج, and Riḍā's footnote says the friend is al-Ustādh al-Imām, that is ʿAbduh. 'first stated' is an inference.",
+  "fix": "Replace with: \"'Islam aims to abolish slavery' is first found with ʿAbduh, as reported by al-Kawākibī (al-Manār 8/841, printed 1906, https://shamela.ws/book/6947/1715; the 'friend' is named as ʿAbduh in Riḍā's footnote); its 'consensus' is a treaty history.\"",
+  "evidence": [
+   {
+    "text": "لي صديق من علماء العرب المسلمين ... ومن جملة ذلك أنه ضيق دائرة الرق جدا بحيث يظهر بكل وضوح أن قصد الشريعة الإسلامية إبطال الرق أساسا بالتدريج",
+    "url": "https://shamela.ws/book/6947/1715"
+   },
+   {
+    "text": "(٢) لا يخفى على القارئ أنه يعني بهذا الصديق: الأستاذ الإمام",
+    "url": "https://shamela.ws/book/6947/1715"
+   }
+  ]
+ },
+ {
+  "id": "M-1172",
+  "v": "revise",
+  "why": "Verified: al-Māwardī lists six readings; the fifth ties the verse to an occasion, Quraysh's two journeys to Syria and to Yemen and Iraq, and says God has made Islam prevail there. It is not an 'it is said' and not Arabia. The row should follow the recheck fix to note 99 (R2-63).",
+  "fix": "Replace 'narrowed by al-Māwardī, al-Thaʿlabī (\"it is said\") and al-Qurṭubī (\"it is said\", Arabia)' with 'narrowed by al-Thaʿlabī (\"it is said\", the religions around the Prophet) and al-Qurṭubī (\"it is said\", Arabia); al-Māwardī's fifth of six readings ties it to the lands of Quraysh's two journeys (Syria, Yemen, Iraq)'.",
+  "evidence": [
+   {
+    "text": "والخامس: أنه وارد على سبب , وهو أنه كان لقريش رحلتان رحلة الصيف إلى الشام ورحلة الشتاء إلى اليمن والعراق ... يعني في بلاد الرحلتين وقد أظهره الله تعالى فيهما",
+    "url": "https://shamela.ws/book/8346/1334"
+   }
+  ]
+ },
+ {
+  "id": "M-1185",
+  "v": "revise",
+  "why": "Half right. Verified: al-Khiḍr Ḥusayn gives the acting post in 1343, so a row should be added. But 'one of the two heads of the Zaytūna' IS on his page (p. 155): the Bāsh Muftī post تخوله أيضا أن يكون أحد رئيسي المعهد الزيتوني. Keep it and link it; Agent 2 read the next page only.",
+  "fix": "Add row '1343/1924-25 | acting Bāsh Muftī (نائب عن الباش مفتي) | al-Khiḍr Ḥusayn'. Keep row 3 as is and link it to https://shamela.ws/book/14579/5031.",
+  "evidence": [
+   {
+    "text": "وفي سنة ١٣٤٣ عهد إليه بأمر النيابة عن الشيخ (باش مفتي) رئيس المالكية ... وفي سنة ١٣٤٥ ارتقى إلى رتبة باش مفتي بالأصالة؛ أي: صار رئيسا للمجلس الشرعي المالكي، وتلك الخطة تخوله أيضا أن يكون أحد رئيسي المعهد الزيتوني",
+    "url": "https://shamela.ws/book/14579/5031"
+   }
+  ]
+ },
+ {
+  "id": "M-1186",
+  "v": "revise",
+  "why": "The claim is wrong: 'equal in rank' is on al-Khiḍr Ḥusayn's page, which runs from p. 155 onto p. 156: the 1351 decree gave him the title (شيخ الإسلام المالكي) وتسويته بزميله (شيخ الإسلام الحنفي) تسوية تامة. Keep the wording; add the source.",
+  "fix": "Keep 'equal in rank to the Ḥanafī Shaykh al-Islām' and add to the source column: al-Khiḍr Ḥusayn, al-Aʿmāl al-kāmila 11/1:155-156 (https://shamela.ws/book/14579/5031, /5032).",
+  "evidence": [
+   {
+    "text": "وفي جمادى الأولى سنة ١٣٥١ صدر الأمر الملكي بتلقيبه (شيخ الإسلام",
+    "url": "https://shamela.ws/book/14579/5031"
+   },
+   {
+    "text": "المالكي)، وتسويته بزميله (شيخ الإسلام الحنفي) تسوية تامة",
+    "url": "https://shamela.ws/book/14579/5032"
+   }
+  ]
+ },
+ {
+  "id": "M-1195",
+  "v": "ok",
+  "why": "Verified in Lisān: the general gloss is فجأة ... إذا لم يكن عن تدبر ولا تردد; Abū ʿUbayd adds that the senior Muhājirūn and most of the Anṣār hastened to it, apart from the flightiness of some. The proposed 'made suddenly, without prior deliberation, after the Anṣār had first opposed it (al-Bukhārī 6830)' fits both ʿUmar's words and the lexicon.",
+  "evidence": [
+   {
+    "text": "كان ذلك الأمر فلتة أي فجأة إذا لم يكن عن تدبر ولا تردد ... قال أبو عبيد: أراد فجأة ... إنما ابتدرها أكابر أصحاب ... من المهاجرين وعامة الأنصار، إلا تلك الطيرة التي كانت من بعضهم، ثم أصفق الكل له",
+    "url": "https://shamela.ws/book/1687/871"
+   }
+  ]
+ },
+ {
+  "id": "M-0002",
+  "v": "revise",
+  "why": "The page's own notes 6/7 show the letter cut al-Juwaynī's list of the mufti's sciences before his lighter chosen view and 'he need not be a diver in the seas of language' (al-Burhān ¶1484, 1491-1492). It belongs in the finding-in-brief list.",
+  "fix": "Replace '(al-Ghazālī, al-Ṭabarī, Ibn Taymiyya)' with '(al-Juwaynī, al-Ghazālī, al-Ṭabarī, Ibn Taymiyya)'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0008",
+  "v": "ok",
+  "why": "4 July to 19 September 2014 is 77 days, exactly eleven weeks. Replace 'about ten weeks' with 'eleven weeks'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0009",
+  "v": "revise",
+  "why": "'laid out as a public-relations document' states intent as fact. Keep the observable point.",
+  "fix": "Replace with: 'The English puts the headlines first, as a press document would.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0016",
+  "v": "ok",
+  "why": "Verified: the footnote on no. 336 is al-Arnaʾūṭ's («إسناده ضعيف، الزبير بن خريق لين الحديث ... والمحفوظ حديث عطاء عن ابن عباس»); the note already credits him. No change needed beyond keeping that attribution.",
+  "evidence": [
+   {
+    "text": "(١) إسناده ضعيف، الزبير بن خريق لين الحديث، وقد تفرد بروايته عن عطاء عن جابر، والمحفوظ حديث عطاء عن ابن عباس الآتي بعده",
+    "url": "https://shamela.ws/book/117359/382"
+   }
+  ]
+ },
+ {
+  "id": "M-0024",
+  "v": "revise",
+  "why": "The quoted phrase is not in either summary. English point 4 says 'except those fundamentals of religion that all Muslims must know'; the Arabic has «في غير المعلوم من الدين بالضرورة».",
+  "fix": "Replace \"than 'anything but the necessarily known'\" with \"than the summary's 'any matter, except those fundamentals of religion that all Muslims must know' (Arabic «في غير المعلوم من الدين بالضرورة», 'outside what is necessarily known of the religion')\".",
+  "evidence": []
+ },
+ {
+  "id": "M-0027",
+  "v": "ok",
+  "why": "Verification note; the dropped 'مجتهد' is minor and can be noted in a clause.",
+  "evidence": []
+ },
+ {
+  "id": "M-0028",
+  "v": "ok",
+  "why": "Verified: Sulṭāniyya 1586 = al-Bughā 1509, same wording («لولا أن قومك حديث عهد بجاهلية»). Add '(al-Bughā 1509)' as the page does elsewhere; for 'sound by its compiler's grading' see M-0035.",
+  "evidence": [
+   {
+    "text": "١٥٨٦ - حدثنا بيان بن عمرو ... يا عائشة، لولا أن قومك حديث عهد بجاهلية",
+    "url": "https://shamela.ws/book/1681/2548"
+   },
+   {
+    "text": "١٥٠٩ - حدثنا بيان بن عمرو",
+    "url": "https://shamela.ws/book/735/2564"
+   }
+  ]
+ },
+ {
+  "id": "M-0030",
+  "v": "ok",
+  "why": "Right to flag: the حناجر quote has no link and the Al Jazeera pages could not be fetched here either (blocked). Check the exact wording on the source and link it (rule 7), or mark it as reported.",
+  "evidence": []
+ },
+ {
+  "id": "M-0033",
+  "v": "ok",
+  "why": "Verified: Sulṭāniyya 6878 reads «والمارق من الدين التارك الجماعة», without lām. Fix the quote.",
+  "evidence": [
+   {
+    "text": "النفس بالنفس، والثيب الزاني، والمارق من الدين التارك الجماعة",
+    "url": "https://shamela.ws/book/1681/10267"
+   }
+  ]
+ },
+ {
+  "id": "M-0034",
+  "v": "ok",
+  "why": "Verified: no. 2669 begins on /2192 and the quoted words and «إسناده صحيح» are on /2193, the linked page. Supports the note.",
+  "evidence": [
+   {
+    "text": "فقال: \"ما كانت هذه لتقاتل\" ... (١) إسناده صحيح",
+    "url": "https://shamela.ws/book/117359/2193"
+   }
+  ]
+ },
+ {
+  "id": "M-0035",
+  "v": "revise",
+  "why": "Al-Bukhārī gives no per-hadith grade; the soundness claim is his inclusion of the report in a work limited to what he held sound.",
+  "fix": "Replace 'sound by their compiler's grading' with 'in al-Bukhārī's Ṣaḥīḥ, which he limited to reports he held sound'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0050",
+  "v": "ok",
+  "why": "Verified: Muslim 1731 reads «اغزوا باسم الله. وفي سبيل الله. قاتلوا من كفر بالله»; restore the wāw.",
+  "evidence": [
+   {
+    "text": "اغزوا باسم الله. وفي سبيل الله. قاتلوا من كفر بالله",
+    "url": "https://shamela.ws/book/1727/4462"
+   }
+  ]
+ },
+ {
+  "id": "M-0053",
+  "v": "revise",
+  "why": "Same as M-0035.",
+  "fix": "Replace 'sound by their compiler's grading' with 'in the Ṣaḥīḥ collections, whose compilers included only reports they held sound'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0068",
+  "v": "revise",
+  "why": "Verified: Abū Dāwūd 3037 does not say Ukaydir was Christian. ʿAwn al-maʿbūd 8/199 does, but quoting ʿAlī al-Qārī («وكان نصرانيا قاله القارئ»). Rule 9: credit the real speaker; both are late sources.",
+  "fix": "Change 'the Christian king of Dūma' to 'the king of Dūma' and add: 'whom ʿAlī al-Qārī, quoted in ʿAwn al-maʿbūd 8/199 (https://shamela.ws/book/5760/2679), calls a Christian'.",
+  "evidence": [
+   {
+    "text": "بعث خالد بن الوليد إلى أكيدر دومة، فأخذوه، فأتوه به، فحقن له دمه، وصالحه على الجزية",
+    "url": "https://shamela.ws/book/117359/2532"
+   },
+   {
+    "text": "وكان نصرانيا قاله القارىء",
+    "url": "https://shamela.ws/book/5760/2679"
+   }
+  ]
+ },
+ {
+  "id": "M-0083",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0084",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0085",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0086",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0087",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0088",
+  "v": "ok",
+  "why": "Confirmed: note 22's Sources list ends with literal '(<a href=...>...</a>)' rows that repeat entries above it. Merge each page link into the matching entry (e.g. al-Qurṭubī 8/111 to shamela.ws/book/20855/3053) and delete the raw rows. The page has 37 such '&lt;a href' strings in all, so fix it in render_note, not by hand.",
+  "evidence": []
+ },
+ {
+  "id": "M-0089",
+  "v": "revise",
+  "why": "Verified: the Ḥanafī position exists (al-Mughnī 9/212: jizya from all unbelievers except Arab idolaters, مذهب أبي حنيفة), but the letter's body names Mālik and al-Awzāʿī via al-Qurṭubī. Say which is the letter's and which is ours.",
+  "fix": "Replace '(Mālik, al-Awzāʿī, the Ḥanafīs)' with '(the body cites Mālik and al-Awzāʿī through al-Qurṭubī; Abū Ḥanīfa holds it too, al-Mughnī 9/212, https://shamela.ws/book/8463/4126)'.",
+  "evidence": [
+   {
+    "text": "وروي عن أحمد أن الجزية تقبل من جميع الكفار، إلا عبدة الأوثان من العرب. وهو مذهب أبي حنيفة ... وحكي عن مالك، أنها تقبل من جميع الكفار، إلا كفار قريش",
+    "url": "https://shamela.ws/book/8463/4126"
+   }
+  ]
+ },
+ {
+  "id": "M-0096",
+  "v": "revise",
+  "why": "The letter's words are 'After a century of Muslim consensus' and 'forbidden by consensus for over a century'.",
+  "fix": "Replace \"'century of consensus'\" with \"'a century of Muslim consensus'\".",
+  "evidence": []
+ },
+ {
+  "id": "M-0097",
+  "v": "ok",
+  "why": "Right to flag: the Usmani quote rests on an English translation. By rule 7 the Arabic of Takmilat Fatḥ al-Mulhim 1/260-269 should be quoted and linked to a page; also mark him as modern (rule 5).",
+  "evidence": []
+ },
+ {
+  "id": "M-0101",
+  "v": "revise",
+  "why": "The sentence's sources are on the page, in the §12 note (al-Nawawī's Minhāj in Mughnī al-muḥtāj 6/38; al-Qudūrī). Point to them.",
+  "fix": "After 'The manuals of every school regulate enslavement' add '(e.g. al-Nawawī, Minhāj, in Mughnī al-muḥtāj 6/38, https://shamela.ws/book/11444/2766; al-Qudūrī, https://shamela.ws/book/124336/222; see the §12 note)'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0113",
+  "v": "revise",
+  "why": "Verified: Muslim 22 goes on «وأن محمدا رسول الله. ويقيموا الصلاة. ويؤتوا الزكاة. فإذا فعلوا عصموا مني دماءهم وأموالهم إلا بحقها». The cut needs a mark, and the rest is relevant to the point.",
+  "fix": "Add «... وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَيُقِيمُوا الصَّلَاةَ، وَيُؤْتُوا الزَّكَاةَ» ('... and that Mohammed is the messenger of God, and perform the prayer and pay the zakat'), or at least an ellipsis mark.",
+  "evidence": [
+   {
+    "text": "أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأن محمدا رسول الله. ويقيموا الصلاة. ويؤتوا الزكاة",
+    "url": "https://shamela.ws/book/1727/96"
+   }
+  ]
+ },
+ {
+  "id": "M-0118",
+  "v": "revise",
+  "why": "Summary point 14 says 'It is forbidden in Islam to deny women their rights'; 'women's rights' is the note's paraphrase.",
+  "fix": "Replace \"'women's rights' is stated as a rule of Islam\" with \"'It is forbidden in Islam to deny women their rights' is stated as a rule\".",
+  "evidence": []
+ },
+ {
+  "id": "M-0121",
+  "v": "ok",
+  "why": "Verified: «إسناده صحيح» for no. 2146, and al-Arnaʾūṭ's note on al-Bukhārī not knowing Iyās as a Companion. Rule 1 (weigh athar by chain): add the clause.",
+  "evidence": [
+   {
+    "text": "(٢) إسناده صحيح. إياس بن عبد الله بن أبي ذباب قال البخاري في \"تايخه\"",
+    "url": "https://shamela.ws/book/117359/1749"
+   }
+  ]
+ },
+ {
+  "id": "M-0125",
+  "v": "ok",
+  "why": "Right: the Shāfiʿī licence has no source in the note. Add a page or cut the clause.",
+  "evidence": []
+ },
+ {
+  "id": "M-0129",
+  "v": "ok",
+  "why": "Partly sourced (Q 5:33 is cited, and al-Mughnī 9/3 follows), but stoning, amputation and the apostate's death have no page of their own here. Add them or point to the notes that have them.",
+  "evidence": []
+ },
+ {
+  "id": "M-0131",
+  "v": "revise",
+  "why": "The letter says 'there are no hudud for the theft of fruits and vegetables' (AR ولا حدود في سرقة الفاكهة والخضروات).",
+  "fix": "Replace \"'No amputation for fruit' is the Ḥanafī rule\" with \"No amputation for fruit, the letter's 'no hudud for the theft of fruits and vegetables', is the Ḥanafī rule\".",
+  "evidence": []
+ },
+ {
+  "id": "M-0132",
+  "v": "ok",
+  "why": "Verified: Abū Dāwūd 4419 continues «فيتوب الله عز وجل عليه»; add it or an ellipsis. (Al-Arnaʾūṭ: صحيح لغيره، وهذا إسناد حسن, which the note already reflects.)",
+  "evidence": [
+   {
+    "text": "\"هلا تركتموه، لعله أن يتوب فيتوب الله عز وجل عليه\" (١). (١) صحيح لغيره، وهذا إسناد حسن",
+    "url": "https://shamela.ws/book/117359/3710"
+   }
+  ]
+ },
+ {
+  "id": "M-0138",
+  "v": "revise",
+  "why": "Summary point 17 says 'It is forbidden in Islam to torture people' (AR «لا يجوز في الإسلام التعذيب»).",
+  "fix": "Replace \"'torture is forbidden' is absolute\" with \"'It is forbidden in Islam to torture people' is absolute\".",
+  "evidence": []
+ },
+ {
+  "id": "M-0189",
+  "v": "revise",
+  "why": "True but unsourced. The page already gives a source: al-Būṭī taught in a Damascus mosque under the government until he was killed there in March 2013.",
+  "fix": "Replace with: 'The Syrian government had not banned prayer: al-Būṭī taught in a Damascus mosque until he was killed there in March 2013.' Link a source for the killing.",
+  "evidence": []
+ }
+]

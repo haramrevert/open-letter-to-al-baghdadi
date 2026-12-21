@@ -1,0 +1,64 @@
+{
+ "note": {
+  "id": "rd-fruit-theft",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s16",
+  "title": "'No ḥudūd for stealing fruit': Abū Ḥanīfa's view, not the schools'",
+  "en": [
+   "there are no hudud for the theft of fruits and vegetables"
+  ],
+  "ar": [
+   "ولا حدود في سرقة الفاكهة والخضروات"
+  ],
+  "body": "<p>One school's view stated as the rule. Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/4023\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/109</a>: <span lang=ar dir=rtl>وَمَا عَدَا هَذَا مِنْ الْأَمْوَالِ، فَفِيهِ الْقَطْعُ، سَوَاءٌ كَانَ طَعَامًا ... وَبِهَذَا قَالَ مَالِكٌ، وَالشَّافِعِيُّ ... وَقَالَ أَبُو حَنِيفَةَ: لَا قَطْعَ عَلَى سَارِقِ الطَّعَامِ الرَّطْبِ الَّذِي يَتَسَارَعُ إلَيْهِ الْفَسَادُ، كَالْفَوَاكِهِ</span> ('all other property is subject to amputation, whether it is food ... this is the view of Mālik and al-Shāfiʿī ... Abū Ḥanīfa said there is no amputation for perishable fresh food such as fruit').</p><p>The exemption the other schools accept is for fruit still on the tree, <span lang=ar dir=rtl>قَبْلَ إدْخَالِهِ الْحِرْزَ</span> ('before it is brought into a place of custody'), and the hadith goes on: <span lang=ar dir=rtl>وَمَنْ سَرَقَ مِنْهُ شَيْئًا بَعْدَ أَنْ يُؤْوِيَهُ الْجَرِينُ، فَبَلَغَ ثَمَنَ الْمِجَنِّ، فَعَلَيْهِ الْقَطْعُ</span> ('whoever steals any of it after it has been placed in the drying-floor, and it reaches the value of a shield, amputation is due'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4033\" target=\"_blank\" rel=\"noopener\">9/119</a>.</p><p>Best defence: the report 'no amputation for fruit or palm-pith' is real (Rāfiʿ ibn Khadīj, cited by Ibn Qudāma).</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/109 (shamela.ws/book/8463/4023)",
+   "Ibn Qudāma, al-Mughnī 9/119 (shamela.ws/book/8463/4033)"
+  ],
+  "report": "Audit Part D2, Finding F8 (Evidence 2)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overgeneralised in both versions: a Ḥanafī view given as the rule",
+  "basis": "The Arabic says the same (ولا حدود في سرقة الفاكهة والخضروات) without qualification.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0913",
+   "approved_version": "M-0913.r1",
+   "apply_text": "Quote «وبهذا قال مالك، والشافعي، وأبو ثور» in full.",
+   "original_proposal": "**M-0913** (I3749, application): Ellipsis drops Abū Thawr from the list (al-Mughnī 9/109, https://shamela.ws/book/8463/4023); al-Thawrī also exempts same-day perishables (Agent 2). Minor; the note's 'one school's view' is fair, though the Ḥanafīs are a major school and the letter's wording matches their view.",
+   "evidence": [
+    {
+     "text": "وبهذا قال مالك، والشافعي، وأبو ثور. وقال أبو حنيفة: لا قطع على سارق الطعام الرطب",
+     "url": "https://shamela.ws/book/8463/4023"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0914",
+   "approved_version": "M-0914.r1",
+   "apply_text": "Quote the hadith whole: من أصاب بفيه من ذي حاجة، غير متخذ خبنة، فلا شيء عليه، ومن خرج بشيء منه، فعليه غرامة مثليه والعقوبة، ومن سرق منه شيئا بعد أن يؤويه الجرين، فبلغ ثمن المجن، فعليه القطع ('a needy person who eats some with his mouth, without carrying any off in his garment, owes nothing; whoever leaves with some owes twice its value and punishment; whoever steals ... amputation'), al-Mughnī 9/119. Add: the first clause supports the letter's 'no ḥudūd for one in need', for food eaten on the spot.",
+   "original_proposal": "**M-0914** (I3751, application): The same hadith (al-Mughnī 9/119, https://shamela.ws/book/8463/4033) begins by exempting the needy who eat on the spot: 'من أصاب بفيه من ذي حاجة غير متخذ خبنة فلا شيء عليه'. This partly supports the letter's next clause ('ولا حدود لمن له حاجة أو فاقة'); the note quotes only the half that cuts against it.",
+   "evidence": [
+    {
+     "text": "من أصاب بفيه من ذي حاجة، غير متخذ خبنة، فلا شيء عليه، ومن خرج بشيء منه، فعليه غرامة مثليه والعقوبة",
+     "url": "https://shamela.ws/book/8463/4033"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0915",
+   "approved_version": "M-0915",
+   "apply_text": "Ibn al-Mundhir, on the same page, doubts Rāfiʿ's report: 'ولا أحسبه ثابتا' (al-Mughnī 9/119). 'Is real' should note the doubt (or its wide acceptance elsewhere).",
+   "original_proposal": "**M-0915** (I3753, application): Ibn al-Mundhir, on the same page, doubts Rāfiʿ's report: 'ولا أحسبه ثابتا' (al-Mughnī 9/119). 'Is real' should note the doubt (or its wide acceptance elsewhere).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

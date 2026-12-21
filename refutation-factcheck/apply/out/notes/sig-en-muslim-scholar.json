@@ -1,0 +1,44 @@
+{
+ "note": {
+  "id": "sig-en-muslim-scholar",
+  "cat": "diff",
+  "severity": 1,
+  "section": "signatories",
+  "title": "English upgrades 'thinker' and 'researcher' to 'Muslim Scholar'",
+  "en": [
+   "Muslim Scholar, Egypt",
+   "Muslim Scholar and leader in the Tawhid and Islah Movement, Morocco",
+   "115. Dr. Mohammad Tallabi",
+   "47. Dr. Abdullah Hafizi",
+   "64. Prof. Salah al-Din Al-Ja’farawi"
+  ],
+  "ar": [
+   "باحث شرعي - مصر",
+   "الأستاذ محمد طلابي",
+   "مفكر إسلامي، قيادي، حركة التوحيد والإصلاح",
+   "الأستاذ عبد الله حفيظي",
+   "الأستاذ صلاح الدين الجعفراوي"
+  ],
+  "body": "<p><b>In several entries the English raises titles above both the Arabic and the sources.</b></p><ul><li>Ashraf Sa'ad (99): 'Muslim Scholar' in English, <span lang=ar dir=rtl>باحث شرعي</span> ('Shari'a researcher') in Arabic.</li><li>Mohammad Tallabi (115): 'Dr.' and 'Muslim Scholar' in English, <span lang=ar dir=rtl>الأستاذ</span> and <span lang=ar dir=rtl>مفكر إسلامي</span> ('Islamic thinker') in Arabic. His degree is a licence in history, plus a diploma for school inspectors. The wasatyea.net profile itself styles him <span lang=ar dir=rtl>الدكتور</span> in its title, but does not name a doctorate; for him the English goes above the Arabic, not above every source. He was a Marxist leader who wrote in 1998 that he had moved 'from Marxism to Islam'.</li><li>Sameer Budinar (36): 'Muslim Scholar' in English, <span lang=ar dir=rtl>مفكر إسلامي</span> in Arabic.</li><li>Abdullah Hafizi (47): 'Dr.' in English, <span lang=ar dir=rtl>الأستاذ</span> in Arabic. His own blog lists offices in associations, most of them of sharif descent, and no education.</li><li>Salah al-Din al-Ja'farawi (64): 'Prof.' in English, <span lang=ar dir=rtl>الأستاذ</span> in Arabic. The profile cited lists no degree.</li></ul><p><span lang=ar dir=rtl>الأستاذ</span> in Egyptian and Maghribi usage is the courtesy title for a teacher or 'Mr.', not 'Professor'; in the classical lexica <i>al-ustādh</i> is a Persian loan, not a rank title. So the English 'Prof.' and 'Dr.' for these names are inflations of the Arabic.</p>",
+  "sources": [
+   "<a href=\"https://wasatyea.net/ar/content/الدكتور-محمد-طلابي\">wasatyea.net, profile of Mohammad Tallabi</a>",
+   "<a href=\"https://alislah.ma/talabi_alyassar/\">alislah.ma, Tallabi on his move from the left</a>",
+   "<a href=\"http://hafidisbai.blogspot.com/2009/04/blog-post.html\">Abdullah Hafizi, blog</a>",
+   "<a href=\"https://www.wasatyea.net/ar/content/الأستاذ-صلاح-الدين-محمد-الجعفراوي\">wasatyea.net, profile of Salah al-Din al-Ja'farawi</a>"
+  ],
+  "report": "Signatories report §7 summary and §7.1 B; §7.2 nos. 47, 64, 115",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "English titles go beyond the Arabic",
+  "basis": "AR gives «باحث شرعي», «مفكر إسلامي» and «الأستاذ»; EN gives 'Muslim Scholar', 'Dr.' and 'Prof.'.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Muslim Scholar, Egypt",
+    "fix": "Shari'a researcher, Egypt"
+   }
+  ]
+ }
+}

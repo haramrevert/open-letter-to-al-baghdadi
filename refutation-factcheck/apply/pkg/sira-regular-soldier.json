@@ -1,0 +1,132 @@
+{
+ "note": {
+  "id": "sira-regular-soldier",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "Killings the sources explain by offence, not war crimes",
+  "en": [
+   "the execution of war criminals is permissible if the ruler orders it"
+  ],
+  "ar": [
+   "وقتل مجرم الحرب جائز بأمر الحاكم"
+  ],
+  "body": "<p><b>The sources record killings, of a captive and of individuals outside battle, that the 'war criminal' label does not fit.</b></p><ul><li><b>Khaybar.</b> <a class=\"bk\" href=\"https://shamela.ws/book/117359/2508\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 3006</a> (Ibn ʿUmar): <span lang=ar dir=rtl>فقَتل ابنَ أبي الحقَيقِ وسَبَى نساءهم وذراريَهم</span> ('so he killed Ibn Abī al-Ḥuqayq [Kināna ibn al-Rabīʿ] and took their women and children captive'); al-Arnaʾūṭ: <span lang=ar dir=rtl>إسناده صحيح</span> (Arnaʾūṭ ed. 4/621). Ibn Isḥāq adds that Mohammed first said <span lang=ar dir=rtl>عَذِّبْهُ حَتَّى تَسْتَأْصِلَ مَا عِنْدَهُ</span> ('torture him until you root out what he has') (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1074\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/336–337</a>). The torture is not only in Ibn Isḥāq: <a class=\"bk\" href=\"https://shamela.ws/book/1729/7733\" target=\"_blank\" rel=\"noopener\">Ibn Ḥibbān no. 5199</a> (Ibn ʿUmar) has it with a chain: Mohammed handed Ḥuyayy's uncle over to al-Zubayr, <span lang=ar dir=rtl>فمسه بعذاب</span> ('who tortured him'), until the hidden treasure was found; al-Arnaʾūṭ: <span lang=ar dir=rtl>إسناده صحيح</span> (<a class=\"bk\" href=\"https://shamela.ws/book/1729/7734\" target=\"_blank\" rel=\"noopener\">note 1</a>). One narrator, Ḥammād ibn Salama, hedges on his teacher's name: <span lang=ar dir=rtl>فيما يحسب أبو سلمة</span> ('as far as Abū Salama recalls', <a class=\"bk\" href=\"https://shamela.ws/book/1729/7732\" target=\"_blank\" rel=\"noopener\">1729/7732</a>).</li><li><b>Kaʿb ibn al-Ashraf</b> (<a class=\"bk\" href=\"https://shamela.ws/book/735/6089\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4037, al-Bughā 3811</a>): <span lang=ar dir=rtl>مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ</span> ('who will deal with Kaʿb ibn al-Ashraf? He has offended God and his messenger'), killed after being lured out at night.</li><li><b>Abū Rāfiʿ</b> (<a class=\"bk\" href=\"https://shamela.ws/book/735/6092\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4039, al-Bughā 3813</a>), killed in a night entry because he <span lang=ar dir=rtl>يُؤْذِي رَسُولَ اللَّهِ ﷺ وَيُعِينُ عَلَيْهِ</span> ('offended the messenger of God and helped against him').</li></ul><p>Best defence: Kaʿb and Abū Rāfiʿ were inciters, and Kināna broke his surrender terms by hiding treasure. That explains a breach about property; it does not make him a war criminal. The reason the sources give for Kaʿb and Abū Rāfiʿ is <i>adhā</i>, offending Mohammed, not fighting.</p>",
+  "sources": [
+   "Abū Dāwūd no. 3006, Arnaʾūṭ ed. 4/621 (shamela.ws/book/117359/2508)",
+   "Ibn Hishām 2/336–337 (shamela.ws/book/23833/1073-1074)",
+   "al-Bukhārī nos. 4037, 4039 (al-Bughā 3811, 3813) (shamela.ws/book/735/6089, 6092)",
+   "Ibn Ḥibbān, Ṣaḥīḥ no. 5199, ed. al-Arnaʾūṭ (https://shamela.ws/book/1729/7733; /7734 grading)"
+  ],
+  "report": "Audit Part C, Finding 1(c), 1(d), best defence; symmetry table row 3",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same frame: وقتل مجرم الحرب جائز بأمر الحاكم.",
+  "verdict_line": "Wrong frame in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-233",
+   "approved_version": "C-233.r1",
+   "apply_text": "Ibn Ḥibbān's report gives the breach as the reason (للنكث الذي نكثوه), and Ibn Isḥāq adds that Kināna was beheaded in retaliation for Maḥmūd ibn Maslama (بأخيه محمود بن مسلمة, Ibn Hishām 2/337). That explains a breach about property and a blood-revenge; it does not make him a war criminal. The hadith gives adhā, harm to Mohammed, as the reason for Kaʿb and Abū Rāfiʿ. For Kaʿb the harm named in the reports is verbal: he satirised Mohammed, wrote love verses on the Muslims' women and stirred up Quraysh against him (Abū Dāwūd and al-Tirmidhī, via Fatḥ 7/337). Ibn Ḥajar reads al-Bukhārī's chapter title, 'killing enemies at war by surprise', as making Kaʿb a combatant (Fatḥ 7/340), but the help named in the reports is incitement by words. For Abū Rāfiʿ the hadith does not say what the harm was; a mursal report of ʿUrwa says he funded Ghaṭafān against Mohammed (Fatḥ 7/343). Neither was killed in battle or after a trial. | ('who will deal with Kaʿb ibn al-Ashraf? He has harmed God and his messenger') | ('harmed the messenger of God and helped against him'). Add sources: Fatḥ al-Bārī 7/337, 7/340, 7/343 (shamela.ws/book/1673/4165, /4168, /4171); Ibn Hishām 2/337 (shamela.ws/book/23833/1074).",
+   "original_proposal": "**C-233** · severity 2 · application · note 111 (sira-regular-soldier), last paragraph and the two quotation glosses  \n*Items: I2510, I2513*\n\n- **Problem:** The sources give the reasons the note leaves out. Ibn Ḥibbān 5199: the families were taken captive «للنكث الذي نكثوه» ('for the breach they had committed'), 11/608, https://shamela.ws/book/1729/7733. Ibn Isḥāq: Kināna was beheaded «بأخيه محمود بن مسلمة», in retaliation for Maḥmūd (2/337, https://shamela.ws/book/23833/1074). For Kaʿb, Ibn Ḥajar: «وصنيع المصنف في الجهاد يعطي أن كعبا كان محاربا حيث ترجم لهذا الحديث: الفتك بأهل الحرب» (Fatḥ 7/340, https://shamela.ws/book/1673/4168); Abū Rāfiʿ funded Ghaṭafān and other Arabs against Mohammed (ʿUrwa, 7/343, https://shamela.ws/book/1673/4171). Lexicon: «الأذى: كل ما تأذيت به» (Lisān 14/27, https://shamela.ws/book/1687/7151) is harm of any kind, not 'offence' in the modern sense of hurt feelings.\n- **Now:** That explains a breach about property; it does not make him a war criminal. The reason the sources give for Kaʿb and Abū Rāfiʿ is adhā, offending Mohammed, not fighting. | ('who will deal with Kaʿb ibn al-Ashraf? He has offended God and his messenger') | ('offended the messenger of God and helped against him')\n- **Proposed:** Ibn Ḥibbān's report gives the breach as the reason (للنكث الذي نكثوه), and Ibn Isḥāq adds that Kināna was beheaded in retaliation for Maḥmūd ibn Maslama (بأخيه محمود بن مسلمة, 2/337). That explains a breach about property and a blood-revenge; it does not make him a war criminal. The hadith gives adhā, harm to Mohammed, as the reason for Kaʿb and Abū Rāfiʿ; al-Bukhārī files Kaʿb's killing under 'killing enemies at war by surprise', which Ibn Ḥajar reads as making Kaʿb a combatant (Fatḥ 7/340): Kaʿb satirised Mohammed and incited Quraysh, and Abū Rāfiʿ funded Ghaṭafān against him (7/337, 7/343). Neither was killed in battle or after a trial. | ('who will deal with Kaʿb ibn al-Ashraf? He has harmed God and his messenger') | ('harmed the messenger of God and helped against him'). Add sources: Fatḥ al-Bārī 7/337, 7/340, 7/343 (shamela.ws/book/1673/4165, /4168, /4171); Ibn Hishām 2/337 (shamela.ws/book/23833/1074).",
+   "evidence": [
+    {
+     "text": "Fatḥ 7/337: «وتشبب بنساء المسلمين حتى آذاهم ... كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش»",
+     "url": "https://shamela.ws/book/1673/4165"
+    },
+    {
+     "text": "Fatḥ 7/340: «وفيه نظر، وصنيع المصنف في الجهاد يعطي أن كعبا كان محاربا»",
+     "url": "https://shamela.ws/book/1673/4168"
+    },
+    {
+     "text": "Fatḥ 7/343: «ذكر ابن عائذ من طريق الأسود، عن عروة، أنه كان ممن أعان غطفان ... بالمال الكثير»",
+     "url": "https://shamela.ws/book/1673/4171"
+    },
+    {
+     "text": "Ibn Hishām 2/337: «فضرب عنقه بأخيه محمود بن مسلمة»",
+     "url": "https://shamela.ws/book/23833/1074"
+    },
+    {
+     "text": "Ibn Ḥibbān 5199: «وقسم أموالهم للنكث الذي نكثوه»",
+     "url": "https://shamela.ws/book/1729/7733"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0594",
+   "approved_version": "M-0594",
+   "apply_text": "Abū Dāwūd says only 'Ibn Abī al-Ḥuqayq'; Ibn Ḥibbān has two sons of Abū al-Ḥuqayq killed. The bracket is the note's identification; Ḥammād ibn Salama's hedge أحسبه عن نافع is in Abū Dāwūd's chain too (4/620).",
+   "original_proposal": "**M-0594** (I2502, application): Abū Dāwūd says only 'Ibn Abī al-Ḥuqayq'; Ibn Ḥibbān has two sons of Abū al-Ḥuqayq killed. The bracket is the note's identification; Ḥammād ibn Salama's hedge أحسبه عن نافع is in Abū Dāwūd's chain too (4/620).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0595",
+   "approved_version": "M-0595.r1",
+   "apply_text": "After the عذبه quote add: فَكَانَ الزُّبَيْرُ يَقْدَحُ بِزَنْدٍ فِي صَدْرِهِ، حَتَّى أَشْرَفَ عَلَى نَفْسِهِ ('al-Zubayr kept striking a fire-steel on his chest until he was near death'); then Mohammed handed him to Muḥammad ibn Maslama, فَضَرَبَ عُنُقَهُ بِأَخِيهِ مَحْمُودِ بْنِ مَسْلَمَةَ ('who beheaded him for his brother Maḥmūd ibn Maslama'), Ibn Hishām 2/337. In 'Best defence' add: Ibn Isḥāq presents the execution as retaliation for Maḥmūd, killed in the siege. That is revenge for a battle death, not a trial for a war crime.",
+   "original_proposal": "**M-0595** (I2504, application): Ibn Isḥāq's detail on the same page: فكان الزبير يقدح بزند في صدره، حتى أشرف على نفسه. Not needed, but it is the source's own account of what the torture was.",
+   "evidence": [
+    {
+     "text": "عذبه حتى تستأصل ما عنده، فكان الزبير يقدح بزند في صدره، حتى أشرف على نفسه، ثم دفعه ... إلى محمد بن مسلمة، فضرب عنقه بأخيه محمود بن مسلمة",
+     "url": "https://shamela.ws/book/23833/1074"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0596",
+   "approved_version": "M-0596",
+   "apply_text": "Raw '1729/7732' as citation.",
+   "original_proposal": "**M-0596** (I2507, link): Raw '1729/7732' as citation.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0597",
+   "approved_version": "M-0597.r1",
+   "apply_text": "'He has harmed God and his messenger' (آذى: harm of any kind, Lisan 14/27). The harm named in the reports is verbal: Abu Dawud and al-Tirmidhi, from al-Zuhri through the son of Ka'b b. Malik from his father: «كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش» ('he was a poet; he satirised the messenger of God and stirred up the unbelievers of Quraysh against him'), and Ibn Hajar adds «تشبب بنساء المسلمين حتى آذاهم» ('he wrote love verses about the Muslims' women until he harmed them') (Fath 7/337). The same report says Mohammed had first been told to bear such harm patiently, and ordered the killing when Ka'b would not stop. Ibn Hajar's own explanation adds treaty-breaking and helping in war («نقض العهد، وأعان على حرب النبي، وهجاه», Fath 6/160), but the help named in the reports is incitement by words.",
+   "original_proposal": "**M-0597** (I2508, translation): آذى الله ورسوله: 'offended' is the modern narrow sense; classical أذى = harm, hurt (Lisān 14/27).",
+   "evidence": [
+    {
+     "text": "Ibn Hajar, Fath al-Bari 7/337 (Ka'b's satire, love verses, incitement)",
+     "url": "https://shamela.ws/book/1673/4165"
+    },
+    {
+     "text": "Ibn Hajar, Fath al-Bari 6/160 (broke the pact, helped in war, satirised)",
+     "url": "https://shamela.ws/book/1673/3354"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0598",
+   "approved_version": "M-0598.r1",
+   "apply_text": "'harmed the messenger of God and helped [others] against him'. The hadith does not say what the harm was. The help is named by Ibn Hajar from Ibn 'A'idh, through Abu al-Aswad from 'Urwa (mursal: 'Urwa was not present): «كان ممن أعان غطفان وغيرهم من مشركي العرب بالمال الكثير» ('he was one of those who helped Ghatafan and other Arab polytheists with much money against him') (Fath 7/343). That is material support for war, not a physical act by him; no physical harm by Abu Rafi' himself is reported.",
+   "original_proposal": "**M-0598** (I2509, translation): يؤذي رسول الله ويعين عليه: same.",
+   "evidence": [
+    {
+     "text": "Ibn Hajar, Fath al-Bari 7/343 (Ibn 'A'idh from 'Urwa)",
+     "url": "https://shamela.ws/book/1673/4171"
+    },
+    {
+     "text": "al-Bukhari 4039 text in Fath 7/340",
+     "url": "https://shamela.ws/book/1673/4168"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0599",
+   "approved_version": "M-0599",
+   "apply_text": "'1073-1074' not a valid URL.",
+   "original_proposal": "**M-0599** (I2515, link): '1073-1074' not a valid URL.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

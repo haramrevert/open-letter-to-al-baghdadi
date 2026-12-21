@@ -1,0 +1,47 @@
+[
+ {
+  "id": "M-0534",
+  "status": "applied",
+  "detail": "Linked the 14/576 quote (43/8147, checked on the page)."
+ },
+ {
+  "id": "M-0535",
+  "status": "applied",
+  "detail": "Ibn Zayd's «هذا الجهاد الكبير» cited to al-Ṭabarī 19/281 (linked), marked as filed under وقال آخرون, with al-Ṭabarī's own reading of 25:52."
+ },
+ {
+  "id": "M-0536",
+  "status": "applied",
+  "detail": "Revision r1: Ibn ʿAbbās marked as filed under وقال آخرون, quote completed with «وأذهب الرفق عنهم», and al-Ṭabarī's preference for Ibn Masʿūd's view (hand, tongue, heart; 14/358) added."
+ },
+ {
+  "id": "M-0537",
+  "status": "applied",
+  "detail": "Gloss relinked to 14/360 (43/7931); irhāb glossed in its classical sense, with Shākir's correction of الإرعاب."
+ },
+ {
+  "id": "C-221",
+  "status": "conflict",
+  "detail": "Applied, merged with the later revision M-0536.r1, which states Ibn Masʿūd's view in his own words (hand, tongue, heart); C-221's 'waged as against the polytheists, against those who openly persist in unbelief' kept as al-Ṭabarī's wording of his preference (14/359-360). No content dropped."
+ },
+ {
+  "id": "M-0538",
+  "status": "applied",
+  "detail": "al-Ṭabarī range now starts at 14/358, gloss on 14/360; each page linked."
+ },
+ {
+  "id": "M-0539",
+  "status": "applied",
+  "detail": "Zād al-maʿād 3/5 linked (21713/911)."
+ },
+ {
+  "id": "M-0540",
+  "status": "applied",
+  "detail": "Raw-HTML entry merged; labelled by volume/page."
+ },
+ {
+  "id": "M-0541",
+  "status": "applied",
+  "detail": "Raw-HTML entry merged; labelled by volume/page."
+ }
+]

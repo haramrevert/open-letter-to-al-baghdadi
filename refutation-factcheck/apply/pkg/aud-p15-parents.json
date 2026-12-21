@@ -1,0 +1,85 @@
+{
+ "note": {
+  "id": "aud-p15-parents",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "Parents' consent: only for the communal jihad the letter denies",
+  "en": [
+   "Furthermore, all scholars agree that jihad is conditional upon the consent of one’s parents"
+  ],
+  "ar": [
+   "وجميع العلماء يرون أن الجهاد مشروط بإذن من الوالدين"
+  ],
+  "body": "<p><b>Overgeneralised, and it contradicts the letter's own thesis.</b> Ibn Qudāma limits the parents' permission to jihad that has not become obligatory: <span lang=ar dir=rtl>يعني إذا وجب عليه الجهاد. لم يعتبر إذن والديه</span> (\"when jihad becomes obligatory on him, his parents' permission is not considered\"), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4123\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/209</a>.</p><p>So consent applies only to the voluntary, communal (offensive) jihad. Defence of a land that is attacked is an individual duty (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4111\" target=\"_blank\" rel=\"noopener\">9/197</a>), and there no consent is needed. The letter says only defensive jihad exists. If that were so, the consent rule it claims \"all scholars agree\" on would have almost nothing to apply to.</p><p>The hadith reference itself is correct: <a class=\"bk\" href=\"https://shamela.ws/book/735/4820\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3004</a> (Fatḥ numbering) is al-Bughā no. 2842, <span lang=ar dir=rtl>فَفِيهِمَا فَجَاهِدْ</span> ('then make your jihad in [serving] them').</p><p>Credit where it is due: for <i>voluntary</i> jihad the agreement is real. Ibn Qudāma: <span lang=ar dir=rtl>وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما</span> ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and <span lang=ar dir=rtl>وبه قال مالك، والأوزاعي، والثوري، والشافعي، وسائر أهل العلم</span> ('Mālik, al-Awzāʿī, al-Thawrī, al-Shāfiʿī and the rest of the scholars hold this'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4122\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/208</a>. The letter's 'all scholars agree' is accurate for that case and drops the word 'voluntary'.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/209 (shamela.ws/book/8463/4123)",
+   "al-Bukhārī no. 3004 (al-Bughā 2842) (shamela.ws/book/735/4820)",
+   "Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463)",
+   "(<a href=\"https://shamela.ws/book/8463/4122\">al-Mughnī 9/208</a>)"
+  ],
+  "report": "Audit A, §4 #15",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same unqualified claim: وجميع العلماء يرون أن الجهاد مشروط بإذن من الوالدين.",
+  "verdict_line": "Overgeneralised in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-192",
+   "approved_version": "C-192",
+   "apply_text": "· severity 2 · consistency · note 87 (aud-p15-parents), second paragraph  \n*Items: I1908*\n\n- **Problem:** 'Would have almost nothing to apply to' conflicts with note aud-f1-fard-kifaya, which concedes 'Defence can still be communal for Muslims outside the attacked land'. On the letter's own view, going to help an attacked land from outside is communal and so needs parents' consent; the rule still has room.\n- **Now:** If that were so, the consent rule it claims \"all scholars agree\" on would have almost nothing to apply to.\n- **Proposed:** If that were so, the consent rule would apply only to Muslims going from outside to help an attacked land, a narrower field than the letter's \"all scholars agree\" suggests.",
+   "original_proposal": "**C-192** · severity 2 · consistency · note 87 (aud-p15-parents), second paragraph  \n*Items: I1908*\n\n- **Problem:** 'Would have almost nothing to apply to' conflicts with note aud-f1-fard-kifaya, which concedes 'Defence can still be communal for Muslims outside the attacked land'. On the letter's own view, going to help an attacked land from outside is communal and so needs parents' consent; the rule still has room.\n- **Now:** If that were so, the consent rule it claims \"all scholars agree\" on would have almost nothing to apply to.\n- **Proposed:** If that were so, the consent rule would apply only to Muslims going from outside to help an attacked land, a narrower field than the letter's \"all scholars agree\" suggests.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-193",
+   "approved_version": "C-193",
+   "apply_text": "· severity 2 · speaker · note 87 (aud-p15-parents), last paragraph  \n*Items: I1911*\n\n- **Problem:** «وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما» is al-Khiraqī's matn (masʾala 7431, in parentheses); «روي نحو هذا عن عمر، وعثمان. وبه قال مالك ... وسائر أهل العلم» is Ibn Qudāma's comment (al-Mughnī 9/208, https://shamela.ws/book/8463/4122). Ibn Qudāma agrees. The sources line also links the book home page for 9/208.\n- **Now:** Ibn Qudāma: وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and وبه قال مالك\n- **Proposed:** al-Khiraqī, in the text Ibn Qudāma explains: وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and Ibn Qudāma adds وبه قال مالك. In sources replace 'Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463)' with 'al-Khiraqī with Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463/4122)'.",
+   "original_proposal": "**C-193** · severity 2 · speaker · note 87 (aud-p15-parents), last paragraph  \n*Items: I1911*\n\n- **Problem:** «وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما» is al-Khiraqī's matn (masʾala 7431, in parentheses); «روي نحو هذا عن عمر، وعثمان. وبه قال مالك ... وسائر أهل العلم» is Ibn Qudāma's comment (al-Mughnī 9/208, https://shamela.ws/book/8463/4122). Ibn Qudāma agrees. The sources line also links the book home page for 9/208.\n- **Now:** Ibn Qudāma: وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and وبه قال مالك\n- **Proposed:** al-Khiraqī, in the text Ibn Qudāma explains: وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and Ibn Qudāma adds وبه قال مالك. In sources replace 'Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463)' with 'al-Khiraqī with Ibn Qudāma, al-Mughnī 9/208 (shamela.ws/book/8463/4122)'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0444",
+   "approved_version": "M-0444.r1",
+   "apply_text": "'So consent applies only to the voluntary, communal jihad, which in the manuals is the campaign not forced by an enemy attack (9/197).'",
+   "original_proposal": "**M-0444** (I1904, application): '(offensive)' is the refutation's gloss; Ibn Qudāma's reason is only that jihad is farḍ kifāya and filial duty farḍ ʿayn (9/208).",
+   "evidence": [
+    {
+     "text": "al-Mughnī 9/208",
+     "url": "https://shamela.ws/book/8463/4122"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0445",
+   "approved_version": "M-0445",
+   "apply_text": "Ibn Ḥajar on this hadith: «ويؤخذ منه أن كل شيء يتعب النفس يسمى جهادا» (Fatḥ al-Bārī 6/140, https://shamela.ws/book/1673/3334). Not needed here, but it is classical support for the letter's wider use of 'jihad' (relevant to notes on greater jihad and on 'jihad never against Muslims').",
+   "original_proposal": "**M-0445** (I1909, other): Ibn Ḥajar on this hadith: «ويؤخذ منه أن كل شيء يتعب النفس يسمى جهادا» (Fatḥ al-Bārī 6/140, https://shamela.ws/book/1673/3334). Not needed here, but it is classical support for the letter's wider use of 'jihad' (relevant to notes on greater jihad and on 'jihad never against Muslims').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0446",
+   "approved_version": "M-0446",
+   "apply_text": "'(Fatḥ numbering)' but links al-Bughā page.",
+   "original_proposal": "**M-0446** (I1916, link): '(Fatḥ numbering)' but links al-Bughā page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0447",
+   "approved_version": "M-0447",
+   "apply_text": "Sources line links book home.",
+   "original_proposal": "**M-0447** (I1917, link): Sources line links book home.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

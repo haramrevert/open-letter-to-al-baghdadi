@@ -1,0 +1,70 @@
+{
+ "note": {
+  "id": "aud-modern-authorities",
+  "cat": "context",
+  "severity": 2,
+  "section": "s12",
+  "title": "Treaties and modern consensus in place of classical texts",
+  "en": [
+   "Indeed all the Muslim countries in the world are signatories of anti-slavery conventions"
+  ],
+  "ar": [
+   "وبتوقيع جميع الدول الإسلامية على معاهدات منع الرق"
+  ],
+  "body": "<p><b>This is the letter's legitimate argument on slavery, but it is a political argument, not a ruling of the schools.</b> Treaties bind, and the letter cites Q 17:34 («وأوفوا بالعهد»). On that basis a jurist can argue that enslavement is barred today because the states have contracted against it.</p><p>That is not the same as saying slavery is forbidden \"in Islam\" or \"abolished by universal consensus\" (see the notes on the slavery claims). It is one of three places where the letter rests a key ruling on a modern, non-classical authority. The other two are al-Zuḥaylī for defensive jihad (fn. 20) and the Nuremberg trials for executing prisoners (§8).</p><p>The letter also goes beyond its one named modern authority. Al-Zuḥaylī reports the schools' definition of jihad as 'summoning to the true religion and fighting whoever does not accept it' (<a class=\"bk\" href=\"https://shamela.ws/book/384/5660\" target=\"_blank\" rel=\"noopener\">8/5845</a>), and on prisoners writes <span lang=ar dir=rtl>اتفق الفقهاء على أن لولي الأمر أن يفعل بالنسبة للأسرى ما يراه الأوفق لمصلحة المسلمين</span> ('the jurists agree that the ruler may do with prisoners whatever he judges best serves the interest of the Muslims'), with killing as the Ḥanafīs' first option (<a class=\"bk\" href=\"https://shamela.ws/book/384/5728\" target=\"_blank\" rel=\"noopener\">8/5913</a>).</p><p><b>Where higher authorities agree with the letter.</b> The treaty argument is the one point on slavery that senior jurists accept. Taqi Usmani: \"it is not permissible for an Islamic country today to put a captive into slavery as long as this pact remains.\" The Kuwaiti <a class=\"bk\" href=\"https://shamela.ws/book/11430/2395\" target=\"_blank\" rel=\"noopener\"><i>Mawsūʿa</i> 4/200</a>, note 2: since an international agreement bans enslavement, <span lang=ar dir=rtl>فإن هذا لا يناقض الشريعة، ولا ينافي أن هذا من حق الإمام</span> (\"this does not contradict the Sharia, nor negate that this is the imam's right\"), and the imam should not now resort to it. The Saudi Permanent Committee (<a class=\"bk\" href=\"https://shamela.ws/book/8381/12550\" target=\"_blank\" rel=\"noopener\">fatwa 515, 16/573</a>): without a lawful war <span lang=ar dir=rtl>فلا يجوز إنشاء استرقاق وابتداؤه</span> (\"starting enslavement is not permitted\"). All three keep the institution in the law and suspend its use; none supports \"abolished by consensus\".</p>",
+  "sources": [
+   "Letter §12; Q 17:34",
+   "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/5845, 8/5913 (shamela.ws/book/384/5660, /5728)",
+   "Taqi Usmani, Takmilat Fatḥ al-Mulhim 1:260–269, tr. Zameelur Rahman (https://www.deoband.org/2013/01/theology-rulings/slavery-in-islam/)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 4/200 n. 2 (https://shamela.ws/book/11430/2395)",
+   "Permanent Committee, fatwa 515 Q3, Fatāwā al-Lajna al-Dāʾima, first collection 16/573 (https://shamela.ws/book/8381/12550)"
+  ],
+  "report": "Audit A, Finding 10 status; §2.1",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-293",
+   "approved_version": "C-293",
+   "apply_text": "· severity 2 · application · note 159 (aud-modern-authorities), fourth paragraph  \n*Items: I3363*\n\n- **Problem:** Fatwa 515 (16/573, https://shamela.ws/book/8381/12550, chapter 'هل يجوز الاسترقاق اليوم وليس فيه حروب شرعية') does not accept a treaty argument: «بل جرى العمل في الأسرى بعده على ما كان عليه في زمنه بإجماع الأئمة، فإن وجدت اليوم حروب شرعية ... فلإمام المسلمين الحكم فيمن أسر منهم بالمن، أو الفداء، أو القتل، أو الاسترقاق». Listing it among those who 'accept the treaty argument' misstates it, and conflicts with rec-onrecord-slavery and rec-onrecord-captives, which cite the same fatwa for enslavement remaining lawful.\n- **Now:** The treaty argument is the one point on slavery that senior jurists accept. | The Saudi Permanent Committee (fatwa 515, 16/573): without a lawful war فلا يجوز إنشاء استرقاق وابتداؤه (\"starting enslavement is not permitted\"). All three keep the institution in the law and suspend its use;\n- **Proposed:** Two senior authorities accept the treaty argument. | The Saudi Permanent Committee (fatwa 515, 16/573) bars starting enslavement only where there is no lawful war, فلا يجوز إنشاء استرقاق وابتداؤه (\"starting enslavement is not permitted\"), and allows it if a lawful war occurs today; it says nothing of treaties. All three keep the institution in the law; Usmani and the Mawsūʿa suspend it because of the treaties, the Committee only for lack of a lawful war;",
+   "original_proposal": "**C-293** · severity 2 · application · note 159 (aud-modern-authorities), fourth paragraph  \n*Items: I3363*\n\n- **Problem:** Fatwa 515 (16/573, https://shamela.ws/book/8381/12550, chapter 'هل يجوز الاسترقاق اليوم وليس فيه حروب شرعية') does not accept a treaty argument: «بل جرى العمل في الأسرى بعده على ما كان عليه في زمنه بإجماع الأئمة، فإن وجدت اليوم حروب شرعية ... فلإمام المسلمين الحكم فيمن أسر منهم بالمن، أو الفداء، أو القتل، أو الاسترقاق». Listing it among those who 'accept the treaty argument' misstates it, and conflicts with rec-onrecord-slavery and rec-onrecord-captives, which cite the same fatwa for enslavement remaining lawful.\n- **Now:** The treaty argument is the one point on slavery that senior jurists accept. | The Saudi Permanent Committee (fatwa 515, 16/573): without a lawful war فلا يجوز إنشاء استرقاق وابتداؤه (\"starting enslavement is not permitted\"). All three keep the institution in the law and suspend its use;\n- **Proposed:** Two senior authorities accept the treaty argument. | The Saudi Permanent Committee (fatwa 515, 16/573) bars starting enslavement only where there is no lawful war, فلا يجوز إنشاء استرقاق وابتداؤه (\"starting enslavement is not permitted\"), and allows it if a lawful war occurs today; it says nothing of treaties. All three keep the institution in the law; Usmani and the Mawsūʿa suspend it because of the treaties, the Committee only for lack of a lawful war;",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0783",
+   "approved_version": "M-0783",
+   "apply_text": "On 8/5845 (https://shamela.ws/book/384/5660) the definition is the Ḥanafī one («عند الحنفية»), not 'the schools''.",
+   "original_proposal": "**M-0783** (I3361, speaker): On 8/5845 (https://shamela.ws/book/384/5660) the definition is the Ḥanafī one («عند الحنفية»), not 'the schools''.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0784",
+   "approved_version": "M-0784",
+   "apply_text": "Only the English translation was read; the Arabic of Takmilat Fatḥ al-Mulhim was not located.",
+   "original_proposal": "**M-0784** (I3364, link): Only the English translation was read; the Arabic of Takmilat Fatḥ al-Mulhim was not located.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0785",
+   "approved_version": "M-0785.r1",
+   "apply_text": "Add after the quote: '(its reason: «لأن الشريعة في كثير من نصوصها تحث على فك الرقاب», \"the Sharia urges freeing slaves in many texts\"; this is the modern encyclopedia's opinion. The texts urge freeing individual slaves as merit or expiation; none ends the institution, and among the signs of the Hour Mohammed is reported to name «أن تلد الأمة ربتها», \"that the slave woman gives birth to her mistress\" (Muslim 8), which assumes slave women until the end times.)'",
+   "original_proposal": "**M-0785** (I3366, symmetry): The Mawsūʿa footnote gives its reason: «لأن الشريعة في كثير من نصوصها تحث على فك الرقاب» (the Sharia urges freeing slaves in many texts), a partial support for the letter's framing.",
+   "evidence": [
+    {
+     "text": "Muslim 8 (hadith of Jibril)",
+     "url": "https://shamela.ws/book/1727/62"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

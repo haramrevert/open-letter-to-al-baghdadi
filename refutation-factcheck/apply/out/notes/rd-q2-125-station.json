@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "rd-q2-125-station",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s20",
+  "title": "Abraham's station is a relic in the Sanctuary, not a grave shrine",
+  "en": [
+   "Take to yourselves Abraham's station for a place of prayer"
+  ],
+  "ar": [
+   "وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى"
+  ],
+  "body": "<p>Misapplied as a proof for shrines. In al-Ṭabarī the 'station of Abraham' is first the whole ḥajj (Ibn ʿAbbās, no. 1990, Mujāhid, ʿAṭāʾ; <a class=\"bk\" href=\"https://shamela.ws/book/43/1164\" target=\"_blank\" rel=\"noopener\">2/33</a>); in one Ibn ʿAbbās report ʿArafa (no. 1995); the sanctuary (Mujāhid, no. 1998, <a class=\"bk\" href=\"https://shamela.ws/book/43/1165\" target=\"_blank\" rel=\"noopener\">2/34</a>); or, for 'others' (<span lang=ar dir=rtl>وقال آخرون</span>), Ibn ʿAbbās among them (no. 1999), <span lang=ar dir=rtl>الحجر الذي قام عليه إبراهيم حين ارتفع بناؤه</span> ('the stone Abraham stood on when the building rose'). None of the readings is a grave. Al-Ṭabarī himself prefers the known station in the Sacred Mosque: <span lang=ar dir=rtl>هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام</span> ('it is the station known by this name, which is in the Sacred Mosque'), <a class=\"bk\" href=\"https://shamela.ws/book/43/1167\" target=\"_blank\" rel=\"noopener\">2/36</a>. A relic at which prayer is commanded is not a grave, and for prophets' graves the text runs the other way: <span lang=ar dir=rtl>لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد</span> ('God curse the Jews and the Christians: they took the graves of their prophets as places of worship'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/2236\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1390</a>, so the analogy fails against a text.</p><p>One early comment on the verse, Qatāda's, warns against the kind of veneration the letter defends. Qatāda: <span lang=ar dir=rtl>إنما أمروا أن يصلوا عنده، ولم يؤمروا بمسحه. ولقد تكلفت هذه الأمة شيئا ما تكلفته الأمم قبلها</span> ('They were only commanded to pray near it, not to rub it. This community has burdened itself with what earlier communities did not'), <a class=\"bk\" href=\"https://shamela.ws/book/43/1166\" target=\"_blank\" rel=\"noopener\">2/35</a>, no. 2000. Other early comments on the same pages (al-Rabīʿ, al-Suddī) say only to pray behind it.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān <a href=\"https://shamela.ws/book/43/1164\">2/33</a>, <a href=\"https://shamela.ws/book/43/1165\">2/34</a>, <a href=\"https://shamela.ws/book/43/1166\">2/35</a>, <a href=\"https://shamela.ws/book/43/1167\">2/36</a>",
+   "<a href=\"https://shamela.ws/book/1681/2236\">al-Bukhārī no. 1390</a>"
+  ],
+  "report": "Audit Part D2, Finding F7 (Evidence 2)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites Q 2:125 for shrines in the same place as the English.",
+  "redline": []
+ }
+}

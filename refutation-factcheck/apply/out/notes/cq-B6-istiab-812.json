@@ -1,0 +1,34 @@
+{
+ "note": {
+  "id": "cq-B6-istiab-812",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s8",
+  "title": "Footnote 27: al-Istīʿāb 2/812 has another report, not Qatāda's words",
+  "en": [
+   "Narrated by Ibn Abdullah in Al-Isti’ab (Vol. 2, p. 812)"
+  ],
+  "ar": [
+   "رواه ابن عبد الله في الاستيعاب (٢/ ٨١٢)"
+  ],
+  "body": "<p><b>The page exists, but it does not hold the words the English footnote attaches to it.</b> Ibn ʿAbd al-Barr, <a class=\"bk\" href=\"https://shamela.ws/book/12288/813\" target=\"_blank\" rel=\"noopener\"><i>al-Istīʿāb</i> 2/811–812</a> (al-Bajāwī ed.), in the entry on al-ʿAbbās, has Yazīd ibn al-Aṣamm's report on the Badr captives, which begins on <a class=\"bk\" href=\"https://shamela.ws/book/12288/812\" target=\"_blank\" rel=\"noopener\">2/811</a>: a man had loosened al-ʿAbbās's bonds, and Mohammed said <span lang=ar dir=rtl>فافعل ذلك بالأسرى كلهم</span> ('do that with all the captives'). The report is mursal: Yazīd is a Successor. Qatāda's sentence, 'God ordered that prisoners be treated well', is in <a class=\"bk\" href=\"https://shamela.ws/book/20855/7019\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 19/129</a> only.</p><p>The Arabic footnote keeps the two apart: <span lang=ar dir=rtl>رواه ابن عبد الله في الاستيعاب (٢/ ٨١٢)، وفي تفسير القرطبي (١٩/ ١٢٩) قال قتادة</span>, so there the Istīʿāb reference supports the body's 'he entrusted that they be treated with kindness', which the al-ʿAbbās report does. The English runs the two citations together before Qatāda's words. Both versions call the author 'Ibn ʿAbd Allāh'; he is known as Ibn ʿAbd al-Barr.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/12288/812\">Ibn ʿAbd al-Barr, al-Istīʿāb fī maʿrifat al-aṣḥāb (ed. al-Bajāwī, Dār al-Jīl) 2/811</a>, <a href=\"https://shamela.ws/book/12288/813\">2/812</a>",
+   "<a href=\"https://shamela.ws/book/20855/7019\">al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān 19/129</a>"
+  ],
+  "report": "classical-quotes-audit.md B6 and Summary (changes to earlier project files)",
+  "src": "r4-cq"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "English only: Qatāda's words attached to a page that has another report",
+  "basis": "The Arabic fn. 14-27 cites al-Istīʿāb for the body sentence and gives Qatāda's words from al-Qurṭubī alone; the English joins the two citations before the quotation.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Narrated by Ibn Abdullah in Al-Isti’ab (Vol. 2, p. 812), and by Al-Qurtubi in his Tafsir (Vol. 19, p. 129)",
+    "fix": "Ibn ʿAbd al-Barr, al-Istīʿāb (Vol. 2, pp. 811–812), has the Badr report 'do that with all the captives'; Al-Qurtubi in his Tafsir (Vol. 19, p. 129) has"
+   }
+  ]
+ }
+}

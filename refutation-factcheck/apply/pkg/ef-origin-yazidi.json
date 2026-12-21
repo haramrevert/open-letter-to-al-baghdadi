@@ -1,0 +1,75 @@
+{
+ "note": {
+  "id": "ef-origin-yazidi",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s11",
+  "title": "Yazidis as Magians: no classical source; their forebears were treated as Muslims",
+  "en": [
+   "From the legal perspective of Shari’ah they are Magians"
+  ],
+  "ar": [
+   "ومن الناحية الشرعية هم مجوس"
+  ],
+  "body": "<p><b>The letter gives no source for classing the Yazidis as Magians, and none was found in the classical texts. The classical record treats the community they grew from as Muslims with innovations.</b></p><p>Ibn Taymiyya wrote an epistle to the ʿAdawiyya, the followers of ʿAdī ibn Musāfir, from whom the Yazidi religion descends. He addresses them as Muslims: <span lang=ar dir=rtl>مِنْ أَحْمَدَ ابْنِ تَيْمِيَّة إلَى مَنْ يَصِلُ إلَيْهِ هَذَا الْكِتَابُ مِنْ الْمُسْلِمِينَ الْمُنْتَسِبِينَ إلَى السُّنَّةِ وَالْجَمَاعَةِ؛ الْمُنْتَمِينَ إلَى جَمَاعَةِ الشَّيْخِ الْعَارِفِ الْقُدْوَةِ. أَبِي الْبَرَكَاتِ عَدِيِّ بْنِ مُسَافِرٍ الْأُمَوِيِّ</span> ('to the Muslims who claim the Sunna and the Community, belonging to the group of ... ʿAdī ibn Musāfir'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/1255\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 3/363</a>. Later in the same epistle (<a class=\"bk\" href=\"https://shamela.ws/book/7289/1302\" target=\"_blank\" rel=\"noopener\">3/410</a>) he condemns their <span lang=ar dir=rtl>الْغُلُوُّ فِي يَزِيدَ</span> ('extremism about Yazīd').</p><p>The 'Yazīdiyya' of the heresiographers (al-Ashʿarī, <i>Maqālāt</i>) is a Khārijite offshoot, a different group with a similar name.</p><p><b>'Many scholars of the Pious Forebears' cannot have ruled on the Yazidis: the community grew out of ʿAdī b. Musāfir's order (d. c. 557).</b> The earliest ruling found, in the same epistle of Ibn Taymiyya, praises ʿAdī himself and rules on those who deify him: <span lang=ar dir=rtl>فكل هذا شرك وضلال يستتاب صاحبه فإن تاب وإلا قتل</span> ('all this is shirk and misguidance; its holder is asked to repent, and if he repents [well], otherwise he is killed'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/1287\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 3/395</a>. That is the procedure for apostates. It gives neither Magian status nor jizya.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 3/363, 3/410 (shamela.ws/book/7289/1255, /1302)",
+   "al-Ashʿarī, Maqālāt al-islāmiyyīn (Zarzūr ed.) 1/96",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 3/377, 3/395 (shamela.ws/book/7289)",
+   "(<a href=\"https://shamela.ws/book/4137/109\">al-Ashʿarī, Maqālāt (Zarzūr) 1/96</a>)",
+   "(<a href=\"https://shamela.ws/book/7289/1269\">Majmūʿ al-fatāwā 3/377 | 3/395</a>, <a href=\"https://shamela.ws/book/7289/1287\">p. 2</a>)"
+  ],
+  "report": "Audit Part E, Claim 7(a)",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Unsourced in both versions",
+  "basis": "Arabic «ومن الناحية الشرعية هم مجوس» and the English 'they are Magians' make the same unsourced classification.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0748",
+   "approved_version": "M-0748.r1",
+   "apply_text": "The one classical author found to address them, Ibn Taymiyya, treats the community they grew from as Muslims with innovations.",
+   "original_proposal": "**M-0748** (I3177, application): 'The classical record' rests on one author (Ibn Taymiyya).",
+   "evidence": [
+    {
+     "text": "Majmūʿ al-fatāwā 3/363 (the only classical source cited in note 150)",
+     "url": "https://shamela.ws/book/7289/1255"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0749",
+   "approved_version": "M-0749.r1",
+   "apply_text": "The earliest ruling found, in the same epistle of Ibn Taymiyya, praises ʿAdī himself (3/377) and, in a general rule on anyone who ascribes divinity to a man such as ʿAdī, Yūnus al-Qattī, al-Ḥallāj, ʿAlī or Christ, says: «فكل هذا شرك وضلال يستتاب صاحبه فإن تاب وإلا قتل» (3/395). That is the procedure for an individual apostate. It gives neither Magian status nor jizya.",
+   "original_proposal": "**M-0749** (I3184, application): The 3/395 ruling is general (on any who deify a living man or saint: ʿAdī, Yūnus al-Qattī, al-Ḥallāj, ʿAlī, Christ), not a ruling on ʿAdī's followers as a group; the praise of ʿAdī is on 3/377.",
+   "evidence": [
+    {
+     "text": "وكذلك الغلو في بعض المشايخ: إما في الشيخ عدي ويونس القتي أو الحلاج ... بل الغلو في المسيح ... فكل هذا شرك وضلال يستتاب صاحبه",
+     "url": "https://shamela.ws/book/7289/1287"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0750",
+   "approved_version": "M-0750.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ashʿarī, Maqālāt (Zarzūr) 1/96' gets shamela.ws/book/4137/109.",
+   "original_proposal": "**M-0750** (I3190, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0751",
+   "approved_version": "M-0751.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 7289/1287 as '3/395' (not 'p. 2'); the clean entry 'Majmūʿ al-fatāwā 3/377, 3/395' gets /1269 and /1287.",
+   "original_proposal": "**M-0751** (I3191, other): Link label 'p. 2' should read the volume/page.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

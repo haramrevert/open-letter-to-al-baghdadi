@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-sword-expired",
+  "cat": "false",
+  "severity": 3,
+  "section": "intro",
+  "title": "'Sent with the sword' expired? The commentary says it lasts forever",
+  "en": [
+   "the phrase, ‘sent with the sword’ is part of a Hadith that is specific to a certain time and place which have since expired"
+  ],
+  "ar": [
+   "خاص في مكان واحد وزمان واحد وظرف معين قد انتهى"
+  ],
+  "body": "<p>False against the classical commentary, and the letter gives no source for the restriction. Its second point, in footnote 3, that the chain is weak, is disputed: on the same page Ibn Ḥajar notes only that Abū Munīb's name is not known (al-ʿIjlī calls him trustworthy, <a class=\"bk\" href=\"https://shamela.ws/book/14317/4969\" target=\"_blank\" rel=\"noopener\">on Abū Munīb</a>) and that ʿAbd al-Raḥmān ibn Thābit ibn Thawbān's reliability is disputed, and he adds a mursal witness with a good chain (<span lang=ar dir=rtl>وأبو منيب لا يعرف اسمه. وفي الإسناد عبد الرحمن بن ثابت بن ثوبان مختلف في توثيقه، وله شاهد مرسل بإسناد حسن</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\">Fatḥ al-bārī 6/98</a>); elsewhere he calls Abū Dāwūd's version from this chain <span lang=ar dir=rtl>بسند حسن</span> ('with a good chain'), and al-Dhahabī, Ibn Taymiyya and al-ʿIrāqī accept it. Al-Bukhārī cites part of it, without 'with the sword', under <span lang=ar dir=rtl>ويذكر</span>. See the note on footnote 3. Ibn Ḥajar, explaining the report in <a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/98</a>, reads it as permanent: <span lang=ar dir=rtl>وَفِي قَوْلِهِ: تَحْتَ ظِلِّ رُمْحِي إِشَارَةٌ إِلَى أَنَّ ظِلَّهُ مَمْدُودٌ إِلَى أَبَدِ الْآبَادِ</span> ('his words \"under the shade of my spear\" indicate that its shade extends to the end of all time'). He explains the 'humiliation' clause as <span lang=ar dir=rtl>بَذْلُ الْجِزْيَةِ</span> ('paying the jizya'), a standing institution, not a past event.</p><p>Ibn Taymiyya, whom the letter quotes for the report (fn. 3), uses it as a general proof in seven other places in <i>Majmūʿ al-fatāwā</i> (<a class=\"bk\" href=\"https://shamela.ws/book/7289/157\" target=\"_blank\" rel=\"noopener\">1/155</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/3768\" target=\"_blank\" rel=\"noopener\">8/53</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4252\" target=\"_blank\" rel=\"noopener\">8/537</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4633\" target=\"_blank\" rel=\"noopener\">10/53</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/4758\" target=\"_blank\" rel=\"noopener\">10/178</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7289/9621\" target=\"_blank\" rel=\"noopener\">19/104</a> (without <span lang=ar dir=rtl>بالسيف</span>), <a class=\"bk\" href=\"https://shamela.ws/book/7289/16810\" target=\"_blank\" rel=\"noopener\">35/367</a>) and never limits it in time. The letter's own footnote citation is accurate: the report is at <a class=\"bk\" href=\"https://shamela.ws/book/7289/13861\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ</i> 28/270</a>, with <span lang=ar dir=rtl>رَوَاهُ أَحْمَد فِي الْمُسْنَدِ عَنْ ابْنِ عُمَرَ وَاسْتَشْهَدَ بِهِ الْبُخَارِيُّ</span>, and Ibn Ḥajar's <a class=\"bk\" href=\"https://shamela.ws/book/12220/6721\" target=\"_blank\" rel=\"noopener\"><i>Iṭrāf al-musnad</i> 3/612</a> confirms Musnad 2/50. 'Al-Bukhārī cited it as a witness' is Ibn Taymiyya's statement: what al-Bukhārī has is a chainless part of the report in a chapter heading, introduced with the weakening form <span lang=ar dir=rtl>ويذكر</span> and without 'with the sword' (<a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\">Fatḥ 6/98</a>), so the letter's English 'and Bukhari cites it' overstates his use.</p><p>Best defence: the point that 'mercy to the worlds' (Q 21:107) is not conditional on the sword is defensible. But 'specific ... expired' is a claim about the hadith, and the hadith's commentator says the opposite.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1673/3292\">Ibn Ḥajar, Fatḥ al-bārī (Salafiyya) 6/98</a>",
+   "<a href=\"https://shamela.ws/book/7289/13861\">Ibn Taymiyya, Majmūʿ al-fatāwā 28/270</a>",
+   "<a href=\"https://shamela.ws/book/12220/6721\">Ibn Ḥajar, Iṭrāf al-musnad 3/612</a>",
+   "<a href=\"https://shamela.ws/book/14317/4969\">Notice on Abū Munīb al-Jurashī (al-ʿIjlī; Ibn Ḥibbān's Thiqāt)</a>"
+  ],
+  "report": "Audit Part D, Finding 5; D §3 (verified accurate: fn 3)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: the commentary reads the report as permanent",
+  "basis": "The Arabic preface (خاص في مكان واحد وزمان واحد وظرف معين قد انتهى) and the English make the same time-bound claim with no source.",
+  "redline": []
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "rd-conclusion-mercy-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "conclusion",
+  "title": "'He who shows no mercy will not be shown mercy': correct",
+  "en": [
+   "He who shows no mercy, will not be shown mercy"
+  ],
+  "ar": [
+   "من لا يَرْحَم لا يُرْحَم"
+  ],
+  "body": "<p>The report is in al-Bukhārī under the cited number, <a class=\"bk\" href=\"https://shamela.ws/book/1681/8982\" target=\"_blank\" rel=\"noopener\">5997</a>, and in <a class=\"bk\" href=\"https://shamela.ws/book/1727/5962\" target=\"_blank\" rel=\"noopener\">Muslim no. 2318</a>. The reference is correct in both versions.</p><p>On the companion report 'Have mercy and you will be shown mercy' (note 64), see the note beside it.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1681/8982\">al-Bukhārī no. 5997</a>",
+   "<a href=\"https://shamela.ws/book/1727/5962\">Muslim no. 2318</a>"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate: fn 63)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions cite Bukhārī 5997 and Muslim 2318.",
+  "redline": []
+ }
+}

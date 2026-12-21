@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "aud-modern-authorities",
+  "cat": "context",
+  "severity": 2,
+  "section": "s12",
+  "title": "Treaties and modern consensus in place of classical texts",
+  "en": [
+   "Indeed all the Muslim countries in the world are signatories of anti-slavery conventions"
+  ],
+  "ar": [
+   "وبتوقيع جميع الدول الإسلامية على معاهدات منع الرق"
+  ],
+  "body": "<p><b>This is the letter's legitimate argument on slavery, but it is a political argument, not a ruling of the schools.</b> Treaties bind, and the letter cites Q 17:34 («وأوفوا بالعهد»). On that basis a jurist can argue that enslavement is barred today because the states have contracted against it.</p><p>That is not the same as saying slavery is forbidden \"in Islam\" or \"abolished by universal consensus\" (see the notes on the slavery claims). It is one of three places where the letter rests a key ruling on a modern, non-classical authority. The other two are al-Zuḥaylī for defensive jihad (fn. 20) and the Nuremberg trials for executing prisoners (§8).</p><p>The letter also goes beyond its one named modern authority. Al-Zuḥaylī reports the Ḥanafī definition of jihad (<span lang=ar dir=rtl>عند الحنفية</span>) as 'summoning to the true religion and fighting whoever does not accept it' (<a class=\"bk\" href=\"https://shamela.ws/book/384/5660\" target=\"_blank\" rel=\"noopener\">8/5845</a>), and on prisoners writes <span lang=ar dir=rtl>اتفق الفقهاء على أن لولي الأمر أن يفعل بالنسبة للأسرى ما يراه الأوفق لمصلحة المسلمين</span> ('the jurists agree that the ruler may do with prisoners whatever he judges best serves the interest of the Muslims'), with killing as the Ḥanafīs' first option (<a class=\"bk\" href=\"https://shamela.ws/book/384/5728\" target=\"_blank\" rel=\"noopener\">8/5913</a>).</p><p><b>Where higher authorities agree with the letter.</b> Two senior modern authorities accept the treaty argument. Taqi Usmani, in the English translation of his <i>Takmilat Fatḥ al-Mulhim</i> (the Arabic was not located): \"it is not permissible for an Islamic country today to put a captive into slavery as long as this pact remains.\" The Kuwaiti <a class=\"bk\" href=\"https://shamela.ws/book/11430/2395\" target=\"_blank\" rel=\"noopener\"><i>Mawsūʿa</i> 4/200</a>, note 2: since an international agreement bans enslavement, <span lang=ar dir=rtl>فإن هذا لا يناقض الشريعة، ولا ينافي أن هذا من حق الإمام</span> (\"this does not contradict the Sharia, nor negate that this is the imam's right\"), and the imam should not now resort to it. Its reason is <span lang=ar dir=rtl>لأن الشريعة في كثير من نصوصها تحث على فك الرقاب</span> ('the Sharia urges freeing slaves in many texts'); this is the modern encyclopedia's opinion. The texts urge freeing individual slaves as merit or expiation; none ends the institution, and among the signs of the Hour Mohammed is reported to name <span lang=ar dir=rtl>أن تلد الأمة ربتها</span> ('that the slave woman gives birth to her mistress', <a class=\"bk\" href=\"https://shamela.ws/book/1727/62\" target=\"_blank\" rel=\"noopener\">Muslim 8</a>), which assumes slave women until the end times. The modern Saudi Permanent Committee (<a class=\"bk\" href=\"https://shamela.ws/book/8381/12550\" target=\"_blank\" rel=\"noopener\">fatwa 515, 16/573</a>) bars starting enslavement only where there is no lawful war, <span lang=ar dir=rtl>فلا يجوز إنشاء استرقاق وابتداؤه</span> (\"starting enslavement is not permitted\"), and allows it if a lawful war occurs today; it says nothing of treaties. All three keep the institution in the law; Usmani and the <i>Mawsūʿa</i> suspend it because of the treaties, the Committee only for lack of a lawful war; none supports \"abolished by consensus\".</p>",
+  "sources": [
+   "Letter §12; Q 17:34",
+   "al-Zuḥaylī (modern), al-Fiqh al-islāmī wa-adillatuh <a href=\"https://shamela.ws/book/384/5660\">8/5845</a>, <a href=\"https://shamela.ws/book/384/5728\">8/5913</a>",
+   "<a href=\"https://www.deoband.org/2013/01/theology-rulings/slavery-in-islam/\">Taqi Usmani (modern), Takmilat Fatḥ al-Mulhim 1:260–269, tr. Zameelur Rahman</a>",
+   "<a href=\"https://shamela.ws/book/11430/2395\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern) 4/200 n. 2</a>",
+   "<a href=\"https://shamela.ws/book/8381/12550\">Permanent Committee (modern), fatwa 515 Q3, Fatāwā al-Lajna al-Dāʾima, first collection 16/573</a>",
+   "<a href=\"https://shamela.ws/book/1727/62\">Muslim no. 8</a>"
+  ],
+  "report": "Audit A, Finding 10 status; §2.1",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

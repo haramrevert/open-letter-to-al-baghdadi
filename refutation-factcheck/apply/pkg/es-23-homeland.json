@@ -1,0 +1,109 @@
+{
+ "note": {
+  "id": "es-23-homeland",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 23: an unqualified 'belonging to homelands', and «الانتماء» becomes 'loyalty'",
+  "en": [
+   "Loyalty to one’s nation"
+  ],
+  "ar": [
+   "الانتماء إلى الأوطان"
+  ],
+  "body": "<p><b>Overstated in both versions, worse in the English (corrected 19 Dec 2026). The rule is unqualified: it covers non-Muslim homelands and sets no limit where belonging meets war on Muslims. «الانتماء» is belonging; 'loyalty' is the register of walāʾ, a creedal term the letter never discusses. See the §23 note on citizenship and fighting Muslims.</b></p><p>That love of one's homeland is allowed has support. Al-Albānī, who grades the saying 'love of the homeland is from faith' fabricated, asks whether such love is of faith or merely permitted, and answers <span lang=ar dir=rtl>حب الوطن أمر غريزي</span> ('love of the homeland is instinctive'), like the love of life, neither praised nor blamed (<a class=\"bk\" href=\"https://shamela.ws/book/36190/1581\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ turāth al-Albānī</i> 4/17</a>). The body goes further: it says the attachment 'stems from faith' and is 'a Sunna', in the words of that saying. Al-Sakhāwī: <span lang=ar dir=rtl>لم أقف عليه، ومعناه صحيح</span> ('I have not come across it; its meaning is sound'), <a class=\"bk\" href=\"https://shamela.ws/book/1266/1008\" target=\"_blank\" rel=\"noopener\"><i>al-Maqāṣid al-ḥasana</i> 2/404</a>. Al-Albānī: <span lang=ar dir=rtl>موضوع ... ومعناه غير مستقيم</span> ('fabricated ... and its meaning is not sound'), <a class=\"bk\" href=\"https://shamela.ws/book/36190/1581\" target=\"_blank\" rel=\"noopener\"><i>al-Ḍaʿīfa</i> 1/110</a>.</p><p>The body's other proofs turn on emigrants. Q 4:66 speaks of hypocrites, and al-Rāzī's sentence on leaving one's land praises those who did leave. The homeland in Ibn Ḥajar's comment is Medina, the city Mohammed emigrated to. The classical chapters on emigration put religion before homeland (point 24). See also the notes on §23.</p><p><b>Mohammed's own record.</b> Split. For the letter, his words to Mecca: <span lang=ar dir=rtl>مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ</span> ('how good a land you are, and how dear to me'), <a class=\"bk\" href=\"https://shamela.ws/book/1435/6427\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3926</a>, ḥasan ṣaḥīḥ per al-Tirmidhī and sound per al-Albānī. Against it: he allowed the Meccan emigrants <span lang=ar dir=rtl>ثَلَاثٌ لِلْمُهَاجِرِ بَعْدَ الصَّدَرِ</span> ('three days for the emigrant after the pilgrimage is over') in their native city, <a class=\"bk\" href=\"https://shamela.ws/book/1681/5927\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3933</a>; he expelled Banū al-Naḍīr from Medina (<a class=\"bk\" href=\"https://shamela.ws/book/1681/6037\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4028</a>); and on his deathbed he ordered <span lang=ar dir=rtl>أَخْرِجُوا الْمُشْرِكِينَ مِنْ جَزِيرَةِ الْعَرَبِ</span> ('drive the polytheists out of the Arabian Peninsula'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/4838\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3053</a>. These are sound by their compiler's grading. In his record religion comes before birthplace.</p>",
+  "sources": [
+   "al-Sakhāwī, al-Maqāṣid al-ḥasana 2/404 (shamela.ws/book/1266/1008)",
+   "al-Albānī, al-Silsila al-ḍaʿīfa 1/110, via Jāmiʿ turāth al-Albānī 4/17 (shamela.ws/book/36190/1581)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 23",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions; the English 'loyalty' (for «الانتماء», belonging) goes further",
+  "basis": "Unqualified: the Permanent Committee forbids taking a non-Muslim state's citizenship, and fighting Muslims alongside non-Muslims is forbidden or apostasy in the schools read.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Loyalty",
+    "fix": "Belonging"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-136",
+   "approved_version": "C-136",
+   "apply_text": "· severity 2 · consistency · note 45 (es-23-homeland), al-Albānī and Q 4:66 sentences  \n*Items: I1120, I1129*\n\n- **Problem:** Al-Albānī's «حب الوطن أمر غريزي» is exact (Jāmiʿ turāth al-Albānī 4/17, https://shamela.ws/book/36190/1581), but on 4/18 (https://shamela.ws/book/36190/1582) he proves it from Q 4:66, the letter's verse, reading it «في حق اليهود», and adds «ولكن حب الوطن لا لذاته» and that all the lands of Islam are one homeland. The next paragraph dismisses Q 4:66 as about hypocrites with no source (al-Ṭabarī 8/525, https://shamela.ws/book/43/4610: «الذين يزعمون أنهم آمنوا ... المحتكمين إلى الطاغوت»). Al-Rāzī's sentence is Mafātīḥ al-ghayb 15/515 (https://shamela.ws/book/23635/2712): «جعل مفارقة الأوطان معادلة لقتل النفس», which also assumes leaving one's land is hard.\n- **Now:** (Jāmiʿ turāth al-Albānī 4/17)  ||  Q 4:66 speaks of hypocrites, and al-Rāzī's sentence on leaving one's land praises those who did leave.\n- **Proposed:** (Jāmiʿ turāth al-Albānī 4/17); he proves it from Q 4:66, the letter's own verse, but adds that the homeland is not loved for its own sake and that all the lands of Islam are one homeland (4/18).  ||  Q 4:66 speaks of hypocrites in al-Ṭabarī's reading (Jāmiʿ al-bayān 8/525; al-Albānī reads it of the Jews), and al-Rāzī's sentence on leaving one's land praises those who did leave (Mafātīḥ al-ghayb 15/515). Both take it as given that leaving one's home is as hard as killing oneself; neither makes love of the homeland part of faith.",
+   "original_proposal": "**C-136** · severity 2 · consistency · note 45 (es-23-homeland), al-Albānī and Q 4:66 sentences  \n*Items: I1120, I1129*\n\n- **Problem:** Al-Albānī's «حب الوطن أمر غريزي» is exact (Jāmiʿ turāth al-Albānī 4/17, https://shamela.ws/book/36190/1581), but on 4/18 (https://shamela.ws/book/36190/1582) he proves it from Q 4:66, the letter's verse, reading it «في حق اليهود», and adds «ولكن حب الوطن لا لذاته» and that all the lands of Islam are one homeland. The next paragraph dismisses Q 4:66 as about hypocrites with no source (al-Ṭabarī 8/525, https://shamela.ws/book/43/4610: «الذين يزعمون أنهم آمنوا ... المحتكمين إلى الطاغوت»). Al-Rāzī's sentence is Mafātīḥ al-ghayb 15/515 (https://shamela.ws/book/23635/2712): «جعل مفارقة الأوطان معادلة لقتل النفس», which also assumes leaving one's land is hard.\n- **Now:** (Jāmiʿ turāth al-Albānī 4/17)  ||  Q 4:66 speaks of hypocrites, and al-Rāzī's sentence on leaving one's land praises those who did leave.\n- **Proposed:** (Jāmiʿ turāth al-Albānī 4/17); he proves it from Q 4:66, the letter's own verse, but adds that the homeland is not loved for its own sake and that all the lands of Islam are one homeland (4/18).  ||  Q 4:66 speaks of hypocrites in al-Ṭabarī's reading (Jāmiʿ al-bayān 8/525; al-Albānī reads it of the Jews), and al-Rāzī's sentence on leaving one's land praises those who did leave (Mafātīḥ al-ghayb 15/515). Both take it as given that leaving one's home is as hard as killing oneself; neither makes love of the homeland part of faith.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0228",
+   "approved_version": "M-0228",
+   "apply_text": "The note's gloss 'belonging' is right and has classical support. Lisān al-ʿArab 15/342 (root نمي): وانتمى هو إليه: انتسب ('he traced himself to him, claimed affiliation'), and the hadith من ادعى إلى غير أبيه أو انتمى إلى غير مواليه, glossed أي انتسب إليهم ومال وصار معروفا بهم ('affiliated himself to them, inclined to them and became known by them'), https://shamela.ws/book/1687/7951. So intimāʾ is affiliation/identification, not loyalty or allegiance. (The letter is a modern text; the modern sense 'belonging' agrees with the classical one here.)",
+   "original_proposal": "**M-0228** (I1116, lexicon): The note's gloss 'belonging' is right and has classical support. Lisān al-ʿArab 15/342 (root نمي): وانتمى هو إليه: انتسب ('he traced himself to him, claimed affiliation'), and the hadith من ادعى إلى غير أبيه أو انتمى إلى غير مواليه, glossed أي انتسب إليهم ومال وصار معروفا بهم ('affiliated himself to them, inclined to them and became known by them'), https://shamela.ws/book/1687/7951. So intimāʾ is affiliation/identification, not loyalty or allegiance. (The letter is a modern text; the modern sense 'belonging' agrees with the classical one here.)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0229",
+   "approved_version": "M-0229",
+   "apply_text": "Printed without link.",
+   "original_proposal": "**M-0229** (I1128, link): Printed without link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0230",
+   "approved_version": "M-0230",
+   "apply_text": "al-Tirmidhī's grading is حسن صحيح غريب من هذا الوجه ('ḥasan ṣaḥīḥ, gharīb by this route'), https://shamela.ws/book/1435/6427; the note drops gharīb. The hadith continues ولولا أن قومي أخرجوني منك ما سكنت غيرك ('had my people not driven me out of you, I would not have lived anywhere else'), which is even stronger for the letter.",
+   "original_proposal": "**M-0230** (I1135, application): al-Tirmidhī's grading is حسن صحيح غريب من هذا الوجه ('ḥasan ṣaḥīḥ, gharīb by this route'), https://shamela.ws/book/1435/6427; the note drops gharīb. The hadith continues ولولا أن قومي أخرجوني منك ما سكنت غيرك ('had my people not driven me out of you, I would not have lived anywhere else'), which is even stronger for the letter.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0231",
+   "approved_version": "M-0231",
+   "apply_text": "Verified (al-Bukhārī 3933, bāb iqāmat al-muhājir bi-Makka baʿd qaḍāʾ nusukih, https://shamela.ws/book/1681/5927). The bāb title is al-Bukhārī's own reading. 'after the pilgrimage is over' renders بعد الصدر (after returning from Minā). Al-Bughā number not printed.",
+   "original_proposal": "**M-0231** (I1136, application): Verified (al-Bukhārī 3933, bāb iqāmat al-muhājir bi-Makka baʿd qaḍāʾ nusukih, https://shamela.ws/book/1681/5927). The bāb title is al-Bukhārī's own reading. 'after the pilgrimage is over' renders بعد الصدر (after returning from Minā). Al-Bughā number not printed.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0232",
+   "approved_version": "M-0232.r1",
+   "apply_text": "'After no. 3053 al-Bukhārī adds Yaʿqūb ibn Muḥammad's report that al-Mughīra ibn ʿAbd al-Raḥmān defined the Peninsula as «مكة والمدينة واليمامة واليمن». No. 4028 says he expelled «يهود المدينة كلهم», not only Banū al-Naḍīr.'",
+   "original_proposal": "**M-0232** (I1137, application): Verified (3053, https://shamela.ws/book/1681/4838; 4028, https://shamela.ws/book/1681/6037). After 3053 al-Bukhārī appends the definition of the Peninsula as مكة والمدينة واليمامة واليمن. 4028 says he expelled all the Jews of Medina, not only Banū al-Naḍīr. These show his policy toward others' homelands; they bear on 'religion before birthplace' only indirectly.",
+   "evidence": [
+    {
+     "text": "al-Bukhārī 3053",
+     "url": "https://shamela.ws/book/1681/4838"
+    },
+    {
+     "text": "al-Bukhārī 4028",
+     "url": "https://shamela.ws/book/1681/6037"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0233",
+   "approved_version": "M-0233",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0233** (I1140, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0234",
+   "approved_version": "M-0234",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0234** (I1141, link): no https://",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

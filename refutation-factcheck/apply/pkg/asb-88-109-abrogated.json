@@ -1,0 +1,200 @@
+{
+ "note": {
+  "id": "asb-88-109-abrogated",
+  "cat": "asbab",
+  "severity": 2,
+  "section": "s13",
+  "title": "88:22 and 109:6: Meccan verses held abrogated by the sword verse",
+  "en": [
+   "you are not a taskmaster over them",
+   "You have your religion and I have my religion"
+  ],
+  "ar": [
+   "لست عليهم بمصيطر",
+   "لكم دينكم ولي دين"
+  ],
+  "body": "<p><b>The letter cites 88:22 and 109:6 as standing law against coercion and does not mention that the tafsīr it appeals to records both as abrogated.</b> Both sūras are Meccan: al-Ghāshiya {AR(\"مكية كلها بإجماعهم\")} (\"Meccan in its entirety, by their consensus\"), al-Kāfirūn Meccan per Ibn Masʿūd, al-Ḥasan and the majority (Ibn al-Jawzī, <a class=\"bk\" href=\"https://shamela.ws/book/23619/2196\" target=\"_blank\" rel=\"noopener\"><i>Zād al-masīr</i> 4/434</a>, <a class=\"bk\" href=\"https://shamela.ws/book/23619/2261\" target=\"_blank\" rel=\"noopener\">4/499</a>).</p><p><b>88:22.</b> Ibn Zayd, in <a class=\"bk\" href=\"https://shamela.ws/book/43/14293\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 24/390</a>: <span lang=ar dir=rtl>لست عليهم بمسلط أن تكرههم على الإيمان</span> (\"you have no power to force them into faith\"), then 9:73 and 9:5 came, <span lang=ar dir=rtl>فنسخت (لست عليهم بمسيطر) قال: جاء اقتله أو يسلم</span> (\"so 'you are not a controller over them' was abrogated. What came was: kill him, or he becomes Muslim\"). al-Qurṭubī, <a class=\"bk\" href=\"https://shamela.ws/book/20855/7226\" target=\"_blank\" rel=\"noopener\">20/37</a>: <span lang=ar dir=rtl>ثم نسختها آية السيف</span> (\"then the verse of the sword abrogated it\").</p><p><b>109:6.</b> al-Qurṭubī, <a class=\"bk\" href=\"https://shamela.ws/book/20855/7418\" target=\"_blank\" rel=\"noopener\">20/229</a>: <span lang=ar dir=rtl>فيه معنى التهديد</span> (\"it carries the sense of a threat\") ... <span lang=ar dir=rtl>وكان هذا قبل الأمر بالقتال، فنسخ بآية السيف</span> (\"this was before the command to fight, and it was abrogated by the verse of the sword\"). Ibn al-Jawzī: <span lang=ar dir=rtl>قال كثير من المفسرين هو منسوخ بآية السيف</span> (\"many exegetes said it is abrogated by the verse of the sword\"), and he doubts the abrogation himself unless the verse confirms them in their religion (<a class=\"bk\" href=\"https://shamela.ws/book/2176/581\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/627</a>).</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 24/390 (on 88:22) (shamela.ws/book/43)",
+   "al-Qurṭubī, al-Jāmiʿ 20/37, 20/229 (shamela.ws/book/20855)",
+   "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/627 (shamela.ws/book/2176)",
+   "Ibn al-Jawzī, Zād al-masīr 4/434, 4/499 (shamela.ws/book/23619)",
+   "(<a href=\"https://shamela.ws/book/43/14293\">al-Ṭabarī 24/390</a>)",
+   "(<a href=\"https://shamela.ws/book/20855/7226\">al-Qurṭubī 20/37 | 20/229</a>, <a href=\"https://shamela.ws/book/20855/7418\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/2176/581\">Nawāsikh al-Qurʾān 2/627</a>)",
+   "(<a href=\"https://shamela.ws/book/23619/2196\">Zād al-masīr 4/434 | 4/499</a>, <a href=\"https://shamela.ws/book/23619/2261\">p. 2</a>)"
+  ],
+  "report": "Asbab findings, table row 88:22, 109:6; asbab-compulsion §2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Abrogation views omitted in both versions",
+  "basis": "The Arabic cites the same verses (لست عليهم بمصيطر; لكم دينكم ولي دين) with the same lack of comment.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-296",
+   "approved_version": "C-296",
+   "apply_text": "· severity 2 · application · note 161 (asb-88-109-abrogated), first sentence  \n*Items: I3415*\n\n- **Problem:** One-sided. Al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) also records: «وقيل: هو استثناء متصل. والمعنى: لست بمسلط إلا على من تولى وكفر، فأنت مسلط عليه بالجهاد ... فلا نسخ في الآية على هذا التقدير. وروي أن عليا أتي برجل ارتد، فاستتابه ثلاثة أيام، فلم يعاود الإسلام، فضرب عنقه، وقرأ إلا من تولى وكفر». Al-Qurṭubī 20/229 (https://shamela.ws/book/20855/7418): «وقيل: ما نسخ منها شي لأنها خبر». Ibn al-Jawzī (Nawāsikh 2/627, https://shamela.ws/book/2176/581) accepts the abrogation of 109:6 only if it means 'you are confirmed in your religion'. Al-Ṭabarī's own gloss of 88:22 states no abrogation; the abrogation is Ibn Zayd's report. The non-abrogation readings give the letter no support.\n- **Now:** and does not mention that the tafsīr it appeals to records both as abrogated.\n- **Proposed:** and does not mention that the tafsīr it appeals to records both as abrogated by the sword verse. The same tafsīrs also record the view that neither is abrogated, but on grounds that give the letter no support: for 88:22, because the verse already excepts 'whoever turns away and disbelieves' and so licenses jihad against them, فأنت مسلط عليه بالجهاد ('you have power over him by jihad'), with ʿAlī reciting it as he executed an apostate (al-Qurṭubī 20/37); for 109:6, because it is a statement, not a ruling (al-Qurṭubī 20/229).",
+   "original_proposal": "**C-296** · severity 2 · application · note 161 (asb-88-109-abrogated), first sentence  \n*Items: I3415*\n\n- **Problem:** One-sided. Al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) also records: «وقيل: هو استثناء متصل. والمعنى: لست بمسلط إلا على من تولى وكفر، فأنت مسلط عليه بالجهاد ... فلا نسخ في الآية على هذا التقدير. وروي أن عليا أتي برجل ارتد، فاستتابه ثلاثة أيام، فلم يعاود الإسلام، فضرب عنقه، وقرأ إلا من تولى وكفر». Al-Qurṭubī 20/229 (https://shamela.ws/book/20855/7418): «وقيل: ما نسخ منها شي لأنها خبر». Ibn al-Jawzī (Nawāsikh 2/627, https://shamela.ws/book/2176/581) accepts the abrogation of 109:6 only if it means 'you are confirmed in your religion'. Al-Ṭabarī's own gloss of 88:22 states no abrogation; the abrogation is Ibn Zayd's report. The non-abrogation readings give the letter no support.\n- **Now:** and does not mention that the tafsīr it appeals to records both as abrogated.\n- **Proposed:** and does not mention that the tafsīr it appeals to records both as abrogated by the sword verse. The same tafsīrs also record the view that neither is abrogated, but on grounds that give the letter no support: for 88:22, because the verse already excepts 'whoever turns away and disbelieves' and so licenses jihad against them, فأنت مسلط عليه بالجهاد ('you have power over him by jihad'), with ʿAlī reciting it as he executed an apostate (al-Qurṭubī 20/37); for 109:6, because it is a statement, not a ruling (al-Qurṭubī 20/229).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-297",
+   "approved_version": "C-297",
+   "apply_text": "· severity 2 · other · note 161 (asb-88-109-abrogated), first paragraph  \n*Items: I3420*\n\n- **Problem:** Rendering bug: final.json note asb-88-109-abrogated contains the unrendered template call {AR(\"مكية كلها بإجماعهم\")} (checked in final.json; the only such occurrence), which the page prints literally.\n- **Now:** {AR(\"مكية كلها بإجماعهم\")}\n- **Proposed:** <span lang=ar dir=rtl>مكية كلها بإجماعهم</span>",
+   "original_proposal": "**C-297** · severity 2 · other · note 161 (asb-88-109-abrogated), first paragraph  \n*Items: I3420*\n\n- **Problem:** Rendering bug: final.json note asb-88-109-abrogated contains the unrendered template call {AR(\"مكية كلها بإجماعهم\")} (checked in final.json; the only such occurrence), which the page prints literally.\n- **Now:** {AR(\"مكية كلها بإجماعهم\")}\n- **Proposed:** <span lang=ar dir=rtl>مكية كلها بإجماعهم</span>",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0791",
+   "approved_version": "M-0791",
+   "apply_text": "Verdict 'abrogation views omitted in both versions' is correct (Arabic letter quotes 88:22 and 109:6 without comment). But the note itself reports only one side: the same pages also record non-abrogation readings (al-Qurṭubī 20/37 https://shamela.ws/book/20855/7226 'وقيل: هو استثناء متصل ... فلا نسخ في الآية على هذا التقدير'; 20/229 https://shamela.ws/book/20855/7418 'وقيل: ما نسخ منها شيء لأنها خبر'; Ibn al-Jawzī rejects the abrogation). See I3415.",
+   "original_proposal": "**M-0791** (I3410, verdict): Verdict 'abrogation views omitted in both versions' is correct (Arabic letter quotes 88:22 and 109:6 without comment). But the note itself reports only one side: the same pages also record non-abrogation readings (al-Qurṭubī 20/37 https://shamela.ws/book/20855/7226 'وقيل: هو استثناء متصل ... فلا نسخ في الآية على هذا التقدير'; 20/229 https://shamela.ws/book/20855/7418 'وقيل: ما نسخ منها شيء لأنها خبر'; Ibn al-Jawzī rejects the abrogation). See I3415.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0792",
+   "approved_version": "M-0792",
+   "apply_text": "مسيطر/مصيطر. Al-Ṣiḥāḥ as quoted by al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226): 'المسيطر والمصيطر: المسلط على الشيء ليشرف عليه ويتعهد أحواله ويكتب عمله'. Classical sense = one set over a thing with authority (to oversee it). The letter's English 'taskmaster' is loose but not a modern-sense error; the note's 'controller' is acceptable. al-Qurṭubī's gloss is pointed: 'بمسلط عليهم فتقتلهم' (set over them so that you kill them).",
+   "original_proposal": "**M-0792** (I3411, lexicon): مسيطر/مصيطر. Al-Ṣiḥāḥ as quoted by al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226): 'المسيطر والمصيطر: المسلط على الشيء ليشرف عليه ويتعهد أحواله ويكتب عمله'. Classical sense = one set over a thing with authority (to oversee it). The letter's English 'taskmaster' is loose but not a modern-sense error; the note's 'controller' is acceptable. al-Qurṭubī's gloss is pointed: 'بمسلط عليهم فتقتلهم' (set over them so that you kill them).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0793",
+   "approved_version": "M-0793.r1",
+   "apply_text": "al-Kāfirūn: Meccan per Ibn Masʿūd, al-Ḥasan and, Ibn al-Jawzī says, the majority; Madanī in a report from Qatāda (Zād al-masīr 4/499). Also fix the raw '{AR(\"مكية كلها بإجماعهم\")}' in the same sentence.",
+   "original_proposal": "**M-0793** (I3417, application): Zād al-masīr 4/499 (https://shamela.ws/book/23619/2261) gives two views: Meccan (Ibn Masʿūd, al-Ḥasan, the majority) and Madanī (reported from Qatāda). The note gives only the first.",
+   "evidence": [
+    {
+     "text": "وفيها قولان: أحدهما: أنها مكية، قاله ابن مسعود، والحسن، والجمهور. والثاني: مدنية، روي عن قتادة",
+     "url": "https://shamela.ws/book/23619/2261"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0794",
+   "approved_version": "M-0794",
+   "apply_text": "Speaker is Ibn al-Jawzī (Zād al-masīr 4/434, https://shamela.ws/book/23619/2196), not 'al-Ghāshiya'; the note's sentence structure credits it correctly to Ibn al-Jawzī through the closing parenthesis. No change needed beyond I3420.",
+   "original_proposal": "**M-0794** (I3418, speaker): Speaker is Ibn al-Jawzī (Zād al-masīr 4/434, https://shamela.ws/book/23619/2196), not 'al-Ghāshiya'; the note's sentence structure credits it correctly to Ibn al-Jawzī through the closing parenthesis. No change needed beyond I3420.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0795",
+   "approved_version": "M-0795",
+   "apply_text": "'لست عليهم بمسلط أن تكرههم على الإيمان': مسلط = 'set over / given authority over', not 'have power'. Whole sentence: 'You are not set over them with authority to force them into faith.' (al-Ṭabarī 24/390, https://shamela.ws/book/43/14293). Speaker correctly Ibn Zayd; al-Ṭabarī's own gloss just before is non-coercive ('لست عليهم بمسلط، ولا أنت بجبار تحملهم على ما تريد ... كلهم إلي') and states no abrogation. Agent 1's 'Muslim ṣaḥīḥ' flag does not apply (tafsīr report).",
+   "original_proposal": "**M-0795** (I3423, translation): 'لست عليهم بمسلط أن تكرههم على الإيمان': مسلط = 'set over / given authority over', not 'have power'. Whole sentence: 'You are not set over them with authority to force them into faith.' (al-Ṭabarī 24/390, https://shamela.ws/book/43/14293). Speaker correctly Ibn Zayd; al-Ṭabarī's own gloss just before is non-coercive ('لست عليهم بمسلط، ولا أنت بجبار تحملهم على ما تريد ... كلهم إلي') and states no abrogation. Agent 1's 'Muslim ṣaḥīḥ' flag does not apply (tafsīr report).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0796",
+   "approved_version": "M-0796",
+   "apply_text": "'جاء اقتله أو يسلم': أو with the subjunctive means 'unless/until', so 'kill him unless he becomes Muslim' is the sense; 'kill him, or he becomes Muslim' reads as a free alternative. Ibn Zayd adds on the same page 'والتذكرة كما هي لم تنسخ' (the reminding stands, not abrogated): only the non-coercion is abrogated.",
+   "original_proposal": "**M-0796** (I3424, translation): 'جاء اقتله أو يسلم': أو with the subjunctive means 'unless/until', so 'kill him unless he becomes Muslim' is the sense; 'kill him, or he becomes Muslim' reads as a free alternative. Ibn Zayd adds on the same page 'والتذكرة كما هي لم تنسخ' (the reminding stands, not abrogated): only the non-coercion is abrogated.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0797",
+   "approved_version": "M-0797",
+   "apply_text": "al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) glosses the verse 'أي بمسلط عليهم فتقتلهم. ثم نسختها آية السيف': what is abrogated is the bar on killing them. He then gives the alternative 'qīla' reading with no abrogation (see I3415).",
+   "original_proposal": "**M-0797** (I3425, application): al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) glosses the verse 'أي بمسلط عليهم فتقتلهم. ثم نسختها آية السيف': what is abrogated is the bar on killing them. He then gives the alternative 'qīla' reading with no abrogation (see I3415).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0798",
+   "approved_version": "M-0798",
+   "apply_text": "Exact on page (al-Qurṭubī 20/229, https://shamela.ws/book/20855/7418). Context: 'فيه معنى التهديد، وهو كقوله تعالى: لنا أعمالنا ولكم أعمالكم أي إن رضيتم بدينكم فقد رضينا بديننا'. Translation correct.",
+   "original_proposal": "**M-0798** (I3426, translation): Exact on page (al-Qurṭubī 20/229, https://shamela.ws/book/20855/7418). Context: 'فيه معنى التهديد، وهو كقوله تعالى: لنا أعمالنا ولكم أعمالكم أي إن رضيتم بدينكم فقد رضينا بديننا'. Translation correct.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0799",
+   "approved_version": "M-0799.r1",
+   "apply_text": "Ibn al-Jawzī reports «قال كثير من المفسرين هو منسوخ بآية السيف» and rejects it: وإنما يصح هذا إذا كان المعنى، قد أقررتم على دينكم ('this holds only if the meaning were: you have been confirmed in your religion'), which he does not take to be the verse's sense (Nawāsikh 2/627; the editor reads it as a rebuttal). On his reading the verse was never a grant of tolerance, so there was nothing to abrogate.",
+   "original_proposal": "**M-0799** (I3428, application): Ibn al-Jawzī, Nawāsikh 2/627 (https://shamela.ws/book/2176/581): 'وإنما يصح هذا إذا كان المعنى قد أقررتم على دينكم وإذا لم يكن هذا مفهوم الآية بعد النسخ' = the abrogation holds only if the verse means 'you have been confirmed in your religion'. The editor (al-Malībārī, fn 3) reads it as a rejection, repeated in Mukhtaṣar ʿUmdat al-rāsikh. 'Doubts' understates; his view is that the verse is not a grant of tolerance and so not abrogated. Speaker: the quoted words are Ibn al-Jawzī reporting 'many exegetes', not his own view; the note does make this clear.",
+   "evidence": [
+    {
+     "text": "قال كثير من المفسرين هو منسوخ بآية السيف. وإنما يصح هذا إذا كان المعنى، قد أقررتم على دينكم ... ٣ قلت: رد المؤلف في مختصر عمدة الراسخ بمثل ما رد به هنا",
+     "url": "https://shamela.ws/book/2176/581"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0800",
+   "approved_version": "M-0800",
+   "apply_text": "Sources list links the book home. Exact page: https://shamela.ws/book/43/14293 (ج24 ص390).",
+   "original_proposal": "**M-0800** (I3429, link): Sources list links the book home. Exact page: https://shamela.ws/book/43/14293 (ج24 ص390).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0801",
+   "approved_version": "M-0801",
+   "apply_text": "Book-home link. Exact pages: https://shamela.ws/book/20855/7226 (20/37), https://shamela.ws/book/20855/7418 (20/229).",
+   "original_proposal": "**M-0801** (I3430, link): Book-home link. Exact pages: https://shamela.ws/book/20855/7226 (20/37), https://shamela.ws/book/20855/7418 (20/229).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0802",
+   "approved_version": "M-0802",
+   "apply_text": "Book-home link. Exact page: https://shamela.ws/book/2176/581 (ج2 ص627).",
+   "original_proposal": "**M-0802** (I3431, link): Book-home link. Exact page: https://shamela.ws/book/2176/581 (ج2 ص627).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0803",
+   "approved_version": "M-0803",
+   "apply_text": "Book-home link. Exact pages: https://shamela.ws/book/23619/2196 (4/434), https://shamela.ws/book/23619/2261 (4/499).",
+   "original_proposal": "**M-0803** (I3432, link): Book-home link. Exact pages: https://shamela.ws/book/23619/2196 (4/434), https://shamela.ws/book/23619/2261 (4/499).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0804",
+   "approved_version": "M-0804.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī 24/390' gets shamela.ws/book/43/14293.",
+   "original_proposal": "**M-0804** (I3433, other): Sources entries 5-8 of this note are raw HTML strings that the renderer escapes, so the reader sees literal '<a href=...>' text; they also duplicate entries 1-4. Links themselves are correct.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0805",
+   "approved_version": "M-0805.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 20855/7418 as '20/229' (not 'p. 2'); 20855/7226 is 20/37.",
+   "original_proposal": "**M-0805** (I3434, other): Raw-HTML duplicate source entry (see I3433). Also the link text 'p. 2' is opaque.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0806",
+   "approved_version": "M-0806.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Nawāsikh al-Qurʾān 2/627' gets shamela.ws/book/2176/581. The extractor's 'LINK-PAGE?' flag is a false alarm: page 581 has data-page-num 627.",
+   "original_proposal": "**M-0806** (I3435, other): Raw-HTML duplicate source entry (see I3433).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0807",
+   "approved_version": "M-0807.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 23619/2261 as '4/499' (not 'p. 2'); 23619/2196 is 4/434.",
+   "original_proposal": "**M-0807** (I3436, other): Raw-HTML duplicate source entry (see I3433).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

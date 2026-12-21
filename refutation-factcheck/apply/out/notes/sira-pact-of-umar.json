@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "sira-pact-of-umar",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "\"Agreements guaranteed by Omar\": the Pact of ʿUmar",
+  "en": [
+   "Others are under agreements that were guaranteed to them by Omar ibn Al-Khattab"
+  ],
+  "ar": [
+   "ومنهم من هو تحت العهود التي أخذها هؤلاء من عمر بن الخطاب"
+  ],
+  "body": "<p><b>The agreement the jurists actually attribute to ʿUmar and applied is the Pact of ʿUmar, and its terms are not what the letter implies.</b> Ibn al-Qayyim, <a class=\"bk\" href=\"https://shamela.ws/book/218/917\" target=\"_blank\" rel=\"noopener\"><i>Aḥkām ahl al-dhimma</i> 2/272–274</a>: the Christians of al-Jazīra, writing to ʿAbd al-Raḥmān b. Ghanm in terms that ʿUmar approved and to which he added two conditions (Ibn al-Qayyim quotes it from al-Khallāl, <a class=\"bk\" href=\"https://shamela.ws/book/218/919\" target=\"_blank\" rel=\"noopener\">2/274–275</a>), bind themselves «<span lang=ar dir=rtl>ولا نجدِّد ما خرب من كنائسنا ... ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام ... ولا نتخذ شيئًا من السلاح</span>» (\"nor repair those of our churches that have fallen into ruin ... nor promote our religion or call anyone to it ... nor prevent any of our relatives who wish to enter Islam ... we will not acquire any weapon\"), and if they break it «<span lang=ar dir=rtl>فلا ذِمَّة لنا</span>» (\"we have no protection\").</p>\n<p>Standing: the chain runs to unnamed informants; the editor says the named narrators are reliable except one <i>mastūr</i>, and «<span lang=ar dir=rtl>ولكتاب الشروط طرق أخرى وشواهد تعضده</span>» ('the document of conditions has other routes and supporting reports that strengthen it'), <a class=\"bk\" href=\"https://shamela.ws/book/218/917\" target=\"_blank\" rel=\"noopener\">editor's note 1, 2/272</a>. Ibn al-Qayyim: «<span lang=ar dir=rtl>وشهرة هذه الشروط تغني عن إسنادها، فإنَّ الأئمة تلقَّوها بالقبول وذكروها في كتبهم واحتجوا بها</span>» (\"the fame of these conditions makes their chain unnecessary: the imams accepted them, recorded them in their books and used them as proof\"), <a class=\"bk\" href=\"https://shamela.ws/book/218/922\" target=\"_blank\" rel=\"noopener\">2/277</a>. If the \"agreements that were guaranteed to them by Omar ibn Al-Khattab\" bind today, this is the one the jurists used.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma: <a href=\"https://shamela.ws/book/218/917\">2/272</a>, <a href=\"https://shamela.ws/book/218/918\">2/273</a>, <a href=\"https://shamela.ws/book/218/919\">2/274–275</a>, <a href=\"https://shamela.ws/book/218/922\">2/277</a>"
+  ],
+  "report": "Audit Part C, Finding 6(c); isnād symmetry table row 5",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic invokes the same agreements (العهود التي أخذها هؤلاء من عمر بن الخطاب) and omits the Pact's terms.",
+  "verdict_line": "Omitted in both versions",
+  "redline": []
+ }
+}

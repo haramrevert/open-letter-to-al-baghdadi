@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-fn3-tenses",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "Footnote 3: 'ahead of the Hour' and a past tense made future",
+  "en": [
+   "as a sign of the Final Hour",
+   "will come to those who disobey my teachings"
+  ],
+  "ar": [
+   "بعثت بالسيف بين يدي الساعة",
+   "وجعل الذل والصغار على من خالف أمري"
+  ],
+  "body": "<p>The English renders the report loosely. <span lang=ar dir=rtl>بين يدي الساعة</span> means 'ahead of the Hour', in the period running up to it and heralding it: <span lang=ar dir=rtl>وَيُقَالُ: إِنَّ بَيْنَ يَدَيِ السَّاعَةِ أَهْوالًا أَي قُدَّامَها</span> ('it is said that before the Hour there are terrors, that is, ahead of it'), and <span lang=ar dir=rtl>يَثُور الرَّهَجُ بَيْنَ يَدي الْمَطَرِ</span> ('dust rises ahead of the rain'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/8032\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 15/425</a>. 'As a sign of the Final Hour' is a loose paraphrase rather than a wrong one; 'ahead of the Hour' is the exact sense. <span lang=ar dir=rtl>وجعل الذل والصغار على من خالف أمري</span> is a past tense: 'humiliation and lowliness <b>have been placed</b> on whoever opposes my command'. The English turns it into a future, 'will come to those who disobey my teachings', and 'my command' into 'my teachings'.</p><p>The Arabic footnote keeps the hadith's wording unchanged, so the drift is in the English only; inside the quotation marks, though, it adds <span lang=ar dir=rtl>والحديث</span> before Ibn Taymiyya's <span lang=ar dir=rtl>رواه أحمد</span>, and after them its own grading, <span lang=ar dir=rtl>والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف</span>. These are minor points next to the claim that the report has 'expired' (see the note on the preface).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/7289/13861\">Ibn Taymiyya, Majmūʿ al-fatāwā 28/270</a>",
+   "<a href=\"https://shamela.ws/book/1687/8032\">Ibn Manẓūr, Lisān al-ʿArab 15/425</a>"
+  ],
+  "report": "Audit Part D, Finding 5 ('Translation')",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "English only: loose rendering; the Arabic quotes the report exactly",
+  "basis": "The Arabic fn. 3 gives بين يدي الساعة and وجعل الذل والصغار على من خالف أمري verbatim; the English renders them as 'as a sign of the Final Hour' and a future 'will come'.",
+  "redline": []
+ }
+}

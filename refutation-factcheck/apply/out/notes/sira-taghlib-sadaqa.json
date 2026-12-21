@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "sira-taghlib-sadaqa",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "ʿUmar's \"charity\": double rate, no baptism",
+  "en": [
+   "Omar ibn Al-Khattab agreed to call it ‘charity’ (sadaqah)",
+   "which is higher in percentage than the jizyah"
+  ],
+  "ar": [
+   "وقد وافق عمر بن الخطاب بتسميتها صدقة",
+   "ونسبتها أقل من نسبة الزكاة"
+  ],
+  "body": "<p><b>The letter takes half a report: ʿUmar allowed the name <i>ṣadaqa</i> for Banū Taghlib, but doubled the rate and banned baptising their children.</b> Abū ʿUbayd, <a class=\"bk\" href=\"https://shamela.ws/book/12999/69\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> no. 71</a> (pp. 36–37): <span lang=ar dir=rtl>فَصَالَحَهُمْ عُمَرُ بْنُ الْخَطَّابِ، عَلَى أَنْ أَضْعَفَ عَلَيْهِمُ الصَّدَقَةَ، وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span> ('ʿUmar made terms with them on condition that he would double the ṣadaqa on them, and he stipulated that they not baptise their children as Christians'). The reason: when he meant to take jizya <span lang=ar dir=rtl>فَتَفَرَّقُوا فِي الْبِلَادِ</span> ('they scattered across the land'). The parallel report (<a class=\"bk\" href=\"https://shamela.ws/book/12999/68\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> no. 70</a>, p. 36) has the same terms, double the tithe and no baptism of their children, and adds that they were not to be forced into another religion (<span lang=ar dir=rtl>ولا يكرهوا على دين غير دينهم</span>); its narrator adds that Taghlib later lost their protection because they baptised (<span lang=ar dir=rtl>ليس لبني تغلب ذمة، قد صبغوا</span>).</p><p>In some routes ʿUmar himself says <span lang=ar dir=rtl>هِيَ جِزْيَةٌ سَمُّوهَا مَا شِئْتُمْ</span> ('it is jizya; call it what you like'; chain not given there), and Abū Ḥanīfa in one report and Zufar exempt women for that reason. The main Ḥanafī view reasons that the doubled levy replaced the jizya by agreement, so women pay it too (Ibn al-Humām, <a class=\"bk\" href=\"https://shamela.ws/book/21744/721\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 2/201</a>). Either way the amount was double what Muslims pay, which contradicts the letter's own claim in this sentence that zakat is higher than jizya, in the very case the letter cites; and it was a concession to one tribe threatening to leave. The same report carries both halves, so no chain argument can keep one and drop the other.</p>",
+  "sources": [
+   "Abū ʿUbayd, al-Amwāl: <a href=\"https://shamela.ws/book/12999/68\">no. 70, p. 36</a>, <a href=\"https://shamela.ws/book/12999/69\">no. 71, pp. 36–37</a>",
+   "<a href=\"https://shamela.ws/book/21744/721\">Ibn al-Humām, Fatḥ al-qadīr 2/201</a>"
+  ],
+  "report": "Audit Part C, Finding 6(a); isnād symmetry table row 6",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same half-report and the same comparison (ونسبتها أقل من نسبة الزكاة).",
+  "verdict_line": "Half a report in both versions",
+  "redline": []
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "note": {
+  "id": "ref-ahmad-2-160-mercy",
+  "cat": "reference",
+  "severity": 1,
+  "section": "conclusion",
+  "title": "“Have mercy and you will be shown mercy”: Musnad 2/165",
+  "en": [
+   "Have mercy and you will be shown mercy",
+   "Narrated by Ahmad in his Musnad (Vol. 2, p. 160)."
+  ],
+  "ar": [
+   "رواه أحمد (٢/ ١٦٠)"
+  ],
+  "body": "<p>The page is off. In the Maymaniyya pagination of Ahmad's <i>Musnad</i>, ʿAbd Allah b. ʿAmr's report <span lang=ar dir=rtl>ارحموا ترحموا واغفروا يغفر الله لكم</span> (“Have mercy and you will be shown mercy; forgive and God will forgive you”) is at <a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">2/165</a>, with a second chain at <a class=\"bk\" href=\"https://shamela.ws/book/25794/5510\" target=\"_blank\" rel=\"noopener\">2/219</a>. It is not on 2/160.</p><p>The report itself exists and reads as the letter quotes it. This is a page slip of the kind any reader looking it up in the printed <i>Musnad</i> would hit.</p><p>In the Risāla edition the report is <a class=\"bk\" href=\"https://shamela.ws/book/25794/5510\" target=\"_blank\" rel=\"noopener\">11/619, no. 7041</a>, and al-Arnaʾūṭ grades it <span lang=ar dir=rtl>إسناده حسن</span>. The same editor, nine pages earlier in the same Companion's musnad, gives the same grade to Mohammed's words to Quraysh, <span lang=ar dir=rtl>لَقَدْ جِئْتُكُمْ بِالذَّبْحِ</span> ('I have come to you with slaughter'). By the letter's own standard of acceptance, both are equally usable.</p>",
+  "sources": [
+   "Ahmad, al-Musnad 2/165 and 2/219 (Maymaniyya pagination; OpenITI 0241IbnHanbal.Musnad.JK000145)",
+   "Aḥmad, al-Musnad (Risāla) 11/619 no. 7041 (shamela.ws/book/25794/5510)",
+   "Aḥmad, al-Musnad (Risāla) 11/610–611 (shamela.ws/book/25794/5501)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same reference: رواه أحمد (٢/ ١٦٠).",
+  "verdict_line": "Wrong in both versions: Musnad 2/165, not 2/160",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "(Vol. 2, p. 160)",
+    "fix": "(Vol. 2, p. 165)"
+   },
+   {
+    "lang": "ar",
+    "strike": "٢/ ١٦٠",
+    "fix": "٢/ ١٦٥"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-1080",
+   "approved_version": "M-1080",
+   "apply_text": "Links behind '2/165' and '2/219' open Risāla pages titled ج11 ص99 and ج11 ص619.",
+   "original_proposal": "**M-1080** (I4410, link): Links behind '2/165' and '2/219' open Risāla pages titled ج11 ص99 and ج11 ص619.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1082",
+   "approved_version": "M-1082.r1",
+   "apply_text": "Replace 'It is not on 2/160.' with: 'Those words are not on 2/160; that page has the same Companion's other mercy hadith, الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء (\"the merciful are shown mercy by the Merciful; have mercy on those on earth and those in heaven will have mercy on you\"), no. 6494, so the letter probably mixed up two neighbouring reports.'",
+   "original_proposal": "**M-1082** (I4412, application): Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+   "evidence": [
+    {
+     "text": "[2/160] ٦٤٩٤ ... عن عبد الله بن عمرو بن العاصي يبلغ به النبي صلى الله عليه وسلم قال الراحمون يرحمهم الرحمن ارحموا أهل الأرض يرحمكم أهل السماء",
+     "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P160)"
+    },
+    {
+     "text": "[2/165] ٦٥٤١ ... ارحموا ترحموا واغفروا يغفر الله لكم",
+     "url": "https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad (JK000145-ara2, PageV02P165)"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1083",
+   "approved_version": "M-1083.r1",
+   "apply_text": "Replace the sentence with: 'This is a minor slip between two reports of the same Companion five pages apart.'",
+   "original_proposal": "**M-1083** (I4414, application): Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1084",
+   "approved_version": "M-1084",
+   "apply_text": "'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+   "original_proposal": "**M-1084** (I4415, speaker): 'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1085",
+   "approved_version": "M-1085",
+   "apply_text": "'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+   "original_proposal": "**M-1085** (I4417, speaker): 'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "note": {
+  "id": "cmp-s9a-tabayyanu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s9",
+  "title": "Q 4:94 \"verify\" glossed as \"just ask them\"",
+  "en": [
+   "The meaning of ‘be discriminating’ in the above verse is to ask them: ‘Are you Muslims?’"
+  ],
+  "ar": [
+   "أي اسألوهم هل هم مسلمون"
+  ],
+  "body": "<p>The rendering is fair; the gloss narrows the word, in both versions. <a class=\"bk\" href=\"https://shamela.ws/book/1687/6631\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab</a>: <span lang=ar dir=rtl>التبيين التثبت في الأمر والتأني فيه</span> ('tabyīn is verifying a matter and taking one's time over it'), noting the variant reading <span lang=ar dir=rtl>فتثبتوا</span> ('make sure'). <a class=\"bk\" href=\"https://shamela.ws/book/43/4745\" target=\"_blank\" rel=\"noopener\">Al-Ṭabarī</a>: <span lang=ar dir=rtl>فتأنوا في قتل من أشكل عليكم أمره</span> ('take your time over killing anyone whose status is unclear to you'). Asking is one possible way of verifying, not the meaning of the verb.</p><p>The rule that a profession of Islam is taken at face value comes from the next clause, <span lang=ar dir=rtl>ولا تقولوا لمن ألقى إليكم السلام لست مؤمنا</span>, and al-Ṭabarī supports it. What the letter leaves out is his frame: a rule for men <span lang=ar dir=rtl>إذا سرتم مسيرا لله في جهاد أعدائكم</span> ('setting out for God's sake in jihad against your enemies'), which permits killing <span lang=ar dir=rtl>من علمتموه يقينا حربا لكم</span> ('one you know for certain to be at war with you').</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/68, 12/295",
+   "al-Tabari, Jami' al-bayan 9/70 (shamela.ws/book/43/4745)",
+   "al-Wahidi, al-Basit 7/41 (shamela.ws/book/13231/3677)"
+  ],
+  "report": "Comparison T2 (فتبيّنوا, السلام); Audit Part B, Part 2 #4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same narrowing gloss: أي اسألوهم هل هم مسلمون.",
+  "verdict_line": "Narrowed in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0649",
+   "approved_version": "M-0649",
+   "apply_text": "The gloss is al-Kisāʾī and others, via Abū ʿUbayd, quoted in Lisān 13/68 (https://shamela.ws/book/1687/6631); Lisān adds the two readings are close in meaning (والمعنيان متقاربان).",
+   "original_proposal": "**M-0649** (I2741, speaker): The gloss is al-Kisāʾī and others, via Abū ʿUbayd, quoted in Lisān 13/68 (https://shamela.ws/book/1687/6631); Lisān adds the two readings are close in meaning (والمعنيان متقاربان).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0650",
+   "approved_version": "M-0650",
+   "apply_text": "al-Ṭabarī reads السَّلَم ('surrender') in 4:94 and glosses 'whoever surrendered to you and did not fight, showing you he is of your religion' (9/70 https://shamela.ws/book/43/4745); the letter's verse text has السلام (Ḥafṣ). 'al-Ṭabarī supports it' is right, but the reading difference should be noted since the letter builds on السلام.",
+   "original_proposal": "**M-0650** (I2744, other): al-Ṭabarī reads السَّلَم ('surrender') in 4:94 and glosses 'whoever surrendered to you and did not fight, showing you he is of your religion' (9/70 https://shamela.ws/book/43/4745); the letter's verse text has السلام (Ḥafṣ). 'al-Ṭabarī supports it' is right, but the reading difference should be noted since the letter builds on السلام.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0651",
+   "approved_version": "M-0651",
+   "apply_text": "Speaker al-Ṭabarī, no link next to the quote (9/70 https://shamela.ws/book/43/4745).",
+   "original_proposal": "**M-0651** (I2746, link): Speaker al-Ṭabarī, no link next to the quote (9/70 https://shamela.ws/book/43/4745).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0652",
+   "approved_version": "M-0652",
+   "apply_text": "No links; 12/295 not used in this note's body.",
+   "original_proposal": "**M-0652** (I2748, link): No links; 12/295 not used in this note's body.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0653",
+   "approved_version": "M-0653",
+   "apply_text": "al-Basīṭ 7/41 is in Sources but not used in the body.",
+   "original_proposal": "**M-0653** (I2750, other): al-Basīṭ 7/41 is in Sources but not used in the body.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

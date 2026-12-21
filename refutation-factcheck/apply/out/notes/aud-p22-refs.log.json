@@ -1,0 +1,37 @@
+[
+ {
+  "id": "C-377",
+  "status": "applied",
+  "detail": "Revision applied: recounted totals (151/133/8/10; 62/45/7/10), the 6/306 error removed and stated as right in the Risāla edition, footnotes 27 and 47 added with page links."
+ },
+ {
+  "id": "M-1054",
+  "status": "applied",
+  "detail": "Taʾrīkh Baghdād: vol. 13 is the old Cairo edition (13/523, a dropped '1'); the link is labelled as Bashshār's 15/685."
+ },
+ {
+  "id": "M-1055",
+  "status": "already",
+  "detail": "Same as M-1054."
+ },
+ {
+  "id": "M-1056",
+  "status": "applied",
+  "detail": "al-Bukhārī 2783 given with al-Bughā 2631."
+ },
+ {
+  "id": "M-1057",
+  "status": "already",
+  "detail": "6830 already given with al-Bughā 6442 in the body."
+ },
+ {
+  "id": "M-1058",
+  "status": "applied",
+  "detail": "Sources entry for 2783 linked with al-Bughā 2631."
+ },
+ {
+  "id": "M-1059",
+  "status": "applied",
+  "detail": "Sources entry for 6830 shows the al-Bughā number 6442 that its link opens."
+ }
+]

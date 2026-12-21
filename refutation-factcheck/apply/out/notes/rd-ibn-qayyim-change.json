@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "rd-ibn-qayyim-change",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s5",
+  "title": "'Fatwas change': Ibn al-Qayyim keeps the ḥudūd fixed, but lets their application wait on circumstances",
+  "en": [
+   "Religious edicts (fatwas) change with the change of time, place, customs and circumstances"
+  ],
+  "ar": [
+   "فإن الفتوى تتغير بتغير الزمان والمكان والعوائد والأحوال"
+  ],
+  "body": "<p>The quotation is accurate (<a class=\"bk\" href=\"https://shamela.ws/book/11496/1064\" target=\"_blank\" rel=\"noopener\"><i>Iʿlām al-muwaqqiʿīn</i> 4/157</a>), and its context is the mufti not being fooled by people's tricks. The letter leaves out the limit the same author develops. In <a class=\"bk\" href=\"https://shamela.ws/book/11688/334\" target=\"_blank\" rel=\"noopener\"><i>Ighāthat al-lahfān</i> 1/330–331</a> he first gives it as the answer of those who excused ʿUmar over the triple divorce (<span lang=ar dir=rtl>فقالوا</span>, 'they said'), then argues it at length as his own (to <a class=\"bk\" href=\"https://shamela.ws/book/11688/337\" target=\"_blank\" rel=\"noopener\">1/333</a>): <span lang=ar dir=rtl>الأحكام نوعان: نوع لا يتغير عن حالة واحدة هو عليها. لا بحسب الأزمنة ولا الأمكنة، ولا اجتهاد الأئمة، كوجوب الواجبات، وتحريم المحرمات، والحدود المقدرة بالشرع على الجرائم</span> ('Rulings are of two kinds: one that stays in a single fixed state and does not change, neither with times nor places nor the ijtihād of imams, such as the obligatoriness of obligations, the prohibition of prohibited things, and the punishments fixed by the Law for crimes'). Only the second kind, such as the measure of discretionary punishment, <span lang=ar dir=rtl>يتغير بحسب اقتضاء المصلحة</span> ('changes as the public interest requires'). He uses the same rule to justify ʿUmar's own change, making the triple divorce binding as a discretionary penalty, so it is a theory of permitted change as much as a limit on it.</p><p>In the <i>Iʿlām</i> chapter on the change of fatwa he gives two ḥudūd cases as examples: Mohammed's ban on amputation during campaigns, citing Abū Dāwūd, «<span lang=ar dir=rtl>فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو</span>» ('this is one of God's ḥudūd, and he forbade carrying it out on campaign'), <a class=\"bk\" href=\"https://shamela.ws/book/11496/609\" target=\"_blank\" rel=\"noopener\">3/13</a>, and ʿUmar's dropping of amputation in the famine year, <a class=\"bk\" href=\"https://shamela.ws/book/11496/613\" target=\"_blank\" rel=\"noopener\">3/17</a>. The ḥadd itself does not change; what changes is when it is carried out.</p><p>The letter builds on 'change' in summary point 5, §5 and §16 on the ḥudūd, without this rule. Defensible for the two cases he names, which match the letter's §16 examples; one-sided in leaving out his rule that the ḥadd itself is fixed, and the letter widens the famine case to all ḥudūd (note 177).</p>",
+  "sources": [
+   "Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn (ʿIlmiyya) <a href=\"https://shamela.ws/book/11496/609\">3/13</a>, <a href=\"https://shamela.ws/book/11496/613\">3/17</a>, <a href=\"https://shamela.ws/book/11496/1064\">4/157</a>",
+   "Ibn al-Qayyim, Ighāthat al-lahfān (al-Fiqī) <a href=\"https://shamela.ws/book/11688/334\">1/330</a>, <a href=\"https://shamela.ws/book/11688/335\">1/331</a>, <a href=\"https://shamela.ws/book/11688/337\">1/333</a>"
+  ],
+  "report": "Audit Part D, Finding 11; D §3 (fn 12 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions; the quotation itself is accurate",
+  "basis": "The Arabic quotes the same Iʿlām passage (فإن الفتوى تتغير...) without the Ighātha limit, as the English does.",
+  "redline": []
+ }
+}

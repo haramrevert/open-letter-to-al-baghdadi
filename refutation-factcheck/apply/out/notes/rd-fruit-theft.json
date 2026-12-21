@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "rd-fruit-theft",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s16",
+  "title": "'No ḥudūd for stealing fruit': Abū Ḥanīfa's view, not the schools'",
+  "en": [
+   "there are no hudud for the theft of fruits and vegetables"
+  ],
+  "ar": [
+   "ولا حدود في سرقة الفاكهة والخضروات"
+  ],
+  "body": "<p>One school's view stated as the rule. Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/4023\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/109</a>: <span lang=ar dir=rtl>وَمَا عَدَا هَذَا مِنْ الْأَمْوَالِ، فَفِيهِ الْقَطْعُ، سَوَاءٌ كَانَ طَعَامًا ... وَبِهَذَا قَالَ مَالِكٌ، وَالشَّافِعِيُّ، وَأَبُو ثَوْرٍ. وَقَالَ أَبُو حَنِيفَةَ: لَا قَطْعَ عَلَى سَارِقِ الطَّعَامِ الرَّطْبِ الَّذِي يَتَسَارَعُ إلَيْهِ الْفَسَادُ، كَالْفَوَاكِهِ</span> ('all other property is subject to amputation, whether it is food ... this is the view of Mālik, al-Shāfiʿī and Abū Thawr. Abū Ḥanīfa said there is no amputation for perishable fresh food such as fruit').</p><p>The exemption the other schools accept is for fruit still on the tree, <span lang=ar dir=rtl>قَبْلَ إدْخَالِهِ الْحِرْزَ</span> ('before it is brought into a place of custody'), and the hadith in full reads: <span lang=ar dir=rtl>مَنْ أَصَابَ بِفِيهِ مِنْ ذِي حَاجَةٍ، غَيْرَ مُتَّخِذٍ خُبْنَةً، فَلَا شَيْءَ عَلَيْهِ، وَمَنْ خَرَجَ بِشَيْءٍ مِنْهُ، فَعَلَيْهِ غَرَامَةُ مِثْلَيْهِ وَالْعُقُوبَةُ، وَمَنْ سَرَقَ مِنْهُ شَيْئًا بَعْدَ أَنْ يُؤْوِيَهُ الْجَرِينُ، فَبَلَغَ ثَمَنَ الْمِجَنِّ، فَعَلَيْهِ الْقَطْعُ</span> ('a needy person who eats some with his mouth, without carrying any off in his garment, owes nothing; whoever leaves with some owes twice its value and punishment; whoever steals any of it after it has been placed in the drying-floor, and it reaches the value of a shield, amputation is due'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4033\" target=\"_blank\" rel=\"noopener\">9/119</a>. The first clause supports the letter's 'no ḥudūd for one in need', for food eaten on the spot.</p><p>Best defence: the report 'no amputation for fruit or palm-pith' (Rāfiʿ ibn Khadīj, cited by Ibn Qudāma) is widely cited, though Ibn al-Mundhir, on the same page, doubts it: <span lang=ar dir=rtl>ولا أحسبه ثابتا</span> ('I do not think it is established'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4033\" target=\"_blank\" rel=\"noopener\">9/119</a>.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī <a href=\"https://shamela.ws/book/8463/4023\">9/109</a>, <a href=\"https://shamela.ws/book/8463/4033\">9/119</a>"
+  ],
+  "report": "Audit Part D2, Finding F8 (Evidence 2)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overgeneralised in both versions: a Ḥanafī view given as the rule",
+  "basis": "The Arabic says the same (ولا حدود في سرقة الفاكهة والخضروات) without qualification.",
+  "redline": []
+ }
+}

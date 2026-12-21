@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "NEW-unflagged-weak-reports",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s4",
+  "title": "Disputed reports cited without comment",
+  "en": [
+   "Do not be severe with yourselves lest God be severe towards you",
+   "Whoever speaks about the Qur’an without knowledge should await his seat in the Fire"
+  ],
+  "ar": [
+   "لا تشددوا على أنفسكم فيشدد عليكم",
+   "من قال في القرآن بغير علم فليتبوأ مقعده من النار"
+  ],
+  "body": "<p><b>The letter flags one report as weak, the one that cuts against it, and cites others that critics grade weak without a word.</b> Its proof for avoiding severity, 'Do not be severe with yourselves lest God be severe towards you' (<a class=\"bk\" href=\"https://shamela.ws/book/117359/4153\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4904</a>), is graded <i>ḍaʿīf</i> by al-Albānī (and, as reported in the hadith-api dataset, by Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī). Its warning against speaking on the Qurʾān without knowledge (<a class=\"bk\" href=\"https://shamela.ws/book/1435/5031\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 2950</a>) is graded <i>ḥasan</i> by al-Tirmidhī himself in the Shākir edition (5/199; some copies read <i>ḥasan ṣaḥīḥ</i>) and <i>ḍaʿīf</i> by al-Albānī (his grading as printed with the Shamela text).</p><p>Neither grading is mentioned. 'I was sent with the sword', which Ibn Taymiyya grades good (in <i>Iqtiḍāʾ</i>, for the short version of the same chain), is dismissed in one line for its chain, though the letter's 'weak' matches the Risāla <i>Musnad</i> editors (see the note on footnote 3).</p><p>For <a class=\"bk\" href=\"https://shamela.ws/book/117359/4154\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 4904</a>, al-Arnaʾūṭ grades it <span lang=ar dir=rtl>حسن لغيره</span> ('good through corroboration'), noting that Ibn Abī al-ʿAmyāʾ is <span lang=ar dir=rtl>مقبول</span> in Ibn Ḥajar's <i>Taqrīb</i>, and explaining in their own words (<span lang=ar dir=rtl>قلنا</span>): <span lang=ar dir=rtl>يعني عند المتابعة، إلا فلَين الحديث</span> ('that is, when corroborated; otherwise his hadith is somewhat weak'). The same footnote notes that al-Haythamī called Ibn Abī al-ʿAmyāʾ reliable and that al-Būṣīrī graded the chain sound. The grading is disputed. For <a class=\"bk\" href=\"https://shamela.ws/book/1435/5031\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī 2950</a>, al-Suyūṭī records al-Tirmidhī's <span lang=ar dir=rtl>صحيح</span> (<a class=\"bk\" href=\"https://shamela.ws/book/127677/7160\" target=\"_blank\" rel=\"noopener\"><i>Jamʿ al-jawāmiʿ</i> 9/702</a>), against al-Albānī's <a class=\"bk\" href=\"https://shamela.ws/book/1663/5683\" target=\"_blank\" rel=\"noopener\"><i>Ḍaʿīf al-Jāmiʿ</i> no. 5737</a>. Each citation is defensible taken alone; the finding is the double standard.</p>",
+  "sources": [
+   "Abū Dāwūd no. 4904, al-Arnaʾūṭ ed.: <a href=\"https://shamela.ws/book/117359/4153\">7/264</a>, <a href=\"https://shamela.ws/book/117359/4154\">7/265</a>",
+   "<a href=\"https://shamela.ws/book/1435/5031\">al-Tirmidhī no. 2950, Shākir ed. 5/199, «هذا حديث حسن», with al-Albānī's «ضعيف»</a>",
+   "<a href=\"https://shamela.ws/book/127677/7160\">al-Suyūṭī, Jamʿ al-jawāmiʿ 9/702</a>",
+   "<a href=\"https://shamela.ws/book/1663/5683\">al-Albānī (modern), Ḍaʿīf al-Jāmiʿ no. 5737</a>"
+  ],
+  "report": "new: ref_table s3 fn7 and s4 fn9; gradings re-read by the reviewer in the hadith-api dataset"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic cites both reports (لا تشددوا على أنفسكم; من قال في القرآن بغير علم) with no grading either.",
+  "verdict_line": "Weak reports unflagged in both versions",
+  "redline": []
+ }
+}

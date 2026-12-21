@@ -1,0 +1,107 @@
+{
+ "note": {
+  "id": "cmp-s8d-deacons",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed\" moved from footnote into Abu Bakr's words",
+  "en": [
+   "(i.e. armed deacons",
+   "so strike their necks",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "يعني الشمامسة",
+   "فاضربوا تلك الأعناق",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p><b>Abū Bakr names the target by office, not by arms; 'armed' is the letter's addition.</b> The Arabic quotes <span lang=ar dir=rtl>قد اتخذ الشيطان على رؤوسهم مقاعد يعني الشمامسة فاضربوا تلك الأعناق</span> and keeps 'armed' in footnote 25, where it is visibly the editors' claim. The English puts 'armed' inside the quotation.</p><p><a class=\"bk\" href=\"https://shamela.ws/book/7283/528\" target=\"_blank\" rel=\"noopener\">Al-Qāmūs</a>: <span lang=ar dir=rtl>والشماس، كشداد: من رؤوس النصارى الذي يحلق وسط رأسه لازما للبيعة</span> ('a Christian cleric who shaves the middle of his head and is attached to the church'). <a class=\"bk\" href=\"https://shamela.ws/book/28107/2044\" target=\"_blank\" rel=\"noopener\">Mālik's version</a> names the tonsure as the mark: <span lang=ar dir=rtl>فحصوا عن أوساط رؤوسهم من الشعر، فاضرب ما فحصوا عنه بالسيف</span> ('strike what they shaved with the sword'). ʿAbd al-Razzāq, <a class=\"bk\" href=\"https://shamela.ws/book/1722/1908\" target=\"_blank\" rel=\"noopener\">quoted by Ibn ʿAbd al-Barr</a>: <span lang=ar dir=rtl>الذين فحصوا عن رؤوسهم الشمامسة</span>.</p><p>The 'combatant' part is in the letter's own cited source. The next report in al-Bayhaqī (<a class=\"bk\" href=\"https://shamela.ws/book/7861/20651\" target=\"_blank\" rel=\"noopener\">no. 18151</a>, on the page the letter cites as 9/90) has Muḥammad ibn Jaʿfar ibn al-Zubayr explain why Abū Bakr ordered the deacons killed and spared the monks: <span lang=ar dir=rtl>ولكن الشمامسة يلقون القتال فيقاتلون دون الرهبان، وإن الرهبان دأبهم أن لا يقاتلوا</span> ('but the deacons go out to the fighting and fight, unlike the monks, whose way is not to fight'). That is a later explainer's gloss, not Abū Bakr's words, and 'armed' is the letter's own word. The letter's second source, al-Marwazī's <a class=\"bk\" href=\"https://shamela.ws/book/13156/28\" target=\"_blank\" rel=\"noopener\"><i>Musnad Abī Bakr</i> no. 21</a>, does not name deacons at all: <span lang=ar dir=rtl>وستجدون أقواما قد اتخذت الشياطين أوساط رءوسهم أفحاصا فاضربوا أعناقهم</span> ('you will find people in the middle of whose heads the devils have made hollows: strike their necks'). and Ibn ʿAbd al-Barr's own reason is <span lang=ar dir=rtl>وفيهم الرأي والمكيدة والعون</span> ('among them are counsel, scheming and assistance'), not weapons. The order is against a class, not individuals caught fighting.</p>",
+  "sources": [
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/552",
+   "Malik, al-Muwatta' (al-A'zami) 3/635-636, no. 1627 (shamela.ws/book/28107/2044)",
+   "Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (shamela.ws/book/1722/1908)",
+   "al-Bayhaqi, al-Sunan al-kubra ('Ilmiyya) 9/153, no. 18151 (shamela.ws/book/7861/20651)",
+   "al-Marwazī, Musnad Abī Bakr no. 21 (ed. al-Arnaʾūṭ; Shamela 13156)"
+  ],
+  "report": "Comparison T1 #15; Comparison T2 (الشمامسة); Audit Part B, Part 2 #7; Audit Part C, Finding 4(b)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic keeps 'armed' out of Abū Bakr's words but asserts it in fn. 25 (الشمامسة هم القسيسون المسلحون المحاربون); the English moves it inside the quotation.",
+  "verdict_line": "'Armed' added in both; the English also puts a later explainer's gloss inside Abū Bakr's words",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "armed deacons",
+    "fix": "deacons"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-226",
+   "approved_version": "C-226",
+   "apply_text": "· severity 2 · consistency · note 105 (cmp-s8d-deacons), first sentence  \n*Items: I2379*\n\n- **Problem:** 'Abū Bakr names the target by office' contradicts the note's own evidence: Mālik's version names a mark («فحصوا عن أوساط رؤوسهم من الشعر»), al-Marwazī names no office, and in al-Bayhaqī 18150 'deacons' is a narrator's gloss («يعني الشمامسة»), not Abū Bakr's word (https://shamela.ws/book/7861/20650).\n- **Now:** Abū Bakr names the target by office, not by arms; 'armed' is the letter's addition.\n- **Proposed:** Abū Bakr's words name a mark, the shaved crown, not arms; 'deacons' is a narrator's gloss (يعني الشمامسة, 'meaning the deacons'), and 'armed' is the letter's addition.",
+   "original_proposal": "**C-226** · severity 2 · consistency · note 105 (cmp-s8d-deacons), first sentence  \n*Items: I2379*\n\n- **Problem:** 'Abū Bakr names the target by office' contradicts the note's own evidence: Mālik's version names a mark («فحصوا عن أوساط رؤوسهم من الشعر»), al-Marwazī names no office, and in al-Bayhaqī 18150 'deacons' is a narrator's gloss («يعني الشمامسة»), not Abū Bakr's word (https://shamela.ws/book/7861/20650).\n- **Now:** Abū Bakr names the target by office, not by arms; 'armed' is the letter's addition.\n- **Proposed:** Abū Bakr's words name a mark, the shaved crown, not arms; 'deacons' is a narrator's gloss (يعني الشمامسة, 'meaning the deacons'), and 'armed' is the letter's addition.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0564",
+   "approved_version": "M-0564",
+   "apply_text": "See I2379.",
+   "original_proposal": "**M-0564** (I2376, verdict): See I2379.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0565",
+   "approved_version": "M-0565",
+   "apply_text": "من رؤوس النصارى = 'one of the heads of the Christians' (a dignitary), not just 'a Christian cleric'; the Muwaṭṭaʾ editor glosses the same: الشماسة وهم رؤساء النصارى. The rank matters to Ibn ʿAbd al-Barr's reason (counsel and scheming).",
+   "original_proposal": "**M-0565** (I2382, translation): من رؤوس النصارى = 'one of the heads of the Christians' (a dignitary), not just 'a Christian cleric'; the Muwaṭṭaʾ editor glosses the same: الشماسة وهم رؤساء النصارى. The rank matters to Ibn ʿAbd al-Barr's reason (counsel and scheming).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0566",
+   "approved_version": "M-0566",
+   "apply_text": "No English.",
+   "original_proposal": "**M-0566** (I2384, translation): No English.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0567",
+   "approved_version": "M-0567",
+   "apply_text": "The note grades the Mālik and Ibn Isḥāq routes but gives no grading for al-Marwazī's chain (Kawthar ibn Ḥakīm ← Nāfiʿ ← Ibn ʿUmar). Kawthar's standing was not checked in this pass.",
+   "original_proposal": "**M-0567** (I2388, symmetry): The note grades the Mālik and Ibn Isḥāq routes but gives no grading for al-Marwazī's chain (Kawthar ibn Ḥakīm ← Nāfiʿ ← Ibn ʿUmar). Kawthar's standing was not checked in this pass.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0568",
+   "approved_version": "M-0568",
+   "apply_text": "وفيهم الرأي والمكيدة والعون is Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (https://shamela.ws/book/1722/1908), not the Musnad; the sentence also begins with a lowercase 'and' after a full stop.",
+   "original_proposal": "**M-0568** (I2389, link): وفيهم الرأي والمكيدة والعون is Ibn ʿAbd al-Barr, al-Istidhkār 5/29 (https://shamela.ws/book/1722/1908), not the Musnad; the sentence also begins with a lowercase 'and' after a full stop.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0569",
+   "approved_version": "M-0569",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0569** (I2391, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0570",
+   "approved_version": "M-0570",
+   "apply_text": "No page link in sources entry.",
+   "original_proposal": "**M-0570** (I2395, link): No page link in sources entry.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

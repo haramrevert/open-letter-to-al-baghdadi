@@ -1,0 +1,70 @@
+{
+ "note": {
+  "id": "ef-origin-two-jizyas",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s10",
+  "title": "'Two kinds of jizya': not in any definition read",
+  "en": [
+   "there are two types of jizyah in Shari’ah",
+   "through a covenant and without harshness"
+  ],
+  "ar": [
+   "أما بالنسبة للجزية فهي نوعان في الشريعة",
+   "فتؤخذ منه بعهد من دون قسوة"
+  ],
+  "body": "<p><b>Splitting jizya by whether the payer attacked first is not found in the fiqh definitions read. Part of the letter's picture is real; the split is its own.</b></p><p><b>What is real.</b> The Ḥanafīs and Mālikīs distinguish jizya imposed by conquest from jizya by treaty: <span lang=ar dir=rtl>سَوَاءٌ أَكَانَ مُوجِبُهَا الْقَهْرَ ... أَوْ عَقْدَ الذِّمَّةِ الَّذِي يَنْشَأُ بِالتَّرَاضِي</span> (<a class=\"bk\" href=\"https://shamela.ws/book/11430/9047\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 15/150</a>). And al-Shāfiʿī reports that <i>ṣaghār</i> can be read as legal submission: <span lang=ar dir=rtl>الصَّغَارُ أَنْ يَجْرِيَ عَلَيْهِمْ حُكْمُ الْإِسْلَامِ</span> ('ṣaghār is that the rule of Islam is applied to them'), <a class=\"bk\" href=\"https://shamela.ws/book/1655/1042\" target=\"_blank\" rel=\"noopener\"><i>al-Umm</i> 4/186</a>.</p><p><b>What is not.</b> Al-Shāfiʿī applies that reading to every payer, and on the same page requires the jizya be paid <span lang=ar dir=rtl>صَاغِرًا</span> ('humbled'). The Ḥanbalī definition puts <i>ṣaghār</i> into every jizya and names what it replaces: <span lang=ar dir=rtl>مَالٌ يُؤْخَذُ مِنْهُمْ عَلَى وَجْهِ الصَّغَارِ كُل عَامٍ بَدَلاً عَنْ قَتْلِهِمْ وَإِقَامَتِهِمْ بِدَارِنَا</span> ('money taken from them by way of ṣaghār every year, in place of killing them and for their residence in our land'). No definition read calls it 'instead of zakat'. The other proof, al-Ṭabarī's comment, was moved from 5:13 (see the note on fn. 41).</p>",
+  "sources": [
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 15/150 (shamela.ws/book/11430/9047)",
+   "al-Shāfiʿī, al-Umm 4/186 (shamela.ws/book/1655/1042)"
+  ],
+  "report": "Audit Part E, Claim 7(c); Part F §3 (jizya), Charge 2",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a split no definition makes",
+  "basis": "Arabic «فهي نوعان في الشريعة ... من دون قسوة» and the English 'two types ... without harshness' state the same division.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-273",
+   "approved_version": "C-273.r1",
+   "apply_text": "The Ḥanafīs and Mālikīs define jizya as one levy, whether it arises from conquest or from a treaty made by consent, as the modern Kuwaiti al-Mawsūʿa al-fiqhiyya summarises them:",
+   "original_proposal": "**C-273** · severity 2 · application · note 145 (ef-origin-two-jizyas), 'What is real' paragraph  \n*Items: I3103*\n\n- **Problem:** Al-Mawsūʿa 15/150 (https://shamela.ws/book/11430/9047): the Ḥanafī and Mālikī definition is «اسم لما يؤخذ من أهل الذمة فهو عام يشمل كل جزية سواء أكان موجبها القهر ... أو عقد الذمة الذي ينشأ بالتراضي». It names one levy with two causes; it does not 'distinguish' two jizyas. The speaker is the modern Kuwaiti compilers summarising the schools, not Mālik. The same page gives al-Ḥiṣnī (Shāfiʿī): «المال المأخوذ بالتراضي ...», a definition without ṣaghār, which the note leaves out while saying the Ḥanbalī definition puts ṣaghār in every jizya.\n- **Now:** The Ḥanafīs and Mālikīs distinguish jizya imposed by conquest from jizya by treaty:\n- **Proposed:** The Ḥanafīs and Mālikīs define jizya as one levy, whether it arises from conquest or from a treaty made by consent, as the Mawsūʿa summarises them:",
+   "evidence": [
+    {
+     "text": "al-Mawsūʿa 15/150: «فعرفها الحنفية والمالكية بأنها: اسم لما يؤخذ من أهل الذمة فهو عام يشمل كل جزية سواء أكان موجبها القهر ... أو عقد الذمة الذي ينشأ بالتراضي»",
+     "url": "https://shamela.ws/book/11430/9047"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-274",
+   "approved_version": "C-274.r1",
+   "apply_text": "The Shāfiʿī al-Ḥiṣnī defines it without naming ṣaghār, as المال المأخوذ بالتراضي ('money taken by consent') for residence, for sparing their lives, or for our not fighting them (same page). The Shāfiʿīs place the ṣaghār in the payment itself and in Islamic rule over the payer (al-Shāfiʿī's opinion, Lisān 4/459), but ʿUmar's sealing of the payers' necks shows a visible humiliation (see 9:29). None of the definitions ties the jizya to who attacked first, and no definition read calls it 'instead of zakat'.",
+   "original_proposal": "**C-274** · severity 2 · symmetry · note 145 (ef-origin-two-jizyas), 'What is not' paragraph (second half of I3103)  \n*Items: I3103*\n\n- **Problem:** Same page, al-Mawsūʿa 15/150 (https://shamela.ws/book/11430/9047): «وعرفها الحصني من الشافعية بأنها: المال المأخوذ بالتراضي لإسكاننا إياهم في ديارنا، أو لحقن دمائهم ... أو لكفنا عن قتالهم». The note gives only the Ḥanbalī definition with ṣaghār. None of the definitions ties the cause to who attacked first, which is the note's real point.\n- **Now:** No definition read calls it 'instead of zakat'.\n- **Proposed:** The Shāfiʿī al-Ḥiṣnī defines it without ṣaghār, as المال المأخوذ بالتراضي ('money taken by consent') for residence, for sparing their lives, or for our not fighting them (same page). None of the definitions ties the jizya to who attacked first, and no definition read calls it 'instead of zakat'.",
+   "evidence": [
+    {
+     "text": "al-Mawsūʿa 15/150: «وعرفها الحصني من الشافعية بأنها: المال المأخوذ بالتراضي لإسكاننا إياهم في ديارنا، أو لحقن دمائهم ... أو لكفنا عن قتالهم ... وعرفها الحنابلة بأنها: مال يؤخذ منهم على وجه الصغار»",
+     "url": "https://shamela.ws/book/11430/9047"
+    },
+    {
+     "text": "Ibn Abī Shayba 34822: «وكان عمر يختم أهل الجزية في أعناقهم» (editor: صحيح)",
+     "url": "https://shamela.ws/book/333/39978"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0739",
+   "approved_version": "M-0739",
+   "apply_text": "Ḥanbalī definition quoted from al-Mawsūʿa 15/150 (compilers citing the Ḥanbalī sources); no link at the quote.",
+   "original_proposal": "**M-0739** (I3108, link): Ḥanbalī definition quoted from al-Mawsūʿa 15/150 (compilers citing the Ḥanbalī sources); no link at the quote.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

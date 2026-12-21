@@ -1,0 +1,27 @@
+[
+ {
+  "id": "M-0237",
+  "status": "applied",
+  "detail": "Translation made literal ('in Islam there is no emigration, necessarily, after the Prophet'); the added 'an obligation' dropped. The hedge reading is kept, as C-137.r1 requires."
+ },
+ {
+  "id": "C-137",
+  "status": "applied",
+  "detail": "Revision r1: verdict_line replaced; body sentence added on the Arabic body quoting only «لا هجرة بعد الفتح» (al-Mughnī 9/294). The ef-origin-hijra part of C-137.r1 belongs to that note's package and is not applied here."
+ },
+ {
+  "id": "M-0236",
+  "status": "conflict",
+  "detail": "Not applied: it would mark 'hedged' as only one reading, but the later revision C-137.r1 keeps 'the Arabic summary hedges («بالضرورة»)'. Revision wins."
+ },
+ {
+  "id": "M-0235",
+  "status": "conflict",
+  "detail": "Redline kept as 'does not necessarily require emigration': M-0235's ambiguity-keeping alternative rests on the 'by necessity' reading that C-137.r1 dropped. Revision wins."
+ },
+ {
+  "id": "M-0238",
+  "status": "applied",
+  "detail": "al-Mughnī source rendered as an https link."
+ }
+]

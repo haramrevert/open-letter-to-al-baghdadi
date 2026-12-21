@@ -1,0 +1,103 @@
+{
+ "note": {
+  "id": "es-20-graves",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 20: the body admits the dispute; the summary removes it",
+  "en": [
+   "graves and shrines"
+  ],
+  "ar": [
+   "تدمير قبور الأنبياء"
+  ],
+  "body": "<p><b>Overstated. The body admits that scholars disagree and narrows the ban to blowing up graves and disinterring bodies, which the schools do forbid; the summary drops both and bans destroying shrines, which the Shāfiʿī manual orders demolished in public cemeteries.</b></p><p>Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/536\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 2/136</a>: <span lang=ar dir=rtl>ويكره تجصيص القبر، والكتابة، والبناء عليه. ولو بني عليه، هدم إن كانت المقبرة مسبلة</span> ('plastering a grave, writing on it and building on it are disliked; if something is built on it, it is demolished if the cemetery is public endowment'). Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/826\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 2/378</a>: <span lang=ar dir=rtl>وَيُكْرَهُ الْبِنَاءُ عَلَى الْقَبْرِ</span> ('building on a grave is disliked'). On disinterment the letter is right. Al-Ḥaṣkafī, <a class=\"bk\" href=\"https://shamela.ws/book/21613/894\" target=\"_blank\" rel=\"noopener\"><i>al-Durr al-mukhtār</i> 2/238</a>: <span lang=ar dir=rtl>(وَلَا يُخْرَجُ مِنْهُ) بَعْدَ إهَالَةِ التُّرَابِ (إلَّا) لِحَقِّ آدَمِيٍّ</span> ('he is not taken out of it once the earth has been heaped over him, except for a human's right').</p><p>The nearest support for keeping such buildings is Ḥanafī. The <a class=\"bk\" href=\"https://shamela.ws/book/21613/893\" target=\"_blank\" rel=\"noopener\"><i>Durr</i> (2/237)</a> reports <span lang=ar dir=rtl>وقيل: لا بأس به، وهو المختار</span> ('it was said: there is no harm in it, and that is the chosen view'). Ibn ʿĀbidīn, on the same page, says that this 'chosen view' belongs to coating the grave with mud, and <span lang=ar dir=rtl>وأما البناء عليه فلم أر من اختار جوازه</span> ('as for building on it, I have seen no one who chose to permit it'). The two summaries match. See also the notes on §20.</p><p><b>Mohammed's own record.</b> Against the summary's shrines; silent on disinterment. ʿAlī sent a man on the task he says Mohammed had sent him on: <span lang=ar dir=rtl>أَنْ لَا تَدَعَ تِمْثَالًا إِلَّا طَمَسْتَهُ. وَلَا قَبْرًا مُشْرِفًا إِلَّا سَوَّيْتَهُ</span> ('leave no image without effacing it and no raised grave without levelling it'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/2175\" target=\"_blank\" rel=\"noopener\">Muslim no. 969</a>. In his last illness Mohammed said <span lang=ar dir=rtl>لَعْنَةُ اللهِ عَلَى الْيَهُودِ وَالنَّصَارَى؛ اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ</span> ('God curse the Jews and Christians: they made the graves of their prophets places of worship'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/734\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 435</a>; and ʿĀʾisha says his own grave was kept enclosed because <span lang=ar dir=rtl>خَشِيَ، أَوْ خُشِيَ، أَنْ يُتَّخَذَ مَسْجِدًا</span> ('he feared, or it was feared, that it would be made a place of worship'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/2236\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1390</a>. All are sound by their compilers' grading. The curse names prophets' graves, the class the letter exempts. No act of his touches the disinterring of remains.</p>",
+  "sources": [
+   "al-Nawawī, Rawḍat al-ṭālibīn 2/136 (OpenITI Shamela0000499)",
+   "Ibn Qudāma, al-Mughnī 2/378 (shamela.ws/book/8463/826)",
+   "al-Ḥaṣkafī, al-Durr al-mukhtār, with Ibn ʿĀbidīn, Radd al-muḥtār 2/237-238 (shamela.ws/book/21613/893, /894)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 20; executive-summary/review-executive-summary.md, point 20 (confirmed)",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام تدمير قبور الأنبياء والصحابة ومقاماتهم» protects shrines as the English does, without the body's admission of disagreement.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-118",
+   "approved_version": "C-118",
+   "apply_text": "· severity 2 · application · Point 20: the body admits the dispute; the summary removes it (es-20-graves, note 38); the same Ibn ʿĀbidīn quote is in rd-graves-exemption  \n*Items: I0972, I0974*\n\n- **Problem:** Radd al-muḥtār 2/237 (https://shamela.ws/book/21613/893), just before the quoted line: «وفي الأحكام عن جامع الفتاوى: وقيل لا يكره البناء إذا كان الميت من المشايخ والعلماء والسادات اهـ قلت: لكن هذا في غير المقابر المسبلة». Ibn ʿĀbidīn also grades building: «يحرم لو للزينة، ويكره لو للإحكام بعد الدفن». Quoting only «فلم أر من اختار جوازه» makes the Ḥanafī record look more one-sided than the page. (Ibn ʿĀbidīn limits the report to non-endowed land; he does not endorse it.)\n- **Now:** ('as for building on it, I have seen no one who chose to permit it').\n- **Proposed:** ('as for building on it, I have seen no one who chose to permit it'). But on the same page he relays from Jāmiʿ al-fatāwā «وقيل لا يكره البناء إذا كان الميت من المشايخ والعلماء والسادات» ('it was said that building is not disliked when the dead person is one of the shaykhs, scholars and sayyids'), and limits it to land that is not a public cemetery («لكن هذا في غير المقابر المسبلة»). This weak, reported view is the nearest the schools come to the summary.",
+   "original_proposal": "**C-118** · severity 2 · application · Point 20: the body admits the dispute; the summary removes it (es-20-graves, note 38); the same Ibn ʿĀbidīn quote is in rd-graves-exemption  \n*Items: I0972, I0974*\n\n- **Problem:** Radd al-muḥtār 2/237 (https://shamela.ws/book/21613/893), just before the quoted line: «وفي الأحكام عن جامع الفتاوى: وقيل لا يكره البناء إذا كان الميت من المشايخ والعلماء والسادات اهـ قلت: لكن هذا في غير المقابر المسبلة». Ibn ʿĀbidīn also grades building: «يحرم لو للزينة، ويكره لو للإحكام بعد الدفن». Quoting only «فلم أر من اختار جوازه» makes the Ḥanafī record look more one-sided than the page. (Ibn ʿĀbidīn limits the report to non-endowed land; he does not endorse it.)\n- **Now:** ('as for building on it, I have seen no one who chose to permit it').\n- **Proposed:** ('as for building on it, I have seen no one who chose to permit it'). But on the same page he relays from Jāmiʿ al-fatāwā «وقيل لا يكره البناء إذا كان الميت من المشايخ والعلماء والسادات» ('it was said that building is not disliked when the dead person is one of the shaykhs, scholars and sayyids'), and limits it to land that is not a public cemetery («لكن هذا في غير المقابر المسبلة»). This weak, reported view is the nearest the schools come to the summary.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-119",
+   "approved_version": "C-119",
+   "apply_text": "· severity 2 · application · es-20-graves (note 38), Muslim no. 969  \n*Items: I0980*\n\n- **Problem:** Quote exact (https://shamela.ws/book/1727/2175). But al-Nawawī reads «سويته» as lowering the mound to the sunna height, not razing: «فيه أن السنة أن القبر لا يرفع على الأرض رفعا كثيرا ولا يسنم بل يرفع نحو شبر ويسطح» (Sharḥ Muslim 7/36, https://shamela.ws/book/1711/1447). The hadith on buildings is the next one, Muslim no. 970 (https://shamela.ws/book/1727/2177). 'A man' is the narrator Abū l-Hayyāj al-Asadī.\n- **Now:** Muslim no. 969.\n- **Proposed:** Muslim no. 969 (al-Nawawī: levelling means lowering the mound to about a span, Sharḥ Muslim 7/36, https://shamela.ws/book/1711/1447). On buildings, Muslim no. 970: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُجَصَّصَ الْقَبْرُ. وَأَنْ يُقْعَدَ عَلَيْهِ. وَأَنْ يُبْنَى عَلَيْهِ ('he forbade that a grave be plastered, sat on, or built on'), https://shamela.ws/book/1727/2177. [Also: 'ʿAlī sent a man' → 'ʿAlī sent Abū l-Hayyāj al-Asadī'.]",
+   "original_proposal": "**C-119** · severity 2 · application · es-20-graves (note 38), Muslim no. 969  \n*Items: I0980*\n\n- **Problem:** Quote exact (https://shamela.ws/book/1727/2175). But al-Nawawī reads «سويته» as lowering the mound to the sunna height, not razing: «فيه أن السنة أن القبر لا يرفع على الأرض رفعا كثيرا ولا يسنم بل يرفع نحو شبر ويسطح» (Sharḥ Muslim 7/36, https://shamela.ws/book/1711/1447). The hadith on buildings is the next one, Muslim no. 970 (https://shamela.ws/book/1727/2177). 'A man' is the narrator Abū l-Hayyāj al-Asadī.\n- **Now:** Muslim no. 969.\n- **Proposed:** Muslim no. 969 (al-Nawawī: levelling means lowering the mound to about a span, Sharḥ Muslim 7/36, https://shamela.ws/book/1711/1447). On buildings, Muslim no. 970: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُجَصَّصَ الْقَبْرُ. وَأَنْ يُقْعَدَ عَلَيْهِ. وَأَنْ يُبْنَى عَلَيْهِ ('he forbade that a grave be plastered, sat on, or built on'), https://shamela.ws/book/1727/2177. [Also: 'ʿAlī sent a man' → 'ʿAlī sent Abū l-Hayyāj al-Asadī'.]",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0176",
+   "approved_version": "M-0176",
+   "apply_text": "'which the Shāfiʿī manual orders demolished in public cemeteries' is right but the Rawḍa sentence continues وإن كان القبر في ملكه، فلا ('and if the grave is on his own property, not'), and the quote is cut there without ellipsis (Rawḍa 2/136, https://shamela.ws/book/499/536). Many shrines stand in endowed cemeteries, so the point holds, but the exception should be visible because it is what separates the Shāfiʿī rule from ISIS's demolition of every structure.",
+   "original_proposal": "**M-0176** (I0967, application): 'which the Shāfiʿī manual orders demolished in public cemeteries' is right but the Rawḍa sentence continues وإن كان القبر في ملكه، فلا ('and if the grave is on his own property, not'), and the quote is cut there without ellipsis (Rawḍa 2/136, https://shamela.ws/book/499/536). Many shrines stand in endowed cemeteries, so the point holds, but the exception should be visible because it is what separates the Shāfiʿī rule from ISIS's demolition of every structure.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0177",
+   "approved_version": "M-0177",
+   "apply_text": "Same as I0967 (quotation stops before the private-land exception).",
+   "original_proposal": "**M-0177** (I0968, application): Same as I0967 (quotation stops before the private-land exception).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0178",
+   "approved_version": "M-0178",
+   "apply_text": "Verified (al-Bukhārī 435-436, https://shamela.ws/book/1681/734). Only the Fatḥ/Sulṭāniyya number is printed; al-Bughā numbering is 425-426. The narrators add يحذر ما صنعوا ('he was warning against what they did').",
+   "original_proposal": "**M-0178** (I0981, link): Verified (al-Bukhārī 435-436, https://shamela.ws/book/1681/734). Only the Fatḥ/Sulṭāniyya number is printed; al-Bughā numbering is 425-426. The narrators add يحذر ما صنعوا ('he was warning against what they did').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0179",
+   "approved_version": "M-0179",
+   "apply_text": "'his own grave was kept enclosed' paraphrases لولا ذلك أبرز قبره ('but for that, his grave would have been set out in the open'). Acceptable sense; a closer rendering avoids implying a building was put up for the purpose.",
+   "original_proposal": "**M-0179** (I0982, translation): 'his own grave was kept enclosed' paraphrases لولا ذلك أبرز قبره ('but for that, his grave would have been set out in the open'). Acceptable sense; a closer rendering avoids implying a building was put up for the purpose.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0180",
+   "approved_version": "M-0180",
+   "apply_text": "Printed as 'OpenITI Shamela0000499' with no page link; the page is on Shamela.",
+   "original_proposal": "**M-0180** (I0986, link): Printed as 'OpenITI Shamela0000499' with no page link; the page is on Shamela.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0181",
+   "approved_version": "M-0181",
+   "apply_text": "Link without https://.",
+   "original_proposal": "**M-0181** (I0987, link): Link without https://.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0182",
+   "approved_version": "M-0182",
+   "apply_text": "Links without https://; second printed '/894'.",
+   "original_proposal": "**M-0182** (I0988, link): Links without https://; second printed '/894'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

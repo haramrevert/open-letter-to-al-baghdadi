@@ -1,0 +1,76 @@
+{
+ "note": {
+  "id": "cmp-s7-ittifaq",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s7",
+  "title": "Arabic claims scholarly agreement the English drops",
+  "en": [
+   "What you have done is unquestionably forbidden (haraam)."
+  ],
+  "ar": [
+   "وما فعلتموه حرام بالاتفاق"
+  ],
+  "body": "<p>The Arabic makes a consensus claim the English leaves out. <span lang=ar dir=rtl>حرام بالاتفاق</span> means \"forbidden <i>by the agreement</i> [of the scholars]\" (ittifaq). The English \"unquestionably forbidden\" is only emphasis.</p><p>The Arabic claim is the stronger one and it is unsupported. The letter's own definition of an envoy is \"people who are sent from one group of people to another\" for reconciliation or to deliver a message. Foley, Sotloff and Haines were kidnapped; nobody sent them to ISIS. The classical rule that envoys are not killed (Ibn Mas'ud's report, which the letter quotes correctly) does not by itself reach them, and no scholarly agreement that it does is cited.</p><p>The word chosen is the modest one. Al-Kafawī: <span lang=ar dir=rtl>وَالْإِجْمَاع: اتِّفَاق جَمِيع الْعلمَاء، والاتفاق: اتِّفَاق معظمهم وَأَكْثَرهم</span> ('<i>ijmāʿ</i> is the agreement of all the scholars; <i>ittifāq</i>, the agreement of most of them'), <a class=\"bk\" href=\"https://shamela.ws/book/7037/28\" target=\"_blank\" rel=\"noopener\"><i>al-Kulliyyāt</i> p. 42</a>. Even in that weaker sense the claim holds only for killing an envoy on his mission, where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats (<a class=\"bk\" href=\"https://shamela.ws/book/11430/23896\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 37/179</a>). No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys.</p>",
+  "sources": [
+   "Letter §7 (AR p. 10)",
+   "al-Kafawī, al-Kulliyyāt p. 42 (shamela.ws/book/7037/28)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 37/179 (shamela.ws/book/11430/23896)"
+  ],
+  "report": "Comparison T1 #11",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "basis": "The Arabic claims حرام بالاتفاق, a scholarly agreement it never shows; the English 'unquestionably forbidden' is only emphasis.",
+  "verdict_line": "Wrong in the Arabic only: unsupported «بالاتفاق»",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-177",
+   "approved_version": "C-177",
+   "apply_text": "· severity 2 · consistency · note 82 (cmp-s7-ittifaq), first and third paragraphs  \n*Items: I1797, I1800*\n\n- **Problem:** The note first calls «حرام بالاتفاق» 'a consensus claim', then argues from al-Kafawī that ittifāq is the weaker word ('agreement of most'). Al-Kafawī's split is one technical usage; on the same page (al-Kulliyyāt p. 42, https://shamela.ws/book/7037/28) he gives the lexical sense of إجماع as plain اتفاق («أجمع القوم على كذا: إذا اتفقوا»), and Ibn Ḥazm states consensus with «اتفقوا», hedging where unsure: «واتفقوا فيما نعلم ... ولا نقطع على انه إجماع» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). The two framings should be reconciled.\n- **Now:** The Arabic makes a consensus claim the English leaves out. | The word chosen is the modest one. Al-Kafawī:\n- **Proposed:** The Arabic claims scholarly agreement, which the English leaves out. | The word may be the modest one. Al-Kafawī: (quotation unchanged) ... al-Kulliyyāt p. 42. But the usage is not fixed: on the same page al-Kafawī gives the lexical sense of إجماع as plain اتفاق, and Ibn Ḥazm states his consensus claims with اتفقوا, adding ولا نقطع على انه إجماع ('we do not affirm that it is a consensus') where he is unsure (Marātib al-ijmāʿ p. 114). Read either way, the claim is unsupported. Add source: Ibn Ḥazm, Marātib al-ijmāʿ p. 114 (shamela.ws/book/12446/109).",
+   "original_proposal": "**C-177** · severity 2 · consistency · note 82 (cmp-s7-ittifaq), first and third paragraphs  \n*Items: I1797, I1800*\n\n- **Problem:** The note first calls «حرام بالاتفاق» 'a consensus claim', then argues from al-Kafawī that ittifāq is the weaker word ('agreement of most'). Al-Kafawī's split is one technical usage; on the same page (al-Kulliyyāt p. 42, https://shamela.ws/book/7037/28) he gives the lexical sense of إجماع as plain اتفاق («أجمع القوم على كذا: إذا اتفقوا»), and Ibn Ḥazm states consensus with «اتفقوا», hedging where unsure: «واتفقوا فيما نعلم ... ولا نقطع على انه إجماع» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). The two framings should be reconciled.\n- **Now:** The Arabic makes a consensus claim the English leaves out. | The word chosen is the modest one. Al-Kafawī:\n- **Proposed:** The Arabic claims scholarly agreement, which the English leaves out. | The word may be the modest one. Al-Kafawī: (quotation unchanged) ... al-Kulliyyāt p. 42. But the usage is not fixed: on the same page al-Kafawī gives the lexical sense of إجماع as plain اتفاق, and Ibn Ḥazm states his consensus claims with اتفقوا, adding ولا نقطع على انه إجماع ('we do not affirm that it is a consensus') where he is unsure (Marātib al-ijmāʿ p. 114). Read either way, the claim is unsupported. Add source: Ibn Ḥazm, Marātib al-ijmāʿ p. 114 (shamela.ws/book/12446/109).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-178",
+   "approved_version": "C-178",
+   "apply_text": "· severity 2 · application · note 82 (cmp-s7-ittifaq), third paragraph  \n*Items: I1813*\n\n- **Problem:** al-Mawsūʿa al-fiqhiyya 37/179 (https://shamela.ws/book/11430/23896) reports al-Rūyānī's تفصيل and then says «إلا أن المعتمد عند الشافعية الأول» (the school's relied-upon view is that the envoy is safe). The note calls it 'a single Shāfiʿī dissent' without saying the school rejects it. The Mawsūʿa's source is Rawḍat al-ṭālibīn (al-Nawawī reporting al-Rūyānī).\n- **Now:** where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats (al-Mawsūʿa al-fiqhiyya 37/179).\n- **Proposed:** where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats, which the Shāfiʿī school's relied-upon view rejects (al-Mawsūʿa al-fiqhiyya 37/179).",
+   "original_proposal": "**C-178** · severity 2 · application · note 82 (cmp-s7-ittifaq), third paragraph  \n*Items: I1813*\n\n- **Problem:** al-Mawsūʿa al-fiqhiyya 37/179 (https://shamela.ws/book/11430/23896) reports al-Rūyānī's تفصيل and then says «إلا أن المعتمد عند الشافعية الأول» (the school's relied-upon view is that the envoy is safe). The note calls it 'a single Shāfiʿī dissent' without saying the school rejects it. The Mawsūʿa's source is Rawḍat al-ṭālibīn (al-Nawawī reporting al-Rūyānī).\n- **Now:** where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats (al-Mawsūʿa al-fiqhiyya 37/179).\n- **Proposed:** where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats, which the Shāfiʿī school's relied-upon view rejects (al-Mawsūʿa al-fiqhiyya 37/179).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-179",
+   "approved_version": "C-179",
+   "apply_text": "· severity 2 · other · note 82 (cmp-s7-ittifaq), last sentence  \n*Items: I1814*\n\n- **Problem:** The same Mawsūʿa page (37/179) treats an envoy without protection 'like a captive' («ويتخير الإمام فيه بين الخصال الأربع كأسير، أي القتل، أو الاسترقاق، أو المن عليه، أو المفاداة»). Ibn Ḥazm lists the fate of captives from the People of the Book under disagreement, not agreement: «واتفقوا أن للامام أن يقسم الكتابيين من الاسرى ويخمسهم واختلفوا في قتلهم وفدائهم واطلاقهم» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). So for kidnapped Westerners held as captives there is no agreement that killing them is forbidden. Agent 3 left out that Ibn Ḥazm's sentence is about Kitābī captives.\n- **Now:** No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys.\n- **Proposed:** No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys. Treated as captives rather than envoys, they fall under a rule that is disputed, not agreed: Ibn Ḥazm lists the killing, ransom or release of captives from the People of the Book as a matter of disagreement (واختلفوا في قتلهم وفدائهم واطلاقهم, 'they disagreed on killing them, ransoming them and releasing them'), Marātib al-ijmāʿ p. 114.",
+   "original_proposal": "**C-179** · severity 2 · other · note 82 (cmp-s7-ittifaq), last sentence  \n*Items: I1814*\n\n- **Problem:** The same Mawsūʿa page (37/179) treats an envoy without protection 'like a captive' («ويتخير الإمام فيه بين الخصال الأربع كأسير، أي القتل، أو الاسترقاق، أو المن عليه، أو المفاداة»). Ibn Ḥazm lists the fate of captives from the People of the Book under disagreement, not agreement: «واتفقوا أن للامام أن يقسم الكتابيين من الاسرى ويخمسهم واختلفوا في قتلهم وفدائهم واطلاقهم» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). So for kidnapped Westerners held as captives there is no agreement that killing them is forbidden. Agent 3 left out that Ibn Ḥazm's sentence is about Kitābī captives.\n- **Now:** No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys.\n- **Proposed:** No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys. Treated as captives rather than envoys, they fall under a rule that is disputed, not agreed: Ibn Ḥazm lists the killing, ransom or release of captives from the People of the Book as a matter of disagreement (واختلفوا في قتلهم وفدائهم واطلاقهم, 'they disagreed on killing them, ransoming them and releasing them'), Marātib al-ijmāʿ p. 114.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0419",
+   "approved_version": "M-0419",
+   "apply_text": "Factual claim about the kidnappings has no source.",
+   "original_proposal": "**M-0419** (I1807, link): Factual claim about the kidnappings has no source.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0420",
+   "approved_version": "M-0420.r1",
+   "apply_text": "In note 82 add: '(Ibn Masʿūd himself later had Ibn al-Nawwāḥa beheaded once he was no longer an envoy; see the note on the envoys' sequel.)'",
+   "original_proposal": "**M-0420** (I1808, application): Ibn Masʿūd himself later had Ibn al-Nawwāḥa beheaded once he was no longer an envoy: «لولا أنك رسول لضربت عنقك، فأنت اليوم لست برسول» (Abū Dāwūd no. 2762, https://shamela.ws/book/1726/3789; al-Albānī: ṣaḥīḥ). This supports the note's 'on his mission' limit and is worth citing.",
+   "evidence": [
+    {
+     "text": "Abū Dāwūd 2762",
+     "url": "https://shamela.ws/book/1726/3789"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

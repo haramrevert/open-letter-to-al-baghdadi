@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-women-rib",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s14",
+  "title": "'Treat women well': the reason given in the hadith is cut",
+  "en": [
+   "Treat women well",
+   "and by Muslim in Kitab al-Rida’, no. 1468"
+  ],
+  "ar": [
+   "استوصوا بالنساء خيراً"
+  ],
+  "body": "<p>The command is real, but the hadith's own reason is left out. <a class=\"bk\" href=\"https://shamela.ws/book/735/7837\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 5186</a>: <span lang=ar dir=rtl>وَاسْتَوْصُوا بِالنِّسَاءِ خَيْرًا، فَإِنَّهُنَّ خُلِقْنَ مِنْ ضِلَعٍ، وَإِنَّ أَعْوَجَ شَيْءٍ فِي الضِّلَعِ أَعْلَاهُ، فَإِنْ ذَهَبْتَ تُقِيمُهُ كَسَرْتَهُ، وَإِنْ تَرَكْتَهُ لَمْ يَزَلْ أَعْوَجَ، فَاسْتَوْصُوا بِالنِّسَاءِ خَيْرًا</span> ('treat women well, for they were created from a rib, and the most crooked part of the rib is its top; if you try to straighten it you break it, and if you leave it, it stays crooked; so treat women well'). <span lang=ar dir=rtl>استوصوا</span> means 'accept my charge', 'take my counsel' to treat women well (Ibn Ḥajar notes <span lang=ar dir=rtl>الوصاة</span> as a variant of <span lang=ar dir=rtl>الوصية</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1673/5342\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 9/253</a>); 'treat women well' is a fair idiomatic rendering.</p><p><a class=\"bk\" href=\"https://shamela.ws/book/1727/3574\" target=\"_blank\" rel=\"noopener\">Muslim no. 1468</a> (the version numbered 60 under it) has the same command with the same rib clause. The version numbered 59 under the same number, <a class=\"bk\" href=\"https://shamela.ws/book/1727/3573\" target=\"_blank\" rel=\"noopener\">Muslim no. 1468 (59)</a>, has no 'treat women well' command at all: <span lang=ar dir=rtl>إِنَّ الْمَرْأَةَ خُلِقَتْ مِنْ ضِلَعٍ. لَنْ تَسْتَقِيمَ لَكَ عَلَى طَرِيقَةٍ. فَإِنِ اسْتَمْتَعْتَ بِهَا اسْتَمْتَعْتَ بِهَا وَبِهَا عِوَجٌ. وَإِنْ ذَهَبْتَ تُقِيمُهَا كَسَرْتَهَا. وَكَسْرُهَا طَلَاقُهَا</span> ('woman was created from a rib; she will not keep straight for you on any one course. If you enjoy her, you enjoy her with her crookedness; if you try to straighten her you break her, and breaking her is divorcing her').</p><p>Best defence: the crooked-rib clause is given as the reason for forbearance. But it states women's inherent crookedness. Ibn Ḥajar reads it so, «<span lang=ar dir=rtl>وأنها عوجاء مثله لكون أصلها منه</span>» ('and that she is crooked like it, since her origin is from it'), and offers as one option that the 'top' points to her being created from the most crooked part, «<span lang=ar dir=rtl>مبالغة في إثبات هذه الصفة لهن</span>» ('to stress that this trait is theirs'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/5342\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 9/253</a>. Quoting the command without it changes what the reader learns about the source.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/735/7837\">al-Bukhārī no. 5186 (al-Bughā 4890)</a>",
+   "Muslim no. 1468: <a href=\"https://shamela.ws/book/1727/3573\">version 59</a>, <a href=\"https://shamela.ws/book/1727/3574\">version 60</a>",
+   "<a href=\"https://shamela.ws/book/1673/5342\">Ibn Ḥajar, Fatḥ al-bārī 9/253</a>"
+  ],
+  "report": "Audit Part D2, Finding F4",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Cut in both versions: the rib clause is left out",
+  "basis": "The Arabic quotes only استوصوا بالنساء خيراً with the same two references (both correct) as the English.",
+  "redline": []
+ }
+}

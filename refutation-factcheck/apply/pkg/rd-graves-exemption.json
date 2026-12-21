@@ -1,0 +1,101 @@
+{
+ "note": {
+  "id": "rd-graves-exemption",
+  "cat": "false",
+  "severity": 2,
+  "section": "s20",
+  "title": "No exemption for prophets' or Companions' graves in the levelling hadiths",
+  "en": [
+   "even if what he said were true, it does not apply to the graves of Prophets or Companions"
+  ],
+  "ar": [
+   "إن كان كلامكم صحيحاً فهو لا يعني قبور الأنبياء والصحابة"
+  ],
+  "body": "<p>Unsupported by the hadiths, and only a reported Ḥanafī view comes near it. The same chapter of Muslim shows a Companion levelling a comrade's grave on Mohammed's command, with no exemption. <a class=\"bk\" href=\"https://shamela.ws/book/1727/2174\" target=\"_blank\" rel=\"noopener\">Muslim no. 968</a>, 'the command to level graves': <span lang=ar dir=rtl>فَأَمَرَ فَضَالَةُ بْنُ عُبَيْدٍ بِقَبْرِهِ فَسُوِّيَ. ثُمّ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وسلم يأمر بتسويتها</span> ('Faḍāla ibn ʿUbayd ordered his grave levelled, and it was levelled. Then he said: I heard the Messenger of God command that they be levelled').</p><p>Al-Nawawī on these hadiths: <span lang=ar dir=rtl>فِيهِ أَنَّ السُّنَّةَ أَنَّ الْقَبْرَ لَا يُرْفَعُ عَلَى الْأَرْضِ رَفْعًا كَثِيرًا</span> ('it shows that the Sunna is that a grave is not raised much above the ground'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/1447\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 7/36</a>, and names no exemption. Jābir, <a class=\"bk\" href=\"https://shamela.ws/book/1727/2177\" target=\"_blank\" rel=\"noopener\">Muslim no. 970</a>: Mohammed forbade <span lang=ar dir=rtl>أَنْ يُجَصَّصَ الْقَبْرُ ... وَأَنْ يُبْنَى عَلَيْهِ</span> ('that a grave be plastered ... or built upon').</p><p>No school read exempts prophets or Companions by name. The nearest is Ḥanafī. Al-Ḥaṣkafī, <a class=\"bk\" href=\"https://shamela.ws/book/21613/893\" target=\"_blank\" rel=\"noopener\"><i>al-Durr al-mukhtār</i> 2/237</a>, says no building is raised over a grave, then <span lang=ar dir=rtl>وقيل: لا بأس به، وهو المختار</span> ('it was said: there is no harm in it, and that is the chosen view'). Ibn ʿĀbidīn's gloss on the same page reports from <i>Jāmiʿ al-fatāwā</i> <span lang=ar dir=rtl>وقيل لا يكره البناء إذا كان الميت من المشايخ والعلماء والسادات</span> ('it was said: building is not disliked if the deceased is one of the shaykhs, scholars and sayyids') and limits it: <span lang=ar dir=rtl>لكن هذا في غير المقابر المسبلة</span> ('but this is outside public cemeteries'). He also says the 'chosen view' belongs to coating the grave with mud, not to building: <span lang=ar dir=rtl>وأما البناء عليه فلم أر من اختار جوازه</span> ('as for building on it, I have seen no one who chose to permit it'). So a status-based exemption exists as a reported Ḥanafī view, for the graves of scholars and sayyids outside public cemeteries. The letter does not cite it.</p><p>Best defence: blowing up graves and disinterring bodies is a different question from levelling a mound, and these texts do not order disinterment. The letter blurs the two.</p>",
+  "sources": [
+   "Muslim no. 968 (shamela.ws/book/1727/2174)",
+   "al-Nawawī, Sharḥ Muslim 7/36 (shamela.ws/book/1711/1447)",
+   "Muslim no. 970 (shamela.ws/book/1727/2177)",
+   "al-Ḥaṣkafī, al-Durr al-mukhtār, with Ibn ʿĀbidīn, Radd al-muḥtār 2/237 (https://shamela.ws/book/21613/893)"
+  ],
+  "report": "Audit Part D2, Finding F7 (Evidence 1)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: the hadiths exempt no grave; only a reported Ḥanafī view spares scholars' graves",
+  "basis": "The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no source; the nearest support is a Ḥanafī «وقيل» for shaykhs, scholars and sayyids outside public cemeteries (Radd al-muḥtār 2/237).",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-331",
+   "approved_version": "C-331",
+   "apply_text": "· severity 2 · verdict · Note rd-graves-exemption (s20), verdict basis and first sentence  \n*Items: I3842, I3843*\n\n- **Problem:** 'With no source' ignores the argument the letter gives in the same sentence: بدليل أن الصحابة أجمعوا على دفن رسول الله ﷺ في بنيان ملاصق للمسجد، وكذلك صاحبيه أبي بكر وعمر (§20, AR p. 23). It cites no text or scholar, but it does give a ground, which note aud-f11-burial answers. The note also does not quote the hadith the letter is answering, Muslim no. 969 (ʿAlī): ولا قبرا مشرفا إلا سويته (https://shamela.ws/book/1727/2175).\n- **Now:** Basis: The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no source; Body: Unsupported by the hadiths, and only a reported Ḥanafī view comes near it.\n- **Proposed:** Basis: The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no text or scholar cited, only the argument from the Companions' burial of Mohammed, Abū Bakr and ʿUmar in a building beside the mosque (answered in the note on the room burial); Body: Unsupported by the hadiths, which give no exception (Muslim no. 969, the hadith the letter is answering: ولا قبرا مشرفا إلا سويته, 'nor a raised grave without levelling it', https://shamela.ws/book/1727/2175), and only a reported Ḥanafī view comes near it.",
+   "original_proposal": "**C-331** · severity 2 · verdict · Note rd-graves-exemption (s20), verdict basis and first sentence  \n*Items: I3842, I3843*\n\n- **Problem:** 'With no source' ignores the argument the letter gives in the same sentence: بدليل أن الصحابة أجمعوا على دفن رسول الله ﷺ في بنيان ملاصق للمسجد، وكذلك صاحبيه أبي بكر وعمر (§20, AR p. 23). It cites no text or scholar, but it does give a ground, which note aud-f11-burial answers. The note also does not quote the hadith the letter is answering, Muslim no. 969 (ʿAlī): ولا قبرا مشرفا إلا سويته (https://shamela.ws/book/1727/2175).\n- **Now:** Basis: The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no source; Body: Unsupported by the hadiths, and only a reported Ḥanafī view comes near it.\n- **Proposed:** Basis: The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no text or scholar cited, only the argument from the Companions' burial of Mohammed, Abū Bakr and ʿUmar in a building beside the mosque (answered in the note on the room burial); Body: Unsupported by the hadiths, which give no exception (Muslim no. 969, the hadith the letter is answering: ولا قبرا مشرفا إلا سويته, 'nor a raised grave without levelling it', https://shamela.ws/book/1727/2175), and only a reported Ḥanafī view comes near it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-332",
+   "approved_version": "C-332",
+   "apply_text": "· severity 2 · application · Note rd-graves-exemption (s20), quote of al-Nawawī, Sharḥ Muslim 7/36  \n*Items: I3849*\n\n- **Problem:** The quote stops before al-Nawawī says what levelling means (7/36, https://shamela.ws/book/1711/1447): ولا يسنم بل يرفع نحو شبر ويسطح وهذا مذهب الشافعي ومن وافقه ونقل القاضي عياض عن أكثر العلماء أن الأفضل عندهم تسنيمها وهو مذهب مالك. So 'levelling' is raising about a span with a flat top, the Shāfiʿī view, not flattening to the ground; most scholars, per ʿIyāḍ, prefer a humped grave.\n- **Now:** ('it shows that the Sunna is that a grave is not raised much above the ground'), Sharḥ Muslim 7/36, and names no exemption.\n- **Proposed:** ('it shows that the Sunna is that a grave is not raised much above the ground'); it is raised about a span and flattened on top, which he calls the Shāfiʿī view, while most scholars, as al-Qāḍī ʿIyāḍ reports, prefer a humped grave (Mālik's view), Sharḥ Muslim 7/36. He names no exemption.",
+   "original_proposal": "**C-332** · severity 2 · application · Note rd-graves-exemption (s20), quote of al-Nawawī, Sharḥ Muslim 7/36  \n*Items: I3849*\n\n- **Problem:** The quote stops before al-Nawawī says what levelling means (7/36, https://shamela.ws/book/1711/1447): ولا يسنم بل يرفع نحو شبر ويسطح وهذا مذهب الشافعي ومن وافقه ونقل القاضي عياض عن أكثر العلماء أن الأفضل عندهم تسنيمها وهو مذهب مالك. So 'levelling' is raising about a span with a flat top, the Shāfiʿī view, not flattening to the ground; most scholars, per ʿIyāḍ, prefer a humped grave.\n- **Now:** ('it shows that the Sunna is that a grave is not raised much above the ground'), Sharḥ Muslim 7/36, and names no exemption.\n- **Proposed:** ('it shows that the Sunna is that a grave is not raised much above the ground'); it is raised about a span and flattened on top, which he calls the Shāfiʿī view, while most scholars, as al-Qāḍī ʿIyāḍ reports, prefer a humped grave (Mālik's view), Sharḥ Muslim 7/36. He names no exemption.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-333",
+   "approved_version": "C-333",
+   "apply_text": "· severity 2 · consistency · Note rd-graves-exemption (s20), last sentence  \n*Items: I3861*\n\n- **Problem:** 'The letter blurs the two' conflicts with note aud-f11-dispute-accurate, which credits the letter for separating disinterment from demolition (it says لا يجوز نسف قبورهم ونبشها, §20). The blur is only in the reply to the levelling hadith (Muslim 969), which answers by exemption, not by the distinction.\n- **Now:** The letter blurs the two.\n- **Proposed:** The letter draws this distinction earlier in the section, but in answering the levelling hadith it reaches for an exemption instead.",
+   "original_proposal": "**C-333** · severity 2 · consistency · Note rd-graves-exemption (s20), last sentence  \n*Items: I3861*\n\n- **Problem:** 'The letter blurs the two' conflicts with note aud-f11-dispute-accurate, which credits the letter for separating disinterment from demolition (it says لا يجوز نسف قبورهم ونبشها, §20). The blur is only in the reply to the levelling hadith (Muslim 969), which answers by exemption, not by the distinction.\n- **Now:** The letter blurs the two.\n- **Proposed:** The letter draws this distinction earlier in the section, but in answering the levelling hadith it reaches for an exemption instead.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0935",
+   "approved_version": "M-0935",
+   "apply_text": "وقيل in fiqh writing marks a reported, usually weaker view (صيغة تمريض). The note reads it correctly ('a reported Ḥanafī view').",
+   "original_proposal": "**M-0935** (I3844, lexicon): وقيل in fiqh writing marks a reported, usually weaker view (صيغة تمريض). The note reads it correctly ('a reported Ḥanafī view').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0936",
+   "approved_version": "M-0936",
+   "apply_text": "Muslim 968 (https://shamela.ws/book/1727/2174): Faḍāla ordered the grave levelled, then cited Mohammed's general command. 'On Mohammed's command' suggests Mohammed ordered that grave levelled.",
+   "original_proposal": "**M-0936** (I3846, application): Muslim 968 (https://shamela.ws/book/1727/2174): Faḍāla ordered the grave levelled, then cited Mohammed's general command. 'On Mohammed's command' suggests Mohammed ordered that grave levelled.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0937",
+   "approved_version": "M-0937",
+   "apply_text": "'the command to level graves' is the chapter heading 'باب الأمر بتسوية القبر', added by later editors (al-Nawawī's headings in the ʿAbd al-Bāqī edition), not Muslim's words.",
+   "original_proposal": "**M-0937** (I3848, speaker): 'the command to level graves' is the chapter heading 'باب الأمر بتسوية القبر', added by later editors (al-Nawawī's headings in the ʿAbd al-Bāqī edition), not Muslim's words.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0938",
+   "approved_version": "M-0938.r1",
+   "apply_text": "'The matn, al-Tumurtāshī's Tanwīr al-abṣār, says no building is raised over a grave, then «وقيل: لا بأس به، وهو المختار» ...; al-Ḥaṣkafī (al-Durr al-mukhtār 2/237) traces this to al-Sirājiyya.' Keep Ibn ʿĀbidīn's correction.",
+   "original_proposal": "**M-0938** (I3853, speaker): al-Ḥaṣkafī relays the 'chosen view' from al-Sirājiyya ('كما في كراهة السراجية', Radd al-muḥtār 2/237, https://shamela.ws/book/21613/893); it is not his own choice. The note reports Ibn ʿĀbidīn's correction (it concerns mud-coating, not building), so the net effect is right.",
+   "evidence": [
+    {
+     "text": "(ولا يطين، ولا يرفع عليه بناء. وقيل: لا بأس به، وهو المختار) كما في كراهة السراجية",
+     "url": "https://shamela.ws/book/21613/893"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0939",
+   "approved_version": "M-0939",
+   "apply_text": "No link, same page as I3853 (2/237). The same page also reports Abū Ḥanīfa disliking a house or dome over a grave, citing Jābir's hadith; this supports the note.",
+   "original_proposal": "**M-0939** (I3856, link): No link, same page as I3853 (2/237). The same page also reports Abū Ḥanīfa disliking a house or dome over a grave, citing Jābir's hadith; this supports the note.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

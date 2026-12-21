@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "rd-s21-refs-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s21",
+  "title": "The obedience hadiths (notes 50 and 51): quoted correctly",
+  "en": [
+   "Listen and obey even if an Abyssinian whose head is like a raisin is given authority over you",
+   "No, as long as they establish prayer among you."
+  ],
+  "ar": [
+   "اسمعوا وأطيعوا وإن استعمل حبشي كأنَّ رأسه زبيبة",
+   "لا، ما أقاموا فيكم الصلاة"
+  ],
+  "body": "<p>Both references and wordings are correct. <a class=\"bk\" href=\"https://shamela.ws/book/735/1136\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 693 (al-Bughā 661)</a> has 'Listen and obey even if an Abyssinian whose head is like a raisin is put over you'. Al-Bukhārī places no. 693 under <span lang=ar dir=rtl>باب إمامة العبد والمولى</span> ('the slave and the freedman leading prayer'); the same hadith is in the Book of Rulings as <a class=\"bk\" href=\"https://shamela.ws/book/1681/10649\" target=\"_blank\" rel=\"noopener\">no. 7142 (al-Bughā 6723)</a>, <span lang=ar dir=rtl>باب السمع والطاعة للإمام ما لم تكن معصية</span> ('hearing and obeying the imam as long as it is not sin'), the political context the letter uses it for. Citing 693 is not wrong. <a class=\"bk\" href=\"https://shamela.ws/book/1727/4742\" target=\"_blank\" rel=\"noopener\">Muslim no. 1855</a> has 'the best of your rulers ...' with the question <span lang=ar dir=rtl>أفلا ننابذهم بالسيف</span> and the answer <span lang=ar dir=rtl>لا، ما أقاموا فيكم الصلاة</span>, as the letter gives it.</p><p>These are the letter's strongest proofs for its rule against armed revolt. That rule is claimed as the majority view (ʿIyāḍ, al-Nawawī; see the note on 'kufr bawāḥ' above), a report, not a consensus. The letter's prayer test comes from Muslim no. 1855 itself, where it answers <span lang=ar dir=rtl>أفلا ننابذهم بالسيف</span> ('shall we fight them with the sword?'); it bars armed revolt, not removal or deposition, which is a separate question (see the notes on the sinful ruler and on the ruler who sets the Sharia aside).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/735/1136\">al-Bukhārī no. 693 (al-Bughā 661)</a>",
+   "<a href=\"https://shamela.ws/book/1681/10649\">al-Bukhārī no. 7142 (al-Bughā 6723)</a>",
+   "<a href=\"https://shamela.ws/book/1727/4742\">Muslim no. 1855</a>"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate: fn 50, fn 51)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions give the same wording and the same numbers (Bukhārī 693, Muslim 1855).",
+  "redline": []
+ }
+}

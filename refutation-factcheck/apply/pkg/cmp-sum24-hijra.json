@@ -1,0 +1,81 @@
+{
+ "note": {
+  "id": "cmp-sum24-hijra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Not necessarily\" becomes \"does not require anyone\"",
+  "en": [
+   "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere."
+  ],
+  "ar": [
+   "لا هجرة بالضرورة بعد النبي"
+  ],
+  "body": "<p>The English turns a hedged Arabic sentence into an absolute. The Arabic summary reads <span lang=ar dir=rtl>لا هجرة بالضرورة بعد النبي ﷺ في الإسلام</span>, 'after the Prophet, emigration is not <i>necessarily</i> an obligation in Islam'. <span lang=ar dir=rtl>بالضرورة</span> leaves room for the classical duty to emigrate from a land where one cannot practise the religion. The English says Islam 'does not require anyone to emigrate anywhere'.</p><p>The classical schools do not hold the English version: Ibn Qudāma gives the continuing duty as the view of 'the generality of the people of knowledge' (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4208\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/294</a>; see the note on §24). The Arabic wording is compatible with that view. The English is not.</p>",
+  "sources": [
+   "Letter, Arabic summary point 24 (AR p. 31)",
+   "Ibn Qudama, al-Mughni 9/294 (shamela.ws/book/8463/4208)"
+  ],
+  "report": "Comparison T1 #4; Audit A, Finding 3",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic hedges: لا هجرة بالضرورة بعد النبي ('not necessarily'); the English drops the hedge and makes it absolute.",
+  "verdict_line": "Wrong in the English only: the Arabic says «بالضرورة», 'not necessarily'",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "does not require anyone to emigrate anywhere",
+    "fix": "does not necessarily require emigration"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-137",
+   "approved_version": "C-137.r1",
+   "apply_text": "[cmp-sum24-hijra verdict_line] Wrong in the English; the Arabic summary hedges («بالضرورة»), but the Arabic body's only proof is the unqualified «لا هجرة بعد الفتح»  ||  [body, after 'The Arabic wording is compatible with that view.'] add: 'Its body, though, quotes only «لا هجرة بعد الفتح ولكن جهاد ونية», the hadith Ibn Qudāma gives as the proof of those who say emigration ended («وقال قوم: قد انقطعت الهجرة», al-Mughnī 9/294), and names no remaining duty.'  ||  [ef-origin-hijra verdict_line] Mainly the English: the Arabic 'not necessarily' leaves room for the duty the Ḥanafīs keep; both versions date the end after Mohammed («بعد النبي»), not at the conquest.  (Adjust the ef-origin-hijra basis 'moves the date from the conquest to Mohammed's death' accordingly, since the Arabic summary does it too.)",
+   "original_proposal": "**C-137** · severity 2 · lexicon · note 46 (cmp-sum24-hijra) verdict and body; note 47 (ef-origin-hijra) verdict  \n*Items: I1142, I1147, I1152, I1156*\n\n- **Problem:** Both verdicts rest on reading «لا هجرة بالضرورة بعد النبي» (AR summary pt 24) as 'not necessarily'. That modern hedge sense is possible, but بالضرورة also means 'by necessity', and the letter itself uses it that way in summary pt 4, «في غير المعلوم من الدين بالضرورة» (ar/p23-33 l.76). Read so, the line says emigration is not a necessity. The Arabic body §24 gives only «لا هجرة بعد الفتح ولكن جهاد ونية», the hadith al-Mughnī 9/294 (https://shamela.ws/book/8463/4208) gives as the proof of those who say emigration ended («وقال قوم: قد انقطعت الهجرة»), and names no remaining duty. Both versions date the end 'after the Prophet', not the conquest.\n- **Now:** [cmp-sum24-hijra verdict_line] Wrong in the English only: the Arabic says «بالضرورة», 'not necessarily'  ||  [body] «بالضرورة» leaves room for the classical duty to emigrate from a land where one cannot practise the religion.  ||  The Arabic wording is compatible with that view. The English is not.  ||  [ef-origin-hijra verdict_line] English only: the Arabic 'not necessarily' leaves room for the duty the Ḥanafīs keep\n- **Proposed:** [verdict_line] Wrong in the English; the Arabic «بالضرورة» may be a hedge ('not necessarily'), but the body's only proof is the unqualified «لا هجرة بعد الفتح»  ||  [body] Read in its modern sense, 'not necessarily', «بالضرورة» leaves room for the classical duty to emigrate from a land where one cannot practise the religion; read as 'by necessity', the sense the letter itself gives the word in summary point 4 («المعلوم من الدين بالضرورة»), it denies the duty. The body, which quotes only «لا هجرة بعد الفتح», mentions no remaining duty.  ||  The Arabic summary can be read as compatible with that view, but its body quotes only the hadith that the opposing view relied on. The English is not compatible.  ||  [ef-origin-hijra verdict_line] Mainly the English: the Arabic «بالضرورة» can be read as leaving room for the duty the Ḥanafīs keep; both versions date the end to after Mohammed («بعد النبي»), not to the conquest.  (Also check the cmp-sum24-hijra basis 'The Arabic hedges' and the ef-origin-hijra basis 'moves the date from the conquest to Mohammed's death', which the Arabic summary does too.)",
+   "evidence": [
+    {
+     "text": "وقال قوم: قد انقطعت الهجرة؛ لأن النبي قال: «لا هجرة بعد الفتح» ... فأراد بها لا هجرة بعد الفتح من بلد قد فتح",
+     "url": "https://shamela.ws/book/8463/4208"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0235",
+   "approved_version": "M-0235",
+   "apply_text": "Redline 'does not necessarily require emigration' fixes one reading of an ambiguous phrase (see I1142). A translation that keeps the ambiguity: 'In Islam there is no emigration as a necessity after the Prophet'.",
+   "original_proposal": "**M-0235** (I1143, translation): Redline 'does not necessarily require emigration' fixes one reading of an ambiguous phrase (see I1142). A translation that keeps the ambiguity: 'In Islam there is no emigration as a necessity after the Prophet'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0236",
+   "approved_version": "M-0236",
+   "apply_text": "See I1142: 'hedged' is one reading.",
+   "original_proposal": "**M-0236** (I1145, application): See I1142: 'hedged' is one reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0237",
+   "approved_version": "M-0237",
+   "apply_text": "Word for word لا هجرة بالضرورة بعد النبي ﷺ في الإسلام is 'no emigration, necessarily, after the Prophet, in Islam'. The note's 'emigration is not necessarily an obligation' adds 'an obligation' and chooses the hedge reading.",
+   "original_proposal": "**M-0237** (I1146, translation): Word for word لا هجرة بالضرورة بعد النبي ﷺ في الإسلام is 'no emigration, necessarily, after the Prophet, in Islam'. The note's 'emigration is not necessarily an obligation' adds 'an obligation' and chooses the hedge reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0238",
+   "approved_version": "M-0238",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0238** (I1155, link): no https://",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

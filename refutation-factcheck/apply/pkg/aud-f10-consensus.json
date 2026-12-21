@@ -1,0 +1,83 @@
+{
+ "note": {
+  "id": "aud-f10-consensus",
+  "cat": "false",
+  "severity": 3,
+  "section": "s12",
+  "title": "'Abolished by universal consensus': not ijmāʿ in the uṣūl sense",
+  "en": [
+   "It was abolished by universal consensus.",
+   "After a century of Muslim consensus on the prohibition of slavery",
+   "has been considered forbidden by consensus for over a century"
+  ],
+  "ar": [
+   "لا يجوز الرق في الإسلام بعد انتهائه بالإجماع",
+   "وبعد إجماع المسلمين خرقتم هذا",
+   "ومحرم بالإجماع من نحو مائة سنة"
+  ],
+  "body": "<p><b>An agreement of modern states is not ijmāʿ, and by the tradition's own uṣūl even a real ijmāʿ cannot cancel what the texts permit.</b> In uṣūl, ijmāʿ is the agreement of the mujtahids. The fiqh encyclopedia: <span lang=ar dir=rtl>وَلاَ عِبْرَةَ بِاتِّفَاقِ غَيْرِهِمْ مَهْمَا كَانَ مِقْدَارُ ثَقَافَتِهِمْ</span> ('the agreement of anyone else counts for nothing, however educated they are'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/650\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 2/48</a>. A twentieth-century agreement of governments, made through treaties, is not that.</p><p>Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/12010/283\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-nāẓir</i> 1/265</a>: <span lang=ar dir=rtl>ولا ينسخ بالإجماع: لأن النسخ إنما يكون لنص، والإجماع لا ينعقد على خلافه، لكونه معصوما عن الخطأ</span> ('nor is anything abrogated by consensus, because abrogation is only of a text, and consensus cannot form against it, since it is protected from error'). The letter does not say in so many words that consensus abrogated the texts; to the extent that 'a century of Muslim consensus' is meant as a legal ijmāʿ, the point applies.</p><p>The Arabic summary concedes the history the English hides: <span lang=ar dir=rtl>لا يجوز الرق في الإسلام بعد انتهائه بالإجماع</span> ('slavery is not permissible in Islam <i>after its ending</i> by consensus'), and the body dates that consensus to 'about a hundred years'. A consensus that began a century ago concedes that the ruling before it was different. The English 'abolished by universal consensus' reads as timeless. What remains open to the letter is the treaty argument (Q 17:34), which is political: it can bar enslavement today without making slavery forbidden 'in Islam'.</p><p>A state-sponsored fiqh encyclopedia finished in the same decade as the letter still defines slavery as a legal status <span lang=ar dir=rtl>سَبَبُهُ الْكُفْرُ</span> ('whose cause is unbelief') and lists as its first lawful source <span lang=ar dir=rtl>اسْتِرْقَاقُ الأَْسْرَى وَالسَّبْيِ مِنَ الأَْعْدَاءِ الْكُفَّارِ</span> ('enslaving prisoners and captives from the unbelieving enemy'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/13764\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 23/12</a>. Its section on what the Sharia abolished bans kinds of enslavement (kidnapping, enslaving the free), not the institution, and records no abolition by ijmāʿ.</p>",
+  "sources": [
+   "Ibn Qudāma, Rawḍat al-nāẓir 1/265 (shamela.ws/book/12010/283)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 23/12 (shamela.ws/book/11430/13764, /13765)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 2/48 (shamela.ws/book/11430/650)"
+  ],
+  "report": "Audit A, Finding 10; Audit Part B, Part 1 (Summary pt 12); Comparison §5.5",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic also claims ijmāʿ (بعد انتهائه بالإجماع; محرم بالإجماع من نحو مائة سنة), though it dates it to about a century; the English 'abolished by universal consensus' reads as timeless.",
+  "verdict_line": "Not ijmāʿ in either version",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-088",
+   "approved_version": "C-088",
+   "apply_text": "· severity 1 · application · 'Abolished by universal consensus': not ijmāʿ in the uṣūl sense (aud-f10-consensus, note 24)  \n*Items: I0617, I0621*\n\n- **Problem:** Rawḍat al-nāẓir 1/265 (https://shamela.ws/book/12010/283) gives the majority view; the editor's note records that al-Āmidī reports some Muʿtazilīs and the Ḥanafī ʿĪsā ibn Abān allowed abrogation by ijmāʿ (al-Iḥkām 3/160-161), while calling the majority view «الحق».\n- **Now:** by the tradition's own uṣūl even a real ijmāʿ cannot cancel what the texts permit.\n- **Proposed:** by the uṣūl of the majority even a real ijmāʿ cannot cancel what the texts permit (a few, such as the Ḥanafī ʿĪsā ibn Abān, dissented: Rawḍat al-nāẓir 1/265, editor's note).",
+   "original_proposal": "**C-088** · severity 1 · application · 'Abolished by universal consensus': not ijmāʿ in the uṣūl sense (aud-f10-consensus, note 24)  \n*Items: I0617, I0621*\n\n- **Problem:** Rawḍat al-nāẓir 1/265 (https://shamela.ws/book/12010/283) gives the majority view; the editor's note records that al-Āmidī reports some Muʿtazilīs and the Ḥanafī ʿĪsā ibn Abān allowed abrogation by ijmāʿ (al-Iḥkām 3/160-161), while calling the majority view «الحق».\n- **Now:** by the tradition's own uṣūl even a real ijmāʿ cannot cancel what the texts permit.\n- **Proposed:** by the uṣūl of the majority even a real ijmāʿ cannot cancel what the texts permit (a few, such as the Ḥanafī ʿĪsā ibn Abān, dissented: Rawḍat al-nāẓir 1/265, editor's note).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-089",
+   "approved_version": "C-089",
+   "apply_text": "· severity 2 · speaker · aud-f10-consensus (note 24), al-Mawsūʿa 23/12  \n*Items: I0632*\n\n- **Problem:** al-Mawsūʿa 23/12 (https://shamela.ws/book/11430/13764): its own definition is «كون الإنسان مملوكا لإنسان آخر»; «عجز حكمي ... سببه الكفر» is reported from «بعض أهل الفرائض والفقه». 'Finished in the same decade as the letter' has no source here.\n- **Now:** A state-sponsored fiqh encyclopedia finished in the same decade as the letter still defines slavery as a legal status\n- **Proposed:** A modern state-sponsored fiqh encyclopedia (Kuwait) still cites, from jurists of inheritance law, the definition of slavery as a legal status",
+   "original_proposal": "**C-089** · severity 2 · speaker · aud-f10-consensus (note 24), al-Mawsūʿa 23/12  \n*Items: I0632*\n\n- **Problem:** al-Mawsūʿa 23/12 (https://shamela.ws/book/11430/13764): its own definition is «كون الإنسان مملوكا لإنسان آخر»; «عجز حكمي ... سببه الكفر» is reported from «بعض أهل الفرائض والفقه». 'Finished in the same decade as the letter' has no source here.\n- **Now:** A state-sponsored fiqh encyclopedia finished in the same decade as the letter still defines slavery as a legal status\n- **Proposed:** A modern state-sponsored fiqh encyclopedia (Kuwait) still cites, from jurists of inheritance law, the definition of slavery as a legal status",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0092",
+   "approved_version": "M-0092",
+   "apply_text": "Mawsūʿa 2/48 frames the sentence as the view of «جمهور أهل السنة».",
+   "original_proposal": "**M-0092** (I0619, application): Mawsūʿa 2/48 frames the sentence as the view of «جمهور أهل السنة».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0093",
+   "approved_version": "M-0093",
+   "apply_text": "The letter claims «أجمع المسلمون - بل أجمع العالم بأكمله» as well as state treaties (ar/p12-22.txt line 67); 'agreement of governments' narrows it.",
+   "original_proposal": "**M-0093** (I0620, symmetry): The letter claims «أجمع المسلمون - بل أجمع العالم بأكمله» as well as state treaties (ar/p12-22.txt line 67); 'agreement of governments' narrows it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0094",
+   "approved_version": "M-0094",
+   "apply_text": "This second quote is the encyclopedia's own; fine. See I0632 on the date.",
+   "original_proposal": "**M-0094** (I0633, speaker): This second quote is the encyclopedia's own; fine. See I0632 on the date.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0095",
+   "approved_version": "M-0095",
+   "apply_text": "The section is on 23/13-14, not 23/12.",
+   "original_proposal": "**M-0095** (I0634, link): The section is on 23/13-14, not 23/12.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

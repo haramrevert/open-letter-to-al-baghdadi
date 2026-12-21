@@ -62,13 +62,13 @@
  "aud-p20-dhahabi": {
   "wrong_in": "none",
   "basis": "Both versions quote al-Dhahabī's report and cite Siyar 11/393, correct for the Dār al-Ḥadīth edition.",
-  "verdict_line": "Accurate and correctly cited in both versions; a personal restraint, not a rule",
+  "verdict_line": "Accurate and correctly cited in both versions; a stance shared by al-Dhahabī, not a ruling",
   "redline": []
  },
  "aud-f5-quietism-accurate": {
   "wrong_in": "both",
   "verdict_line": "Overstated in both versions: a disputed question stated as 'Islam'",
-  "basis": "The schools differed on deposing and rising against the openly sinful ruler (al-Māwardī, al-Qurṭubī's 'majority', Ibn Ḥazm, Abū Ḥanīfa per al-Jaṣṣāṣ); the ban is the later majority and creedal view.",
+  "basis": "Scholars differed on deposing the openly sinful ruler (al-Māwardī; al-Qurṭubī's report of a majority) and, separately, on rising against him in arms (Ibn Ḥazm; Abū Ḥanīfa per al-Jaṣṣāṣ; the early risings); the ban on armed rising is the later majority and creedal view.",
   "redline": []
  },
  "aud-f11-dispute-accurate": {
@@ -78,10 +78,16 @@
   "redline": []
  },
  "cmp-accurate-renderings": {
-  "wrong_in": "none",
-  "basis": "Checked in both versions and found accurate.",
-  "verdict_line": "Accurate in both versions",
-  "redline": []
+  "wrong_in": "en",
+  "basis": "Most renderings are accurate in both versions; two are not: 'agree to being subdued' for مع إقرارهم بالصغار and 'do not loot' for ولا تغلل.",
+  "verdict_line": "Mostly accurate; two renderings wrong in the English",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "agree to being subdued",
+    "fix": "acknowledging their abasement"
+   }
+  ]
  },
  "aud-p22-refs": {
   "wrong_in": "none",
@@ -134,18 +140,18 @@
  "aud-f3-emigration": {
   "wrong_in": "both",
   "basis": "The Arabic cites the same hadith (لا هجرة بعد الفتح) for the same conclusion and also omits the continuing duty.",
-  "verdict_line": "One-sided in both versions",
+  "verdict_line": "Incomplete in both versions: the hadith quoted, the continuing duty left out",
   "redline": []
  },
  "aud-f4-intention": {
   "wrong_in": "both",
-  "basis": "The Arabic has the same rule: الكفر يتطلب قصد ونية الكفر and فلا يجوز الحكم على أي شخص بالكفر دون أن تثبت عليه نية الكفر.",
+  "basis": "The Arabic has the same rule: الكفر يتطلب قصد ونية الكفر and فلا يجوز الحكم على أي شخص بالكفر دون أن تثبت عليه نية الكفر. Its stated contrast is with «قول سهو أو عمل غافل» ('absentminded words or deeds'), which the manuals also excuse; but its rule, as worded, requires an intention to disbelieve, which they do not.",
   "verdict_line": "Wrong in both versions",
   "redline": []
  },
  "aud-f4-group-takfir": {
   "wrong_in": "both",
-  "basis": "The Arabic states the same absolute: كما لا يجوز التكفير بالجملة.",
+  "basis": "The Arabic states the same absolute: كما لا يجوز التكفير بالجملة لأناس معينين ('nor is wholesale takfīr of particular people permitted').",
   "verdict_line": "Wrong in both versions as an absolute",
   "redline": []
  },
@@ -294,7 +300,7 @@
  },
  "aud-p17-umar-famine": {
   "wrong_in": "both",
-  "basis": "The Arabic is stronger still: عمر ابن الخطاب رفع الحدود في عام المجاعة ('lifted the hudud').",
+  "basis": "The Arabic makes the same generalisation: عمر ابن الخطاب رفع الحدود في عام المجاعة ('lifted the hudud' in the famine year).",
   "verdict_line": "Overgeneralised in both versions: the report concerns amputation for theft",
   "redline": [
    {
@@ -342,7 +348,7 @@
  "cmp-sum24-hijra": {
   "wrong_in": "en",
   "basis": "The Arabic hedges: لا هجرة بالضرورة بعد النبي ('not necessarily'); the English drops the hedge and makes it absolute.",
-  "verdict_line": "Wrong in the English only: the Arabic says «بالضرورة», 'not necessarily'",
+  "verdict_line": "Wrong in the English; the Arabic summary hedges («بالضرورة»), but the Arabic body's only proof is the unqualified «لا هجرة بعد الفتح»",
   "redline": [
    {
     "lang": "en",
@@ -359,7 +365,7 @@
    {
     "lang": "en",
     "strike": "Every effort has been made to avoid fabrications and misunderstandings.",
-    "fix": "God willing, this contains no fabrication or misunderstanding."
+    "fix": "God willing, none of this falsely attributes anything to you through fabrication or misunderstanding."
    }
   ]
  },
@@ -372,7 +378,7 @@
  "cmp-s1-idin": {
   "wrong_in": "both",
   "basis": "The Arabic applies Q 15:91 (عضين) to Muslim jurists in the same way; the English rendering itself is supported.",
-  "verdict_line": "Misapplied in both versions; the rendering is fine",
+  "verdict_line": "Extended by analogy in both versions; the rendering is fine",
   "redline": []
  },
  "cmp-intro-nasiha": {
@@ -389,13 +395,13 @@
  },
  "cmp-s2-hakimiyya": {
   "wrong_in": "en",
-  "basis": "The Arabic names the target, ليس الحاكمية; the English 'rulership' loses it. The linguistic claim itself fails in both (separate note).",
-  "verdict_line": "English loses the Arabic's «الحاكمية»",
+  "basis": "The Arabic names الحاكمية, a word with a modern ideological echo; the English 'rulership' gives the plain contrast but loses the echo. The khilāfa/istikhlāf distinction itself is unsupported in both (separate note).",
+  "verdict_line": "English 'rulership' is correct but loses the echo of «الحاكمية»",
   "redline": [
    {
     "lang": "en",
     "strike": "not rulership",
-    "fix": "not ḥākimiyya"
+    "fix": "not rulership (ḥākimiyya)"
    }
   ]
  },
@@ -478,7 +484,7 @@
    {
     "lang": "en",
     "strike": "till there is no sedition",
-    "fix": "till there is no fitna (unbelief)",
+    "fix": "till there is no fitna (unbelief; Ibn ʿUmar: persecution for religion)",
     "occurrence": "all",
     "where": "both occurrences of the verse rendering"
    }
@@ -577,12 +583,12 @@
  "cmp-s9c-deeds": {
   "wrong_in": "en",
   "basis": "The Arabic limits the rule: إذا كان عملاً عليه اختلاف بين المسلمين; the English generalises it with 'particularly when'.",
-  "verdict_line": "Wrong in the English only: the Arabic says «إذا», only when disputed",
+  "verdict_line": "Wrong in the English only: the Arabic says «إذا», when the deed is disputed",
   "redline": [
    {
     "lang": "en",
     "strike": "particularly when",
-    "fix": "only when"
+    "fix": "when"
    }
   ]
  },
@@ -599,26 +605,20 @@
   ]
  },
  "cmp-s9c-ibnabdalwahhab": {
-  "wrong_in": "ar",
-  "basis": "The Arabic reads كتب الشيخ محمد عبد الوهاب, dropping بن; the English name is right. The title الشيخ is a matter of tone.",
-  "verdict_line": "Wrong in the Arabic only: «بن» missing from the name",
-  "redline": [
-   {
-    "lang": "ar",
-    "strike": "محمد عبد الوهاب",
-    "fix": "محمد بن عبد الوهاب"
-   }
-  ]
+  "wrong_in": "none",
+  "basis": "The Arabic reads كتب الشيخ محمد عبد الوهاب: the title الشيخ is a matter of tone, and dropping بن follows a common modern convention.",
+  "verdict_line": "Difference of tone; neither version clearly wrong",
+  "redline": []
  },
  "cmp-s10-saghirun": {
   "wrong_in": "en",
   "basis": "The Arabic quotes the verse itself (عن يد وهم صاغرون); the softening is in the English rendering, used twice. The two-jizya theory is in both (see the al-Ṭabarī note).",
-  "verdict_line": "Wrong in the English only: «صاغرون» means humbled, abased",
+  "verdict_line": "Wrong in the English only: «صاغرون» means humiliated",
   "redline": [
    {
     "lang": "en",
     "strike": "readily being subdued",
-    "fix": "humbled, abased",
+    "fix": "from the hand [in submission], while humiliated",
     "occurrence": "all",
     "where": "both occurrences of the verse rendering"
    }
@@ -627,12 +627,12 @@
  "cmp-s11-mukadhdhib": {
   "wrong_in": "en",
   "basis": "The Arabic quotation has أو جاحد أو مكذب; 'agnostics' is the English rendering.",
-  "verdict_line": "Wrong in the English only: «مكذب» is one who denies",
+  "verdict_line": "Wrong in the English only: «مكذب» is one who rejects the message as false",
   "redline": [
    {
     "lang": "en",
     "strike": "agnostics",
-    "fix": "deniers"
+    "fix": "those who reject it as false"
    }
   ]
  },
@@ -680,7 +680,7 @@
    {
     "lang": "en",
     "strike": "obliged them",
-    "fix": "compelled them"
+    "fix": "compelled people, against their will,"
    }
   ]
  },
@@ -692,7 +692,12 @@
    {
     "lang": "en",
     "strike": "in a cruel manner",
-    "fix": "in circumstances of hardship"
+    "fix": "in harsh circumstances"
+   },
+   {
+    "lang": "en",
+    "strike": "meeting the burden of proof",
+    "fix": "meeting the conditions that make them due"
    }
   ]
  },
@@ -735,7 +740,7 @@
  "cmp-s22-size": {
   "wrong_in": "none",
   "basis": "The two versions contradict each other.",
-  "verdict_line": "The two versions contradict each other; at least one is wrong",
+  "verdict_line": "The two versions contradict each other; which figure is right was not established",
   "redline": []
  },
  "cmp-s22-mosul-imams": {
@@ -908,17 +913,17 @@
  "ref-muwatta-abu-darda": {
   "wrong_in": "both",
   "basis": "The Arabic has the same Muwaṭṭaʾ citation (كتاب النداء للصلاة); it gives al-Tirmidhī's number (٣٣٧٧), which the English drops.",
-  "verdict_line": "Wrong in both versions: Abū al-Dardāʾ's words, in the Book of the Qurʾān",
+  "verdict_line": "Wrong in both versions: Abū al-Dardāʾ's words, not Mohammed's; the Muwaṭṭaʾ citation not traced",
   "redline": [
    {
     "lang": "en",
     "strike": "Kitab al-Nida’ Lissalah, no. 490",
-    "fix": "Kitab al-Qur’an, no. 492 (words of Abu al-Darda’)"
+    "fix": "Kitab al-Qur’an, no. 24 in ʿAbd al-Bāqī’s edition (words of Abu al-Darda’)"
    },
    {
     "lang": "ar",
     "strike": "(٤٩٠) في كتاب النداء للصلاة",
-    "fix": "(٤٩٢) في كتاب القرآن، من قول أبي الدرداء"
+    "fix": "(٢٤) في كتاب القرآن، من قول أبي الدرداء"
    }
   ]
  },
@@ -953,7 +958,7 @@
    {
     "lang": "en",
     "strike": "Fath Al-Bari, Ibn Hajar (Vol. 3, p. 621).",
-    "fix": "Narrated by Al-Bukhari, no. 1886 (Kitab Fada’il al-Madina)",
+    "fix": "Narrated by Al-Bukhari, no. 1886 (al-Bugha 1787; Kitab Fada’il al-Madina)",
     "occurrence": 1,
     "where": "footnote 57 only (the same string is also footnote 58, which is correct)"
    }
@@ -1033,7 +1038,7 @@
  },
  "rd-shirk-moot": {
   "wrong_in": "both",
-  "verdict_line": "One-sided in both versions",
+  "verdict_line": "Partly one-sided in both versions",
   "basis": "The Arabic says the same (فموضوع الشرك هنا غير وارد عند العرب) with the same proof, Muslim 2812.",
   "redline": []
  },
@@ -1045,7 +1050,7 @@
  },
  "rd-razi-homeland": {
   "wrong_in": "both",
-  "verdict_line": "Context omitted in both versions; both give 8:75 for 8:72",
+  "verdict_line": "Context omitted in both versions; both cite 8:75 for a gloss on 8:72, within the same section",
   "basis": "The Arabic quotes the same sentence and its fn. 56 also says الآية 75 من سورة الأنفال; the English fn. 56 says 8:75.",
   "redline": [
    {
@@ -1110,7 +1115,7 @@
  },
  "rd-heads-displayed": {
   "wrong_in": "none",
-  "verdict_line": "Defensible; a contrary sīra report is left out",
+  "verdict_line": "Defensible in part; reports on both sides are left out, and the Companions' practice is missing",
   "basis": "Both versions say Islam forbids these acts (بريء ... ويحرمها) with no source.",
   "redline": []
  },
@@ -1123,7 +1128,7 @@
  "rd-graves-exemption": {
   "wrong_in": "both",
   "verdict_line": "Wrong in both versions: the hadiths exempt no grave; only a reported Ḥanafī view spares scholars' graves",
-  "basis": "The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no source; the nearest support is a Ḥanafī «وقيل» for shaykhs, scholars and sayyids outside public cemeteries (Radd al-muḥtār 2/237).",
+  "basis": "The Arabic makes the same exemption (فهو لا يعني قبور الأنبياء والصحابة) with no text or scholar cited, only the argument from the Companions' burial of Mohammed, Abū Bakr and ʿUmar in a building beside the mosque (answered in the note on the room burial); the nearest support is a Ḥanafī «وقيل» for shaykhs, scholars and sayyids outside public cemeteries (Radd al-muḥtār 2/237).",
   "redline": []
  },
  "rd-q2-125-station": {
@@ -1195,13 +1200,13 @@
  "ef-origin-prisoners": {
   "wrong_in": "both",
   "verdict_line": "Wrong in both versions: a ban nearest to a minority view that al-Ṭabarī rejects, given as the law",
-  "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same rule, with the same 'war criminal' exception.",
+  "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same rule, with the same 'war criminal' exception. The letter's direct source is al-Zuḥaylī's Āthār al-ḥarb.",
   "redline": []
  },
  "ef-origin-hijra": {
   "wrong_in": "en",
-  "verdict_line": "English only: the Arabic 'not necessarily' leaves room for the duty the Ḥanafīs keep",
-  "basis": "The Arabic summary reads «لا هجرة بالضرورة بعد النبي» ('not necessarily'); the English 'does not require anyone to emigrate anywhere' drops the recommendation and the exceptions that even the Ḥanafī reading keeps, and moves the date from the conquest to Mohammed's death.",
+  "verdict_line": "Mainly the English: the Arabic 'not necessarily' leaves room for the duty the Ḥanafīs keep; both versions date the end after Mohammed («بعد النبي»), not at the conquest",
+  "basis": "The Arabic summary reads «لا هجرة بالضرورة بعد النبي» ('not necessarily'); the English 'does not require anyone to emigrate anywhere' drops the recommendation and the exceptions that even the Ḥanafī reading keeps, and, like the Arabic summary («بعد النبي»), moves the date from the conquest to Mohammed's death.",
   "redline": []
  },
  "ef-origin-intention": {
@@ -1249,7 +1254,7 @@
  "asb-2-190-omits": {
   "wrong_in": "both",
   "verdict_line": "Same reading of 2:190 in both versions; the tafsīr reads otherwise",
-  "basis": "The Arabic gives the same rule: هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم, after quoting 2:190.",
+  "basis": "The Arabic states the same rule in §8b (هو أن يقاتل المسلمون من يقاتلهم ...), on 22:39-40; its wording echoes 2:190, which the letter quotes a few lines earlier.",
   "redline": []
  },
  "asb-2-193-desist": {
@@ -1426,13 +1431,13 @@
  },
  "rec-onrecord-hijra": {
   "wrong_in": "en",
-  "verdict_line": "Wrong in the English only; the Arabic hedges",
+  "verdict_line": "Wrong in the English; the Arabic summary can be read as hedged, but its proof-text is read the other way by the same authorities",
   "basis": "The Arabic says لا هجرة بالضرورة (\"not necessarily\"), which leaves room for a conditional duty; the English denies any duty.",
   "redline": []
  },
  "late-origin-2-256": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: a weak minority dating stated as known",
+  "verdict_line": "Disputed in both versions: a weak minority dating stated as known",
   "basis": "Arabic «ومن المعلوم ... نزلت بعد فتح مكة» and English 'It is known ... revealed after the Conquest' make the same claim; both drop the jizya frame of the reports behind it.",
   "redline": []
  },
@@ -1600,14 +1605,14 @@
  },
  "es-09-takfir": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions; the English 'openly' is looser than «صرّح»",
-  "basis": "The Arabic «لا يجوز التكفير في الإسلام إلا لمن صرح بالكفر» sets the same test; the English 'openly' can be read as 'publicly'.",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «لا يجوز التكفير في الإسلام إلا لمن صرح بالكفر» sets the same test.",
   "redline": []
  },
  "es-10-christians": {
   "wrong_in": "both",
-  "verdict_line": "Wrong in both versions; the Arabic «الإساءة» is wider still",
-  "basis": "The Arabic forbids «الإساءة للنصارى بأي طريقة ما», wider than the English 'harm or mistreat'.",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic forbids «الإساءة للنصارى بأي طريقة ما», the same rule as the English.",
   "redline": []
  },
  "es-11-yazidis": {
@@ -1654,13 +1659,13 @@
  },
  "es-18-mutilation": {
   "wrong_in": "none",
-  "verdict_line": "Accurate in both versions, but stronger than its source; the Arabic is wider",
-  "basis": "The Arabic «المثلة» covers the living as well; the English limits it to 'the dead'. Neither is false, but both say 'forbidden' where the commentator on the letter's source says «كراهة».",
+  "verdict_line": "Defensible in both versions: the hadith forbids it, but the ʿUranī case and retaliation in kind are left out; the Arabic is wider",
+  "basis": "The Arabic «المثلة» covers the living as well; the English limits it to 'the dead'. Both say 'forbidden', as the hadith's «ولا تمثلوا» does, and both leave out the ʿUranī case and retaliation in kind.",
   "redline": []
  },
  "es-19-evil-acts": {
   "wrong_in": "both",
-  "verdict_line": "Proof misapplied in both versions; the wording differs only in register",
+  "verdict_line": "Proof partly misapplied in both versions; the wording differs only in register",
   "basis": "The Arabic «نسبة الأفعال المحرمة والفاحشة إلى الله تعالى» says 'forbidden acts' as the English says 'evil acts'; both bodies rest on Q 7:28.",
   "redline": []
  },
@@ -1702,7 +1707,7 @@
  },
  "es-24-emigration": {
   "wrong_in": "en",
-  "verdict_line": "Wrong in the English only; the Arabic hedges",
+  "verdict_line": "Wrong in the English; the Arabic summary can be read as hedged",
   "basis": "The Arabic «لا هجرة بالضرورة بعد النبي» ('not necessarily') leaves room for the duty every school keeps; the English 'does not require anyone to emigrate anywhere' matches no school.",
   "redline": []
  },
@@ -1716,6 +1721,36 @@
   "wrong_in": "both",
   "verdict_line": "Left out in both versions",
   "basis": "Neither version limits 'belonging' for a non-Muslim homeland or for war on Muslims.",
+  "redline": []
+ },
+ "mp-s21-takfir-rule": {
+  "wrong_in": "both",
+  "verdict_line": "Inconsistent in both versions: §21 breaks the takfīr rules of §9",
+  "basis": "The Arabic has the same §21 rule (فمن منع الشريعة بالكلية في بلد إسلامي فهو كافر) and the same §9 rules (لا يجوز التكفير في الإسلام إلا لمن صرح بالكفر; ولا يجوز التكفير بأي مسألة عليها اختلاف).",
+  "redline": []
+ },
+ "mp-s22-dilemma": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: the dilemma rests on a premise the classical theory rejects",
+  "basis": "The Arabic poses the same dilemma (فأنتم أمام أمرين: إما أن تعترفوا بأنهم مسلمون ولم يولوكم عليهم ...).",
+  "redline": []
+ },
+ "mp-s9-zakat-war": {
+  "wrong_in": "both",
+  "verdict_line": "Omitted in both versions: the Companions' own reading of the hadith",
+  "basis": "The Arabic cites the same hadith (من قال: لا إله إلا الله فقد عصم مني نفسه وماله إلا بحقه) without the zakat war.",
+  "redline": []
+ },
+ "mp-s22-99-percent": {
+  "wrong_in": "both",
+  "verdict_line": "Inconsistent in both versions, unless ISIS said it: an inference that §9c bars",
+  "basis": "The Arabic makes the same inference (رئيس جماعة معينة تُكَفِّر أكثر من ٩٩٪ من المسلمين) and has the same §9c rule.",
+  "redline": []
+ },
+ "mp-intro-other-media": {
+  "wrong_in": "both",
+  "verdict_line": "Inconsistent in both versions: the stated method is not kept",
+  "basis": "The Arabic makes the same promise (وليس كما هو مُعلن عنهم في أي إعلام آخر) and cites the BBC in the same two footnotes (^25-54, ^26-59).",
   "redline": []
  }
 }

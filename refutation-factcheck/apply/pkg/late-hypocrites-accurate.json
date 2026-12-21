@@ -1,0 +1,67 @@
+{
+ "note": {
+  "id": "late-hypocrites-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s6",
+  "title": "Hypocrites not killed: accurate, with ʿUmar's request left out",
+  "en": [
+   "The Prophet ﷺ did not kill the hypocrites who disagreed with him, nor did he permit that they be killed."
+  ],
+  "ar": [
+   "والنبي ﷺ لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم"
+  ],
+  "body": "<p><b>The report is quoted accurately, and the reference is right. The reason it gives is how the killing would look, not that it was unlawful.</b></p><p>Ibn Kathīr, on 63:8, citing the report of al-Bukhārī and Muslim: <span lang=ar dir=rtl>فقال عمر: دعني أضرب عنق هذا المنافق، فقال النبي صلى الله عليه وسلم: «دعه لا يتحدث الناس أن محمدا يقتل أصحابه</span> ('ʿUmar said: let me strike the neck of this hypocrite. The Prophet said: leave him, lest people say that Muhammad kills his companions'), <a class=\"bk\" href=\"https://shamela.ws/book/8473/4175\" target=\"_blank\" rel=\"noopener\"><i>Tafsīr</i>, ed. Salāma, 8/129</a>.</p><p>The letter's 'nor did he permit that they be killed' holds for this episode. ʿUmar's request, which shows that killing the man was thought permissible, is not mentioned.</p>",
+  "sources": [
+   "al-Bukhārī no. 4907; Muslim no. 2584 (the letter's fn. 13)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 8/129 (on 63:8) (shamela.ws/book/8473/4175)"
+  ],
+  "report": "Where the claims come from §12; trace-misc.md §6b",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions; ʿUmar's request left out",
+  "basis": "Both versions say Mohammed did not kill or permit killing the hypocrites (AR «لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم»), with the same fn. 13.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-173",
+   "approved_version": "C-173.r1",
+   "apply_text": "The reason the hadith gives is how the killing would look. Al-Nawawi adds his own legal reason: «ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر» ('he did not kill the hypocrites for this reason, and because they professed Islam; he was commanded to judge by the outward'). On the same page al-Qadi ʿIyad reports that the scholars disagreed whether this forbearance was abrogated when Islam grew strong and «جاهد الكفار والمنافقين» (9:73) came down, and a third view that the pardon lasted only while they hid their hypocrisy: «فاذا أظهروه قتلوا» ('once they showed it, they were killed'), Sharh Sahih Muslim 16/139. Add source: al-Nawawi, Sharh Sahih Muslim 16/139 (shamela.ws/book/1711/3630).",
+   "original_proposal": "**C-173** · severity 2 · application · note 80 (late-hypocrites-accurate), first paragraph  \n*Items: I1752*\n\n- **Problem:** The words of the hadith give how it would look as the reason. Al-Nawawī, in his own words before «قال القاضي», adds a legal reason: «ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر والله يتولى السرائر» (Sharḥ Muslim 16/139, https://shamela.ws/book/1711/3630). For him killing men who professed Islam was not lawful, which supports the letter. The note gives only the reading that weakens the letter.\n- **Now:** The reason it gives is how the killing would look, not that it was unlawful.\n- **Proposed:** The reason the hadith gives is how the killing would look. Al-Nawawī adds a legal reason: ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر ('he did not kill the hypocrites for this reason, and because they professed Islam; he was commanded to judge by the outward'), Sharḥ Ṣaḥīḥ Muslim 16/139. Add source: al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 16/139 (shamela.ws/book/1711/3630).",
+   "evidence": [
+    {
+     "text": "Sharh Muslim 16/139: «ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام ... قال القاضي واختلف العلماء ... أو نسخ ذلك عند ظهور الإسلام ونزول قوله تعالى جاهد الكفار والمنافقين ... فاذا أظهروه قتلوا»",
+     "url": "https://shamela.ws/book/1711/3630"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0408",
+   "approved_version": "M-0408",
+   "apply_text": "Verified (Ibn Kathīr 8/129). 'Kills his companions': Ibn Ḥajar (Fatḥ 8/649) glosses أصحابه as «أَيْ أَتْبَاعَهُ» ('his followers'). The Arabic quotation opens « but closes only one of two »; fix the inner quotation mark.",
+   "original_proposal": "**M-0408** (I1753, translation): Verified (Ibn Kathīr 8/129). 'Kills his companions': Ibn Ḥajar (Fatḥ 8/649) glosses أصحابه as «أَيْ أَتْبَاعَهُ» ('his followers'). The Arabic quotation opens « but closes only one of two »; fix the inner quotation mark.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0409",
+   "approved_version": "M-0409",
+   "apply_text": "ʿUmar's request shows that ʿUmar thought it permissible; Mohammed refused. 'Was thought permissible' should name ʿUmar.",
+   "original_proposal": "**M-0409** (I1756, application): ʿUmar's request shows that ʿUmar thought it permissible; Mohammed refused. 'Was thought permissible' should name ʿUmar.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0410",
+   "approved_version": "M-0410",
+   "apply_text": "No links. Al-Bukhārī 4907 is the Fatḥ/ʿAbd al-Bāqī number (al-Bughā number not confirmed; same story also no. 4905).",
+   "original_proposal": "**M-0410** (I1757, link): No links. Al-Bukhārī 4907 is the Fatḥ/ʿAbd al-Bāqī number (al-Bughā number not confirmed; same story also no. 4905).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

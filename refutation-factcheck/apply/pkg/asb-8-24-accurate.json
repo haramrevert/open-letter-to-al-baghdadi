@@ -1,0 +1,92 @@
+{
+ "note": {
+  "id": "asb-8-24-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s8",
+  "title": "8:24 'that which gives you life': the majority reading",
+  "en": [
+   "However, there can be life without jihad",
+   "Perhaps this was based on Al-Qurtubi’s exegesis of the verse"
+  ],
+  "ar": [
+   "ولكن ربما تكون حياة بدون جهاد",
+   "وربما هذا الكلام نتيجة تفسير القرطبي"
+  ],
+  "body": "<p><b>Accurate on its narrow point: the majority read 8:24 generally, not as \"jihad is life\".</b> al-Qurṭubī reports the jihad reading only as \"it is said\", then gives his own view: <span lang=ar dir=rtl>والصحيح العموم كما قال الجمهور</span> (\"the correct view is the general one, as the majority said\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/2927\" target=\"_blank\" rel=\"noopener\">7/389-390</a>. The letter only suggests that al-Baghdadi \"perhaps\" drew on al-Qurṭubī; it does not claim the jihad reading is al-Qurṭubī's own.</p><p>The jihad reading is old. Ibn Isḥāq glosses \"that which gives you life\" as <span lang=ar dir=rtl>للحرب الذي أعزكم الله بها بعد الذل</span> (\"the war by which God made you mighty after humiliation\"), in <a class=\"bk\" href=\"https://shamela.ws/book/43/7460\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 13/465</a>, and Ibn Qutayba says <span lang=ar dir=rtl>هو الجهاد الذي يحيي دينهم ويعليهم</span> (\"it is the jihad that gives life to their religion and raises them high\"), in Ibn al-Jawzī, <a class=\"bk\" href=\"https://shamela.ws/book/23619/794\" target=\"_blank\" rel=\"noopener\"><i>Zād al-masīr</i> 2/200</a>. al-Ṭabarī's own preferred general reading expressly includes it: <span lang=ar dir=rtl>كان داخلا فيه الأمر بإجابتهم لقتال العدو والجهاد</span> (\"it includes the command to answer their call to fight the enemy and wage jihad\").</p>",
+  "sources": [
+   "al-Qurṭubī, al-Jāmiʿ 7/389-390 (shamela.ws/book/20855)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 13/465 (on 8:24) (shamela.ws/book/43)",
+   "Ibn al-Jawzī, Zād al-masīr 2/200 (shamela.ws/book/23619)",
+   "(<a href=\"https://shamela.ws/book/20855/2927\">al-Qurṭubī 7/390</a>)",
+   "(<a href=\"https://shamela.ws/book/43/7460\">al-Ṭabarī 13/465</a>)",
+   "(<a href=\"https://shamela.ws/book/23619/794\">Zād al-masīr 2/200</a>)"
+  ],
+  "report": "Asbab findings, table row 8:24; asbab-warfare §7 and Corrections #5",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions",
+  "basis": "Both versions make the same narrow claim (ولكن ربما تكون حياة بدون جهاد) and the same hedged attribution to al-Qurṭubī (وربما).",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0484",
+   "approved_version": "M-0484",
+   "apply_text": "The «وقيل ... الجهاد» sentence starts on 7/389 (https://shamela.ws/book/20855/2926); only 7/390 is linked.",
+   "original_proposal": "**M-0484** (I2054, link): The «وقيل ... الجهاد» sentence starts on 7/389 (https://shamela.ws/book/20855/2926); only 7/390 is linked.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0486",
+   "approved_version": "M-0486",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0486** (I2063, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0487",
+   "approved_version": "M-0487",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0487** (I2064, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0488",
+   "approved_version": "M-0488",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0488** (I2065, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0489",
+   "approved_version": "M-0489",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0489** (I2066, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0490",
+   "approved_version": "M-0490",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0490** (I2067, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0491",
+   "approved_version": "M-0491",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0491** (I2068, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

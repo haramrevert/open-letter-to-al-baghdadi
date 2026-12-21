@@ -1,0 +1,92 @@
+{
+ "note": {
+  "id": "NEW-juwayni-mukhtar",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Juwaynī's mufti standard: his own list, with his lighter chosen view left out",
+  "en": [
+   "scholars have summarized all this by saying that a mufti is"
+  ],
+  "ar": [
+   "وعبروا عن جملة ذلك بأن المفتي"
+  ],
+  "body": "<p><b>The list of qualities the letter quotes is al-Juwaynī's own; only its closing one-line summary is reported from others, and his chosen view right after it lightens two points, hadith and memory.</b> He introduces the list in his own voice: <span lang=ar dir=rtl>وقد عد الأستاذ فيه أربعين خصلة ونحن نذكر ذلك في عبارات وجيزة فنقول</span> ('the Ustādh listed forty qualities for it; we set them out briefly, as follows'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> 2/869</a>. The letter ends on the reported summary, <span lang=ar dir=rtl>وعبروا عن جملة ذلك بأن المفتي من يستقل بمعرفة أحكام الشريعة نصا واستنباطا</span> ('they expressed all of that by saying: the mufti is one who independently knows the rulings of the Sharia by text and by inference'). His own view follows: <span lang=ar dir=rtl>والمختار عندنا أن المفتي من يسهل عليه درك أحكام الشريعة ... وأما الحديث فيكتفي فيه بالتقليد ... ولكن لا يشترط أن تكون جميع الأحكام على ذهنه في حالة واحدة</span> ('the view we choose is that the mufti is one for whom grasping the rulings of the Sharia is easy ... as for hadith, following others suffices ... and it is not required that all the rulings be in his mind at once'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>. Language, exegesis, uṣūl, fiqh and <i>fiqh al-nafs</i> stay indispensable in it.</p><p>Inside its first ellipsis the letter also drops <span lang=ar dir=rtl>ثم لا يشترط أن يكون غواصا في بحور اللغة متعمقا فيها</span> ('nor, moreover, is it required that he plunge into the depths of the language and be steeped in it'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\">2/869</a>. On exegesis al-Juwaynī is stricter than the letter's summary: the mufti <span lang=ar dir=rtl>ليس له أن يعتمد في نقله على الكتب والتصانيف</span> ('may not rely on books and compilations for what is transmitted'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>. The English renders the opening <span lang=ar dir=rtl>ينبغي</span> ('he should') as 'it is imperative'.</p><p>The omissions lower the bar only a little, and the letter's point, that al-Baghdādī's men lack these qualifications, survives al-Juwaynī's lighter definition. It is still a selective quotation of the kind §1 itself forbids.</p>",
+  "sources": [
+   "al-Juwaynī, al-Burhān fī uṣūl al-fiqh 2/870 (ed. ʿAbd al-ʿAẓīm al-Dīb; OpenITI 0478ImamHaramaynJuwayni.BurhanFiUsulFiqh.JK000781, also ShamAY0034188)"
+  ],
+  "report": "new: verified by the reviewer in OpenITI, `q.py cut ... \"وعبروا عن جملة ذلك بأن المفتي\" \"وفقه النفس\"` and the following lines (2/870)"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic stops at the same point and has the same ellipses; only the English renders ينبغي as 'it is imperative'.",
+  "verdict_line": "Stripped of context in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0312",
+   "approved_version": "M-0312",
+   "apply_text": "Classical sense of ينبغي: Lisān al-ʿArab 14/76–77 (https://shamela.ws/book/1687/7201): «يَنْبَغِي لَكَ أَن تَفْعَلَ كَذَا ... أَي صَلَحَ لَهُ أَن يَفْعَلَ كَذَا» ('it is fitting/proper for him'). 'He should' is right and 'it is imperative' is stronger. But for language al-Juwaynī's own chosen view two paragraphs later says «وهذا لا بد فيه من معرفة اللغة» (al-Burhān 2/870), so the English 'imperative' matches his position on language, if not his word.",
+   "original_proposal": "**M-0312** (I1416, lexicon): Classical sense of ينبغي: Lisān al-ʿArab 14/76–77 (https://shamela.ws/book/1687/7201): «يَنْبَغِي لَكَ أَن تَفْعَلَ كَذَا ... أَي صَلَحَ لَهُ أَن يَفْعَلَ كَذَا» ('it is fitting/proper for him'). 'He should' is right and 'it is imperative' is stronger. But for language al-Juwaynī's own chosen view two paragraphs later says «وهذا لا بد فيه من معرفة اللغة» (al-Burhān 2/870), so the English 'imperative' matches his position on language, if not his word.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0313",
+   "approved_version": "M-0313",
+   "apply_text": "Al-Burhān 2/869 §1483 (OpenITI al-Dīb): «وقد عد الأستاذ فيه أربعين خصلة ونحن نذكر ذلك في عبارات وجيزة». The list is al-Juwaynī's abridgement of al-Ustādh's (Abū Isḥāq al-Isfarāyīnī's) forty qualities, not simply 'his own list'. The note quotes this line but then calls the list 'al-Juwaynī's own'.",
+   "original_proposal": "**M-0313** (I1417, speaker): Al-Burhān 2/869 §1483 (OpenITI al-Dīb): «وقد عد الأستاذ فيه أربعين خصلة ونحن نذكر ذلك في عبارات وجيزة». The list is al-Juwaynī's abridgement of al-Ustādh's (Abū Isḥāq al-Isfarāyīnī's) forty qualities, not simply 'his own list'. The note quotes this line but then calls the list 'al-Juwaynī's own'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0314",
+   "approved_version": "M-0314",
+   "apply_text": "Verified only in OpenITI text with al-Dīb page markers; archive.org page image (n825) not reachable from this container. The edition is not on Shamela under 7439 (ʿIlmiyya ed., different pagination).",
+   "original_proposal": "**M-0314** (I1418, link): Verified only in OpenITI text with al-Dīb page markers; archive.org page image (n825) not reachable from this container. The edition is not on Shamela under 7439 (ʿIlmiyya ed., different pagination).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0315",
+   "approved_version": "M-0315",
+   "apply_text": "Sentence is on 2/870 (archive n826), the link given is n825 (2/869).",
+   "original_proposal": "**M-0315** (I1419, link): Sentence is on 2/870 (archive n826), the link given is n825 (2/869).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0316",
+   "approved_version": "M-0316",
+   "apply_text": "Last clause «ولكن لا يشترط ... في حالة واحدة» is on 2/871. The ellipsis also passes over «وتيسير الوصول إلى دركه بمراجعة الكتب المرتبة المهذبة» (hadith may be found by consulting well-ordered books), which is part of the hadith lightening. Translation accurate.",
+   "original_proposal": "**M-0316** (I1420, link): Last clause «ولكن لا يشترط ... في حالة واحدة» is on 2/871. The ellipsis also passes over «وتيسير الوصول إلى دركه بمراجعة الكتب المرتبة المهذبة» (hadith may be found by consulting well-ordered books), which is part of the hadith lightening. Translation accurate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0317",
+   "approved_version": "M-0317",
+   "apply_text": "See I1416.",
+   "original_proposal": "**M-0317** (I1424, lexicon): See I1416.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0318",
+   "approved_version": "M-0318.r1",
+   "apply_text": "'It is still a selective quotation, the same fault §1 condemns when the text is a verse.'",
+   "original_proposal": "**M-0318** (I1427, application): §1 forbids citing part of a verse to derive a ruling without the other texts on the matter. Ending a quoted passage before the author's own chosen view is comparable but not the same thing; 'of the kind §1 itself forbids' stretches §1.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0319",
+   "approved_version": "M-0319",
+   "apply_text": "Sources entry: 2/870 only, no link.",
+   "original_proposal": "**M-0319** (I1428, link): Sources entry: 2/870 only, no link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

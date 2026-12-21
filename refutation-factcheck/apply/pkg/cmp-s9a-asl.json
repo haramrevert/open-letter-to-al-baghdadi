@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "cmp-s9a-asl",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Al-asl, a rebuttable presumption, made \"quintessential\"",
+  "en": [
+   "Quintessentially in Islam, anyone who says"
+  ],
+  "ar": [
+   "الأصل في الإسلام هو أن من قال"
+  ],
+  "body": "<p>The English turns a technical presumption into a near-absolute bar. <span lang=ar dir=rtl>الأصل</span> is the usul term for a default that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" is accepted by every school, the strictest included, and it leaves the nullifiers of Islam (nawaqid) in force: words or acts that the schools hold take a person out of Islam. \"Quintessentially\" reads as a statement about the essence of Islam, and so as a near-absolute ban on takfir of anyone who has said the shahada.</p>",
+  "sources": [
+   "Letter §9a (AR p. 15)"
+  ],
+  "report": "Comparison T1 #16",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic uses the technical presumption: الأصل في الإسلام هو أن من قال.",
+  "verdict_line": "Wrong in the English only: the Arabic says «الأصل», the default",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Quintessentially in Islam",
+    "fix": "By default (al-aṣl) in Islam"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-252",
+   "approved_version": "C-252",
+   "apply_text": "· severity 2 · lexicon · note 123 (cmp-s9a-asl)  \n*Items: I2729, I2733, I2734, I2735*\n\n- **Problem:** Letter AR §9a: «الأصل في الإسلام هو أن من قال ... فهو مسلم، ولا يجوز تكفيره»; EN 'Quintessentially in Islam'. The note's gloss of الأصل ('the usul term for a default') has no source, and a sentence in quotation marks ('The default is that whoever says the shahada is a Muslim') is the note's own paraphrase, credited to 'every school' without a page. The jurists' 'default' use is attested (e.g. Aḥmad al-Zarqā, Sharḥ al-qawāʿid al-fiqhiyya p. 107, https://shamela.ws/book/6330/60: «فالقول لمدعي الجد لأنه الأصل»), but Agent 3's Kashshāf citation was not read on a page, so it is left out. Ibn Taymiyya 23/345 (https://shamela.ws/book/7289/12004, verified) shows the presumption and the nullifiers held together. 'Quintessentially' is wrong on either reading.\n- **Now:** The English turns a technical presumption into a near-absolute bar. الأصل is the usul term for a default that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" is accepted by every school, the strictest included, and it leaves the nullifiers of Islam (nawaqid) in force: words or acts that the schools hold take a person out of Islam.\n- **Proposed:** The English turns a default into a near-absolute bar. الأصل here is the jurists' term for the default rule, which stands until evidence displaces it. The rule that whoever says the shahada is presumed a Muslim is common ground, the strictest schools included, and it leaves the nullifiers of Islam (nawāqiḍ) in force: words or acts that the schools hold take a person out of Islam. Ibn Taymiyya, for one, holds both together: a statement may be kufr, while the specific speaker is not judged a kāfir until the proof is established against him (Majmūʿ al-fatāwā 23/345, https://shamela.ws/book/7289/12004).",
+   "original_proposal": "**C-252** · severity 2 · lexicon · note 123 (cmp-s9a-asl)  \n*Items: I2729, I2733, I2734, I2735*\n\n- **Problem:** Letter AR §9a: «الأصل في الإسلام هو أن من قال ... فهو مسلم، ولا يجوز تكفيره»; EN 'Quintessentially in Islam'. The note's gloss of الأصل ('the usul term for a default') has no source, and a sentence in quotation marks ('The default is that whoever says the shahada is a Muslim') is the note's own paraphrase, credited to 'every school' without a page. The jurists' 'default' use is attested (e.g. Aḥmad al-Zarqā, Sharḥ al-qawāʿid al-fiqhiyya p. 107, https://shamela.ws/book/6330/60: «فالقول لمدعي الجد لأنه الأصل»), but Agent 3's Kashshāf citation was not read on a page, so it is left out. Ibn Taymiyya 23/345 (https://shamela.ws/book/7289/12004, verified) shows the presumption and the nullifiers held together. 'Quintessentially' is wrong on either reading.\n- **Now:** The English turns a technical presumption into a near-absolute bar. الأصل is the usul term for a default that holds until evidence displaces it. \"The default is that whoever says the shahada is a Muslim\" is accepted by every school, the strictest included, and it leaves the nullifiers of Islam (nawaqid) in force: words or acts that the schools hold take a person out of Islam.\n- **Proposed:** The English turns a default into a near-absolute bar. الأصل here is the jurists' term for the default rule, which stands until evidence displaces it. The rule that whoever says the shahada is presumed a Muslim is common ground, the strictest schools included, and it leaves the nullifiers of Islam (nawāqiḍ) in force: words or acts that the schools hold take a person out of Islam. Ibn Taymiyya, for one, holds both together: a statement may be kufr, while the specific speaker is not judged a kāfir until the proof is established against him (Majmūʿ al-fatāwā 23/345, https://shamela.ws/book/7289/12004).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

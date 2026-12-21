@@ -1,0 +1,118 @@
+[
+ {
+  "id": "M-0879",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "Owner ruling (approved-before.md header): note 170 must show that the relied-upon (mu'tamad) view of three of the four schools allows a father to force an adult virgin. The auto-fix lists only the inner-school backers of the consent report (al-Fa'iq 'al-asahh', al-Zarkashi 'azhar'), which makes the Hanbali position look split. The same al-Insaf 8/55 line gives compulsion as 'al-sahih min al-madhhab', held by 'jamahir al-ashab', with her permission only recommended. Also ties to M-0880.r1 (Shafi'i text cited).",
+  "fix": "Replace the consent sentence with: The other report from Ahmad, chosen by Abu Bakr 'Abd al-'Aziz and Ibn Taymiyya, requires her consent; Ibn Qudama gives it as the view of al-Awza'i, al-Thawri, Abu 'Ubayd, Abu Thawr, Ibn al-Mundhir and the Hanafis (al-Mughni 7/40). Its evidence is a hadith in both Sahihs: لا تنكح الأيم حتى تستأمر، ولا تنكح البكر حتى تستأذن ('a woman who has been married is not married off until she is consulted, and a virgin not until her permission is asked'). The school's relied-upon view is still compulsion: al-Mardawi gives it as على الصحيح من المذهب ... وعليه جماهير الأصحاب ('the correct view of the school ... held by the great majority of its authorities'), and on it her permission is only recommended (فعلى المذهب: يستحب إذنها); a few later Hanbalis prefer the consent report (al-Fa'iq: الأصح; al-Zarkashi: أظهر), al-Insaf 8/55. Keep the statement that compelling an adult virgin is the relied-upon view of the Maliki, Shafi'i and Hanbali schools. Change the last sentence to: 'for adult women the Hanafis, a minority report from Ahmad and a line of early jurists reject it; the relied-upon view of the other three schools allows it.'",
+  "evidence": [
+   {
+    "text": "البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب ... وعنه: لا يجبرها. اختاره أبو بكر. والشيخ تقي الدين ... قال في الفائق: وهو الأصح. قال الزركشي: هي أظهر ... فعلى المذهب: يستحب إذنها",
+    "url": "https://shamela.ws/book/21609/3598"
+   },
+   {
+    "text": "والثانية، ليس له ذلك، اختارها أبو بكر. وهو مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر",
+    "url": "https://shamela.ws/book/8463/2850"
+   }
+  ]
+ },
+ {
+  "id": "M-0904",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "M-0900.r1 (owner: bulugh is disputed between the schools). The auto-verdict adds the three tests (emission, pubic hair, fifteen) as Ibn Qudama's, but they are al-Khiraqi's matn (introduced by قال:), and fifteen is the Hanbali age only. Rule 9 (attribute matn vs commentary) and the approved bulugh footnote both require saying so.",
+  "fix": "After بغير خلاف add: Ibn Qudama's reasons are the agreed hadith banning the killing of women and children, and ولأن الصبي يصير رقيقا بنفس السبي، ففي قتله إتلاف المال ('because the boy becomes a slave by the capture itself, so killing him destroys property'). Who counts as a boy is set by al-Khiraqi's matn, which Ibn Qudama explains: لم يقتل من لم يحتلم، أو ينبت، أو يبلغ خمس عشرة سنة ('one who has not had an emission, grown [pubic] hair or reached fifteen is not killed'), so a boy past any of these may be. Fifteen is the Hanbali age; the age of bulugh is disputed between the schools (see the bulugh footnote). Ibn Qudama's 'without disagreement' is his claim.",
+  "evidence": [
+   {
+    "text": "مسألة؛ قال: (وإذا فتح حصن، لم يقتل من لم يحتلم، أو ينبت، أو يبلغ خمس عشرة سنة) وجملة ذلك أن الإمام إذا ظفر بالكفار، لم يجز أن يقتل صبيا [لم يبلغ] ، بغير خلاف ... ولأن الصبى يصير رقيقا بنفس السبى، ففى قتله إتلاف المال",
+    "url": "https://shamela.ws/book/6910/6863"
+   }
+  ]
+ },
+ {
+  "id": "M-0970",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "Note 194 is rd-ibn-abbas-levels, the note C-351.r1 rewrote, and the owner's ruling: removal of a ruler who does not rule by the Sharia holds regardless of the kufr label (C-351.r1, with Muslim 1838). The auto-verdict adds Ibn Taymiyya's 'he is like other sinners' in the letter's favour with no link to that point, so it can be read as shielding the ruler. Keep the quote, but say it settles takfir only.",
+  "fix": "Extend the quote with ثم يزعمون أن اعتقادهم هو حكم الله ('then they claim their own belief is God's ruling'). Add, in the letter's favour: وأما من كان ملتزما لحكم الله ورسوله باطنا وظاهرا، لكن عصى واتبع هواه، فهذا بمنزلة أمثاله من العصاة ('one who is bound to the rule of God and his messenger inwardly and outwardly but disobeys and follows his whim is like other sinners'), Minhaj al-sunna 5/131. Then: 'This settles takfir, not removal. A sinner-ruler may still be deposed (see part B of this note): the condition of obedience is in the hadith, «لو استعمل عليكم عبد يقودكم بكتاب الله، فاسمعوا له وأطيعوا» (Muslim 1838), and Iyad names a change to the Sharia beside kufr as voiding his authority (Sharh Muslim 12/229).'",
+  "evidence": [
+   {
+    "text": "وأما من كان ملتزما لحكم الله ورسوله باطنا وظاهرا، لكن عصى واتبع هواه، فهذا بمنزلة أمثاله من العصاة",
+    "url": "https://shamela.ws/book/927/2439"
+   },
+   {
+    "text": "C-351.r1 (approved-before.md): 'lesser kufr' settles takfir, not removal; Muslim 1838 «يقودكم بكتاب الله»",
+    "url": "https://shamela.ws/book/927/2439"
+   }
+  ]
+ },
+ {
+  "id": "M-1195",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "M-0221.r1 (owner, 20 Dec): keep the lexicon gloss of falta but do not let it soften 'Umar's own judgement that God averted its evil, and his rule against repeating it. The auto-approved glossary wording gives only the lexicon and the Ansar's opposition.",
+  "fix": "Glossary 'caliphate': '... Abu Bakr's pledge, the model, was by 'Umar's own account a falta, made suddenly, without prior deliberation (Lisan 2/67), after the Ansar had first opposed it. 'Umar added «ولكن الله وقى شرها» (\"but God averted its evil\") and forbade repeating it: «من بايع رجلا عن غير مشورة...» (al-Bukhari 6830).'",
+  "evidence": [
+   {
+    "text": "كان ذلك الأمر فلتة أي فجأة إذا لم يكن عن تدبر ولا تردد",
+    "url": "https://shamela.ws/book/1687/871"
+   },
+   {
+    "text": "M-0221.r1 (approved-before.md): ألا وإنها قد كانت كذلك، ولكن الله وقى شرها (al-Bukhari 6830)",
+    "url": "https://shamela.ws/book/1687/871"
+   }
+  ]
+ },
+ {
+  "id": "M-0068",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The auto-fix drops 'Christian' and credits it only to the late 'Ali al-Qari via 'Awn al-ma'bud. The mohammed-precedents report (no. 8, Ibn Hisham 2/526) already shows Ibn Ishaq himself says Ukaydir وكان نصرانيا. So the word stays; only the citation changes.",
+  "fix": "Keep 'the Christian king of Duma' and cite Ibn Ishaq for it: 'Ibn Ishaq (no informant named): أكيدر بن عبد الملك، رجل من كندة كان ملكا عليها، وكان نصرانيا ('a man of Kinda who was its king, and he was a Christian'), Ibn Hisham 2/526.' Abu Dawud 3037 itself does not say so.",
+  "evidence": [
+   {
+    "text": "فبعثه إلى أكيدر دومة، وهو أكيدر بن عبد الملك، رجل من كندة كان ملكا عليها، وكان نصرانيا",
+    "url": "https://shamela.ws/book/23833/1263"
+   }
+  ]
+ },
+ {
+  "id": "M-1032",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The fix cites al-Sakhawi for لم أقف عليه only, cutting his next words ومعناه صحيح ('its meaning is sound'). The page elsewhere says 'He accepts the meaning, and that must be stated', and C-374.r1 (A1) pairs this with al-Manufi's rebuttal from Q 4:66. Rule 9: do not cut a source's own counter-point.",
+  "fix": "As the auto-fix, but write: 'al-Zarkashi says لم أقف عليه (\"I have not found it\"); al-Sakhawi says the same and adds ومعناه صحيح (\"its meaning is sound\"), his opinion, which al-Manufi rejects with Q 4:66 (al-Asrar al-marfu'a p. 180).'",
+  "evidence": [
+   {
+    "text": "قال الزركشي لم أقف عليه ... قال السخاوي لم أقف عليه ومعناه صحيح وقال المنوفي ما ادعاه من صحة معناه عجيب إذ لا ملازمة بين حب الوطن وبين الإيمان ويرده قوله تعالى {ولو أنا كتبنا عليهم}",
+    "url": "https://shamela.ws/book/6056/180"
+   }
+  ]
+ },
+ {
+  "id": "M-0930",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "C-116.r1 and rule 4: al-Shafi'i's ownership limit concerns Muslims' burial ground only. M-0929's fix says so; M-0930's does not, so the al-Umm limit could again read as general protection of graves.",
+  "fix": "As the auto-fix, then add: 'These are rules for Muslims' own burial ground; they protect no non-Muslim grave or shrine (see note 36: al-Bukhari 428, 3020, 4355).'",
+  "evidence": [
+   {
+    "text": "C-116.r1 (approved-before.md): that limit concerns Muslims' own burial ground; al-Bukhari 428 «أمر النبي بقبور المشركين فنبشت»",
+    "url": "https://shamela.ws/book/1655/301"
+   }
+  ]
+ },
+ {
+  "id": "M-0121",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "The auto-verdict adds only al-Bukhari's doubt about Iyas's companionship. The same footnote, and the mohammed-precedents report (Abu Dawud 2146 entry), give Abu Hatim, Abu Zur'a and Ibn Hajar affirming it, and Ibn Hajar grading the chain sound. Giving only the doubt overclaims against an accepted report (rule 9).",
+  "fix": "Add: 'al-Bukhari: لا تعرف له صحبة (\"his companionship is not known\"); Abu Hatim and Abu Zur'a affirm it, and Ibn Hajar prefers it and grades the chain sound in al-Isaba (all as quoted by al-Arna'ut).'",
+  "evidence": [
+   {
+    "text": "لا تعرف له صحبة، وخالفه أبو حاتم وأبوزرعة، فأثبتا صحته كما في الجرح والتعديل ٢/ ٢٨٠، ورجح الحافظ صحبته في تهذيب التهذيب، وصحح إسناد حديثه هذا في الإصابة",
+    "url": "https://shamela.ws/book/117359/1750"
+   }
+  ]
+ }
+]

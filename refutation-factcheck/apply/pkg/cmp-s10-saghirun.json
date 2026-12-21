@@ -1,0 +1,141 @@
+{
+ "note": {
+  "id": "cmp-s10-saghirun",
+  "cat": "translation",
+  "severity": 3,
+  "section": "s10",
+  "title": "Q 9:29 \"humbled\" softened to \"readily being subdued\"",
+  "en": [
+   "until they pay the jizya tribute, readily being subdued",
+   "levied while the subjects are ‘readily being subdued’"
+  ],
+  "ar": [
+   "عن يد وهم صاغرون"
+  ],
+  "body": "<p>Softened, and the letter's theory of \"two kinds of jizya\" rests on the softening. All three classical dictionaries give \"abased, humiliated\" for <span lang=ar dir=rtl>صاغرون</span>. <a class=\"bk\" href=\"https://shamela.ws/book/1687/2419\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>والصغار، بالفتح: الذل والضيم … والصاغر: الراضي بالذل والضيم</span> (\"saghar is abasement and oppression... the saghir is one who accepts abasement and oppression\"), and on the verse <span lang=ar dir=rtl>أي أذلاء</span> (\"i.e. abased\"). <a class=\"bk\" href=\"https://shamela.ws/book/21710/1358\" target=\"_blank\" rel=\"noopener\">Maqayis</a>: a root <span lang=ar dir=rtl>يدل على قلة وحقارة</span> (\"denoting smallness and contempt\"). <a class=\"bk\" href=\"https://shamela.ws/book/43/7766\" target=\"_blank\" rel=\"noopener\">Al-Tabari</a>: <span lang=ar dir=rtl>وهم أذلاء مقهورون</span> (\"abased and subjugated\").</p><p>\"Readily\", if it renders <span lang=ar dir=rtl>عن يد</span>, asserts willingness where <a class=\"bk\" href=\"https://shamela.ws/book/43/7765\" target=\"_blank\" rel=\"noopener\">al-Tabari</a> says the phrase is used of anyone who pays one who overpowers him, <span lang=ar dir=rtl>طائعا له أو كارها</span> (\"willingly or unwillingly\"). <a class=\"bk\" href=\"https://shamela.ws/book/1687/8031\" target=\"_blank\" rel=\"noopener\">Lisan</a> gives first <span lang=ar dir=rtl>عن ذل … عن قهر وذل واستسلام</span> (\"from abasement... by subjugation and surrender\"). Al-Tabari also reports that the verse came with the order to make war on the Byzantines, which led to Tabuk, against the letter's claim that it targets those who \"pre-emptively attacked Muslims\".</p><p>Best defence: al-Shafi'i, recorded in <a class=\"bk\" href=\"https://shamela.ws/book/1687/2419\" target=\"_blank\" rel=\"noopener\">Lisan</a>, glossed saghar as <span lang=ar dir=rtl>يجري عليهم حكم المسلمين</span> (\"the rule of the Muslims is applied to them\"), which supports \"subdued\" without humiliation. It does not support \"readily\".</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/459 (shamela.ws/book/1687/2419); 15/424",
+   "al-Fayruzabadi, al-Qamus 1/425",
+   "Ibn Faris, Maqayis 3/290",
+   "al-Tabari, Jami' al-bayan 14/199-200 (shamela.ws/book/43/7765, /7766)"
+  ],
+  "report": "Comparison T1 #21; Comparison T2 (صاغرون, عن يد); Audit Part B, Part 2 #2",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic quotes the verse itself (عن يد وهم صاغرون); the softening is in the English rendering, used twice. The two-jizya theory is in both (see the al-Ṭabarī note).",
+  "verdict_line": "Wrong in the English only: «صاغرون» means humbled, abased",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "readily being subdued",
+    "fix": "humbled, abased",
+    "occurrence": "all",
+    "where": "both occurrences of the verse rendering"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-275",
+   "approved_version": "C-275.r1",
+   "apply_text": "Softened in the English. The softening does not create the two-kind theory, which rests on reading 9:29 through 9:13, but it hides from the English reader what the first kind meant. The lexicons and al-Ṭabarī give abasement for صاغرون: Lisān, والصاغر: الراضي بالذل والضيم ('the ṣāghir is one who submits to abasement and oppression'); Maqāyīs, a root of smallness and contempt; al-Ṭabarī, أذلاء مقهورون. The word joins submission to humiliation; the English keeps the submission and drops the humiliation. Render it 'while humiliated' (as M-0740.r1), and use 'humiliated' for 'humbled' in this note's title and verdict line. | Lisān lists several readings of عن يد: عن ذل وعن اعتراف للمسلمين بأن أيديهم فوق أيديهم ('in abasement, acknowledging that the Muslims' hands are above theirs'), عن إنعام عليهم ('as a favour to them'), عن قهر وذل واستسلام ('under force, abasement and surrender'); if the hand is the taker's, عن يد قاهرة مستولية ('from an overpowering hand'); if the payer's, عن يد مواتية مطيعة غير ممتنعة ('with a compliant, obedient hand that does not refuse'); Abū ʿUbayda: whoever pays it without good will has paid it ʿan yad (15/424, https://shamela.ws/book/1687/8031). 'Compliant' has footing; 'readily', which suggests willingness, does not.",
+   "original_proposal": "**C-275** · severity 2 · consistency · note 146 (cmp-s10-saghirun), first and second paragraphs  \n*Items: I3120, I3122, I3129*\n\n- **Problem:** (1) 'the two-kind theory rests on the softening' does not follow: the letter applies 'readily being subdued' to the FIRST kind (those who fought) and 'without harshness' to the second, so softening blurs the contrast; the theory rests on reading 9:29 through 9:13. (2) The lexicons define the ṣāghir as one who ACCEPTS abasement: Lisān 4/459 «والصاغر: الراضي بالذل والضيم» (https://shamela.ws/book/1687/2419); the note's 'abased, humiliated' drops the acceptance, the letter's 'readily being subdued' drops the abasement. (3) The Lisān quote for عن يد joins two of three «قيل» views and hides the middle one, «عن إنعام عليهم»; the same entry gives, from Ibn al-Athīr on Salmān's hadith, «عن يد مواتية مطيعة غير ممتنعة» if the hand is the payer's, and Abū ʿUbayda: «من أعطاها عن غير طيبة نفس فقد أعطاها عن يد» (15/424, https://shamela.ws/book/1687/8031). So 'compliant' has footing; 'readily' (willingly) does not. Agent 3's three rewrites are right; tightened into one.\n- **Now:** Softened, and the letter's theory of \"two kinds of jizya\" rests on the softening. All three classical dictionaries give \"abased, humiliated\" for صاغرون. | Lisan gives first عن ذل … عن قهر وذل واستسلام (\"from abasement... by subjugation and surrender\").\n- **Proposed:** Softened in the English. The softening does not create the two-kind theory, which rests on reading 9:29 through 9:13, but it hides from the English reader what the first kind meant. All three classical dictionaries define the ṣāghir as one who accepts abasement: the word joins submission to humiliation. The English keeps the submission and drops the humiliation. | Lisān lists several readings of عن يد: عن ذل ('in abasement'), عن إنعام عليهم ('as a favour to them'), عن قهر وذل واستسلام ('under force, abasement and surrender'), and, if the hand is the payer's, عن يد مواتية مطيعة غير ممتنعة ('with a compliant, obedient hand that does not refuse'); Abū ʿUbayda: whoever pays it without good will has paid it ʿan yad (15/424, https://shamela.ws/book/1687/8031). 'Compliant' has footing; 'readily', which suggests willingness, does not.",
+   "evidence": [
+    {
+     "text": "Lisān 4/459: «والصاغر: الراضي بالذل والضيم»",
+     "url": "https://shamela.ws/book/1687/2419"
+    },
+    {
+     "text": "Lisān 15/424: «قيل: معناه عن ذل وعن اعتراف للمسلمين بأن أيديهم فوق أيديهم، وقيل: عن يد أي عن إنعام عليهم ... وإن أريد بها يد الآخذ فالمعنى عن يد قاهرة مستولية»",
+     "url": "https://shamela.ws/book/1687/8031"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0740",
+   "approved_version": "M-0740.r1",
+   "apply_text": "Redline: 'readily being subdued' -> 'from the hand [in submission], while humiliated'. Evidence, sorted. A (Qur'an and lexicon): صاغر is 'the abject, contemptible one': al-Tabari «وهم أذلاء مقهورون. يقال للذليل الحقير: صاغر» ('abased and overpowered; the abject and contemptible is called saghir', Tafsir 11/407); Ibn Kathir «ذليلون حقيرون» ('abased, contemptible', 4/133). B (Companions, practice): 'Umar wrote to the commanders of the armies to seal the necks of the jizya-payers with lead, cut their forelocks, make them ride side-saddle and not resemble Muslims (Ibn al-Mundhir, al-Awsat 6/13); al-Bayhaqi calls the neck-sealing order «الثابت عن عمر» ('established from 'Umar', Ma'rifat al-sunan 13/383). C (Successors): 'Ikrima: «تأخذها وأنت جالس وهو قائم» ('you take it sitting while he stands', al-Tabari 11/408). D (later jurists): Ahmad (Hanbal's report): those who did not pay were dragged by the hand and sealed on the neck, and «هو الصغار الذي قال الله» ('that is the saghar God spoke of'); in Muhanna's report «يستحب أن يتعبوا في الجزية», which Abu Ya'la explains as «الاستخفاف بهم وإذلالهم» ('to belittle and humiliate them') (Ahkam ahl al-dhimma 1/35). E (counter-evidence, athar): Hisham b. Hakim, a Companion, objected when men in Syria were stood in the sun with oil poured on their heads over jizya, citing Mohammed: 'God will torment those who torment people in this world' (Muslim 2613). This forbids torture beyond the payment, not humiliation. F (opinions, non-binding): Ibn al-Qayyim says the saghar is only their accepting Islamic rule and paying, and that no Companion dragged or struck payers (Ahkam 1/35); al-Tabari records a third view that paying is itself the saghar. Both are opinions; the 'Umar reports in B show a visible humiliation that goes beyond the moment of payment.",
+   "original_proposal": "**M-0740** (I3116, translation): Proposed English for the verse, word by word and then as a whole: «حَتَّى يُعْطُوا الْجِزْيَةَ عَنْ يَدٍ وَهُمْ صَاغِرُونَ» 'until they pay the jizya from the hand (in submission), humbled'. The redline 'humbled, abased' is accurate.",
+   "evidence": [
+    {
+     "text": "al-Tabari, Tafsir (Turki ed.) 11/407",
+     "url": "https://shamela.ws/book/7798/7782"
+    },
+    {
+     "text": "al-Tabari 11/408 ('Ikrima; other views)",
+     "url": "https://shamela.ws/book/7798/7783"
+    },
+    {
+     "text": "Ibn Kathir, Tafsir 4/133",
+     "url": "https://shamela.ws/book/8473/1932"
+    },
+    {
+     "text": "Ibn al-Mundhir, al-Awsat 6/13 ('Umar's letter)",
+     "url": "https://shamela.ws/book/1568/2408"
+    },
+    {
+     "text": "al-Bayhaqi, Ma'rifat al-sunan 13/383 ('established from 'Umar')",
+     "url": "https://shamela.ws/book/2863/7023"
+    },
+    {
+     "text": "Ibn al-Qayyim, Ahkam ahl al-dhimma 1/35 (Ahmad, Abu Ya'la, his own view)",
+     "url": "https://shamela.ws/book/218/96"
+    },
+    {
+     "text": "Muslim 2613 (Hisham b. Hakim)",
+     "url": "https://shamela.ws/book/1727/6593"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0741",
+   "approved_version": "M-0741.r1",
+   "apply_text": "Opinion (modern, non-binding): the soft reading has a modern precedent in Rashīd Riḍā (d. 1935), Tafsīr al-Manār 10/255. He glosses «عن يد» as «أي قدرة وسعة، فلا يظلمون ويرهقون» ('i.e. from means and ability, so they are not wronged or overburdened') and ṣaghār as «خضد شوكتهم، والخضوع لسيادتكم وحكمكم» ('breaking their power, and submission to your sovereignty and rule'). Even this reading does not give 'readily', and it is set against the glosses of al-Ṭabarī and Ibn Kathīr ('abased, contemptible') and ʿUmar's orders to his governors, which make ṣaghār a visible humiliation (see the 9:29 note).",
+   "original_proposal": "**M-0741** (I3127, other): Missing lead: the likely modern source of the letter's soft reading is Riḍā, Tafsīr al-Manār 10/255 (https://shamela.ws/book/12304/4125), who glosses عن يد as «عن قدرة وسعة، فلا يظلمون» and ṣaghār as «الخضوع لسيادتكم وحكمكم».",
+   "evidence": [
+    {
+     "text": "والثاني لكم، وهو الصغار المراد به خضد شوكتهم، والخضوع لسيادتكم وحكمكم",
+     "url": "https://shamela.ws/book/12304/4125"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0742",
+   "approved_version": "M-0742.r1",
+   "apply_text": "Best defence: al-Shafi'i reports from «عدداً من أهل العلم» that saghar is «أن يجري عليهم حكم الإسلام» ('that the rule of Islam is applied to them') and endorses it: «فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه» ('once its rule applies to them, they are humiliated by what it imposes on them'), al-Umm 4/186 (Lisan 4/459 gives it as his, with «حكم المسلمين»). This is al-Shafi'i's opinion. It places the humiliation in subjection to Muslim rule, not in treatment at payment; it does not remove the humiliation, and it does not support 'readily'. Against it: the lexicons and al-Tabari gloss saghirun as abased (\"أذلاء\"), and 'Umar's order to seal the necks of the jizya-payers shows a visible humiliation (Ibn Abi Shayba no. 34822, graded sahih by the editor; see 9:29, M-0740.r1). Add al-Umm 4/186 (shamela.ws/book/1655/1042) to Sources.",
+   "original_proposal": "**M-0742** (I3132, speaker): In al-Umm 4/186 (https://shamela.ws/book/1655/1042) al-Shāfiʿī reports this gloss from «عدداً من أهل العلم» and then endorses it; Lisān attributes it to him directly, with «حكم المسلمين» for al-Umm's «حكم الإسلام».",
+   "evidence": [
+    {
+     "text": "وسمعت عددا من أهل العلم يقولون الصغار أن يجري عليهم حكم الإسلام ... فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه",
+     "url": "https://shamela.ws/book/1655/1042"
+    },
+    {
+     "text": "وكان عمر يختم أهل الجزية في أعناقهم (صحيح)",
+     "url": "https://shamela.ws/book/333/39978"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0743",
+   "approved_version": "M-0743",
+   "apply_text": "Sources entry without page link.",
+   "original_proposal": "**M-0743** (I3135, link): Sources entry without page link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0744",
+   "approved_version": "M-0744",
+   "apply_text": "Sources entry without page link.",
+   "original_proposal": "**M-0744** (I3136, link): Sources entry without page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

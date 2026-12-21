@@ -1,0 +1,199 @@
+{
+ "note": {
+  "id": "asb-2-190-omits",
+  "cat": "asbab",
+  "severity": 3,
+  "section": "s8",
+  "title": "2:190: both classical readings cut against the letter",
+  "en": [
+   "And fight in the way of God with those who fight against you, but aggress not",
+   "The reason behind jihad for Muslims is to fight those who fight them, not to fight anyone who does not fight them"
+  ],
+  "ar": [
+   "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا",
+   "هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم"
+  ],
+  "body": "<p><b>The letter turns 2:190 into a standing rule, \"fight only those who fight you\". The tafsīr gives the verse two readings, and neither is this one.</b></p><p>One camp held that the restriction was real and was later abrogated. al-Ṭabarī reports: <span lang=ar dir=rtl>أمر فيها المسلمون بقتال من قاتلهم من المشركين، والكف عمن كف عنهم، ثم نسخت ب\"براءة\"</span> (\"in it the Muslims were commanded to fight those of the polytheists who fought them and to leave those who left them alone; then it was abrogated by Barāʾa\"). Ibn Zayd: <span lang=ar dir=rtl>قد نسخ هذا!</span> (\"This has been abrogated!\"), by 9:36 (<a class=\"bk\" href=\"https://shamela.ws/book/43/1697\" target=\"_blank\" rel=\"noopener\">3/561-562</a>).</p><p>The other camp keeps the verse in force by reading \"those who fight you\" as the enemy's fighting men. al-Ṭabarī prefers the view of ʿUmar b. ʿAbd al-ʿAzīz, <span lang=ar dir=rtl>لا تقاتل من لا يقاتلك</span> (\"do not fight whoever does not fight you\"), and specifies it as women, children and monks (<a class=\"bk\" href=\"https://shamela.ws/book/43/1698\" target=\"_blank\" rel=\"noopener\">3/563</a>). His paraphrase of the verse in force ends <span lang=ar dir=rtl>حتى ينيبوا إلى طاعتي، أو يعطوكم الجزية صغارا إن كانوا أهل كتاب</span> (\"until they turn back to obedience to me, or give you the jizya in humiliation if they are People of the Book\"). al-Naḥḥās agrees (<a class=\"bk\" href=\"https://shamela.ws/book/13073/62\" target=\"_blank\" rel=\"noopener\">1/107</a>). Ibn Kathīr calls the phrase <span lang=ar dir=rtl>تهييج وإغراء بالأعداء</span> (\"a rousing and inciting against the enemy\"), <a class=\"bk\" href=\"https://shamela.ws/book/8473/572\" target=\"_blank\" rel=\"noopener\">1/523-524</a>.</p><p>So the verse means either \"do not attack the enemy's non-combatants\" or a rule that was abrogated. Neither reading gives \"only those who attacked first\".</p><p><b>The rule has early holders, as a minority, and none of them makes it a ban.</b> Al-Sarakhsī reports al-Thawrī: <span lang=ar dir=rtl>القتال مع المشركين ليس بفرض، إلا أن تكون البداية منهم</span> ('fighting the polytheists is not obligatory unless they start it'), from 2:191 and 9:36, and answers him with 9:123, 2:190 and 9:29 (<a class=\"bk\" href=\"https://shamela.ws/book/5434/187\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ al-Siyar al-kabīr</i> 1/187</a>). Mujāhid glosses the end of 2:193 as <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> ('fight only those who fight you'), <a class=\"bk\" href=\"https://shamela.ws/book/43/1710\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 3/574</a>. The step from 'not obligatory' to 'not allowed' is ʿAbduh's (<a class=\"bk\" href=\"https://shamela.ws/book/12304/569\" target=\"_blank\" rel=\"noopener\"><i>al-Manār</i> 2/168-173</a>).</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 3/561-563 (on 2:190) (shamela.ws/book/43)",
+   "al-Naḥḥās, al-Nāsikh wa-l-mansūkh 1/107 (shamela.ws/book/13073)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 1/523-524 (shamela.ws/book/8473)",
+   "al-Sarakhsī, Sharḥ al-Siyar al-kabīr 1/187 (shamela.ws/book/5434/187)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 3/574 (on 2:193)",
+   "ʿAbduh and Riḍā, Tafsīr al-Manār 2/168-173 (shamela.ws/book/12304/569)",
+   "(<a href=\"https://shamela.ws/book/43/1697\">al-Ṭabarī 3/562</a>)",
+   "(<a href=\"https://shamela.ws/book/13073/62\">al-Naḥḥās, al-Nāsikh p. 107</a>)",
+   "(<a href=\"https://shamela.ws/book/8473/572\">Ibn Kathīr (Salāma) 1/523</a>)",
+   "(<a href=\"https://shamela.ws/book/43/1710\">al-Ṭabarī 3/574</a>)"
+  ],
+  "report": "Asbab findings, table row 2:190; asbab-warfare §2 and Corrections #3",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Same reading of 2:190 in both versions; the tafsīr reads otherwise",
+  "basis": "The Arabic gives the same rule: هو أن يقاتل المسلمون من يقاتلهم، ولا يقاتلوا أحداً لم يقاتلهم, after quoting 2:190.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-181",
+   "approved_version": "C-181",
+   "apply_text": "· severity 2 · application · note 84 (asb-2-190-omits), first and fourth paragraphs  \n*Items: I1833*\n\n- **Problem:** 'Neither is this one' is wrong for the first reading. al-Ṭabarī's first camp says exactly that the verse commanded fighting those who fight and leaving those who refrain: «أمر فيها المسلمون بقتال من قاتلهم من المشركين، والكف عمن كف عنهم، ثم نسخت ب\"براءة\"»; al-Rabīʿ: «كان رسول الله ﷺ يقاتل من يقاتله، ويكف عمن كف عنه، حتى نزلت براءة» (3/561-562, https://shamela.ws/book/43/1696, /1697). That reading is the letter's rule, as an abrogated stage. The note's own second paragraph says as much, so the first paragraph contradicts it.\n- **Now:** The tafsīr gives the verse two readings, and neither is this one. | Neither reading gives \"only those who attacked first\".\n- **Proposed:** The tafsīr gives the verse two readings. One is the letter's rule, but as an early stage later abrogated; the other keeps the verse in force but makes it about non-combatants. Neither makes it a standing rule. | Neither reading gives \"only those who attacked first\" as the rule in force.",
+   "original_proposal": "**C-181** · severity 2 · application · note 84 (asb-2-190-omits), first and fourth paragraphs  \n*Items: I1833*\n\n- **Problem:** 'Neither is this one' is wrong for the first reading. al-Ṭabarī's first camp says exactly that the verse commanded fighting those who fight and leaving those who refrain: «أمر فيها المسلمون بقتال من قاتلهم من المشركين، والكف عمن كف عنهم، ثم نسخت ب\"براءة\"»; al-Rabīʿ: «كان رسول الله ﷺ يقاتل من يقاتله، ويكف عمن كف عنه، حتى نزلت براءة» (3/561-562, https://shamela.ws/book/43/1696, /1697). That reading is the letter's rule, as an abrogated stage. The note's own second paragraph says as much, so the first paragraph contradicts it.\n- **Now:** The tafsīr gives the verse two readings, and neither is this one. | Neither reading gives \"only those who attacked first\".\n- **Proposed:** The tafsīr gives the verse two readings. One is the letter's rule, but as an early stage later abrogated; the other keeps the verse in force but makes it about non-combatants. Neither makes it a standing rule. | Neither reading gives \"only those who attacked first\" as the rule in force.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-182",
+   "approved_version": "C-182.r1",
+   "apply_text": "al-Tabari prefers the view of ʿUmar b. ʿAbd al-ʿAziz, لا تقاتل من لا يقاتلك ('do not fight whoever does not fight you'), which ʿUmar's report explains as women, children and monks; in another report ʿUmar adds ومن لم ينصب لك الحرب منهم ('and those of them who have not set up war against you'). Al-Tabari's own gloss is their women and children, and he gives the reason: «فإنهم أموال وخول لهم إذا غلب المقاتلون منهم فقهروا» ('for they are property and chattels for [the Muslims] once their fighters are beaten and subdued'), 3/562-563.",
+   "original_proposal": "**C-182** · severity 2 · speaker · note 84 (asb-2-190-omits), third paragraph  \n*Items: I1836*\n\n- **Problem:** 'women, children and monks' is inside ʿUmar b. ʿAbd al-ʿAzīz's report («أي: لا تقاتل من لا يقاتلك، يعني: النساء والصبيان والرهبان», no. 3095), not al-Ṭabarī's specification; al-Ṭabarī's own words are «دون من لم يكن منه قتال من نسائهم وذراريهم» (3/563, https://shamela.ws/book/43/1698). The other report from ʿUmar (no. 3091, 3/562, https://shamela.ws/book/43/1697) reads «إن ذلك في النساء والذرية ومن لم ينصب لك الحرب منهم», which is broader and closer to the letter. The note leaves it out.\n- **Now:** al-Ṭabarī prefers the view of ʿUmar b. ʿAbd al-ʿAzīz, لا تقاتل من لا يقاتلك (\"do not fight whoever does not fight you\"), and specifies it as women, children and monks (3/563).\n- **Proposed:** al-Ṭabarī prefers the view of ʿUmar b. ʿAbd al-ʿAzīz, لا تقاتل من لا يقاتلك (\"do not fight whoever does not fight you\"), which ʿUmar's report explains as women, children and monks; in another report ʿUmar adds ومن لم ينصب لك الحرب منهم (\"and those of them who have not set up war against you\"). Al-Ṭabarī's own gloss is \"their women and children\" (3/562-563).",
+   "evidence": [
+    {
+     "text": "al-Tabari 3/562 no. 3091: «إن ذلك في النساء والذرية ومن لم ينصب لك الحرب منهم»",
+     "url": "https://shamela.ws/book/43/1697"
+    },
+    {
+     "text": "3/563: «من نسائهم وذراريهم، فإنهم أموال وخول لهم إذا غلب المقاتلون منهم فقهروا ... يعني: النساء والصبيان والرهبان»",
+     "url": "https://shamela.ws/book/43/1698"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-183",
+   "approved_version": "C-183",
+   "apply_text": "· severity 2 · consistency · note 84 (asb-2-190-omits), last paragraph; note 90 (cmp-s8-fitna)  \n*Items: I1844, I1997*\n\n- **Problem:** 'None of them makes it a ban' is contradicted by the note's own evidence: Mujāhid glosses the end of 2:193 in prohibitive form, «لا تقاتلوا إلا من قاتلكم» (al-Ṭabarī 3/574, https://shamela.ws/book/43/1710), and note cmp-s8-fitna offers the same words as 'early support the letter could have cited'. On 2:190 itself Mujāhid reads a general order to fight: «أمروا بقتال الكفار» (3/562 no. 3092, https://shamela.ws/book/43/1697), so his 2:193 gloss concerns those who have desisted. Severity 3 lowered to 2: an inconsistency, not a false core claim.\n- **Now:** The rule has early holders, as a minority, and none of them makes it a ban. ... Mujāhid glosses the end of 2:193 as لا تقاتلوا إلا من قاتلكم ('fight only those who fight you'), al-Ṭabarī 3/574. The step from 'not obligatory' to 'not allowed' is ʿAbduh's (al-Manār 2/168-173).\n- **Proposed:** The rule has early holders, as a minority. Al-Thawrī makes it a limit on obligation, not a ban. ... Mujāhid glosses the end of 2:193 as لا تقاتلوا إلا من قاتلكم ('do not fight except whoever fights you'), al-Ṭabarī 3/574, a ban in form, though on 2:190 itself he reads a general order to fight the unbelievers (أمروا بقتال الكفار, 3/562). The step to 'not allowed' as the standing rule is ʿAbduh's (al-Manār 2/168-173). In cmp-s8-fitna, after 'al-Ṭabarī 3/574' add: '(on 2:190 itself Mujāhid reads a general order to fight the unbelievers, 3/562)'.",
+   "original_proposal": "**C-183** · severity 2 · consistency · note 84 (asb-2-190-omits), last paragraph; note 90 (cmp-s8-fitna)  \n*Items: I1844, I1997*\n\n- **Problem:** 'None of them makes it a ban' is contradicted by the note's own evidence: Mujāhid glosses the end of 2:193 in prohibitive form, «لا تقاتلوا إلا من قاتلكم» (al-Ṭabarī 3/574, https://shamela.ws/book/43/1710), and note cmp-s8-fitna offers the same words as 'early support the letter could have cited'. On 2:190 itself Mujāhid reads a general order to fight: «أمروا بقتال الكفار» (3/562 no. 3092, https://shamela.ws/book/43/1697), so his 2:193 gloss concerns those who have desisted. Severity 3 lowered to 2: an inconsistency, not a false core claim.\n- **Now:** The rule has early holders, as a minority, and none of them makes it a ban. ... Mujāhid glosses the end of 2:193 as لا تقاتلوا إلا من قاتلكم ('fight only those who fight you'), al-Ṭabarī 3/574. The step from 'not obligatory' to 'not allowed' is ʿAbduh's (al-Manār 2/168-173).\n- **Proposed:** The rule has early holders, as a minority. Al-Thawrī makes it a limit on obligation, not a ban. ... Mujāhid glosses the end of 2:193 as لا تقاتلوا إلا من قاتلكم ('do not fight except whoever fights you'), al-Ṭabarī 3/574, a ban in form, though on 2:190 itself he reads a general order to fight the unbelievers (أمروا بقتال الكفار, 3/562). The step to 'not allowed' as the standing rule is ʿAbduh's (al-Manār 2/168-173). In cmp-s8-fitna, after 'al-Ṭabarī 3/574' add: '(on 2:190 itself Mujāhid reads a general order to fight the unbelievers, 3/562)'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-184",
+   "approved_version": "C-184.r1",
+   "apply_text": "al-Nahhas agrees (p. 107); the Ibn ʿAbbas report he cites (through ʿAli b. Abi Talha) also protects «ولا من ألقى إليكم السلم وكف يده» ('nor whoever offers you surrender and holds back his hand'), the nearest the tafsir comes to the letter, though it concerns the one who submits, not an enemy who has not attacked. | Sources: al-Nahhas, al-Nasikh wa-l-mansukh p. 107 (shamela.ws/book/13073/62)",
+   "original_proposal": "**C-184** · severity 2 · application · note 84 (asb-2-190-omits), al-Naḥḥās citation  \n*Items: I1851*\n\n- **Problem:** al-Naḥḥās (al-Nāsikh wa-l-mansūkh p. 107, https://shamela.ws/book/13073/62) prefers Ibn ʿAbbās's 'in force' reading, whose list of the protected is «لا تقتلوا النساء والصبيان ولا الشيخ الكبير ولا من ألقى إليكم السلم وكف يده». The last item goes beyond non-combatants and is the nearest classical support for the letter; the note's summary 'do not attack the enemy's non-combatants' leaves it out. Shamela shows no volume (p. 107), and the sources line links the book home page.\n- **Now:** al-Naḥḥās agrees (1/107). | Sources: al-Naḥḥās, al-Nāsikh wa-l-mansūkh 1/107 (shamela.ws/book/13073)\n- **Proposed:** al-Naḥḥās agrees (p. 107); his Ibn ʿAbbās report also protects ولا من ألقى إليكم السلم وكف يده (\"nor whoever offers you peace and holds back his hand\"), the nearest the tafsīr comes to the letter. | Sources: al-Naḥḥās, al-Nāsikh wa-l-mansūkh p. 107 (shamela.ws/book/13073/62)",
+   "evidence": [
+    {
+     "text": "al-Nasikh p. 107: «روى عنه ابن أبي طلحة ... لا تقتلوا النساء والصبيان ولا الشيخ الكبير ولا من ألقى إليكم السلم وكف يده»",
+     "url": "https://shamela.ws/book/13073/62"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0425",
+   "approved_version": "M-0425",
+   "apply_text": "'fight only those who fight you' is in quotation marks as the letter's words but is a paraphrase. Letter: 'to fight those who fight them, not to fight anyone who does not fight them'.",
+   "original_proposal": "**M-0425** (I1830, application): 'fight only those who fight you' is in quotation marks as the letter's words but is a paraphrase. Letter: 'to fight those who fight them, not to fight anyone who does not fight them'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0426",
+   "approved_version": "M-0426.r1",
+   "apply_text": "Basis line: 'The Arabic states the same rule in §8b (هو أن يقاتل المسلمون من يقاتلهم ...), on 22:39-40; its wording echoes 2:190, which the letter quotes a few lines earlier.'",
+   "original_proposal": "**M-0426** (I1832, application): The letter grounds the §8b rule on 22:39-40, not 2:190 (2:190 is quoted in §8 intro). The link is the refutation's reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0427",
+   "approved_version": "M-0427",
+   "apply_text": "The quote «حتى ينيبوا إلى طاعتي...» is al-Ṭabarī 3/563 (https://shamela.ws/book/43/1698); the next citation '(1/107)' belongs to al-Naḥḥās. In the body this is right; make sure the link sits after the Ṭabarī words.",
+   "original_proposal": "**M-0427** (I1838, link): The quote «حتى ينيبوا إلى طاعتي...» is al-Ṭabarī 3/563 (https://shamela.ws/book/43/1698); the next citation '(1/107)' belongs to al-Naḥḥās. In the body this is right; make sure the link sits after the Ṭabarī words.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0428",
+   "approved_version": "M-0428",
+   "apply_text": "Sharḥ al-Siyar al-kabīr on Shamela 5434 shows ص187 without volume (A2).",
+   "original_proposal": "**M-0428** (I1845, link): Sharḥ al-Siyar al-kabīr on Shamela 5434 shows ص187 without volume (A2).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0429",
+   "approved_version": "M-0429.r1",
+   "apply_text": "Replace 'The step from 'not obligatory' to 'not allowed' is ʿAbduh's (al-Manār 2/168-173)' with: 'The step from 'not obligatory' to 'not allowed' is made in Tafsīr al-Manār: «ولا تعتدوا بالقتال فتبدءوهم» (2/168, Riḍā's write-up of ʿAbduh's lessons, not marked as ʿAbduh's words). The passage marked as ʿAbduh's (2/173-174) says that where no one blocks the call «فالله تعالى لا يفرض علينا القتال» ('God does not impose fighting on us').' Make the same change wherever the page writes 'ʿAbduh (2:190 as a standing ban)' or 'is ʿAbduh's (al-Manār 2/172-173)'.",
+   "original_proposal": "**M-0429** (I1847, speaker): The 2/168 gloss «ولا تعتدوا بالقتال فتبدءوهم» is not tagged as ʿAbduh's; it is Riḍā's write-up (A2).",
+   "evidence": [
+    {
+     "text": "(ولا تعتدوا) بالقتال فتبدءوهم، ولا في القتال فتقتلوا من لا يقاتل [unmarked]",
+     "url": "https://shamela.ws/book/12304/569"
+    },
+    {
+     "text": "وهاك ما قاله الأستاذ الإمام: محصل تفسير الآيات",
+     "url": "https://shamela.ws/book/12304/573"
+    },
+    {
+     "text": "وإذا لم يوجد من يمنع الدعوة ويؤذي الدعاة ... فالله تعالى لا يفرض علينا القتال",
+     "url": "https://shamela.ws/book/12304/574"
+    },
+    {
+     "text": "ورده الأستاذ الإمام / قال الأستاذ الإمام (explicit markers on 2/169-170)",
+     "url": "https://shamela.ws/book/12304/570"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0430",
+   "approved_version": "M-0430",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0430** (I1850, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0431",
+   "approved_version": "M-0431",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0431** (I1852, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0432",
+   "approved_version": "M-0432",
+   "apply_text": "No link in Sources line.",
+   "original_proposal": "**M-0432** (I1854, link): No link in Sources line.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0433",
+   "approved_version": "M-0433",
+   "apply_text": "Raw HTML shown in Sources list (render escapes it); also the «أمر فيها...» quote is on 3/561 (book/43/1696), not 3/562.",
+   "original_proposal": "**M-0433** (I1856, link): Raw HTML shown in Sources list (render escapes it); also the «أمر فيها...» quote is on 3/561 (book/43/1696), not 3/562.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0434",
+   "approved_version": "M-0434",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0434** (I1857, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0435",
+   "approved_version": "M-0435",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0435** (I1858, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0436",
+   "approved_version": "M-0436",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0436** (I1859, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "note": {
+  "id": "ref-nahl-16-43-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s3",
+  "title": "English drops the parallel citation 16:43",
+  "en": [
+   "Ask the People of the Remembrance if you do not know."
+  ],
+  "ar": [
+   "و(النحل،١٦ :٤٣)"
+  ],
+  "body": "<p>The English drops one of the two references the Arabic gives. The words “ask the people of the Remembrance if you do not know” occur twice in the Qur'an, and the Arabic cites both places: (الأنبياء ٢١: ٧) and (النحل ١٦: ٤٣). The English keeps only 21:7.</p><p>Both references are right. Q 16:43 reads <span lang=ar dir=rtl>فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ</span>, with the same wording as 21:7. Nothing is lost in substance. The note only records that the two versions do not cite the same verses.</p>",
+  "sources": [
+   "Q 16:43 and 21:7, quranjson surah_16.json, surah_21.json"
+  ],
+  "report": "new: verified against fetched Qur'an text and Arabic transcription p-05",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The Arabic cites 21:7 and 16:43; the English keeps only 21:7. Both references are correct.",
+  "verdict_line": "English drops a reference; neither version wrong",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0363",
+   "approved_version": "M-0363.r1",
+   "apply_text": "Q 16:43 reads «فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ» ('So ask the people of the message if you do not know', Sahih International), with the same wording as 21:7. The translations already disagree on who these people are: Pickthall 'the followers of the Remembrance'; Yusuf Ali 'those who possess the Message'; Hilali-Khan 'those who know the Scripture [learned men of the Taurat (Torah) and the Injeel (Gospel)]'. The tafsirs split three ways. (1) The people of the earlier scriptures: al-Tabari's main reading, through al-Dahhak from Ibn Abbas and from Mujahid: «يعني أهل الكتب الماضية: أبشرًا كانت الرسل التي أتتكم أم ملائكة؟» ('meaning the people of the earlier books: were the messengers who came to you human or angels?') (Tafsir, Turki ed. 14/227-228). (2) The Muslims: Abu Ja'far al-Baqir, «نحن أهل الذكر» ('we are the people of the Remembrance'), through Jabir al-Ju'fi, whom the critics weaken. (3) The people of the Qur'an: Ibn Zayd. Ibn Kathir accepts readings 2 and 3 as true in themselves but rejects them for this verse: «لكن ليس هو المراد هاهنا؛ لأن المخالف لا يرجع في إثباته بعد إنكاره إليه» ('but that is not what is meant here, because one who denies [the Qur'an] would not turn to it to prove what he denies') (Tafsir 4/573); on 21:7 he glosses «أهل العلم من الأمم كاليهود والنصارى» ('the people of knowledge among the nations, such as the Jews and Christians') (5/334). In context the verse answers Quraysh's denial that a messenger could be human. The letter's use of it as a general order to ask Muslim scholars rests on the later, general reading, not on the verse's occasion.",
+   "original_proposal": "**M-0363** (I1600, translation): No English next to the Arabic.",
+   "evidence": [
+    {
+     "text": "al-Tabari, Tafsir (Turki ed.) 14/227, Mujahid",
+     "url": "https://shamela.ws/book/7798/9688"
+    },
+    {
+     "text": "al-Tabari, Tafsir 14/228, Ibn Abbas, al-Baqir, Ibn Zayd",
+     "url": "https://shamela.ws/book/7798/9689"
+    },
+    {
+     "text": "Ibn Kathir, Tafsir (Salama ed.) 4/573 on 16:43",
+     "url": "https://shamela.ws/book/8473/2372"
+    },
+    {
+     "text": "Ibn Kathir, Tafsir 5/334 on 21:7",
+     "url": "https://shamela.ws/book/8473/2743"
+    },
+    {
+     "text": "Translations: Sahih International, Pickthall, Yusuf Ali, Hilali-Khan (fawazahmed0 quran-api dataset)",
+     "url": "https://github.com/fawazahmed0/quran-api"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

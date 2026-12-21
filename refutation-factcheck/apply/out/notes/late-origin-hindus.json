@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "late-origin-hindus",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s11",
+  "title": "'Umayyads considered Hindus dhimmis': treaty practice, without the massacres",
+  "en": [
+   "The Umayyads even considered Hindus and Buddhists to be dhimmis"
+  ],
+  "ar": [
+   "والأمويون اعتبروا الهندوس والبوذيين أهل ذمة"
+  ],
+  "body": "<p><b>The source behind this is the capitulation treaties of al-Balādhurī's account of the Sind campaign under al-Ḥajjāj, some made with Buddhist monks (<i>Futūḥ al-buldān</i> <a class=\"bk\" href=\"https://shamela.ws/book/12221/418\" target=\"_blank\" rel=\"noopener\">pp. 421</a>-<a class=\"bk\" href=\"https://shamela.ws/book/12221/420\" target=\"_blank\" rel=\"noopener\">423</a>). The same pages record mass killing and enslavement by the same commander.</b></p><p>At al-Rūr, Muḥammad b. al-Qāsim took the town by treaty and said: <span lang=ar dir=rtl>ما البد إلا ككنائس النصارى واليهود وبيوت نيران المجوس</span> ('the idol-house is no different from the churches of the Christians and Jews and the fire-temples of the Magians'), and imposed kharāj, <i>Futūḥ al-buldān</i> <a class=\"bk\" href=\"https://shamela.ws/book/12221/419\" target=\"_blank\" rel=\"noopener\">pp. 422</a>-<a class=\"bk\" href=\"https://shamela.ws/book/12221/420\" target=\"_blank\" rel=\"noopener\">423</a>. Al-budd is a house of idols and images (<span lang=ar dir=rtl>بيت فيه أصنام وتصاوير</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1687/1524\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 3/82</a>). The analogy is the nearest thing in the source to the letter's claim, but the protection is a treaty term (<span lang=ar dir=rtl>صلحا على أن لا يقتلهم ولا يعرض لبدهم</span>, 'by treaty, on condition that he would not kill them or touch their idol-house'), not a status.</p><p>At Brahmanābād, where the remnant of Dāhir's routed army (<span lang=ar dir=rtl>فل داهر</span>) fought him: <span lang=ar dir=rtl>ففتحها محمد عنوة وقتل بها ثمانية آلاف وقيل ستة وعشرين ألفا</span> ('he took it by force and killed eight thousand there, or it is said twenty-six thousand'), <a class=\"bk\" href=\"https://shamela.ws/book/12221/419\" target=\"_blank\" rel=\"noopener\">p. 422</a>. On the same page as the al-Rūr treaty, at Multān, where the townspeople made no terms but, their water cut off, surrendered at his discretion (<span lang=ar dir=rtl>نزلوا على الحكم</span>): <span lang=ar dir=rtl>فقتل محمد المقاتلة وسبى الذرية وسبى سدنة البد وهم ستة آلاف</span> ('Muḥammad killed the fighting men, enslaved the offspring, and enslaved the idol-house's attendants, six thousand'), <a class=\"bk\" href=\"https://shamela.ws/book/12221/420\" target=\"_blank\" rel=\"noopener\">p. 423</a>.</p><p>This is a field commander's treaty practice where a town surrendered. Al-Balādhurī attributes no legal ruling on Hindus or Buddhists to 'the Umayyads', and the letter cites no source.</p>",
+  "sources": [
+   "al-Balādhurī, Futūḥ al-buldān <a href=\"https://shamela.ws/book/12221/418\">p. 421</a>, <a href=\"https://shamela.ws/book/12221/419\">p. 422</a>, <a href=\"https://shamela.ws/book/12221/420\">p. 423</a>",
+   "<a href=\"https://shamela.ws/book/1687/1524\">Ibn Manẓūr, Lisān al-ʿArab 3/82 (budd)</a>"
+  ],
+  "report": "Where the claims come from §10; trace-misc.md §2c",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: one clause generalised, the rest left out",
+  "basis": "Arabic «والأمويون اعتبروا الهندوس والبوذيين أهل ذمة» and the English 'The Umayyads even considered Hindus and Buddhists to be dhimmis' say the same.",
+  "redline": []
+ }
+}

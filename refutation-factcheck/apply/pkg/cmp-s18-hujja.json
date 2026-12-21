@@ -1,0 +1,51 @@
+{
+ "note": {
+  "id": "cmp-s18-hujja",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s18",
+  "title": "\"The conclusive proof against Islam\" became \"a stick\"",
+  "en": [
+   "You have given the world a stick with which to beat Islam"
+  ],
+  "ar": [
+   "وأعطيتم للعالم الحجة البالغة ضد الإسلام"
+  ],
+  "body": "<p>The Arabic concedes far more than the English. <span lang=ar dir=rtl>الحجة البالغة</span> is the Qur'anic phrase (Q 6:149) for a decisive, conclusive proof. The Arabic says ISIS has handed the world the conclusive argument against Islam. The English \"a stick with which to beat Islam\" turns this into an unfair weapon in the hands of Islam's enemies, which is the opposite rhetorical effect.</p>",
+  "sources": [
+   "Letter §18 (AR p. 22); Q 6:149"
+  ],
+  "report": "Comparison T1 #29",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says وأعطيتم للعالم الحجة البالغة ضد الإسلام ('the conclusive proof').",
+  "verdict_line": "Wrong in the English only: the Arabic says «الحجة البالغة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "a stick with which to beat Islam",
+    "fix": "the conclusive proof against Islam"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0921",
+   "approved_version": "M-0921",
+   "apply_text": "الحجة البالغة: Qurʾānic (Q 6:149 'قل فلله الحجة البالغة'); بالغة = reaching its goal, decisive, leaving no excuse. 'Conclusive proof' is right. In the letter's modern prose it is a set phrase for 'the strongest possible argument', used rhetorically; it does not mean the signatories think Islam is refuted.",
+   "original_proposal": "**M-0921** (I3780, lexicon): الحجة البالغة: Qurʾānic (Q 6:149 'قل فلله الحجة البالغة'); بالغة = reaching its goal, decisive, leaving no excuse. 'Conclusive proof' is right. In the letter's modern prose it is a set phrase for 'the strongest possible argument', used rhetorically; it does not mean the signatories think Islam is refuted.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0922",
+   "approved_version": "M-0922",
+   "apply_text": "'the opposite rhetorical effect' overstates: both versions say ISIS has armed Islam's critics; the Arabic grants the argument force, the English implies a pretext. 'A weaker and different effect' is closer.",
+   "original_proposal": "**M-0922** (I3783, translation): 'the opposite rhetorical effect' overstates: both versions say ISIS has armed Islam's critics; the Arabic grants the argument force, the English implies a pretext. 'A weaker and different effect' is closer.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

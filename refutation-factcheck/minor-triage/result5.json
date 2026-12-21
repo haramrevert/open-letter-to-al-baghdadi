@@ -1,0 +1,719 @@
+[
+ {
+  "id": "M-0190",
+  "v": "revise",
+  "why": "The Wikipedia page is the only source and 'the senior traditional scholar of his own city' is an unsourced ranking (en.wikipedia is blocked here, so the cited page was not re-read). Keep the criticism and the 'martyr' remark, which the fact-check found on the page, and drop the ranking or source it.",
+  "fix": "Muhammad Saʿīd Ramaḍān al-Būṭī, a leading Damascus scholar, took the quietist line that this point states; al-Yaqoubi criticised him for it, though after al-Būṭī's killing in March 2013 he called him a martyr. (Add the Carnegie piece of 25 May 2013 to Sources beside Wikipedia, and mark both as modern.)",
+  "evidence": []
+ },
+ {
+  "id": "M-0267",
+  "v": "ok",
+  "why": "Checked en_text.md: 'issue fatwas (religious edicts)' is in point 3, 'Oversimplification' (l. 54). Point 5 is 'Practical Jurisprudence'.",
+  "fix": "Change '§5' to '§3'.",
+  "evidence": [
+   {
+    "text": "@p8 3. Oversimplification ... not just anyone can speak authoritatively on it or issue fatwas (religious edicts)",
+    "url": "file:/mnt/project-files/annotated-letter/source/en_text.md#L54"
+   }
+  ]
+ },
+ {
+  "id": "M-0268",
+  "v": "ok",
+  "why": "Same sentence as M-0267 (I1250 is the used_for line of I1249). Apply the fix once.",
+  "fix": "Change '§5' to '§3'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0280",
+  "v": "revise",
+  "why": "Verified: 19/104 quotes the report without «بالسيف» («بعثت بين يدي الساعة ... تحت ظل رمحي وجعلت الذلة والصغار»). The note says 'the report', so seven still holds, and the spear and ṣaghār clauses, which carry the point, are there. Add a short flag rather than change the count.",
+  "fix": "... (1/155, 8/53, 8/537, 10/53, 10/178, 19/104 (without «بالسيف»), 35/367) and never limits it in time.",
+  "evidence": [
+   {
+    "text": "بعثت بين يدي الساعة حتى يعبد الله وحده لا شريك له وجعل رزقي تحت ظل رمحي وجعلت الذلة والصغار على من خالف أمري",
+    "url": "https://shamela.ws/book/7289/9621"
+   }
+  ]
+ },
+ {
+  "id": "M-0283",
+  "v": "revise",
+  "why": "Verified: the Arabic is «فأرسل ﷺ للبشر وللحيوانات وللنبات وللسموات وللإنس والجن رحمة»; the English has 'to people, animals, plants, to the heavens and to subtle beings'. So the jinn are there ('subtle beings'), and only الإنس next to البشر is merged. The sentence is wrong as it stands and adds nothing (the note says nothing in the argument changes).",
+  "fix": "Delete the sentence 'The Arabic also adds that Mohammed was sent as a mercy «وللإنس والجن» ...'. If kept: 'The Arabic lists both البشر and الإنس; the English merges them as \"people\" and renders الجن as \"subtle beings\".'",
+  "evidence": [
+   {
+    "text": "فأرسل ﷺ للبشر وللحيوانات وللنبات وللسموات وللإنس والجن رحمة",
+    "url": "file:/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+   }
+  ]
+ },
+ {
+  "id": "M-0284",
+  "v": "revise",
+  "why": "The page has at least one other case: note 70 (ref-nahl-16-43-dropped), where the English drops 16:43. 'Several' is more than the page shows, so name the case.",
+  "fix": "It is one of the places where the English thins out the Arabic's proof-texts (compare note 70, where it drops 16:43).",
+  "evidence": []
+ },
+ {
+  "id": "M-0289",
+  "v": "ok",
+  "why": "Verified in the Arabic fn. 3: the quotation marks enclose «... والحديث رواه أحمد في المسند عن ابن عمر واستشهد به البخاري», and Majmūʿ 28/270 has «رواه أحمد ...» without «والحديث». The letter's own grading «والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف» follows outside the quote. The hadith text is unchanged.",
+  "fix": "The Arabic footnote quotes the hadith exactly as Ibn Taymiyya gives it (it only adds «والحديث» before his «رواه أحمد», and then its own grading), so the drift is in the English only.",
+  "evidence": [
+   {
+    "text": "[^04-3]: قال ابن تيمية ... «... ومن تشبه بقوم فهو منهم» والحديث رواه أحمد في المسند عن ابن عمر واستشهد به البخاري». والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف.",
+    "url": "file:/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+   },
+   {
+    "text": "... ومن تشبه بقوم فهو منهم} . رواه أحمد",
+    "url": "https://shamela.ws/book/7289/13861"
+   }
+  ]
+ },
+ {
+  "id": "M-0294",
+  "v": "ok",
+  "why": "Verified: the letter text on the page reads 'Go, for you are free' (in the cmp-s8d-tulaqa highlight). The quote in notes 59 and the grading note drops 'for'.",
+  "fix": "Write 'Go, for you are free' wherever the letter is quoted.",
+  "evidence": []
+ },
+ {
+  "id": "M-0295",
+  "v": "revise",
+  "why": "Verified on Fatḥ 6/98: the page vocalises «بِإِسْنَادِ حَسَنٍ». Ibn Ḥajar says only that ʿAbd al-Raḥmān ibn Thābit ibn Thawbān is «مُخْتَلَفٌ فِي تَوْثِيقِهِ»; he notes a disputed narrator, he does not weaken the chain outright.",
+  "fix": "Ibn Ḥajar, who notes a disputed narrator in the main chain, also gives the other half in Fatḥ al-bārī 6/98: «وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادِ حَسَنٍ أَخْرَجَهُ ابْنُ أَبِي شَيْبَةَ مِنْ طَرِيقِ الْأَوْزَاعِيِّ، عَنْ سَعِيدِ بْنِ جَبَلَةَ» (...).",
+  "evidence": [
+   {
+    "text": "وَفِي الْإِسْنَادِ عَبْدُ الرَّحْمَنِ بْنُ ثَابِتِ بْنِ ثَوْبَانَ مُخْتَلَفٌ فِي تَوْثِيقِهِ، وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادِ حَسَنٍ",
+    "url": "https://shamela.ws/book/1673/3292"
+   }
+  ]
+ },
+ {
+  "id": "M-0297",
+  "v": "ok",
+  "why": "Verified on Iqtiḍāʾ 1/269–270: 'ليس به بأس' from Ibn Maʿīn, Abū Zurʿa and Aḥmad ibn ʿAbd Allāh (al-ʿIjlī), then Duḥaym 'ثقة' and Abū Ḥātim 'مستقيم الحديث'. The note credits 'no harm in him' to Ibn Maʿīn and Abū Zurʿa only.",
+  "fix": "He defends the two men Ibn Ḥajar names: Ibn Thawbān 'no harm in him' for Ibn Maʿīn, Abū Zurʿa and al-ʿIjlī, 'reliable' for Duḥaym and 'sound in hadith' (mustaqīm al-ḥadīth) for Abū Ḥātim; Abū Munīb reliable for al-ʿIjlī, 'and I know no one who spoke ill of him', Iqtiḍāʾ 1/269–270.",
+  "evidence": [
+   {
+    "text": "وأما عبد الرحمن بن ثابت بن ثوبان فقال يحيى بن معين وأبو زرعة وأحمد بن عبد الله ليس به",
+    "url": "https://shamela.ws/book/11620/258"
+   },
+   {
+    "text": "بأس. وقال عبد الرحمن بن إبراهيم دحيم هو ثقة وقال أبو حاتم هو مستقيم الحديث",
+    "url": "https://shamela.ws/book/11620/259"
+   }
+  ]
+ },
+ {
+  "id": "M-0300",
+  "v": "no",
+  "why": "The page has an 'Executive Summary' section (sec-summary; en_text.md '@section summary'), and line 8 is its point 1. 'The executive summary' is the right name.",
+  "evidence": [
+   {
+    "text": "<span class=\"tt\">Executive Summary</span>; en_text.md l.7 '@section summary', l.8 '1. It is forbidden in Islam to issue fatwas...'",
+    "url": "file:/mnt/project-files/annotated-letter/letter-to-baghdadi-annotated.html"
+   }
+  ]
+ },
+ {
+  "id": "M-0320",
+  "v": "ok",
+  "why": "Checked the signatory list: no. 10 'HE Prince Judge Bola AbdulJabbar Ajibola' and no. 32 'HRH Prince Ghazi bin Muhammad'.",
+  "fix": "... (CAIR, ISNA, ICNA), two princes, administrators and preachers.",
+  "evidence": []
+ },
+ {
+  "id": "M-0323",
+  "v": "ok",
+  "why": "Verified en_text.md l.58: 'the more merciful, i.e. the best, opinion should be chosen'. 'Most merciful' in quotation marks misquotes it.",
+  "fix": "... and picks 'the more merciful' view across schools.",
+  "evidence": []
+ },
+ {
+  "id": "M-0330",
+  "v": "ok",
+  "why": "Verified: the English has 'When you see the black flags' and the gloss 'The flags of the \"Islamic State\" are black'. Put the letter's word in the quotation marks.",
+  "fix": "... then breaks it in its appendix on the 'black flags'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0354",
+  "v": "revise",
+  "why": "Verified on 19/208: al-Ṭabarī glosses «كما استخلف الذين من قبلهم» as the Israelites; he does not mention 7:129. Linking it to 7:129 is the note's own step, and the wording should show that.",
+  "fix": "He glosses the verse's precedent, 'those before them', as the Israelites (the people promised istikhlāf in 7:129), and in the same terms: «كما فعل من قبلهم ذلك ببني إسرائيل ...» (...), 19/208.",
+  "evidence": [
+   {
+    "text": "(كما استخلف الذين من قبلهم) يقول: كما فعل من قبلهم ذلك ببني إسرائيل، إذ أهلك الجبابرة بالشأم، وجعلهم ملوكها وسكانها",
+    "url": "https://shamela.ws/book/43/10928"
+   }
+  ]
+ },
+ {
+  "id": "M-0361",
+  "v": "ok",
+  "why": "Verified in the Arabic: «ليس الحاكمية، وإنما السكنى في أرضهم».",
+  "fix": "«ليس الحاكمية، وإنما السكنى في أرضهم»",
+  "evidence": [
+   {
+    "text": "وهذا يثبت أنه يقول بأن معنى ”الاستخلاف“ هنا ليس الحاكمية، وإنما السكنى في أرضهم.",
+    "url": "file:/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+   }
+  ]
+ },
+ {
+  "id": "M-0380",
+  "v": "revise",
+  "why": "Verified: the line is on 32/29 (page 20142), not 6/93. The quote cuts «أو قواعد مذهبه فيعمل به» without marking. The previous page gives the subject: «وكذا صرح الحنفية والشافعية والحنابلة بأنه» (the school mufti). The note already cites 32/29 in the next sentence, so the 6/93 link is only an extraction artefact. The Mawsūʿa is a modern compilation (rule 5).",
+  "fix": "For a mufti who follows a school, the modern Kuwaiti fiqh encyclopedia reports the opposite rule, which it says the Ḥanafīs, Shāfiʿīs and Ḥanbalīs state: «لَيْسَ لَهُ أَنْ يَتَخَيَّرَ فِي مَسْأَلَةٍ ذَاتِ قَوْلَيْنِ، بَل عَلَيْهِ أَنْ يَنْظُرَ أَيَّهُمَا أَقْرَبُ إِلَى الأَْدِلَّةِ أَوْ قَوَاعِدِ مَذْهَبِهِ فَيَعْمَلُ بِهِ» ('he may not pick freely in a question with two views; he must see which is closer to the proofs or to his school's rules, and act on it'), al-Mawsūʿa al-fiqhiyya 32/29 (shamela.ws/book/11430/20142).",
+  "evidence": [
+   {
+    "text": "ليس له أن يتخير في مسألة ذات قولين، بل عليه أن ينظر أيهما أقرب إلى الأدلة أو قواعد مذهبه فيعمل به، قال ابن عابدين: صرح بذلك ابن حجر المكي ... ونقل الإجماع عليه",
+    "url": "https://shamela.ws/book/11430/20142"
+   },
+   {
+    "text": "وكذا صرح الحنفية والشافعية والحنابلة بأنه",
+    "url": "https://shamela.ws/book/11430/20141"
+   }
+  ]
+ },
+ {
+  "id": "M-0389",
+  "v": "ok",
+  "why": "Same misquote as M-0323: the letter says 'the more merciful, i.e. the best, opinion should be chosen'. A paraphrase should not stand in quotation marks.",
+  "fix": "The letter needs \"forgiveness\" to turn the verse into a rule of method (choose 'the more merciful, i.e. the best, opinion').",
+  "evidence": []
+ },
+ {
+  "id": "M-0396",
+  "v": "ok",
+  "why": "Verified on al-Mustaṣfā p. 175: «فلا بعد في أن يؤدي إليه اجتهاد مجتهد، وإن لم يشهد له أصل معين»; the letter's Arabic reads «اجتهاد وإن لم يشهد». A small unmarked cut. The note's Sources line also still says '(page link pending)'; the page is shamela.ws/book/5459/173.",
+  "fix": "Add: 'The letter also drops «مجتهد» after «اجتهاد» without marking it.' Fill the Sources link: al-Ghazālī, al-Mustaṣfā p. 175 (shamela.ws/book/5459/173).",
+  "evidence": [
+   {
+    "text": "أما الواقع في رتبة الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد، وإن لم يشهد له أصل معين، ومثاله: أن الكفار إذا تترسوا",
+    "url": "https://shamela.ws/book/5459/173"
+   },
+   {
+    "text": "قال الإمام الغزالي: ”أما الواقع في رتبة الضرورات فلا بعد في أن يؤدي إليه اجتهاد وإن لم يشهد له أصل معين“",
+    "url": "file:/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+   }
+  ]
+ },
+ {
+  "id": "M-0397",
+  "v": "no",
+  "why": "On the page, single quotes after a transliterated term are glosses (as with 'to humans and jinn', etc.), not quotations of the letter's English, and 'jurisprudence of reality' is the meaning of fiqh al-wāqiʿ (rule 6). The note also quotes the letter's actual English rendering separately ('practicalities that dictate necessities').",
+  "evidence": []
+ },
+ {
+  "id": "M-0416",
+  "v": "revise",
+  "why": "Verified on 37/179: the clause «فهو آمن حتى يبلغ رسالته ويرجع» is the Ḥanafī and Ḥanbalī position («كما صرح به الحنفية والحنابلة»), conditional on a letter that looks like the king's. The same page then says «وقال الشافعية: يصدق سواء كان معه كتاب أم لا». 'The schools' overstates.",
+  "fix": "The modern fiqh encyclopedia reports the Ḥanafī and Ḥanbalī view that he is safe «حَتَّى يُبَلِّغَ رِسَالَتَهُ وَيَرْجِعَ» ('until he has delivered his message and gone back'), al-Mawsūʿa al-fiqhiyya 37/179 (the Shāfiʿīs believe a man who claims to be an envoy even without a letter).",
+  "evidence": [
+   {
+    "text": "لم يصدق كما صرح به الحنفية والحنابلة إلا إذا أخرج كتابا يشبه أن يكون كتاب ملكهم، فهو آمن حتى يبلغ رسالته ويرجع ... وقال الشافعية: يصدق سواء كان معه كتاب أم لا",
+    "url": "https://shamela.ws/book/11430/23896"
+   }
+  ]
+ },
+ {
+  "id": "M-0417",
+  "v": "ok",
+  "why": "Verified on al-Mughnī 13/236, same paragraph as the merchant line. It is Ibn Qudāma's own (Ḥanbalī) rule and fits the note's analogy argument directly. Present it as his view.",
+  "fix": "Ibn Qudāma also excludes the man who claims to be an envoy but carries nothing: «وَكَذَلِكَ مُدَّعِي الرِّسَالَةِ، إذَا لَمْ يَكُنْ مَعَهُ رِسَالَةٌ يُؤَدِّيهَا، أَوْ كَانَ مِمَّنْ لَا يَكُونُ مِثْلُهُ رَسُولًا» ('likewise one who claims to be an envoy, if he has no message to deliver, or is not the kind of man who would be an envoy': his word is not accepted), al-Mughnī 13/236.",
+  "evidence": [
+   {
+    "text": "وإن لم يكن معه ما يتجر به، لم يقبل قوله؛ لأن التجارة لا تحصل بغير مال. وكذلك مدعى الرسالة، إذا لم يكن معه رسالة يؤديها، أو كان ممن لا يكون مثله رسولا",
+    "url": "https://shamela.ws/book/6910/6924"
+   }
+  ]
+ },
+ {
+  "id": "M-0422",
+  "v": "ok",
+  "why": "Verified: al-Arnaʾūṭ's footnote to no. 3761 says «حديث صحيح، وهذا إسناد ضعيف ... وتقدم بإسناد صحيح برقم (٣٦٤٢)». Rule 1 weighs reports by chain, so the sound chain belongs in the note.",
+  "fix": "Al-Arnaʾūṭ grades the ḥadīth sound but this chain weak (al-Masʿūdī had become confused), and points to a sound chain at no. 3642.",
+  "evidence": [
+   {
+    "text": "حديث صحيح، وهذا إسناد ضعيف، أبو النضر ... سمع من المسعودي ... بعدما اختلط ... وتقدم بإسناد صحيح برقم (٣٦٤٢)",
+    "url": "https://shamela.ws/book/25794/2791"
+   }
+  ]
+ },
+ {
+  "id": "M-0437",
+  "v": "ok",
+  "why": "Verified on al-Mughnī 9/197: «إذا نزل الكفار ببلد، تعين على أهله قتالهم ودفعهم».",
+  "fix": "«إذا نزل الكفار ببلد، تعين على أهله قتالهم ودفعهم» ('when the unbelievers descend on a land, fighting and repelling them becomes an individual duty of its people')",
+  "evidence": [
+   {
+    "text": "الثاني، إذا نزل الكفار ببلد، تعين على أهله قتالهم ودفعهم.",
+    "url": "https://shamela.ws/book/8463/4111"
+   }
+  ]
+ },
+ {
+  "id": "M-0443",
+  "v": "ok",
+  "why": "Verified on Majmūʿ 28/544: the sentence ends «أو أكثرها كالتتار». The omitted words name the Tatars, who professed Islam, which is the point of a note on jihad against Muslims. Restore them.",
+  "fix": "«فَإِذَا كَانَ هَؤُلَاءِ مُحَارِبِينَ لِلَّهِ وَرَسُولِهِ يَجِبُ جِهَادُهُمْ فَكَيْفَ بِمَنْ يَتْرُكُ كَثِيرًا مِنْ شَرَائِعِ الْإِسْلَامِ أَوْ أَكْثَرَهَا كَالتَّتَارِ» ('... how much more one who abandons many of the laws of Islam, or most of them, like the Tatars')",
+  "evidence": [
+   {
+    "text": "فإذا كان هؤلاء محاربين لله ورسوله يجب جهادهم فكيف بمن يترك كثيرا من شرائع الإسلام أو أكثرها كالتتار.",
+    "url": "https://shamela.ws/book/7289/14135"
+   }
+  ]
+ },
+ {
+  "id": "M-0445",
+  "v": "ok",
+  "why": "Verified on Fatḥ 6/140. Rule 9 says keep the evidence that helps the letter: put it in the best-defence line of the greater-jihad note, as Ibn Ḥajar's reading of the word's use. It does not make the 'greater jihad' report sound.",
+  "fix": "Best defence (greater-jihad note): Ibn Ḥajar, on 'then make your jihad in [serving] them', infers «وَيُؤْخَذُ مِنْهُ أَنَّ كُلَّ شَيْءٍ يُتْعِبُ النَّفْسَ يُسَمَّى جِهَادًا» ('from this it is taken that anything that wearies the self is called jihad'), Fatḥ al-bārī 6/140. That is a point about usage; it does not lift the report's weak chain.",
+  "evidence": [
+   {
+    "text": "وإنما المراد إيصال القدر المشترك من كلفة الجهاد، وهو تعب البدن والمال، ويؤخذ منه أن كل شيء يتعب النفس يسمى جهادا",
+    "url": "https://shamela.ws/book/1673/3334"
+   }
+  ]
+ },
+ {
+  "id": "M-0448",
+  "v": "ok",
+  "why": "Verified: al-Bayhaqī (al-Zuhd no. 373) has «قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر»; al-Khaṭīb (13/523) has «قدمتم خير مقدم وقدمتم من الجهاد الأصغر ...», and his frame is Mohammed returning from a raid, while al-Bayhaqī's is a raiding party coming to him.",
+  "fix": "Al-Bayhaqī reads «قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر» and al-Khaṭīb «قدمتم خير مقدم وقدمتم من الجهاد الأصغر إلى الجهاد الأكبر» ('... you have come from the lesser jihad to the greater jihad'); both say 'you have come', not 'We have returned'.",
+  "evidence": [
+   {
+    "text": "قدمتم خير مقدم وقدمتم من الجهاد الأصغر إلى الجهاد الأكبر",
+    "url": "https://shamela.ws/book/736/8884"
+   },
+   {
+    "text": "قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر ... هذا إسناد ضعيف",
+    "url": "https://shamela.ws/book/13025/387"
+   }
+  ]
+ },
+ {
+  "id": "M-0467",
+  "v": "revise",
+  "why": "Verified on al-Umm 4/181: the verse quoted is «وقاتلوهم حتى لا تكون فتنة ويكون الدين كله لله» (8:39), not 2:193. 'Adopts' goes a little far: he introduces the gloss with «فقيل» and builds on it without objection.",
+  "fix": "Al-Shāfiʿī, on the parallel command in 8:39 («وَيَكُونَ الدِّينُ كُلُّهُ لِلَّهِ»), gives the gloss and builds on it: «فقيل: فيه فتنة شرك» ('it was said: in it, the fitna of shirk'), al-Umm 4/181.",
+  "evidence": [
+   {
+    "text": "وفرض الله عز وجل عليه جهادهم فقال: {وقاتلوهم حتى لا تكون فتنة ويكون الدين كله لله} فقيل: فيه فتنة شرك ويكون الدين كله واحدا لله",
+    "url": "https://shamela.ws/book/1655/1037"
+   }
+  ]
+ },
+ {
+  "id": "M-0485",
+  "v": "no",
+  "why": "Verified on 7/389–390, but the line is an anonymous «وقيل» that al-Qurṭubī reports and then sets aside («والصحيح العموم كما قال الجمهور»). Under rule 1 it is an unnamed opinion. The offensive-jihad notes already rest on the named manuals, so it adds nothing.",
+  "evidence": [
+   {
+    "text": "وقيل: المراد بقوله \" لما يحييكم\" الجهاد، فإنه سبب الحياة في الظاهر، لأن العدو إذا لم يغز غزا ... والصحيح العموم كما قال الجمهور",
+    "url": "https://shamela.ws/book/20855/2927"
+   }
+  ]
+ },
+ {
+  "id": "M-0544",
+  "v": "revise",
+  "why": "Verified on al-Mughnī 9/197–198 (page 4112): Ibn Qudāma allows leaving the yearly campaign by truce for weakness or benefit, citing the ten-year truce with Quraysh. Under rule 1, present it as the manuals' rule with its Sīra precedent, not as 'a real rule of fiqh'.",
+  "fix": "A ruler's power to make a truce for weakness or benefit is in the manuals: Ibn Qudāma, «فَيَجُوزُ تَرْكُهُ بِهُدْنَةٍ، فَإِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ صَالَحَ قُرَيْشًا عَشْرَ سِنِينَ» ('it may be left by a truce, for the Prophet made peace with Quraysh for ten years'), al-Mughnī 9/198 (shamela.ws/book/8463/4112); the letter also cites Ḥudaybiya for it.",
+  "evidence": [
+   {
+    "text": "أو يعلم من عدوه حسن الرأي في الإسلام ... ونحو ذلك مما يرى المصلحة معه في ترك القتال، فيجوز تركه بهدنة فإن النبي - صلى الله عليه وسلم - قد صالح قريشا عشر سنين",
+    "url": "https://shamela.ws/book/8463/4112"
+   }
+  ]
+ },
+ {
+  "id": "M-0583",
+  "v": "ok",
+  "why": "Not checkable here (Wikipedia is blocked). The claim is widely reported but has no source on the page. Rule 5: the claim is about a modern figure, so cite a modern source or soften it.",
+  "fix": "Either cite a source for 'a founding member' (e.g. the Council's own membership history), or soften to: 'Al-Manīʿ, a long-serving member of the Council of Senior Scholars, did not sign the letter.'",
+  "evidence": []
+ },
+ {
+  "id": "M-0588",
+  "v": "ok",
+  "why": "Verified: the body and the Sources of note 110 both show '(corrected 20 Dec 2026: was \"5/59\")'. The page uses dated notices on purpose where a verdict changed (note 39, 'Corrected 19 Dec 2026'), but a page-number fix is housekeeping and should not reach readers.",
+  "fix": "Remove '(corrected 20 Dec 2026: was \"5/59\")' from body and Sources; keep dated notices only where a verdict or claim changed.",
+  "evidence": []
+ },
+ {
+  "id": "M-0616",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 43/7629 as '14/58' (not 'p. 2'); 43/12789 is 22/154.",
+  "evidence": []
+ },
+ {
+  "id": "M-0617",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Clean entry 'al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/239' gets shamela.ws/book/11314/236.",
+  "evidence": []
+ },
+ {
+  "id": "M-0636",
+  "v": "revise",
+  "why": "Verified: only al-Nasafī (Ṭilbat al-ṭalaba p. 88) is quoted, and he adds «وقد يكون للنسوان». 'Glossaries' in the plural overstates. Also, al-Nawawī on the same hadith (12/50) says «والمراد بالذراري هنا النساء والصبيان», which fits the note.",
+  "fix": "A Ḥanafī legal glossary agrees. Al-Nasafī, on the verdict at Qurayẓa: «...» (Ṭilbat al-ṭalaba p. 88).",
+  "evidence": []
+ },
+ {
+  "id": "M-0641",
+  "v": "ok",
+  "why": "Verified: the sentence runs onto 12/50 and ends «...وأبي حنيفة والجمهور». Under rule 1, give it as al-Nawawī's claim of the majority.",
+  "fix": "He states the permission as the view of his school, of Mālik and of Abū Ḥanīfa, and claims it for the majority («وَالْجُمْهُورِ»), Sharḥ Muslim 12/49–50 (shamela.ws/book/1711/2617, /2618).",
+  "evidence": [
+   {
+    "text": "حنيفة والجمهور ومعنى البيات ويبيتون أن يغار عليهم بالليل",
+    "url": "https://shamela.ws/book/1711/2618"
+   }
+  ]
+ },
+ {
+  "id": "M-0650",
+  "v": "ok",
+  "why": "Verified on 9/70: al-Ṭabarī reads «السلم» and glosses «ولا تقولوا لمن استسلم لكم فلم يقاتلكم، مظهرا لكم أنه من أهل ملتكم ودعوتكم». The editor Shākir notes that السلام (the greeting) is the other reading and not the one al-Ṭabarī explains. The conclusion stands either way.",
+  "fix": "... ولا تقولوا لمن ألقى إليكم السلام لست مؤمنا, and al-Ṭabarī supports it, though he reads السَّلَم ('surrender') rather than the letter's السلام ('greeting'): «لمن استسلم لكم فلم يقاتلكم، مظهرا لكم أنه من أهل ملتكم» ('whoever surrendered to you and did not fight you, showing you he is of your religion'), 9/70 (the reading is identified by the editor, Shākir).",
+  "evidence": [
+   {
+    "text": "يقول: ولا تقولوا لمن استسلم لكم فلم يقاتلكم، مظهرا لكم أنه من أهل ملتكم ودعوتكم ... (٤) كان في المطبوعة هنا، \"السلام\" ... ولكن تفسير أبي جعفر بعد، هو تفسير\"السلم\"",
+    "url": "https://shamela.ws/book/43/4745"
+   }
+  ]
+ },
+ {
+  "id": "M-0653",
+  "v": "ok",
+  "why": "Verified: al-Basīṭ 7/41 is in Sources and not used in the body. The page has editorial brackets and gaps (e.g. «قال الكسائي: [وغيره: التبين مثل التثبت في الأمور] والتأني»), so it is weak as a quoted source.",
+  "fix": "Drop it from Sources, or use it once with a note that the bracketed words are the editor's restoration.",
+  "evidence": [
+   {
+    "text": "قال الكسائي: [وغيره: التبين مثل التثبت في الأمور] (٢) والتأني [فيها ...]",
+    "url": "https://shamela.ws/book/13231/3677"
+   }
+  ]
+ },
+ {
+  "id": "M-0658",
+  "v": "ok",
+  "why": "Verified: quote exact on 32/106. The Mawsūʿa is a modern compilation (rule 5), and 'the majority of jurists' is its claim (rule 1).",
+  "fix": "The modern Kuwaiti fiqh encyclopedia (al-Mawsūʿa al-fiqhiyya) reports the rule with its exception: «ذَهَبَ جُمْهُورُ الْفُقَهَاءِ ...».",
+  "evidence": [
+   {
+    "text": "ذهب جمهور الفقهاء إلى أنه لا يكفر أحد من أهل القبلة، إلا من أنكر منهم أمرا معلوما من الدين بالضرورة",
+    "url": "https://shamela.ws/book/11430/20295"
+   }
+  ]
+ },
+ {
+  "id": "M-0667",
+  "v": "ok",
+  "why": "Low stakes and true as far as I know, but it has no source on a page that sources everything else.",
+  "fix": "Either add a dated news source for the group rejecting 'Daesh', or shorten to 'using the acronym the group's opponents use'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0668",
+  "v": "revise",
+  "why": "Unsourced. By the letter's own Arabic the video was in June 2014, and the caliphate and the name 'Islamic State' were proclaimed on 29 June 2014. That makes 'predates' likely but not shown, so tie it to what the letter says.",
+  "fix": "The Arabic also adds «(في حينها)», 'as it was then', since the group still went by that name when the video was made (the letter dates it to June 2014; the caliphate and the new name were proclaimed on 29 June 2014).",
+  "evidence": []
+ },
+ {
+  "id": "M-0675",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Clean entries 0 and 2 already cover al-Baḥr al-rāʾiq 5/134.",
+  "evidence": []
+ },
+ {
+  "id": "M-0676",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṣārim al-maslūl pp. 177-178' keeps shamela.ws/book/7344/179.",
+  "evidence": []
+ },
+ {
+  "id": "M-0677",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Majmūʿ al-fatāwā 5/306' has no link: give it shamela.ws/book/7289/2166.",
+  "evidence": []
+ },
+ {
+  "id": "M-0678",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭaḥāwī, al-ʿAqīda art. 61' has no link: give it shamela.ws/book/9568/69.",
+  "evidence": []
+ },
+ {
+  "id": "M-0679",
+  "v": "ok",
+  "why": "Verified on Majmūʿ fatāwā Ibn Bāz 1/130: «عشرة نواقض ذكرها الشيخ الإمام محمد بن عبد الوهاب وغيره من أهل العلم». Ibn Bāz presents the list as shared by other scholars, which makes the record stronger.",
+  "fix": "... introducing them as «عشرة نواقض ذكرها الشيخ الإمام محمد بن عبد الوهاب وغيره من أهل العلم» ('ten nullifiers mentioned by Muhammad ibn ʿAbd al-Wahhāb and other scholars')",
+  "evidence": [
+   {
+    "text": "عشرة نواقض ذكرها الشيخ الإمام محمد بن عبد الوهاب وغيره من أهل العلم رحمهم الله جميعا",
+    "url": "https://shamela.ws/book/21537/144"
+   }
+  ]
+ },
+ {
+  "id": "M-0681",
+  "v": "ok",
+  "why": "Verified on 2/69–70: the quote is exact, and the signatures are Ibn Ghudayyān (member), ʿAfīfī (deputy chair), Ibn Bāz (chair). The only gap is that the list also includes whoever mocks the Qurʾān or the Sunna.",
+  "fix": "Optional: '... whoever calls on the dead for help, prefers man-made law to God's, or mocks the Qurʾān or the Sunna «فهذا كافر ...»'.",
+  "evidence": [
+   {
+    "text": "ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى، ومن يهزأ بالقرآن، أو ما ثبت من سنة رسول الله ... فهذا كافر وإن نطق بالشهادتين وصلى وصام ... عضو ... نائب رئيس اللجنة ... الرئيس",
+    "url": "https://shamela.ws/book/8381/1145"
+   }
+  ]
+ },
+ {
+  "id": "M-0683",
+  "v": "revise",
+  "why": "Verified that Sharḥ Thalāthat al-uṣūl p. 308 has no such limit (pages 300–302 checked). The sentence rests on the archived al-Fawzān nodes 10295/2349, which I could not reach (web.archive.org kept dropping the connection). Under rule 8, al-Fawzān must be quoted from the archive copy, so this sentence needs its own citation, and a quote once it has been checked.",
+  "fix": "In a separate fatwa he adds a limit the letter would accept: takfīr of a named individual needs its conditions met and its impediments ruled out (archived copy: web.archive.org/web/20230723195916/https://alfawzan.af.org.sa/ar/node/10295) [quote the Arabic from the archive copy; until checked, mark 'not re-read'].",
+  "evidence": [
+   {
+    "text": "الذي يقول: إنه مؤمن ويصلي ويصوم ... لكنه لا يتبرأ من الشرك ولا المشركين ... هذا لا يعتبر مسلما لأنه لم يكفر بالطاغوت (no conditions/impediments clause on the page)",
+    "url": "https://shamela.ws/book/8600/301"
+   }
+  ]
+ },
+ {
+  "id": "M-0688",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Also drop the visible '(corrected 20 Dec 2026: was listed as ...)' text; the clean entry 'Ibn Kathīr, Tafsīr, ed. Salāma 7/205 (shamela.ws/book/8473/3703)' already has the right edition.",
+  "evidence": []
+ },
+ {
+  "id": "M-0693",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 7289/10041 as '20/217' (not 'p. 2'); the clean entry 'Majmūʿ al-fatāwā 5/306, 20/217 (shamela.ws/book/7289)' gets /2166 and /10041.",
+  "evidence": []
+ },
+ {
+  "id": "M-0700",
+  "v": "revise",
+  "why": "Partly agree. Dropping بن is not standard for this historical name, but it is a known modern Arabic (especially Egyptian) habit, so 'a slip' overclaims. The note already calls the matter 'a difference of tone', yet its verdict line says 'Wrong in the Arabic only'. I disagree with the other half: redlines are the page's normal way of showing an error in the letter (51 on the page), and the struck text stays visible, so the quote is not altered. Here the redline should go only because this is not clearly an error.",
+  "fix": "Verdict line: 'Difference of tone; neither version clearly wrong'. Body: '... and writes محمد عبد الوهاب without بن (not the standard form of this name, though modern Arabic, especially Egyptian, often drops بن).' Remove redline 1.",
+  "evidence": []
+ },
+ {
+  "id": "M-0701",
+  "v": "ok",
+  "why": "Remove the redline, but for the reason in M-0700: the missing بن may be a modern naming habit rather than an error. A redline on the letter's text is the page's normal convention and does not alter the quotation.",
+  "fix": "Delete redline 1 of note 137.",
+  "evidence": []
+ },
+ {
+  "id": "M-0709",
+  "v": "no",
+  "why": "Redlines are the page's standard display for errors in the letter (51 on the page); the struck number stays visible next to the correction. 4369 is a real error (al-Bukhārī 4369 is the ʿAbd al-Qays delegation; Usāma is 4269), so the redline is right.",
+  "evidence": []
+ },
+ {
+  "id": "M-0719",
+  "v": "ok",
+  "why": "Verified: the letter reads 'agreements that were guaranteed to them by Omar ibn Al-Khattab'. Quote it exactly or take the quotation marks off.",
+  "fix": "If 'agreements that were guaranteed to them by Omar ibn Al-Khattab' bind today, this is the one the jurists used.",
+  "evidence": []
+ },
+ {
+  "id": "M-0725",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī 23/322-323' gets shamela.ws/book/43/13562.",
+  "evidence": []
+ },
+ {
+  "id": "M-0726",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Qurṭubī 18/59' gets shamela.ws/book/20855/6635.",
+  "evidence": []
+ },
+ {
+  "id": "M-0727",
+  "v": "ok",
+  "why": "Verified on 10/134: al-Ṭabarī speaks of «هؤلاء اليهود الذين هموا بما هموا به من بسط أيديهم إليك وإلى أصحابك بالقتل»; 'Medina' is not on the page.",
+  "fix": "... al-Ṭabarī asks whether 9:29 abrogated the pardon of the Jews who had plotted to kill Mohammed and his companions.",
+  "evidence": [
+   {
+    "text": "اعف، يا محمد، عن هؤلاء اليهود الذين هموا بما هموا به من بسط أيديهم إليك وإلى أصحابك بالقتل ... وكان قتادة يقول: هذه منسوخة",
+    "url": "https://shamela.ws/book/43/5400"
+   }
+  ]
+ },
+ {
+  "id": "M-0728",
+  "v": "ok",
+  "why": "The page states 'Vol. 6 matches the 30-juzʾ numbering' as fact, but p. 157 of that print was not seen. 5:13 is in juzʾ 6, so it is plausible. Hedge it.",
+  "fix": "\"Vol. 6\" would fit an edition volumed by the 30 juzʾ, in which 5:13 falls in juzʾ 6 (p. 157 not checked).",
+  "evidence": []
+ },
+ {
+  "id": "M-0729",
+  "v": "ok",
+  "why": "Verified, Salāma ed. 4/132 fn. 5: «في جمع النسخ: \"واستقامت\"، وصوبناه ليستقيم النص». The meaning hardly changes, but rule 9 says to credit the editor's words to the editor.",
+  "fix": "«فلما استقامت [manuscripts: واستقامت; the editor's emendation] جزيرة العرب ...», 4/132.",
+  "evidence": [
+   {
+    "text": "فلما استقامت (٥) جزيرة العرب ... (٥) في جمع النسخ: \"واستقامت\"، وصوبناه ليستقيم النص.",
+    "url": "https://shamela.ws/book/8473/1931"
+   }
+  ]
+ },
+ {
+  "id": "M-0735",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī 14/158-159 (shamela.ws/book/43)' gets /7726.",
+  "evidence": []
+ },
+ {
+  "id": "M-0736",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Ibn Kathīr (Salāma) 4/132' gets shamela.ws/book/8473/1931.",
+  "evidence": []
+ },
+ {
+  "id": "M-0737",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Qurṭubī 8/112' gets shamela.ws/book/20855/3054.",
+  "evidence": []
+ },
+ {
+  "id": "M-0738",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī (Shākir) 2/503' gets shamela.ws/book/43/1065.",
+  "evidence": []
+ },
+ {
+  "id": "M-0741",
+  "v": "revise",
+  "why": "Verified on Tafsīr al-Manār 10/255, but the proposal's wording is off. Riḍā writes «\"عن يد\" أي قدرة وسعة، فلا يظلمون ويرهقون» and ṣaghār is «خضد شوكتهم، والخضوع لسيادتكم وحكمكم». It is a useful modern precedent for the soft reading. Mark it modern (rule 5) and do not claim it as the letter's source. Even Riḍā keeps ṣaghār as breaking their power, not 'readily'.",
+  "fix": "A modern precedent for the soft reading: Rashīd Riḍā (d. 1935), Tafsīr al-Manār 10/255, glosses «عن يد» as «أي قدرة وسعة، فلا يظلمون ويرهقون» ('i.e. from means and ability, so they are not wronged or overburdened') and ṣaghār as «خضد شوكتهم، والخضوع لسيادتكم وحكمكم» ('breaking their power, and submission to your sovereignty and rule'). Even this modern reading does not give 'readily'.",
+  "evidence": [
+   {
+    "text": "فالقيد الأول لهم، وهو أن تكون صادرة \" عن يد \" أي قدرة وسعة، فلا يظلمون ويرهقون. والثاني لكم، وهو الصغار المراد به خضد شوكتهم، والخضوع لسيادتكم وحكمكم",
+    "url": "https://shamela.ws/book/12304/4125"
+   }
+  ]
+ },
+ {
+  "id": "M-0750",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ashʿarī, Maqālāt (Zarzūr) 1/96' gets shamela.ws/book/4137/109.",
+  "evidence": []
+ },
+ {
+  "id": "M-0751",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 7289/1287 as '3/395' (not 'p. 2'); the clean entry 'Majmūʿ al-fatāwā 3/377, 3/395' gets /1269 and /1287.",
+  "evidence": []
+ },
+ {
+  "id": "M-0761",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Qurṭubī 8/110' gets shamela.ws/book/20855/3052.",
+  "evidence": []
+ },
+ {
+  "id": "M-0762",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Sharḥ al-kabīr 2/201' gets shamela.ws/book/21604/751.",
+  "evidence": []
+ },
+ {
+  "id": "M-0763",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Mabsūṭ 10/7' gets shamela.ws/book/5423/2012.",
+  "evidence": []
+ },
+ {
+  "id": "M-0764",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Mughnī al-muḥtāj 6/62–63' gets shamela.ws/book/11444/2791.",
+  "evidence": []
+ },
+ {
+  "id": "M-0771",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 20855/6549 as '17/282' (not 'p. 2'); 20855/6145 is 16/228.",
+  "evidence": []
+ },
+ {
+  "id": "M-0775",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 9776/10778 as '30/358' (not 'p. 2'); 9776/8906 is 26/81. Ibn ʿĀshūr is modern (d. 1973): mark him so (rule 5).",
+  "evidence": []
+ },
+ {
+  "id": "M-0789",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 4445/4361 as '8/184' and 4445/4411 as '8/234' (not 'p. 2', 'p. 3'); 4445/2973 is 6/97.",
+  "evidence": []
+ },
+ {
+  "id": "M-0790",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Bidāya (Dār al-Fikr 1986) 5/282' gets shamela.ws/book/23708/1695.",
+  "evidence": []
+ },
+ {
+  "id": "M-0804",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī 24/390' gets shamela.ws/book/43/14293.",
+  "evidence": []
+ },
+ {
+  "id": "M-0805",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 20855/7418 as '20/229' (not 'p. 2'); 20855/7226 is 20/37.",
+  "evidence": []
+ },
+ {
+  "id": "M-0806",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Nawāsikh al-Qurʾān 2/627' gets shamela.ws/book/2176/581. The extractor's 'LINK-PAGE?' flag is a false alarm: page 581 has data-page-num 627.",
+  "evidence": []
+ },
+ {
+  "id": "M-0807",
+  "v": "revise",
+  "why": "Verified: the Sources list shows the entry as escaped raw HTML ('(<a href=...>...</a>)'), and it repeats a clean entry above it. But the raw entry is the one that carries the exact page link(s) (rule 7), so deleting it alone would lose them.",
+  "fix": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 23619/2261 as '4/499' (not 'p. 2'); 23619/2196 is 4/434.",
+  "evidence": []
+ }
+]

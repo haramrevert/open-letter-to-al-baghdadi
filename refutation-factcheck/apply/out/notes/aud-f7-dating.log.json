@@ -1,0 +1,122 @@
+[
+ {
+  "id": "M-0824",
+  "status": "applied",
+  "detail": "Duplicate Banū al-Naḍīr quote removed from paragraph 1; it now points to the full quote below."
+ },
+ {
+  "id": "M-0825",
+  "status": "applied",
+  "detail": "Whole ʿAwfī family chain described as weak, with the Nawāsikh editor's «مسلسل بالضعفاء»."
+ },
+ {
+  "id": "C-299",
+  "status": "applied",
+  "detail": "al-Ṭabarī's reason for rejecting abrogation (restriction to jizya-payers; compulsion of Arab idolaters and apostates) added."
+ },
+ {
+  "id": "M-0826",
+  "status": "applied",
+  "detail": "Quote extended with «بالإذن بالمحاربة» and given an English translation; speaker al-Ṭabarī."
+ },
+ {
+  "id": "M-0828",
+  "status": "applied",
+  "detail": "al-Naḥḥās cited as p. 259 (one volume), his words translated in full, and his conclusion (مخصوصة) added."
+ },
+ {
+  "id": "C-300",
+  "status": "applied",
+  "detail": "al-Qurṭubī's second view and his not choosing added; the disagreement over al-Ḍaḥḥāk stated."
+ },
+ {
+  "id": "M-0829",
+  "status": "applied",
+  "detail": "Ibn al-Jawzī's abrogation report marked as the second of two views he does not choose between."
+ },
+ {
+  "id": "C-301",
+  "status": "applied",
+  "detail": "Juwaybir graded (Taqrīb 987) and al-Qurṭubī's Ibn Masʿūd report marked as given without a chain."
+ },
+ {
+  "id": "C-302",
+  "status": "applied",
+  "detail": "Late placements restated as two weak reports inside al-Ṭabarī's preferred jizya-payer group (nos. 5827-5832)."
+ },
+ {
+  "id": "C-303",
+  "status": "skipped",
+  "detail": "Its target is the s13 section verdict (sections_final.json), not this note, and no other package carries C-303; it needs applying to the s13 verdict."
+ },
+ {
+  "id": "M-0823",
+  "status": "already",
+  "detail": "Finding confirms the verdict; no change."
+ },
+ {
+  "id": "M-0827",
+  "status": "already",
+  "detail": "Finding says no change is needed beyond C-299 (I3464)."
+ },
+ {
+  "id": "M-0830",
+  "status": "already",
+  "detail": "Finding confirms the wording is accurate; no change."
+ },
+ {
+  "id": "M-0831",
+  "status": "applied",
+  "detail": "Ṭabarī book-home link replaced by the page links 2714-2722, labelled by report number."
+ },
+ {
+  "id": "M-0832",
+  "status": "applied",
+  "detail": "al-Naḥḥās cited as p. 259 and linked to 13073/221."
+ },
+ {
+  "id": "M-0833",
+  "status": "applied",
+  "detail": "Qurṭubī source linked to 3/280 (and 3/281)."
+ },
+ {
+  "id": "M-0834",
+  "status": "applied",
+  "detail": "Nawāsikh source linked to 2176/270."
+ },
+ {
+  "id": "M-0835",
+  "status": "applied",
+  "detail": "Ibn Kathīr source linked to 23604/3537."
+ },
+ {
+  "id": "M-0836",
+  "status": "applied",
+  "detail": "Revision applied: page link folded into the plain Ṭabarī entry; escaped duplicate deleted."
+ },
+ {
+  "id": "M-0837",
+  "status": "applied",
+  "detail": "Revision applied: escaped Abū Dāwūd entry and its '(corrected 20 Dec 2026 ...)' remark deleted; plain entry kept, now linked."
+ },
+ {
+  "id": "M-0838",
+  "status": "applied",
+  "detail": "Revision applied: link folded into the al-Naḥḥās entry; duplicate deleted."
+ },
+ {
+  "id": "M-0839",
+  "status": "applied",
+  "detail": "Revision applied: link folded into the al-Qurṭubī entry; duplicate deleted."
+ },
+ {
+  "id": "M-0840",
+  "status": "applied",
+  "detail": "Revision applied: link folded into the Nawāsikh entry; duplicate deleted."
+ },
+ {
+  "id": "M-0841",
+  "status": "applied",
+  "detail": "Revision applied: link folded into the Ibn Kathīr entry; duplicate deleted."
+ }
+]

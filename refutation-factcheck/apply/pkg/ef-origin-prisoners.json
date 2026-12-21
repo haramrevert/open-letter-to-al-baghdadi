@@ -1,0 +1,64 @@
+{
+ "note": {
+  "id": "ef-origin-prisoners",
+  "cat": "origin",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Killing prisoners is forbidden': an early minority view, given as the law",
+  "en": [
+   "As for killing prisoners, it is forbidden in Islamic Law."
+  ],
+  "ar": [
+   "أما بالنسبة لقتل الأسرى فهو حرام"
+  ],
+  "body": "<p><b>The view has a classical form, and the letter does not cite it. Al-Ṭabarī records a group who said that killing a captive is not permitted, with Ibn ʿUmar's refusal before al-Ḥajjāj, and rejects it. The letter's rule is near this minority view but not the same: it bans killing captives, allows 'war criminals' to be executed on the ruler's order, a modern framing, and calls the result 'Islamic Law'.</b></p><p>Al-Ṭabarī on 47:4, <a class=\"bk\" href=\"https://shamela.ws/book/7798/14244\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 21/185</a>: <span lang=ar dir=rtl>وقال آخرون: هي محكمة، وليست بمنسوخة. وقالوا: لا يجوز قتل الأسير، وإنما يجوز المن عليه والفداء</span> ('Others said: it is still in force, not abrogated. They said: killing the captive is not permitted; only release or ransom is'). His first report, from al-Ḥasan al-Baṣrī (d. 110): al-Ḥajjāj had captives brought and handed Ibn ʿUmar a man to kill, and Ibn ʿUmar said <span lang=ar dir=rtl>ليس بهذا أمرنا</span> ('this is not what we were commanded'), citing 47:4. Under the same heading come ʿAṭāʾ (d. 114), <span lang=ar dir=rtl>أنه كان يكره قتل المشركِ صَبْرًا</span> ('he disliked killing a polytheist in captivity'), and al-Ḥasan, <span lang=ar dir=rtl>لا تُقتَلُ الأُسارى إلا في الحرب؛ يُهيَّبُ بهم العدوُّ</span> ('prisoners are not killed except in war, to strike fear into the enemy with them'), <a class=\"bk\" href=\"https://shamela.ws/book/7798/14245\" target=\"_blank\" rel=\"noopener\">21/186</a>.</p><p>Al-Ṭabarī's own ruling, <a class=\"bk\" href=\"https://shamela.ws/book/7798/14246\" target=\"_blank\" rel=\"noopener\">21/187</a>: <span lang=ar dir=rtl>وغيرُ مستنكَرٍ أن يكون جَعْلُ الخيارِ في المنِّ والفداءِ والقتلِ إلى رسولِ اللهِ ﷺ، وإلى القائمين بعده بأمر الأمةِ</span> ('it is not objectionable that the choice between release, ransom and killing belongs to the Messenger of God and to those who lead the community after him').</p><p>Abū ʿUbayd's chapter heading, <a class=\"bk\" href=\"https://shamela.ws/book/12999/287\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> p. 161</a>: <span lang=ar dir=rtl>جاءنا الخبر عن رسول الله صلى الله عليه وسلم في حكم الأسارى من المشركين بثلاث سنن المن والفداء والقتل</span> ('three practices: release, ransom and killing').</p><p>Even the letter's one named modern authority keeps the option: <span lang=ar dir=rtl>استدل الفقهاء على جواز قتل الأسرى</span> ('the jurists adduced evidence for the permissibility of killing prisoners'), al-Zuḥaylī, <a class=\"bk\" href=\"https://shamela.ws/book/384/5730\" target=\"_blank\" rel=\"noopener\"><i>al-Fiqh al-islāmī</i> 8/5915</a>.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān (Turkī ed.) 21/186–187 (shamela.ws/book/7798/14245, /14246)",
+   "Abū ʿUbayd, al-Amwāl nos. 322–323, p. 161 (shamela.ws/book/12999/312)",
+   "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 8/5913, 5915 (shamela.ws/book/384/5728, /5730)",
+   "al-Ṭabarī, Jāmiʿ al-bayān (Turkī ed.) 21/185 (shamela.ws/book/7798/14244)"
+  ],
+  "report": "Audit Part E, Claim 2",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a ban nearest to a minority view that al-Ṭabarī rejects, given as the law",
+  "basis": "Arabic «أما بالنسبة لقتل الأسرى فهو حرام» and English 'forbidden in Islamic Law' state the same rule, with the same 'war criminal' exception.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-230",
+   "approved_version": "C-230",
+   "apply_text": "· severity 2 · application · note 108 (ef-origin-prisoners), second paragraph  \n*Items: I2443*\n\n- **Problem:** al-Ḥasan's «لا تقتل الأسارى إلا في الحرب؛ يهيب بهم العدو» allows killing captives in war, so the 'no killing' group is not uniform. Al-Qurṭubī 16/228 (https://shamela.ws/book/20855/6145) lists Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ among those who hold the verse in force with the imam choosing freely ('والإمام مخير في كل حال ... وقاله كثير من العلماء منهم ابن عمر والحسن وعطاء'): the early names are reported on both sides.\n- **Now:** ('prisoners are not killed except in war, to strike fear into the enemy with them'), 21/186.\n- **Proposed:** ('prisoners are not killed except in war, to strike fear into the enemy with them'), 21/186, which still allows killing captives in war. Al-Qurṭubī lists the same three, Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ, among those who leave the imam every option (16/228); the early names are reported on both sides. Add source: al-Qurṭubī 16/228 (shamela.ws/book/20855/6145).",
+   "original_proposal": "**C-230** · severity 2 · application · note 108 (ef-origin-prisoners), second paragraph  \n*Items: I2443*\n\n- **Problem:** al-Ḥasan's «لا تقتل الأسارى إلا في الحرب؛ يهيب بهم العدو» allows killing captives in war, so the 'no killing' group is not uniform. Al-Qurṭubī 16/228 (https://shamela.ws/book/20855/6145) lists Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ among those who hold the verse in force with the imam choosing freely ('والإمام مخير في كل حال ... وقاله كثير من العلماء منهم ابن عمر والحسن وعطاء'): the early names are reported on both sides.\n- **Now:** ('prisoners are not killed except in war, to strike fear into the enemy with them'), 21/186.\n- **Proposed:** ('prisoners are not killed except in war, to strike fear into the enemy with them'), 21/186, which still allows killing captives in war. Al-Qurṭubī lists the same three, Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ, among those who leave the imam every option (16/228); the early names are reported on both sides. Add source: al-Qurṭubī 16/228 (shamela.ws/book/20855/6145).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0579",
+   "approved_version": "M-0579",
+   "apply_text": "'Islamic Law' is the English translation's addition; the Arabic has only حرام.",
+   "original_proposal": "**M-0579** (I2438, translation): 'Islamic Law' is the English translation's addition; the Arabic has only حرام.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0580",
+   "approved_version": "M-0580",
+   "apply_text": "The chapter heading is on al-Amwāl p. 141 (https://shamela.ws/book/12999/287), not p. 161; nos. 322-323 (al-Ḥasan, ʿAṭāʾ) are on p. 161 (/312).",
+   "original_proposal": "**M-0580** (I2445, link): The chapter heading is on al-Amwāl p. 141 (https://shamela.ws/book/12999/287), not p. 161; nos. 322-323 (al-Ḥasan, ʿAṭāʾ) are on p. 161 (/312).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0581",
+   "approved_version": "M-0581",
+   "apply_text": "Same as I2445.",
+   "original_proposal": "**M-0581** (I2448, link): Same as I2445.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": {
+  "id": "rec-onrecord-2-256",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "s13",
+  "title": "\"No one can claim it was abrogated\": the Saudi Grand Mufti did",
+  "en": [
+   "It is known that the verse: ‘There is no compulsion in religion’ was revealed after the Conquest of Mecca, hence, no one can claim that it was abrogated."
+  ],
+  "ar": [
+   "فلا يستطيع أحد أن يقول بأنها منسوخة"
+  ],
+  "body": "<p><b>The Grand Mufti of Saudi Arabia gave abrogation as one of the scholars' two readings of the verse, and Ibn ʿUthaymīn, while denying that Islam compels anyone, said that it would have the right to.</b></p><p><b>ʿAbd al-ʿAzīz Ibn Bāz (d. 1999), Grand Mufti of Saudi Arabia 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee</b>, <a class=\"bk\" href=\"https://shamela.ws/book/21537/2457\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ fatāwā</i> 5/408</a> to 409, asked whether Q 2:256 is general: <span lang=ar dir=rtl>للعلماء في الآية الكريمة قولان</span> (\"the scholars have two views on the verse\"). First, <span lang=ar dir=rtl>أنها وأمثالها منسوخات بآية السيف</span> (\"that it and verses like it are abrogated by the Verse of the Sword\"); second, <span lang=ar dir=rtl>أنها في أهل الكتاب ومن في حكمهم كالمجوس إذا سلموا الجزية</span> (\"that it concerns the People of the Book and those treated like them, such as the Magians, once they pay the jizya\"). On either view, he concludes, the verse is no proof against the duty of jihad.</p><p><b>Muḥammad ibn Ṣāliḥ al-ʿUthaymīn (d. 2001), member of the Council of Senior Scholars and the leading Ḥanbalī jurist of his generation</b>, <a class=\"bk\" href=\"https://shamela.ws/book/10649/3126\" target=\"_blank\" rel=\"noopener\"><i>al-Sharḥ al-mumtiʿ</i> 8/60</a>, answering the charge that Islam forces people into it: <span lang=ar dir=rtl>فالإسلام لا يرغم أحدا، ثم لو فرض أنه أرغم فله الحق؛ لأن الإسلام دين الله عز وجل فرضه على عباده</span> (\"Islam forces no one; and even supposing it compelled, it would have the right, because Islam is God's religion, which he imposed on his servants\"). Just before, he rules that if they offer the jizya <span lang=ar dir=rtl>فلا يجوز قتالهم</span> (\"it is not permitted to fight them\"), and he calls accepting the jizya in place of fighting <span lang=ar dir=rtl>من تخفيف الله</span> (\"a lightening from God\"). The right to compel is a supposition, not a ruling, and he does not call the verse abrogated.</p><p>The classical exegetes who record the abrogation view (al-Ṭabarī from Ibn Zayd, al-Qurṭubī, Ibn al-Jawzī) are quoted in the note on the dating of this verse. The late-dating reports in al-Ṭabarī (nos. 5829, 5832) carry Ibn Bāz's second reading: where the verse is dated late, it protects jizya-payers.</p>",
+  "sources": [
+   "Ibn Bāz, Majmūʿ fatāwā 5/408–409, \"Āya mansūkha\" (https://shamela.ws/book/21537/2457; https://shamela.ws/book/21537/2458)",
+   "Ibn ʿUthaymīn, al-Sharḥ al-mumtiʿ 8/60 (https://shamela.ws/book/10649/3126)"
+  ],
+  "report": "Refusals report §4a no. 2 (point 13, full) and no. 3 (point 13, partial); §4b no. 12 already covered by aud-f7-dating; quotes re-read on the pages Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic says the same (فلا يستطيع أحد أن يقول بأنها منسوخة) after the same dating, as the English does."
+ },
+ "changes": [
+  {
+   "id": "C-308",
+   "approved_version": "C-308.r1",
+   "apply_text": "Title: \"No one can claim it was abrogated\": the Saudi Grand Mufti gives abrogation as the first of two scholarly views. Lead: The Grand Mufti of Saudi Arabia, in a fatwa printed under the heading «آية منسوخة» ('an abrogated verse'), gave abrogation by the verse of the sword as the first of the scholars' two readings of the verse and did not reject it; the second restricts it to jizya-payers, and he adds the Burayda hadith (Muslim 1731) in its support. Neither reading is the letter's general 'no compulsion' (Majmūʿ fatāwā 5/408-409).",
+   "original_proposal": "**C-308** · severity 2 · verdict · Note rec-onrecord-2-256 (s13), title and lead  \n*Items: I3567*\n\n- **Problem:** The title says the Grand Mufti 'did' claim abrogation. On the page Ibn Bāz gives two scholarly views (abrogated by the verse of the sword; restricted to jizya-payers), rejects neither, and adds the Burayda hadith (Muslim 1731) in support of the second: ويدل على هذا المعنى أيضا (Majmūʿ fatāwā 5/408-409, https://shamela.ws/book/21537/2457, https://shamela.ws/book/21537/2458). That is enough to contradict 'no one can claim', but he did not himself claim it.\n- **Now:** Title: \"No one can claim it was abrogated\": the Saudi Grand Mufti did. Lead: The Grand Mufti of Saudi Arabia gave abrogation as one of the scholars' two readings of the verse,\n- **Proposed:** Title: \"No one can claim it was abrogated\": the Saudi Grand Mufti lists it as one of two scholarly views. Lead: The Grand Mufti of Saudi Arabia gave abrogation as one of the scholars' two readings of the verse and did not reject it (he adds a hadith in support of the other reading),",
+   "evidence": [
+    {
+     "text": "Ibn Baz 5/408: «[آية منسوخة] ... للعلماء في الآية الكريمة قولان: أحدهما: أنها وأمثالها منسوخات بآية السيف ... والقول الثاني: أنها في أهل الكتاب ومن في حكمهم»",
+     "url": "https://shamela.ws/book/21537/2457"
+    },
+    {
+     "text": "Ibn Baz 5/409: «ويدل على هذا المعنى أيضا حديث بريدة»",
+     "url": "https://shamela.ws/book/21537/2458"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0868",
+   "approved_version": "M-0868",
+   "apply_text": "Ibn ʿUthaymīn's 'Islam forces no one' is said of jizya-payers: the sentence before rules that once they offer jizya 'فلا يجوز قتالهم' (8/60, https://shamela.ws/book/10649/3126). The note does say this later. Fine.",
+   "original_proposal": "**M-0868** (I3569, application): Ibn ʿUthaymīn's 'Islam forces no one' is said of jizya-payers: the sentence before rules that once they offer jizya 'فلا يجوز قتالهم' (8/60, https://shamela.ws/book/10649/3126). The note does say this later. Fine.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0869",
+   "approved_version": "M-0869.r1",
+   "apply_text": "Replace 'member of the Council of Senior Scholars and the leading Ḥanbalī jurist of his generation' with 'member of the Council of Senior Scholars'. Optionally source Ibn Bāz's offices.",
+   "original_proposal": "**M-0869** (I3570, other): Biographical descriptions ('Grand Mufti 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee'; Ibn ʿUthaymīn 'the leading Ḥanbalī jurist of his generation') carry no source; the second is an evaluation.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0870",
+   "approved_version": "M-0870",
+   "apply_text": "This quote is on 5/409 (https://shamela.ws/book/21537/2458); the inline link points only to 5/408.",
+   "original_proposal": "**M-0870** (I3572, link): This quote is on 5/409 (https://shamela.ws/book/21537/2458); the inline link points only to 5/408.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0871",
+   "approved_version": "M-0871",
+   "apply_text": "Accurate. Context on the page: he is rebutting 'ما يدعيه اليهود والنصارى اليوم ... أن الإسلام دين جبروت'. Speaker is Ibn ʿUthaymīn (oral commentary), not the Council.",
+   "original_proposal": "**M-0871** (I3574, translation): Accurate. Context on the page: he is rebutting 'ما يدعيه اليهود والنصارى اليوم ... أن الإسلام دين جبروت'. Speaker is Ibn ʿUthaymīn (oral commentary), not the Council.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

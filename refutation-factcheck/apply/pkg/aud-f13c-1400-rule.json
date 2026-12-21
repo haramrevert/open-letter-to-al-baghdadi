@@ -1,0 +1,88 @@
+{
+ "note": {
+  "id": "aud-f13c-1400-rule",
+  "cat": "context",
+  "severity": 2,
+  "section": "s2",
+  "title": "A rule the letter breaks in its own appendix",
+  "en": [
+   "But it is not permissible to invoke a specific verse from the Qur’an as applying to an event that has occurred 1400 years after the verse was revealed."
+  ],
+  "ar": [
+   "لكن لا يجوز أن تحمل آية من آيات القرآن الكريم بشكل خاص"
+  ],
+  "body": "<p><b>The letter sets this rule against ISIS's use of Q 24:55, then breaks it in its appendix on the \"black banners\".</b> There it applies a saying of ʿAlī, transmitted by Nuʿaym ibn Ḥammād, to ISIS clause by clause. Al-Dhahabī reports al-Nasāʾī's verdict that Nuʿaym is weak (<a class=\"bk\" href=\"https://shamela.ws/book/22669/4867\" target=\"_blank\" rel=\"noopener\"><i>Siyar</i> 9/26</a>), and Nuʿaym himself files the saying under the emergence of the ʿAbbāsids (<a class=\"bk\" href=\"https://shamela.ws/book/13047/575\" target=\"_blank\" rel=\"noopener\"><i>al-Fitan</i> no. 573</a>). The appendix ends by casting the letter itself as the truth that God brings forth.</p><p>A rule that forbids applying a verse of the Qurʾān to an event 1,400 years later cannot allow applying a weak non-prophetic report to the same kind of event. On the letter's own standard, the appendix fails.</p><p><b>No earlier source states this rule, and the letter's own authority applies 24:55 to later generations.</b> Ibn Taymiyya: <span lang=ar dir=rtl>فهذا الوعد مناسب لكل من اتصف بهذا الوصف. فلما اتصف به الأولون استخلفهم الله كما وعد. وقد اتصف بعدهم به قوم بحسب إيمانهم وعملهم الصالح</span> ('this promise fits everyone who has this description. When the first generations had it, God made them successors as he promised. After them, some people have had it, in the measure of their faith and righteous deeds'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/9438\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 18/302</a>. That supports the letter's softer point ('this is <i>of</i> God's promise'), not its ban.</p>",
+  "sources": [
+   "Nuʿaym ibn Ḥammād, al-Fitan no. 573 (shamela.ws/book/13047/575)",
+   "al-Dhahabī, Siyar 9/26 (shamela.ws/book/22669/4867)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 18/302 (shamela.ws/book/7289)",
+   "(<a href=\"https://shamela.ws/book/7289/9438\">Majmūʿ al-fatāwā 18/302</a>)"
+  ],
+  "report": "Audit A, Finding 13(c) ('The contradiction')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-154",
+   "approved_version": "C-154",
+   "apply_text": "· severity 2 · symmetry · note 65 (aud-f13c-1400-rule)  \n*Items: I1468*\n\n- **Problem:** Siyar 9/26 (https://shamela.ws/book/22669/4867): the 'weak' verdict is al-Dawlābī reporting al-Nasāʾī («وقال ابن حماد -يعني: الدولابي: نعيم ضعيف. قاله أحمد بن شعيب»), and al-Dhahabī follows it with Ibn ʿAdī: «ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي». Quoting only the weak side repeats the one-sidedness the page faults in the letter. The report is weak on firmer ground: al-Fitan no. 573 (https://shamela.ws/book/13047/575) runs «حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي», so every route passes through Ibn Lahīʿa, and it is a saying of ʿAlī. Agent 3's 'runs through Rishdīn' is inexact: Rishdīn is paired with al-Walīd. (The critics' gradings of Ibn Lahīʿa and Rishdīn were not re-read on a page here.)\n- **Now:** Al-Dhahabī reports al-Nasāʾī's verdict that Nuʿaym is weak (Siyar 9/26)\n- **Proposed:** Its chain passes through Ibn Lahīʿa (al-Fitan no. 573), and it is a saying of ʿAlī, not of Mohammed; Nuʿaym himself is disputed: al-Dhahabī reports al-Nasāʾī's 'weak' through al-Dawlābī, and then Ibn ʿAdī's charge that al-Dawlābī is suspect in what he says of Nuʿaym (Siyar 9/26)",
+   "original_proposal": "**C-154** · severity 2 · symmetry · note 65 (aud-f13c-1400-rule)  \n*Items: I1468*\n\n- **Problem:** Siyar 9/26 (https://shamela.ws/book/22669/4867): the 'weak' verdict is al-Dawlābī reporting al-Nasāʾī («وقال ابن حماد -يعني: الدولابي: نعيم ضعيف. قاله أحمد بن شعيب»), and al-Dhahabī follows it with Ibn ʿAdī: «ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي». Quoting only the weak side repeats the one-sidedness the page faults in the letter. The report is weak on firmer ground: al-Fitan no. 573 (https://shamela.ws/book/13047/575) runs «حدثنا الوليد، ورشدين، عن ابن لهيعة، عن أبي قبيل، عن أبي رومان، عن علي», so every route passes through Ibn Lahīʿa, and it is a saying of ʿAlī. Agent 3's 'runs through Rishdīn' is inexact: Rishdīn is paired with al-Walīd. (The critics' gradings of Ibn Lahīʿa and Rishdīn were not re-read on a page here.)\n- **Now:** Al-Dhahabī reports al-Nasāʾī's verdict that Nuʿaym is weak (Siyar 9/26)\n- **Proposed:** Its chain passes through Ibn Lahīʿa (al-Fitan no. 573), and it is a saying of ʿAlī, not of Mohammed; Nuʿaym himself is disputed: al-Dhahabī reports al-Nasāʾī's 'weak' through al-Dawlābī, and then Ibn ʿAdī's charge that al-Dawlābī is suspect in what he says of Nuʿaym (Siyar 9/26)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0330",
+   "approved_version": "M-0330",
+   "apply_text": "The letter's English says 'black flags', the Arabic «الرايات السود». 'Black banners' in quotation marks reads as a quote of the letter.",
+   "original_proposal": "**M-0330** (I1464, other): The letter's English says 'black flags', the Arabic «الرايات السود». 'Black banners' in quotation marks reads as a quote of the letter.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0331",
+   "approved_version": "M-0331",
+   "apply_text": "The letter frames its reading as a question: «يتساءَل البعض: هل هذا القول ... ينطبق على أصحاب الدولة الإسلامية؟ فهل يمكن فهم هذا الأثر كالتالي» (AR p23-33 lines 50–62), then glosses every clause as ISIS and ends «ثم يؤتي الله الحق من يشاء: ببيانٍ إسلاميٍّ صحيح كهذا البيان». The application is real, but fairness requires naming the hedge.",
+   "original_proposal": "**M-0331** (I1467, application): The letter frames its reading as a question: «يتساءَل البعض: هل هذا القول ... ينطبق على أصحاب الدولة الإسلامية؟ فهل يمكن فهم هذا الأثر كالتالي» (AR p23-33 lines 50–62), then glosses every clause as ISIS and ends «ثم يؤتي الله الحق من يشاء: ببيانٍ إسلاميٍّ صحيح كهذا البيان». The application is real, but fairness requires naming the hedge.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0332",
+   "approved_version": "M-0332",
+   "apply_text": "The a fortiori argument holds, but 'weak' should rest on the chain (see I1468).",
+   "original_proposal": "**M-0332** (I1471, application): The a fortiori argument holds, but 'weak' should rest on the chain (see I1468).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0333",
+   "approved_version": "M-0333",
+   "apply_text": "'No earlier source states this rule' is a negative claim; nothing found against it, but it should be stated as a search result.",
+   "original_proposal": "**M-0333** (I1474, application): 'No earlier source states this rule' is a negative claim; nothing found against it, but it should be stated as a search result.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0334",
+   "approved_version": "M-0334",
+   "apply_text": "Book home link; and the next entry is the same source shown as raw HTML text (rendering bug).",
+   "original_proposal": "**M-0334** (I1480, link): Book home link; and the next entry is the same source shown as raw HTML text (rendering bug).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0335",
+   "approved_version": "M-0335",
+   "apply_text": "Raw <a> HTML shown as text; duplicate.",
+   "original_proposal": "**M-0335** (I1481, link): Raw <a> HTML shown as text; duplicate.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

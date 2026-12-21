@@ -1,0 +1,68 @@
+{
+ "note": {
+  "id": "rd-ibn-qayyim-change",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s5",
+  "title": "'Fatwas change': Ibn al-Qayyim excludes obligations and the ḥudūd",
+  "en": [
+   "Religious edicts (fatwas) change with the change of time, place, customs and circumstances"
+  ],
+  "ar": [
+   "فإن الفتوى تتغير بتغير الزمان والمكان والعوائد والأحوال"
+  ],
+  "body": "<p>The quotation is accurate (<a class=\"bk\" href=\"https://shamela.ws/book/11496/1064\" target=\"_blank\" rel=\"noopener\"><i>Iʿlām al-muwaqqiʿīn</i> 4/157</a>), and its context is the mufti not being fooled by people's tricks. The letter leaves out the limit the same author develops. In <a class=\"bk\" href=\"https://shamela.ws/book/11688/334\" target=\"_blank\" rel=\"noopener\"><i>Ighāthat al-lahfān</i> 1/330–331</a> he first gives it as the answer of those who excused ʿUmar over the triple divorce (<span lang=ar dir=rtl>فقالوا</span>, 'they said'), then argues it at length as his own: <span lang=ar dir=rtl>الأحكام نوعان: نوع لا يتغير عن حالة واحدة هو عليها. لا بحسب الأزمنة ولا الأمكنة، ولا اجتهاد الأئمة، كوجوب الواجبات، وتحريم المحرمات، والحدود المقدرة بالشرع على الجرائم</span> ('Rulings are of two kinds: one that stays in a single fixed state and does not change, neither with times nor places nor the ijtihād of imams, such as the obligatoriness of obligations, the prohibition of prohibited things, and the punishments fixed by the Law for crimes'). Only the second kind, such as the measure of discretionary punishment, <span lang=ar dir=rtl>يتغير بحسب اقتضاء المصلحة</span> ('changes as the public interest requires').</p><p>The letter builds on 'change' in summary point 5, §5 and §16 on the ḥudūd, without this rule. Defensible, but one-sided.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn (ʿIlmiyya) 4/157 (shamela.ws/book/11496/1064)",
+   "Ibn al-Qayyim, Ighāthat al-lahfān (al-Fiqī) 1/330–331 (shamela.ws/book/11688/334, /335)"
+  ],
+  "report": "Audit Part D, Finding 11; D §3 (fn 12 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions; the quotation itself is accurate",
+  "basis": "The Arabic quotes the same Iʿlām passage (فإن الفتوى تتغير...) without the Ighātha limit, as the English does.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-172",
+   "approved_version": "C-172.r1",
+   "apply_text": "Title: ''Fatwas change': Ibn al-Qayyim keeps the hudud fixed, but lets their application wait on circumstances'. After the Ighatha quotation add: 'In the Iʿlam chapter on the change of fatwa he gives two hudud cases as examples: Mohammed's ban on amputation during campaigns («فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو», 'this is one of God's hudud, and he forbade carrying it out on campaign', 3/13, citing Abu Dawud) and ʿUmar's dropping of amputation in the famine year (3/17). The hadd itself does not change; what changes is when it is carried out.' Replace 'Defensible, but one-sided.' with 'Defensible for the two cases he names, which match the letter's §16 examples; one-sided in leaving out his rule that the hadd itself is fixed, and the letter widens the famine case to all hudud (note 177).' Add sources: Iʿlam (ʿIlmiyya) 3/13, 3/17 (shamela.ws/book/11496/609, /613).",
+   "original_proposal": "**C-172** · severity 2 · consistency · note 79 (rd-ibn-qayyim-change)  \n*Items: I1737, I1740, I1744, I1745*\n\n- **Problem:** The title says Ibn al-Qayyim 'excludes the ḥudūd' from change. In the book the letter cites, Iʿlām al-muwaqqiʿīn, his chapter on the change of fatwa gives the ḥudūd as examples: Mohammed's ban on amputation on campaign, «فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو» (3/13, https://shamela.ws/book/11496/609), and «أن عمر بن الخطاب أسقط القطع عن السارق في عام المجاعة» (3/17, https://shamela.ws/book/11496/613). So he keeps the ḥadd fixed (Ighātha 1/330-331) but lets its application wait on circumstances. The note gives only the fixed side, the one-sidedness it charges the letter with. The letter's §16 point has support in Ibn al-Qayyim.\n- **Now:** Title: ''Fatwas change': Ibn al-Qayyim excludes obligations and the ḥudūd'. Body: 'The letter builds on 'change' in summary point 5, §5 and §16 on the ḥudūd, without this rule. Defensible, but one-sided.'\n- **Proposed:** Title: ''Fatwas change': Ibn al-Qayyim keeps the ḥudūd fixed, but lets their application wait on circumstances'. Add after the Ighātha quotation: 'In the Iʿlām chapter on the change of fatwa he gives the ḥudūd themselves as examples of application changing with circumstances: Mohammed's ban on amputation during campaigns (فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو, \"this is one of God's ḥudūd, and he forbade carrying it out on campaign\", 3/13) and ʿUmar's dropping of amputation in the famine year (3/17). The rule changes nothing in the ḥadd; it governs when it is applied.' Replace 'Defensible, but one-sided.' with 'Defensible: the letter's use fits Ibn al-Qayyim's examples, though it leaves out his distinction between the fixed ruling and its application.' Add sources: Iʿlām (ʿIlmiyya) 3/13, 3/17 (shamela.ws/book/11496/609, /613). Severity stays 2.",
+   "evidence": [
+    {
+     "text": "Iʿlam 3/13: «المثال الثاني: أن النبي نهى أن تقطع الأيدي في الغزو رواه أبو داود، فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو»",
+     "url": "https://shamela.ws/book/11496/609"
+    },
+    {
+     "text": "Iʿlam 3/17: «المثال الثالث: أن عمر بن الخطاب أسقط القطع عن السارق في عام المجاعة»",
+     "url": "https://shamela.ws/book/11496/613"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0405",
+   "approved_version": "M-0405.r1",
+   "apply_text": "Keep the existing wording and add one sentence: 'He uses the same rule to justify ʿUmar's own change, making the triple divorce binding as a discretionary penalty, so it is a theory of permitted change as much as a limit on it.'",
+   "original_proposal": "**M-0405** (I1742, speaker): Introduced by «فقالوا» (the party that excused ʿUmar over the triple divorce, Ighātha 1/330, https://shamela.ws/book/11688/334); there is no explicit «قلت»; the following pages (to 1/333) read as his own voice. Also, he uses the two-kinds rule to justify a change ʿUmar made (making the triple divorce binding as a taʿzīr): the rule is a theory of change as much as a limit.",
+   "evidence": [
+    {
+     "text": "Page note 79 already reads: he first gives it as the answer of those who excused ʿUmar (فقالوا), then argues it at length as his own",
+     "url": "https://shamela.ws/book/11688/334"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0406",
+   "approved_version": "M-0406",
+   "apply_text": "Could extend to 1/333.",
+   "original_proposal": "**M-0406** (I1747, link): Could extend to 1/333.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

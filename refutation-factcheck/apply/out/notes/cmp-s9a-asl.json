@@ -1,0 +1,34 @@
+{
+ "note": {
+  "id": "cmp-s9a-asl",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Al-asl, a rebuttable presumption, made \"quintessential\"",
+  "en": [
+   "Quintessentially in Islam, anyone who says"
+  ],
+  "ar": [
+   "الأصل في الإسلام هو أن من قال"
+  ],
+  "body": "<p>The English turns a default into a near-absolute bar. <span lang=ar dir=rtl>الأصل</span> here is the jurists' term for the default rule, which stands until evidence displaces it. The rule that whoever says the shahada is presumed a Muslim is common ground, the strictest schools included, and it leaves the nullifiers of Islam (nawāqiḍ) in force: words or acts that the schools hold take a person out of Islam. Ibn Taymiyya, for one, holds both together: a statement may be kufr, while the specific speaker is not judged a kāfir until the proof is established against him (<a class=\"bk\" href=\"https://shamela.ws/book/7289/12004\" target=\"_blank\" rel=\"noopener\">Majmūʿ al-fatāwā 23/345</a>). \"Quintessentially\" reads as a statement about the essence of Islam, and so as a near-absolute ban on takfir of anyone who has said the shahada.</p>",
+  "sources": [
+   "Letter §9a (AR p. 15)",
+   "<a href=\"https://shamela.ws/book/7289/12004\">Ibn Taymiyya, Majmūʿ al-fatāwā 23/345</a>"
+  ],
+  "report": "Comparison T1 #16",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic uses the technical presumption: الأصل في الإسلام هو أن من قال.",
+  "verdict_line": "Wrong in the English only: the Arabic says «الأصل», the default",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Quintessentially in Islam",
+    "fix": "By default (al-aṣl) in Islam"
+   }
+  ]
+ }
+}

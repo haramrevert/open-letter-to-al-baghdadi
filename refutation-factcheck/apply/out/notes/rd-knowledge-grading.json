@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-knowledge-grading",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s14",
+  "title": "'Seeking knowledge is obligatory': the Arabic gives only the kind grading",
+  "en": [
+   "The pursuit of knowledge is obligatory upon every Muslim"
+  ],
+  "ar": [
+   "قال الحافظ المزي: «روي من طرق تبلغ رتبة الحسن»",
+   "طلب العلم فريضة على كل مسلم"
+  ],
+  "body": "<p>The saying is defensible, but the Arabic footnote gives one favourable grading and leaves out the weakness of the number it cites. <a class=\"bk\" href=\"https://shamela.ws/book/1198/267\" target=\"_blank\" rel=\"noopener\">Ibn Mājah no. 224</a> gives no grading; the editor ʿAbd al-Bāqī's note quotes al-Būṣīrī's <i>Miṣbāḥ al-zujāja</i> (<i>al-Zawāʾid</i>): <span lang=ar dir=rtl>إسناده ضعيف لضعف حفص بن سليمان</span> ('its chain is weak because Ḥafṣ ibn Sulaymān is weak'). Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/497/247\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā</i> p. 249</a>: <span lang=ar dir=rtl>هو حديث: ضعيف، وإِن كان معناه صحيحًا</span> ('it is a weak hadith, though its meaning is sound').</p><p>On the other side, al-Mizzī (quoted by the letter) holds that its routes reach ḥasan; al-ʿIrāqī, <span lang=ar dir=rtl>قد صحح بعض الأئمة بعض طرقه</span> ('some imams have graded some of its routes sound'); Ibn Ḥajar calls Ibn Mājah's wording, pig clause included, <span lang=ar dir=rtl>وهو حسن</span> ('it is ḥasan') (both in <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i> 2/49</a>); and al-Albānī, in the grading appended to the <a class=\"bk\" href=\"https://shamela.ws/book/1198/267\" target=\"_blank\" rel=\"noopener\">Shamela edition of Ibn Mājah</a>, grades it ṣaḥīḥ <span lang=ar dir=rtl>دون قوله وواضع العلم الخ فإنه ضعيف جدا</span>, that is, except its second half, 'whoever places knowledge with the unfit is like one who hangs jewels, pearls and gold on pigs', which he calls very weak.</p><p>The entry the Arabic footnote draws on, al-ʿAjlūnī's <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i> no. 1665</a> (from <a class=\"bk\" href=\"https://shamela.ws/book/9576/597\" target=\"_blank\" rel=\"noopener\">2/48</a>), quoting al-Sakhāwī's <i>al-Maqāṣid al-ḥasana</i>, lists the critics before al-Mizzī: Ibn ʿAbd al-Barr, <span lang=ar dir=rtl>كلها معلولة لا حجة في شيء منها عند أهل العلم بالحديث من جهة الإسناد</span> ('all of them are defective; as far as the chains go, none of them is evidence for the experts in hadith'), and al-Bayhaqī, <span lang=ar dir=rtl>متنه مشهور، وإسناده ضعيف</span> ('its text is well known, its chain weak'), preceded by Aḥmad, <span lang=ar dir=rtl>لا يثبت عندنا في هذا الباب شيء</span> ('in our view nothing on this subject is established'), <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\">2/49</a>. The same entry restricts the meaning to the religious knowledge one needs, citing Ibn al-Mubārak (<a class=\"bk\" href=\"https://shamela.ws/book/9576/599\" target=\"_blank\" rel=\"noopener\">2/50</a>).</p><p>Compare the letter's treatment of 'sent with the sword', where it gives only the weak side.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1198/267\">Ibn Mājah no. 224, with ʿAbd al-Bāqī's note quoting al-Būṣīrī and the appended grading of al-Albānī</a>",
+   "<a href=\"https://shamela.ws/book/497/247\">al-Nawawī, Fatāwā p. 249</a>",
+   "al-ʿAjlūnī, Kashf al-khafāʾ no. 1665 (ed. Hindāwī, al-Maktaba al-ʿAṣriyya 2000) <a href=\"https://shamela.ws/book/9576/597\">2/48</a>, <a href=\"https://shamela.ws/book/9576/598\">2/49</a>, <a href=\"https://shamela.ws/book/9576/599\">2/50</a>"
+  ],
+  "report": "Audit Part D2, Finding F12",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic only: one grading given, the weak ones left out",
+  "basis": "The Arabic fn. 47 adds al-Mizzī's 'ḥasan' via Kashf al-khafāʾ; the English fn. 47 gives the same references and no grading.",
+  "redline": []
+ }
+}

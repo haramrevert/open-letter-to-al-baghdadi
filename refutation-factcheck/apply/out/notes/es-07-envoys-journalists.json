@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "es-07-envoys-journalists",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 7: envoys yes; journalists by the authors' own analogy",
+  "en": [
+   "hence it is forbidden to kill journalists and aid workers"
+  ],
+  "ar": [
+   "وبالتالي لا يجوز قتل الصحفيين"
+  ],
+  "body": "<p><b>The first clause is accurate. The second is the authors' own analogy, with no classical text found, stated as 'Islam'.</b></p><p>The envoy rule is agreed. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/4173\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 10/244</a>: <span lang=ar dir=rtl>لا يجوز قتل رسول الكفار</span> ('it is not permitted to kill the unbelievers' envoy'). Ibn Qudāma gives its ground, a safe-conduct and reciprocity: <span lang=ar dir=rtl>فإننا لو قتلنا رسلهم، لقتلوا رسلنا، فتفوت مصلحة المراسلة</span> ('if we killed their envoys, they would kill ours, and the benefit of exchanging messages would be lost'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4158\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/244</a>. The immunity belongs to the mission: Years later Ibn Masʿūd had the same man, Ibn al-Nawwāḥa, beheaded as a follower of Musaylima, without the offer of repentance made to the others, telling him <span lang=ar dir=rtl>فأنت اليوم لست برسول</span> ('today you are not an envoy') (<a class=\"bk\" href=\"https://shamela.ws/book/117359/2279\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2762</a>).</p><p>The letter's own definition, someone sent from one party to another, does not fit Foley, Sotloff or Haines, who were seized, not sent. 'Emissaries of truth' and 'of mercy' are metaphors used as a legal premise. The Arabic body adds <span lang=ar dir=rtl>حرام بالاتفاق</span> ('forbidden by agreement') and gives no source; no senior scholar was found on record either for the analogy or against it. The Arabic summary names only journalists; the English adds 'aid workers'. See also the notes on §7.</p><p><b>Mohammed's own record.</b> It supports the first clause. To Musaylima's two envoys: <span lang=ar dir=rtl>أما واللهِ لولا أنَّ الرُّسلَ لا تُقتَلُ لضربتُ أعناقَكُما</span> ('by God, were it not that envoys are not killed, I would have your heads struck off'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2278\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2761</a>; and to Abū Rāfiʿ, the envoy of Quraysh, who was drawn to Islam on seeing him and did not want to go back (he was sent back, and returned and became Muslim later), <span lang=ar dir=rtl>إني لا أخِيسُ بالعَهْدِ ولا أحبِسُ البُرُدَ</span> ('I do not break a covenant, and I do not hold back envoys'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2276\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2758</a>. Al-Arnaʾūṭ grades the first sound through its routes and the second's chain sound. It cuts against the analogy to journalists. Of Kaʿb ibn al-Ashraf, a poet whose offence in the reports was verbal: he <span lang=ar dir=rtl>كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش</span> ('was a poet; he satirised the messenger of God and stirred up the unbelievers of Quraysh against him', Abū Dāwūd and al-Tirmidhī from al-Zuhrī), and, Ibn Ḥajar adds, <span lang=ar dir=rtl>تشبب بنساء المسلمين حتى آذاهم</span> ('wrote love verses about the Muslims' women until he harmed them'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4165\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 7/337</a>, Mohammed asked <span lang=ar dir=rtl>مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ</span> ('who will deal with Kaʿb ibn al-Ashraf? He has offended God and his messenger'), and Kaʿb was lured out at night by a ruse and killed, <a class=\"bk\" href=\"https://shamela.ws/book/735/6089\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4037</a> (al-Bughā no. 3811; also Muslim no. 1801), sound by its compiler's grading.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/499/4173\">al-Nawawī, Rawḍat al-ṭālibīn 10/244</a>",
+   "<a href=\"https://shamela.ws/book/8463/4158\">Ibn Qudāma, al-Mughnī 9/244</a>",
+   "<a href=\"https://shamela.ws/book/117359/2276\">Abū Dāwūd no. 2758</a>, <a href=\"https://shamela.ws/book/117359/2278\">2761</a>, <a href=\"https://shamela.ws/book/117359/2279\">2762</a>",
+   "<a href=\"https://shamela.ws/book/735/6089\">al-Bukhārī no. 4037 (al-Bughā no. 3811)</a>",
+   "<a href=\"https://shamela.ws/book/1673/4165\">Ibn Ḥajar, Fatḥ al-bārī 7/337</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 7",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Extension unsupported in both versions; the English adds aid workers",
+  "basis": "The Arabic draws the same inference («وبالتالي لا يجوز قتل الصحفيين») and its body claims «حرام بالاتفاق»; the English summary adds 'aid workers'.",
+  "redline": []
+ }
+}

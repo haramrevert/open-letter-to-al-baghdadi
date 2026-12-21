@@ -1,0 +1,35 @@
+{
+ "note": {
+  "id": "cmp-s21-bawah",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s21",
+  "title": "Kufr bawah: consensus moved from the act to the person",
+  "en": [
+   "where all Muslims are in consensus regarding such a person being a non-Muslim"
+  ],
+  "ar": [
+   "مما انعقد إجماع المسلمين على التكفير به"
+  ],
+  "body": "<p>The English raises an already raised bar. The Arabic: <span lang=ar dir=rtl>أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به</span>, kufr he has openly admitted, of a kind on which Muslims agree by consensus <i>that it is kufr</i>. In the English the consensus is about the <i>person</i> being a non-Muslim, a test that can hardly ever be met.</p><p>Both versions add a condition the hadith lacks. <a class=\"bk\" href=\"https://shamela.ws/book/1687/1220\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 2/416</a>: <span lang=ar dir=rtl>إلا أن يكون كفرا بواحا أي جهارا</span> (\"i.e. openly\"), with the parallel hadith <span lang=ar dir=rtl>إلا أن يكون معصية بواحا أي جهارا</span> (\"unless it is open disobedience\"), which shows that bawāḥ qualifies the deed's visibility. Al-Khaṭṭābī, quoted by <a class=\"bk\" href=\"https://shamela.ws/book/1673/7439\" target=\"_blank\" rel=\"noopener\">Ibn Ḥajar, Fatḥ al-Bārī 13/8</a>: bawāḥ means <span lang=ar dir=rtl>ظاهرا باديا</span> (\"manifest, evident\"), which agrees with Lisān; he derives it from <span lang=ar dir=rtl>باح بالشيء ... إذا أذاعه وأظهره</span> (\"when he spread it and made it known\"). Ibn Ḥajar himself explains \"proof from God\" as <span lang=ar dir=rtl>نص آية أو خبر صحيح لا يحتمل التأويل</span> (\"a verse or sound report that admits no other interpretation\"). The root can mean disclosing a secret (<span lang=ar dir=rtl>باح بسره</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1687/1220\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 2/416</a>), but in the hadith the kufr is something 'you see' (<span lang=ar dir=rtl>إلا أن تروا</span>), and both glosses describe how visible it is to others, not a confession. For the kufr case both versions state only the prohibition. (For the unjust ruler the letter does go further, allowing removal by ahl al-ḥall wa-l-ʿaqd where it is possible without fitna, which matches al-Dāwūdī's report on the same page: <span lang=ar dir=rtl>الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر</span>, 'the scholars' position on unjust rulers: if he can be removed without fitna or wrong, it is obligatory; otherwise patience is obligatory', <a class=\"bk\" href=\"https://shamela.ws/book/1673/7439\" target=\"_blank\" rel=\"noopener\">Fatḥ 13/8</a>.) Ibn Ḥajar also reports, quoting Ibn al-Tīn from al-Dāwūdī, from 'some of them', that the correct view on a ruler who turns unjust is that rising against him is forbidden <span lang=ar dir=rtl>إلا أن يكفر فيجب الخروج عليه</span> ('unless he commits kufr, and then rising against him is obligatory'). On that view, once the ruler commits kufr, rebellion becomes <i>obligatory</i>.</p><p>Best defence: \"admits no interpretation\" is close to a consensus test, and Ibn Hajar bars rebellion while the act admits interpretation. The self-admission condition has no support in the passages read.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/1220\">Ibn Manẓūr, Lisān al-ʿArab 2/416 (b-w-ḥ)</a>",
+   "<a href=\"https://shamela.ws/book/1673/7439\">Ibn Ḥajar, Fatḥ al-Bārī 13/8</a>",
+   "<a href=\"https://shamela.ws/book/735/10626\">al-Bukhārī no. 7056 (al-Bughā 6647), the kufr bawāḥ hadith</a>"
+  ],
+  "report": "Comparison T1 #31; Comparison T2 (بَواح); Audit Part B, Part 2 #10",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both add a condition the hadith lacks (Arabic اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به, consensus on the act); the English moves the consensus onto the person.",
+  "verdict_line": "Wrong in both versions; the English raises the bar further",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "such a person being a non-Muslim",
+    "fix": "such an act being kufr"
+   }
+  ]
+ }
+}

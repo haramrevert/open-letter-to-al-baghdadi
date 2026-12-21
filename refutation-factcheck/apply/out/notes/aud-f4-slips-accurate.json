@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "aud-f4-slips-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Slips and compulsion do not make a kāfir: accurate",
+  "en": [
+   "It is, after all, possible that the person was coerced, ignorant, insane or did not mean it"
+  ],
+  "ar": [
+   "مكرها، أو غير قاصد، أو جاهلا، أو مجنونا"
+  ],
+  "body": "<p><b>Correct for slips of the tongue and for compulsion.</b> Ibn Nujaym, on the same page that rules joking words to be kufr: <span lang=ar dir=rtl>ومن تكلم بها مخطئا أو مكرها لا يكفر عند الكل</span> ('whoever says it by mistake or under compulsion does not become a kāfir, according to all'), <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/134</a>.</p><p>So the letter's 'not just absentminded words' is right where the words are a genuine slip. Deliberate and joking speech is another matter: the same page counts it kufr whatever the speaker intended (see the note on 'disbelief requires the intention of disbelief').</p><p>The tafsīr has a case for it: the man in Mohammed's parable (Anas narrating) who, overjoyed at finding his lost camel, said <span lang=ar dir=rtl>اللهم أنت عبدي وأنا ربك</span> (\"O God, you are my servant and I am your lord\") <span lang=ar dir=rtl>أخطأ من شدة الفرح</span> (\"misspoke out of sheer joy\"), in Mohammed's own words, in a parable about God's joy at repentance that treats the words as a slip, not as unbelief (<a class=\"bk\" href=\"https://shamela.ws/book/1727/6893\" target=\"_blank\" rel=\"noopener\">Muslim no. 2747</a>); quoted by Ibn Kathīr on 42:25 (<a class=\"bk\" href=\"https://shamela.ws/book/8473/3703\" target=\"_blank\" rel=\"noopener\">7/205</a>). The excuse covers a slip; the Tabūk jesters of 9:65-66, who spoke deliberately, were not excused (<a class=\"bk\" href=\"https://shamela.ws/book/43/7902\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī no. 16912, 14/333</a>).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/12227/1706\">Ibn Nujaym, al-Baḥr al-rāʾiq 5/134</a>",
+   "<a href=\"https://shamela.ws/book/1727/6893\">Muslim no. 2747</a>",
+   "<a href=\"https://shamela.ws/book/8473/3703\">Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 7/205</a>",
+   "<a href=\"https://shamela.ws/book/43/7902\">al-Ṭabarī, Jāmiʿ al-bayān 14/333, no. 16912</a>"
+  ],
+  "report": "Audit A, Finding 4 ('What the letter gets right here')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Checked in both versions and found accurate.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ }
+}

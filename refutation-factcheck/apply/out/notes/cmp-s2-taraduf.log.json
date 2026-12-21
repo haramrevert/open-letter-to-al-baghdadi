@@ -1,0 +1,37 @@
+[
+ {
+  "id": "M-0345",
+  "status": "applied",
+  "detail": "Grounded the gloss in Majmūʿ 13/341's «بألفاظ متقاربة لا مترادفة», linked."
+ },
+ {
+  "id": "M-0346",
+  "status": "applied",
+  "detail": "Linked the «إما نادر وإما معدوم» quote to Majmūʿ 13/341."
+ },
+ {
+  "id": "C-157",
+  "status": "applied",
+  "detail": "Replaced the joined quotes with the chapter's definition, Abū Bakr as one example, the deputies, and 24:55 listed with 6:165 and 10:14 (35/43-44, both linked)."
+ },
+ {
+  "id": "M-0347",
+  "status": "applied",
+  "detail": "The Abū Bakr half now links 35/43 (7289/16486)."
+ },
+ {
+  "id": "M-0348",
+  "status": "already",
+  "detail": "Holds through 35/49 (already in the note); the 35/43-44 framing is fixed by C-157."
+ },
+ {
+  "id": "M-0349",
+  "status": "applied",
+  "detail": "Majmūʿ source now links 35/43, 35/44 and 35/49 only (35/48 not used)."
+ },
+ {
+  "id": "M-0350",
+  "status": "applied",
+  "detail": "Raw-HTML duplicate merged; placeholder labels replaced by volume/page."
+ }
+]

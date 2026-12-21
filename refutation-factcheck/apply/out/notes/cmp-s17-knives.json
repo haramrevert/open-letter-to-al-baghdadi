@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "cmp-s17-knives",
+  "cat": "context",
+  "severity": 1,
+  "section": "s17",
+  "title": "The objection is to knives, not to beheading",
+  "en": [
+   "You have decapitated people with knives, which is one of the cruellest forms of torture"
+  ],
+  "ar": [
+   "وقطع الرؤوس بالسكاكين هو من أشد أنواع التعذيب"
+  ],
+  "body": "<p>Both versions place the wrong in the instrument. The sentence condemns <span lang=ar dir=rtl>قطع الرؤوس بالسكاكين</span>, 'cutting off heads <i>with knives</i>', as torture. It does not condemn beheading as such.</p><p>Whatever the instrument, the letter cites no source for 'forbidden in Islamic Law'. The schools' default execution is the sword on the neck, and two schools allow retaliation in the manner of the killing. Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/3680\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 8/304</a>, on a killer who killed with a stone, by demolition, drowning or strangling: <span lang=ar dir=rtl>لَهُ ذَلِكَ. وَهُوَ قَوْلُ مَالِكٍ، وَالشَّافِعِيِّ ... لَا يَسْتَوْفِي إلَّا بِالسَّيْفِ فِي الْعُنُقِ. وَبِهِ قَالَ أَبُو حَنِيفَةَ</span> ('[in one report from Aḥmad] he may be killed the same way, the view of Mālik and al-Shāfiʿī; [in the other] retaliation is taken only with the sword on the neck, which Abū Ḥanīfa held where retaliation applies: a killing with a heavy iron object, on one report from him, or a wound that caused death'). A killing by means forbidden in themselves (sodomy, wine, sorcery) is not repaid in kind (<span lang=ar dir=rtl>اتفاقا</span>, 'by agreement', though Ibn Qudāma reports a contrary Shāfiʿī view on sodomy and wine). On burning, some Ḥanbalīs and Abū Ḥanīfa forbid it, citing <span lang=ar dir=rtl>لا يعذب بالنار إلا رب النار</span> ('none punishes with fire but the Lord of fire'); al-Qāḍī gives two reports, and the Shāfiʿī school allows it, citing a report from al-Barāʾ b. ʿĀzib that Mohammed said <span lang=ar dir=rtl>من حرق حرقناه، ومن غرق غرقناه</span> ('whoever burns, we burn him; whoever drowns, we drown him'), chain not checked here; same page. The text that would support the letter is one it does not cite, <a class=\"bk\" href=\"https://shamela.ws/book/1727/4989\" target=\"_blank\" rel=\"noopener\">Muslim no. 1955</a>: <span lang=ar dir=rtl>فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ، وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ، وَلْيُحِدَّ أَحَدُكُمْ شفرته</span> ('when you kill, kill well; when you slaughter, slaughter well, and let one of you sharpen his blade'). The blade belongs to the slaughter clause, but al-Nawawī applies 'kill well' to every killing, retaliation and ḥadd included (<a class=\"bk\" href=\"https://shamela.ws/book/1711/2917\" target=\"_blank\" rel=\"noopener\">Sharḥ Muslim 13/107</a>), which can be argued against slow cutting with a knife. On the other side, the Musnad has Mohammed telling the men of Quraysh who mocked him at the Kaʿba in Mecca <span lang=ar dir=rtl>لَقَدْ جِئْتُكُمْ بِالذَّبْحِ</span> ('I have come to you with slaughter', that is, cutting the throat), chain graded ḥasan by al-Arnaʾūṭ (<a class=\"bk\" href=\"https://shamela.ws/book/25794/5501\" target=\"_blank\" rel=\"noopener\">11/610–611</a>).</p>",
+  "sources": [
+   "Letter §17 (AR p. 22)",
+   "<a href=\"https://shamela.ws/book/8463/3680\">Ibn Qudāma, al-Mughnī 8/304</a>",
+   "<a href=\"https://shamela.ws/book/1727/4989\">Muslim no. 1955</a>",
+   "<a href=\"https://shamela.ws/book/1711/2917\">al-Nawawī, Sharḥ Muslim 13/106-107</a>",
+   "Aḥmad, al-Musnad (Risāla): <a href=\"https://shamela.ws/book/25794/5501\">11/610</a>, <a href=\"https://shamela.ws/book/25794/5502\">11/611</a>"
+  ],
+  "report": "Comparison §5.5",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

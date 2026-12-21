@@ -1,0 +1,66 @@
+{
+ "note": {
+  "id": "aud-f11-burial",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s20",
+  "title": "The room burial: the hadith gives the opposite reason",
+  "en": [
+   "as the Companions were in consensus regarding burying the Prophet ﷺ and his two Companions, Abu Bakr and Omar, in a building that was contiguous to the Prophet’s Mosque"
+  ],
+  "ar": [
+   "بدليل أن الصحابة أجمعوا على دفن رسول الله"
+  ],
+  "body": "<p><b>The report that explains the room burial gives as its reason the fear that the grave would become a place of worship, the opposite of the letter's use.</b> ʿĀʾisha, after the curse on those who \"took the graves of their prophets as places of prostration\": <span lang=ar dir=rtl>لولا ذلك أبرز قبره، غير أنه خشي، أو خشي، أن يتخذ مسجدا</span> (\"were it not for that, his grave would have been made prominent, but he feared, or it was feared, that it would be taken as a place of prostration\"), <a class=\"bk\" href=\"https://shamela.ws/book/735/2254\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1390</a>.</p><p>So the burial inside a room is evidence for keeping graves from becoming shrines, not for building over them or protecting shrines built over them. The letter's argument from the burial rests on leaving out the reason the source itself gives.</p>",
+  "sources": [
+   "al-Bukhārī no. 1390 (al-Bughā 1324) (shamela.ws/book/735/2254)"
+  ],
+  "report": "Audit A, Finding 11",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same argument from the burial: بدليل أن الصحابة أجمعوا على دفن رسول الله.",
+  "verdict_line": "Reason in the source left out in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-334",
+   "approved_version": "C-334",
+   "apply_text": "· severity 2 · translation · Note aud-f11-burial (s20), 'The room burial: the hadith gives the opposite reason', translation of al-Bukhārī 1390  \n*Items: I3869*\n\n- **Problem:** لولا ذلك أبرز قبره is rendered 'his grave would have been made prominent', which suggests a raised or marked grave, the very thing under debate. Ibn Ḥajar glosses it: أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل، والمراد الدفن خارج بيته ('his grave would have been uncovered, with no barrier over it; meaning burial outside his house'), Fatḥ al-Bārī 3/200 (https://shamela.ws/book/1673/1867). 'He feared, or it was feared' rightly keeps the narrator's doubt.\n- **Now:** were it not for that, his grave would have been made prominent,\n- **Proposed:** were it not for that, his grave would have been out in the open,",
+   "original_proposal": "**C-334** · severity 2 · translation · Note aud-f11-burial (s20), 'The room burial: the hadith gives the opposite reason', translation of al-Bukhārī 1390  \n*Items: I3869*\n\n- **Problem:** لولا ذلك أبرز قبره is rendered 'his grave would have been made prominent', which suggests a raised or marked grave, the very thing under debate. Ibn Ḥajar glosses it: أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل، والمراد الدفن خارج بيته ('his grave would have been uncovered, with no barrier over it; meaning burial outside his house'), Fatḥ al-Bārī 3/200 (https://shamela.ws/book/1673/1867). 'He feared, or it was feared' rightly keeps the narrator's doubt.\n- **Now:** were it not for that, his grave would have been made prominent,\n- **Proposed:** were it not for that, his grave would have been out in the open,",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0940",
+   "approved_version": "M-0940",
+   "apply_text": "Verdict holds and is stronger than Agent 2 allowed. Agent 2 thought the report only explains why the grave was not 'made prominent', not the room burial. Ibn Ḥajar, commenting on the same report via Hilāl (no. 1330), says: قوله: (لأبرز قبره) أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل، والمراد الدفن خارج بيته ('i.e. his grave would have been uncovered with no barrier over it; what is meant is burial outside his house'), and adds that when the mosque was enlarged her room was made triangular حتى لا يتأتى لأحد أن يصلي إلى جهة القبر ('so that no one could pray towards the grave'). Fatḥ al-Bārī 3/200, https://shamela.ws/book/1673/1867. On 3/256 (https://shamela.ws/book/1673/1923) he says the point of the reports in this chapter is that he was buried in ʿĀʾisha's house.",
+   "original_proposal": "**M-0940** (I3866, application): Verdict holds and is stronger than Agent 2 allowed. Agent 2 thought the report only explains why the grave was not 'made prominent', not the room burial. Ibn Ḥajar, commenting on the same report via Hilāl (no. 1330), says: قوله: (لأبرز قبره) أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل، والمراد الدفن خارج بيته ('i.e. his grave would have been uncovered with no barrier over it; what is meant is burial outside his house'), and adds that when the mosque was enlarged her room was made triangular حتى لا يتأتى لأحد أن يصلي إلى جهة القبر ('so that no one could pray towards the grave'). Fatḥ al-Bārī 3/200, https://shamela.ws/book/1673/1867. On 3/256 (https://shamela.ws/book/1673/1923) he says the point of the reports in this chapter is that he was buried in ʿĀʾisha's house.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0941",
+   "approved_version": "M-0941.r1",
+   "apply_text": "ʿĀʾisha's report on the room burial gives as its reason the fear that the grave would become a place of worship, the opposite of the letter's use (Ibn Ḥajar: والمراد الدفن خارج بيته, Fatḥ 3/200). A second reason is reported from Abū Bakr, that a prophet is buried where he dies (al-Tirmidhī no. 1018, which al-Tirmidhī grades gharīb).",
+   "original_proposal": "**M-0941** (I3868, application): Agent 2 flagged 'the report that explains the room burial' as overstated. Fatḥ 3/200 (https://shamela.ws/book/1673/1867) reads أبرز قبره as 'burial outside his house', so the wording is supported. Other reports (Abū Bakr: a prophet is buried where he dies) give a second reason; the note could say 'one report' to be safe.",
+   "evidence": [
+    {
+     "text": "والمراد الدفن خارج بيته",
+     "url": "https://shamela.ws/book/1673/1867"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0942",
+   "approved_version": "M-0942",
+   "apply_text": "Supported by Fatḥ 3/200: the room was later shaped so no one could pray towards the grave. The same chapter in al-Bukhārī also has ʿĀʾisha's will not to be buried with them (no. 1391) and ʿUrwa's report that the wall fell in al-Walīd's time (the room was absorbed into the mosque decades later, not by the Companions' consensus). The letter's 'a building contiguous to the mosque' describes ʿĀʾisha's house, not a building put up over a grave.",
+   "original_proposal": "**M-0942** (I3871, application): Supported by Fatḥ 3/200: the room was later shaped so no one could pray towards the grave. The same chapter in al-Bukhārī also has ʿĀʾisha's will not to be buried with them (no. 1391) and ʿUrwa's report that the wall fell in al-Walīd's time (the room was absorbed into the mosque decades later, not by the Companions' consensus). The letter's 'a building contiguous to the mosque' describes ʿĀʾisha's house, not a building put up over a grave.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

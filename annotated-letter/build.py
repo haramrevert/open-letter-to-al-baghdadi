@@ -252,18 +252,24 @@ def main():
                     if found: break
                 if not found: misses.append((n['id'], lang, s)); continue
                 n['hits'][lang].append(found)
-        first = None
+        first = None; firstsec = None
         for lang in ('en', 'ar'):
             for (sec, kind, key, para, r) in n['hits'][lang]:
                 k = (secpos[sec], 0 if kind == 'p' else 1, key if isinstance(key, int) else 999, r[0])
-                if first is None or k < first: first = k
+                if first is None or k < first: first = k; firstsec = sec
         n['_sort'] = first or (secpos.get(n['section'], 99), 9, 999, 0)
-        n['home'] = (n['hits']['en'] or n['hits']['ar'] or [(n['section'],)])[0][0]
+        # B-5: a note is shown in the section of the hit that fixes its number, so numbers run in order on the page
+        n['home'] = firstsec or n['section']
     notes.sort(key=lambda n: n['_sort'])
     meta = {}
     for i, n in enumerate(notes, 1):
         n['num'] = i
         meta[n['id']] = dict(cat=n['cat'], severity=n['severity'], num=i, wrong_in=n['wrong_in'], vl=n['verdict_line'])
+    _numof = {n['id']: n['num'] for n in notes}
+    for n in notes:
+        n['body'] = resolve_note_refs(n['body'], _numof)
+        n['basis'] = NOTE_TOKEN.sub(lambda m: f"note {_numof.get(m[1], '')}", n['basis'] or '')
+        n['verdict_line'] = NOTE_TOKEN.sub(lambda m: f"note {_numof.get(m[1], '')}", n['verdict_line'] or '')
     for n in notes:
         for lang in ('en', 'ar'):
             for j, (sec, kind, key, para, (a, b)) in enumerate(n['hits'][lang]):
@@ -467,8 +473,12 @@ def main():
     app.append('<div class="filterrow"><label><input type="checkbox" class="rt-f" value="ok" checked> correct</label> <label><input type="checkbox" class="rt-f" value="wrong" checked> wrong</label> <label><input type="checkbox" class="rt-f" value="unchecked" checked> not reached</label></div>')
     app.append('<div class="tablewrap"><table class="reftab"><thead><tr><th>Where</th><th>Cited as</th><th>Result</th><th>Note</th></tr></thead><tbody>')
     numof = {n['id']: n['num'] for n in notes}
-    def refnote(t):
+    def refnote(t, links=None):
         t = html.escape(t)
+        for l in links or []:
+            et = html.escape(l['text'])
+            if et in t:
+                t = t.replace(et, f'<a class="bk" href="{html.escape(l["url"])}" target="_blank" rel="noopener">{et}</a>', 1)
         def rep(m):
             k = m[1].rstrip('.;,')
             return f'(<a href="#note-{k}">note {numof[k]}</a>)' if k in numof else ''
@@ -476,7 +486,7 @@ def main():
         return t.strip()
     order = {'wrong': 0, 'unchecked': 2, 'ok': 1}
     for r in sorted(reftab, key=lambda r: order.get(r['status'], 3)):
-        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{(LK(r["cited"], r.get("links")) if r.get("links") else (f'<a class="bk" href="{html.escape(r["url"])}" target="_blank" rel="noopener">{html.escape(r["cited"])}</a>' if r.get("url") else html.escape(r["cited"])))}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""))}</td></tr>')
+        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{(LK(r["cited"], r.get("links")) if r.get("links") else (f'<a class="bk" href="{html.escape(r["url"])}" target="_blank" rel="noopener">{html.escape(r["cited"])}</a>' if r.get("url") else html.escape(r["cited"])))}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""), r.get("note_links"))}</td></tr>')
     app.append('</tbody></table></div></section>')
 
     # ------------------------------------------------ toc + legend + stats
@@ -507,8 +517,43 @@ def main():
 
 WLAB = {'both': '✗ Wrong in both versions', 'en': '✗ Wrong in the English only', 'ar': '✗ Wrong in the Arabic only', 'none': ''}
 
+SRC_A = re.compile(r'<a\s+href="(https?://[^"]+)"[^>]*>(.*?)</a>', re.S)
+URL_RE = re.compile(r'https?://[^\s<>"]+[^\s<>".,;:)]')
+
+def render_src(s):
+    # B-1: Sources entries carry plain <a href="https://...">label</a> links. Render those links;
+    # escape everything else, and turn a bare URL into a link.
+    out, pos = [], 0
+    def plain(t):
+        t = html.unescape(t)
+        res, p = [], 0
+        for m in URL_RE.finditer(t):
+            res.append(html.escape(t[p:m.start()], quote=False))
+            res.append(f'<a class="bk" href="{html.escape(m[0])}" target="_blank" rel="noopener">{html.escape(m[0], quote=False)}</a>')
+            p = m.end()
+        res.append(html.escape(t[p:], quote=False))
+        return ''.join(res)
+    for m in SRC_A.finditer(s):
+        out.append(plain(s[pos:m.start()]))
+        label = html.escape(html.unescape(re.sub(r'<[^>]+>', '', m[2])), quote=False)
+        out.append(f'<a class="bk" href="{html.escape(html.unescape(m[1]))}" target="_blank" rel="noopener">{label}</a>')
+        pos = m.end()
+    out.append(plain(s[pos:]))
+    return ''.join(out)
+
+NOTE_TOKEN = re.compile(r'\{\{note:([\w-]+)\}\}')
+
+def resolve_note_refs(t, numof):
+    # {{note:<id>}} in a note body becomes a link that shows the note's current number
+    def rep(m):
+        k = m[1]
+        if k not in numof:
+            print('unknown note reference', k); return 'the note'
+        return f'<a href="#note-{k}" class="nlink" data-id="{k}">note {numof[k]}</a>'
+    return NOTE_TOKEN.sub(rep, t)
+
 def render_note(n):
-    srcs = ''.join(f'<li>{html.escape(s)}</li>' for s in n.get('sources') or [])
+    srcs = ''.join(f'<li>{render_src(s)}</li>' for s in n.get('sources') or [])
     label = dict((k, l) for k, l, _ in CATS)[n['cat']]
     sev = {3: 'central', 2: 'significant', 1: 'minor'}.get(n['severity'], '')
     jump = []

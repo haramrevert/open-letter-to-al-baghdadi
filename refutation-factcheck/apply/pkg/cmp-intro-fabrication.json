@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "cmp-intro-fabrication",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "A pious hope turned into a claim of diligence",
+  "en": [
+   "Every effort has been made to avoid fabrications and misunderstandings."
+  ],
+  "ar": [
+   "وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم"
+  ],
+  "body": "<p>The English claims a method the Arabic does not. The Arabic reads <span lang=ar dir=rtl>وإن شاء الله لا يكون هذا تقوّلاً عليكم بأي افتراء أو سوء فهم</span>, 'we hope, God willing, that none of this falsely attributes anything to you through fabrication or misunderstanding'. That is a wish. The English 'every effort has been made' is a claim of due diligence, which the letter does not document.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #6",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic is a wish: وإن شاء الله لا يكون هذا تقوّلاً عليكم; the English claims a diligence the letter does not document.",
+  "verdict_line": "Wrong in the English only: the Arabic says «إن شاء الله», a hope",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Every effort has been made to avoid fabrications and misunderstandings.",
+    "fix": "God willing, this contains no fabrication or misunderstanding."
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0275",
+   "approved_version": "M-0275",
+   "apply_text": "'The English claims a method the Arabic does not': both versions state a sourcing method in the preceding sentence (only ISIS's own statements and Muslim eyewitnesses, not other media: كما ينشرونه هم أو ينقله عنهم شهود عيان مسلمون، وليس كما هو مُعلن عنهم في أي إعلام آخر). What the Arabic lacks is the claim of diligence.",
+   "original_proposal": "**M-0275** (I1264, application): 'The English claims a method the Arabic does not': both versions state a sourcing method in the preceding sentence (only ISIS's own statements and Muslim eyewitnesses, not other media: كما ينشرونه هم أو ينقله عنهم شهود عيان مسلمون، وليس كما هو مُعلن عنهم في أي إعلام آخر). What the Arabic lacks is the claim of diligence.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "note": {
+  "id": "es-04-difference",
+  "cat": "false",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 4: the summary allows disagreement, then forbids views the schools hold",
+  "en": [
+   "differ on any matter, except those fundamentals of religion that all Muslims must know"
+  ],
+  "ar": [
+   "في غير المعلوم من الدين بالضرورة"
+  ],
+  "body": "<p><b>Overstated, and contradicted by the summary itself. The schools tolerate less disagreement than 'anything but the necessarily known', and the same summary forbids, as 'Islam', views that the schools' manuals hold.</b></p><p>The fiqh encyclopedia sorts disputed matters into four kinds and opens only the last to lawful disagreement: creed proved by definitive proofs, where there is <span lang=ar dir=rtl>لاَ مَجَال فِيهَا لِلاِخْتِلاَفِ</span> ('no room for disagreement'); some disputed questions of creed, where some declare the dissenter an unbeliever; branches known of the religion by necessity, such as the five prayers; and <span lang=ar dir=rtl>الْفُرُوعُ الاِجْتِهَادِيَّةُ الَّتِي قَدْ تَخْفَى أَدِلَّتُهَا</span> ('branches open to ijtihad, whose proofs may be hidden'), where the dissenter is excused, <a class=\"bk\" href=\"https://shamela.ws/book/11430/1141\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 2/293</a>–<a class=\"bk\" href=\"https://shamela.ws/book/11430/1142\" target=\"_blank\" rel=\"noopener\">294</a>. The letter keeps only the third line.</p><p>The narrower classical rule: al-Qarāfī, reporting ʿIzz al-Dīn ibn ʿAbd al-Salām with approval, <a class=\"bk\" href=\"https://shamela.ws/book/2215/74\" target=\"_blank\" rel=\"noopener\"><i>al-Furūq</i> 1/135</a>: a judge's ruling is overturned if it contradicts <span lang=ar dir=rtl>الإجماع أو القواعد أو النصوص أو القياس الجلي</span> ('consensus, the legal maxims, the texts or clear analogy'), <span lang=ar dir=rtl>وإذا لم نقره شرعا حرم التقليد فيه</span> ('and what we do not accept as law, following it is forbidden'). Any consensus, not only what is necessarily known, closes the question.</p><p>The wide rule then cuts against the letter. Point 8 (jihad is defensive), point 11 (Yazidis must be counted People of the Book) and point 12 (slavery) declare disputed matters 'forbidden' or 'obligatory'. None is necessarily known, and each has a manual on the other side, such as the Ḥanafī <a class=\"bk\" href=\"https://shamela.ws/book/124336/221\" target=\"_blank\" rel=\"noopener\">al-Qudūrī</a>: <span lang=ar dir=rtl>وقتال الكفار واجب وإن لم يبدؤونا</span> ('fighting the unbelievers is obligatory even if they do not start the fighting'). By point 4 these are open questions. Al-Nawawī adds that scholars censure only what is agreed (<a class=\"bk\" href=\"https://shamela.ws/book/1711/267\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 2/23</a>). The English adds '[for scholars]' and 'any matter'. See also the notes on §4.</p><p><b>Mohammed's own record.</b> It supports the letter. Told not to pray the afternoon prayer until they reached Banū Qurayẓa, some Companions prayed on the way and others waited, and Mohammed <span lang=ar dir=rtl>فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ</span> ('blamed neither group'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/1543\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 946</a>, sound by its compiler's grading. Two readings of one order were both let stand.</p>",
+  "sources": [
+   "al-Qarāfī, al-Furūq 1/135 (OpenITI JK007075)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 2/23",
+   "al-Qudūrī, al-Mukhtaṣar (shamela.ws/book/124336/221)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 2/293–294 (shamela.ws/book/11430/1141, /1142)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 4",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions, and contradicted by the summary's own points 8, 11 and 12",
+  "basis": "The Arabic «يجوز الاختلاف في الإسلام في غير المعلوم من الدين بالضرورة» sets the same line; the English adds '[for scholars]'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-027",
+   "approved_version": "C-027",
+   "apply_text": "· severity 2 · link · Point 4: the summary allows disagreement, then forbids views the schools hold (es-04-difference, note 11), body and sources[0]  \n*Items: I0207, I0208, I0223*\n\n- **Problem:** The printed '1/135' is the pagination of the OpenITI JK007075 edition, but the body links the ʿĀlam al-kutub edition (https://shamela.ws/book/2215/74), where the passage is 1/75. Context dropped: ʿIzz al-Dīn says it of one question, the Surayjiyya divorce rule («هذه المسألة لا يصح التقليد فيها والتقليد فيها فسوق»), and al-Qarāfī approves («وهذا بيان حسن ظاهر»).\n- **Now:** al-Furūq 1/135: a judge's ruling is overturned if it contradicts || al-Qarāfī, al-Furūq 1/135 (OpenITI JK007075)\n- **Proposed:** al-Furūq 1/75, said of the Surayjiyya divorce question: a judge's ruling is overturned if it contradicts || al-Qarāfī, al-Furūq 1/75 (ʿĀlam al-kutub), https://shamela.ws/book/2215/74 (= 1/135 in the edition with Idrār al-shurūq)",
+   "original_proposal": "**C-027** · severity 2 · link · Point 4: the summary allows disagreement, then forbids views the schools hold (es-04-difference, note 11), body and sources[0]  \n*Items: I0207, I0208, I0223*\n\n- **Problem:** The printed '1/135' is the pagination of the OpenITI JK007075 edition, but the body links the ʿĀlam al-kutub edition (https://shamela.ws/book/2215/74), where the passage is 1/75. Context dropped: ʿIzz al-Dīn says it of one question, the Surayjiyya divorce rule («هذه المسألة لا يصح التقليد فيها والتقليد فيها فسوق»), and al-Qarāfī approves («وهذا بيان حسن ظاهر»).\n- **Now:** al-Furūq 1/135: a judge's ruling is overturned if it contradicts || al-Qarāfī, al-Furūq 1/135 (OpenITI JK007075)\n- **Proposed:** al-Furūq 1/75, said of the Surayjiyya divorce question: a judge's ruling is overturned if it contradicts || al-Qarāfī, al-Furūq 1/75 (ʿĀlam al-kutub), https://shamela.ws/book/2215/74 (= 1/135 in the edition with Idrār al-shurūq)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-028",
+   "approved_version": "C-028",
+   "apply_text": "· severity 1 · application · es-04-difference (note 11)  \n*Items: I0209*\n\n- **Problem:** The note uses 'any consensus closes the question' against the letter, but point 12 (AR «لا يجوز الرق في الإسلام بعد انتهائه بالإجماع») itself rests on a consensus claim. Whether point 12 contradicts point 4 depends on whether that consensus is real; the note should say so and point to §12.\n- **Now:** Any consensus, not only what is necessarily known, closes the question.\n- **Proposed:** Any consensus, not only what is necessarily known, closes the question. Point 12 itself claims a consensus, so it escapes point 4 only if that consensus is real; the notes on §12 show the manuals against it.",
+   "original_proposal": "**C-028** · severity 1 · application · es-04-difference (note 11)  \n*Items: I0209*\n\n- **Problem:** The note uses 'any consensus closes the question' against the letter, but point 12 (AR «لا يجوز الرق في الإسلام بعد انتهائه بالإجماع») itself rests on a consensus claim. Whether point 12 contradicts point 4 depends on whether that consensus is real; the note should say so and point to §12.\n- **Now:** Any consensus, not only what is necessarily known, closes the question.\n- **Proposed:** Any consensus, not only what is necessarily known, closes the question. Point 12 itself claims a consensus, so it escapes point 4 only if that consensus is real; the notes on §12 show the manuals against it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-029",
+   "approved_version": "C-029",
+   "apply_text": "· severity 2 · verdict · es-04-difference (note 11)  \n*Items: I0211*\n\n- **Problem:** Point 8 in Arabic is «الجهاد في الإسلام دفاعي» (not phrased as 'forbidden' or 'obligatory'; only the English adds 'not permissible without'). Stating one's own ruling on a disputed question does not by itself break 'disagreement is permitted'; the fault is presenting one side as 'Islam' without saying the schools differ.\n- **Now:** Point 8 (jihad is defensive), point 11 (Yazidis must be counted People of the Book) and point 12 (slavery) declare disputed matters 'forbidden' or 'obligatory'.\n- **Proposed:** Point 8 (jihad is defensive), point 11 (Yazidis must be counted People of the Book) and point 12 (slavery) state one side of disputed matters as 'Islam' («الجهاد في الإسلام دفاعي»; «يجب»; «لا يجوز ... في الإسلام») without saying that the schools differ.",
+   "original_proposal": "**C-029** · severity 2 · verdict · es-04-difference (note 11)  \n*Items: I0211*\n\n- **Problem:** Point 8 in Arabic is «الجهاد في الإسلام دفاعي» (not phrased as 'forbidden' or 'obligatory'; only the English adds 'not permissible without'). Stating one's own ruling on a disputed question does not by itself break 'disagreement is permitted'; the fault is presenting one side as 'Islam' without saying the schools differ.\n- **Now:** Point 8 (jihad is defensive), point 11 (Yazidis must be counted People of the Book) and point 12 (slavery) declare disputed matters 'forbidden' or 'obligatory'.\n- **Proposed:** Point 8 (jihad is defensive), point 11 (Yazidis must be counted People of the Book) and point 12 (slavery) state one side of disputed matters as 'Islam' («الجهاد في الإسلام دفاعي»; «يجب»; «لا يجوز ... في الإسلام») without saying that the schools differ.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-030",
+   "approved_version": "C-030",
+   "apply_text": "· severity 1 · other · es-04-difference (note 11), 'Mohammed's own record'  \n*Items: I0221*\n\n- **Problem:** Only one al-Bukhārī numbering is given: no. 946 (Sulṭāniyya/Fatḥ, https://shamela.ws/book/1681/1543) = no. 904 in al-Bughā (https://shamela.ws/book/735/1537). Ibn Ḥajar (Fatḥ al-Bārī 7/409, https://shamela.ws/book/1673/4237) reports that the majority hold only one mujtahid is right, so the story shows the mistaken mujtahid is not blamed, not that both readings are right. 'sound by its compiler's grading' is the refutation's standing formula and should stay for consistency.\n- **Now:** al-Bukhārī no. 946, sound by its compiler's grading. Two readings of one order were both let stand.\n- **Proposed:** al-Bukhārī no. 946 (al-Bughā no. 904), sound by its compiler's grading. Two readings of one order were both let stand; Ibn Ḥajar notes that the majority still hold that only one of two mujtahids is right, so the story shows that the one who errs is not blamed (Fatḥ al-Bārī 7/409, https://shamela.ws/book/1673/4237).",
+   "original_proposal": "**C-030** · severity 1 · other · es-04-difference (note 11), 'Mohammed's own record'  \n*Items: I0221*\n\n- **Problem:** Only one al-Bukhārī numbering is given: no. 946 (Sulṭāniyya/Fatḥ, https://shamela.ws/book/1681/1543) = no. 904 in al-Bughā (https://shamela.ws/book/735/1537). Ibn Ḥajar (Fatḥ al-Bārī 7/409, https://shamela.ws/book/1673/4237) reports that the majority hold only one mujtahid is right, so the story shows the mistaken mujtahid is not blamed, not that both readings are right. 'sound by its compiler's grading' is the refutation's standing formula and should stay for consistency.\n- **Now:** al-Bukhārī no. 946, sound by its compiler's grading. Two readings of one order were both let stand.\n- **Proposed:** al-Bukhārī no. 946 (al-Bughā no. 904), sound by its compiler's grading. Two readings of one order were both let stand; Ibn Ḥajar notes that the majority still hold that only one of two mujtahids is right, so the story shows that the one who errs is not blamed (Fatḥ al-Bārī 7/409, https://shamela.ws/book/1673/4237).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-031",
+   "approved_version": "C-031",
+   "apply_text": "· severity 2 · link · es-04-difference (note 11), sources[1]  \n*Items: I0224*\n\n- **Problem:** No link. Read on page: «ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه», Sharḥ Muslim 2/23, https://shamela.ws/book/1711/267.\n- **Now:** al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 2/23\n- **Proposed:** al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 2/23, https://shamela.ws/book/1711/267",
+   "original_proposal": "**C-031** · severity 2 · link · es-04-difference (note 11), sources[1]  \n*Items: I0224*\n\n- **Problem:** No link. Read on page: «ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه», Sharḥ Muslim 2/23, https://shamela.ws/book/1711/267.\n- **Now:** al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 2/23\n- **Proposed:** al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 2/23, https://shamela.ws/book/1711/267",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0024",
+   "approved_version": "M-0024.r1",
+   "apply_text": "Replace \"than 'anything but the necessarily known'\" with \"than the summary's 'any matter, except those fundamentals of religion that all Muslims must know' (Arabic «في غير المعلوم من الدين بالضرورة», 'outside what is necessarily known of the religion')\".",
+   "original_proposal": "**M-0024** (I0202, other): 'anything but the necessarily known' is in quotation marks but is the note's paraphrase of AR summary 4, not a quote of either version.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0025",
+   "approved_version": "M-0025",
+   "apply_text": "Al-Nawawī, Sharḥ Muslim 2/23 (https://shamela.ws/book/1711/267) is about inkār (censuring wrongs): «ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه». Correctly credited to al-Nawawī's commentary, not Muslim. He adds that urging someone gently to leave a disputed view is good.",
+   "original_proposal": "**M-0025** (I0214, application): Al-Nawawī, Sharḥ Muslim 2/23 (https://shamela.ws/book/1711/267) is about inkār (censuring wrongs): «ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه». Correctly credited to al-Nawawī's commentary, not Muslim. He adds that urging someone gently to leave a disputed view is good.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

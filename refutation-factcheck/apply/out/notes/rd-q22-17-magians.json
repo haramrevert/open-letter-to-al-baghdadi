@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "rd-q22-17-magians",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s11",
+  "title": "Q 22:17 lists the Magians apart from the People of the Book",
+  "en": [
+   "and the Magians and the polytheists - God will indeed judge between them on the Day of Resurrection"
+  ],
+  "ar": [
+   "وَالْمَجُوسَ وَالَّذِينَ أَشْرَكُوا إِنَّ اللهَ يَفْصِلُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ"
+  ],
+  "body": "<p>In al-Ṭabarī the verse gives no support to 'thus they are People of the Scripture'. It lists the Magians as a group distinct from Jews and Christians, next to the polytheists. Al-Ṭabarī explains them as <span lang=ar dir=rtl>الذي عظموا النيران وخدموها</span> ('those who venerated fires and served them') and the judgement as <span lang=ar dir=rtl>إدخاله النار الأحزاب كلهم والجنة المؤمنين</span> ('putting all the parties into the Fire and the believers into Paradise'). That line covers Jews and Christians as well, so it does not separate the Magians from the People of the Book; the verse's separate listing does.</p><p>Riḍā (modern) argues the opposite from the same verse and the Sunna, citing ʿAlī and al-Shāfiʿī's <i>al-Umm</i>, while granting that nothing of their scripture was preserved: «<span lang=ar dir=rtl>وإن لم يحفظ منه ما يصحح إطلاق اللقب عليهم</span>» ('even if nothing of it was preserved that would justify giving them the title'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4125\" target=\"_blank\" rel=\"noopener\"><i>Tafsīr al-Manār</i> 10/255</a>. The ʿAlī report is rejected by Aḥmad («<span lang=ar dir=rtl>هذا باطل</span>», 'this is false') and Ibn al-Qayyim («<span lang=ar dir=rtl>لا يصح البتة</span>», 'it is not sound at all'), and even if sound would not make the Magians People of the Book in law (see note 22). Either way it concerns the Magians, not the Yazidis.</p><p>Qatāda, in the same place: <span lang=ar dir=rtl>والمجوس: يعبدون الشمس والقمر والنيران. والذين أشركوا: يعبدون الأوثان. والأديان ستة: خمسة للشيطان، وواحد للرحمن</span> ('the Magians worship the sun, the moon and fires; the polytheists worship idols. The religions are six: five belong to Satan and one to the Merciful'), <a class=\"bk\" href=\"https://shamela.ws/book/43/10603\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 18/584–585</a>.</p><p>Best defence: the verse names the Magians separately from the polytheists, and the jurists give the Magians a middle status, «<span lang=ar dir=rtl>شبهة كتاب</span>» ('a semblance of a scripture'), from the hadith «<span lang=ar dir=rtl>سنوا بهم سنة أهل الكتاب</span>» ('treat them as you treat the People of the Book'), not from this verse, <a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\">Ibn Qudāma, <i>al-Mughnī</i> 9/212</a>. That middle status is the jizya rule, which the letter could have argued directly.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān <a href=\"https://shamela.ws/book/43/10603\">18/584</a>, <a href=\"https://shamela.ws/book/43/10604\">18/585</a>",
+   "<a href=\"https://shamela.ws/book/12304/4125\">Rashīd Riḍā (modern), Tafsīr al-Manār 10/255</a>",
+   "<a href=\"https://shamela.ws/book/8463/4126\">Ibn Qudāma, al-Mughnī 9/212</a>"
+  ],
+  "report": "Audit Part D, Finding 9",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites Q 22:17 right after وبالتالي هم أهل كتاب, exactly as the English does.",
+  "redline": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "note": {
+  "id": "cmp-s22-mosul-imams",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "English adds that ISIS killed the imams of Mosul",
+  "en": [
+   "when the Sunni imams of Mosul did not pledge allegiance to you and you killed them"
+  ],
+  "ar": [
+   "وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم"
+  ],
+  "body": "<p>The English makes a charge the Arabic does not. The Arabic sentence, checked on the page image, ends with the imams' refusal: <span lang=ar dir=rtl>وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم</span> (\"the beginning of this discord appeared with the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The signatories did not put that accusation to their Arabic readers.</p>",
+  "sources": [
+   "Letter §22 (AR p. 25, page image checked)"
+  ],
+  "report": "Audit Part B, Part 1 (§22)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The Arabic ends with the imams' refusal (الذين لم يبايعوكم); the English adds 'and you killed them'. The added charge is not shown false (killings of Mosul clerics were reported in 2014), so neither text is marked wrong.",
+  "verdict_line": "English adds a charge the Arabic does not make",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-363",
+   "approved_version": "C-363",
+   "apply_text": "· severity 1 · translation · Note cmp-s22-mosul-imams (s22), 'English adds that ISIS killed the imams of Mosul'  \n*Items: I4116, I4119*\n\n- **Problem:** In context the Arabic says that declaring a caliphate without consensus is a fitna 'because it puts the general Muslims who did not accept it outside the caliphate', then: وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم (letter §22, AR p. 25). ظهر لـ here means the fitna 'showed itself in the case of' those imams, which implies something befell them; 'appeared with' hides that. Agent 3's bracket 'in what befell' goes a little beyond the words. The Arabic still does not say they were killed, so the note's main point stands; severity 1.\n- **Now:** (\"the beginning of this discord appeared with the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The signatories did not put that accusation to their Arabic readers.\n- **Proposed:** (\"the beginning of this discord showed itself in the case of the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The Arabic implies that something befell them, but it does not say they were killed.",
+   "original_proposal": "**C-363** · severity 1 · translation · Note cmp-s22-mosul-imams (s22), 'English adds that ISIS killed the imams of Mosul'  \n*Items: I4116, I4119*\n\n- **Problem:** In context the Arabic says that declaring a caliphate without consensus is a fitna 'because it puts the general Muslims who did not accept it outside the caliphate', then: وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم (letter §22, AR p. 25). ظهر لـ here means the fitna 'showed itself in the case of' those imams, which implies something befell them; 'appeared with' hides that. Agent 3's bracket 'in what befell' goes a little beyond the words. The Arabic still does not say they were killed, so the note's main point stands; severity 1.\n- **Now:** (\"the beginning of this discord appeared with the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The signatories did not put that accusation to their Arabic readers.\n- **Proposed:** (\"the beginning of this discord showed itself in the case of the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The Arabic implies that something befell them, but it does not say they were killed.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

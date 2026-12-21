@@ -1,0 +1,51 @@
+{
+ "note": {
+  "id": "cmp-s13-jabr",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s13",
+  "title": "Ajbara (compel) rendered \"obliged\"",
+  "en": [
+   "He would have obliged them over the minutest details of His religion"
+  ],
+  "ar": [
+   "لأجبر الناس على أدق تفاصيل دينه"
+  ],
+  "body": "<p>The English changes the theological term. <span lang=ar dir=rtl>أجبر</span> comes from the root j-b-r, jabr (compulsion), the key term of the qadar debate: had God wanted this, he would have <i>compelled</i> people against their will (<span lang=ar dir=rtl>رغماً عنهم</span>). \"Obliged\" belongs to taklif, the imposing of legal duties, a different concept. In fact God, on the tradition's own account, has obliged people to every detail of his religion; the Arabic says he has not forced them, which is a different point.</p>",
+  "sources": [
+   "Letter §13 (AR p. 21)"
+  ],
+  "report": "Comparison T1 #26",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic says لأجبر الناس ('he would have compelled'); 'obliged' belongs to taklīf.",
+  "verdict_line": "Wrong in the English only: the Arabic says «لأجبر», compelled",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "obliged them",
+    "fix": "compelled them"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0876",
+   "approved_version": "M-0876",
+   "apply_text": "Confirmed classically: Lisān al-ʿArab 4/116 (https://shamela.ws/book/1687/2076) 'وجبر الرجل على الأمر يجبره جبرا وجبورا وأجبره: أكرهه، والأخيرة أعلى'; 4/113 (https://shamela.ws/book/1687/2073) al-Azharī: 'الإجبار وهو القهر والإكراه'. 'Compelled' is right. Note: English 'oblige' can also mean 'compel', so 'obliged' is ambiguous rather than simply wrong.",
+   "original_proposal": "**M-0876** (I3612, lexicon): Confirmed classically: Lisān al-ʿArab 4/116 (https://shamela.ws/book/1687/2076) 'وجبر الرجل على الأمر يجبره جبرا وجبورا وأجبره: أكرهه، والأخيرة أعلى'; 4/113 (https://shamela.ws/book/1687/2073) al-Azharī: 'الإجبار وهو القهر والإكراه'. 'Compelled' is right. Note: English 'oblige' can also mean 'compel', so 'obliged' is ambiguous rather than simply wrong.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0877",
+   "approved_version": "M-0877",
+   "apply_text": "رغماً عنهم = 'against their will'. The construction رغماً عن is later usage (classical: على رغمهم / رغم أنوفهم), but the meaning is not in doubt. The note's gloss is right.",
+   "original_proposal": "**M-0877** (I3615, lexicon): رغماً عنهم = 'against their will'. The construction رغماً عن is later usage (classical: على رغمهم / رغم أنوفهم), but the meaning is not in doubt. The note's gloss is right.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

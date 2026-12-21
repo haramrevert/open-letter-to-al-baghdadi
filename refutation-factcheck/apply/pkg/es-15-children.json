@@ -1,0 +1,88 @@
+{
+ "note": {
+  "id": "es-15-children",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 15: child marriage, and a dissent the letter could have used",
+  "en": [
+   "deny children their rights"
+  ],
+  "ar": [
+   "سلب حقوق الأطفال"
+  ],
+  "body": "<p><b>Accurate but incomplete. The body's charges (child soldiers, torture, executions of minors) are largely in line with the schools, but 'children's rights' is offered as a rule of Islam while the schools let a father marry off a minor girl and make captured children slaves.</b></p><p>Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/2850\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/40</a>, reports Ibn al-Mundhir's consensus that a father may marry off his minor virgin daughter. The consensus has recorded dissent, which the letter does not use. Al-Sarakhsī, <a class=\"bk\" href=\"https://shamela.ws/book/5423/897\" target=\"_blank\" rel=\"noopener\"><i>al-Mabsūṭ</i> 4/212</a>: <span lang=ar dir=rtl>بخلاف ما يقوله ابن شبرمة وأبو بكر الأصم رحمهم الله تعالى أنه لا يزوج الصغير والصغيرة حتى يبلغا</span> ('contrary to what Ibn Shubruma and Abū Bakr al-Aṣamm say: the boy and the girl are not married off until they reach puberty'). Al-Sarakhsī reports the view in order to reject it, and the four schools agree against it.</p><p>The letter also leaves out that captured children become slaves (al-Nawawī, <i>Rawḍa</i> <a class=\"bk\" href=\"https://shamela.ws/book/499/2269\" target=\"_blank\" rel=\"noopener\">5/431</a>, <a class=\"bk\" href=\"https://shamela.ws/book/499/3391\" target=\"_blank\" rel=\"noopener\">8/281</a>), and the Shāfiʿī licence to take capable adolescents to war. The Arabic «غير مكلفين» ('not legally responsible') and the English 'not even morally accountable' match in force.</p><p><b>Mohammed's own record.</b> Split. For the letter: Ibn ʿUmar says Mohammed <span lang=ar dir=rtl>عَرَضَهُ يَوْمَ أُحُدٍ، وَهُوَ ابْنُ أَرْبَعَ عَشْرَةَ سَنَةً، فَلَمْ يجزه</span> ('reviewed him on the day of Uḥud, when he was fourteen, and did not let him fight'), <a class=\"bk\" href=\"https://shamela.ws/book/735/4275\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2664</a>; and Ibn ʿAbbās wrote to the Khārijite Najda <span lang=ar dir=rtl>وَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَمْ يَكُنْ يَقْتُلُ الصِّبْيَانَ. فَلَا تَقْتُلِ الصِّبْيَانَ</span> ('the Messenger of God did not kill children, so do not kill children'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4625\" target=\"_blank\" rel=\"noopener\">Muslim no. 1812</a>; both sound by their compilers' grading. Against it: the captive boys of Qurayẓa were sorted by body, <span lang=ar dir=rtl>فمن أنبتَ الشَّعرَ قُتِلَ، ومن لم يُنبِت لم يُقتل</span> ('whoever had grown pubic hair was killed; whoever had not was spared'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/3695\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4404</a>, sound chain per al-Arnaʾūṭ, and <a class=\"bk\" href=\"https://shamela.ws/book/1435/2760\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 1584</a>, ḥasan ṣaḥīḥ per al-Tirmidhī. The test was the body, not age or whether they had fought.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 7/40",
+   "al-Sarakhsī, al-Mabsūṭ 4/212 (OpenITI Shamela0005423)",
+   "al-Nawawī, Rawḍat al-ṭālibīn 5/431, 8/281"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 15; executive-summary/review-executive-summary.md, point 15",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام سلب حقوق الأطفال» and the English state the same rule.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-100",
+   "approved_version": "C-100",
+   "apply_text": "· severity 2 · link · Point 15: child marriage (es-15-children, note 30), body and sources[2]  \n*Items: I0782, I0783, I0796*\n\n- **Problem:** Rawḍa 5/431 (Kitāb al-laqīṭ, the captured child's religion) and 8/281 (expiations) do not state the rule. Rawḍa 10/250 (https://shamela.ws/book/499/4179) does: «نساء الكفار وصبيانهم إذا وقعوا في الأسر، رقوا».\n- **Now:** (al-Nawawī, Rawḍa 5/431, 8/281) || al-Nawawī, Rawḍat al-ṭālibīn 5/431, 8/281\n- **Proposed:** (al-Nawawī, Rawḍa 10/250, https://shamela.ws/book/499/4179) || al-Nawawī, Rawḍat al-ṭālibīn 10/250, https://shamela.ws/book/499/4179",
+   "original_proposal": "**C-100** · severity 2 · link · Point 15: child marriage (es-15-children, note 30), body and sources[2]  \n*Items: I0782, I0783, I0796*\n\n- **Problem:** Rawḍa 5/431 (Kitāb al-laqīṭ, the captured child's religion) and 8/281 (expiations) do not state the rule. Rawḍa 10/250 (https://shamela.ws/book/499/4179) does: «نساء الكفار وصبيانهم إذا وقعوا في الأسر، رقوا».\n- **Now:** (al-Nawawī, Rawḍa 5/431, 8/281) || al-Nawawī, Rawḍat al-ṭālibīn 5/431, 8/281\n- **Proposed:** (al-Nawawī, Rawḍa 10/250, https://shamela.ws/book/499/4179) || al-Nawawī, Rawḍat al-ṭālibīn 10/250, https://shamela.ws/book/499/4179",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-101",
+   "approved_version": "C-101.r1",
+   "apply_text": "The test was the body, not whether each had fought. Some scholars, as al-Tirmidhī reports (Aḥmad and Isḥāq), took the pubic hair as puberty when age was unknown («يرون الإنبات بلوغا، إن لم يعرف احتلامه ولا سنه», after no. 1584), and the commentator of ʿAwn al-maʿbūd reads it as counting the boy among the fighting men («فيكون من المقاتلة», 12/52).",
+   "original_proposal": "**C-101** · severity 2 · application · es-15-children (note 30), Banū Qurayẓa  \n*Items: I0793*\n\n- **Problem:** al-Tirmidhī after no. 1584 (https://shamela.ws/book/1435/2760): «يرون الإنبات بلوغا، إن لم يعرف احتلامه ولا سنه»; ʿAwn al-maʿbūd 12/52 (https://shamela.ws/book/5760/3969): «فإن إنبات الشعر من علامات البلوغ فيكون من المقاتلة». The collector reads the body sign as a stand-in for age, so 'not age' is against him; 'not whether they had fought' holds.\n- **Now:** The test was the body, not age or whether they had fought.\n- **Proposed:** The test was the body, not whether each had fought; al-Tirmidhī and the commentators read it as the sign of puberty when age was unknown, which counted a boy among the fighting men («فيكون من المقاتلة», ʿAwn al-maʿbūd 12/52).",
+   "evidence": [
+    {
+     "text": "والعمل على هذا عند بعض أهل العلم أنهم يرون الإنبات بلوغا، إن لم يعرف احتلامه ولا سنه، وهو قول أحمد، وإسحاق",
+     "url": "https://shamela.ws/book/1435/2760"
+    },
+    {
+     "text": "فإن إنبات الشعر من علامات البلوغ فيكون من المقاتلة",
+     "url": "https://shamela.ws/book/5760/3969"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0125",
+   "approved_version": "M-0125",
+   "apply_text": "'The Shāfiʿī licence to take capable adolescents to war' has no source.",
+   "original_proposal": "**M-0125** (I0777, other): 'The Shāfiʿī licence to take capable adolescents to war' has no source.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0126",
+   "approved_version": "M-0126",
+   "apply_text": "Link is al-Bughā 2521; printed Fatḥ 2664.",
+   "original_proposal": "**M-0126** (I0790, link): Link is al-Bughā 2521; printed Fatḥ 2664.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0127",
+   "approved_version": "M-0127",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0127** (I0794, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0128",
+   "approved_version": "M-0128",
+   "apply_text": "OpenITI id only.",
+   "original_proposal": "**M-0128** (I0795, link): OpenITI id only.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

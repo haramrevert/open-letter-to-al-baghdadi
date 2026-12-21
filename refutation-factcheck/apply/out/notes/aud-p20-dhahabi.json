@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "aud-p20-dhahabi",
+  "cat": "context",
+  "severity": 1,
+  "section": "s9",
+  "title": "'I declare no one of the Umma a kāfir': accurate, an aside in al-Ashʿarī's biography",
+  "en": [
+   "used to say near the end of his life: ‘I do not declare any member of the Ummah non-Muslim"
+  ],
+  "ar": [
+   "أنا لا أكفر أحدا من الأمة"
+  ],
+  "body": "<p><b>The quotation is accurate.</b> Al-Dhahabī reports Ibn Taymiyya's words <span lang=ar dir=rtl>أنا لا أكفر أحدا من الأمة</span> ('I do not declare anyone of the Umma a kāfir') in <a class=\"bk\" href=\"https://shamela.ws/book/22669/6539\" target=\"_blank\" rel=\"noopener\"><i>Siyar aʿlām al-nubalāʾ</i> 11/393</a> in the Dār al-Ḥadīth edition (Cairo 2006), which the letter cites correctly (<a class=\"bk\" href=\"https://shamela.ws/book/10906/9359\" target=\"_blank\" rel=\"noopener\">15/88</a> in the Risāla edition). It is an oral aside in the biography of Abū al-Ḥasan al-Ashʿarī: al-Dhahabī attaches it to al-Ashʿarī's deathbed words on the people of the qibla, and the criterion that follows is 'whoever keeps to the prayers with ablution'. Al-Dhahabī introduces it with his own agreement, <span lang=ar dir=rtl>قلت: وبنحو هذا أدين</span> ('I say: something like this is what I hold as my religion'), and says Ibn Taymiyya said it <span lang=ar dir=rtl>في أواخر أيامه</span> ('in his last days'). It records a stance toward Muslims who keep the prayers, shared by al-Dhahabī, rather than a ruling on acts of kufr; Ibn Taymiyya's written rulings show its limits.</p><p>The quotation is still selective. Ibn Taymiyya's own written rulings state the opposite of the letter's 'intention' rule. In <a class=\"bk\" href=\"https://shamela.ws/book/7344/516\" target=\"_blank\" rel=\"noopener\"><i>al-Ṣārim al-maslūl</i> (p. 512)</a> insulting God or his messenger is kufr 'whether the insulter believes it is forbidden, or holds it permissible, or is heedless of his belief'. In his reply to al-Ikhnāʾī he states the same pattern, kufr of the type with the named man spared for ignorance: <span lang=ar dir=rtl>ومعلوم أن من قال مثل هذا فإنه يستتاب فإن تاب وإلا قتل ... ولو عرف أن هذا يلزم قوله لكان كافرا مرتدا، لكنه جاهل</span> ('whoever says such a thing is asked to repent; if he repents [he is spared], and if not he is killed ... had he known that this follows from his statement he would be a kāfir apostate, but he is ignorant'), <a class=\"bk\" href=\"https://shamela.ws/book/9277/342\" target=\"_blank\" rel=\"noopener\"><i>al-Radd ʿalā al-Ikhnāʾī</i> p. 435</a>.</p>",
+  "sources": [
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ <a href=\"https://shamela.ws/book/22669/6539\">11/393, Dār al-Ḥadīth ed., Cairo 1427/2006</a>; <a href=\"https://shamela.ws/book/10906/9359\">15/88, Risāla ed.</a>",
+   "<a href=\"https://shamela.ws/book/7344/516\">Ibn Taymiyya, al-Ṣārim al-maslūl p. 512</a>",
+   "<a href=\"https://shamela.ws/book/9277/342\">Ibn Taymiyya, al-Radd ʿalā al-Ikhnāʾī (Dār al-Kharrāz) p. 435</a>"
+  ],
+  "report": "Audit A, Finding 4; §4 #20; §5 (charge dropped)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Both versions quote al-Dhahabī's report and cite Siyar 11/393, correct for the Dār al-Ḥadīth edition.",
+  "verdict_line": "Accurate and correctly cited in both versions; a stance shared by al-Dhahabī, not a ruling",
+  "redline": []
+ }
+}

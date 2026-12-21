@@ -1,0 +1,67 @@
+{
+ "note": {
+  "id": "cmp-intro-nasiha",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"[Rectifying]\" is added to nasiha",
+  "en": [
+   "Religion is [rectifying] advice"
+  ],
+  "ar": [
+   "الدين النصيحة"
+  ],
+  "body": "<p>The bracketed word is an addition. <a class=\"bk\" href=\"https://shamela.ws/book/1687/1420\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>, quoting Ibn al-Athir: <span lang=ar dir=rtl>النصيحة كلمة يعبر بها عن جملة هي إرادة الخير للمنصوح له … وأصل النصح: الخلوص</span> (\"nasiha is one word for a whole idea: wanting good for the one advised... the root meaning of nush is purity, sincerity\"). The word means sincere goodwill, not correction. \"Rectifying\" casts the letter as a correction of al-Baghdadi before it begins.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/616 (n-s-h)"
+  ],
+  "report": "Comparison T2 (النصيحة)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic has only الدين النصيحة; '[rectifying]' is an English addition.",
+  "verdict_line": "Wrong in the English only: «النصيحة» is sincere goodwill",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "[rectifying] advice",
+    "fix": "sincere goodwill (nasiha)"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0271",
+   "approved_version": "M-0271",
+   "apply_text": "'[rectifying]' is an addition, but not baseless lexically: the root نصح also means to sew, mend (نصحت الثوب إذا خطته ... موضع إصلاح وخياطة, Lisān 2/617, https://shamela.ws/book/1687/1421), and al-Jawharī derives al-tawba al-naṣūḥ from mending. For the hadith al-dīn al-naṣīḥa Ibn al-Athīr's 'wanting good' is the right sense, so the verdict stands, but 'not correction' is too flat.",
+   "original_proposal": "**M-0271** (I1253, verdict): '[rectifying]' is an addition, but not baseless lexically: the root نصح also means to sew, mend (نصحت الثوب إذا خطته ... موضع إصلاح وخياطة, Lisān 2/617, https://shamela.ws/book/1687/1421), and al-Jawharī derives al-tawba al-naṣūḥ from mending. For the hadith al-dīn al-naṣīḥa Ibn al-Athīr's 'wanting good' is the right sense, so the verdict stands, but 'not correction' is too flat.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0272",
+   "approved_version": "M-0272",
+   "apply_text": "Quote verified (Lisān 2/616, https://shamela.ws/book/1687/1420, Ibn al-Athīr). The same passage glosses naṣīḥa to rulers: ونصيحة الأئمة: أن يطيعهم في الحق ولا يرى الخروج عليهم إذا جاروا ('counsel to the imams is to obey them in what is right and not to hold with rising against them when they are unjust'). The lexicon the refutation cites here thus states the §21 position that note 39 calls disputed; worth a cross-reference there (Ibn al-Athīr d. 606 fits the note's 'later majority').",
+   "original_proposal": "**M-0272** (I1257, consistency): Quote verified (Lisān 2/616, https://shamela.ws/book/1687/1420, Ibn al-Athīr). The same passage glosses naṣīḥa to rulers: ونصيحة الأئمة: أن يطيعهم في الحق ولا يرى الخروج عليهم إذا جاروا ('counsel to the imams is to obey them in what is right and not to hold with rising against them when they are unjust'). The lexicon the refutation cites here thus states the §21 position that note 39 calls disputed; worth a cross-reference there (Ibn al-Athīr d. 606 fits the note's 'later majority').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0273",
+   "approved_version": "M-0273",
+   "apply_text": "See I1253 (mending sense, Lisān 2/617).",
+   "original_proposal": "**M-0273** (I1258, lexicon): See I1253 (mending sense, Lisān 2/617).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0274",
+   "approved_version": "M-0274",
+   "apply_text": "No link in the Sources list.",
+   "original_proposal": "**M-0274** (I1260, link): No link in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "note": {
+  "id": "aud-mufti-standard",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "By its own mufti standard, many signatories do not qualify",
+  "en": [
+   "a mufti is ‘someone who independently knows all the texts and arguments for legal rulings’"
+  ],
+  "ar": [
+   "وعبروا عن جملة ذلك بأن المفتي من يستقل بمعرفة أحكام الشريعة نصاً واستنباطاً"
+  ],
+  "body": "<p><b>The standard the letter quotes describes a mujtahid, and no source shows that any signatory meets it.</b> The letter never says a Muslim must follow one of the four schools (<i>iltizām madhhab muʿayyan</i>). Its demand is narrower: no fatwa without the classical method and the classical qualifications. So the right test is whether the letter keeps to the method and to the schools' relied-upon positions. On that test it fails repeatedly (see §§8 to 24).</p><p>The signatories include about a dozen current or former muftis (among them Shawqi Allam and Ali Gomaa) and senior scholars such as Bin Bayyah. They also include heads of advocacy organisations (CAIR, ISNA, ICNA), a prince, administrators and preachers.</p><p>The test binds the letter, not al-Juwaynī. The closing formula it quotes is one he reports from others (<span lang=ar dir=rtl>وعبروا عن جملة ذلك</span>, 'they summarised all this'); the list before it is his own, and his chosen view on the same page lightens only hadith and memory (see the note on al-Juwaynī's chosen view).</p><p>The same al-Juwaynī, <a class=\"bk\" href=\"https://shamela.ws/book/7439/482\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> (ʿIlmiyya ed.) 2/177, no. 1173</a>, also quoted in al-Abyārī's commentary (<a class=\"bk\" href=\"https://shamela.ws/book/13791/2608\" target=\"_blank\" rel=\"noopener\">4/217</a>), holds that non-mujtahids follow the schools' imams, not individual Companions: <span lang=ar dir=rtl>أجمع المحققون على أن العوام ليس لهم أن يتعلقوا بمذاهب أعيان الصحابة، بل عليهم أن يتبعوا مذاهب الأئمة</span> ('the verifying scholars agree that laypeople may not attach themselves to the doctrines of individual Companions; they must follow the doctrines of the imams'). Al-Abyārī rejects this: <span lang=ar dir=rtl>هذا الذي ذكره الإمام ممنوع من حيث الجملة والتفصيل</span>, so the rule is disputed. The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author, and picks the 'most merciful' view across schools. Best defence: the signatories write as scholars, and the rule concerns laypeople.</p><p>No source calls any of the 126 signatories a mujtahid of any grade, Bin Bayyah and Gomaa included (see the note on the list of signatories for the counts).</p><p>Al-Juwaynī himself ties the layman to a mujtahid. In <a class=\"bk\" href=\"https://shamela.ws/book/8323/63\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-Umam</i> 1/51</a> he writes: <span lang=ar dir=rtl>على المستفتي لا يعول فيما يبغيه من الأحكام إلا على ما يراه مجتهدا وليس له أن يحل مسائله بكل من يتقلب باسم عالم</span> ('the one seeking a fatwa may rely, for the rulings he seeks, only on someone he regards as a mujtahid. He may not take his questions to just anyone who goes about under the name of scholar').</p>",
+  "sources": [
+   "Letter, §1 and signatory list",
+   "al-Juwaynī, al-Burhān 2/870 (al-Dīb ed.; OpenITI 0478ImamHaramaynJuwayni.BurhanFiUsulFiqh.JK000781)",
+   "al-Abyārī, al-Taḥqīq wa-l-bayān fī sharḥ al-Burhān 4/217 (shamela.ws/book/13791/2608)",
+   "al-Juwaynī, Ghiyāth al-Umam 1/51 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)",
+   "Signatories report §1-3",
+   "al-Juwaynī, al-Burhān (Dār al-Kutub al-ʿIlmiyya) 2/177, no. 1173 (OpenITI, Shamela 7439 file)"
+  ],
+  "report": "Audit A, §2.1; new: Burhān passage read in OpenITI",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-151",
+   "approved_version": "C-151",
+   "apply_text": "· severity 2 · application · note 63 (aud-mufti-standard), al-Burhān paragraph  \n*Items: I1440*\n\n- **Problem:** Al-Burhān (ʿIlmiyya) 2/177 no. 1173 (https://shamela.ws/book/7439/482) is about «العوام» taking a Companion's madhhab, in a section on preferring al-Shāfiʿī's school; the quote is cut after «مذاهب الأئمة» before «الذين سبروا ونظروا وبوبوا الأبواب» with no ellipsis. A scholar citing a Companion's practice as evidence is not a layman following a Companion as his school; the note concedes this as 'Best defence' but still uses the rule as a charge.\n- **Now:** The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author\n- **Proposed:** The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author; al-Juwaynī's rule, however, is about laypeople following a Companion as their school, not about scholars citing Companions as evidence. (Also add «...» after «مذاهب الأئمة» in the quotation.)",
+   "original_proposal": "**C-151** · severity 2 · application · note 63 (aud-mufti-standard), al-Burhān paragraph  \n*Items: I1440*\n\n- **Problem:** Al-Burhān (ʿIlmiyya) 2/177 no. 1173 (https://shamela.ws/book/7439/482) is about «العوام» taking a Companion's madhhab, in a section on preferring al-Shāfiʿī's school; the quote is cut after «مذاهب الأئمة» before «الذين سبروا ونظروا وبوبوا الأبواب» with no ellipsis. A scholar citing a Companion's practice as evidence is not a layman following a Companion as his school; the note concedes this as 'Best defence' but still uses the rule as a charge.\n- **Now:** The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author\n- **Proposed:** The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author; al-Juwaynī's rule, however, is about laypeople following a Companion as their school, not about scholars citing Companions as evidence. (Also add «...» after «مذاهب الأئمة» in the quotation.)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-152",
+   "approved_version": "C-152",
+   "apply_text": "· severity 2 · translation · note 63 (aud-mufti-standard), last paragraph and sources  \n*Items: I1447, I1451*\n\n- **Problem:** Page (Ghiyāth al-umam, ed. al-Dīb, p. 66 §78, https://shamela.ws/book/8323/63): «على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم». The note's Arabic drops «أن», has «ما» for «من» and «يتقلب» ('goes about') for «يتلقب» ('takes the title'); the English follows the misreading. The context is the electors of the imam («الفصل الأول في صفة أهل الاختيار»): an a fortiori argument that electors must be mujtahids. The citation '1/51 (Dār al-Daʿwa 1979)' does not match the linked edition.\n- **Now:** In Ghiyāth al-Umam 1/51 he writes: «على المستفتي لا يعول فيما يبغيه من الأحكام إلا على ما يراه مجتهدا وليس له أن يحل مسائله بكل من يتقلب باسم عالم» ('the one seeking a fatwa may rely, for the rulings he seeks, only on someone he regards as a mujtahid. He may not take his questions to just anyone who goes about under the name of scholar').  ||  [source] al-Juwaynī, Ghiyāth al-Umam 1/51 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)\n- **Proposed:** In Ghiyāth al-umam p. 66, §78, in his chapter on the electors of the imam, he writes: «على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم» ('the one asking for a fatwa may rely, for the rulings he seeks, only on someone he considers a mujtahid; he may not put his questions to everyone who bears the title of scholar').  ||  [source] al-Juwaynī, Ghiyāth al-umam p. 66, §78 (ed. ʿAbd al-ʿAẓīm al-Dīb, 2nd ed. 1401) (shamela.ws/book/8323/63)",
+   "original_proposal": "**C-152** · severity 2 · translation · note 63 (aud-mufti-standard), last paragraph and sources  \n*Items: I1447, I1451*\n\n- **Problem:** Page (Ghiyāth al-umam, ed. al-Dīb, p. 66 §78, https://shamela.ws/book/8323/63): «على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم». The note's Arabic drops «أن», has «ما» for «من» and «يتقلب» ('goes about') for «يتلقب» ('takes the title'); the English follows the misreading. The context is the electors of the imam («الفصل الأول في صفة أهل الاختيار»): an a fortiori argument that electors must be mujtahids. The citation '1/51 (Dār al-Daʿwa 1979)' does not match the linked edition.\n- **Now:** In Ghiyāth al-Umam 1/51 he writes: «على المستفتي لا يعول فيما يبغيه من الأحكام إلا على ما يراه مجتهدا وليس له أن يحل مسائله بكل من يتقلب باسم عالم» ('the one seeking a fatwa may rely, for the rulings he seeks, only on someone he regards as a mujtahid. He may not take his questions to just anyone who goes about under the name of scholar').  ||  [source] al-Juwaynī, Ghiyāth al-Umam 1/51 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)\n- **Proposed:** In Ghiyāth al-umam p. 66, §78, in his chapter on the electors of the imam, he writes: «على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم» ('the one asking for a fatwa may rely, for the rulings he seeks, only on someone he considers a mujtahid; he may not put his questions to everyone who bears the title of scholar').  ||  [source] al-Juwaynī, Ghiyāth al-umam p. 66, §78 (ed. ʿAbd al-ʿAẓīm al-Dīb, 2nd ed. 1401) (shamela.ws/book/8323/63)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0320",
+   "approved_version": "M-0320",
+   "apply_text": "Two princes sign (no. 10 Prince Bola Ajibola; no. 32 Prince Ghazi bin Muhammad), not one.",
+   "original_proposal": "**M-0320** (I1437, other): Two princes sign (no. 10 Prince Bola Ajibola; no. 32 Prince Ghazi bin Muhammad), not one.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0321",
+   "approved_version": "M-0321",
+   "apply_text": "'The list before it is his own': see I1417 (his abridgement of al-Ustādh's forty qualities).",
+   "original_proposal": "**M-0321** (I1439, speaker): 'The list before it is his own': see I1417 (his abridgement of al-Ustādh's forty qualities).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0322",
+   "approved_version": "M-0322",
+   "apply_text": "No English given.",
+   "original_proposal": "**M-0322** (I1441, translation): No English given.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0323",
+   "approved_version": "M-0323",
+   "apply_text": "The letter says 'the more merciful, i.e. the best, opinion should be chosen' (EN p9), not 'most merciful'.",
+   "original_proposal": "**M-0323** (I1442, other): The letter says 'the more merciful, i.e. the best, opinion should be chosen' (EN p9), not 'most merciful'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0324",
+   "approved_version": "M-0324",
+   "apply_text": "See I1440.",
+   "original_proposal": "**M-0324** (I1443, application): See I1440.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0325",
+   "approved_version": "M-0325.r1",
+   "apply_text": "'The sources checked for the signatories report (see the note on the list) call none of the 126 a mujtahid of any grade; admirers of Bin Bayyah do use the word.'",
+   "original_proposal": "**M-0325** (I1445, application): A negative claim ('no source calls...') cannot be shown on a page; it rests on the internal signatories report. Bin Bayyah is often described in his own circles as a mujtahid; the claim is risky in absolute form.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0326",
+   "approved_version": "M-0326",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0326** (I1449, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0327",
+   "approved_version": "M-0327",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0327** (I1453, link): No link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

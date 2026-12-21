@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "late-origin-interpret-deeds",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s9",
+  "title": "'Only the actor may interpret his deeds': a doctrine rule moved to deeds",
+  "en": [
+   "only the person himself or herself may interpret their own deeds",
+   "It is also forbidden to declare others non-Muslim (takfir) based on any matter in which there is a difference of opinion"
+  ],
+  "ar": [
+   "ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل",
+   "ولا يجوز التكفير بأي مسألة عليها اختلاف بين علماء المسلمين"
+  ],
+  "body": "<p><b>The first rule has no source in the form the letter gives it. The second has a real Ḥanafī anchor, the school's settled rule for issuing fatwās, which the letter turns into a general prohibition.</b></p><p>The nearest source for the first is 'the implication of a doctrine is not a doctrine': <span lang=ar dir=rtl>فلازم المذهب ليس بمذهب؛ إلا أن يستلزمه صاحب المذهب</span> ('the implication of a doctrine is not [his] doctrine, unless its holder accepts it'), Ibn Taymiyya, <a class=\"bk\" href=\"https://shamela.ws/book/7289/2166\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 5/306</a>; also <a class=\"bk\" href=\"https://shamela.ws/book/7289/10041\" target=\"_blank\" rel=\"noopener\">20/217</a>. It concerns what follows from a stated doctrine. Ibn Taymiyya does not apply it to deeds, and in <i>al-Ṣārim al-maslūl</i> he judges a plain word or act of kufr by what it is.</p><p>For the second, Ibn Nujaym states the Ḥanafī fatwā rule as settled: <span lang=ar dir=rtl>والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة</span> ('what has been settled is that no fatwa of kufr is given against a Muslim whose words can be read in a good sense, or where there is disagreement over his kufr, even a weak report'), <a class=\"bk\" href=\"https://shamela.ws/book/12227/1707\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/135</a>. This is his own conclusion. The sentence before it reads <span lang=ar dir=rtl>ومن تكلم بها اختيارا جاهلا بأنها كفر ففيه اختلاف</span> ('whoever says them by choice, not knowing they are kufr: that is disputed'), which bears on the letter's excuse of ignorance; the sentence after it, <span lang=ar dir=rtl>فعلى هذا فأكثر ألفاظ التكفير المذكورة لا يفتى بالتكفير بها</span> ('so most of the expressions of kufr listed are not to be ruled kufr in a fatwa'). He supports it from <i>al-Fatāwā al-ṣughrā</i>, <span lang=ar dir=rtl>الكفر شيء عظيم فلا أجعل المؤمن كافرا متى وجدت رواية أنه لا يكفر</span> ('kufr is a grave thing, so I do not declare a believer a kāfir if I can find any report that he does not become one'), from <i>al-Khulāṣa</i> (where one aspect prevents takfīr, the muftī leans to it) and from <i>al-Tatārkhāniyya</i>. His personal vow, <span lang=ar dir=rtl>ولقد ألزمت نفسي أن لا أفتي بشيء منها</span> ('I have bound myself not to give a fatwa on any of them'), covers only the expressions of kufr listed before it. The same passage records kufr <span lang=ar dir=rtl>عند الكل</span> ('by everyone's account') for deliberate and jesting words, <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/134</a>-<a class=\"bk\" href=\"https://shamela.ws/book/12227/1707\" target=\"_blank\" rel=\"noopener\">135</a>. The rule governs the fatwā on a named Muslim (<span lang=ar dir=rtl>لا يفتى بتكفير مسلم</span>), not the doctrine: on the doctrine, whoever says a word of kufr knowingly and deliberately <span lang=ar dir=rtl>كفر عند الكل</span> ('is a kāfir by everyone's account', 5/134). It is also narrower in its measure of dispute: Ibn Nujaym counts disagreement among the reports of his school (<span lang=ar dir=rtl>ولو رواية ضعيفة</span>). The letter makes takfīr 'forbidden' to anyone, of individuals and groups alike, on any matter where Muslim scholars differ.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā <a href=\"https://shamela.ws/book/7289/2166\">5/306</a>, <a href=\"https://shamela.ws/book/7289/10041\">20/217</a>",
+   "Ibn Nujaym, al-Baḥr al-rāʾiq <a href=\"https://shamela.ws/book/12227/1706\">5/134</a>, <a href=\"https://shamela.ws/book/12227/1707\">5/135</a>"
+  ],
+  "report": "Where the claims come from §8; trace-coercion.md 3.3 and Verdict 3",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions: no source for the first rule",
+  "basis": "Arabic «ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل» and the English 'only the person himself or herself may interpret' state the same rule; the takfīr sentence is the same in both.",
+  "redline": []
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "note": {
+  "id": "es-21-rebellion",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 21: 'as long as he establishes the prayer' becomes 'not allowing people to pray'",
+  "en": [
+   "not allowing people to pray"
+  ],
+  "ar": [
+   "ما أقام الصلاة"
+  ],
+  "body": "<p><b>Overstated, and the English narrows its own hadith. The ban on rising against a merely sinful ruler is one side of a recorded dispute, the later majority and creedal side, which the letter states as 'Islam' (corrected 19 Dec 2026; see the §21 note on sinful rulers); and the Arabic protects the ruler 'as long as he establishes the prayer', while the English protects him unless he stops people praying.</b></p><p>The Arabic <span lang=ar dir=rtl>ما أقام الصلاة</span> follows <a class=\"bk\" href=\"https://shamela.ws/book/1727/4742\" target=\"_blank\" rel=\"noopener\">Muslim no. 1855</a>, where the protection lasts while the ruler himself keeps the prayer. A ruler who abandons the prayer without banning it is protected under the English, not under the hadith, nor under al-Qāḍī ʿIyāḍ, who after reporting that a ruler is removed by kufr adds <span lang=ar dir=rtl>وكذا لو ترك إقامة الصلوات والدعاء إليها</span> ('and likewise if he abandons establishing the prayers and calling to them'), in al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/2795\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/229</a>.</p><p>The body then defines open kufr so that it can hardly be met. Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1673/7439\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 13/8</a>, glosses 'proof from God' as <span lang=ar dir=rtl>نص آية أو خبر صحيح لا يحتمل التأويل</span> ('the text of a verse or a sound report that admits no interpretation'); the letter's 'consensus' is a harder form of that. The ruler's own admission has no source found. Once the kufr is manifest, rising becomes obligatory in the view Ibn Ḥajar reports (<a class=\"bk\" href=\"https://shamela.ws/book/1673/7554\" target=\"_blank\" rel=\"noopener\">13/123</a>), which the letter leaves out. See also the notes on §21.</p><p><b>Mohammed's own record.</b> It supports the ban on rebellion. Mohammed took the pledge not to dispute authority with those who hold it <span lang=ar dir=rtl>إِلَّا أَنْ تَرَوْا كُفْرًا بَوَاحًا، عِنْدَكُمْ مِنَ اللهِ فِيهِ بُرْهَانٌ</span> ('unless you see open kufr for which you have proof from God'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/10541\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 7056</a>, sound by its compiler's grading. To Ḥudhayfa: <span lang=ar dir=rtl>إن كان لله خليفةٌ في الأرض، فضرَبَ ظهرَك وأخذَ مالك فأطعهُ</span> ('if God has a caliph on earth, obey him even if he flogs your back and takes your property'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/3535\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4244</a>, chain ḥasan per <a class=\"bk\" href=\"https://shamela.ws/book/117359/3536\" target=\"_blank\" rel=\"noopener\">al-Arnaʾūṭ</a> and ḥasan per <a class=\"bk\" href=\"https://shamela.ws/book/1726/5856\" target=\"_blank\" rel=\"noopener\">al-Albānī</a>. The same clause in <a class=\"bk\" href=\"https://shamela.ws/book/1727/4723\" target=\"_blank\" rel=\"noopener\">Muslim no. 1847</a> comes by a route al-Dāraquṭnī calls broken. The bar these texts set is proof from God, not the ruler's own admission or the consensus of all Muslims.</p>",
+  "sources": [
+   "Muslim no. 1855",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229 (shamela.ws/book/1711/2795)",
+   "Ibn Ḥajar, Fatḥ al-bārī 13/8, 13/123 (OpenITI Shamela0001673; shamela.ws/book/1673/7554)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 21; executive-summary/review-executive-summary.md, point 21",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English: the Arabic «ما أقام الصلاة» is 'as long as he establishes the prayer'",
+  "basis": "The Arabic follows the hadith («ما أقام الصلاة»: the ruler's own prayer); the English 'not allowing people to pray' protects a ruler who abandons the prayer without banning it.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "and not allowing people to pray",
+    "fix": "as long as he establishes the prayer"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-128",
+   "approved_version": "C-128",
+   "apply_text": "· severity 2 · translation · note 41 (es-21-rebellion), Muslim 1855 sentence  \n*Items: I1029*\n\n- **Problem:** Muslim 1855 reads «لا. ما أقاموا فيكم الصلاة» ('no, as long as they establish the prayer among you'), https://shamela.ws/book/1727/4742 and /4743: a public duty, not only the ruler's own praying. The ruler's own praying is Muslim 1854 (Umm Salama, «أفلا نقاتلهم قال لا ما صلوا»), https://shamela.ws/book/1727/4740. Al-Nawawī on 1854: no rising «بمجرد الظلم أو الفسق ما لم يغيروا شيئا من قواعد الإسلام», Sharḥ Muslim 12/243-244 (https://shamela.ws/book/1711/2809, /2810). The note's conclusion still holds.\n- **Now:** follows Muslim no. 1855, where the protection lasts while the ruler himself keeps the prayer.\n- **Proposed:** follows Muslim no. 1855, «لا. ما أقاموا فيكم الصلاة» ('no, as long as they establish the prayer among you'), and no. 1854, «لا ما صلوا» ('no, as long as they pray'); al-Nawawī reads them as barring rising for mere injustice or sin 'so long as they do not change any of the foundations of Islam' (Sharḥ Muslim 12/243-244).",
+   "original_proposal": "**C-128** · severity 2 · translation · note 41 (es-21-rebellion), Muslim 1855 sentence  \n*Items: I1029*\n\n- **Problem:** Muslim 1855 reads «لا. ما أقاموا فيكم الصلاة» ('no, as long as they establish the prayer among you'), https://shamela.ws/book/1727/4742 and /4743: a public duty, not only the ruler's own praying. The ruler's own praying is Muslim 1854 (Umm Salama, «أفلا نقاتلهم قال لا ما صلوا»), https://shamela.ws/book/1727/4740. Al-Nawawī on 1854: no rising «بمجرد الظلم أو الفسق ما لم يغيروا شيئا من قواعد الإسلام», Sharḥ Muslim 12/243-244 (https://shamela.ws/book/1711/2809, /2810). The note's conclusion still holds.\n- **Now:** follows Muslim no. 1855, where the protection lasts while the ruler himself keeps the prayer.\n- **Proposed:** follows Muslim no. 1855, «لا. ما أقاموا فيكم الصلاة» ('no, as long as they establish the prayer among you'), and no. 1854, «لا ما صلوا» ('no, as long as they pray'); al-Nawawī reads them as barring rising for mere injustice or sin 'so long as they do not change any of the foundations of Islam' (Sharḥ Muslim 12/243-244).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-129",
+   "approved_version": "C-129.r1",
+   "apply_text": "The same clause in Muslim no. 1847 comes by a route al-Dāraquṭnī calls broken; al-Nawawī agrees on the break but holds the text sound through the first route. That first route, however, has «تلزم جماعة المسلمين وإمامهم» ('keep to the community of the Muslims and their imam') and not the flogging clause, which in Muslim stands only on the broken route; its connected support is Abū Dāwūd no. 4244.",
+   "original_proposal": "**C-129** · severity 2 · application · note 41 (es-21-rebellion), Muslim 1847  \n*Items: I1041*\n\n- **Problem:** Footnote on Muslim 1847 (https://shamela.ws/book/1727/4723), from al-Nawawī: al-Dāraquṭnī calls the Abū Sallām route mursal, «وهو كما قال الدارقطني. لكن المتن صحيح متصل بالطريق الأول. وإنما أتى مسلم بهذا متابعة». Citing only al-Dāraquṭnī implies the clause is weak, which the cited page denies.\n- **Now:** The same clause in Muslim no. 1847 comes by a route al-Dāraquṭnī calls broken.\n- **Proposed:** The same clause in Muslim no. 1847 comes by a route al-Dāraquṭnī calls broken; al-Nawawī agrees on the break but holds the text sound and the route a corroboration.",
+   "evidence": [
+    {
+     "text": "قال الدارقطني: هذا عندي مرسل. لأن أبا سلام لم يسمع حذيفة. وهو كما قال الدارقطني. لكن المتن صحيح متصل بالطريق الأول",
+     "url": "https://shamela.ws/book/1727/4723"
+    },
+    {
+     "text": "قال تلزم جماعة المسلمين وإمامهم (first route, no flogging clause)",
+     "url": "https://shamela.ws/book/1727/4722"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0199",
+   "approved_version": "M-0199.r1",
+   "apply_text": "Add, labelled as opinions: Ibn Hajar's own inference «ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل» ('it follows that rising against them is not allowed as long as their act admits interpretation'); al-Nawawi's ta'wil «المراد بالكفر هنا المعصية»; and the other reading Ibn Hajar reports, which keeps kufr for disputes over the rule itself («فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر»). Then al-Dawudi, via Ibn al-Tin: «الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر» ('what the scholars hold on unjust rulers: if he can depose him without strife or wrong, it is obligatory; otherwise patience is', his report of the scholars), Fath al-Bari 13/8. Say that Ibn Hajar's bar concerns khuruj (armed rising), not deposition (C-122.r1).",
+   "original_proposal": "**M-0199** (I1032, application): Quote exact (Fatḥ 13/8, https://shamela.ws/book/1673/7439). Ibn Ḥajar's next words are ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل ('it follows that rising against them is not allowed as long as their act admits interpretation'), which is close to the letter's high bar; and he quotes al-Nawawī: المراد بالكفر هنا المعصية. The note's 'the letter's consensus is a harder form of that' is fair but should show that Ibn Ḥajar's own bar is already high.",
+   "evidence": [
+    {
+     "text": "ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل، قال النووي: المراد بالكفر هنا المعصية ... وقال غيره ... فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر ... ونقل ابن التين، عن الداودي قال: الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر",
+     "url": "https://shamela.ws/book/1673/7439"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0200",
+   "approved_version": "M-0200",
+   "apply_text": "Fatḥ 13/123 (https://shamela.ws/book/1673/7554) is Ibn Ḥajar's own summary (وملخصه) of his earlier discussion, and it claims consensus: أنه ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك. 'in the view Ibn Ḥajar reports' undersells it.",
+   "original_proposal": "**M-0200** (I1035, speaker): Fatḥ 13/123 (https://shamela.ws/book/1673/7554) is Ibn Ḥajar's own summary (وملخصه) of his earlier discussion, and it claims consensus: أنه ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك. 'in the view Ibn Ḥajar reports' undersells it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0201",
+   "approved_version": "M-0201",
+   "apply_text": "Verified (al-Bukhārī 7056, Sulṭāniyya 9/47, https://shamela.ws/book/1681/10541; al-Bughā 6647, https://shamela.ws/book/735/10626; bāb qawl al-nabī satarawna baʿdī umūran tunkirūnahā). Only one numbering printed. The speaker is ʿUbāda b. al-Ṣāmit reporting the pledge terms.",
+   "original_proposal": "**M-0201** (I1039, link): Verified (al-Bukhārī 7056, Sulṭāniyya 9/47, https://shamela.ws/book/1681/10541; al-Bughā 6647, https://shamela.ws/book/735/10626; bāb qawl al-nabī satarawna baʿdī umūran tunkirūnahā). Only one numbering printed. The speaker is ʿUbāda b. al-Ṣāmit reporting the pledge terms.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0202",
+   "approved_version": "M-0202",
+   "apply_text": "Grading: al-Arnaʾūṭ says حديث صحيح دون ذكر السيف، وهذا إسناد حسن (the hadith is sound except the mention of 'the sword'; this chain is ḥasan), https://shamela.ws/book/117359/3535; al-Albānī: ḥasan (https://shamela.ws/book/1726/5856). The hadith continues وإلا فمت وأنت عاض بجذل شجرة ('otherwise die clinging to the stump of a tree'), i.e. when there is no caliph. Translation fine.",
+   "original_proposal": "**M-0202** (I1040, application): Grading: al-Arnaʾūṭ says حديث صحيح دون ذكر السيف، وهذا إسناد حسن (the hadith is sound except the mention of 'the sword'; this chain is ḥasan), https://shamela.ws/book/117359/3535; al-Albānī: ḥasan (https://shamela.ws/book/1726/5856). The hadith continues وإلا فمت وأنت عاض بجذل شجرة ('otherwise die clinging to the stump of a tree'), i.e. when there is no caliph. Translation fine.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0203",
+   "approved_version": "M-0203",
+   "apply_text": "No link given in the Sources list.",
+   "original_proposal": "**M-0203** (I1043, link): No link given in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0204",
+   "approved_version": "M-0204",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0204** (I1044, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0205",
+   "approved_version": "M-0205",
+   "apply_text": "13/8 given only as 'OpenITI Shamela0001673'.",
+   "original_proposal": "**M-0205** (I1045, link): 13/8 given only as 'OpenITI Shamela0001673'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

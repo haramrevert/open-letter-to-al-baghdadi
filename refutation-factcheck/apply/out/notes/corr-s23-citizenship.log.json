@@ -1,0 +1,42 @@
+[
+ {
+  "id": "C-368",
+  "status": "applied",
+  "detail": "Revision r1: \"The sources it leaves out set both limits\" replaced (firm limit on fighting; citizenship forbidden by the Committee, most contemporaries per Yusrī, allowed only in pressing need without real allegiance). \"(see the oath fatwa, C-374.r2)\" rendered as a reader-facing cross-reference \"see the oath fatwa in the homeland note\", since internal ids are not shown to readers."
+ },
+ {
+  "id": "C-369",
+  "status": "conflict",
+  "detail": "Same sentence revised by M-1019.r1; the revision wins: \"Muḥammad b. ʿAbd al-Wahhāb's eighth nullifier ... as reproduced by Ibn Bāz (d. 1999)\". Substance identical to C-369 (list credited to Ibn ʿAbd al-Wahhāb)."
+ },
+ {
+  "id": "C-370",
+  "status": "applied",
+  "detail": "Revision r1: al-Awsaṭ 6/416 sentence replaced (captives case; Mālik لا ينبغي; al-Awzāʿī and Aḥmad on release; al-Shāfiʿī both; Ḥanafīs fear for lives), checked on 1568/2811."
+ },
+ {
+  "id": "M-1015",
+  "status": "applied",
+  "detail": "\"belonging to homelands is permissible\" marked as the Arabic summary (الانتماء إلى الأوطان جائز في الإسلام), with the English wording given (checked in en_text.md)."
+ },
+ {
+  "id": "M-1016",
+  "status": "applied",
+  "detail": "Revision r1: residence-without-citizenship sentence added with Q 4:97-98, consensus claim and the exception for scholars; Committee marked modern."
+ },
+ {
+  "id": "M-1017",
+  "status": "applied",
+  "detail": "Revision r1: \"In the 1930s\" removed; Tunisians' question, Tunisia and Algeria, modern Yusrī quoting al-Subayyil 1989 p. 150; link 17800/1109 kept."
+ },
+ {
+  "id": "M-1018",
+  "status": "applied",
+  "detail": "al-Aṣl speaker clarified (the master, Abū Ḥanīfa as reported by al-Shaybānī) and context (loyalists driven by rebels) added; checked on 14285/4179."
+ },
+ {
+  "id": "M-1019",
+  "status": "applied",
+  "detail": "Revision r1 applied to sentence and source line."
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "es-19-evil-acts",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 19: a verse about command, used against a claim about agency",
+  "en": [
+   "evil acts"
+  ],
+  "ar": [
+   "نسبة الأفعال المحرمة والفاحشة"
+  ],
+  "body": "<p><b>Misrepresents its proof. Q 7:28 condemns the claim that God commanded an indecency; the body condemns ISIS for ascribing to God's agency what ISIS called a victory and the letter calls a crime (the beheading of the bound prisoners); Sunni creed affirms God's creation of acts either way.</b></p><p>ISIS said <span lang=ar dir=rtl>نبرأ إلى الله من حولنا وقوتنا</span> ('we disclaim before God our own might and power'), and the letter answers that they made it seem 'that He did it and not you'. On agency the creed of the schools the signers follow sides with ISIS's wording: God creates all acts, good and evil (al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/154\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 1/154</a>, quoting al-Khaṭṭābī), and al-Ṭabarī reads 8:17 as <span lang=ar dir=rtl>أدلُّ الدليل على فساد قول المنكرين أن يكون لله في أفعال خلقه صُنْعٌ به وَصَلوا إليها</span> ('the clearest proof that those who deny God any part in making the acts of his creatures, by which they reached them, are wrong'), <a class=\"bk\" href=\"https://shamela.ws/book/43/7436\" target=\"_blank\" rel=\"noopener\">13/441</a>. Al-Ṭabarī grounds the ascription in both causation and command: <span lang=ar dir=rtl>إذ كان جل ثناؤه هو مسبِّب قتلهم، وعن أمره كان قتالُ المؤمنين إياهم</span> ('since he caused their killing, and it was at his command that the believers fought them'). On that reading the question again becomes whether the killing was commanded, which is the letter's point. The verse itself is about naked circumambulation (<a class=\"bk\" href=\"https://shamela.ws/book/43/6810\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 12/377</a>).</p><p>The headline can be read as the Muʿtazilī denial that God creates evil, or as a rule of courtesy. On the words <span lang=ar dir=rtl>والشر ليس إليك</span> al-Nawawī reports five readings and prefers none. The first and best attested is <span lang=ar dir=rtl>لا يتقرب به إليك</span> ('it is not a means of drawing near to you'); the second, reported from al-Muzanī, is <span lang=ar dir=rtl>لا يضاف إليك على انفراده</span> ('it is not ascribed to you on its own'); and from al-Khaṭṭābī and others he reports <span lang=ar dir=rtl>الإرشاد إلى الأدب في الثناء على الله تعالى</span> ('guidance to courtesy in praising God'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/1235\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 6/59</a>. The English summary says 'evil acts'; the Arabic <span lang=ar dir=rtl>الأفعال المحرمة والفاحشة</span> says 'forbidden and indecent acts', adding fāḥisha, the word of 7:28. See also the notes on §19.</p><p><b>Mohammed's own record.</b> It shows that the tradition does ascribe a mass killing to God's ruling, so the point cannot be a general bar on ascribing killings to God. When Saʿd ibn Muʿādh ruled <span lang=ar dir=rtl>تقتل مقاتلتهم وتسبي ذراريهم</span> ('their fighting men are killed and their children taken captive') for Banū Qurayẓa, Mohammed told him <span lang=ar dir=rtl>قَضَيْتَ بِحُكْمِ اللهِ</span> ('you have judged by God's judgement'), and the narrator adds <span lang=ar dir=rtl>وربما قال بحكم الملك</span> ('or he said: by the judgement of the King'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/6145\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4121</a>; the same story is al-Bukhārī no. 3043, with <span lang=ar dir=rtl>لقد حكمت فيهم بحكم الملك</span>. The letter can reply that that killing was lawful and ISIS's is not; the reply concedes that the question is which killing is lawful, not whether a killing may be ascribed to God.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/43/6810\">al-Ṭabarī, Jāmiʿ al-bayān 12/377</a>, <a href=\"https://shamela.ws/book/43/7436\">13/441</a>",
+   "<a href=\"https://shamela.ws/book/1711/154\">al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 1/154</a>",
+   "<a href=\"https://shamela.ws/book/1711/1235\">al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 6/59</a>",
+   "<a href=\"https://shamela.ws/book/1681/6145\">al-Bukhārī no. 4121</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 19; executive-summary/review-executive-summary.md, point 19",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Proof misapplied in both versions; the wording differs only in register",
+  "basis": "The Arabic «نسبة الأفعال المحرمة والفاحشة إلى الله تعالى» says 'forbidden acts' as the English says 'evil acts'; both bodies rest on Q 7:28.",
+  "redline": []
+ }
+}

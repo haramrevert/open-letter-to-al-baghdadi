@@ -1,0 +1,111 @@
+{
+ "note": {
+  "id": "late-onrecord-s21-syria",
+  "cat": "onrecord",
+  "severity": 3,
+  "section": "s21",
+  "title": "Two top signatories backed armed revolt in Syria in 2012",
+  "en": [
+   "without sedition (fitnah), armed rebellion or bloodshed. However, he is not rebelled against.",
+   "Armed insurrection is forbidden in Islam for any reason other than clear disbelief by the ruler and not allowing people to pray."
+  ],
+  "ar": [
+   "بغير فتنة وبغير خروج مسلح وبغير دماء، إن استطاعوا. لكن لا يخرج عليه",
+   "لا يجوز في الإسلام الخروج على الحاكم لأي سبب دون الكفر البواح ما أقام الصلاة"
+  ],
+  "body": "<p><b>Two and a half years before they signed this rule, the two signatories the signatory audit ranks highest, Abdallah bin Bayyah and Ali Gomaa (then Grand Mufti of Egypt), signed a call to back an armed rebellion against Bashar al-Assad. The call does not rest on the ruler's kufr, the one ground the letter allows.</b></p><p>The 'Joint Declaration on Syria by 107 Muslim Scholars' (released about 7 February 2012) names both among its prominent signatories. It urges 'All Syrian military and security forces to disobey regime orders and join the uprising', says 'The present regime alone bears responsibility for the atrocities being committed', calls for 'expelling its ambassadors and cutting off diplomatic ties', and states: 'We call on people to support the Free Syrian Army in defending Syria's civilians' and 'It is necessary to support the Syrian resistance, materially and morally'.</p><p>Bin Bayyah's record goes on. In June 2013, still deputy chair of the International Union of Muslim Scholars (he resigned in September 2013), he met US officials at the White House and urged urgent action on Syria, in the week that the union joined a Cairo call for <span lang=ar dir=rtl>النفرة والجهاد بالنفس والمال والسلاح لنصرة الشعب السوري</span> ('mobilisation and jihad with life, wealth and arms to support the Syrian people').</p><p>Its grounds are the regime's despotism and the killing of civilians. It does not call the ruler an unbeliever. On the letter's own scheme, a ruler charged with despotism and killing but not with kufr is a 'reprobate or corrupt' ruler, of whom the letter says 'he is not rebelled against'. Supporting a rebel army 'materially and morally' is the 'armed rebellion' the letter forbids short of open kufr. Either the letter's rule holds, and its two senior signers backed in 2012 what it forbids, or the 2012 call was lawful, and the rule cannot be what condemns ISIS's rising.</p><p>A third signatory, Muhammad al-Yaqoubi, urged military intervention and proposed Free Syrian Army recruitment centres (see the note on the classical majority view below).</p>",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muhammad_al-Yaqoubi",
+   "Joint Declaration on Syria by 107 Muslim Scholars, Feb 2012 (repost of 31 Aug 2012), https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/",
+   "Daily Sabah, 9 Feb 2012, https://www.dailysabah.com/world/2012/02/09/islamic-scholars-issue-fetwa-for-syria",
+   "IBTimes UK, 23 Feb 2012, https://www.ibtimes.co.uk/107-muslim-scholars-impose-fatwa-syrian-army-303364",
+   "Al Jazeera, 13 Jun 2013, https://www.aljazeera.net/news/2013/6/13/مؤتمر-علماء-المسلمين-يدعو-للجهاد",
+   "Asharq al-Awsat, 13 Sep 2013, https://aawsat.com/node/3159"
+  ],
+  "report": "Signatory report §8.2-8.4; declaration text re-read on islamqa.org, Dec 2026",
+  "src": "r2-late",
+  "note": "delete"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Same rule in both versions; two signers broke it in 2012",
+  "basis": "Arabic «بغير فتنة وبغير خروج مسلح وبغير دماء ... لكن لا يخرج عليه» and the English 'without ... armed rebellion or bloodshed. However, he is not rebelled against' state the same rule.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-337",
+   "approved_version": "C-337",
+   "apply_text": "· severity 1 · application · Note late-onrecord-s21-syria (s21), quote of the 2012 declaration  \n*Items: I3885*\n\n- **Problem:** The quote stops mid-sentence. Per Agent 2, the declaration reads 'We call on people to support the Free Syrian Army in defending Syria's civilians, population centers, and institutions' (https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/; not re-read by me, host blocked). The tail is the declaration's own limit and bears on the 'armed rebellion' charge. Severity 1: the meaning is only slightly narrowed.\n- **Now:** 'We call on people to support the Free Syrian Army in defending Syria's civilians'\n- **Proposed:** 'We call on people to support the Free Syrian Army in defending Syria's civilians, population centers, and institutions'",
+   "original_proposal": "**C-337** · severity 1 · application · Note late-onrecord-s21-syria (s21), quote of the 2012 declaration  \n*Items: I3885*\n\n- **Problem:** The quote stops mid-sentence. Per Agent 2, the declaration reads 'We call on people to support the Free Syrian Army in defending Syria's civilians, population centers, and institutions' (https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/; not re-read by me, host blocked). The tail is the declaration's own limit and bears on the 'armed rebellion' charge. Severity 1: the meaning is only slightly narrowed.\n- **Now:** 'We call on people to support the Free Syrian Army in defending Syria's civilians'\n- **Proposed:** 'We call on people to support the Free Syrian Army in defending Syria's civilians, population centers, and institutions'",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0944",
+   "approved_version": "M-0944",
+   "apply_text": "'the two signatories the signatory audit ranks highest' checked against extras.json sig: Bin Bayyah rank 1, Gomaa rank 2 (score 9 each). Consistent. Only the islamqa repost (in a Bin Bayyah section of that site) names Bin Bayyah; Daily Sabah and IBTimes name Gomaa only.",
+   "original_proposal": "**M-0944** (I3878, consistency): 'the two signatories the signatory audit ranks highest' checked against extras.json sig: Bin Bayyah rank 1, Gomaa rank 2 (score 9 each). Consistent. Only the islamqa repost (in a Bin Bayyah section of that site) names Bin Bayyah; Daily Sabah and IBTimes name Gomaa only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0945",
+   "approved_version": "M-0945.r1",
+   "apply_text": "'The English release of the declaration, as posted on islamqa.org, reports that it urges ...'; keep the quoted phrases attributed to that release, and note that the Arabic original was not located.",
+   "original_proposal": "**M-0945** (I3882, speaker): The bullets on the islamqa page are the reporting text's summary of the declaration's demands ('... released overnight is urging:'), not necessarily the declaration's own words (Agent 2). The Arabic original was not located.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0946",
+   "approved_version": "M-0946",
+   "apply_text": "Wording 'لنصرة الشعب السوري' not confirmed verbatim (Agent 2: fetch limits; Al Jazeera blocked to curl). Bin Bayyah is not said to have signed the Cairo call; 'in the week that the union joined' is accurate. Needs a PC check of the Al Jazeera text before it stays in quotation marks.",
+   "original_proposal": "**M-0946** (I3889, link): Wording 'لنصرة الشعب السوري' not confirmed verbatim (Agent 2: fetch limits; Al Jazeera blocked to curl). Bin Bayyah is not said to have signed the Cairo call; 'in the week that the union joined' is accurate. Needs a PC check of the Al Jazeera text before it stays in quotation marks.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0947",
+   "approved_version": "M-0947.r1",
+   "apply_text": "On the letter's own scheme, a ruler charged with despotism and killing but not with kufr is a 'reprobate or corrupt' ruler: he may be removed by those who loose and bind 'if possible, without fitna, armed rebellion or bloodshed', but 'he is not rebelled against'. Diplomatic isolation fits the first route. Calling soldiers to 'join the uprising' and backing the Free Syrian Army 'materially' is the second, which the letter forbids short of open kufr.",
+   "original_proposal": "**M-0947** (I3894, application): The letter's scheme also gives the 'reprobate or corrupt' ruler a route: removal by ahl al-ḥall wa-l-ʿaqd, if possible, without fitna, armed rebellion or bloodshed. The note's sentence gives only the ban.",
+   "evidence": [
+    {
+     "text": "Letter §21 (on the page): 'he is to be removed by ... ahl al-hall wal-ʿaqd—if possible— without sedition (fitnah), armed rebellion or bloodshed. However, he is not rebelled against'",
+     "url": "https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0948",
+   "approved_version": "M-0948.r1",
+   "apply_text": "Supporting a rebel army 'materially and morally', and calling soldiers to 'join the uprising', is in our reading the 'armed rebellion' the letter forbids short of open kufr. The declaration frames the support as 'defending Syria's civilians', but the uprising it asks soldiers to join is an armed rising against the ruler.",
+   "original_proposal": "**M-0948** (I3897, application): The equation of supporting a rebel army with the letter's 'armed rebellion' is the note's inference (Agent 2). It is reasonable, but see I3875 on the declaration's own 'defending civilians' framing.",
+   "evidence": [
+    {
+     "text": "Joint Declaration (as quoted in note 40)",
+     "url": "https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0949",
+   "approved_version": "M-0949",
+   "apply_text": "Al-Yacoubi is signatory no. 123 in en_sign.json (checked); his name is spelled 'Muhammad Al-Yacoubi' there. Wikipedia is the only source; Agent 2 found it cites Sky News (19 Jun 2012) and Tam Hussein, al-Majalla (13 Aug 2013), which are better citations.",
+   "original_proposal": "**M-0949** (I3899, link): Al-Yacoubi is signatory no. 123 in en_sign.json (checked); his name is spelled 'Muhammad Al-Yacoubi' there. Wikipedia is the only source; Agent 2 found it cites Sky News (19 Jun 2012) and Tam Hussein, al-Majalla (13 Aug 2013), which are better citations.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0950",
+   "approved_version": "M-0950",
+   "apply_text": "'repost of 31 Aug 2012' should read 'reposted 31 Aug 2012' (Agent 2).",
+   "original_proposal": "**M-0950** (I3901, link): 'repost of 31 Aug 2012' should read 'reposted 31 Aug 2012' (Agent 2).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "note": {
+  "id": "es-09-takfir",
+  "cat": "false",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 9: every school makes takfīr by deliberate words and acts",
+  "en": [
+   "openly declares disbelief"
+  ],
+  "ar": [
+   "لا يجوز التكفير في الإسلام"
+  ],
+  "body": "<p><b>A minority view sold as 'Islam', and the summary does not match its own body. The manuals of all four schools make takfīr by deliberate words and acts, even in jest, without proof of intent.</b></p><p>Shāfiʿī: al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/3993\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 10/64</a>: <span lang=ar dir=rtl>وتحصل الردة بالقول الذي هو كفر، سواء صدر عن اعتقاد أو عناد أو استهزاء</span> ('apostasy occurs by a word that is kufr, whether it comes from belief, obstinacy or mockery'), and by acts such as prostrating to an idol. Ḥanbalī: al-Buhūtī, <a class=\"bk\" href=\"https://shamela.ws/book/21642/2890\" target=\"_blank\" rel=\"noopener\"><i>Kashshāf al-qināʿ</i> 6/167</a>: <span lang=ar dir=rtl>نطقا أو اعتقادا أو شكا أو فعلا</span> ('by speech, belief, doubt or act') <span lang=ar dir=rtl>(ولو) كان (هازلا)</span> ('even if he was joking'). Ḥanafī: Ibn Nujaym, <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/134</a>: <span lang=ar dir=rtl>والحاصل أن من تكلم بكلمة الكفر هازلا أو لاعبا كفر عند الكل ولا اعتبار باعتقاده</span> ('in sum, whoever speaks a word of kufr joking or playing is a kāfir according to all, and his belief is not considered'). Mālikī: al-Qāḍī ʿIyāḍ, <a class=\"bk\" href=\"https://shamela.ws/book/23645/1237\" target=\"_blank\" rel=\"noopener\"><i>al-Shifā</i> 2/509</a>, excuses no one for ignorance.</p><p>The summary asks for an explicit statement; the body asks for proven intent. The body's test is a Ḥanafī minority report that the <i>Baḥr</i> records and rejects. The summary's wording echoes a narrower Ḥanafī rule for ambiguous words only: <span lang=ar dir=rtl>إلا إذا صرح بإرادة موجب الكفر</span> (al-Bazzāziyya, in <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr</i> 5/134</a>). The Arabic «صرّح» means 'stated explicitly'; the English 'openly' can be read as 'publicly'. See also the notes on §9.</p><p><b>Mohammed's own record.</b> On protecting those who profess Islam it supports the letter. When Usāma killed a man who had said 'there is no god but God', Mohammed asked: <span lang=ar dir=rtl>أَفَلَا شَقَقْتَ عَنْ قَلْبِهِ حَتَّى تَعْلَمَ أَقَالَهَا أَمْ لَا</span> ('did you cut his heart open to know whether he meant it?'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/238\" target=\"_blank\" rel=\"noopener\">Muslim no. 96</a>. When Khālid killed men of Banū Jadhīma who said 'we have changed religion' instead of 'we have become Muslims', Mohammed said twice: <span lang=ar dir=rtl>اللَّهُمَّ إِنِّي أَبْرَأُ إِلَيْكَ مِمَّا صَنَعَ خَالِدٌ</span> ('O God, I disown before you what Khālid has done'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/6362\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4339</a>. Both are sound by their compilers' grading. The rule behind them, judging by what is outward, is the same rule the schools use to count outward words and acts of kufr without proof of intent, so it does not support the body's test of proven intent.</p>",
+  "sources": [
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/64 (OpenITI Shamela0000499)",
+   "al-Buhūtī, Kashshāf al-qināʿ 6/167 (OpenITI Shamela0021642)",
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134 (shamela.ws/book/12227/1706)",
+   "al-Qāḍī ʿIyāḍ, al-Shifā 2/509 (shamela.ws/book/23645/1237)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 9; executive-summary/review-executive-summary.md, point 9",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the English 'openly' is looser than «صرّح»",
+  "basis": "The Arabic «لا يجوز التكفير في الإسلام إلا لمن صرح بالكفر» sets the same test; the English 'openly' can be read as 'publicly'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-071",
+   "approved_version": "C-071",
+   "apply_text": "· severity 2 · lexicon · Point 9: every school makes takfīr by deliberate words and acts (es-09-takfir, note 20), body, verdict line and basis (wrong_in.json)  \n*Items: I0482, I0494, I0495, I0496*\n\n- **Problem:** The complaint that 'openly' is looser than «صرّح» rests on a narrow sense. Lisān al-ʿArab 2/511 (https://shamela.ws/book/1687/1315): «وصرح فلان بما في نفسه وصارح: أبداه وأظهره», «والتصريح: خلاف التعريض», and «جاء بالكفر صراحا خالصا أي جهارا» ('openly, publicly'). The classical word covers both 'outright, not by hint' and 'openly'.\n- **Now:** The Arabic «صرّح» means 'stated explicitly'; the English 'openly' can be read as 'publicly'. || verdict_line: Wrong in both versions; the English 'openly' is looser than «صرّح» || basis: ...sets the same test; the English 'openly' can be read as 'publicly'.\n- **Proposed:** The Arabic «صرّح» means to state outright, not by hint, and to make plain (Lisān al-ʿArab 2/511: «والتصريح: خلاف التعريض»; «جاء بالكفر صراحا ... أي جهارا», https://shamela.ws/book/1687/1315); 'openly' renders it fairly. || verdict_line: Wrong in both versions || basis: ...sets the same test.",
+   "original_proposal": "**C-071** · severity 2 · lexicon · Point 9: every school makes takfīr by deliberate words and acts (es-09-takfir, note 20), body, verdict line and basis (wrong_in.json)  \n*Items: I0482, I0494, I0495, I0496*\n\n- **Problem:** The complaint that 'openly' is looser than «صرّح» rests on a narrow sense. Lisān al-ʿArab 2/511 (https://shamela.ws/book/1687/1315): «وصرح فلان بما في نفسه وصارح: أبداه وأظهره», «والتصريح: خلاف التعريض», and «جاء بالكفر صراحا خالصا أي جهارا» ('openly, publicly'). The classical word covers both 'outright, not by hint' and 'openly'.\n- **Now:** The Arabic «صرّح» means 'stated explicitly'; the English 'openly' can be read as 'publicly'. || verdict_line: Wrong in both versions; the English 'openly' is looser than «صرّح» || basis: ...sets the same test; the English 'openly' can be read as 'publicly'.\n- **Proposed:** The Arabic «صرّح» means to state outright, not by hint, and to make plain (Lisān al-ʿArab 2/511: «والتصريح: خلاف التعريض»; «جاء بالكفر صراحا ... أي جهارا», https://shamela.ws/book/1687/1315); 'openly' renders it fairly. || verdict_line: Wrong in both versions || basis: ...sets the same test.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-072",
+   "approved_version": "C-072.r1",
+   "apply_text": "The manuals of all four schools make takfir by deliberate words and acts without proof of belief, and words in jest count: the Maliki Ibn al-'Arabi, quoted by al-Qurtubi: «لا يخلو أن يكون ما قالوه من ذلك جدا أو هزلا، وهو كيفما كان كفر، فإن الهزل بالكفر كفر لا خلاف فيه بين الأمة» ('whether in earnest or in jest, it is unbelief either way; jesting with unbelief is unbelief, without disagreement in the community', his claim), al-Jami' 8/197 (https://shamela.ws/book/20855/3139). || Maliki: Khalil's matn, «الردة كفر المسلم بصريح أو لفظ يقتضيه أو فعل يتضمنه» ('apostasy is a Muslim's unbelief by an explicit word, a word that entails it, or an act that implies it'), al-Sharh al-kabir 4/301 (https://shamela.ws/book/21604/1933). For acts that are signs, such as wearing the zunnar, al-Dardir and al-Dasuqi (commentators' opinion) make it unbelief «إذا فعله حبا فيه وميلا لأهله» ('if done out of love for it and leaning to its people') and only forbidden if worn in play. On insulting Mohammed, al-Qadi 'Iyad excuses no one for ignorance or a slip of the tongue (al-Shifa 2/509).",
+   "original_proposal": "**C-072** · severity 2 · application · es-09-takfir (note 20)  \n*Items: I0485, I0490*\n\n- **Problem:** The Mālikī evidence (al-Shifā 2/509, https://shamela.ws/book/23645/1237) is from the chapter on insulting Mohammed without intent («إذ لا يعذر أحد في الكفر بالجهالة ولا بدعوى زلل اللسان»), not a general rule. The general Mālikī rule is Khalīl's matn: «الردة كفر المسلم بصريح أو لفظ يقتضيه أو فعل يتضمنه» (al-Dardīr, al-Sharḥ al-kabīr 4/301, https://shamela.ws/book/21604/1933). On the same page the commentary makes wearing the zunnār unbelief only «إذا فعله حبا فيه وميلا لأهله وأما إن لبسه لعبا فحرام», and al-Dasūqī: «فالمدار في الردة على فعله حبا فيه». So for acts, 'even in jest, without proof of intent' is not true of all four schools.\n- **Now:** The manuals of all four schools make takfīr by deliberate words and acts, even in jest, without proof of intent. || Mālikī: al-Qāḍī ʿIyāḍ, al-Shifā 2/509, excuses no one for ignorance.\n- **Proposed:** The manuals of all four schools make takfīr by deliberate words and acts without proof of belief, and the Shāfiʿī, Ḥanbalī and Ḥanafī manuals say that words spoken in jest count. || Mālikī: Khalīl's matn, «الردة كفر المسلم بصريح أو لفظ يقتضيه أو فعل يتضمنه» ('apostasy is a Muslim's unbelief by an explicit word, a word that entails it, or an act that implies it'), al-Sharḥ al-kabīr 4/301 (https://shamela.ws/book/21604/1933), though for some acts the commentary looks to motive: wearing the zunnār is unbelief «إذا فعله حبا فيه وميلا لأهله» and only forbidden if worn in play. On insulting Mohammed, al-Qāḍī ʿIyāḍ excuses no one for ignorance or a slip of the tongue (al-Shifā 2/509).",
+   "evidence": [
+    {
+     "text": "al-Sharh al-kabir 4/301: «إذا فعله حبا فيه وميلا لأهله ... وأما إن لبسه لعبا فحرام ... فالمدار في الردة على فعله حبا فيه»",
+     "url": "https://shamela.ws/book/21604/1933"
+    },
+    {
+     "text": "al-Qurtubi 8/197 (Ibn al-'Arabi): «فإن الهزل بالكفر كفر لا خلاف فيه بين الأمة»",
+     "url": "https://shamela.ws/book/20855/3139"
+    },
+    {
+     "text": "al-Shifa 2/509",
+     "url": "https://shamela.ws/book/23645/1237"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-073",
+   "approved_version": "C-073",
+   "apply_text": "· severity 2 · application · es-09-takfir (note 20), Rawḍa 10/64  \n*Items: I0486*\n\n- **Problem:** Rawḍa 10/64 (https://shamela.ws/book/499/3993): «والأفعال الموجبة للكفر هي التي تصدر عن تعمد واستهزاء بالدين صريح، كالسجود للصنم». The note gives the example without the condition. The words-sentence is followed by «هذا قول جملي» before al-Mutawallī's detail.\n- **Now:** and by acts such as prostrating to an idol.\n- **Proposed:** and by acts done «عن تعمد واستهزاء بالدين صريح» ('deliberately and in explicit mockery of religion'), such as prostrating to an idol.",
+   "original_proposal": "**C-073** · severity 2 · application · es-09-takfir (note 20), Rawḍa 10/64  \n*Items: I0486*\n\n- **Problem:** Rawḍa 10/64 (https://shamela.ws/book/499/3993): «والأفعال الموجبة للكفر هي التي تصدر عن تعمد واستهزاء بالدين صريح، كالسجود للصنم». The note gives the example without the condition. The words-sentence is followed by «هذا قول جملي» before al-Mutawallī's detail.\n- **Now:** and by acts such as prostrating to an idol.\n- **Proposed:** and by acts done «عن تعمد واستهزاء بالدين صريح» ('deliberately and in explicit mockery of religion'), such as prostrating to an idol.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-074",
+   "approved_version": "C-074.r1",
+   "apply_text": "The rule behind them is judging by what is outward. For plain words of kufr this gives no support to the body's test of proven intent. For ambiguous words it asks that the meaning be found out before acting: Khālid would not accept 'we have changed religion' «حتى يصرحوا بالإسلام» ('until they stated Islam outright'), and al-Khaṭṭābī says Mohammed faulted him for acting «قبل أن يعلم المراد من قولهم: صبأنا» ('before knowing what they meant by \"we have changed religion\"'), Fatḥ al-Bārī 8/57-58 (https://shamela.ws/book/1673/4404). That case is about words offered as Islam, and it matches the narrower Ḥanafī rule for ambiguous words, not the body's general test.",
+   "original_proposal": "**C-074** · severity 2 · application · es-09-takfir (note 20), 'Mohammed's own record'  \n*Items: I0506*\n\n- **Problem:** In the Khālid case Ibn Ḥajar says Khālid took «صبأنا» literally «ولم يكتف خالد بذلك حتى يصرحوا بالإسلام», and al-Khaṭṭābī says Mohammed faulted «العجلة وترك التثبيت في أمرهم قبل أن يعلم المراد من قولهم: صبأنا» (Fatḥ al-Bārī 8/57-58, https://shamela.ws/book/1673/4404 and /4405). For ambiguous words the case requires finding out what was meant, so the last sentence is stronger than the evidence.\n- **Now:** The rule behind them, judging by what is outward, is the same rule the schools use to count outward words and acts of kufr without proof of intent, so it does not support the body's test of proven intent.\n- **Proposed:** The rule behind them is judging by what is outward. For plain words of kufr this gives no support to the body's test of proven intent. For ambiguous words it does: Khālid would not accept 'we have changed religion' «حتى يصرحوا بالإسلام» ('until they stated Islam outright'), and al-Khaṭṭābī says Mohammed faulted him for acting «قبل أن يعلم المراد من قولهم: صبأنا» ('before knowing what they meant by \"we have changed religion\"'), Fatḥ al-Bārī 8/57-58 (https://shamela.ws/book/1673/4404). That matches the narrower Ḥanafī rule for ambiguous words, not the body's general test.",
+   "evidence": [
+    {
+     "text": "ولم يكتف خالد بذلك حتى يصرحوا بالإسلام",
+     "url": "https://shamela.ws/book/1673/4404"
+    },
+    {
+     "text": "العجلة وترك التثبيت في أمرهم قبل أن يعلم المراد من قولهم: صبأنا",
+     "url": "https://shamela.ws/book/1673/4405"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0062",
+   "approved_version": "M-0062",
+   "apply_text": "«نطقا أو اعتقادا أو شكا أو فعلا» is al-Buhūtī's commentary; «(ولو) ... (هازلا)» is al-Ḥajjāwī's matn (al-Iqnāʿ). The words run onto 6/168 (https://shamela.ws/book/21642/2891).",
+   "original_proposal": "**M-0062** (I0487, speaker): «نطقا أو اعتقادا أو شكا أو فعلا» is al-Buhūtī's commentary; «(ولو) ... (هازلا)» is al-Ḥajjāwī's matn (al-Iqnāʿ). The words run onto 6/168 (https://shamela.ws/book/21642/2891).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0063",
+   "approved_version": "M-0063",
+   "apply_text": "On al-Baḥr 5/134 the rejection «وقال بعضهم يكفر وهو الصحيح عندي» is the quoted author's (al-Jāmiʿ al-aṣghar via al-Fatāwā al-ṣughrā); Ibn Nujaym's own «والحاصل» agrees.",
+   "original_proposal": "**M-0063** (I0492, speaker): On al-Baḥr 5/134 the rejection «وقال بعضهم يكفر وهو الصحيح عندي» is the quoted author's (al-Jāmiʿ al-aṣghar via al-Fatāwā al-ṣughrā); Ibn Nujaym's own «والحاصل» agrees.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0064",
+   "approved_version": "M-0064",
+   "apply_text": "The Arabic has no English next to it.",
+   "original_proposal": "**M-0064** (I0493, translation): The Arabic has no English next to it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0065",
+   "approved_version": "M-0065",
+   "apply_text": "Only the Fatḥ number is printed; al-Bughā numbering 4084 (https://shamela.ws/book/735/6405).",
+   "original_proposal": "**M-0065** (I0502, link): Only the Fatḥ number is printed; al-Bughā numbering 4084 (https://shamela.ws/book/735/6405).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0066",
+   "approved_version": "M-0066",
+   "apply_text": "Sources list gives an OpenITI id only.",
+   "original_proposal": "**M-0066** (I0507, link): Sources list gives an OpenITI id only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0067",
+   "approved_version": "M-0067",
+   "apply_text": "Sources list gives an OpenITI id only.",
+   "original_proposal": "**M-0067** (I0508, link): Sources list gives an OpenITI id only.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

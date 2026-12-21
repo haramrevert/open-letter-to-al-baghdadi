@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-s23-mecca-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s23",
+  "title": "Mohammed's words to Mecca (note 55): accurate reference",
+  "en": [
+   "How goodly a land you are, and how beloved you are to me"
+  ],
+  "ar": [
+   "ما أطيبك من بلد وأحبَّكِ إليّ"
+  ],
+  "body": "<p>Accurate. The report is <a class=\"bk\" href=\"https://shamela.ws/book/1435/6427\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3926</a>, graded by al-Tirmidhī <span lang=ar dir=rtl>حسن صحيح غريب من هذا الوجه</span> ('ḥasan ṣaḥīḥ, gharīb by this route'), ed. Shākir 5/723. The editor of Ibn al-Athīr's <a class=\"bk\" href=\"https://shamela.ws/book/25800/7128\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-uṣūl</i> 9/292</a> quotes it as <span lang=ar dir=rtl>حسن غريب</span>, a variant reading. The letter's footnote also cites Ibn Ḥibbān, <a class=\"bk\" href=\"https://shamela.ws/book/1729/5437\" target=\"_blank\" rel=\"noopener\">no. 3709</a>: <span lang=ar dir=rtl>ما أطيبك من بلدة وأحبك إلي، ولولا أن قومي أخرجوني منك، ما سكنت غيرك</span>.</p><p>It shows attachment to his native city. It also says he would not have lived elsewhere had his people not driven him out, and after the conquest he did not move back (see the note on Medina below).</p><p>In the same chapter, <a class=\"bk\" href=\"https://shamela.ws/book/1435/6426\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3925</a> (graded <span lang=ar dir=rtl>حسن صحيح غريب</span>): «<span lang=ar dir=rtl>والله إنك لخير أرض الله، وأحب أرض الله إلى الله، ولولا أني أخرجت منك ما خرجت</span>» ('by God, you are the best of God's land and the land most beloved to God; had I not been driven out of you, I would not have left'). The sister report ties his love of Mecca to its rank with God, not only to its being his birthplace, which tells against the letter's patriotic reading.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1435/6427\">al-Tirmidhī no. 3926, Shākir ed. 5/723</a>",
+   "<a href=\"https://shamela.ws/book/1435/6426\">al-Tirmidhī no. 3925</a>",
+   "<a href=\"https://shamela.ws/book/1729/5437\">Ibn Ḥibbān, Ṣaḥīḥ (al-Iḥsān) no. 3709</a>",
+   "<a href=\"https://shamela.ws/book/25800/7128\">Ibn al-Athīr, Jāmiʿ al-uṣūl 9/292, with the editor's note on al-Tirmidhī no. 3926</a>"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate: fn 55)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions cite al-Tirmidhī 3926 for the same wording.",
+  "redline": []
+ }
+}

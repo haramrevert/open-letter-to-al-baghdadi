@@ -1,0 +1,105 @@
+[
+ {
+  "id": "M-0968",
+  "old_v": "raise",
+  "new_v": "revise",
+  "why": "Already settled by the approved C-351.r1 (and the owner's ruling: removal regardless of the kufr label, with Muslim 1838). C-351.r1 already gives both halves of Ibn al-Qayyim's ruling (Madarij 1/345-346) and makes Ibn Kathir a Shafi'i, so no owner decision is needed. But the auto-fix's option to 'soften' the note conflicts with C-351.r1 B: lesser kufr settles takfir, not removal.",
+  "fix": "Apply the approved C-351.r1 text to note 194. Within it: Ibn al-Qayyim rejects 'Abd al-'Aziz al-Kinani's reading (which covers abandoning tawhid and Islam, broader than 'the whole Sharia'): «إذ الوعيد على نفي الحكم بالمنزل، وهو يتناول تعطيل الحكم بجميعه وببعضه»; his own ruling is lesser kufr for one who holds the law binding and departs from it in disobedience, and greater kufr for one who holds it optional while certain it is God's ruling (1/345-346). He calls 'not kufr that removes from the faith' the reading of Ibn 'Abbas and most Companions; that is his claim. Drop 'the letter's own Hanbali authorities rule otherwise' (Ibn Kathir is Shafi'i, and Ibn al-Qayyim agrees with the letter on the label). Do not soften the net: takfir and removal are separate questions. 'Iyad names «تغيير للشرع» alongside kufr as ending the ruler's authority (Sharh Muslim 12/229); Muslim 1838 ties obedience to a ruler «يقودكم بكتاب الله»; deposition is a recorded view in the schools (C-122.r1). So the letter can claim 'kufr short of kufr' for such a ruler, but it cannot move from that to 'he may not be removed'.",
+  "evidence": [
+   {
+    "text": "وهذا تأويل عبد العزيز الكناني، وهو أيضا بعيد، إذ الوعيد على نفي الحكم بالمنزل، وهو يتناول تعطيل الحكم بجميعه وببعضه",
+    "url": "https://shamela.ws/book/8370/318"
+   },
+   {
+    "text": "والصحيح أن الحكم بغير ما أنزل الله يتناول الكفرين ... فهذا كفر أصغر ... فهذا كفر أكبر",
+    "url": "https://shamela.ws/book/8370/319"
+   }
+  ]
+ },
+ {
+  "id": "M-1001",
+  "old_v": "raise",
+  "new_v": "revise",
+  "why": "Already settled by the approved M-1000.r1 and the owner's ruling ('taghirra: cite al-Azhari (Lisan 5/13) as approved in M-1000.r1'). That decision keeps ''Has fooled himself' has no basis in the text' and renders al-Azhari as 'when you throw him into danger'. The auto-fix's new rendering and its option to soften the verdict reopen it. The speaker split is right, so apply it in M-1000.r1's own wording. For the owner's information: on the same Lisan page al-Azhari explains the hadith as «تغرة بمكر المؤمر منهما» (deceit by the one who gave the pledge). That fits rule 10 (deception is in the word), but it is someone else's deceit, not self-deception, so 'has fooled himself' still has no basis.",
+  "fix": "\"Has fooled himself\" has no basis in the text. Form I غرّ can mean 'deceive', but تغرة is the verbal noun of Form II غرّر: al-Azhari (d. 370, al-Tahdhib), quoted in Lisan al-'Arab 5/13: «التغرة مصدر غررته إذا ألقيته في الغرر» ('the verbal noun of gharrartuhu: when you throw him into danger'); Ibn al-Athir, quoted on the same page, reads the phrase as «خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل» ('for fear that both fall into being killed').",
+  "evidence": [
+   {
+    "text": "التهذيب: ... التغرة مصدر غررته إذا ألقيته في الغرر ... قال ابن الأثير: ... تقديره خوف تغرة في أن يقتلا ... قال الأزهري ... لم يؤمر واحد منهما تغرة بمكر المؤمر منهما، لئلا يقتلا أو أحدهما",
+    "url": "https://shamela.ws/book/1687/2597"
+   }
+  ]
+ },
+ {
+  "id": "M-0742",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The auto-fix translates «فقد أصغروا» as 'humbled', which conflicts with the owner's ruling and M-0740.r1 ('humiliated', not 'humbled'). It also states al-Shafi'i's reading without the counterweight that M-1194.r1 requires: the reading is his opinion, set against 'Umar's sealing of necks.",
+  "fix": "Best defence: al-Shafi'i reports from «عدداً من أهل العلم» that saghar is «أن يجري عليهم حكم الإسلام» ('that the rule of Islam is applied to them') and endorses it: «فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه» ('once its rule applies to them, they are humiliated by what it imposes on them'), al-Umm 4/186 (Lisan 4/459 gives it as his, with «حكم المسلمين»). This is al-Shafi'i's opinion. It places the humiliation in subjection to Muslim rule, not in treatment at payment; it does not remove the humiliation, and it does not support 'readily'. Against it: the lexicons and al-Tabari gloss saghirun as abased (\"أذلاء\"), and 'Umar's order to seal the necks of the jizya-payers shows a visible humiliation (Ibn Abi Shayba no. 34822, graded sahih by the editor; see 9:29, M-0740.r1). Add al-Umm 4/186 (shamela.ws/book/1655/1042) to Sources.",
+  "evidence": [
+   {
+    "text": "وسمعت عددا من أهل العلم يقولون الصغار أن يجري عليهم حكم الإسلام ... فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه",
+    "url": "https://shamela.ws/book/1655/1042"
+   },
+   {
+    "text": "وكان عمر يختم أهل الجزية في أعناقهم (صحيح)",
+    "url": "https://shamela.ws/book/333/39978"
+   }
+  ]
+ },
+ {
+  "id": "M-0392",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The auto-fix adds only the weak links in the chain of the Shurut. The owner's standing thesis is that a report the tradition accepted is cited as accepted (and rule 9 says keep the counter-evidence). Ibn al-Qayyim, a few pages on in the same chapter, says the imams received the Shurut with acceptance and the caliphs enforced them. Checked on Shamela.",
+  "fix": "Replace ''Umar's own terms' with 'terms the Christians of al-Jazira offered and 'Umar approved («أن أمض لهم ما سألوا»), adding two clauses of his own'. Chain: Isma'il b. 'Ayyash from unnamed «غير واحد من أهل العلم», and 'Isa b. Khalid al-Himsi, whom the editors call «مستور لم أجد من وثقه»; they cite other routes in support (Ahkam ahl al-dhimma 2/272 fn 1). Then add Ibn al-Qayyim: «وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول وذكروها في كتبهم واحتجوا بها ... وقد أنفذها بعده الخلفاء وعملوا بموجبها» ('the fame of these conditions makes a chain unnecessary: the imams received them with acceptance, cited them in their books and argued from them ... and the caliphs after him enforced them and acted on them'), Ahkam ahl al-dhimma 2/277 (shamela.ws/book/218/922).",
+  "evidence": [
+   {
+    "text": "ورواته المسمون ثقات مشاهير، إلا عيسى بن خالد الحمصي، فهو مستور لم أجد من وثقه. ولكتاب الشروط طرق أخرى وشواهد تعضده",
+    "url": "https://shamela.ws/book/218/917"
+   },
+   {
+    "text": "وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول وذكروها في كتبهم واحتجوا بها ... وقد أنفذها بعده الخلفاء وعملوا بموجبها",
+    "url": "https://shamela.ws/book/218/922"
+   }
+  ]
+ },
+ {
+  "id": "M-0036",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "Adding Ibn Qudama's exceptions is right, but on its own the truce exception reads as an open door. The approved C-051.r1 (from the jihad al-talab paper) shows that Ibn Qudama fences in the truce: only in the Muslims' interest, never without a fixed term, with Ahmad's ten-year cap. The owner's thesis that jihad al-talab binds the ruler needs that limit stated next to the exceptions.",
+  "fix": "After 'once a year' add: '«إلا من عذر»: Muslim weakness, waiting for reinforcements, hope of the enemy's conversion, or another benefit, and a truce (al-Mughni 9/198). The truce itself he allows only «للنظر للمسلمين», and «لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية» ('a truce without a fixed term is not permitted, because it leads to abandoning jihad altogether'), reporting from Ahmad a cap of ten years (al-Mughni 9/297; see note 16). The excuses delay the yearly campaign; none lifts the duty.'",
+  "evidence": [
+   {
+    "text": "al-Mughni 9/198 (exceptions)",
+    "url": "https://shamela.ws/book/8463/4112"
+   }
+  ]
+ },
+ {
+  "id": "M-0199",
+  "old_v": "ok",
+  "new_v": "revise",
+  "why": "The auto-fix adds Ibn Hajar's «ومقتضاه» and al-Nawawi's «المراد بالكفر هنا المعصية» as plain statements. The approved M-0952.r1 requires al-Nawawi's reading to be labelled as his own ta'wil, with Ibn Hajar's second reading beside it. C-122.r1 and C-351.r1 B.3 require keeping armed rising (khuruj) apart from deposition. The same page (checked) has the reading that keeps kufr for disputes over rule itself, and al-Dawudi's report that deposing an unjust ruler is obligatory when it can be done without strife.",
+  "fix": "Add, labelled as opinions: Ibn Hajar's own inference «ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل» ('it follows that rising against them is not allowed as long as their act admits interpretation'); al-Nawawi's ta'wil «المراد بالكفر هنا المعصية»; and the other reading Ibn Hajar reports, which keeps kufr for disputes over the rule itself («فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر»). Then al-Dawudi, via Ibn al-Tin: «الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر» ('what the scholars hold on unjust rulers: if he can depose him without strife or wrong, it is obligatory; otherwise patience is', his report of the scholars), Fath al-Bari 13/8. Say that Ibn Hajar's bar concerns khuruj (armed rising), not deposition (C-122.r1).",
+  "evidence": [
+   {
+    "text": "ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل، قال النووي: المراد بالكفر هنا المعصية ... وقال غيره ... فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر ... ونقل ابن التين، عن الداودي قال: الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر",
+    "url": "https://shamela.ws/book/1673/7439"
+   }
+  ]
+ },
+ {
+  "id": "M-0069",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The auto-fix asserts that the Christians in question were 'already under a covenant'. That is the letter's assumption, not an established fact, so stating it softens the point toward the letter (rule 9). The owner's jizya sources (artifact 1595da90, Zad al-Mustaqni') state that the dhimma is contracted only by the imam or his deputy. Name the hadith's setting without settling the covenant question.",
+  "fix": "After 'The three choices of Muslim no. 1731 are the ones the letter condemns ISIS for offering' add: ', though the hadith gives them to commanders facing «عدوك من المشركين» (\"your enemy among the polytheists\"). The letter assumes that these Christians already held a covenant; in the manuals the dhimma contract is made only by the imam or his deputy («ولا يعقدها إلا إمام، أو نائبه», Zad al-Mustaqni' p. 163), so whether they held one is the point in dispute.'",
+  "evidence": [
+   {
+    "text": "بَابُ عَقْدِ الذِّمَّةِ وَأَحْكَامِهَا ... وَلَا يَعْقِدُهَا إِلَّا إِمَامٌ، أَوْ نَائِبُهُ",
+    "url": "https://shamela.ws/book/1090/156"
+   }
+  ]
+ }
+]

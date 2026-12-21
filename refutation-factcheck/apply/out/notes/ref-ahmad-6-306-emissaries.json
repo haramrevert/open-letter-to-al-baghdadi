@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "ref-ahmad-6-306-emissaries",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s7",
+  "title": "Ibn Masʿūd on envoys: Musnad 6/306 is right in the Risāla edition",
+  "en": [
+   "Narrated by Imam Ahmad in his Musnad, (Vol. 6, p. 306)."
+  ],
+  "ar": [
+   "رواه الإمام أحمد في مسنده (٦/ ٣٠٦)"
+  ],
+  "body": "<p><b>The reference is correct in the edition the letter uses.</b> In the Risāla edition of Aḥmad's <i>Musnad</i> (ed. al-Arnaʾūṭ), <a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">vol. 6, p. 306</a> holds no. 3761, Ibn Masʿūd's report on Musaylima's two envoys, which ends <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> ('so the Sunna was established that envoys are not killed'). In the older Maymaniyya pagination the same report is at 1/396 (<a href=\"https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad\">OpenITI text with Maymaniyya page markers</a>).</p><p>Al-Arnaʾūṭ (modern editor) grades the ḥadīth sound but this chain weak, and points to a sound chain at no. 3642: <span lang=ar dir=rtl>وتقدم بإسناد صحيح برقم (٣٦٤٢)</span> ('it came earlier with a sound chain, no. 3642'), <a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">6/306 note</a>. The letter is not consistent in its editions: here it uses the Risāla volume and page, while its note 64 on «ارحموا ترحموا» uses the Maymaniyya pagination, and is five pages off even there (the report is at 2/165; see the note on it).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/25794/2791\">Aḥmad, al-Musnad, Risāla ed., 6/306 no. 3761</a>",
+   "<a href=\"https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad\">Aḥmad, al-Musnad, Maymaniyya pagination 1/396 (OpenITI 0241IbnHanbal.Musnad.JK000145)</a>"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Correct in the Risāla edition (6/306 no. 3761).",
+  "verdict_line": "Correct in the edition the letter uses",
+  "redline": []
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "note": {
+  "id": "cmp-accurate-renderings",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Renderings checked and found accurate",
+  "en": [
+   "Did you see inside his heart to know whether or not he meant it?"
+  ],
+  "ar": [
+   "أفلا شققت عن قلبه"
+  ],
+  "body": "<p><b>Several of the letter's renderings are accurate or differ only immaterially.</b> Usāma's report, <span lang=ar dir=rtl>أفلا شققت عن قلبه</span> ('why did you not split open his heart [to see]?'), rendered 'did you see inside his heart'; Ibn Masʿūd's <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span>, 'the Sunnah continues that emissaries are never killed'; <span lang=ar dir=rtl>ارحموا ترحموا</span>, 'have mercy and you will be shown mercy'; Q 2:190; Q 60:8; and al-Ṭabarī's <span lang=ar dir=rtl>مع إقرارهم بالصغار</span> in footnote 41, rendered 'agree to being subdued' (consistent with the letter's rendering of 9:29, which is itself softened). The rendering 'do not loot' for <span lang=ar dir=rtl>ولا تغلل</span> in Abū Bakr's orders is also correct.</p><p>No pattern of softening appears in the force of the rulings: the Arabic <span lang=ar dir=rtl>لا يجوز</span> and <span lang=ar dir=rtl>حرام</span> map onto 'forbidden' and 'not permissible' throughout.</p>",
+  "sources": [
+   "Audit Part B, Part 2 (closing list); Part 1 (closing paragraph)"
+  ],
+  "report": "Audit Part B, Part 2 ('Other renderings checked and found accurate'); Part 1 ('No difference was found in')",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Checked in both versions and found accurate.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-257",
+   "approved_version": "C-257",
+   "apply_text": "· severity 3 · verdict · note 127 (cmp-accurate-renderings)  \n*Items: I2792, I2793, I2797, I2799, I2800, I2801*\n\n- **Problem:** The note calls two renderings accurate that are not, and one of them contradicts another note. (1) 'do not loot' for «ولا تغلل» (letter AR §8, Abū Bakr's orders): ghulūl is theft from the common spoils; Ibn al-Athīr in Lisān 11/500 (https://shamela.ws/book/1687/5678): «وهو الخيانة في المغنم والسرقة من الغنيمة»; Lisān 11/499 (/5677): «وخص بعضهم به الخون في الفيء والمغنم». The note 'Do not steal from the spoils became do not be severe' (cmp-s8d-taghullu) already lists 'and do not loot' as a mistranslation. (2) 'agree to being subdued' for «مع إقرارهم بالصغار»: al-ṣaghār is «الذل والضيم» (Lisān 4/459, https://shamela.ws/book/1687/2419); aud-f9a-tabari-relocated renders it 'acknowledging humiliation'. The note itself calls the parallel 9:29 rendering softened, then says 'No pattern of softening appears'.\n- **Now:** ; and al-Ṭabarī's مع إقرارهم بالصغار in footnote 41, rendered 'agree to being subdued' (consistent with the letter's rendering of 9:29, which is itself softened). The rendering 'do not loot' for ولا تغلل in Abū Bakr's orders is also correct. | No pattern of softening appears in the force of the rulings:\n- **Proposed:** . Two renderings are not accurate. Al-Ṭabarī's مع إقرارهم بالصغار in footnote 41 is rendered 'agree to being subdued'; al-ṣaghār is الذل والضيم ('abasement and humiliation'), Lisān al-ʿArab 4/459 (https://shamela.ws/book/1687/2419), so 'acknowledging their abasement' is closer, and the shift matches the softened 9:29. 'Do not loot' for ولا تغلل in Abū Bakr's orders is wrong: ghulūl is theft from the common spoils (see the note \"Do not steal from the spoils\" became \"do not be severe\"). | Apart from these word choices, no pattern of softening appears in the force of the rulings:",
+   "original_proposal": "**C-257** · severity 3 · verdict · note 127 (cmp-accurate-renderings)  \n*Items: I2792, I2793, I2797, I2799, I2800, I2801*\n\n- **Problem:** The note calls two renderings accurate that are not, and one of them contradicts another note. (1) 'do not loot' for «ولا تغلل» (letter AR §8, Abū Bakr's orders): ghulūl is theft from the common spoils; Ibn al-Athīr in Lisān 11/500 (https://shamela.ws/book/1687/5678): «وهو الخيانة في المغنم والسرقة من الغنيمة»; Lisān 11/499 (/5677): «وخص بعضهم به الخون في الفيء والمغنم». The note 'Do not steal from the spoils became do not be severe' (cmp-s8d-taghullu) already lists 'and do not loot' as a mistranslation. (2) 'agree to being subdued' for «مع إقرارهم بالصغار»: al-ṣaghār is «الذل والضيم» (Lisān 4/459, https://shamela.ws/book/1687/2419); aud-f9a-tabari-relocated renders it 'acknowledging humiliation'. The note itself calls the parallel 9:29 rendering softened, then says 'No pattern of softening appears'.\n- **Now:** ; and al-Ṭabarī's مع إقرارهم بالصغار in footnote 41, rendered 'agree to being subdued' (consistent with the letter's rendering of 9:29, which is itself softened). The rendering 'do not loot' for ولا تغلل in Abū Bakr's orders is also correct. | No pattern of softening appears in the force of the rulings:\n- **Proposed:** . Two renderings are not accurate. Al-Ṭabarī's مع إقرارهم بالصغار in footnote 41 is rendered 'agree to being subdued'; al-ṣaghār is الذل والضيم ('abasement and humiliation'), Lisān al-ʿArab 4/459 (https://shamela.ws/book/1687/2419), so 'acknowledging their abasement' is closer, and the shift matches the softened 9:29. 'Do not loot' for ولا تغلل in Abū Bakr's orders is wrong: ghulūl is theft from the common spoils (see the note \"Do not steal from the spoils\" became \"do not be severe\"). | Apart from these word choices, no pattern of softening appears in the force of the rulings:",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0665",
+   "approved_version": "M-0665",
+   "apply_text": "فمضت السنة أن الرسل لا تقتل = 'so it became the established practice that envoys are not killed'. 'continues ... never' is slightly off (مضت = became settled; 'never' adds emphasis not in لا تقتل). Immaterial to the argument.",
+   "original_proposal": "**M-0665** (I2795, translation): فمضت السنة أن الرسل لا تقتل = 'so it became the established practice that envoys are not killed'. 'continues ... never' is slightly off (مضت = became settled; 'never' adds emphasis not in لا تقتل). Immaterial to the argument.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0666",
+   "approved_version": "M-0666",
+   "apply_text": "Sources list cites only the project's own audit; no primary pages (Lisān for ghulūl; Muslim 96 for Usāma).",
+   "original_proposal": "**M-0666** (I2805, link): Sources list cites only the project's own audit; no primary pages (Lisān for ghulūl; Muslim 96 for Usāma).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

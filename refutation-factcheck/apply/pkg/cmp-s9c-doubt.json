@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "cmp-s9c-doubt",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "English reverses \"who doubts\" into \"who do not doubt\"",
+  "en": [
+   "people who do not doubt the disbelief of others"
+  ],
+  "ar": [
+   "من يشكك في كفر الآخرين"
+  ],
+  "body": "<p>The English says the opposite of the Arabic. The Arabic: <span lang=ar dir=rtl>ولا يجوز تكفير من يشكك في كفر الآخرين أو من لا يكفرهم</span>, 'it is not permissible to declare a kāfir someone who <i>casts doubt</i> on others' kufr, or who does not declare them kāfir'. The English says people 'who <i>do not</i> doubt', and the sentence stops making sense.</p><p>The next paragraph of the letter names its target: ISIS 'distributed the books of Muhammad bin Abdel-Wahhab'. This is a translation error, not a change of doctrine.</p>",
+  "sources": [
+   "Letter §9c (AR p. 17, page image checked)"
+  ],
+  "report": "Comparison T1 #18; Audit Part B, Part 1 (§9 last rule)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic reads من يشكك في كفر الآخرين ('who casts doubt on'); the English reverses it.",
+  "verdict_line": "Wrong in the English only: the Arabic says «يشكك», casts doubt",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "who do not doubt the disbelief",
+    "fix": "who cast doubt on the disbelief"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0698",
+   "approved_version": "M-0698",
+   "apply_text": "يشكك (Form II) in modern Arabic = 'casts doubt on, questions'; classically شكّكه = 'made him doubt'. The letter is modern Arabic, so 'cast doubt on' is right; 'who doubt' is also acceptable and matches the nullifier's شك في كفرهم that the sentence answers.",
+   "original_proposal": "**M-0698** (I2931, lexicon): يشكك (Form II) in modern Arabic = 'casts doubt on, questions'; classically شكّكه = 'made him doubt'. The letter is modern Arabic, so 'cast doubt on' is right; 'who doubt' is also acceptable and matches the nullifier's شك في كفرهم that the sentence answers.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

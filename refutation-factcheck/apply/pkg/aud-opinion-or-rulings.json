@@ -1,0 +1,95 @@
+{
+ "note": {
+  "id": "aud-opinion-or-rulings",
+  "cat": "context",
+  "severity": 1,
+  "section": "intro",
+  "title": "'A scholarly opinion' that issues 24 rulings",
+  "en": [
+   "In what follows is a scholarly opinion via the media"
+  ],
+  "ar": [
+   "رأي علمي عبر الوسائل الإعلامية"
+  ],
+  "body": "<p><b>The letter calls itself an opinion, but it reads as a list of rulings.</b> It describes itself as \"a scholarly opinion\" (p. 3), yet its executive summary is 24 numbered rulings, most of them in the form \"It is forbidden in Islam to...\".</p><p>For its key rulings it also leans on modern, non-classical authorities. Wahba al-Zuḥaylī supports the defensive-jihad thesis (fn. 20). International anti-slavery conventions and \"a century of Muslim consensus\" support the slavery ruling (§12). The Nuremberg trials serve as an analogy for executing prisoners (§8). None of these is a classical text, although the letter binds fatwa to \"Islamic legal theory as defined in the Classical texts\".</p><p>By the dictionaries' own definition, a fatwa binds nobody: <span lang=ar dir=rtl>أَنَّ الْفَتْوَى لاَ إِلْزَامَ فِيهَا لِلْمُسْتَفْتِي أَوْ غَيْرِهِ</span> ('a fatwa places no obligation on the one who asked or on anyone else'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/20125\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 32/21</a>. That holds for ISIS's fatwas and for this letter alike. The English 'religious edicts' in §5 suggests a binding force the term does not have.</p>",
+  "sources": [
+   "Letter p. 3, executive summary, fn. 20, §8, §12",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 32/21 (shamela.ws/book/11430/20125)"
+  ],
+  "report": "Audit A, §2.1",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-141",
+   "approved_version": "C-141.r1",
+   "apply_text": "In the modern Kuwaiti fiqh encyclopedia's contrast with a judge's ruling, a fatwa does not bind by itself:  ||  al-Mawsūʿa al-fiqhiyya 32/21 (https://shamela.ws/book/11430/20125), though the same work lists cases where the asker is bound, for example when he can find only one mufti (32/49, https://shamela.ws/book/11430/20182)",
+   "original_proposal": "**C-141** · severity 2 · consistency · note 51 (aud-opinion-or-rulings)  \n*Items: I1247*\n\n- **Problem:** The source is the Kuwaiti fiqh encyclopedia, entry qaḍāʾ, contrasting fatwa with a judge's ruling (32/21, https://shamela.ws/book/11430/20125), not 'the dictionaries'. The same work qualifies it: «لا يجب على المستفتي العمل بقول المفتي لمجرد إفتائه، وهذا هو الأصل، ولكن قد يجب في أحوال، منها: أن لا يجد إلا مفتيا واحدا، فيلزمه العمل بقوله» (32/49, https://shamela.ws/book/11430/20182).\n- **Now:** By the dictionaries' own definition, a fatwa binds nobody:  ||  al-Mawsūʿa al-fiqhiyya 32/21\n- **Proposed:** In the fiqh encyclopedia's contrast with a judge's ruling, a fatwa does not bind by itself:  ||  al-Mawsūʿa al-fiqhiyya 32/21, though the same work lists cases where the asker is bound, for example when he can find only one mufti (32/49)",
+   "evidence": [
+    {
+     "text": "ومنها: أن الفتوى لا إلزام فيها للمستفتي أو غيره",
+     "url": "https://shamela.ws/book/11430/20125"
+    },
+    {
+     "text": "لا يجب على المستفتي العمل بقول المفتي لمجرد إفتائه ... أن لا يجد إلا مفتيا واحدا، فيلزمه العمل بقوله",
+     "url": "https://shamela.ws/book/11430/20182"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0265",
+   "approved_version": "M-0265",
+   "apply_text": "'(p. 3)' is the Arabic page; the English sentence is on English PDF p. 5.",
+   "original_proposal": "**M-0265** (I1236, link): '(p. 3)' is the Arabic page; the English sentence is on English PDF p. 5.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0266",
+   "approved_version": "M-0266",
+   "apply_text": "See I1236.",
+   "original_proposal": "**M-0266** (I1238, link): See I1236.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0267",
+   "approved_version": "M-0267",
+   "apply_text": "'religious edicts' is in §3 ('Oversimplification', en_text.md l.54), not §5.",
+   "original_proposal": "**M-0267** (I1249, other): 'religious edicts' is in §3 ('Oversimplification', en_text.md l.54), not §5.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0268",
+   "approved_version": "M-0268",
+   "apply_text": "Section number wrong (§3, not §5).",
+   "original_proposal": "**M-0268** (I1250, other): Section number wrong (§3, not §5).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0269",
+   "approved_version": "M-0269",
+   "apply_text": "'p. 3' is the Arabic page.",
+   "original_proposal": "**M-0269** (I1251, link): 'p. 3' is the Arabic page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0270",
+   "approved_version": "M-0270",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0270** (I1252, link): no https://",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

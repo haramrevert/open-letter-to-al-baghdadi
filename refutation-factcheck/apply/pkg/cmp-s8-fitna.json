@@ -1,0 +1,208 @@
+{
+ "note": {
+  "id": "cmp-s8-fitna",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 2:193 fitna is unbelief, not \"sedition\"",
+  "en": [
+   "Fight them till there is no sedition",
+   "jihad is a means to peace, safety and security, and not an end in itself"
+  ],
+  "ar": [
+   "حتى لا تكون فتنة",
+   "فالجهاد وسيلة للسلام والأمن والاطمئنان"
+  ],
+  "body": "<p>The rendering changes the war aim of the verse, and the letter builds on it. \"Sedition\" is a lexical sense of <span lang=ar dir=rtl>فتنة</span>, but not the sense the lexicon and the tafsir give for this verse. <a class=\"bk\" href=\"https://shamela.ws/book/1687/6880\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة</span> (\"Ibn Sida said: fitna is unbelief. In the Revelation: 'Fight them until there is no fitna'\"). <a class=\"bk\" href=\"https://shamela.ws/book/43/1706\" target=\"_blank\" rel=\"noopener\">Al-Tabari</a>: <span lang=ar dir=rtl>حتى لا يكون شركٌ بالله، وحتى لا يُعبد دونه أحدٌ، وتضمحلَّ عبادة الأوثان</span> (\"until there is no associating of others with God, until no one is worshipped besides him and idol worship withers away\"), with the same gloss from Qatada, Mujahid, al-Suddi and Ibn 'Abbas.</p><p>On that reading the war ends when shirk ends, which is the opposite of \"a means to peace\". The letter quotes the verse twice (&sect;8 and &sect;8c), in both versions, for exactly that claim.</p><p>Best defence: al-Tabari frames the verse as about \"the polytheists <i>who fight you</i>\", which supports a defensive frame, though not \"sedition\".</p><p><b>Early support the letter could have cited.</b> On the end of the verse, Mujāhid: <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> (\"do not fight except whoever fights you\"); al-Suddī: <span lang=ar dir=rtl>اعتدوا عليهم بمثل ما اعتدوا عليكم</span> (\"attack them as they attacked you\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/1710\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 3/574</a>. Ibn ʿUmar explains fitna as persecution: <span lang=ar dir=rtl>وكان الرجل يفتن في دينه: إما أن يقتلوه، وإما أن يوثقوه</span> (\"a man would be tried in his religion: either they killed him or they bound him\"), quoted by Ibn Kathīr from al-Bukhārī (on 8:39, <a class=\"bk\" href=\"https://shamela.ws/book/8473/1854\" target=\"_blank\" rel=\"noopener\">4/55</a>). These support a reciprocal reading; none glosses fitna as \"sedition\". Because §8c pairs 2:193 with \"I was ordered to fight people until they say there is no god but God\", the shirk gloss does not contradict that passage; the note on \"if they desist\" covers the truce reading.</p><p><b>Where the persecution reading reached the letter.</b> Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words: <span lang=ar dir=rtl>أي لا تكون منهم فتنة للمسلمين عن دينهم بالإكراه بالضرب والقتل</span> ('that is, so that they do not put Muslims to fitna, turning them from their religion by force, through beating and killing'), <a class=\"bk\" href=\"https://shamela.ws/book/21744/2497\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 5/437</a>. Four pages later the same Ibn al-Humām rules <span lang=ar dir=rtl>واجب وإن لم يبدءونا</span> ('[fighting them] is obligatory even if they do not start the fighting'), <a class=\"bk\" href=\"https://shamela.ws/book/21744/2501\" target=\"_blank\" rel=\"noopener\">5/441</a>. Al-Shāfiʿī on the same command: <span lang=ar dir=rtl>فقيل: فيه فتنة شرك</span> ('it was said: in it, the fitna of shirk'), <a class=\"bk\" href=\"https://shamela.ws/book/1655/1037\" target=\"_blank\" rel=\"noopener\"><i>al-Umm</i> 4/181</a>.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 13/319 (shamela.ws/book/1687/6880)",
+   "al-Tabari, Jami' al-bayan 3/570 (shamela.ws/book/43/1706)",
+   "Ibn Faris, Maqayis al-Lugha 4/472",
+   "al-Ṭabarī, Jāmiʿ al-bayān 3/574 (on 2:193) (shamela.ws/book/43)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 4/55 (shamela.ws/book/8473)",
+   "Ibn al-Humām, Fatḥ al-qadīr 5/437-438, 5/441 (shamela.ws/book/21744)",
+   "al-Shāfiʿī, al-Umm 4/181, 4/200 (shamela.ws/book/1655)",
+   "(<a href=\"https://shamela.ws/book/21710/2012\">Maqāyīs al-lugha 4/472</a>)",
+   "(<a href=\"https://shamela.ws/book/43/1710\">al-Ṭabarī 3/574</a>)",
+   "(<a href=\"https://shamela.ws/book/8473/1854\">Ibn Kathīr (Salāma) 4/55</a>)",
+   "(<a href=\"https://shamela.ws/book/21744/2497\">Fatḥ al-qadīr 5/437 | 5/441</a>, <a href=\"https://shamela.ws/book/21744/2501\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/1655/1037\">al-Umm 4/181</a>)"
+  ],
+  "report": "Comparison T2 (فتنة); Audit Part B, Part 2 #3",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both versions use Q 2:193 for 'jihad is a means to peace' (فالجهاد وسيلة للسلام); the rendering 'sedition' is English-only.",
+  "verdict_line": "Misused in both versions; the English mistranslates «فتنة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "till there is no sedition",
+    "fix": "till there is no fitna (unbelief)",
+    "occurrence": "all",
+    "where": "both occurrences of the verse rendering"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-196",
+   "approved_version": "C-196.r1",
+   "apply_text": "till there is no fitna (unbelief; Ibn ʿUmar: persecution for religion)",
+   "original_proposal": "**C-196** · severity 2 · lexicon · note 90 (cmp-s8-fitna), redline 1  \n*Items: I1985*\n\n- **Problem:** The redline fix 'fitna (unbelief)' picks one of two classical readings. Lisān 13/319 (https://shamela.ws/book/1687/6880) gives unbelief for this verse («قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة») and also persecution: «والفتنة: العذاب نحو تعذيب الكفار ضعفى المؤمنين في أول الإسلام ليصدوهم عن الإيمان». The note itself cites Ibn ʿUmar and Ibn al-Humām for persecution, and Ibn Isḥāq glosses fitna in 2:217 as «قد كانوا يفتنون المسلم في دينه، حتى يردوه إلى الكفر» (Ibn Hishām 1/604, https://shamela.ws/book/23833/627).\n- **Now:** till there is no fitna (unbelief)\n- **Proposed:** till there is no fitna (unbelief, or persecution for religion)",
+   "evidence": [
+    {
+     "text": "Lisan 13/319: «قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة ... والفتنة: العذاب نحو تعذيب الكفار ضعفى المؤمنين»",
+     "url": "https://shamela.ws/book/1687/6880"
+    },
+    {
+     "text": "Ibn Hisham 1/604 (on 2:217): «قد كانوا يفتنون المسلم في دينه، حتى يردوه إلى الكفر»",
+     "url": "https://shamela.ws/book/23833/627"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-197",
+   "approved_version": "C-197",
+   "apply_text": "· severity 1 · application · note 90 (cmp-s8-fitna)  \n*Items: I1992*\n\n- **Problem:** On the 'shirk' reading the war is still a means, to the end of shirk, not an end in itself. What changes is the goal (religion, not peace), so 'the opposite of a means' overstates.\n- **Now:** which is the opposite of \"a means to peace\".\n- **Proposed:** so it is a means to the end of shirk, not to peace.",
+   "original_proposal": "**C-197** · severity 1 · application · note 90 (cmp-s8-fitna)  \n*Items: I1992*\n\n- **Problem:** On the 'shirk' reading the war is still a means, to the end of shirk, not an end in itself. What changes is the goal (religion, not peace), so 'the opposite of a means' overstates.\n- **Now:** which is the opposite of \"a means to peace\".\n- **Proposed:** so it is a means to the end of shirk, not to peace.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-198",
+   "approved_version": "C-198",
+   "apply_text": "· severity 2 · link · note 90 (cmp-s8-fitna)  \n*Items: I2006*\n\n- **Problem:** 'Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words' cites no al-Zuḥaylī page; only Ibn al-Humām is linked (Fatḥ al-qadīr 5/437, https://shamela.ws/book/21744/2497). No al-Zuḥaylī page with this gloss was found in this pass.\n- **Now:** Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words:\n- **Proposed:** Ibn al-Humām glosses 2:193:",
+   "original_proposal": "**C-198** · severity 2 · link · note 90 (cmp-s8-fitna)  \n*Items: I2006*\n\n- **Problem:** 'Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words' cites no al-Zuḥaylī page; only Ibn al-Humām is linked (Fatḥ al-qadīr 5/437, https://shamela.ws/book/21744/2497). No al-Zuḥaylī page with this gloss was found in this pass.\n- **Now:** Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words:\n- **Proposed:** Ibn al-Humām glosses 2:193:",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-199",
+   "approved_version": "C-199",
+   "apply_text": "· severity 2 · speaker · note 90 (cmp-s8-fitna) and note 94 (ef-f-cause-harb), Fatḥ al-qadīr 5/441  \n*Items: I2007, I2094*\n\n- **Problem:** «واجب وإن لم يبدءونا» is the matn of al-Marghīnānī's al-Hidāya, in parentheses; «لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم» is Ibn al-Humām explaining and agreeing (Fatḥ al-qadīr 5/441, https://shamela.ws/book/21744/2501). Both notes credit the whole to Ibn al-Humām.\n- **Now:** cmp-s8-fitna: 'Four pages later the same Ibn al-Humām rules واجب وإن لم يبدءونا' | ef-f-cause-harb: 'Ibn al-Humām, Fatḥ al-qadīr 5/441: وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا'\n- **Proposed:** cmp-s8-fitna: 'Four pages later the Hidāya, on which Ibn al-Humām is commenting, rules واجب وإن لم يبدءونا, and he agrees' | ef-f-cause-harb: 'al-Marghīnānī's al-Hidāya, with Ibn al-Humām's explanation, Fatḥ al-qadīr 5/441: وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا'",
+   "original_proposal": "**C-199** · severity 2 · speaker · note 90 (cmp-s8-fitna) and note 94 (ef-f-cause-harb), Fatḥ al-qadīr 5/441  \n*Items: I2007, I2094*\n\n- **Problem:** «واجب وإن لم يبدءونا» is the matn of al-Marghīnānī's al-Hidāya, in parentheses; «لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم» is Ibn al-Humām explaining and agreeing (Fatḥ al-qadīr 5/441, https://shamela.ws/book/21744/2501). Both notes credit the whole to Ibn al-Humām.\n- **Now:** cmp-s8-fitna: 'Four pages later the same Ibn al-Humām rules واجب وإن لم يبدءونا' | ef-f-cause-harb: 'Ibn al-Humām, Fatḥ al-qadīr 5/441: وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا'\n- **Proposed:** cmp-s8-fitna: 'Four pages later the Hidāya, on which Ibn al-Humām is commenting, rules واجب وإن لم يبدءونا, and he agrees' | ef-f-cause-harb: 'al-Marghīnānī's al-Hidāya, with Ibn al-Humām's explanation, Fatḥ al-qadīr 5/441: وَاجِبٌ وَإِنْ لَمْ يَبْدَءُونَا'",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0464",
+   "approved_version": "M-0464",
+   "apply_text": "§8c uses 2:193 for 'the goal of jihad once war has been waged' and for ceasing combat ('if they desist'), not for 'means to peace' (A2 verified).",
+   "original_proposal": "**M-0464** (I1993, application): §8c uses 2:193 for 'the goal of jihad once war has been waged' and for ceasing combat ('if they desist'), not for 'means to peace' (A2 verified).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0465",
+   "approved_version": "M-0465",
+   "apply_text": "«اعتدوا عليهم بمثل ما اعتدوا عليكم» echoes 2:194; 'attack them as they attacked you' loses the measure-for-measure sense.",
+   "original_proposal": "**M-0465** (I1998, translation): «اعتدوا عليهم بمثل ما اعتدوا عليكم» echoes 2:194; 'attack them as they attacked you' loses the measure-for-measure sense.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0466",
+   "approved_version": "M-0466",
+   "apply_text": "Context: Ibn ʿUmar says this to refuse fighting in the civil war of Ibn al-Zubayr's time (Bukhārī 4513-4514, Fatḥ 8/184, https://shamela.ws/book/1673/4531). Bukhārī's wording at 4514 is «إما قتلوه وإما يعذبونه»; the 'يوثقوه' wording quoted is Ibn Kathīr's (from another Bukhārī route, 4650, not opened).",
+   "original_proposal": "**M-0466** (I1999, application): Context: Ibn ʿUmar says this to refuse fighting in the civil war of Ibn al-Zubayr's time (Bukhārī 4513-4514, Fatḥ 8/184, https://shamela.ws/book/1673/4531). Bukhārī's wording at 4514 is «إما قتلوه وإما يعذبونه»; the 'يوثقوه' wording quoted is Ibn Kathīr's (from another Bukhārī route, 4650, not opened).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0467",
+   "approved_version": "M-0467.r1",
+   "apply_text": "Al-Shāfiʿī, on the parallel command in 8:39 («وَيَكُونَ الدِّينُ كُلُّهُ لِلَّهِ»), gives the gloss and builds on it: «فقيل: فيه فتنة شرك» ('it was said: in it, the fitna of shirk'), al-Umm 4/181.",
+   "original_proposal": "**M-0467** (I2008, other): The verse al-Shāfiʿī cites is 8:39 (with «كله»), not 2:193 (al-Umm 4/181, https://shamela.ws/book/1655/1037). He introduces the gloss with «فقيل» and adopts it.",
+   "evidence": [
+    {
+     "text": "وفرض الله عز وجل عليه جهادهم فقال: {وقاتلوهم حتى لا تكون فتنة ويكون الدين كله لله} فقيل: فيه فتنة شرك ويكون الدين كله واحدا لله",
+     "url": "https://shamela.ws/book/1655/1037"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0468",
+   "approved_version": "M-0468",
+   "apply_text": "Maqāyīs is listed but not used; its root sense (ابتلاء واختبار, 'trial, testing', 4/472) is neither 'sedition' nor 'unbelief'.",
+   "original_proposal": "**M-0468** (I2011, link): Maqāyīs is listed but not used; its root sense (ابتلاء واختبار, 'trial, testing', 4/472) is neither 'sedition' nor 'unbelief'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0469",
+   "approved_version": "M-0469",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0469** (I2012, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0470",
+   "approved_version": "M-0470",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0470** (I2013, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0471",
+   "approved_version": "M-0471",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0471** (I2014, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0472",
+   "approved_version": "M-0472",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0472** (I2015, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0473",
+   "approved_version": "M-0473",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0473** (I2016, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0474",
+   "approved_version": "M-0474",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0474** (I2017, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0475",
+   "approved_version": "M-0475",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0475** (I2018, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0476",
+   "approved_version": "M-0476",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0476** (I2019, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0477",
+   "approved_version": "M-0477",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0477** (I2020, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

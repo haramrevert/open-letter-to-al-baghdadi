@@ -1,0 +1,61 @@
+{
+ "note": {
+  "id": "cmp-s3-albab",
+  "cat": "context",
+  "severity": 1,
+  "section": "s3",
+  "title": "\"People of cores\": a sign the Arabic is the base text",
+  "en": [
+   "But only people of cores remember."
+  ],
+  "ar": [
+   "إنما يتذكر أولوا الألباب"
+  ],
+  "body": "<p>The English here translates <span lang=ar dir=rtl>أولو الألباب</span> word for word (<i>lubb</i>, 'core, kernel'), a calque that only makes sense from the Arabic. It is one of several places where the English follows the Arabic closely: the Arabic quotes the classical sources in full with editions, and the English often keeps Arabic sentence order. The English also adds Western-facing material the Arabic lacks (the summary moved to the front, YouTube addresses, BBC references, 'aid workers').</p><p>The Arabic is Modern Standard Arabic in the register of an Azhar-style fatwa: classical quotation and disputation formulas (<span lang=ar dir=rtl>فإن قلتم … فالجواب</span>) beside modern calques and a few slips (<span lang=ar dir=rtl>والعراق ليست للعراقيين</span>, with a feminine verb for a masculine noun).</p>",
+  "sources": [
+   "Letter §3 (Q 13:19); Comparison §4"
+  ],
+  "report": "Comparison §4 (Fusha; which came first)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-161",
+   "approved_version": "C-161",
+   "apply_text": "· severity 2 · other · note 71 (cmp-s3-albab), 'People of cores'  \n*Items: I1609*\n\n- **Problem:** The Arabic has all three items the note says it lacks: aid workers (AR §7, p01-11 line 66: «وكذلك العاملون بالمساعدات الخيرية فهم أيضاً رُسل ... (ديفيد هينز)»), YouTube (AR fns 03-2, 16-36: «موقع اليوتيوب») and BBC (AR fns 25-54, 26-59: «على صفحة الـ (بي بي سي)»). Only the summary's position (front in EN, after the appendix in AR) and the full web addresses are English-specific.\n- **Now:** The English also adds Western-facing material the Arabic lacks (the summary moved to the front, YouTube addresses, BBC references, 'aid workers').\n- **Proposed:** The English moves the summary to the front and gives full web addresses where the Arabic names only the site.",
+   "original_proposal": "**C-161** · severity 2 · other · note 71 (cmp-s3-albab), 'People of cores'  \n*Items: I1609*\n\n- **Problem:** The Arabic has all three items the note says it lacks: aid workers (AR §7, p01-11 line 66: «وكذلك العاملون بالمساعدات الخيرية فهم أيضاً رُسل ... (ديفيد هينز)»), YouTube (AR fns 03-2, 16-36: «موقع اليوتيوب») and BBC (AR fns 25-54, 26-59: «على صفحة الـ (بي بي سي)»). Only the summary's position (front in EN, after the appendix in AR) and the full web addresses are English-specific.\n- **Now:** The English also adds Western-facing material the Arabic lacks (the summary moved to the front, YouTube addresses, BBC references, 'aid workers').\n- **Proposed:** The English moves the summary to the front and gives full web addresses where the Arabic names only the site.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-162",
+   "approved_version": "C-162",
+   "apply_text": "· severity 2 · lexicon · note 71 (cmp-s3-albab), second paragraph  \n*Items: I1611*\n\n- **Problem:** «والعراق ليست للعراقيين» is not the letter's own wording: it quotes al-Baghdadi's speech («قلتم في خطبتكم: ”سوريا ليست للسوريين، والعراق ليست للعراقيين“», AR p23-33 line 20). It is also not a slip by classical usage: Lisān al-ʿArab 10/247 (https://shamela.ws/book/1687/4916) quotes al-Jawharī «العراق بلاد تذكر وتؤنث» ('al-ʿIrāq is a land; it is treated as masculine and feminine'), though the same page also records «مذكر».\n- **Now:** beside modern calques and a few slips (والعراق ليست للعراقيين, with a feminine verb for a masculine noun).\n- **Proposed:** beside modern calques.",
+   "original_proposal": "**C-162** · severity 2 · lexicon · note 71 (cmp-s3-albab), second paragraph  \n*Items: I1611*\n\n- **Problem:** «والعراق ليست للعراقيين» is not the letter's own wording: it quotes al-Baghdadi's speech («قلتم في خطبتكم: ”سوريا ليست للسوريين، والعراق ليست للعراقيين“», AR p23-33 line 20). It is also not a slip by classical usage: Lisān al-ʿArab 10/247 (https://shamela.ws/book/1687/4916) quotes al-Jawharī «العراق بلاد تذكر وتؤنث» ('al-ʿIrāq is a land; it is treated as masculine and feminine'), though the same page also records «مذكر».\n- **Now:** beside modern calques and a few slips (والعراق ليست للعراقيين, with a feminine verb for a masculine noun).\n- **Proposed:** beside modern calques.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0364",
+   "approved_version": "M-0364",
+   "apply_text": "Lubb in classical Arabic is both 'kernel' and 'intellect' (Lisān, l-b-b: «اللُّبُّ: العقل»; page not opened here). أولو الألباب = 'people of understanding'. The calque point holds.",
+   "original_proposal": "**M-0364** (I1605, lexicon): Lubb in classical Arabic is both 'kernel' and 'intellect' (Lisān, l-b-b: «اللُّبُّ: العقل»; page not opened here). أولو الألباب = 'people of understanding'. The calque point holds.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0365",
+   "approved_version": "M-0365",
+   "apply_text": "'The Arabic quotes the classical sources in full with editions' holds for some footnotes only (e.g. AR fn 09-11 'طبع مؤسسة الرسالة').",
+   "original_proposal": "**M-0365** (I1607, application): 'The Arabic quotes the classical sources in full with editions' holds for some footnotes only (e.g. AR fn 09-11 'طبع مؤسسة الرسالة').",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "note": {
+  "id": "aud-majority-claim",
+  "cat": "false",
+  "severity": 3,
+  "section": "intro",
+  "title": "'Overwhelming majority of Sunni scholars': not on the core rulings",
+  "en": [
+   "reflect the opinions of the overwhelming majority of Sunni scholars over the course of Islamic history"
+  ],
+  "ar": [
+   "تعكس آراء أغلب علماء أهل السنة عبر التاريخ الإسلامي"
+  ],
+  "body": "<p><b>On its central legal questions the letter states positions that the relied-upon manuals contradict, while presenting them as the view of 'the overwhelming majority of Sunni scholars'.</b></p><p>Five rulings show this. Killing prisoners ('forbidden') and jihad (only defensive): al-Qudūrī (Ḥanafī), Khalīl (Mālikī), al-Nawawī (Shāfiʿī) and Ibn Qudāma (Ḥanbalī) say the opposite. Emigration (no obligation, in the English): Ibn Qudāma gives the continuing duty as the view of 'the generality of the people of knowledge' (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4208\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/294</a>). Slavery ('abolished by universal consensus'): the manuals regulate enslavement as law; al-Qudūrī gives the imam's choice over captives as «<span lang=ar dir=rtl>إن شاء قتلهم وإن شاء استرقهم</span>» ('if he wishes he kills them, and if he wishes he enslaves them', <a class=\"bk\" href=\"https://shamela.ws/book/124336/222\" target=\"_blank\" rel=\"noopener\"><i>al-Mukhtaṣar</i> p. 232</a>). The caliphate ('consensus from all Muslims'): al-Nawawī and Aḥmad validate even a caliphate taken by force, though both state it with a condition (al-Nawawī, after the imam's death, <a class=\"bk\" href=\"https://shamela.ws/book/499/3975\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-ṭālibīn</i> 10/46</a>; Aḥmad, once the people have submitted to him, in <a class=\"bk\" href=\"https://shamela.ws/book/622/6691\" target=\"_blank\" rel=\"noopener\"><i>Kashshāf al-qināʿ</i> 14/203</a>; see the notes in §22). See the notes in §§8, 12, 22 and 24.</p><p>The pattern has five parts: rules stated as absolutes where the manuals say the opposite; one school offered as the Sharia; sources cut from their context; related rules left out (apostasy, words of kufr without intent); and double standards in hadith grading.</p><p>The Arabic says only <span lang=ar dir=rtl>أغلب</span> ('most'); the English raises it to 'the overwhelming majority', a stronger consensus claim that the letter never proves.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/124336/221\">al-Qudūrī, al-Mukhtaṣar pp. 231-232</a> (<a href=\"https://shamela.ws/book/124336/222\">p. 232</a>)",
+   "<a href=\"https://shamela.ws/book/14605/296\">Khalīl, al-Mukhtaṣar 1/405</a>",
+   "<a href=\"https://shamela.ws/book/11444/2766\">al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/38</a>",
+   "Ibn Qudāma, al-Mughnī <a href=\"https://shamela.ws/book/8463/4112\">9/198</a>, <a href=\"https://shamela.ws/book/8463/4135\">9/221</a>, <a href=\"https://shamela.ws/book/8463/4208\">9/294</a>",
+   "<a href=\"https://shamela.ws/book/499/3975\">al-Nawawī, Rawḍat al-ṭālibīn 10/46</a>",
+   "<a href=\"https://shamela.ws/book/622/6691\">al-Buhūtī, Kashshāf al-qināʿ 14/203</a>",
+   "The manual pages cited in the notes on §12 (slavery)"
+  ],
+  "report": "Audit A, §1 Verdict, Findings 1, 2, 3, 6, 10; Comparison T1 #5",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same majority claim (تعكس آراء أغلب علماء أهل السنة); the English inflates أغلب ('most') to 'the overwhelming majority'.",
+  "verdict_line": "Wrong in both versions; the English inflates 'most' to 'overwhelming majority'",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "overwhelming majority",
+    "fix": "majority"
+   }
+  ]
+ }
+}

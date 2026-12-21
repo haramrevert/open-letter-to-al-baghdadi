@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "ef-origin-yazidi",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s11",
+  "title": "Yazidis as Magians: no classical source; their forebears were treated as Muslims",
+  "en": [
+   "From the legal perspective of Shari’ah they are Magians"
+  ],
+  "ar": [
+   "ومن الناحية الشرعية هم مجوس"
+  ],
+  "body": "<p><b>The letter gives no source for classing the Yazidis as Magians, and none was found in the classical texts. The one classical author found to address them, Ibn Taymiyya, treats the community they grew from as Muslims with innovations.</b></p><p>Ibn Taymiyya wrote an epistle to the ʿAdawiyya, the followers of ʿAdī ibn Musāfir, from whom the Yazidi religion descends. He addresses them as Muslims: <span lang=ar dir=rtl>مِنْ أَحْمَدَ ابْنِ تَيْمِيَّة إلَى مَنْ يَصِلُ إلَيْهِ هَذَا الْكِتَابُ مِنْ الْمُسْلِمِينَ الْمُنْتَسِبِينَ إلَى السُّنَّةِ وَالْجَمَاعَةِ؛ الْمُنْتَمِينَ إلَى جَمَاعَةِ الشَّيْخِ الْعَارِفِ الْقُدْوَةِ. أَبِي الْبَرَكَاتِ عَدِيِّ بْنِ مُسَافِرٍ الْأُمَوِيِّ</span> ('to the Muslims who claim the Sunna and the Community, belonging to the group of ... ʿAdī ibn Musāfir'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/1255\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 3/363</a>. Later in the same epistle (<a class=\"bk\" href=\"https://shamela.ws/book/7289/1302\" target=\"_blank\" rel=\"noopener\">3/410</a>) he condemns their <span lang=ar dir=rtl>الْغُلُوُّ فِي يَزِيدَ</span> ('extremism about Yazīd').</p><p>The 'Yazīdiyya' of the heresiographers (al-Ashʿarī, <i>Maqālāt</i>) is a Khārijite offshoot, a different group with a similar name.</p><p><b>'Many scholars of the Pious Forebears' cannot have ruled on the Yazidis: the community grew out of ʿAdī b. Musāfir's order (d. c. 557).</b> The earliest ruling found, in the same epistle of Ibn Taymiyya, praises ʿAdī himself (<a class=\"bk\" href=\"https://shamela.ws/book/7289/1269\" target=\"_blank\" rel=\"noopener\">3/377</a>) and, in a general rule on anyone who ascribes divinity to a man such as ʿAdī, Yūnus al-Qattī, al-Ḥallāj, ʿAlī or Christ, says: <span lang=ar dir=rtl>فكل هذا شرك وضلال يستتاب صاحبه فإن تاب وإلا قتل</span> ('all this is shirk and misguidance; its holder is asked to repent, and if he repents [well], otherwise he is killed'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/1287\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 3/395</a>. That is the procedure for an individual apostate. It gives neither Magian status nor jizya.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā <a href=\"https://shamela.ws/book/7289/1255\">3/363</a>, <a href=\"https://shamela.ws/book/7289/1269\">3/377</a>, <a href=\"https://shamela.ws/book/7289/1287\">3/395</a>, <a href=\"https://shamela.ws/book/7289/1302\">3/410</a>",
+   "al-Ashʿarī, Maqālāt al-islāmiyyīn (Zarzūr ed.) <a href=\"https://shamela.ws/book/4137/109\">1/96</a>"
+  ],
+  "report": "Audit Part E, Claim 7(a)",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Unsourced in both versions",
+  "basis": "Arabic «ومن الناحية الشرعية هم مجوس» and the English 'they are Magians' make the same unsourced classification.",
+  "redline": []
+ }
+}

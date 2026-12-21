@@ -1,0 +1,53 @@
+{
+ "note": {
+  "id": "ref-an-am-6-12-dropped",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English drops the second verse the Arabic cites (6:12)",
+  "en": [
+   "Your Lord has prescribed for Himself mercy"
+  ],
+  "ar": [
+   "قُل لِّلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ"
+  ],
+  "body": "<p>The Arabic quotes two verses on God writing mercy upon himself; the English keeps only one. The Arabic cites Q 6:54 and then Q 6:12, <span lang=ar dir=rtl>قُلْ لِلَّهِ كَتَبَ عَلَىٰ نَفْسِهِ الرَّحْمَةَ</span> ('Say: To God. He has prescribed mercy for himself'). The English gives only 6:54 ('Your Lord has prescribed for Himself mercy'), and that citation is correct: 'your Lord' (<span lang=ar dir=rtl>ربكم</span>) is in 6:54, not in 6:12. The Arabic also adds that Mohammed was sent as a mercy <span lang=ar dir=rtl>وللإنس والجن</span> ('to humans and jinn').</p><p>Nothing in the argument changes. It is one of several places where the English thins out the Arabic's proof-texts.</p>",
+  "sources": [
+   "Q 6:12 and 6:54, quranjson surah_6.json"
+  ],
+  "report": "new: verified against fetched Qurʾān text and Arabic transcription p-04; Comparison T1 #8",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The Arabic cites 6:54 and 6:12; the English keeps only 6:54, which it cites correctly. An omission, not an error.",
+  "verdict_line": "English drops a verse; neither version wrong",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0283",
+   "approved_version": "M-0283.r1",
+   "apply_text": "Delete the sentence 'The Arabic also adds that Mohammed was sent as a mercy «وللإنس والجن» ...'. If kept: 'The Arabic lists both البشر and الإنس; the English merges them as \"people\" and renders الجن as \"subtle beings\".'",
+   "original_proposal": "**M-0283** (I1328, other): 'The Arabic also adds that Mohammed was sent as a mercy وللإنس والجن' implies the English lacks it; the English has 'to people, animals, plants, to the heavens and to subtle beings' (en l.43), so the jinn are rendered ('subtle beings'); only الإنس beside البشر is merged.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0284",
+   "approved_version": "M-0284.r1",
+   "apply_text": "It is one of the places where the English thins out the Arabic's proof-texts (compare note 70, where it drops 16:43).",
+   "original_proposal": "**M-0284** (I1330, other): No other instance is given in this note; the claim needs a cross-reference (e.g. notes where the English drops Arabic proof-texts) or softening.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0285",
+   "approved_version": "M-0285",
+   "apply_text": "GitHub dataset, no page link.",
+   "original_proposal": "**M-0285** (I1331, link): GitHub dataset, no page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

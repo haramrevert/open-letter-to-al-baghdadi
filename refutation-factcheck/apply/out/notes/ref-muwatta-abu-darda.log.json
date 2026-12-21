@@ -1,0 +1,37 @@
+[
+ {
+  "id": "C-200",
+  "status": "applied",
+  "detail": "Title, body and sources changed as proposed (ʿAbd al-Bāqī Kitāb al-Qurʾān no. 24, 1/211; book and no. 490 not traced). Redlines and verdict line adjusted to match: the fix now cites no. 24, and the verdict no longer asserts the wrong book."
+ },
+ {
+  "id": "M-0478",
+  "status": "applied",
+  "detail": "al-Arnaʾūṭ grading marked as from the dataset, not seen on a page; al-Albānī grading tied to the linked pages."
+ },
+ {
+  "id": "M-0479",
+  "status": "applied",
+  "detail": "English added for the Jāmiʿ al-uṣūl quote."
+ },
+ {
+  "id": "M-0480",
+  "status": "applied",
+  "detail": "al-Tirmidhī's mursal remark linked to its page (Shākir ed. 5/459, verified)."
+ },
+ {
+  "id": "M-0481",
+  "status": "applied",
+  "detail": "English added for هذا حديث صحيح الإسناد."
+ },
+ {
+  "id": "M-0482",
+  "status": "applied",
+  "detail": "Dataset reference replaced by the Muwaṭṭaʾ page link."
+ },
+ {
+  "id": "M-0483",
+  "status": "applied",
+  "detail": "Dataset reference replaced by al-Tirmidhī and Ibn Mājah page links."
+ }
+]

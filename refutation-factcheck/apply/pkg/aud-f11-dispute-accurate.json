@@ -1,0 +1,55 @@
+{
+ "note": {
+  "id": "aud-f11-dispute-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s20",
+  "title": "Scholars do disagree on graves; disinterment is a separate question",
+  "en": [
+   "Scholars disagree on the subject of graves."
+  ],
+  "ar": [
+   "وموضوع القبور موضوع خلاف بين العلماء"
+  ],
+  "body": "<p><b>Accurate, and to the letter's credit it says so.</b> The letter concedes that the question of graves is disputed instead of claiming consensus. It is also right that disinterring remains is a separate question from demolishing what is built over graves.</p><p>Al-Shāfiʿī's report that the jurists did not object to governors demolishing grave structures in Mecca (<a class=\"bk\" href=\"https://shamela.ws/book/1655/301\" target=\"_blank\" rel=\"noopener\"><i>al-Umm</i> 1/316</a>) concerns buildings. It does not concern disinterment, and it does not single out the graves of prophets or Companions. The problems lie in the letter's use of Q 18:21 and of the room burial (see the notes beside them).</p>",
+  "sources": [
+   "al-Shāfiʿī, al-Umm 1/316 (shamela.ws/book/1655/301)"
+  ],
+  "report": "Audit A, Finding 11 ('Scope')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Checked in both versions and found accurate.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0929",
+   "approved_version": "M-0929.r1",
+   "apply_text": "On the same page al-Shāfiʿī cites ʿĀʾisha, through Mālik without a chain (بلغه): كسر عظم الميت ككسر عظم الحي, and glosses it تعني في المأثم ('she means in sin'). He adds وإن أخرجت عظام ميت أحببت أن تعاد فتدفن ('if a dead man's bones are brought out, I would like them returned and buried'), al-Umm 1/316. These are his rulings on Muslims' graves.",
+   "original_proposal": "**M-0929** (I3817, application): The same al-Umm page (1/316, https://shamela.ws/book/1655/301) supports the letter's separation more strongly than the note shows: ʿĀʾisha 'كسر عظم الميت ككسر عظم الحي', with al-Shāfiʿī: 'تعني في المأثم، وإن أخرجت عظام ميت أحببت أن تعاد فتدفن', and 'أحب لو ترك الموتى حتى يبلوا'.",
+   "evidence": [
+    {
+     "text": "أخبرنا مالك أنه بلغه عن عائشة أنها قالت «كسر عظم الميت ككسر عظم الحي» (قال الشافعي) : تعني في المأثم، وإن أخرجت عظام ميت أحببت أن تعاد فتدفن",
+     "url": "https://shamela.ws/book/1655/301"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0930",
+   "approved_version": "M-0930.r1",
+   "apply_text": "As the auto-fix, then add: 'These are rules for Muslims' own burial ground; they protect no non-Muslim grave or shrine (see note 36: al-Bukhari 428, 3020, 4355).'",
+   "original_proposal": "**M-0930** (I3818, application): al-Shāfiʿī's own ruling on building over graves on that page is preference language: 'أحب أن لا يبنى ولا يجصص' (I prefer that it not be built on or plastered), with the Ṭāwūs mursal. His report of the governors' demolitions concerns graves in land not owned by the dead.",
+   "evidence": [
+    {
+     "text": "C-116.r1 (approved-before.md): that limit concerns Muslims' own burial ground; al-Bukhari 428 «أمر النبي بقبور المشركين فنبشت»",
+     "url": "https://shamela.ws/book/1655/301"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

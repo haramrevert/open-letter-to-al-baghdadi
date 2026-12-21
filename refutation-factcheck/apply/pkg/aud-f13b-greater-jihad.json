@@ -1,0 +1,117 @@
+{
+ "note": {
+  "id": "aud-f13b-greater-jihad",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s8",
+  "title": "'Greater jihad' report: weakness conceded, argument still built on it",
+  "en": [
+   "We have returned from the lesser jihad to the greater jihad",
+   "If you say that this Hadith is weak or apocryphal",
+   "Tarikh Baghdad, (Vol. 3, p. 523)"
+  ],
+  "ar": [
+   "رجعنا من الجهاد الأصغر إلى الجهاد الأكبر",
+   "فإن قلتم بأن هذا الحديث ضعيف أو موضوع",
+   "تاريخ بغداد (٣/ ٥٢٣)"
+  ],
+  "body": "<p><b>The letter concedes that the report may be weak, but it still opens its argument with it, in wording neither of its sources has.</b> Al-Bayhaqī, the letter's first source, grades it straight after giving it: <span lang=ar dir=rtl>هذا إسناد ضعيف</span> ('this chain is weak'), <a class=\"bk\" href=\"https://shamela.ws/book/13025/387\" target=\"_blank\" rel=\"noopener\"><i>al-Zuhd al-kabīr</i> no. 373</a>. Ibn Taymiyya: <span lang=ar dir=rtl>فلا أصل له ولم يروه أحد من أهل المعرفة بأقوال النبي</span> ('it has no basis, and none of those who know the sayings of the Prophet has transmitted it'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/5542\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 11/197</a>. What he rejects is the report, not striving against the self. A line earlier in the same passage he quotes as Mohammed's words <span lang=ar dir=rtl>والمجاهد من جاهد نفسه في ذات الله</span> ('and the mujāhid is the one who strives against his own self for God'), and he goes on to rank fighting the unbelievers as <span lang=ar dir=rtl>أفضل ما تطوع به الإنسان</span> ('the best voluntary work a person can do').</p><p>Both sources read <span lang=ar dir=rtl>قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر</span> ('a most welcome return: you have come from the lesser jihad to the greater jihad'), not 'We have returned'. In al-Khaṭīb's <i>Taʾrīkh Baghdād</i> the report is at <a class=\"bk\" href=\"https://shamela.ws/book/736/8884\" target=\"_blank\" rel=\"noopener\">13/523</a>, not 3/523.</p><p>Compare the treatment of 'sent with the sword' (fn. 3): a report graded good or sound by three critics is dismissed in one line. The letter's fallback, Q 25:52, is about striving against the unbelievers with the Qurʾān in al-Ṭabarī, not about the ego (see the note there).</p><p>Al-ʿAjlūnī quotes Ibn Ḥajar's attribution of the words to a Successor, not to Mohammed: <span lang=ar dir=rtl>قال الحافظ ابن حجر في تسديد القوس: هو مشهور على الألسنة وهو من كلام إبراهيم بن عيلة</span> ('Ibn Ḥajar said in <i>Tasdīd al-qaws</i>: it is commonly repeated, and it is from the words of Ibrāhīm b. [Abī] ʿAbla'). He calls the letter's wording a popular abridgement: <span lang=ar dir=rtl>والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار</span>, <a class=\"bk\" href=\"https://shamela.ws/book/9576/503\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i> no. 1362, 1/486</a>. No grading of it as sound was found.</p>",
+  "sources": [
+   "al-Bayhaqī, al-Zuhd al-kabīr no. 373 (ed. ʿĀmir Aḥmad Ḥaydar; OpenITI 0458Bayhaqi.ZuhdKabir.Shamela0013025)",
+   "al-Khaṭīb al-Baghdādī, Taʾrīkh Baghdād 13/523 (Dār al-Kutub al-ʿIlmiyya; OpenITI JK000885)",
+   "al-ʿIrāqī, al-Mughnī ʿan ḥaml al-asfār p. 882 (shamela.ws/book/21550/2665)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 11/197 (shamela.ws/book/7289/5542)",
+   "al-ʿAjlūnī, Kashf al-khafāʾ no. 1362, 1/486 (Shamela 9576), quoting Ibn Ḥajar and al-ʿIrāqī"
+  ],
+  "report": "Audit A, Finding 13(b); ref_table s8 fn16 (new: verified in OpenITI)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same wording (رجعنا من الجهاد الأصغر إلى الجهاد الأكبر) and the same wrong volume: تاريخ بغداد (٣/ ٥٢٣).",
+  "verdict_line": "Wrong in both versions; Taʾrīkh Baghdād is vol. 13, not 3",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "(Vol. 3, p. 523)",
+    "fix": "(Vol. 13, p. 523)"
+   },
+   {
+    "lang": "ar",
+    "strike": "٣/ ٥٢٣",
+    "fix": "١٣/ ٥٢٣"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-194",
+   "approved_version": "C-194",
+   "apply_text": "· severity 1 · application · note 88 (aud-f13b-greater-jihad), first paragraph  \n*Items: I1929*\n\n- **Problem:** Ibn Taymiyya quotes as Mohammed's words «والمجاهد من جاهد نفسه في ذات الله» just before rejecting the 'greater jihad' report (Majmūʿ 11/197, https://shamela.ws/book/7289/5542). So striving against the self called jihad has a text he accepts; the letter chose the weakest text for it. The note states the facts but not this conclusion, which is fair to the letter. Lowered to severity 1: an added point, not an error.\n- **Now:** What he rejects is the report, not striving against the self.\n- **Proposed:** What he rejects is the report, not striving against the self. (At the end of that paragraph add:) So the idea has a sounder basis; the letter chose the weakest text for it.",
+   "original_proposal": "**C-194** · severity 1 · application · note 88 (aud-f13b-greater-jihad), first paragraph  \n*Items: I1929*\n\n- **Problem:** Ibn Taymiyya quotes as Mohammed's words «والمجاهد من جاهد نفسه في ذات الله» just before rejecting the 'greater jihad' report (Majmūʿ 11/197, https://shamela.ws/book/7289/5542). So striving against the self called jihad has a text he accepts; the letter chose the weakest text for it. The note states the facts but not this conclusion, which is fair to the letter. Lowered to severity 1: an added point, not an error.\n- **Now:** What he rejects is the report, not striving against the self.\n- **Proposed:** What he rejects is the report, not striving against the self. (At the end of that paragraph add:) So the idea has a sounder basis; the letter chose the weakest text for it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-195",
+   "approved_version": "C-195",
+   "apply_text": "· severity 1 · link · note 88 (aud-f13b-greater-jihad), Taʾrīkh Baghdād reference  \n*Items: I1934*\n\n- **Problem:** The note prints 13/523 (Dār al-Kutub al-ʿIlmiyya), but the link https://shamela.ws/book/736/8884 opens ed. Bashshār ʿAwwād, titled «ج15 - ص685», so the reader sees a different volume and page.\n- **Now:** In al-Khaṭīb's Taʾrīkh Baghdād the report is at 13/523, not 3/523.\n- **Proposed:** In al-Khaṭīb's Taʾrīkh Baghdād the report is at 13/523 (Dār al-Kutub al-ʿIlmiyya) = 15/685 (ed. Bashshār ʿAwwād, linked), not 3/523.",
+   "original_proposal": "**C-195** · severity 1 · link · note 88 (aud-f13b-greater-jihad), Taʾrīkh Baghdād reference  \n*Items: I1934*\n\n- **Problem:** The note prints 13/523 (Dār al-Kutub al-ʿIlmiyya), but the link https://shamela.ws/book/736/8884 opens ed. Bashshār ʿAwwād, titled «ج15 - ص685», so the reader sees a different volume and page.\n- **Now:** In al-Khaṭīb's Taʾrīkh Baghdād the report is at 13/523, not 3/523.\n- **Proposed:** In al-Khaṭīb's Taʾrīkh Baghdād the report is at 13/523 (Dār al-Kutub al-ʿIlmiyya) = 15/685 (ed. Bashshār ʿAwwād, linked), not 3/523.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0448",
+   "approved_version": "M-0448",
+   "apply_text": "al-Khaṭīb's wording adds «وقدمتم» («قدمتم خير مقدم وقدمتم من الجهاد الأصغر...»); 'Both sources read' is loose.",
+   "original_proposal": "**M-0448** (I1932, other): al-Khaṭīb's wording adds «وقدمتم» («قدمتم خير مقدم وقدمتم من الجهاد الأصغر...»); 'Both sources read' is loose.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0449",
+   "approved_version": "M-0449",
+   "apply_text": "Page reads «إبراهيم بن عيلة» (Kashf al-khafāʾ 1/486, https://shamela.ws/book/9576/503); the note's 'Ibrāhīm b. [Abī] ʿAbla' is an editorial correction that should be marked as such.",
+   "original_proposal": "**M-0449** (I1940, translation): Page reads «إبراهيم بن عيلة» (Kashf al-khafāʾ 1/486, https://shamela.ws/book/9576/503); the note's 'Ibrāhīm b. [Abī] ʿAbla' is an editorial correction that should be marked as such.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0450",
+   "approved_version": "M-0450.r1",
+   "apply_text": "'The entry then says (closing with «انتهى», so possibly still quoting): «والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار» ('what is commonly said is \"we have returned from the lesser jihad to the greater jihad\", without the rest, which is an abridgement'), Kashf al-khafāʾ no. 1362, 1/486.'",
+   "original_proposal": "**M-0450** (I1941, speaker): The 'abridgement' sentence ends «انتهى», so al-ʿAjlūnī is probably closing a quotation, not speaking in his own voice. Page: https://shamela.ws/book/9576/503. No English given for the quote.",
+   "evidence": [
+    {
+     "text": "مجاهدة العبد هواه ، انتهى. والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار، انتهى",
+     "url": "https://shamela.ws/book/9576/503"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0451",
+   "approved_version": "M-0451",
+   "apply_text": "Sources line gives OpenITI only.",
+   "original_proposal": "**M-0451** (I1943, link): Sources line gives OpenITI only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0452",
+   "approved_version": "M-0452",
+   "apply_text": "al-ʿIrāqī is listed in Sources but not used in the body; he reports Bayhaqī's verdict as «فيه ضعف» while Bayhaqī has «هذا إسناد ضعيف».",
+   "original_proposal": "**M-0452** (I1945, consistency): al-ʿIrāqī is listed in Sources but not used in the body; he reports Bayhaqī's verdict as «فيه ضعف» while Bayhaqī has «هذا إسناد ضعيف».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0453",
+   "approved_version": "M-0453",
+   "apply_text": "No link in Sources line.",
+   "original_proposal": "**M-0453** (I1947, link): No link in Sources line.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "C-321",
+  "status": "applied",
+  "detail": "al-Tirmidhī's own words (ورواية وكيع أصح; Yazīd b. Ziyād al-Dimashqī weak) quoted from no. 1424 (linked); the Muntaqā summary no longer credited to al-Tirmidhī."
+ },
+ {
+  "id": "C-322",
+  "status": "applied",
+  "detail": "al-Ḥākim's grading and al-Dhahabī's answer (al-Nasāʾī: شامي متروك) added, credited to the editor of Nayl 13/270."
+ },
+ {
+  "id": "C-323",
+  "status": "applied",
+  "detail": "Narrator named Yazīd b. Ziyād al-Dimashqī, with al-Shawkānī's misnaming as Ibn Abī Ziyād noted."
+ },
+ {
+  "id": "C-324",
+  "status": "applied",
+  "detail": "Lexical sense (Lisān 13/504, الالتباس, verified page) separated from the legal term; Mawsūʿa marked as a modern fiqh encyclopedia."
+ },
+ {
+  "id": "M-0910",
+  "status": "applied",
+  "detail": "Ibn Masʿūd's report text added; al-Bukhārī's منكر الحديث also noted for al-Mukhtār b. Nāfiʿ (ʿAlī's route). Checked on the page: Nayl applies it to both, so no conflict with C-323."
+ },
+ {
+  "id": "M-0911.r1",
+  "status": "applied",
+  "detail": "Rishdīn sentence replaced with the revised wording (Rishdīn ibn Saʿd per the editor; al-Bayhaqī via al-Shawkānī; Nuʿaym no. 573)."
+ },
+ {
+  "id": "M-0912.r1",
+  "status": "conflict",
+  "detail": "Qalʿajī sentence dropped (no page). Its 'In the modern Kuwaiti fiqh encyclopedia a shubha is' overlaps C-324's rewrite of the same phrase; merged: C-324's lexicon sentence first, then 'In the modern Kuwaiti fiqh encyclopedia:' before the quote."
+ }
+]

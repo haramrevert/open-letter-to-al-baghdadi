@@ -1,0 +1,58 @@
+{
+ "note": {
+  "id": "rec-onrecord-captives",
+  "cat": "onrecord",
+  "severity": 3,
+  "section": "s8",
+  "title": "Killing captives: the Saudi committee and the Kuwaiti encyclopedia keep it",
+  "en": [
+   "As for killing prisoners, it is forbidden in Islamic Law."
+  ],
+  "ar": [
+   "أما بالنسبة لقتل الأسرى فهو حرام"
+  ],
+  "body": "<p><b>The two state fatwa references that cover all four schools list killing among the imam's lawful options for adult male captives, and one of them claims a consensus for it.</b></p><p><b>The Permanent Committee</b> (al-Lajna al-Dāʾima), Saudi Arabia's highest standing fatwa body, fatwa 515 Q3, signed by ʿAbdallāh al-Manīʿ, ʿAbdallāh ibn Ghudayyān and the deputy chair ʿAbd al-Razzāq ʿAfīfī, <a class=\"bk\" href=\"https://shamela.ws/book/8381/12550\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā al-Lajna al-Dāʾima, first collection</i> 16/572 to 573</a>. Al-Manīʿ, a founding member of the Council of Senior Scholars, did not sign the letter. After Mohammed's wars and those of the early caliphs, <span lang=ar dir=rtl>بل جرى العمل في الأسرى بعده على ما كان عليه في زمنه بإجماع الأئمة</span> (\"the practice regarding captives after him continued as in his time, by the consensus of the imams\"). <span lang=ar dir=rtl>فإن وجدت اليوم حروب شرعية بين المسلمين والكفار</span> (\"if legitimate wars exist today between Muslims and unbelievers\"), <span lang=ar dir=rtl>فلإمام المسلمين الحكم فيمن أسر منهم بالمن، أو الفداء، أو القتل، أو الاسترقاق</span> (\"the Muslims' imam rules on their captives by release, ransom, killing or enslavement\").</p><p><i>al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya</i>, the Kuwaiti Ministry of Awqaf's committee reference work across the four schools, s.v. <i>asrā</i>, <a class=\"bk\" href=\"https://shamela.ws/book/11430/2396\" target=\"_blank\" rel=\"noopener\">4/200 to 201</a>: the imam chooses for adult male captives <span lang=ar dir=rtl>بين قتلهم، أو استرقاقهم، أو المن عليهم، أو مفاداتهم</span> (\"between killing them, enslaving them, releasing them or ransoming them\"); the Ḥanafīs restrict the choice <span lang=ar dir=rtl>على ثلاثة أمور فقط: القتل، والاسترقاق، والمن عليهم بجعلهم أهل ذمة</span> (\"to three things only: killing, enslavement, and releasing them as dhimmīs\"). Killing is in every list.</p><p>The committee's 'consensus of the imams' is its own claim: al-Ṭabarī records an early view that killing a captive is not permitted, with Ibn ʿUmar's refusal before al-Ḥajjāj, and rejects it (<a class=\"bk\" href=\"https://shamela.ws/book/7798/14244\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 21/185</a>, <a class=\"bk\" href=\"https://shamela.ws/book/7798/14246\" target=\"_blank\" rel=\"noopener\">21/187</a>; see the note on the origin of this view). The classical manuals, Ibn Qudāma's list of precedents and al-Jaṣṣāṣ's claim of agreement are quoted in the notes on this sentence and on \"not a single regular soldier\".</p>",
+  "sources": [
+   "Permanent Committee, fatwa 515 Q3, Fatāwā al-Lajna al-Dāʾima, first collection 16/572–573 (https://shamela.ws/book/8381/12549; https://shamela.ws/book/8381/12550)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 4/200–201, s.v. asrā (https://shamela.ws/book/11430/2395; https://shamela.ws/book/11430/2396)"
+  ],
+  "report": "Refusals report §4a no. 1 (fatwa 515) and no. 7 (asrā), point 8 captives; quotes re-read on the pages Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic says the same without qualification (أما بالنسبة لقتل الأسرى فهو حرام), as the English does."
+ },
+ "changes": [
+  {
+   "id": "M-0582",
+   "approved_version": "M-0582.r1",
+   "apply_text": "Two modern state references, Saudi Arabia's standing fatwa committee and Kuwait's encyclopedia of the four schools, list killing among the imam's lawful options for adult male captives, and the committee claims a consensus for it.",
+   "original_proposal": "**M-0582** (I2453, application): The Saudi committee is a fatwa body, not a reference work covering the four schools; the description fits only the Mawsūʿa.",
+   "evidence": [
+    {
+     "text": "Note 109 lead sentence on the page; fatwa 515 Q3",
+     "url": "https://shamela.ws/book/8381/12550"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0583",
+   "approved_version": "M-0583",
+   "apply_text": "Al-Manīʿ's 'founding member of the Council of Senior Scholars' is taken from the appendix, not checked on a page here.",
+   "original_proposal": "**M-0583** (I2455, other): Al-Manīʿ's 'founding member of the Council of Senior Scholars' is taken from the appendix, not checked on a page here.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0584",
+   "approved_version": "M-0584",
+   "apply_text": "Quotation has no link in the body.",
+   "original_proposal": "**M-0584** (I2456, link): Quotation has no link in the body.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

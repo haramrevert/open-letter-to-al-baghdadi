@@ -1,0 +1,122 @@
+[
+ {
+  "id": "M-0544",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The fix cites only Ibn Qudama's permission and drops the limits he puts on it on the next page. C-051.r1 (approved, note 16) already sets out those limits: a truce only in the Muslims' interest and never without a fixed term, so that it does not suspend jihad. Without them the fix softens the owner's thesis that jihad al-talab binds the ruler. Also rule 8: the translation should say 'Mohammed', not 'the Prophet'.",
+  "fix": "A ruler's power to make a truce is in the manuals, but it is fenced. Ibn Qudāma allows the yearly campaign to be left by a truce for weakness or benefit: «فَيَجُوزُ تَرْكُهُ بِهُدْنَةٍ، فَإِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ صَالَحَ قُرَيْشًا عَشْرَ سِنِينَ» ('it may be left by a truce, for Mohammed made peace with Quraysh for ten years'), al-Mughnī 9/198 (shamela.ws/book/8463/4112). He allows it only «للنظر للمسلمين» ('in the Muslims' interest'), and never open-ended: «لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية» ('a truce without a fixed term is not permitted, because it leads to abandoning jihad altogether'), 9/297 (shamela.ws/book/8463/4211); see note 16. The letter also cites Ḥudaybiya for it.",
+  "evidence": [
+   {
+    "text": "ولا يجوز ذلك إلا للنظر للمسلمين ... فإنه لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية",
+    "url": "https://shamela.ws/book/8463/4211"
+   },
+   {
+    "text": "C-051.r1: Ibn Qudāma allows a truce only «للنظر للمسلمين» and «لا تجوز المهادنة مطلقا من غير تقدير مدة» (al-Mughnī 9/297)",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-0741",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "M-0740.r1 (approved) sorts the evidence on ṣāghirūn and puts soft readings in list F as non-binding opinion, set against the lexicon and tafsir glosses and ʿUmar's orders. The fix calls Riḍā 'a modern precedent for the soft reading' but does not label it as opinion (rule 1), and it does not say that the evidence already on the page outweighs it.",
+  "fix": "Opinion (modern, non-binding): the soft reading has a modern precedent in Rashīd Riḍā (d. 1935), Tafsīr al-Manār 10/255. He glosses «عن يد» as «أي قدرة وسعة، فلا يظلمون ويرهقون» ('i.e. from means and ability, so they are not wronged or overburdened') and ṣaghār as «خضد شوكتهم، والخضوع لسيادتكم وحكمكم» ('breaking their power, and submission to your sovereignty and rule'). Even this reading does not give 'readily', and it is set against the glosses of al-Ṭabarī and Ibn Kathīr ('abased, contemptible') and ʿUmar's orders to his governors, which make ṣaghār a visible humiliation (see the 9:29 note).",
+  "evidence": [
+   {
+    "text": "M-0740.r1: 9:29 صاغرون = humiliated; F (opinions, non-binding): Ibn al-Qayyim's and al-Ṭabarī's third view",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   },
+   {
+    "text": "والثاني لكم، وهو الصغار المراد به خضد شوكتهم، والخضوع لسيادتكم وحكمكم",
+    "url": "https://shamela.ws/book/12304/4125"
+   }
+  ]
+ },
+ {
+  "id": "M-0928",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The fix credits the letter without limit ('right that blowing up graves and disinterring remains is a separate question'). Rule 4 and C-116.r1 (approved, note 36) say grave sanctity is a Muslim privilege: Mohammed had the polytheists' graves dug up (al-Bukhārī 428), and al-ʿAynī gives the reason, that they have no sanctity. The credit holds only for Muslim graves, which here means the prophets' and Companions' graves the letter is about.",
+  "fix": "Replace 'Part D2 adds that ... not a grave.' with: 'The levelling hadiths in Muslim carry no exemption for prophets or Companions, and Q 2:125 concerns a stone or the sanctuary, not a grave, so it is a weak analogy for shrines. For Muslim graves, such as those of the prophets and Companions in this section, the letter is right that blowing up a grave and disinterring the remains is a separate question from removing structures over it. That sanctity does not extend to non-Muslim graves: Mohammed had the polytheists' graves dug up (al-Bukhārī 428; see note 36).' Also delete 'Part D2 adds that' in the §23 reading.",
+  "evidence": [
+   {
+    "text": "C-116.r1: «أمر النبي بقبور المشركين فنبشت», al-Bukhārī 428; al-ʿAynī: «جواز نبش قبور المشركين لأنه لا حرمة لهم ... لأن حرمة المسلم لا تزول حيا وميتا»",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-0837",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The second half of the fix ('remove the other corrected 19/20 Dec 2026 remarks too') contradicts M-0588 in the same batch, which keeps dated notices where a verdict changed. Note 39's 'Corrected 19 Dec 2026' records the approved change of verdict in C-122.r1, so it should stay.",
+  "fix": "Delete this escaped entry and its '(corrected 20 Dec 2026 ...)' remark; keep the plain entry 'Abū Dāwūd, al-Sunan no. 2682, 3/58-59 (shamela.ws/book/1726/3669)'. Remove the other 'corrected' remarks where they only record a page or link fix; keep the dated notices that record a change of verdict or claim (e.g. note 39), as in M-0588.",
+  "evidence": [
+   {
+    "text": "C-122.r1: sinful ruler, note 39 verdict changed (deposition is a live view; the letter's 'agreed' fails)",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-1209",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "The row fix is right (note 211: both versions give 8:75 for 8:72), but it changes a Qur'an row from correct to wrong. That breaks the approved count in C-377.r1 ('Of the 89 Qur'an references, 88 are correct; the one slip is Al-Anbiya'). The count has to be rebuilt from the table, as C-377.r1 requires.",
+  "fix": "Row: 'where: s23 fn56 | result: wrong | note: Mafātīḥ 15/515 is on Q 8:72, not 8:75; the Arabic gives the same verse (note 211)'. Then recount as in M-1224: Qur'an 89 references, 87 correct, 2 wrong (Al-Anbiya and 8:75), and update the summary line and the count note.",
+  "evidence": [
+   {
+    "text": "C-377.r1: 'Of the 89 Qur'an references, 88 are correct; the one slip is Al-Anbiya 22:107'",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-1222",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "'Wrong verse' here would count the same 8:75 slip twice: once in the Q 8:75 row (M-1209) and again in this page row. The page reference itself (15/515) is correct. The C-377.r1 count rests on one result per reference.",
+  "fix": "Row: 'result: correct | note: page 15/515 holds the passage; it is on Q 8:72, and the wrong verse number is counted in the Q 8:75 row (note 211)'.",
+  "evidence": [
+   {
+    "text": "C-377.r1: count rebuilt from the citation table, one result per reference",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-1218",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "'Found' is not one of the table's three results (correct, wrong, not reached), and C-377.r1 counts by those three. Page 9/90 has still not been seen in the letter's edition: note 105 only says the report is on 'the page the letter cites as 9/90', in the ʿIlmiyya edition at 9/153.",
+  "fix": "Row: 'result: not reached | note: page 9/90 not seen in the letter's edition; the report is at ʿIlmiyya 9/153 nos. 18150–18151, and al-Marwazī no. 21 is found (note 105)'.",
+  "evidence": [
+   {
+    "text": "C-377.r1: 133 correct, 8 wrong, 10 not reached",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-1224",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "Updating the rows is right, but the fix leaves out the step C-377.r1 requires: the count must be rebuilt from the table. Otherwise the summary line ('151 references: 133 correct, 8 wrong, 10 not reached') and the count note contradict the rows. This changes an owner-approved figure.",
+  "fix": "Update the rows as proposed: 6/498 (M-1217), 15/515 (M-1222, correct), 18/412 (M-1223), al-Qurṭubī 8/110 and al-Ḥākim 2/342 become correct; 9/90 stays not reached (M-1218); Q 8:75 becomes wrong (M-1209). Then recount from the table, as in C-377.r1. If the table otherwise stands, the figures become: 151 references, 137 correct, 9 wrong, 5 not reached; Qur'an 89 (87 correct, 2 wrong); hadith and book 62 (50 correct, 7 wrong, 5 not reached). Update the summary line, the count note and the executive summary wherever 133/8/10 appears. The method sentence then stays true for the 5 rows left.",
+  "evidence": [
+   {
+    "text": "C-377.r1: 'The citation table checks 151 references: 133 are correct, 8 are wrong and 10 could not be reached.'",
+    "url": "/mnt/project-files/refutation-factcheck/work/minor-triage/approved-before.md"
+   }
+  ]
+ },
+ {
+  "id": "M-1225",
+  "old_v": "revise",
+  "new_v": "revise",
+  "why": "Same as M-1224 (duplicate): the recount required by C-377.r1 is missing.",
+  "fix": "Apply the M-1224 fix once.",
+  "evidence": []
+ }
+]

@@ -1,0 +1,896 @@
+[
+ {
+  "id": "C-286",
+  "v": "revise",
+  "why": "Correct: Shafiq's Arabic translation (1892) predates ʿAbduh's 1906 statement, and the tabular date of 16 Dhu al-Qaʿda 1323 is 12 Jan 1906, so 'January 1906' is safe. Read on the OpenITI text: the translator's preface says it was first printed in 1892 and the quoted sentence is there. The fix needs the quote and link (rule 7) and should mark the book as modern (rule 5).",
+  "fix": "It appears in Arabic in Aḥmad Shafīq's al-Riqq fī al-Islām (modern: written in French in 1891 against Cardinal Lavigerie's anti-slavery campaign, Arabic translation by Aḥmad Zakī first printed 1892): لم تأمر الديانة الإسلامية بإلغاء الاسترقاق مرة واحدة ... فعملت على إنضاب منبعه ('the Islamic religion did not order slavery abolished at one stroke ... it worked to dry up its source'), https://archive.org/details/wuquf-openiti-1352ahmadzaki.riqqfiislam-cdafb5f87fee; and in a statement of ʿAbduh's reported by al-Kawākibī (d. 1902) and printed in al-Manār in January 1906, | 16 Dhū al-Qaʿda 1323 / January 1906",
+  "evidence": [
+   {
+    "text": "مقدمة الطبعة الثانية: «طبعت هذه الترجمة أول مرة سنة 1892»; text: «لم تأمر الديانة الإسلامية بإلغاء الاسترقاق مرة واحدة ... فعملت على إنضاب منبعه»",
+    "url": "https://archive.org/details/wuquf-openiti-1352ahmadzaki.riqqfiislam-cdafb5f87fee"
+   }
+  ]
+ },
+ {
+  "id": "C-287",
+  "v": "ok",
+  "why": "Quote read on the page; restoring 'and wants its sources uprooted' keeps the modern author's full claim (al-Zuhayli is modern; the note should keep him labelled so, as M-0785.r1 does for the Mawsuʿa).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Zuhayli 3/2020: «أن الإسلام لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه، ويرغب في استئصال موارده»",
+    "url": "https://shamela.ws/book/384/1953"
+   }
+  ]
+ },
+ {
+  "id": "C-288",
+  "v": "revise",
+  "why": "Right that Zad 5/60-61 shows an unabrogated option, not an 'aim'. The fix should quote Ibn al-Qayyim and the Ibn ʿAbbas athar he endorses, and keep his own limit on the same page ('he did not enslave an adult man'), so nothing is cut (rule 9).",
+  "fix": "The classical works treat enslavement of captives as a standing, unabrogated option. Ibn al-Qayyim: وهذه أحكام لم ينسخ منها شيء، بل يخير الإمام فيها بحسب المصلحة ('none of these rulings was abrogated; the imam chooses among them as the interest requires'), and he cites Ibn ʿAbbās, خير رسول الله في الأسرى بين الفداء والمن والقتل والاستعباد ('Mohammed was given the choice over captives between ransom, release, killing and enslavement'), adding وهذا هو الحق الذي لا قول سواه ('this is the truth, beside which there is no other view'), Zād al-maʿād 5/60-61. He also notes that the known report is that Mohammed did not enslave an adult man (ولكن المعروف أنه لم يسترق رجلا بالغا, 5/60). No classical text read describes enslavement as a rule meant to be phased out.",
+  "evidence": [
+   {
+    "text": "Zad 5/60: «وهذه أحكام لم ينسخ منها شيء، بل يخير الإمام فيها بحسب المصلحة»; «ولكن المعروف أنه لم يسترق رجلا بالغا»",
+    "url": "https://shamela.ws/book/21713/1948"
+   },
+   {
+    "text": "Zad 5/61: «خير رسول الله ﷺ في الأسرى بين الفداء والمن والقتل والاستعباد، يفعل ما شاء، وهذا هو الحق الذي لا قول سواه»",
+    "url": "https://shamela.ws/book/21713/1949"
+   }
+  ]
+ },
+ {
+  "id": "C-289",
+  "v": "ok",
+  "why": "Muslim 1755 read on the page; the Sahih outranks Ibn Kathir's unchained summary, and either way she was not freed. Ibn al-Qayyim, Zad 5/60, confirms the ransom version.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muslim 1755: «فبعث بها رسول الله ... إلى أهل مكة. ففدى بها ناسا من المسلمين، كانوا أسروا بمكة»",
+    "url": "https://shamela.ws/book/1727/4513"
+   },
+   {
+    "text": "Zad 5/60: «وفدى رجالا من المسلمين بامرأة من السبي، استوهبها من سلمة بن الأكوع»",
+    "url": "https://shamela.ws/book/21713/1948"
+   }
+  ]
+ },
+ {
+  "id": "C-290",
+  "v": "ok",
+  "why": "Ibn Hajar's line read on the page; giving the best defence and its gap is the page's standard.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 5/360: «وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه»",
+    "url": "https://shamela.ws/book/1673/3142"
+   }
+  ]
+ },
+ {
+  "id": "C-291",
+  "v": "raise",
+  "why": "Lowers a 'central' (severity 3) verdict to 2 and replaces 'different acts' with 'narrows'. The lexical ground holds: Lisan 14/367 has Ibn al-Aʿrabi's 'saba: to own; saba: to enjoy one's slave girl all her youth'. It is also consistent with C-292.r1 (captives were lawful after one cycle). Recommend accepting; raised only because it weakens a page verdict.",
+  "fix": "As proposed: 'The English narrows the Arabic.' plus the Lisan 14/367 sentence; 'Wrong in the English only' stays; severity 3 -> 2. Keep C-292.r1's Awtas text unchanged in the same note.",
+  "evidence": [
+   {
+    "text": "Lisan 14/367: «ابن الأعرابي: سبى غير مهموز إذا ملك، وسبى إذا تمتع بجاريته شبابها كله»",
+    "url": "https://shamela.ws/book/1687/7491"
+   }
+  ]
+ },
+ {
+  "id": "C-293",
+  "v": "ok",
+  "why": "Fatwa 515 read on the page: lawful war today means enslavement is allowed; without one it may not be started; no mention of treaties. This matches the on-record notes and does not soften the slavery point.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lajna 16/573: «فإن وجدت اليوم حروب شرعية ... فلإمام المسلمين الحكم ... بالمن، أو الفداء، أو القتل، أو الاسترقاق ... وإن لم توجد حروب شرعية فلا يجوز إنشاء استرقاق وابتداؤه»",
+    "url": "https://shamela.ws/book/8381/12550"
+   }
+  ]
+ },
+ {
+  "id": "C-294",
+  "v": "ok",
+  "why": "al-Bidaya (al-Saʿada) 5/284 read: the sentence with «فلعله» and «أعتق من أعتق من إمائه» is there. Fixes a page number and an internal contradiction.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bidaya 5/284: «فلعله ﵇ تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده»",
+    "url": "https://shamela.ws/book/23708/1697"
+   }
+  ]
+ },
+ {
+  "id": "C-295",
+  "v": "revise",
+  "why": "Points (1) and (2) are right, and (1) matches M-0842.r1 ('a weak minority dating stated as known'). Point (3) gives up too much: 'four of the five' is sourceable. 10:99 and 18:29 are in suras that Zad al-masir records as Meccan, and none of the Medinan verses it reports for them is 10:99 or 18:29 (Yunus: 10:40, 10:58-59, 10:94-96; al-Kahf: 18:1-8, 18:28, 18:107-108).",
+  "fix": "The English 'not a single Companion' is met by one report graded good of a woman disciplining people in the market, though not of patrols; the Arabic claims only that none is known (لا يعهد). Four of the five verses cited against coercion are Meccan: 88:22 and 109:6 (Zād al-masīr 4/434, 4/499), 10:99 and 18:29 (Yūnus and al-Kahf are Meccan; none of the Medinan verses reported in them is 10:99 or 18:29, Zād al-masīr 2/314, 3/63), | the only explicit 'after the Conquest' is a 20th-century inference (Ibn ʿĀshūr); two weak classical reports place the verse late without naming the Conquest, and tie it to jizya-payers.",
+  "evidence": [
+   {
+    "text": "Zad al-masir 2/314 (Yunus): «روى عطية، وابن أبي طلحة عن ابن عباس أنها مكية ... فيها ثلاث آيات من المدني، أولها قوله: فإن كنت في شك»",
+    "url": "https://shamela.ws/book/23619/908"
+   },
+   {
+    "text": "Zad al-masir 3/63 (al-Kahf): «أن سورة الكهف مكية ... وهذا إجماع المفسرين ... إلا أنه قد روي عن ابن عباس، وقتادة أن فيها آية مدنية وهي قوله: واصبر نفسك»",
+    "url": "https://shamela.ws/book/23619/1246"
+   }
+  ]
+ },
+ {
+  "id": "C-296",
+  "v": "ok",
+  "why": "al-Qurtubi 20/37 and 20/229 and Nawasikh 2/627 read on the page. Adding the non-abrogation readings is fair, and the proposal shows they do not help the letter (88:22 read as licensing jihad, with ʿAli reciting it at an apostate's execution).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Qurtubi 20/37: «وقيل: هو استثناء متصل. والمعنى: لست بمسلط إلا على من تولى وكفر، فأنت مسلط عليه بالجهاد»",
+    "url": "https://shamela.ws/book/20855/7226"
+   },
+   {
+    "text": "al-Qurtubi 20/229: «وقيل: ما نسخ منها شي لأنها خبر»",
+    "url": "https://shamela.ws/book/20855/7418"
+   },
+   {
+    "text": "Nawasikh 2/627: «قال كثير من المفسرين هو منسوخ بآية السيف ... وإنما يصح هذا إذا كان المعنى، قد أقررتم على دينكم»",
+    "url": "https://shamela.ws/book/2176/581"
+   }
+  ]
+ },
+ {
+  "id": "C-297",
+  "v": "ok",
+  "why": "Mechanical rendering bug: an unrendered {AR(...)} template call, which the page prints as literal text.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Ghashiya: Meccan (Zad al-masir 4/434, already linked in the note)",
+    "url": "https://shamela.ws/book/23619/2196"
+   }
+  ]
+ },
+ {
+  "id": "C-298",
+  "v": "ok",
+  "why": "Nawasikh 2/479 read: the word printed is العقل, and Ibn al-Jawzi explains non-abrogation; he does not rule on compelled profession. The proposed wording is exact and still leaves the verse no bar to compelled profession, so the apostasy thesis is untouched.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Nawasikh 2/479: «والصحيح أنها محكمة وبيان. ذلك: أن الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل»",
+    "url": "https://shamela.ws/book/2176/444"
+   }
+  ]
+ },
+ {
+  "id": "C-299",
+  "v": "ok",
+  "why": "al-Tabari 5/414-415 read on the page: he limits the verse to jizya-payers, and says Mohammed compelled the Arab idolaters and the apostate. This is exactly the restriction the s13 verdict states, and it fits the apostasy and no-compulsion theses.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 5/414: «إنما هو لا إكراه في الدين لأحد ممن حل قبول الجزية منه ... ولا معنى لقول من زعم أن الآية منسوخة الحكم»",
+    "url": "https://shamela.ws/book/43/2721"
+   },
+   {
+    "text": "al-Tabari 5/415: «أكره على الإسلام قوما فأبى أن يقبل منهم إلا الإسلام، وحكم بقتلهم إن امتنعوا منه، وذلك كعبدة الأوثان من مشركي العرب، وكالمرتد عن دينه»",
+    "url": "https://shamela.ws/book/43/2722"
+   }
+  ]
+ },
+ {
+  "id": "C-300",
+  "v": "ok",
+  "why": "al-Qurtubi 3/280 read: the second view, credited to al-Shaʿbi, Qatada, al-Hasan and al-Dahhak; Nawasikh credits al-Dahhak with abrogation. The proposal correctly does not make the view al-Qurtubi's own.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Qurtubi 3/280: «(الثاني) ليست بمنسوخة وإنما نزلت في أهل الكتاب خاصة ... هذا قول الشعبي وقتادة والحسن والضحاك»",
+    "url": "https://shamela.ws/book/20855/1188"
+   },
+   {
+    "text": "Nawasikh 1/299: «أنه منسوخ ... وهذا قول الضحاك والسدي وابن زيد»",
+    "url": "https://shamela.ws/book/2176/270"
+   }
+  ]
+ },
+ {
+  "id": "C-301",
+  "v": "ok",
+  "why": "Same standard for both sides (rule 1: weigh reports by their chain). Juwaybir is «ضعيف جدا» in Taqrib no. 987, and al-Qurtubi's «وروي هذا عن ابن مسعود» has no chain.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Taqrib no. 987: «جويبر ... راوي التفسير ضعيف جدا»",
+    "url": "https://shamela.ws/book/8609/69"
+   },
+   {
+    "text": "al-Qurtubi 3/280: «وروي هذا عن ابن مسعود وكثير من المفسرين»",
+    "url": "https://shamela.ws/book/20855/1188"
+   }
+  ]
+ },
+ {
+  "id": "C-302",
+  "v": "ok",
+  "why": "Read on the page: the group nos. 5827-5832 restricts the verse to jizya-payers, and al-Tabari prefers that reading («وأولى هذه الأقوال بالصواب ... نزلت هذه الآية في خاص من الناس»). Matches M-0842.r1.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari nos. 5828-5832 (Qatada: «أكرهوا على الدين، لم يقبل منهم إلا القتل أو الإسلام»; al-Dahhak via Juwaybir 5829)",
+    "url": "https://shamela.ws/book/43/2720"
+   },
+   {
+    "text": "al-Tabari 5/414: «وأولى هذه الأقوال بالصواب قول من قال: نزلت هذه الآية في خاص من الناس»",
+    "url": "https://shamela.ws/book/43/2721"
+   }
+  ]
+ },
+ {
+  "id": "C-303",
+  "v": "ok",
+  "why": "Same fix as C-295 point (1), and it agrees with M-0842.r1 (a weak late placement exists, nos. 5829 and 5832). Apply once, with the C-295 wording.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari no. 5832 (Ibn ʿAbbas via al-ʿAwfi): «وذلك لما دخل الناس في الإسلام، وأعطى أهل الكتاب الجزية»",
+    "url": "https://shamela.ws/book/43/2721"
+   }
+  ]
+ },
+ {
+  "id": "C-304",
+  "v": "ok",
+  "why": "al-Bukhari 4544 read on the page. Ibn ʿAshur's general point (a sura stayed open) is sound for al-Baqara; what fails is the step to 'this verse is late'. Exact and fair.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bukhari 4544: «آخر آية نزلت على النبي ﷺ آية الربا»",
+    "url": "https://shamela.ws/book/1681/6636"
+   }
+  ]
+ },
+ {
+  "id": "C-305",
+  "v": "ok",
+  "why": "Mechanical: put the letter's own English wording in the quotation marks, not a paraphrase (checked on the page: 'hence, no one can claim that it was abrogated').",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-306",
+  "v": "revise",
+  "why": "The claim has no page source, and the appendix's web summaries were never read on a page (rule 7). Delete the sentence. It can come back only with the links.",
+  "fix": "Delete the sentence 'Salafi critics attack his Ashʿarī creed and his rationalism, not his learning.'",
+  "evidence": []
+ },
+ {
+  "id": "C-307",
+  "v": "ok",
+  "why": "Ibn ʿAshur 3/26 read on the page: the passage speaks of «الدخول تحت سلطان الإسلام» just before, so 'its [Islam's] rule' fits. The point (fighting continues for expansion) is kept.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn ʿAshur 3/26: «أبطل الله القتال على الدين وأبقى القتال على توسيع سلطانه، ولذلك قال (سورة التوبة ٢٩) قاتلوا الذين...»",
+    "url": "https://shamela.ws/book/9776/1282"
+   }
+  ]
+ },
+ {
+  "id": "C-308",
+  "v": "revise",
+  "why": "Right that Ibn Baz lists two views and rejects neither, so 'did claim' overstates. But the printed fatwa is headed «[آية منسوخة]» ('an abrogated verse'), abrogation is the first view he gives, and both of his views contradict the letter's general reading. Keep that force.",
+  "fix": "Title: \"No one can claim it was abrogated\": the Saudi Grand Mufti gives abrogation as the first of two scholarly views. Lead: The Grand Mufti of Saudi Arabia, in a fatwa printed under the heading «آية منسوخة» ('an abrogated verse'), gave abrogation by the verse of the sword as the first of the scholars' two readings of the verse and did not reject it; the second restricts it to jizya-payers, and he adds the Burayda hadith (Muslim 1731) in its support. Neither reading is the letter's general 'no compulsion' (Majmūʿ fatāwā 5/408-409).",
+  "evidence": [
+   {
+    "text": "Ibn Baz 5/408: «[آية منسوخة] ... للعلماء في الآية الكريمة قولان: أحدهما: أنها وأمثالها منسوخات بآية السيف ... والقول الثاني: أنها في أهل الكتاب ومن في حكمهم»",
+    "url": "https://shamela.ws/book/21537/2457"
+   },
+   {
+    "text": "Ibn Baz 5/409: «ويدل على هذا المعنى أيضا حديث بريدة»",
+    "url": "https://shamela.ws/book/21537/2458"
+   }
+  ]
+ },
+ {
+  "id": "C-309",
+  "v": "ok",
+  "why": "The letter's next sentences attack the armed 'hisba' patrols as a whole, so 'leaves untouched' overstates. The verdict line is kept.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-310",
+  "v": "ok",
+  "why": "al-Mawardi pp. 354, 360 and 361 read on the page: Friday prayer enforced and neglect disciplined; open eating in Ramadan disciplined after asking for an excuse; no action on mere suspicion. 'Dress' is unsourced and correctly dropped.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "p. 354: «فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها»",
+    "url": "https://shamela.ws/book/22881/351"
+   },
+   {
+    "text": "p. 360: «لو ظن برجل أنه ... يترك الصلاة والصيام لم يؤاخذه بالتهم»",
+    "url": "https://shamela.ws/book/22881/357"
+   },
+   {
+    "text": "p. 361: «فإن راه يأكل في شهر رمضان لم يقدم على تأديبه إلا بعد سؤاله»",
+    "url": "https://shamela.ws/book/22881/358"
+   }
+  ]
+ },
+ {
+  "id": "C-311",
+  "v": "ok",
+  "why": "Lisan 3/313 read: «وعهد الشيء عهدا: عرفه». The proposal resolves the note's internal contradiction (the report shows no patrols) without dropping the report.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 3/313: «وعهد الشيء عهدا: عرفه ... وعهدته بمكان كذا أي لقيته»",
+    "url": "https://shamela.ws/book/1687/1755"
+   }
+  ]
+ },
+ {
+  "id": "C-312",
+  "v": "revise",
+  "why": "Correct that al-Mughni 7/295 gives the power to a husband, not to a ruler. But stopping there would leave the impression that the tradition has nothing for keeping women at home generally. Scripture does: Q 33:33 «وقرن في بيوتكن», and al-Qurtubi extends it to all women (his reading, so labelled as opinion, rule 1). Add the verse so the note keeps its counter-evidence (rule 9) and stays consistent with note 170's thesis.",
+  "fix": "for confinement, the Ḥanbalī manual gives the power to a husband over his own wife, not to a ruler over women in general. But the Qurʾān itself orders women to stay at home: وَقَرْنَ فِي بُيُوتِكُنَّ وَلَا تَبَرَّجْنَ تَبَرُّجَ الْجَاهِلِيَّةِ الْأُولَىٰ ('And abide in your houses and do not display yourselves as [was] the display of the former times of ignorance', Q 33:33, Sahih International). It is addressed to Mohammed's wives, and al-Qurṭubī extends it to all women: معنى هذه الآية الأمر بلزوم البيت، وإن كان الخطاب لنساء النبي فقد دخل غيرهن فيه بالمعنى ... كيف والشريعة طافحة بلزوم النساء بيوتهن، والانكفاف عن الخروج منها إلا لضرورة ('the verse commands staying in the house; though addressed to the Prophet's wives, other women are included by its meaning ... the Sharia is full of [the command] that women keep to their houses and refrain from going out except out of necessity'), al-Jāmiʿ 14/179 (his reading). So the letter's objection to keeping women at home is not 'Islam' either; what the classical texts do not give is that power to an armed group over women who are not its wives.",
+  "evidence": [
+   {
+    "text": "al-Qurtubi 14/179 on 33:33: «معنى هذه الآية الأمر بلزوم البيت، وإن كان الخطاب لنساء النبي ﷺ فقد دخل غيرهن فيه بالمعنى ... والشريعة طافحة بلزوم النساء بيوتهن، والانكفاف عن الخروج منها إلا لضرورة»",
+    "url": "https://shamela.ws/book/20855/5358"
+   },
+   {
+    "text": "al-Mughni 7/295: «وللزوج منعها من الخروج من منزله إلى ما لها منه بد»",
+    "url": "https://shamela.ws/book/8463/3105"
+   }
+  ]
+ },
+ {
+  "id": "C-313",
+  "v": "ok",
+  "why": "Read on the page: al-Khiraqi's base text has «فوضعها في كفاءة», and al-Insaf 8/55 has «فعلى المذهب: يستحب إذنها. وكذا إذن أمها». The fix says consent is recommended, not required, so the 3-of-4 ruling on note 170 stands.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mughni 7/40: «وإذا زوج الرجل ابنته البكر، فوضعها في كفاءة، فالنكاح ثابت، وإن كرهت، كبيرة كانت أو صغيرة»",
+    "url": "https://shamela.ws/book/8463/2850"
+   },
+   {
+    "text": "al-Insaf 8/55: «فعلى المذهب: يستحب إذنها. وكذا إذن أمها»",
+    "url": "https://shamela.ws/book/21609/3598"
+   }
+  ]
+ },
+ {
+  "id": "C-314",
+  "v": "revise",
+  "why": "Right to add Ibn Qudama's own limit, but the proposal is one-sided the other way. The same page has Ahmad's ruling «طاعة زوجها أوجب عليها من أمها» and Ibn Batta's Anas report (given there without a chain) in which Mohammed twice told a wife not to leave even to visit her dying father or attend his funeral. On mosques, al-Qadi and the Shafiʿis let him forbid her. All of it should be quoted (rules 1, 9).",
+  "fix": "or attend the funeral of one of them'). Aḥmad: طاعة زوجها أوجب عليها من أمها، إلا أن يأذن لها ('obeying her husband is more binding on her than [visiting] her mother, unless he permits it'); and Ibn Qudāma cites Ibn Baṭṭa's report from Anas, given without its chain, that Mohammed twice told a wife whose husband had forbidden her to go out اتقي الله، ولا تخالفي زوجك ('fear God and do not disobey your husband'), when her father fell ill and when he died, and that God then forgave her father for her obedience. He adds: ولكن لا ينبغي للزوج منعها من عيادة والديها، وزيارتهما؛ لأن في ذلك قطيعة لهما ('but the husband should not stop her visiting her parents, because that cuts them off'), which 'is not living together in kindness'. On mosques al-Qāḍī, with the Shāfiʿī school, lets him stop her, while Ibn Qudāma says وظاهر الحديث يمنعه من منعها ('the plain sense of the hadith forbids him to stop her'), citing «لا تمنعوا إماء الله مساجد الله». The right stands; using it against parents is discouraged, not forbidden (al-Mughnī 7/295).",
+  "evidence": [
+   {
+    "text": "al-Mughni 7/295: «قال أحمد ... طاعة زوجها أوجب عليها من أمها، إلا أن يأذن لها. وقد روى ابن بطة ... عن أنس ... اتقي الله، ولا تخالفي زوجك ... ولكن لا ينبغي للزوج منعها من عيادة والديها ... فقال القاضي: له منعها من الخروج إلى المساجد. وهو مذهب الشافعي. وظاهر الحديث يمنعه من منعها»",
+    "url": "https://shamela.ws/book/8463/3105"
+   }
+  ]
+ },
+ {
+  "id": "C-315",
+  "v": "revise",
+  "why": "The conditional is fair, since the letter does not say who forces the women. But the summary has to state the owner's ruling for note 170: the relied-upon view of 3 of the 4 schools allows forcing an adult virgin. That rests on each school's own manual, not only on Ibn Qudama's report of them. The Maliki and Hanbali texts were read on the page; the Shafiʿi text is the one approved in M-0880.r1.",
+  "fix": "So if the letter's objection is to compelled marriage as such, the position it rejects is, for the father's compulsion of an adult virgin, the relied-upon (muʿtamad) view of three of the four schools: Mālikī (Khalīl, with al-Dardīr, the father compels البكر، ولو عانسا, and al-Dasūqī: هو المشهور, al-Sharḥ al-kabīr 2/222), Shāfiʿī (al-Nawawī, Minhāj al-ṭālibīn p. 206: وللأب تزويج البكر صغيرة وكبيرة بغير إذنها) and Ḥanbalī (al-Inṣāf 8/55: على الصحيح من المذهب); for confinement, the Ḥanbalī manual (a husband's power over his wife) and the Qurʾān's own order to stay at home (Q 33:33).",
+  "evidence": [
+   {
+    "text": "al-Sharh al-kabir 2/222 (Khalil + al-Dardir + al-Dasuqi): «(و) جبر (البكر، ولو عانسا) بلغت ستين سنة أو أكثر ... وما ذكره من جبر البكر، ولو عانسا هو المشهور خلافا لابن وهب»",
+    "url": "https://shamela.ws/book/21604/772"
+   },
+   {
+    "text": "al-Insaf 8/55: «البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب»",
+    "url": "https://shamela.ws/book/21609/3598"
+   }
+  ]
+ },
+ {
+  "id": "C-316",
+  "v": "revise",
+  "why": "The contradiction is real: al-Mughni 7/40 lists al-Awzaʿi, al-Thawri, Abu ʿUbayd, Abu Thawr, the Hanafis and Ibn al-Mundhir for the consent view. The fix should state the owner's ruling for note 170 (the relied-upon view of 3 of 4 schools allows it) and put the other names as outside the relied-upon views.",
+  "fix": "for adult women, the relied-upon view of three of the four schools (Mālikī, Shāfiʿī, Ḥanbalī) allows it; among the four schools only the Ḥanafīs reject it. Outside those relied-upon views, the other report from Aḥmad (chosen by Abū Bakr ʿAbd al-ʿAzīz, and by Ibn Taymiyya), al-Awzāʿī, al-Thawrī, Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir also require her consent (al-Mughnī 7/40).",
+  "evidence": [
+   {
+    "text": "al-Mughni 7/40: «والثانية، ليس له ذلك، اختارها أبو بكر. وهو مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر»",
+    "url": "https://shamela.ws/book/8463/2850"
+   },
+   {
+    "text": "al-Sharh al-kabir 2/222: «جبر البكر، ولو عانسا هو المشهور»",
+    "url": "https://shamela.ws/book/21604/772"
+   }
+  ]
+ },
+ {
+  "id": "C-317",
+  "v": "ok",
+  "why": "Read on the page: in al-Bukhari 4922 the claim is Abu Salama's and Jabir's; Fath 8/678 reconciles it («لا أن المراد أنها أولية مطلقة») and quotes al-Kirmani. The reworded title is accurate. The letter's 'Read' is the accepted report, and the page should cite it as accepted.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 8/678: «لا أن المراد أنها أولية مطلقة ... قال الكرماني: استخرج جابر أول ما نزل يا أيها المدثر باجتهاد وليس هو من روايته، والصحيح ما وقع في حديث عائشة»",
+    "url": "https://shamela.ws/book/1673/5025"
+   },
+   {
+    "text": "al-Bukhari 4922: Abu Salama: «أول ما نزل من القرآن ... يا أيها المدثر»",
+    "url": "https://shamela.ws/book/735/7393"
+   }
+  ]
+ },
+ {
+  "id": "C-318",
+  "v": "ok",
+  "why": "Brings the section verdict in line with its own notes. The broken chain was checked: the editor's footnote gives both sources from Yahya b. Abi Kathir, «قال: قال عمر».",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Jamʿ al-jawamiʿ 15/157 fn: «عن معمر، عن يحيى بن أبى كثير، قال: قال عمر: لا يقطع في عذق ولا عام السنة ... ابن أبى شيبة ... برقم ٨٦٣٥»",
+    "url": "https://shamela.ws/book/127677/11203"
+   }
+  ]
+ },
+ {
+  "id": "C-319",
+  "v": "ok",
+  "why": "Checked on the page: the letter's Arabic has «شروط الوجوب» and the English has 'burden of proof'. Conditions of liability are wider than evidence; a true second mistranslation.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-320",
+  "v": "ok",
+  "why": "Rule 1: the report is weighed by its chain. Yahya b. Abi Kathir (d. c. 129) reports «قال عمر» with no link between them, so the chain is broken. Read on the editor's footnote.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Jamʿ al-jawamiʿ 15/157 fn (editor): ʿAbd al-Razzaq 18990 and Ibn Abi Shayba 8635, both «عن يحيى بن أبى كثير، قال: قال عمر»",
+    "url": "https://shamela.ws/book/127677/11203"
+   }
+  ]
+ },
+ {
+  "id": "C-321",
+  "v": "ok",
+  "why": "Speaker fix verified: «وذكر أنه قد روي موقوفا، وأن الوقف أصح» is the Muntaqa's base text in Nayl, and al-Tirmidhi's own words are «ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث».",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 1424: «ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث»",
+    "url": "https://shamela.ws/book/1435/2464"
+   },
+   {
+    "text": "Nayl 13/269 (base text): «رواه الترمذي وذكر أنه قد روي موقوفا، وأن الوقف أصح»",
+    "url": "https://shamela.ws/book/1218/6413"
+   }
+  ]
+ },
+ {
+  "id": "C-322",
+  "v": "ok",
+  "why": "Editor's footnote read: al-Hakim «صحيح الإسناد، ولم يخرجاه», and al-Dhahabi answers with al-Nasaʾi, «يزيد بن زياد شامي متروك». Gives both sides; the conclusion stands.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Nayl 13/270 fn 2: «في المستدرك (٤/ ٣٨٤ - ٣٨٥) وقال: صحيح الإسناد، ولم يخرجاه، وقال الذهبي: قال النسائي: يزيد بن زياد شامي متروك»",
+    "url": "https://shamela.ws/book/1218/6414"
+   }
+  ]
+ },
+ {
+  "id": "C-323",
+  "v": "ok",
+  "why": "Verified: Nayl names «يزيد بن أبي زياد», while al-Tirmidhi separates the Kufan (Ibn Abi Ziyad, «أثبت من هذا وأقدم») from the Damascene narrator of this report.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 1424: «ويزيد بن أبي زياد الكوفي أثبت من هذا وأقدم»",
+    "url": "https://shamela.ws/book/1435/2464"
+   },
+   {
+    "text": "Nayl 13/270: «في إسناده يزيد بن أبي زياد ... وقال البخاري فيه: إنه منكر الحديث»",
+    "url": "https://shamela.ws/book/1218/6414"
+   }
+  ]
+ },
+ {
+  "id": "C-324",
+  "v": "ok",
+  "why": "Rules 5-6: the classical lexicon gives the sense, and the modern encyclopedia is marked as modern. Lisan 13/504 read: «والشبهة: الالتباس».",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 13/504: «والشبهة: الالتباس»",
+    "url": "https://shamela.ws/book/1687/7065"
+   }
+  ]
+ },
+ {
+  "id": "C-325",
+  "v": "revise",
+  "why": "Read the page. Two corrections to the fix. (1) Abu Hanifa's qualifier means he holds sword-only retaliation where retaliation applies (a killing with a heavy iron object on one report, or a wound), not 'in some cases'. (2) The 'agreement' that means forbidden in themselves are not repaid in kind is qualified on the same page by a Shafiʿi variant. «من حرق حرقناه» is a report from al-Baraʾ that the Shafiʿi side cites, not al-Shafiʿi's words; its chain was not checked here (rules 1, 9).",
+  "fix": "Ibn Qudāma, al-Mughnī 8/304, on a killer who killed with a stone, by demolition, drowning or strangling: لَهُ ذَلِكَ. وَهُوَ قَوْلُ مَالِكٍ، وَالشَّافِعِيِّ ... لَا يَسْتَوْفِي إلَّا بِالسَّيْفِ فِي الْعُنُقِ. وَبِهِ قَالَ أَبُو حَنِيفَةَ ('[in one report from Aḥmad] he may be killed the same way, the view of Mālik and al-Shāfiʿī; [in the other] retaliation is taken only with the sword on the neck, which Abū Ḥanīfa held where retaliation applies: a killing with a heavy iron object, on one report from him, or a wound that caused death'). A killing by means forbidden in themselves (sodomy, wine, sorcery) is not repaid in kind (اتفاقا, though Ibn Qudāma reports a contrary Shāfiʿī view on sodomy and wine). On burning, some Ḥanbalīs and Abū Ḥanīfa forbid it, citing «لا يعذب بالنار إلا رب النار» ('none punishes with fire but the Lord of fire'); al-Qāḍī gives two reports, and the Shāfiʿī school allows it, citing a report from al-Barāʾ b. ʿĀzib that Mohammed said «من حرق حرقناه، ومن غرق غرقناه» ('whoever burns, we burn him; whoever drowns, we drown him'), chain not checked here; same page.",
+  "evidence": [
+   {
+    "text": "al-Mughni 8/304: «وبه قال أبو حنيفة، فيما إذا قتله بمثقل الحديد، على إحدى الروايتين عنده، أو جرحه فمات»; «لم يقتل بمثله اتفاقا ... وحكى أصحاب الشافعي ... وجها آخر»; «لما روى البراء بن عازب، أن النبي ﷺ قال: من حرق حرقناه»",
+    "url": "https://shamela.ws/book/8463/3680"
+   }
+  ]
+ },
+ {
+  "id": "C-326",
+  "v": "ok",
+  "why": "Muslim 1955 and al-Nawawi 13/107 read on the page. Restoring the slaughter clause is honest, and al-Nawawi keeps 'kill well' general.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muslim 1955: «فإذا قتلتم فأحسنوا القتلة. وإذا ذبحتم فأحسنوا الذبح. وليحد أحدكم شفرته»",
+    "url": "https://shamela.ws/book/1727/4989"
+   },
+   {
+    "text": "al-Nawawi: «فأحسنوا القتلة عام في كل قتيل من الذبائح والقتل قصاصا وفي حد ونحو ذلك»",
+    "url": "https://shamela.ws/book/1711/2917"
+   }
+  ]
+ },
+ {
+  "id": "C-328",
+  "v": "revise",
+  "why": "al-Bayhaqi 9/199-200 read: the «الطلقاء» line comes only as «وفيما حكى الشافعي عن أبي يوسف», with no chain. The fix agrees with C-236.r1 ('you are free' is weak). It should give Ibn Ishaq's own wording in Arabic, since leaving it out was an error flagged in the brief.",
+  "fix": "The chain has unnamed informants, but the letter itself relies on a report with no chain at all elsewhere: its source for 'Go, for you are free!' is al-Bayhaqī, who gives those words only as something al-Shāfiʿī related from Abū Yūsuf (وفيما حكى الشافعي عن أبي يوسف, al-Sunan al-kubrā 9/199-200, ʿIlmiyya ed.), and Ibn Isḥāq introduces them with قال ابن إسحاق: فحدثني بعض أهل العلم ('Ibn Isḥāq said: some of the people of knowledge told me', Ibn Hishām 2/412). By its own practice this report is admissible.",
+  "evidence": [
+   {
+    "text": "al-Bayhaqi 9/199-200: «وفيما حكى الشافعي عن أبي يوسف في هذه القصة ... اذهبوا فأنتم الطلقاء»",
+    "url": "https://shamela.ws/book/7861/20789"
+   },
+   {
+    "text": "Ibn Hisham 2/412: «قال ابن إسحاق: فحدثني بعض أهل العلم أن رسول الله ... اذهبوا فأنتم الطلقاء»",
+    "url": "https://shamela.ws/book/23833/1149"
+   }
+  ]
+ },
+ {
+  "id": "C-329",
+  "v": "raise",
+  "why": "Reverses a page verdict ('Misapplied' -> 'Applied by analogy'). The proposal is right that the note's al-Tabari quote cuts «إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم» (restore it, rule 9). But the verdict change is arguable: al-Tabari's main point is God's causation of acts (anti-Muʿtazili), which holds for any act, and the note already says 'holds only if the killing was a crime'. Recommend: restore the clause; keep the title and verdict, or soften to 'Applied by analogy' if you accept that ISIS's 'God granted it' implies a command.",
+  "fix": "Minimum: restore the cut clause in the 13/441 quote (as proposed) and add 'In al-Ṭabarī's reasoning the ascription rests on God causing the act and commanding the fight; whether ISIS can claim a command is the point at issue.' Verdict change left to the owner.",
+  "evidence": [
+   {
+    "text": "al-Tabari 13/441 on 8:17 (cut clause): «إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم»",
+    "url": "https://shamela.ws/book/43/7436"
+   },
+   {
+    "text": "al-Tabari 12/377 on 7:28 (Mujahid, naked circumambulation)",
+    "url": "https://shamela.ws/book/43/6810"
+   }
+  ]
+ },
+ {
+  "id": "C-330",
+  "v": "revise",
+  "why": "Keep 'Misapplied'. The letter cites 2:125 in a section on the graves and shrines of prophets, so a station that is not a grave does not prove a shrine over a grave. And an analogy cannot override a text: Mohammed cursed taking prophets' graves as places of prostration (al-Bukhari 1390), which the section verdict already cites. Adopt the proposal's addition of al-Tabari's preferred reading and the relic wording.",
+  "fix": "Title: Abraham's station is a relic in the Sanctuary, not a grave shrine. Verdict line unchanged (Misapplied in both versions). Body: after the list of readings add: 'al-Ṭabarī himself prefers the known station in the Sacred Mosque: هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام (2/36). A relic at which prayer is commanded is not a grave, and for prophets' graves the text runs the other way: لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد (al-Bukhārī no. 1390), so the analogy fails against a text.' Keep Qatāda's warning against rubbing the stone.",
+  "evidence": [
+   {
+    "text": "al-Tabari 2/36: «وأولى هذه الأقوال بالصواب عندنا ... إن مقام إبراهيم، هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام»",
+    "url": "https://shamela.ws/book/43/1167"
+   },
+   {
+    "text": "al-Tabari 2/35 (Qatada): «إنما أمروا أن يصلوا عنده، ولم يؤمروا بمسحه»",
+    "url": "https://shamela.ws/book/43/1166"
+   },
+   {
+    "text": "al-Bukhari 1390: «لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد»",
+    "url": "https://shamela.ws/book/1681/2236"
+   }
+  ]
+ },
+ {
+  "id": "C-331",
+  "v": "ok",
+  "why": "Fair: the letter gives a ground (the room burial, answered in aud-f11-burial), and Muslim 969 has no exemption. Read on the page. The graves in question are Muslim graves, so the 'Muslims only' rule (C-116.r1) is not affected.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muslim 969: «أن لا تدع تمثالا إلا طمسته. ولا قبرا مشرفا إلا سويته»",
+    "url": "https://shamela.ws/book/1727/2175"
+   }
+  ]
+ },
+ {
+  "id": "C-332",
+  "v": "ok",
+  "why": "al-Nawawi 7/36 read: «بل يرفع نحو شبر ويسطح وهذا مذهب الشافعي ... ونقل القاضي عياض عن أكثر العلماء أن الأفضل عندهم تسنيمها». The fix attributes the view to al-Nawawi and ʿIyad, as their reading of the hadith.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Sharh Muslim 7/36: «يرفع نحو شبر ويسطح وهذا مذهب الشافعي ومن وافقه ونقل القاضي عياض عن أكثر العلماء أن الأفضل عندهم تسنيمها وهو مذهب مالك»",
+    "url": "https://shamela.ws/book/1711/1447"
+   }
+  ]
+ },
+ {
+  "id": "C-333",
+  "v": "ok",
+  "why": "Consistency fix: the letter does say «لا يجوز نسف قبورهم ونبشها» earlier, then answers Muslim 969 by exemption (checked on the page).",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-334",
+  "v": "ok",
+  "why": "Ibn Hajar's gloss read: «أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل». 'Out in the open' renders the meaning (rule 6) without suggesting a raised grave.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 3/200: «(لأبرز قبره) أي لكشف قبر النبي ﷺ، ولم يتخذ عليه الحائل، والمراد الدفن خارج بيته»",
+    "url": "https://shamela.ws/book/1673/1867"
+   }
+  ]
+ },
+ {
+  "id": "C-335",
+  "v": "revise",
+  "why": "The analogue is real and much narrower, and the fix says so. Per rule 1 its grade belongs beside it: al-Tirmidhi calls it «غريب» (chain via Ibn Lahiʿa, with other routes noted).",
+  "fix": "As proposed, with the grading added after the citation: 'al-Tirmidhī no. 1450 (he grades it «حديث غريب»)'.",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 1450: «لا تقطع الأيدي في الغزو: هذا حديث غريب ... الأوزاعي: لا يرون أن يقام الحد في الغزو بحضرة العدو مخافة أن يلحق من يقام عليه الحد بالعدو»",
+    "url": "https://shamela.ws/book/1435/2509"
+   }
+  ]
+ },
+ {
+  "id": "C-336",
+  "v": "revise",
+  "why": "Giving the best defence is page practice, but it must be answered, or it weakens a central note. The same declaration (quoted in the note) urges 'All Syrian military and security forces to disobey regime orders and join the uprising' and calls to 'support the Syrian resistance, materially and morally'. That is backing a rising, not only repelling an attacker. Per the owner's ruling (C-351.r1 with Muslim 1838), a ruler who does not rule by the Sharia may be removed whatever kufr label is given. So the 2012 call is defensible on the owner's view, but not on the letter's own rule. The islamqa.org page could not be re-read (host blocked); Agent 2 verified the quote.",
+  "fix": "Note: before 'A third signatory' add: 'Best defence: the declaration ties support for the Free Syrian Army to \"defending Syria's civilians, population centers, and institutions\", which the signers could call repelling an aggressor rather than rebellion; and they may have held the regime to be unbelieving without saying so. But the same declaration urges the army \"to disobey regime orders and join the uprising\" and asks support for \"the Syrian resistance, materially and morally\": that is backing a rising, not only defence, and it names no kufr.' Then: 'Either the letter's rule holds, and its two senior signers backed in 2012 what it forbids, or the 2012 call was lawful, and the rule cannot be what condemns ISIS's rising.' Verdict s21: keep 'on grounds other than the ruler's kufr, which this point forbids', adding '(the regime's despotism and killing of civilians)'.",
+  "evidence": [
+   {
+    "text": "Joint Declaration on Syria, Feb 2012 (via Agent 2, 02-sources-E2 I3878/I3885; host blocked here)",
+    "url": "https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/"
+   }
+  ]
+ },
+ {
+  "id": "C-337",
+  "v": "ok",
+  "why": "The rest of the declaration's sentence, verified by Agent 2 (host blocked here). The tail is the declaration's own limit and belongs in the quote.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Agent 2: «We call on people to support the Free Syrian Army in defending Syria's civilians, population centers, and institutions»",
+    "url": "https://islamqa.org/maliki/binbayyah/29851/joint-declaration-on-syria-by-107-muslim-scholars-from-throughout-the-arab-world/"
+   }
+  ]
+ },
+ {
+  "id": "C-338",
+  "v": "ok",
+  "why": "Lisan 2/416 read: «وباح بسره: أظهره» and «إلا أن يكون كفرا بواحا أي جهارا». The fix shows the letter's possible lexical hook and why it fails ('unless you see').",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 2/416: «وفي الحديث: إلا أن يكون كفرا بواحا أي جهارا»",
+    "url": "https://shamela.ws/book/1687/1220"
+   }
+  ]
+ },
+ {
+  "id": "C-339",
+  "v": "revise",
+  "why": "ʿIyad's line «وكذا لو ترك إقامة الصلوات والدعاء إليها» and Muslim 1855's «لا، ما أقاموا فيكم الصلاة» are on the pages and must be shown. But, per C-122.r1 and C-351.r1, the prayer test in 1855 answers 'shall we fight them with the sword?', i.e. armed revolt. It does not settle removal. ʿIyad names 'a change to the Sharia' as its own ground, and Muslim 1838 makes obedience conditional on leading by God's book. Without this the addition would let prayer shield a ruler who sets the Sharia aside, against the owner's ruling.",
+  "fix": "Note aud-f5-kufr-bawah: Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed, وكذا لو ترك إقامة الصلوات والدعاء إليها ('and likewise if he abandons establishing the prayers and calling to them'), which is close to the letter's prayer exception; he also names تغيير للشرع ('a change to the Sharia') beside unbelief as ending the ruler's authority (Sharḥ Muslim 12/229). Note rec-onrecord-rebellion, add after the first paragraph: 'The prayer test has a basis: it is the answer in Muslim no. 1855, لا، ما أقاموا فيكم الصلاة (\"no, as long as they establish the prayer among you\"), given to the question أفلا ننابذهم بالسيف؟ (\"shall we not fight them with the sword?\"). It answers armed revolt only. It does not cover removal: Muslim no. 1838 makes obedience conditional on a ruler يقودكم بكتاب الله (\"who leads you by the book of God\"), and ʿIyāḍ counts a change to the Sharia as grounds for removal (see the note on the ruler who sets the Sharia aside). The Saudi rulings read here do not use the prayer test.'",
+  "evidence": [
+   {
+    "text": "Sharh Muslim 12/229 (ʿIyad): «وكذا لو ترك إقامة الصلوات والدعاء إليها ... فلو طرأ عليه كفر وتغيير للشرع أو بدعة خرج عن حكم الولاية وسقطت طاعته»",
+    "url": "https://shamela.ws/book/1711/2795"
+   },
+   {
+    "text": "Muslim 1855: «أفلا ننابذهم بالسيف؟ فقال: لا. ما أقاموا فيكم الصلاة»",
+    "url": "https://shamela.ws/book/1727/4742"
+   }
+  ]
+ },
+ {
+  "id": "C-340",
+  "v": "revise",
+  "why": "Right to name al-Nawawi's contrary view, but per M-0952.r1 and rule 1 it must be labelled as his own ta'wil and consensus claim. The inability clause is misread: on the page ʿIyad makes deposing the kafir a duty even if only a faction can do it, and the 'if certain they are unable, emigrate' clause is attached to the innovator. His closing 'consensus came later' is introduced with «وقيل» (C-122.r1).",
+  "fix": "in al-Nawawī, Sharḥ Muslim 12/229. These are ʿIyāḍ's words. He goes on: فإن لم يقع ذلك إلا لطائفة وجب عليهم القيام بخلع الكافر ('if only a faction can do it, they must rise to depose the unbeliever'), and only for the innovator, ولا يجب في المبتدع إلا إذا ظنوا القدرة عليه فإن تحققوا العجز لم يجب القيام وليهاجر المسلم ('it is not obligatory against the innovator unless they think they are able; if they are certain they are unable, rising is not obligatory, and the Muslim should emigrate'). His closing report that a consensus against rising came later is hearsay (وقيل). Al-Nawawī's own reading on the same page is that 'kufr' in this hadith means sins (والمراد بالكفر هنا المعاصي) and that rising against unjust rulers is forbidden by consensus: his interpretation and his consensus claim, not a text.",
+  "evidence": [
+   {
+    "text": "Sharh Muslim 12/229: «فإن لم يقع ذلك إلا لطائفة وجب عليهم القيام بخلع الكافر ولا يجب في المبتدع إلا إذا ظنوا القدرة عليه فإن تحققوا العجز لم يجب القيام ... وقيل إن هذا الخلاف كان أولا ثم حصل الإجماع»; «والمراد بالكفر هنا المعاصي»",
+    "url": "https://shamela.ws/book/1711/2795"
+   }
+  ]
+ },
+ {
+  "id": "C-341",
+  "v": "ok",
+  "why": "Fatwa 10684 read on the page: it is about what nullifies the testimonies in general («ومن يؤثر الحكم بالقوانين الوضعية ... فهذا كافر وإن نطق بالشهادتين وصلى وصام»), not about rising. The fix is exact and keeps 'prayer does not save him'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lajna 2/70: «ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى ... فهذا كافر وإن نطق بالشهادتين وصلى وصام»",
+    "url": "https://shamela.ws/book/8381/1145"
+   }
+  ]
+ },
+ {
+  "id": "C-342",
+  "v": "ok",
+  "why": "Fath 13/123 read: the sentence goes on with «فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة». Completing it is honest. The duty stays, and only the inability case changes to emigration.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 13/123: «وملخصه أنه ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك، فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض»",
+    "url": "https://shamela.ws/book/1673/7554"
+   }
+  ]
+ },
+ {
+  "id": "C-343",
+  "v": "ok",
+  "why": "Speaker fix verified on Fath 13/8: the bawah gloss is al-Khattabi's («قال الخطابي»), and the burhan gloss is Ibn Hajar's own lemma.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath 13/8: «قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا ... قوله: (عندكم من الله فيه برهان)؛ أي نص آية أو خبر صحيح لا يحتمل التأويل»",
+    "url": "https://shamela.ws/book/1673/7439"
+   }
+  ]
+ },
+ {
+  "id": "C-344",
+  "v": "ok",
+  "why": "Same lexical point as C-338, worded to match. Lisan 2/416 and Fath 13/8 read on the page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 2/416: «وباح بسره: أظهره ... إلا أن يكون كفرا بواحا أي جهارا»",
+    "url": "https://shamela.ws/book/1687/1220"
+   }
+  ]
+ },
+ {
+  "id": "C-345",
+  "v": "revise",
+  "why": "Adding that the prayer test comes from Muslim 1855 is right. But the sentence it extends calls the ban 'the classical majority view', and per C-122.r1 that 'majority' is a claimed report (ʿIyad, al-Nawawi) that al-Qurtubi reports the other way for deposition. And 1855 bars the sword only, not removal (C-351.r1, Muslim 1838).",
+  "fix": "These are the letter's strongest proofs for its rule against armed revolt. That rule is claimed as the majority view (ʿIyāḍ, al-Nawawī; see the note on 'kufr bawāḥ' above), a report, not a consensus. The letter's prayer test comes from Muslim no. 1855 itself, where it answers 'shall we fight them with the sword?'; it bars armed revolt, not removal or deposition, which is a separate question (see the notes on the sinful ruler and on the ruler who sets the Sharia aside).",
+  "evidence": [
+   {
+    "text": "Muslim 1855: «أفلا ننابذهم بالسيف؟ فقال: لا. ما أقاموا فيكم الصلاة»",
+    "url": "https://shamela.ws/book/1727/4742"
+   }
+  ]
+ },
+ {
+  "id": "C-346",
+  "v": "ok",
+  "why": "Umbrella item: the title and verdict are unchanged, and the supporting points are fixed by the listed items. It must be applied together with C-351.r1, already approved for this note: lesser kufr settles takfir, not removal.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-349",
+  "v": "ok",
+  "why": "Mizan 4/295 read: «وقواه آخرون. واحتج به الشيخان ... قال العجلي: ثقة صاحب سنة». Symmetric grading (rule 1).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Mizan 4/295: «ضعفه ابن معين ... وقواه آخرون. واحتج به الشيخان ... قال العجلي: ثقة صاحب سنة. وقال أبو حاتم: يكتب حديثه»",
+    "url": "https://shamela.ws/book/1692/2325"
+   }
+  ]
+ },
+ {
+  "id": "C-352",
+  "v": "revise",
+  "why": "Ibn al-Qayyim's line was read on the page and can go in. But the best defence must not end on 'the ban on revolt is the later majority position' as if it settled the ruler's standing. Per C-351.r1 (and the owner's ruling), lesser kufr settles takfir, not removal; the 'majority' is a claim (C-122.r1); and Ibn al-Qayyim himself makes it greater kufr when the ruler holds the ruling optional (Madarij 1/346).",
+  "fix": "Best defence: 'kufr short of kufr' is the best-attested Ibn ʿAbbās view; Ibn al-Qayyim calls it وهذا تأويل ابن عباس وعامة الصحابة ('the reading of Ibn ʿAbbās and most of the Companions', Madārij 1/345), though he himself counts it greater kufr when the ruler holds God's ruling optional (1/346). The ban on armed revolt is claimed as the later majority position. Neither point protects the ruler from removal: lesser kufr settles takfīr, not removal, and deposing a ruler who sets the Sharia aside is a separate, recorded view (see C-351, C-122).",
+  "evidence": [
+   {
+    "text": "Madarij 1/345: «وهذا تأويل ابن عباس وعامة الصحابة في قوله تعالى ومن لم يحكم بما أنزل الله»",
+    "url": "https://shamela.ws/book/8370/318"
+   }
+  ]
+ },
+ {
+  "id": "C-353",
+  "v": "ok",
+  "why": "Fair lexical narrowing: the phrase echoes al-Mawardi's genre title, whose contents are the ruler's duties under the Sharia (e.g. the hisba chapter), while the letter uses it for modern state decrees.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mawardi, al-Ahkam al-sultaniyya, hisba chapter",
+    "url": "https://shamela.ws/book/22881/351"
+   }
+  ]
+ },
+ {
+  "id": "C-354",
+  "v": "ok",
+  "why": "Translation fix verified: «يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي».",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lajna II 2/137: «الذين يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي»",
+    "url": "https://shamela.ws/book/21772/930"
+   }
+  ]
+ },
+ {
+  "id": "C-355",
+  "v": "ok",
+  "why": "Exact. The letter's 'blocking entirely' is kufr by act, so not the doctrine the Committee named. On partial replacement it sides against fatwa 10684 («وإن نطق بالشهادتين وصلى وصام»). Consistent with C-351.r1.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lajna I 2/70 (fatwa 10684)",
+    "url": "https://shamela.ws/book/8381/1145"
+   }
+  ]
+ },
+ {
+  "id": "C-356",
+  "v": "ok",
+  "why": "Link fix: Arabic original on Shamela added beside the partisan English translation (rule 7).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lajna II 2/137, fatwa 21517",
+    "url": "https://shamela.ws/book/21772/930"
+   }
+  ]
+ },
+ {
+  "id": "C-357",
+  "v": "ok",
+  "why": "Both pages read. al-Juwayni: «وقد تحققنا أن الإجماع ليس شرطا». al-Zuhayli: «لا تنعقد حتى تتم موافقة الأمة ورضاها», with al-Ghazali. al-Zuhayli is marked modern (rule 5); agreement, not unanimity.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Zuhayli 8/6172: «فإذا عقد البيعة شخص واحد لا تنعقد حتى تتم موافقة الأمة ورضاها. قال الغزالي...»",
+    "url": "https://shamela.ws/book/384/5983"
+   },
+   {
+    "text": "Ghiyath al-umam p. 70: «وقد تحققنا أن الإجماع ليس شرطا»",
+    "url": "https://shamela.ws/book/8323/67"
+   }
+  ]
+ },
+ {
+  "id": "C-358",
+  "v": "revise",
+  "why": "Right to restore ʿUmar's frame. But per M-0221.r1, falta is rendered 'a sudden, unplanned affair' (Lisan 2/67), and «وقى شرها» is 'God averted its evil', so as not to soften ʿUmar's own judgement.",
+  "fix": "Verdict s22: but the same sermon calls Abū Bakr's own pledge a falta, a sudden, unplanned affair, made while ʿAlī and al-Zubayr stayed away, whose evil God averted; ʿUmar gives the rule so that it is not repeated. Note: فلا يغترن امرؤ أن يقول: إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها ('let no one be misled into saying: the pledge to Abū Bakr was only a sudden, unplanned affair, and it went through. It was indeed so, but God averted its evil').",
+  "evidence": [
+   {
+    "text": "al-Bukhari 6830: «فلا يغترن امرؤ أن يقول: إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها»",
+    "url": "https://shamela.ws/book/735/10283"
+   }
+  ]
+ },
+ {
+  "id": "C-359",
+  "v": "ok",
+  "why": "Both pages read. Ibn al-Athir in Lisan 5/13: «أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق، فإذا استبد رجلان دون الجماعة». Fath 12/150: al-Khattabi «في الملأ اليسير» and Ibn Hibban «عن غير ملأ كثير». A fair best defence with its answer.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 5/13: «ومعنى الحديث: أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق، فإذا استبد رجلان دون الجماعة»",
+    "url": "https://shamela.ws/book/1687/2597"
+   },
+   {
+    "text": "Fath 12/150: «من المبايعة له أولا في الملأ اليسير» ... «وقال ابن حبان: معنى قوله: كانت فلتة أن ابتداءها كان عن غير ملأ كثير»",
+    "url": "https://shamela.ws/book/1673/7137"
+   }
+  ]
+ }
+]

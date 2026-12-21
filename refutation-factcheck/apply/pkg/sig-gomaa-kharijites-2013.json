@@ -1,0 +1,62 @@
+{
+ "note": {
+  "id": "sig-gomaa-kharijites-2013",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "summary",
+  "title": "A signatory called unarmed protesters 'Kharijites of this age'",
+  "en": [
+   "It is forbidden in Islam to kill the innocent."
+  ],
+  "ar": [
+   "لا يجوز في الإسلام قتل النفس البريئة"
+  ],
+  "body": "<p><b>Less than a year before he signed this rule, Ali Gomaa, Egypt's Grand Mufti until 2013, gave the security forces a label for unarmed opponents that carries a ruling of blood.</b> In recorded addresses to army and police officers after the July 2013 coup, he called the anti-coup protesters <span lang=ar dir=rtl>خوارج هذا العصر</span> ('the Kharijites of this age') and said <span lang=ar dir=rtl>كتاب الله وتعاليم الإسلام لا تتجاوز حناجرهم</span> ('the Book of God and the teachings of Islam do not go past their throats'), the wording of the hadith on the Kharijites. He denied having issued any fatwa to kill peaceful protesters. Mukhtar Odah, an Azhar scholar, rejected the label.</p><p>Ahmad al-Raysuni, the maqasid jurist and an expert of the International Islamic Fiqh Academy, answered on record that Gomaa is <span lang=ar dir=rtl>شريك</span> ('an accomplice') in any killing his words and fatwas cause, and called the speech <span lang=ar dir=rtl>تحريض صريح على القتل والتنكيل بالمعارضين</span> ('explicit incitement to killing and abusing opponents'). Al-Raysuni attributes to him the order <span lang=ar dir=rtl>اضرب في المليان</span> ('shoot to kill').</p><p>The letter he signed faults al-Baghdadi for putting a label on whole groups of Muslims and shedding their blood (§§6, 9).</p>",
+  "sources": [
+   "Al Jazeera, 10 Oct 2013, https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+   "Al Jazeera, 13 Oct 2013, https://www.aljazeera.net/news/reportsandinterviews/2013/10/13/الريسوني-مفتي-مصر-السابق-شريك-في-القتل"
+  ],
+  "report": "Signatories report §4, no. 45 Ali Gomaa, item 6 (both pages fetched)",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; a signatory's own record breaks it",
+  "basis": "Both versions state the rule (EN summary 6; AR «لا يجوز في الإسلام قتل النفس البريئة»); the note concerns a signatory's record, not an error in either text.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-035",
+   "approved_version": "C-035",
+   "apply_text": "· severity 2 · application · A signatory called unarmed protesters 'Kharijites of this age' (sig-gomaa-kharijites-2013, note 13)  \n*Items: I0250*\n\n- **Problem:** Al Jazeera, 10 Oct 2013 (https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين) says the videos show him urging soldiers and police to kill «المتظاهرين المنتمين لجماعة الإخوان المسلمين» and calling them خوارج. 'unarmed' (title) and 'anti-coup protesters' are not the source's words; the article's 'peaceful protesters' appears only in his denial.\n- **Now:** A signatory called unarmed protesters 'Kharijites of this age' || he called the anti-coup protesters\n- **Proposed:** A signatory called Brotherhood protesters 'Kharijites of this age' || he called the protesters of the Muslim Brotherhood",
+   "original_proposal": "**C-035** · severity 2 · application · A signatory called unarmed protesters 'Kharijites of this age' (sig-gomaa-kharijites-2013, note 13)  \n*Items: I0250*\n\n- **Problem:** Al Jazeera, 10 Oct 2013 (https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين) says the videos show him urging soldiers and police to kill «المتظاهرين المنتمين لجماعة الإخوان المسلمين» and calling them خوارج. 'unarmed' (title) and 'anti-coup protesters' are not the source's words; the article's 'peaceful protesters' appears only in his denial.\n- **Now:** A signatory called unarmed protesters 'Kharijites of this age' || he called the anti-coup protesters\n- **Proposed:** A signatory called Brotherhood protesters 'Kharijites of this age' || he called the protesters of the Muslim Brotherhood",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-036",
+   "approved_version": "C-036",
+   "apply_text": "· severity 2 · lexicon · sig-gomaa-kharijites-2013 (note 13)  \n*Items: I0250*\n\n- **Problem:** 'a label ... that carries a ruling of blood' is unsourced. The hadith Gomaa echoes gives it: Muslim no. 1064 (2/741-742, https://shamela.ws/book/1727/2383): «يقرأون القرآن لا يجاوز حناجرهم ... لئن أدركتهم لأقتلنهم قتل عاد».\n- **Now:** that carries a ruling of blood.\n- **Proposed:** that carries a ruling of blood: of the people who «يقرأون القرآن لا يجاوز حناجرهم» the same hadith says «لئن أدركتهم لأقتلنهم قتل عاد» ('if I meet them I will kill them as ʿĀd was killed'), Muslim no. 1064 (https://shamela.ws/book/1727/2383).",
+   "original_proposal": "**C-036** · severity 2 · lexicon · sig-gomaa-kharijites-2013 (note 13)  \n*Items: I0250*\n\n- **Problem:** 'a label ... that carries a ruling of blood' is unsourced. The hadith Gomaa echoes gives it: Muslim no. 1064 (2/741-742, https://shamela.ws/book/1727/2383): «يقرأون القرآن لا يجاوز حناجرهم ... لئن أدركتهم لأقتلنهم قتل عاد».\n- **Now:** that carries a ruling of blood.\n- **Proposed:** that carries a ruling of blood: of the people who «يقرأون القرآن لا يجاوز حناجرهم» the same hadith says «لئن أدركتهم لأقتلنهم قتل عاد» ('if I meet them I will kill them as ʿĀd was killed'), Muslim no. 1064 (https://shamela.ws/book/1727/2383).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0030",
+   "approved_version": "M-0030",
+   "apply_text": "Exact Arabic of the حناجر sentence was not returned verbatim by the fetch; the note's wording should be checked against the page text.",
+   "original_proposal": "**M-0030** (I0251, other): Exact Arabic of the حناجر sentence was not returned verbatim by the fetch; the note's wording should be checked against the page text.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0031",
+   "approved_version": "M-0031",
+   "apply_text": "Mukhtār ʿŪda said the fatwa 'has no legal basis' (لا يوجد لها سند شرعي); 'rejected the label' is close but he rejected the fatwa.",
+   "original_proposal": "**M-0031** (I0253, application): Mukhtār ʿŪda said the fatwa 'has no legal basis' (لا يوجد لها سند شرعي); 'rejected the label' is close but he rejected the fatwa.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

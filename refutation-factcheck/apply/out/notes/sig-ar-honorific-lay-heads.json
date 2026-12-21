@@ -1,0 +1,35 @@
+{
+ "note": {
+  "id": "sig-ar-honorific-lay-heads",
+  "cat": "diff",
+  "severity": 1,
+  "section": "signatories",
+  "title": "Arabic gives lay leaders the scholar's honorific",
+  "en": [
+   "19. Azhar Aziz",
+   "22. Nihad Awad",
+   "26. Naeem Baig"
+  ],
+  "ar": [
+   "فضيلة الشيخ أزهر عزيز",
+   "فضيلة الشيخ نهاد عوض",
+   "فضيلة الشيخ نعيم بيغ"
+  ],
+  "body": "<p><b>The Arabic list styles the lay heads of ISNA, CAIR and ICNA <span lang=ar dir=rtl>فضيلة الشيخ</span>, a courtesy form that in modern usage is kept for religious scholars. The English gives them no title.</b> Classically <span lang=ar dir=rtl>الشيخ</span> is an elder, «<span lang=ar dir=rtl>الشيخ: الذي استبانت فيه السن وظهر عليه الشيب</span>» ('the shaykh: one in whom age shows and grey hair appears'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/1473\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 3/31</a>, and a tribal or community head; the scholar's sense is a later extension, and <span lang=ar dir=rtl>فضيلة الشيخ</span> as a scholar's honorific is modern usage.</p><p>Nihad Awad (CAIR) holds a BS in civil engineering from the University of Minnesota, and no religious training is recorded. Naeem Baig (ICNA)'s official speaker biography names no degree; it says he is 'a student of Islam' and lists three units of clinical pastoral education. Azhar Aziz (ISNA)'s training is in finance and business (his NABIC profile: 'a bachelor's degree in Finance and an MBA'), and no Islamic training was found. The Arabic list also calls Oussama Jammal of USCMO <span lang=ar dir=rtl>الشيخ</span>; no Islamic training of his was found, though here the bare <span lang=ar dir=rtl>الشيخ</span> can carry the community-leader sense and is weaker evidence of inflation than <span lang=ar dir=rtl>فضيلة</span>.</p>",
+  "sources": [
+   "<a href=\"https://en.wikipedia.org/wiki/Nihad_Awad\">Wikipedia, \"Nihad Awad\"</a>",
+   "<a href=\"https://parliamentofreligions.org/speakers/naeem-baig/\">Parliament of the World's Religions, speaker biography of Naeem Baig</a>",
+   "<a href=\"https://nabic.org/?p=2338\">NABIC, profile of Azhar Azeez</a>",
+   "<a href=\"https://www.linkedin.com/in/azhar-azeez-a60baa38a/\">LinkedIn, Azhar Azeez</a>",
+   "<a href=\"https://shamela.ws/book/1687/1473\">Ibn Manẓūr, Lisān al-ʿArab 3/31 (shaykh)</a>"
+  ],
+  "report": "Signatories report §7.1 A; §6 nos. 19, 22, 26, 66",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic inflates lay leaders to religious scholars",
+  "basis": "EN lists the three with no title; AR prefixes «فضيلة الشيخ» to each; the sources show no religious training.",
+  "redline": []
+ }
+}

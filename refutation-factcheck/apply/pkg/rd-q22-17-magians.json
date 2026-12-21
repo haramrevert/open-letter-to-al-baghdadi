@@ -1,0 +1,46 @@
+{
+ "note": {
+  "id": "rd-q22-17-magians",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s11",
+  "title": "Q 22:17 lists the Magians apart from the People of the Book",
+  "en": [
+   "and the Magians and the polytheists - God will indeed judge between them on the Day of Resurrection"
+  ],
+  "ar": [
+   "وَالْمَجُوسَ وَالَّذِينَ أَشْرَكُوا إِنَّ اللهَ يَفْصِلُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ"
+  ],
+  "body": "<p>The verse gives no support to 'thus they are People of the Scripture'. It lists the Magians as a group distinct from Jews and Christians, next to the polytheists. Al-Ṭabarī explains them as <span lang=ar dir=rtl>الذي عظموا النيران وخدموها</span> ('those who venerated fires and served them') and the judgement as <span lang=ar dir=rtl>إدخاله النار الأحزاب كلهم والجنة المؤمنين</span> ('putting all the parties into the Fire and the believers into Paradise'). That line covers Jews and Christians as well, so it does not separate the Magians from the People of the Book; the verse's separate listing does.</p><p>Qatāda, in the same place: <span lang=ar dir=rtl>والمجوس: يعبدون الشمس والقمر والنيران. والذين أشركوا: يعبدون الأوثان. والأديان ستة: خمسة للشيطان، وواحد للرحمن</span> ('the Magians worship the sun, the moon and fires; the polytheists worship idols. The religions are six: five belong to Satan and one to the Merciful'), <a class=\"bk\" href=\"https://shamela.ws/book/43/10603\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 18/584–585</a>.</p><p>Best defence: the verse names the Magians separately from the polytheists, which some jurists used for a middle status. That middle status is the jizya rule, which the letter could have argued directly.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 18/584–585 (shamela.ws/book/43/10603, /10604)"
+  ],
+  "report": "Audit Part D, Finding 9",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites Q 22:17 right after وبالتالي هم أهل كتاب, exactly as the English does.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-281",
+   "approved_version": "C-281.r1",
+   "apply_text": "In al-Ṭabarī the verse gives no support to 'thus they are People of the Scripture'. Riḍā (modern) argues the opposite from the same verse and the Sunna, citing ʿAlī and al-Shāfiʿī's al-Umm, while granting that nothing of their scripture was preserved (وإن لم يحفظ منه ما يصحح إطلاق اللقب عليهم), Tafsīr al-Manār 10/255. The ʿAlī report is rejected by Aḥmad («هذا باطل») and Ibn al-Qayyim («لا يصح البتة»), and even if sound would not make the Magians People of the Book in law (see note 22). Either way it concerns the Magians, not the Yazidis. | and the jurists give the Magians a middle status, شبهة كتاب ('a semblance of a scripture'), from the hadith سنوا بهم سنة أهل الكتاب, not from this verse (Ibn Qudāma, al-Mughnī 9/212).",
+   "original_proposal": "**C-281** · severity 2 · application · note 151 (rd-q22-17-magians), first sentence and 'Best defence'  \n*Items: I3195, I3201*\n\n- **Problem:** (1) Riḍā argues from 22:17 plus the Sunna that the Magians had a scripture: «فقد جعل المجوس قسما مستقلا، وجاءت السنة بمعاملتهم كأهل الكتاب ... فدل ذلك على أنهم كانوا أهل كتاب ... وروي ذلك عن علي كرم الله وجهه، وجزم به الشافعي في الأم» (al-Manār 10/255, https://shamela.ws/book/12304/4125). So 'no support' holds for al-Ṭabarī, not for the tradition. Al-Umm itself not checked. (2) 'Some jurists used [22:17] for a middle status' has no source; the middle status is from the hadith: Ibn Qudāma, al-Mughnī 9/212 (https://shamela.ws/book/8463/4126): «وقسم لهم شبهة كتاب، وهم المجوس فحكمهم حكم أهل الكتاب، في قبول الجزية ... لقول النبي: سنوا بهم سنة أهل الكتاب».\n- **Now:** The verse gives no support to 'thus they are People of the Scripture'. | which some jurists used for a middle status.\n- **Proposed:** In al-Ṭabarī the verse gives no support to 'thus they are People of the Scripture'. Riḍā argues the opposite from the same verse and the Sunna, citing ʿAlī and al-Shāfiʿī's al-Umm for the Magians having had a scripture (Tafsīr al-Manār 10/255); even so, that would make the Magians, not the Yazidis, People of the Book. | and the jurists give the Magians a middle status, شبهة كتاب ('a semblance of a scripture'), from the hadith سنوا بهم سنة أهل الكتاب, not from this verse (Ibn Qudāma, al-Mughnī 9/212).",
+   "evidence": [
+    {
+     "text": "al-Manār 10/255: «فقد جعل المجوس قسما مستقلا ... فدل ذلك على أنهم كانوا أهل كتاب، وإن لم يحفظ منه ما يصحح إطلاق اللقب عليهم، وروي ذلك عن علي ... وجزم به الشافعي في الأم»",
+     "url": "https://shamela.ws/book/12304/4125"
+    },
+    {
+     "text": "al-Mughnī 9/212: «وقسم لهم شبهة كتاب، وهم المجوس فحكمهم حكم أهل الكتاب»",
+     "url": "https://shamela.ws/book/8463/4126"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

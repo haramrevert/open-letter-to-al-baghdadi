@@ -1,0 +1,63 @@
+{
+ "note": {
+  "id": "aud-f4-slips-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Slips and compulsion do not make a kāfir: accurate",
+  "en": [
+   "It is, after all, possible that the person was coerced, ignorant, insane or did not mean it"
+  ],
+  "ar": [
+   "مكرها، أو غير قاصد، أو جاهلا، أو مجنونا"
+  ],
+  "body": "<p><b>Correct for slips of the tongue and for compulsion.</b> Ibn Nujaym, on the same page that rules joking words to be kufr: <span lang=ar dir=rtl>ومن تكلم بها مخطئا أو مكرها لا يكفر عند الكل</span> ('whoever says it by mistake or under compulsion does not become a kāfir, according to all'), <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/134</a>.</p><p>So the letter's 'not just absentminded words' is right where the words are a genuine slip. Deliberate and joking speech is another matter: the same page counts it kufr whatever the speaker intended (see the note on 'disbelief requires the intention of disbelief').</p><p>The tafsīr has a case for it: the man in Muslim's hadith who, overjoyed at finding his lost camel, said <span lang=ar dir=rtl>اللهم أنت عبدي وأنا ربك</span> (\"O God, you are my servant and I am your lord\") <span lang=ar dir=rtl>أخطأ من شدة الفرح</span> (\"misspoke out of sheer joy\") and was not counted an unbeliever, quoted by Ibn Kathīr on 42:25 (<a class=\"bk\" href=\"https://shamela.ws/book/8473/3703\" target=\"_blank\" rel=\"noopener\">7/205</a>). The excuse covers a slip; the Tabūk jesters of 9:65-66, who spoke deliberately, were not excused.</p>",
+  "sources": [
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134 (shamela.ws/book/12227/1706)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 7/205 (shamela.ws/book/8473/3703)",
+   "(<a href=\"https://shamela.ws/book/8473/3703\">Ibn Kathīr (ed. Salāma) 7/205</a>; <i>(corrected 20 Dec 2026: was listed as \"ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 7/205 (shamela.ws/book/23604)\")</i>)"
+  ],
+  "report": "Audit A, Finding 4 ('What the letter gets right here')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Checked in both versions and found accurate.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-262",
+   "approved_version": "C-262",
+   "apply_text": "· severity 2 · application · note 131 (aud-f4-slips-accurate), third paragraph  \n*Items: I2888*\n\n- **Problem:** «أخطأ من شدة الفرح» is Mohammed's own wording in the hadith (Muslim 2747, https://shamela.ws/book/1727/6893: «ثم قال من شدة الفرح: اللهم! أنت عبدي وأنا ربك. أخطأ من شدة الفرح»), not a gloss. The hadith is a parable on God's joy at repentance; 'was not counted an unbeliever' is the note's inference. The inference is fair (he calls it a slip) but must be marked as such.\n- **Now:** and was not counted an unbeliever, quoted by Ibn Kathīr on 42:25 (7/205).\n- **Proposed:** in Mohammed's own words, in a parable about God's joy at repentance that treats the words as a slip, not as unbelief (Muslim no. 2747, https://shamela.ws/book/1727/6893); quoted by Ibn Kathīr on 42:25 (7/205).",
+   "original_proposal": "**C-262** · severity 2 · application · note 131 (aud-f4-slips-accurate), third paragraph  \n*Items: I2888*\n\n- **Problem:** «أخطأ من شدة الفرح» is Mohammed's own wording in the hadith (Muslim 2747, https://shamela.ws/book/1727/6893: «ثم قال من شدة الفرح: اللهم! أنت عبدي وأنا ربك. أخطأ من شدة الفرح»), not a gloss. The hadith is a parable on God's joy at repentance; 'was not counted an unbeliever' is the note's inference. The inference is fair (he calls it a slip) but must be marked as such.\n- **Now:** and was not counted an unbeliever, quoted by Ibn Kathīr on 42:25 (7/205).\n- **Proposed:** in Mohammed's own words, in a parable about God's joy at repentance that treats the words as a slip, not as unbelief (Muslim no. 2747, https://shamela.ws/book/1727/6893); quoted by Ibn Kathīr on 42:25 (7/205).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0686",
+   "approved_version": "M-0686",
+   "apply_text": "Speaker is the man in Mohammed's parable (Anas narrating); add the Muslim number and page.",
+   "original_proposal": "**M-0686** (I2887, link): Speaker is the man in Mohammed's parable (Anas narrating); add the Muslim number and page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0687",
+   "approved_version": "M-0687",
+   "apply_text": "No page link for the Tabūk occasion of 9:65-66.",
+   "original_proposal": "**M-0687** (I2889, link): No page link for the Tabūk occasion of 9:65-66.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0688",
+   "approved_version": "M-0688.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Also drop the visible '(corrected 20 Dec 2026: was listed as ...)' text; the clean entry 'Ibn Kathīr, Tafsīr, ed. Salāma 7/205 (shamela.ws/book/8473/3703)' already has the right edition.",
+   "original_proposal": "**M-0688** (I2893, other): Raw HTML in Sources shows an internal correction note ('corrected 20 Dec 2026 ...') to readers; duplicate of sources[2].",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}
