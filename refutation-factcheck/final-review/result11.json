@@ -1,0 +1,336 @@
+{
+ "slice": 11,
+ "notes_checked": 26,
+ "quotes_checked": 58,
+ "links_checked": 110,
+ "findings": [
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Enes Karić is put among those whose Arabic comes only from a language course or secular university, but the linked Wikipedia page records that he studied Islam at Sarajevo (graduated 1981) and did postgraduate study in Cairo and at al-Azhar (1983). By the appendix's own rule ('Everyone whose record shows al-Azhar ... meets point 2 on paper') he belongs in the last group; the row should be moved and the table counts adjusted.",
+   "evidence": [
+    {
+     "text": "'initially studied Islam and political science at the University of Sarajevo and graduated in 1981 and 1982 respectively'; 'MA in philosophy ... 1986'; 'Ph.D. in philology from the University of Belgrade in 1989'; postgraduate study at Cairo (1983), al-Azhar (1983), Yale (1990), Oxford (2006)",
+     "url": "https://en.wikipedia.org/wiki/Enes_Kari%C4%87"
+    }
+   ],
+   "old": "University of Sarajevo; PhD in philology, Belgrade.",
+   "new": "Islamic studies and political science, Sarajevo (1981, 1982); postgraduate study in Cairo and at al-Azhar (1983); MA in philosophy, Sarajevo; PhD in philology, Belgrade."
+  },
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "overclaim",
+   "problem": "Moez Masoud is listed among native speakers whose recorded training lies outside the traditional sciences, but the linked page says he studied Islamic theology under many prominent scholars for over ten years. The teachers are unnamed, so the record is weak, but it is not empty; the row should say so (or move him to the 'not shown' group).",
+   "evidence": [
+    {
+     "text": "'studied Islamic Theology under many prominent scholars for over ten years' ... 'to find authentic sources on Islam's inner spirit and the orthodox understanding of Sacred law'",
+     "url": "https://en.wikipedia.org/wiki/Moez_Masoud"
+    }
+   ],
+   "old": "American University in Cairo; MPhil in psychology and religion, Cambridge.",
+   "new": "American University in Cairo; MPhil in psychology and religion, Cambridge; 'studied Islamic Theology under many prominent scholars for over ten years' (teachers not named)."
+  },
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The source says what Lumbard studied with the traditional teachers and where: Qurʾān, ḥadīth, Sufism and Islamic philosophy in Morocco, Egypt, Yemen and Iran. 'Study with unnamed traditional teachers' hides that this includes Qurʾān (exegesis is one of point 2's sciences).",
+   "evidence": [
+    {
+     "text": "'he studied Qur'an, Hadith, Sufism, and Islamic philosophy with traditional teachers in Morocco, Egypt, Yemen, and Iran'",
+     "url": "https://en.wikipedia.org/wiki/Joseph_E._B._Lumbard"
+    }
+   ],
+   "old": "study with unnamed traditional teachers.",
+   "new": "study of Qurʾān, ḥadīth, Sufism and Islamic philosophy with unnamed traditional teachers in Morocco, Egypt, Yemen and Iran."
+  },
+  {
+   "note": "app-arabic",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "Point 3 says the six of the first table 'have biographies that list their education in full'. Two of the six do not: the La Nación interview for Omar Abboud gives no education at all, and Naeem Baig's profile says only 'a student of Islam' and '3 Units in Clinical Pastoral Education'. For these two the record is silent rather than complete, so the strong form of the charge ('on their own published biographies') rests firmly on four, not six.",
+   "evidence": [
+    {
+     "text": "Abboud: 'Yo tan sólo soy un creyente islámico que acompaña a Su Santidad' ... 'no represento a los musulmanes'; the page says nothing about his education",
+     "url": "https://www.lanacion.com.ar/el-mundo/omar-abboud-la-invitacion-es-un-gesto-que-tiene-escala-universal-nid1693396"
+    },
+    {
+     "text": "Baig: 'a student of Islam'; 'has successfully completed 3 Units in Clinical Pastoral Education'; no other schooling",
+     "url": "https://parliamentofreligions.org/speakers/naeem-baig/"
+    }
+   ],
+   "old": "3. Six signatories (the first table) have biographies that list their education in full, with no Arabic or Sharia study in it.",
+   "new": "3. Six signatories (the first table) have published profiles that record no Arabic or Sharia study (four list a full secular education; for Omar Abboud the source gives no education at all, and for Naeem Baig only 'a student of Islam')."
+  },
+  {
+   "note": "app-arabic",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "'The other eighteen' counts only the three with no record and the fifteen of the third table, and leaves out the twelve of the second table, whom the appendix itself describes as having no recorded training in the sciences point 2 lists. The count is softer than the appendix's own tables.",
+   "evidence": [],
+   "old": "and nothing shows that the other eighteen did not.",
+   "new": "and nothing shows that the others named in this appendix (the three with no record and those of the second and third tables) did not."
+  },
+  {
+   "note": "app-arabic",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "Same undercount in the dilemma: 'eighteen more' omits the second table.",
+   "evidence": [],
+   "old": "with eighteen more not shown to qualify",
+   "new": "with the others named here not shown to qualify"
+  },
+  {
+   "note": "app-arabic",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The linked Dar al-Ifta obituary gives no education for Jaʿfar ʿAbd al-Salām; it calls him a prominent figure of al-Azhar whose legacy is in the legal and Sharia field. 'International law' comes from the letter's own signatory list (Prof. of International Humanitarian Law), which is a post, not a recorded education. The row should say what it rests on.",
+   "evidence": [
+    {
+     "text": "علمًا بارزًا من أعلام الأزهر الشريف ... المجال القانوني والشرعي (no degree or institution named)",
+     "url": "https://www.dar-alifta.org/ar/Articles/Details/5837/مفتي-الجمهورية-ينعى-الدكتور-جعفر-عبد-السلام-الأمين-العام-لرابطة-الجامعات-الإسلامي"
+    }
+   ],
+   "old": "International law.",
+   "new": "Professor of international humanitarian law (the letter's own list); the linked obituary names no education and calls him <span lang=ar dir=rtl>علمًا بارزًا من أعلام الأزهر الشريف</span>."
+  },
+  {
+   "note": "app-arabic",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Youm7 page, as fetched, gives al-Sharif's birth date, birthplace, parliamentary career and appointment as naqīb al-ashrāf, but no degree, university or honorary doctorate. 'BA in commerce, Assiut; honorary doctorate' is not on the linked page (fetched copy; the live page could not be opened directly).",
+   "evidence": [
+    {
+     "text": "No education mentioned; born 4 March 1956 in Akhmim, Sohag; naqib al-ashraf from 2008",
+     "url": "https://www.youm7.com/2532609"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "app-arabic",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The IAGD profile names no institution for the PhD; 'Lampeter' is not on the linked page.",
+   "evidence": [
+    {
+     "text": "'Ph.D. in Theology and Religious Studies' (no institution); 'Hafiz of the Holy Qur'an' since his youth",
+     "url": "https://iagd.net/religiousdirector/"
+    }
+   ],
+   "old": "Hafiz; PhD in theology and religious studies, Lampeter (secular).",
+   "new": "Hafiz; PhD in theology and religious studies (institution not named on the profile)."
+  },
+  {
+   "note": "app-arabic",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Wikipedia page gives only 'Education: Marmara University'; '(Turkish state theology)' is not on it.",
+   "evidence": [
+    {
+     "text": "Infobox: 'Education: Marmara University.' No faculty or degree named.",
+     "url": "https://en.wikipedia.org/wiki/Mustafa_%C3%87a%C4%9Fr%C4%B1c%C4%B1"
+    }
+   ],
+   "old": "Marmara University (Turkish state theology).",
+   "new": "Marmara University (faculty not named on the page)."
+  },
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The Kentucky page says Bagby's PhD was 'with specialty in Islamic Law'; '(secular)' alone hides this. The institution is secular; the specialty is not.",
+   "evidence": [
+    {
+     "text": "'Dr. Bagby obtained his PhD from the University of Michigan in Near Eastern Studies (1986) with specialty in Islamic Law.'",
+     "url": "https://www.as.uky.edu/node/150367"
+    }
+   ],
+   "old": "PhD in Near Eastern Studies, University of Michigan, 1986 (secular).",
+   "new": "PhD in Near Eastern Studies, University of Michigan, 1986, 'with specialty in Islamic Law' (secular institution)."
+  },
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The linked page also records a PhD (University of Wales, Lampeter, 2010), which the row omits.",
+   "evidence": [
+    {
+     "text": "'He received his Ph.D. at the University of Wales, Lampeter, in May 2010'",
+     "url": "https://en.wikipedia.org/wiki/Amr_Khalid"
+    }
+   ],
+   "old": "BA in commerce (accounting), Cairo; a diploma from an Islamic studies institute (2001).",
+   "new": "BA in commerce (accounting), Cairo; a diploma from an Islamic studies institute (2001); PhD, University of Wales, Lampeter (2010)."
+  },
+  {
+   "note": "app-arabic",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The five ranks of muftī, including the fourth that is quoted, are Ibn al-Ṣalāḥ's (Abū ʿAmr), which al-Nawawī reproduces and adopts; the page names him (قال أبو عمرو). The quote itself is exact. The same page also says every rank requires حفظ المذهب وفقه النفس, which supports the second horn.",
+   "evidence": [
+    {
+     "text": "(الحالة الرابعة) أن يقوم بحفظ المذهب ونقله وفهمه في الواضحات والمشكلات ولكن عنده ضعف في تقرير أدلته ... فهذا يعتمد نقله وفتواه به فيما يحكيه من مسطورات مذهبه ... قال أبو عمرو ... فصل هذه أصناف المفتين وهي خمسة وكل صنف منها يشترط فيه حفظ المذهب وفقه النفس",
+     "url": "https://shamela.ws/book/2186/43"
+    }
+   ],
+   "old": "Al-Nawawī accepts",
+   "new": "Al-Nawawī, following Ibn al-Ṣalāḥ, accepts"
+  },
+  {
+   "note": "app-ibnashur",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The matn of al-Ṭabarī no. 5832 (Ibn ʿAbbās: وذلك لما دخل الناس في الإسلام، وأعطى أهل الكتاب الجزية) is on the next page (Dār al-Tarbiya 5/414); page 5/413 holds only the start of its chain. No. 5829 is correctly on 5/413.",
+   "evidence": [
+    {
+     "text": "5/413 ends: ٥٨٣٢ - حدثني محمد بن سعد، قال: حدثني أبي، قال: حدثني عمي، قال:",
+     "url": "https://shamela.ws/book/43/2720"
+    },
+    {
+     "text": "5/414: حدثني أبي، عن أبيه، عن ابن عباس: لا إكراه في الدين ... قال: وذلك لما دخل الناس في الإسلام، وأعطى أهل الكتاب الجزية",
+     "url": "https://shamela.ws/book/43/2721"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/43/2720\" target=\"_blank\" rel=\"noopener\">no. 5832</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/43/2721\" target=\"_blank\" rel=\"noopener\">no. 5832</a>"
+  },
+  {
+   "note": "app-ibnashur",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The friendship 'since 1317/1899' is on p. 157 (انعقدت بيني وبينه سنة ١٣١٧ صداقة), but the link for 'al-Aʿmāl al-kāmila 11/1:155-157' goes to p. 155.",
+   "evidence": [
+    {
+     "text": "انعقدت بيني وبينه سنة ١٣١٧ صداقة بلغت في صفائها ومتانتها الغاية التي ليس بعدها غاية",
+     "url": "https://shamela.ws/book/14579/5033"
+    }
+   ],
+   "old": "friends since 1317/1899 (<a class=\"bk\" href=\"https://shamela.ws/book/14579/5031\" target=\"_blank\" rel=\"noopener\"><i>al-Aʿmāl al-kāmila</i> 11/1:155-157</a>)",
+   "new": "friends since 1317/1899 (<a class=\"bk\" href=\"https://shamela.ws/book/14579/5033\" target=\"_blank\" rel=\"noopener\"><i>al-Aʿmāl al-kāmila</i> 11/1:157</a>; the biography runs 155-157)"
+  },
+  {
+   "note": "app-glossary",
+   "type": "school",
+   "severity": "minor",
+   "problem": "The ijbār entry cites the Ḥanbalī muʿtamad correctly but hides the internal dissent recorded in the same lines: Abū Bakr (ʿAbd al-ʿAzīz) and Ibn Taymiyya held the adult virgin is not compelled, and al-Fāʾiq calls that the sounder view.",
+   "evidence": [
+    {
+     "text": "المسألة الخامسة: البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب ... وعنه: لا يجبرها. اختاره أبو بكر. والشيخ تقي الدين ... قال في «الفائق»: وهو الأصح",
+     "url": "https://shamela.ws/book/21609/3598"
+    }
+   ],
+   "old": "(al-Inṣāf 8/55: «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»)",
+   "new": "(al-Inṣāf 8/55: «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»; the same page records the contrary report, chosen by Abū Bakr and Ibn Taymiyya, which al-Fāʾiq calls «الأصح»)"
+  },
+  {
+   "note": "app-glossary",
+   "type": "school",
+   "severity": "minor",
+   "problem": "The dār al-ḥarb definition gives the view of the Mālikīs, Ḥanbalīs and Abū Ḥanīfa's two companions as if it were the Ḥanafī school's whole position. The Mawsūʿa (20/202) records that Abū Ḥanīfa himself requires two more conditions before a land of Islam becomes a land of unbelief.",
+   "evidence": [
+    {
+     "text": "وقال المالكية، والحنابلة، وصاحبا أبي حنيفة: تصير دار الإسلام دار كفر بظهور أحكام الكفر فيها. وذهب أبو حنيفة إلى أنه لا تصير دار كفر إلا بثلاث شرائط: ظهور أحكام الكفر فيها. أن تكون متاخمة لدار الكفر. أن لا يبقى فيها مسلم، ولا ذمي آمنا بالأمان الأول",
+     "url": "https://shamela.ws/book/11430/12297"
+    }
+   ],
+   "old": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201, a modern compilation citing al-Badaʾiʿ 7/130-131).",
+   "new": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201, a modern compilation citing al-Badaʾiʿ 7/130-131); for a land of Islam to become one, Abu Hanifa adds that it border dar al-harb and that no Muslim or dhimmi remain safe under the first guarantee (20/202)."
+  },
+  {
+   "note": "app-glossary",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The glossary has no links at all; one entry ends with a bare, unlinked 'shamela.ws/book/1687/871', and its Arabic quotations are not in <span lang=ar dir=rtl>. The house rule is that every book quote links to its page.",
+   "evidence": [
+    {
+     "text": "Lisān 2/67: فجأة إذا لم يكن عن تدبر ولا تردد ... وقال ابن الأثير ... والفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر",
+     "url": "https://shamela.ws/book/1687/871"
+    }
+   ],
+   "old": " shamela.ws/book/1687/871</dd>",
+   "new": " (<a class=\"bk\" href=\"https://shamela.ws/book/1687/871\" target=\"_blank\" rel=\"noopener\">Lisān 2/67</a>)</dd>"
+  },
+  {
+   "note": "s9",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "Al-Dhahabī does not report Ibn Taymiyya's last words; he says Ibn Taymiyya 'in his last days used to say' he declared no one of the community a kāfir. The deathbed words on that page are al-Ashʿarī's.",
+   "evidence": [
+    {
+     "text": "لما قرب حضور أجل أبي الحسن الأشعري ... فقال: اشهد علي أني لا أكفر أحدا من أهل القبلة ... قلت: وبنحو هذا أدين، وكذا كان شيخنا ابن تيمية في أواخر أيامه يقول: أنا لا أكفر أحدا من الأمة",
+     "url": "https://shamela.ws/book/22669/6539"
+    }
+   ],
+   "old": "al-Dhahabī's report of Ibn Taymiyya's last words is quoted correctly",
+   "new": "al-Dhahabī's report of what Ibn Taymiyya used to say in his last days («في أواخر أيامه يقول: أنا لا أكفر أحدا من الأمة», Siyar 11/393) is quoted correctly"
+  },
+  {
+   "note": "s9",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The Nuṣayrī fatwā (35/149) makes a group takfīr, but the takfīr of anyone who doubts their kufr is not in it; it is in Ibn Taymiyya's statement on the Druze two pages on (35/162). As written, the sentence can be read as putting both rulings in the 35/149 fatwā.",
+   "evidence": [
+    {
+     "text": "35/149: هؤلاء القوم المسمون بالنصيرية هم وسائر أصناف القرامطة الباطنية أكفر من اليهود والنصارى",
+     "url": "https://shamela.ws/book/7289/16592"
+    },
+    {
+     "text": "35/162: كفر هؤلاء مما لا يختلف فيه المسلمون؛ بل من شك في كفرهم فهو كافر مثلهم",
+     "url": "https://shamela.ws/book/7289/16605"
+    }
+   ],
+   "old": "and by Ibn Taymiyya's fatwā on the Nuṣayrīs (Majmūʿ 35/149)",
+   "new": "and by Ibn Taymiyya, whose fatwā on the Nuṣayrīs condemns the whole group (Majmūʿ 35/149) and who says of the Druze «بل من شك في كفرهم فهو كافر مثلهم» (35/162)"
+  },
+  {
+   "note": "s23",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Lisān 13/451 gives only the sense of residence (المنزل تقيم به, 'the dwelling where you reside'); the sense 'where one was born' (the owner's ruling) is not on that page, so the citation should be tied to the second sense only.",
+   "evidence": [
+    {
+     "text": "وطن: الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله",
+     "url": "https://shamela.ws/book/1687/7012"
+    }
+   ],
+   "old": "the place one was born or lives (Lisān al-ʿArab 13/451: المنزل تقيم به)",
+   "new": "the place one was born or lives (for the second, Lisān al-ʿArab 13/451: المنزل تقيم به, 'the dwelling where you reside')"
+  },
+  {
+   "note": "app-citations",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "Three rows are marked 'correct' although the note says part of the reference was not checked: s12 fn46 (Maʿrifa 11/135 and Kubrā 'unchecked'), s14 fn47 ('Tabarani page unchecked') and s23 fn55 ('Ibn Hibban page unchecked'). The 137 'correct' count therefore includes partly unchecked references; either mark them, or say in the header that 'correct' means the parts reached were correct.",
+   "evidence": [],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "s21",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "The verdict faults the letter's 'national security' licence to restrict the Sharia only for lacking a source. Under the owner's ruling, obedience is tied to leading by the Book of God (Muslim 1838, Shamela 1727/4696: يقودكم بكتاب الله فاسمعوا له وأطيعوا), and a ruler who does not rule by the Sharia can be removed whatever kufr label he is given. The verdict could say so, keeping removal separate from armed revolt. This is a suggestion and changes no text.",
+   "evidence": [
+    {
+     "text": "Muslim 1838, باب وجوب طاعة الأمراء في غير معصية",
+     "url": "https://shamela.ws/book/1727/4696"
+    }
+   ],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "app-ibnashur: New Lines (2024), Al-Jazeera (2023, including the quoted fatwa يجب الصوم على الأصحّاء ... and زلّة كبيرة), al-Fāyiz's forum post of 28 May 2010 (al-Maghrāwī and al-Khālidī phrases), the kalemtayeb.com article and Kraïem (1956): none is linked in the appendix and none could be found; the claims rest on them alone.",
+  "app-arabic: most source hosts (Wikipedia, NABIC, ICNA/Parliament, Georgetown, UKY, Birmingham, IAGD, IIFA, Dar al-Ifta, La Nación, Marefa, Parlmany, Youm7, Manhom, CiNii, Nation's Mosque) are blocked to curl here; all 33 were read through the WebFetch tool, which sometimes serves a stored copy. Ranks and numbers were checked against en_sign.json, not against the signatories table, which is outside this slice.",
+  "app-arabic: whether Hatem Bazian, Mohammed Bechari, Salmann Tamimi and Mustafa Abu Sway are native Arabic speakers, and whether Omar Abboud is a non-Arab, rests on the appendix; no source was opened for it.",
+  "app-glossary: not opened (no link given, no time): Ibn Nujaym, al-Baḥr al-rāʾiq 5/76-77; Ibn al-Qayyim, Iʿlām 1/32-34; Minhāj p. 206 (the text والجد كالأب عند عدمه was found in the Minhāj commentaries, the page was not); al-Muṭliʿ p. 247; al-Mawsūʿa 23/12; al-Hidāya on ghulūl and muthla; al-Mughnī 8/304 and 9/212; al-Nawawī and al-Qāḍī ʿIyāḍ on muthla; al-Jurjānī, al-Taʿrīfāt; al-Ṣaghānī/al-Sakhāwī/al-Qārī on 'love of the homeland'; al-Bayhaqī on the ṭulaqāʾ; Ibn Taymiyya on istiḥlāl; al-Ghazālī on istiṣlāḥ; Ibn al-Humām on taghallub; Lisān on dawla, istikhlāf and surriyya. The Ṭabarī ʿAṭāʾ/al-Ḥasan passage was verified in the Dār al-Tarbiya edition (22/155-156); the edition behind '21/185-186' is not named and was not opened. The Bukhārī no. 4514 report was found, but Shamela's Sulṭāniyya numbers that block 4515; the al-Bughā/Fatḥ number 4514 was not confirmed on a numbered page.",
+  "Section verdicts: not opened: al-Burhān 2/869 §1483; Ibn Kathīr on 24:55; al-Shāṭibī and Ibn ʿAbd al-Barr (s4); al-Bukhārī 4121; Ibn Bāz, Majmūʿ 3/196; Zād al-masīr 4/434, 4/499, 2/314, 3/63; Ibn Kathīr, al-Sīra 4/600; Muslim 1755; al-Dardīr/al-Dasūqī 2/201; al-Māwardī, al-Qurṭubī, Ibn Ḥazm and al-Jaṣṣāṣ (s21); the 2012 FSA statement; al-Shāfiʿī on grave structures; al-Bukhārī 428; al-Manūfī and al-Qārī (s23); the Permanent Committee fatwa; al-Aṣl; al-Rāzī's Abū Ṣāliḥ report (s-conclusion); al-Dhahabī on Nuʿaym. Verified: s21 al-Nawawī 12/229, s10 Tafsīr al-Manār 10/255, s9 Majmūʿ 35/149 and Siyar 11/393, s8 Majmūʿ 20/101-102, s21 al-Tirmidhī 1450 (غريب), intro Fatḥ 6/98, s22 al-Zuḥaylī 8/6166, s24 al-Mughnī (Turkī 13/150 = 9/294).",
+  "app-citations: the 18 internal #note- anchors were not resolved (the notes are outside this slice). Citation rows whose verdict depends on other editions (Istīʿāb, Kashf 2/654, Majmaʿ Qudsī pagination, Mustaṣfā Risāla ed., Ibn Hishām, Maʿrifa) were not re-checked beyond the linked Shamela pages.",
+  "app-method: the process claims (second reader, high-resolution re-check, 40/44 PDF pages) could not be verified; the date 24 Dhū al-Qaʿda 1435 / 19 September 2014 matches en_text.md."
+ ]
+}

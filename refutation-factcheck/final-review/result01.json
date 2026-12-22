@@ -1,0 +1,202 @@
+{
+ "slice": 1,
+ "notes_checked": 15,
+ "quotes_checked": 226,
+ "links_checked": 161,
+ "findings": [
+  {
+   "note": "aud-method-merciful",
+   "type": "school",
+   "severity": "overclaim",
+   "problem": "Rawḍa 11/117 does not give the aṣḥāb a single 'stricter' view that the layman must adopt one school: al-Nawawī reports two wajhs (one lets him ask whom he likes, the other, held firmly by Abū al-Ḥasan al-Kiyā, binds him to one school), and 'هذا كلام الأصحاب' closes that whole two-sided report.",
+   "evidence": [
+    {
+     "text": "... وجهين حكاهما ابن برهان ... في أن العامي هل يلزمه التقيد بمذهب معين؟ أحدهما: لا ... والثاني وبه قطع أبو الحسن إلكيا: يلزمه ... لئلا يتلقط رخص المذاهب ... هذا كلام الأصحاب، والذي يقتضيه الدليل أنه لا يلزمه التمذهب بمذهب",
+     "url": "https://shamela.ws/book/499/4435"
+    }
+   ],
+   "old": "Within the Shāfiʿī school the stated view of the <i>aṣḥāb</i> is stricter: the layman must adopt one school (<span lang=ar dir=rtl>هذا كلام الأصحاب</span>, 'this is what the aṣḥāb say'); only al-Nawawī's own preference",
+   "new": "Within the Shāfiʿī school the <i>aṣḥāb</i> split, in al-Nawawī's report, into two views on whether the layman must adopt one school; Abū al-Ḥasan al-Kiyā held firmly that he must, <span lang=ar dir=rtl>لئلا يتلقط رخص المذاهب</span> ('so that he does not pick out the concessions of the schools'), and al-Nawawī closes the report with <span lang=ar dir=rtl>هذا كلام الأصحاب</span> ('this is what the aṣḥāb say'); al-Nawawī's own preference"
+  },
+  {
+   "note": "aud-f2-amnesty",
+   "type": "quote",
+   "severity": "error",
+   "problem": "Ibn Isḥāq's unchained list (Ibn Hishām 2/410) names three women, not two: Ibn Khaṭal's two singing girls and Sāra, a freedwoman of the Banū ʿAbd al-Muṭṭalib, 'among those who harmed him in Mecca'. The note presents the passage as naming 'the two women' as the singing girls and then says the women's only recorded offence is songs; Sāra's offence is a non-specified أذى (the text does not say physical or verbal).",
+   "evidence": [
+    {
+     "text": "وكانت له قينتان: فرتنى وصاحبتها، وكانتا تغنيان بهجاء رسول الله ... وسارة، مولاة لبعض بني عبد المطلب. وعكرمة بن أبي جهل. وكانت سارة ممن يؤذيه بمكة",
+     "url": "https://shamela.ws/book/23833/1147"
+    }
+   ],
+   "old": "The same unchained passage names the two women as Ibn Khaṭal's singing girls: ",
+   "new": "The same unchained passage names three women. One is Sāra, a freedwoman of the Banū ʿAbd al-Muṭṭalib: <span lang=ar dir=rtl>وكانت سارة ممن يؤذيه بمكة</span> ('Sāra was among those who harmed him in Mecca'; the text does not say whether the harm was physical or verbal), <a class=\"bk\" href=\"https://shamela.ws/book/23833/1147\" target=\"_blank\" rel=\"noopener\">2/410</a>. The other two are Ibn Khaṭal's singing girls: "
+  },
+  {
+   "note": "aud-f2-amnesty",
+   "type": "logic",
+   "severity": "error",
+   "problem": "Follows from the omission above: by Ibn Isḥāq's own list the women's recorded offences are the songs and, for Sāra, unspecified harm in Mecca, not songs alone.",
+   "evidence": [
+    {
+     "text": "وكانت سارة ممن يؤذيه بمكة",
+     "url": "https://shamela.ws/book/23833/1147"
+    }
+   ],
+   "old": "Read by the sīra writers' own standard, the women's only recorded offence is songs;",
+   "new": "Read by the sīra writers' own standard, the women's recorded offences are songs and, for Sāra, harm in Mecca of an unstated kind;"
+  },
+  {
+   "note": "aud-f2-prisoners-forbidden",
+   "type": "school",
+   "severity": "minor",
+   "problem": "The note leaves the Mālikī manual out and relies on Ibn Qudāma's report of Mālik, but Khalīl's Mukhtaṣar itself (1/408) lists killing first among the imam's options for captives, so the claim is false for the manuals of all four schools (note aud-majority-claim already names Khalīl for this).",
+   "evidence": [
+    {
+     "text": "ووجب إن رجا حياة أو طولها كالنظر في الأسرى بقتل، أو من، أو فداء، أو جزية، أو استرقاق",
+     "url": "https://shamela.ws/book/14605/299"
+    }
+   ],
+   "old": "<p><b>False as the rule of the Ḥanafī, Shāfiʿī and Ḥanbalī manuals, and of Mālik as Ibn Qudāma reports him.</b></p><ul>",
+   "new": "<p><b>False as the rule of the manuals of all four schools.</b></p><ul><li>Mālikī, Khalīl: among the imam's duties is <span lang=ar dir=rtl>النظر في الأسرى بقتل، أو منّ، أو فداء، أو جزية، أو استرقاق</span> ('deciding on the captives: killing, release, ransom, jizya or enslavement'), <a class=\"bk\" href=\"https://shamela.ws/book/14605/299\" target=\"_blank\" rel=\"noopener\"><i>Mukhtaṣar</i> 1/408</a>; Ibn Qudāma reports Mālik as holding the Ḥanbalī view (9/221, below).</li>"
+  },
+  {
+   "note": "aud-majority-claim",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The Qudūrī quote stops before the third option on the same line (leaving the captives free as dhimmīs), and the note names Khalīl for the prisoners ruling while linking only his jihad page (1/405); his prisoners rule is at 1/408.",
+   "evidence": [
+    {
+     "text": "وهو في الأسارى بالخيار إن شاء قتلهم وإن شاء استرقهم وإن شاء تركهم أحرارا ذمة للمسلمين",
+     "url": "https://shamela.ws/book/124336/222"
+    },
+    {
+     "text": "كالنظر في الأسرى بقتل، أو من، أو فداء، أو جزية، أو استرقاق",
+     "url": "https://shamela.ws/book/14605/299"
+    }
+   ],
+   "old": "('if he wishes he kills them, and if he wishes he enslaves them', ",
+   "new": "('if he wishes he kills them, and if he wishes he enslaves them'; the third option is to leave them free as dhimmīs, "
+  },
+  {
+   "note": "aud-f1-defensive-schools",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The ellipsis in Abū Ḥanīfa's truce text cuts the condition that follows: a truce is allowed when the Muslims are weak, or when they are strong but the truce is better for them. The quote as cut reads as a flat ban whenever the Muslims are stronger.",
+   "evidence": [
+    {
+     "text": "لا ينبغي موادعة أهل الحرب إذا كان بالمسلمين عليهم قوة، وإن كان المسلمون لا قوة لهم عليهم، أو كانت لهم قوة إلا أن الموادعة خير للمسلمين وأصلح في التدبير، فلا بأس بذلك، وأما إذا استغنوا عن الموادعة فلا يجوز",
+     "url": "https://shamela.ws/book/30052/5342"
+    }
+   ],
+   "old": "God has commanded jihad and the killing of the polytheists', al-Qudūrī,",
+   "new": "God has commanded jihad and the killing of the polytheists'; the elided lines allow it when the Muslims are weak, or when, though strong, the truce is better for them, al-Qudūrī,"
+  },
+  {
+   "note": "aud-f2-single-soldier",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The eight or nine hundred count is not Ibn Isḥāq's own: he reports it from 'the one who gives them the highest number' (والمكثر لهم يقول).",
+   "evidence": [
+    {
+     "text": "وهم ستّ مائة أو سبع مائة، والمكثر لهم يقول: كانوا بين الثمان مائة والتسع مائة",
+     "url": "https://shamela.ws/book/23833/978"
+    }
+   ],
+   "old": "and his higher count of eight or nine hundred come without a chain",
+   "new": "and the higher count of eight or nine hundred that he reports from others (<span lang=ar dir=rtl>والمكثر لهم يقول</span>, 'the one who gives the most says') come without a chain"
+  },
+  {
+   "note": "aud-f2-prisoners-forbidden",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The printed Mabsūṭ 10/139 reads «لا يجوز المفاداة للشيخ الكبير», while the reason that follows (no due killing is dropped, no fighter is returned, 'like selling them food') can only justify permission. The note's 'Muḥammad allows it' follows the reasoning, which is likely right, but it does not say that the printed text reads the opposite.",
+   "evidence": [
+    {
+     "text": "وعن محمد - رحمه الله تعالى - قال: لا يجوز المفاداة للشيخ الكبير الذي لا يرجى له نسل، ولا رأي له في الحرب بالمال؛ لأن مثله لا يقتل، وليس في المفاداة ترك القتل المستحق، ولا تقوية المشركين بإعادة المقاتل إليهم فهو كبيع الطعام",
+     "url": "https://shamela.ws/book/5423/2144"
+    }
+   ],
+   "old": "Muḥammad allows it for an old man past fighting, because",
+   "new": "Muḥammad allows it for an old man past fighting (the printed text reads <span lang=ar dir=rtl>لا يجوز</span>, apparently a slip, since the reason that follows is a reason for allowing it), because"
+  },
+  {
+   "note": "aud-p22-refs",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The al-Istīʿāb link goes to Shamela page 812, which is 2/811; 2/812 (the al-ʿAbbās report) is page 813. The same link in the sources list needs the same change.",
+   "evidence": [
+    {
+     "text": "ج2 - ص812 ... فقال رسول الله ﷺ: فافعل ذلك بالأسرى كلهم",
+     "url": "https://shamela.ws/book/12288/813"
+    }
+   ],
+   "old": "href=\"https://shamela.ws/book/12288/812\"",
+   "new": "href=\"https://shamela.ws/book/12288/813\""
+  },
+  {
+   "note": "aud-p22-refs",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Kashf al-khafāʾ entry no. 1665 begins on 2/48 (Shamela page 597) and runs to 2/50; the link goes to 2/49. The sources list has the same link.",
+   "evidence": [
+    {
+     "text": "ج2 - ص48 ... ١٦٦٥- \"طلب العلم فريضة على كل مسلم\"",
+     "url": "https://shamela.ws/book/9576/597"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\">2/49-50</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/9576/597\" target=\"_blank\" rel=\"noopener\">2/48-50</a>"
+  },
+  {
+   "note": "aud-p22-refs",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The link labelled '2/165' (the old Maymaniyya pagination) opens the Risāla edition at 11/99, where the hadith is no. 6541 (ارحموا ترحموا). The label should name the page the link shows.",
+   "evidence": [
+    {
+     "text": "ج11 - ص99 ... ٦٥٤١ - ... ارحموا ترحموا، واغفروا يغفر الله لكم",
+     "url": "https://shamela.ws/book/25794/4990"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">2/165</a>",
+   "new": "2/165 (<a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">Risāla ed. 11/99, no. 6541</a>)"
+  },
+  {
+   "note": "aud-mufti-standard",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The source line 'al-Burhān 2/870 (al-Dīb ed.)' links to an archive.org e-book (Iqraʾ Online PDF) whose page holding the quote is printed p. 827 (¶1491), not 2/870; 2/870 is the letter's own citation. The text is the same and the paragraph numbers match the Shamela ʿIlmiyya edition, but the page number cannot be confirmed from the link. Also, al-Juwaynī's 'chosen view' is at the top of the next page (n827), not 'on the same page'. Fix the source line (not in body): e.g. 'al-Juwaynī, al-Burhān ¶1491 (letter: 2/870, al-Dīb ed.; linked copy p. 827)'.",
+   "evidence": [
+    {
+     "text": "١٤٩١وعبروا عن جملة ذلك بأن المفتي من يستقل بمعرفة أحكام الشريعة نصا واستنباطا ... والمختار عندنا ... [page footer] 827",
+     "url": "https://archive.org/details/Pdf0881/page/n826/mode/1up"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "aud-f2-amnesty",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The note calls al-Bayhaqī's ʿIlmiyya 9/199-200 'the page the letter cites', but the letter's fn. 28 gives 9/118 (another edition). The passage is the right one; the page mapping to the letter's edition was not verified.",
+   "evidence": [
+    {
+     "text": "[^28]: Narrated by Al-Bayhaqi in Al-Sunan Al-Kubra, (Vol. 9, p. 118)",
+     "url": "https://shamela.ws/book/7861/20789"
+    }
+   ],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "aud-modern-authorities: Taqi Usmani English quote (deoband.org) not reachable, the host is blocked by the proxy; the Arabic Takmila was not located either.",
+  "aud-mufti-standard: al-Dīb edition page 2/870 for the Burhān passage (the linked archive copy is a re-set e-book with its own pagination); the claim that the signatory sources call none of the 126 a mujtahid rests on another note and was not checked here.",
+  "aud-f1-ibn-taymiyya: the cross-reference that al-Jaṣṣāṣ reads the early 'voluntary' figures as holding a communal duty points to another note and was not checked here.",
+  "aud-p22-refs: the 151-reference tally (137/9/5), the Q 8:75 slip in fn. 56 and the Muwaṭṭaʾ/fn. 57 errors rest on the citation table and other notes outside this slice; only the linked pages were checked (al-Bukhārī 2783/2631, 6830/6442, Aḥmad 6/306 no. 3761, Taʾrīkh Baghdād 15/685, al-Istīʿāb, Kashf al-khafāʾ).",
+  "aud-f2-single-soldier: the chains for al-Naḍr and Abū ʿAzza are not linked and were not checked (the note itself says they were not graded).",
+  "aud-f2-prisoners-forbidden: the chain of the Abū Bakr athar in al-Mabsūṭ (the note itself says it was not checked)."
+ ]
+}
