@@ -1,0 +1,119 @@
+[
+ {
+  "note": "es-06-innocent",
+  "field": "body",
+  "old": "Musnad Aḥmad no. 16686</a>; al-Arnaʾūṭ: <span lang=ar dir=rtl>حديث صحيح</span>, though this particular chain is weak)",
+  "new": "Musnad Aḥmad no. 16686</a>, one of the additions of Aḥmad's son ʿAbd Allāh (<span lang=ar dir=rtl>قال عبد الله بن أحمد</span>), not Aḥmad's own narration; al-Arnaʾūṭ (modern): <span lang=ar dir=rtl>حديث صحيح</span>, though this particular chain is weak and broken, with a parallel by a sound chain at no. 16422, <a class=\"bk\" href=\"https://shamela.ws/book/25794/12893\" target=\"_blank\" rel=\"noopener\">26/351</a>)",
+  "why": "16686 is introduced «قال عبد الله بن أحمد» (a zawāʾid report); the editors give its sound-chain parallel as 16422 and call this chain weak and broken.",
+  "evidence": [
+   "https://shamela.ws/book/25794/13175",
+   "https://shamela.ws/book/25794/12893"
+  ]
+ },
+ {
+  "note": "es-06-innocent",
+  "field": "body",
+  "old": "and al-Sindī, glossing the same hadith in the Musnad, says the permission is <span lang=ar dir=rtl>مخصوص بالضرورة كالليل</span> ('limited to necessity, such as night'), <a class=\"bk\" href=\"https://shamela.ws/book/25794/12897\" target=\"_blank\" rel=\"noopener\">Musnad Aḥmad no. 16424</a>: the night itself is made the excuse.",
+  "new": "and al-Sindī, glossing the same hadith in the Musnad (no. 16422), reports the view, introduced with <span lang=ar dir=rtl>قيل</span> ('it is said'), that the permission is <span lang=ar dir=rtl>مخصوص بالضرورة كالليل</span> ('limited to necessity, such as night'), and adds <span lang=ar dir=rtl>وأشار الزهري إلى النسخ</span> ('al-Zuhrī pointed to abrogation'), <a class=\"bk\" href=\"https://shamela.ws/book/25794/12897\" target=\"_blank\" rel=\"noopener\">Musnad Aḥmad 26/355</a>; al-Zuhrī's words in that report are <span lang=ar dir=rtl>ثم نهى عن ذلك بعد</span> ('then he forbade it afterwards'), <a class=\"bk\" href=\"https://shamela.ws/book/25794/12893\" target=\"_blank\" rel=\"noopener\">26/351</a>. On that reported view the night itself is made the excuse.",
+  "why": "The gloss is al-Sindī's on no. 16422 (text 26/351, gloss 26/355), given as a reported view («قيل») next to al-Zuhrī's abrogation hint; 16424 has a different wording («هم من آبائهم»).",
+  "evidence": [
+   "https://shamela.ws/book/25794/12897",
+   "https://shamela.ws/book/25794/12893"
+  ]
+ },
+ {
+  "note": "cmp-s8-fitna",
+  "field": "body",
+  "old": "al-Bukhārī no. 4514 has «",
+  "new": "al-Bukhārī no. 4514, an addition he introduces with <span lang=ar dir=rtl>وزاد عثمان بن صالح، عن ابن وهب قال: أخبرني فلان وحيوة بن شريح</span> (one informant left unnamed; Ibn Ḥajar: <span lang=ar dir=rtl>لم أقف على تعيين اسم فلان، وقيل: إنه عبد الله بن لهيعة</span>, 'I did not find who \"so-and-so\" is; it is said he is ʿAbd Allāh ibn Lahīʿa'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4530\" target=\"_blank\" rel=\"noopener\">Fatḥ 8/183</a>, has «",
+  "why": "In the Fatḥ numbering 4514 is the «وزاد عثمان بن صالح» addition with one unnamed informant, not a fully named «حدثنا» chain.",
+  "evidence": [
+   "https://shamela.ws/book/1673/4530",
+   "https://shamela.ws/book/1673/4531"
+  ]
+ },
+ {
+  "note": "ref-muwatta-abu-darda",
+  "field": "body",
+  "old": "Shuʿayb al-Arnaʾūṭ (modern) grades the Ibn Mājah chain <i>ḍaʿīf</i> (as reported in the hadith-api dataset; not seen on a page).",
+  "new": "Shuʿayb al-Arnaʾūṭ (modern) grades the hadith sound while calling this chain weak but corroborated, and notes the dispute over whether it is Mohammed's words or Abū al-Dardāʾ's: <span lang=ar dir=rtl>حديث صحيح، على خلاف في رفعه ووقفه ... وهذا إسناد ضعيف لضعف يعقوب بن حميد بن كاسب، وهو متابع</span> ('a sound hadith, with a dispute over whether it goes back to Mohammed or stops at the Companion ... this chain is weak because Yaʿqūb ibn Ḥumayd ibn Kāsib is weak, but he is corroborated'), <a class=\"bk\" href=\"https://shamela.ws/book/98138/2616\" target=\"_blank\" rel=\"noopener\">Ibn Mājah, al-Arnaʾūṭ ed., 4/706</a>.",
+  "why": "al-Arnaʾūṭ's verdict on the page is «حديث صحيح ... وهذا إسناد ضعيف ... وهو متابع» with a rafʿ/waqf dispute, not just 'chain ḍaʿīf'; the dataset-only claim is replaced by the page.",
+  "evidence": [
+   "https://shamela.ws/book/98138/2616"
+  ]
+ },
+ {
+  "note": "rd-heads-displayed",
+  "field": "body",
+  "old": "al-Tirmidhī no. 3780, via <a class=\"bk\" href=\"https://shamela.ws/book/21536/1116\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī, <i>al-Tadhkira</i> 3/1123</a>.",
+  "new": "<a class=\"bk\" href=\"https://shamela.ws/book/1435/6239\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3780</a> (Shākir ed. 5/660), ʿUmāra ibn ʿUmayr's eyewitness account, graded by al-Tirmidhī <span lang=ar dir=rtl>هذا حديث حسن صحيح</span> (also quoted by <a class=\"bk\" href=\"https://shamela.ws/book/21536/1116\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī, <i>al-Tadhkira</i> 3/1123</a>). The display was by al-Mukhtār's side, in a war among Muslims: Ibn al-Ashtar, sent by al-Mukhtār, killed Ibn Ziyād, <span lang=ar dir=rtl>ولما قتل ابن زياد جيء برأسه وبرؤوس أصحابه وطرحت بين يدي المختار</span> ('when Ibn Ziyād was killed his head and his men's heads were brought and thrown down before al-Mukhtār'), al-ʿAynī as quoted by al-Mubārakfūrī (modern), <a class=\"bk\" href=\"https://shamela.ws/book/21662/4749\" target=\"_blank\" rel=\"noopener\"><i>Tuḥfat al-aḥwadhī</i> 10/193</a>.",
+  "why": "Cite al-Tirmidhī directly (Shākir 5/660, «حسن صحيح») instead of only via al-Qurṭubī, and say whose side displayed the heads.",
+  "evidence": [
+   "https://shamela.ws/book/1435/6239",
+   "https://shamela.ws/book/21662/4749"
+  ]
+ },
+ {
+  "note": "aud-f2-amnesty",
+  "field": "body",
+  "old": "<i>Jāmiʿ al-uṣūl</i> 3/484</a>); that is, leaving Islam.",
+  "new": "<i>Jāmiʿ al-uṣūl</i> 3/484</a>); that is, leaving Islam. The same report goes on: <span lang=ar dir=rtl>فاستجار له عثمان بن عفان، فأجاره رسول الله</span> ('ʿUthmān ibn ʿAffān asked for his safety, and the Messenger of God granted it'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/3653\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4358, 6/414</a>.",
+  "why": "The quoted report itself ends with ʿUthmān asking safety for Ibn Abī Sarḥ and Mohammed granting it; the note stops before it.",
+  "evidence": [
+   "https://shamela.ws/book/117359/3653"
+  ]
+ },
+ {
+  "note": "aud-p15-parents",
+  "field": "body",
+  "old": "The letter's 'all scholars agree' is accurate for that case and drops the word 'voluntary'.",
+  "new": "Ibn Ḥajar reports it more narrowly, as the majority's view: <span lang=ar dir=rtl>قال جمهور العلماء: يحرم الجهاد إذا منع الأبوان أو أحدهما بشرط أن يكونا مسلمين</span> ('the majority of scholars say: jihad is forbidden if the parents or one of them forbid it, provided both are Muslims'), and he names al-Thawrī, whom Ibn Qudāma lists with the rest, as not setting the Muslim condition: <span lang=ar dir=rtl>كذا أطلق، وهو قول الثوري، وقيده بالإسلام الجمهور</span> ('[al-Bukhārī's heading] leaves it unqualified, which is al-Thawrī's view; the majority restrict it to Muslim parents'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/3334\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/140</a>. The letter's 'all scholars agree' is close for that case, a majority view in Ibn Ḥajar's report, and drops the word 'voluntary'.",
+  "why": "Ibn Ḥajar (Fatḥ 6/140) gives the consent rule as the majority's (جمهور العلماء), with the Muslim-parents condition, and says al-Thawrī did not set that condition.",
+  "evidence": [
+   "https://shamela.ws/book/1673/3334"
+  ]
+ },
+ {
+  "note": "cmp-s8d-deacons",
+  "field": "body",
+  "old": "al-Bayhaqī no. 18150</a>), and 'armed' is the letter's addition.</b>",
+  "new": "al-Bayhaqī no. 18150</a>, a report that reaches Abū Bakr only through Ibn Isḥāq from Ṣāliḥ ibn Kaysān, who did not meet him; see {{note:sira-abubakr-chain}}), and 'armed' is the letter's addition.</b>",
+  "why": "The chain of 18150 is «عن ابن إسحاق، حدثني صالح بن كيسان، قال: لما بعث أبو بكر» and stops at a Successor who never met Abū Bakr; the note calls the words Abū Bakr's without saying so.",
+  "evidence": [
+   "https://shamela.ws/book/7861/20650"
+  ]
+ },
+ {
+  "note": "es-21-rebellion",
+  "field": "body",
+  "old": "The same clause in <a class=\"bk\" href=\"https://shamela.ws/book/1727/4723\" target=\"_blank\" rel=\"noopener\">Muslim no. 1847</a> comes by a route al-Dāraquṭnī calls broken; al-Nawawī agrees on the break but holds the text sound through the first route. That first route, however, has",
+  "new": "In <a class=\"bk\" href=\"https://shamela.ws/book/1727/4722\" target=\"_blank\" rel=\"noopener\">Muslim no. 1847</a> the same clause, <span lang=ar dir=rtl>فاعتزل تلك الفرق كلها. ولو أن تعض على أصل شجرة</span> ('then keep away from all those sects, even if you have to bite on the root of a tree'), comes by the connected first route; the second route, which al-Dāraquṭnī calls broken (al-Nawawī agrees on the break but holds the text sound through the first route), carries instead <span lang=ar dir=rtl>تسمع وتطيع للأمير. وإن ضرب ظهرك. وأخذ مالك</span> ('listen to and obey the ruler, even if he beats your back and takes your property'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4723\" target=\"_blank\" rel=\"noopener\">Muslim, second route</a>. That first route has",
+  "why": "In Muslim the tree-root clause is on the connected route (1847, 3/1475); the route called broken (3/1476) carries the flogging clause, so 'the same clause ... comes by a route al-Dāraquṭnī calls broken' is wrong.",
+  "evidence": [
+   "https://shamela.ws/book/1727/4722",
+   "https://shamela.ws/book/1727/4723"
+  ]
+ },
+ {
+  "note": "es-08-defensive-jihad",
+  "field": "body",
+  "old": "and he killed the fighting men and took the children captive, <a class=\"bk\" href=\"https://shamela.ws/book/735/6266\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4200</a> (al-Bughā no. 3964).",
+  "new": "and he killed the fighting men and took the children captive, <a class=\"bk\" href=\"https://shamela.ws/book/735/6266\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4200</a> (al-Bughā no. 3964); the report is compressed, since the killing came after a siege, not in the dawn raid itself: <span lang=ar dir=rtl>فيه اختصار كبير؛ لأنه يوهم أن ذلك وقع عقب الإغارة عليهم وليس كذلك</span> ('it is heavily abridged, for it suggests that this happened right after the raid, which is not so'), with Ibn Isḥāq's siege of some ten nights or more and the hunger in the preceding report, Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1673/4297\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 7/469</a>.",
+  "why": "Ibn Ḥajar notes no. 4200 is heavily abridged and that the fighters were killed after a siege of ten-odd nights (backed by the hunger in the preceding report), not at the dawn raid.",
+  "evidence": [
+   "https://shamela.ws/book/1673/4297",
+   "https://shamela.ws/book/735/6266"
+  ]
+ },
+ {
+  "note": "es-11-yazidis",
+  "field": "body",
+  "old": "sound by its compiler's grading. That is jizya, not a book.",
+  "new": "sound by its compiler's grading. That is jizya, not a book. Whether they had a book is disputed in chained reports that Ibn Ḥajar cites on the same page: ʿAlī, by a chain he grades ḥasan, <span lang=ar dir=rtl>كان المجوس أهل كتاب يقرءونه وعلم يدرسونه</span> ('the Magians were people of a book they read and a knowledge they studied'), until it was lifted from them; and in a report he grades sound, ʿUmar says <span lang=ar dir=rtl>إن المجوس ليسوا أهل كتاب</span> ('the Magians are not People of the Book') and ʿAlī answers <span lang=ar dir=rtl>بل هم أهل كتاب</span> ('no, they are People of the Book'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/3455\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/261</a>-<a class=\"bk\" href=\"https://shamela.ws/book/1673/3456\" target=\"_blank\" rel=\"noopener\">262</a>.",
+  "why": "The note quotes Fatḥ 6/261 but leaves out the chained reports on the same page (ʿAlī, ḥasan chain; ʿUmar and ʿAlī, sound chain) on whether the Magians had a book.",
+  "evidence": [
+   "https://shamela.ws/book/1673/3455",
+   "https://shamela.ws/book/1673/3456"
+  ]
+ }
+]
