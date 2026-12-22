@@ -552,6 +552,40 @@ def resolve_note_refs(t, numof):
         return f'<a href="#note-{k}" class="nlink" data-id="{k}">note {numof[k]}</a>'
     return NOTE_TOKEN.sub(rep, t)
 
+
+HAD = None
+def hadith_block(nid):
+    global HAD
+    if HAD is None:
+        try: HAD = json.load(open(P('ann', 'hadith.json'), encoding='utf-8'))
+        except FileNotFoundError: HAD = {}
+    items = [v for k, v in sorted(HAD.items(), key=lambda kv: (kv[0].split(':')[0], int(kv[0].split(':')[1]) if kv[0].split(':')[1].isdigit() else 0)) if nid in v.get('notes', [])]
+    if not items: return ''
+    E = lambda t: html.escape(t or '', quote=False)
+    A = lambda t: f'<span lang=ar dir=rtl>\u00ab{E(t)}\u00bb</span>' if t else ''
+    L = lambda u, t: f'<a class="bk" href="{html.escape(u)}" target="_blank" rel="noopener">{E(t)}</a>' if u and u.startswith('http') else E(t)
+    BEARS = {'supports': 'supports the note', 'qualifies': 'adds a limit', 'against': 'against the note'}
+    lis = []
+    for v in items:
+        c, num = v['key'].split(':', 1)
+        head = L(v.get('collection_link'), f'{c} {num}') + (f' <span class="hcn">({E(v.get("numbering"))})</span>' if v.get('numbering') else '')
+        b = v.get('bab') or {}
+        bab = f'<div><i>Chapter:</i> {A(b.get("ar"))} {("(" + E(b.get("by")) + ")") if b.get("by") else ""}</div>' if b.get('ar') else ''
+        r = v.get('remark') or {}
+        if r.get('ar'):
+            rem = f'<div><i>Collector\'s remark:</i> {L(r.get("link"), "") if False else ""}{A(r["ar"])}' + (f' (\u2018{E(r.get("en"))}\u2019)' if r.get('en') else '') + (f' {L(r.get("link"), "page")}' if r.get('link') else '') + '</div>'
+        else:
+            rem = '<div><i>Collector\'s remark:</i> none</div>'
+        com = ''
+        for m in v.get('commentary') or []:
+            tag = BEARS.get(m.get('bears'), '')
+            com += (f'<div class="hcc"><i>Commentary:</i> {L(m.get("link"), (m.get("work") or "") + " " + (m.get("vol_page") or ""))}: {A(m.get("ar"))}'
+                    + (f' (\u2018{E(m.get("en"))}\u2019)' if m.get('en') else '')
+                    + (f' <span class="hcb hcb-{E(m.get("bears"))}">{tag}</span>' if tag else '')
+                    + (f' {E(m.get("why"))}' if m.get('bears') in ('qualifies', 'against') and m.get('why') else '') + '</div>')
+        lis.append(f'<li><b>{head}</b>{bab}{rem}{com}</li>')
+    return f'<details class="srcs hc"><summary>Hadith: chapter and commentary ({len(items)})</summary><ul>{"".join(lis)}</ul></details>'
+
 def render_note(n):
     srcs = ''.join(f'<li>{render_src(s)}</li>' for s in n.get('sources') or [])
     label = dict((k, l) for k, l, _ in CATS)[n['cat']]
@@ -567,6 +601,7 @@ def render_note(n):
             + (f'<div class="wline w-{n["wrong_in"]}"><b>{html.escape(n["verdict_line"])}</b>' + (f' <span class="basis">{html.escape(n["basis"])}</span>' if n['basis'] else '') + '</div>' if n['verdict_line'] else '')
             + f'<div class="nbody">{n["body"]}</div>'
             + (f'<details class="srcs"><summary>Sources</summary><ul>{srcs}</ul></details>' if srcs else '')
+            + hadith_block(n['id'])
             + f'<div class="nfoot">{"".join(jump)}</div></li>')
 
 if __name__ == '__main__':

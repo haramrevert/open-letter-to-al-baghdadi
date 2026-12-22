@@ -1,0 +1,1175 @@
+[
+ {
+  "key": "Abū Dāwūd:2479",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 2479, 4/136",
+  "collection_link": "https://shamela.ws/book/117359/2025",
+  "bab": {
+   "ar": "باب في الهجرة هل انقطعت؟",
+   "by": "Abū Dāwūd (his own heading), Kitāb al-Jihād",
+   "link": "https://shamela.ws/book/117359/2025"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "حديث حسن، وهذا إسناد ضعيف لجهالة أبي هند -وهو البجلي- ولكنه متابع",
+    "en": "Editor al-Arnaʾūṭ (modern): a ḥasan hadith; this chain is weak because Abū Hind is unknown, but it has corroboration.",
+    "link": "https://shamela.ws/book/117359/2025"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd (al-ʿAẓīmābādī), quoting al-Khaṭṭābī, Maʿālim al-sunan",
+    "vol_page": "7/113",
+    "link": "https://shamela.ws/book/5760/2233",
+    "ar": "فَقَالَ الْخَطَّابِيُّ فِي الْمَعَالِمِ كَانَتِ الْهِجْرَةُ فِي أَوَّلِ الْإِسْلَامِ فَرْضًا ثُمَّ صَارَتْ مَنْدُوبَةً … فَلَمَّا فُتِحَتْ مَكَّةُ وَنَجَعَتْ بِالطَّاعَةِ زَالَ ذَلِكَ الْمَعْنَى وَارْتَفَعَ وُجُوبُ الْهِجْرَةِ وَعَادَ الْأَمْرُ فِيهَا إِلَى النَّدْبِ وَالِاسْتِحْبَابِ فَالْهِجْرَةُ الْمُنْقَطِعَةُ هِيَ الْفَرْضُ وَالْبَاقِيَةُ هِيَ النَّدْبُ … عَلَى أَنَّ بَيْنَ الْإِسْنَادَيْنِ مَا بَيْنَهُمَا إسناد حديث بن عَبَّاسٍ … مُتَّصِلٌ صَحِيحٌ وَإِسْنَادُ حَدِيثِ مُعَاوِيَةَ … فِيهِ مَقَالٌ … وَفِي شَرْحِ السُّنَّةِ يَحْتَمِلُ الْجَمْعُ بِأَنْ يَكُونَ قَوْلُهُ لَا هِجْرَةَ بَعْدَ الْفَتْحِ أَيْ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ وَقَوْلُهُ لَا تَنْقَطِعُ أَيْ مِنْ دَارِ الْكُفْرِ فِي حَقِّ مَنْ أَسْلَمَ إِلَى دَارِ الْإِسْلَامِ",
+    "en": "al-Khaṭṭābī: emigration was first a duty, then became recommended; it became a duty again when Mohammed moved to Medina; once Mecca was conquered that reason ended, the obligation was lifted and it went back to being recommended. So the emigration that ended is the obligatory one and the one that remains is the recommended one. Besides, the two chains differ: Ibn ʿAbbās's is connected and sound, Muʿāwiya's (this hadith) is criticised. al-Baghawī (Sharḥ al-sunna) offers another reconciliation: 'no emigration after the conquest' means from Mecca to Medina; 'it does not end' means from the land of unbelief to the land of Islam for one who converts.",
+    "bears": "qualifies",
+    "why": "The page has Ibn Qudāma use 2479 for a continuing duty to emigrate; al-Khaṭṭābī (his reading) takes what remains as only recommended and says this hadith's chain is criticised, while al-Baghawī's reconciliation (his reading) fits the page's use."
+   }
+  ],
+  "issues": [
+   "Abū Dāwūd 2479: add that al-Khaṭṭābī (Maʿālim, quoted in ʿAwn 7/113) says the chain of this Muʿāwiya hadith is criticised (فيه مقال) and reads the emigration that remains as recommended, not obligatory; al-Baghawī's reading (duty for a convert in the land of unbelief) is the one that matches Ibn Qudāma."
+  ],
+  "unchecked": "al-Khaṭṭābī's Maʿālim al-sunan itself not opened (quoted via ʿAwn)."
+ },
+ {
+  "key": "Abū Dāwūd:2683",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 2683, 4/318-319",
+  "collection_link": "https://shamela.ws/book/117359/2207",
+  "bab": {
+   "ar": "باب قَتلِ الأَسير ولا يُعرَضُ عليه الإسلام",
+   "by": "Abū Dāwūd (his own heading), Kitāb al-Jihād, bāb 125",
+   "link": "https://shamela.ws/book/117359/2207"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "إسناده حسن. السُّدي … وأسباط بن نصر وأحمد بن المفضل حديثهم حسن لا يرتقي إلى الصحة … وجاء عند بعضهم تعيين الذين أمر النبي -صلَّى الله عليه وسلم- بقتلهم وهم: عكرمة بن أبي جهل وعبد الله بن خطل ومقيس بن صبابة وابن أبي السرح",
+    "en": "Editor al-Arnaʾūṭ (modern): chain ḥasan; al-Suddī, Asbāṭ and Aḥmad b. al-Mufaḍḍal are ḥasan, not reaching ṣaḥīḥ. Some sources name those Mohammed ordered killed: ʿIkrima b. Abī Jahl, ʿAbd Allāh b. Khaṭal, Miqyas b. Ṣubāba and Ibn Abī Sarḥ.",
+    "link": "https://shamela.ws/book/117359/2208"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd",
+    "vol_page": "7/247-248",
+    "link": "https://shamela.ws/book/5760/2368",
+    "ar": "وَلَفْظُ النَّسَائِيِّ … آمَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ النَّاسَ إِلَّا أَرْبَعَةَ نَفَرٍ وَامْرَأَتَيْنِ وَقَالَ اقْتُلُوهُمْ وَإِنْ وَجَدْتُمُوهُمْ مُتَعَلِّقِينَ بِأَسْتَارِ الْكَعْبَةِ عِكْرِمَةَ بْنَ أَبِي جَهْلٍ وَعَبْدَ اللَّهِ بْنَ خَطَلٍ وَمِقْيَسَ بْنَ صُبَابَةَ وَعَبْدَ اللَّهَ بْنَ سَعْدِ بْنِ أَبِي السَّرْحِ … كَانَ يَكْتُبُ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَأَزَلَّهُ الشَّيْطَانُ فَلَحِقَ بِالْكُفَّارِ فَأَمَرَ بِهِ أَنْ يُقْتَلَ يَوْمَ الْفَتْحِ … مَا صَمَتَ إِلَّا لِيَقُومَ إِلَيْهِ بَعْضُكُمْ فَيَضْرِبَ عُنُقَهُ … وَفِيهِ أَنَّ التَّوْبَةَ عَنِ الْكُفْرِ فِي حَيَاتِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَتْ مَوْقُوفَةً عَلَى رِضَاهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنَّ الَّذِي ارْتَدَّ وَآذَاهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا آمَنَ سَقَطَ قَتْلُهُ قَالَهُ السِّنْدِيُّ",
+    "en": "ʿAwn supplies the names from al-Nasāʾī's wording: Mohammed gave safety to all but four men and two women and said 'kill them even if you find them clinging to the Kaʿba's curtains': ʿIkrima, Ibn Khaṭal, Miqyas and Ibn Abī Sarḥ. Ibn Abī Sarḥ had been Mohammed's scribe, 'Satan made him slip' and he joined the unbelievers, so he was ordered killed on the day of the conquest. From Usd al-ghāba: 'I kept silent only so that one of you would rise and strike his neck.' al-Sindī (his reading): repentance from unbelief in Mohammed's lifetime depended on his consent, and one who apostatised and harmed him has the killing dropped if he believes.",
+    "bears": "supports",
+    "why": "Confirms the page: Abū Dāwūd's own wording names only Ibn Abī Sarḥ, the full list comes from al-Nasāʾī, and the chapter is about killing a captive. The 'harm' (آذاه) is not specified as physical; the report given is apostasy and leaving his post as scribe (no physical act named)."
+   }
+  ],
+  "issues": [],
+  "unchecked": "Musnad Abī Yaʿlā and al-Nasāʾī 4067 pages not re-opened (not part of this key)."
+ },
+ {
+  "key": "Abū Dāwūd:2762",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 2762, 4/390",
+  "collection_link": "https://shamela.ws/book/117359/2279",
+  "bab": {
+   "ar": "باب في الرسل",
+   "by": "Abū Dāwūd (his own heading), Kitāb al-Jihād, bāb 164",
+   "link": "https://shamela.ws/book/117359/2279"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "إسناده صحيح. وسماع سفيان -وهو الثوري- من أبي إسحاق … قبل اختلاطه. وعبد الله: هو ابن مسعود",
+    "en": "Editor al-Arnaʾūṭ (modern): chain sound; Sufyān heard from Abū Isḥāq before his memory failed; ʿAbd Allāh is Ibn Masʿūd.",
+    "link": "https://shamela.ws/book/117359/2279"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd, quoting al-Khaṭṭābī",
+    "vol_page": "7/314",
+    "link": "https://shamela.ws/book/5760/2434",
+    "ar": "قَالَ الْخَطَّابِيُّ وَيُشْبِهُ أَنْ يكون مذهب بن مَسْعُودٍ فِي قَتْلِهِ مِنْ غَيْرِ اسْتِتَابَةٍ أَنَّهُ رَأَى قَوْلَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَوْلَا أَنَّكَ رَسُولٌ لَضَرَبْتُ عُنُقَكَ حُكْمًا مِنْهُ بِقَتْلِهِ لَوْلَا عِلَّةُ الرِّسَالَةِ فَلَمَّا ظَفِرَ بِهِ وَرُفِعَتِ الْعِلَّةُ أَمْضَاهُ فِيهِ وَلَمْ يَسْتَأْنِفْ لَهُ حُكْمُ سَائِرِ الْمُرْتَدِّينَ",
+    "en": "al-Khaṭṭābī (his reading): Ibn Masʿūd killed him without asking him to repent apparently because he took Mohammed's words 'were you not an envoy I would strike your neck' as a sentence of death held back only by envoy status; once he had him and that cause was gone, he carried it out and did not apply the rule for other apostates.",
+    "bears": "supports",
+    "why": "Matches the page's 'envoy sequel': immunity lasted only while he was an envoy, and the later killing was of a follower of Musaylima. The fuller Khaṭṭābī note printed by al-Arnaʾūṭ (4/391) adds he was a propagandist (داعية) for Musaylima and that the others' repentance was accepted, and that it is evidence for Mālik's view on killing the secret unbeliever without istitāba."
+   },
+   {
+    "work": "ʿAwn al-maʿbūd on no. 2761 (same bāb)",
+    "vol_page": "7/314",
+    "link": "https://shamela.ws/book/5760/2434",
+    "ar": "فِيهِ دَلِيلٌ عَلَى تَحْرِيمِ قَتْلِ الرُّسُلِ الْوَاصِلِينَ مِنَ الْكُفَّارِ وَإِنْ تَكَلَّمُوا بِكَلِمَةِ الْكُفْرِ فِي حَضْرَةِ الْإِمَامِ",
+    "en": "It shows that killing envoys arriving from the unbelievers is forbidden even if they speak words of unbelief in the ruler's presence.",
+    "bears": "supports",
+    "why": "Envoy immunity, the point the page uses."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Abū Dāwūd:336",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 336, 1/252",
+  "collection_link": "https://shamela.ws/book/117359/382",
+  "bab": {
+   "ar": "باب المجدور يتيمم",
+   "by": "Abū Dāwūd (his own heading; ʿAwn notes other copies read المجروح يتيمم)",
+   "link": "https://shamela.ws/book/117359/382"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "إسناده ضعيف، الزُّبير بن خريق لين الحديث، وقد تفرد بروايته عن عطاء عن جابر، والمحفوظ حديث عطاء عن ابن عباس الآتي بعده",
+    "en": "Editor al-Arnaʾūṭ (modern): chain weak; al-Zubayr b. Khurayq is soft and alone in this route; the preserved version is ʿAṭāʾ from Ibn ʿAbbās (the next hadith).",
+    "link": "https://shamela.ws/book/117359/382"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd, with al-Khaṭṭābī",
+    "vol_page": "1/366-367",
+    "link": "https://shamela.ws/book/5760/359",
+    "ar": "(قَتَلُوهُ) أَسْنَدَ الْقَتْلَ إِلَيْهِمْ لِأَنَّهُمْ تَسَبَّبُوا لَهُ … (قَتَلَهُمُ اللَّهُ) إِنَّمَا قَالَهُ زَجْرًا وَتَهْدِيدًا … (فَإِنَّمَا شِفَاءُ الْعِيِّ السُّؤَالُ) … الْعِيُّ بِكَسْرِ الْعَيْنِ الْجَهْلُ وَالْمَعْنَى أَنَّ الْجَهْلَ دَاءٌ وَشِفَاءَهَا السُّؤَالُ وَالتَّعَلُّمُ … قَالَ الْإِمَامُ الْخَطَّابِيُّ فِي هَذَا الْحَدِيثِ مِنَ الْعِلْمِ أنه عابهم بِالْفَتْوَى بِغَيْرِ عِلْمٍ وَأَلْحَقَ بِهِمُ الْوَعِيدَ بِأَنْ دَعَا عَلَيْهِمْ وَجَعَلَهُمْ فِي الْإِثْمِ قَتَلَةً لَهُ",
+    "en": "'They killed him': the killing is ascribed to them because they caused it. 'May God kill them' was said as rebuke and threat. 'The cure for ʿiyy is asking': ʿiyy is ignorance, a disease whose cure is asking and learning. al-Khaṭṭābī: he faulted them for giving a fatwa without knowledge, threatened them by cursing them, and counted them in sin as his killers.",
+    "bears": "supports",
+    "why": "Exactly the page's point (fatwa without knowledge); the page already reports the editor's weak grading. Note the first part of ʿAwn's note is on page 1/366 (https://shamela.ws/book/5760/358)."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Abū Dāwūd:4244",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 4244, 6/296-297",
+  "collection_link": "https://shamela.ws/book/117359/3535",
+  "bab": {
+   "ar": "ذكر الفتن ودلائلها",
+   "by": "Abū Dāwūd (his own heading, first bāb of Kitāb al-Fitan wa-l-malāḥim)",
+   "link": "https://shamela.ws/book/117359/3535"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "حديث صحيح دون ذكر السيف، وهذا إسناد حسن من أجل سُبَيع بن خالد … وقصة السيف لم تذكر إلا في طريق قتادة",
+    "en": "Editor al-Arnaʾūṭ (modern): sound except for the mention of the sword; this chain is ḥasan because of Subayʿ b. Khālid; the sword episode occurs only in Qatāda's route.",
+    "link": "https://shamela.ws/book/117359/3536"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd",
+    "vol_page": "11/211",
+    "link": "https://shamela.ws/book/5760/3787",
+    "ar": "(فَضَرَبَ ظَهْرَكَ) بِالْبَاطِلِ وَظَلَمَكَ فِي نَفْسِكَ (وَأَخَذَ مَالَكَ) بِالْغَصْبِ … (فَأَطِعْهُ) أَيْ وَلَا تُخَالِفُهُ لِئَلَّا تَثُورَ فِتْنَةٌ (وَإِلَّا) أَيْ وَإِنْ لَمْ يَكُنْ لِلَّهِ فِي الْأَرْضِ خَلِيفَةٌ (فَمُتْ) … كَأَنَّهُ عَبَّرَ عَنِ الْخُمُولِ وَالْعُزْلَةِ بِالْمَوْتِ",
+    "en": "'Flogs your back' wrongfully, oppressing you in your person, 'and takes your property' by seizure; 'obey him', that is, do not oppose him, so that no civil strife breaks out. 'Otherwise', if God has no caliph on earth, 'die', meaning withdraw into obscurity and isolation.",
+    "bears": "supports",
+    "why": "Confirms the page's reading of the flogging clause: the beating is physical and unjust, and the order is still obedience, by ʿAwn's reading to avoid strife. ʿAwn says nothing on the sword clause; the page already gives al-Arnaʾūṭ's 'except the sword' reservation."
+   }
+  ],
+  "issues": [],
+  "unchecked": "al-Khaṭṭābī's Maʿālim on this hadith not opened."
+ },
+ {
+  "key": "Abū Dāwūd:4419",
+  "numbering": "al-Arnaʾūṭ ed. (book 117359), no. 4419, 6/470-471",
+  "collection_link": "https://shamela.ws/book/117359/3710",
+  "bab": {
+   "ar": "باب رجم ماعز بن مالك",
+   "by": "Abū Dāwūd (his heading; al-Arnaʾūṭ notes he restored it from MS (هـ) and the margin of (ب))",
+   "link": "https://shamela.ws/book/117359/3709"
+  },
+  "remark": {
+   "none": true,
+   "editor_note": {
+    "ar": "صحيح لغيره، وهذا إسناد حسن. نعيم بن هزال مختلف في صحبته",
+    "en": "Editor al-Arnaʾūṭ (modern): sound through other routes; this chain is ḥasan; whether Nuʿaym b. Hazzāl was a Companion is disputed.",
+    "link": "https://shamela.ws/book/117359/3710"
+   }
+  },
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd",
+    "vol_page": "12/67",
+    "link": "https://shamela.ws/book/5760/3984",
+    "ar": "(هَلَّا تَرَكْتُمُوهُ) … (لَعَلَّهُ أَنْ يَتُوبَ) أَيْ يَرْجِعَ عَنْ إِقْرَارِهِ (فَيَتُوبَ اللَّهُ عَلَيْهِ) أَيْ فَيَقْبَلَ اللَّهُ تَوْبَتَهُ وَيُكَفِّرَ عنه سيئته من غير رجمه … وَفِي قَوْلِهِ هَلَّا تَرَكْتُمُوهُ إِلَخْ دَلِيلٌ عَلَى أَنَّ الْمُقِرَّ إِذَا فَرَّ يُتْرَكُ فَإِنْ صَرَّحَ بِالرُّجُوعِ فَذَاكَ وَإِلَّا اتُّبِعَ وَرُجِمَ وَهُوَ قَوْلُ الشَّافِعِيِّ وَأَحْمَدَ وَعِنْدَ الْمَالِكِيَّةِ فِي الْمَشْهُورِ لَا يُتْرَكُ إِذَا هَرَبَ",
+    "en": "'Perhaps he would repent' means retract his confession, so God would accept his repentance and expiate the sin without stoning. It shows that a confessor who flees is left alone: if he openly retracts, that ends it; if not, he is pursued and stoned. That is the view of al-Shāfiʿī and Aḥmad; in the well-known Mālikī view he is not left alone if he flees.",
+    "bears": "qualifies",
+    "why": "Supports the page's procedural reading (room to retract), but adds that flight alone does not end the penalty: without an explicit retraction he is pursued and stoned, and the Mālikīs do not leave him at all."
+   },
+   {
+    "work": "al-Khaṭṭābī, as printed by al-Arnaʾūṭ under the hadith",
+    "vol_page": "6/471",
+    "link": "https://shamela.ws/book/117359/3710",
+    "ar": "اختلف أهل العلم في هذه الأقارير المكررة، هل كانت شرطاً في صحة الأقارير بالزنى … أم كانت زيادة في التبيُّن والاستثبات",
+    "en": "Scholars differ whether the repeated confessions were a condition for a valid confession of zinā or only extra verification.",
+    "bears": "supports",
+    "why": "Procedural point the page uses."
+   }
+  ],
+  "issues": [
+   "Abū Dāwūd 4419: if the page presents 'why did you not leave him' as a general escape, add ʿAwn 12/67: by al-Shāfiʿī and Aḥmad the fleeing confessor is still pursued and stoned unless he openly retracts, and the well-known Mālikī view does not leave him."
+  ],
+  "unchecked": "Muslim 1695 and al-Nawawī (the page's Muslim citation) belong to another key."
+ },
+ {
+  "key": "Bayhaqī:18150",
+  "numbering": "al-Sunan al-kubrā, Dār al-Kutub al-ʿIlmiyya ed. (book 7861), no. 18150, 9/153",
+  "collection_link": "https://shamela.ws/book/7861/20650",
+  "note": "A report of Abū Bakr's instructions (athar), not a saying of Mohammed; chain via Ibn Isḥāq from Ṣāliḥ b. Kaysān, who did not meet Abū Bakr (my observation: the chain is broken at that point).",
+  "bab": {
+   "ar": "باب ترك قتل من لا قتال فيه من الرهبان والكبير وغيرهما",
+   "by": "al-Bayhaqī (his own heading), Kitāb al-Siyar",
+   "link": "https://shamela.ws/book/7861/20650"
+  },
+  "remark": {
+   "none": true,
+   "next_report": {
+    "ar": "هَلْ تَدْرِي لِمَ فَرَّقَ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ وَأَمَرَ بِقَتْلِ الشَّمَامِسَةِ، وَنَهَى عَنْ قَتْلِ الرُّهْبَانِ؟ فَقُلْتُ: لَا أُرَاهُ إِلَّا لِحَبْسِ هَؤُلَاءِ أَنْفُسَهُمْ. فَقَالَ: أَجَلْ، وَلَكِنَّ الشَّمَامِسَةَ يَلْقَوْنَ الْقِتَالَ فَيُقَاتِلُونَ دُونَ الرُّهْبَانِ، وَإِنَّ الرُّهْبَانَ دَأْبُهُمْ أَنْ لَا يُقَاتِلُوا",
+    "en": "No. 18151, same chain to Ibn Isḥāq: Muḥammad b. Jaʿfar b. al-Zubayr asked why Abū Bakr ordered the deacons killed and forbade killing monks. Ibn Isḥāq: because the monks had shut themselves away. He said: yes, but the deacons meet the fighting and fight, unlike the monks, whose habit is not to fight.",
+    "link": "https://shamela.ws/book/7861/20651"
+   }
+  },
+  "commentary": [
+   {
+    "work": "no classical sharḥ; no editor's grading footnote on this page",
+    "vol_page": "9/153",
+    "link": "https://shamela.ws/book/7861/20651",
+    "ar": "(see next_report above)",
+    "en": "al-Bayhaqī places directly after it the explanation that the deacons were killed because they fight.",
+    "bears": "qualifies",
+    "why": "The page says Abū Bakr's words name a mark (the shaved crown), not arms, and that 'armed' is the letter's addition. True of the wording of 18150, but al-Bayhaqī's next report (18151) gives an early explanation that the deacons were targeted because they fight, which is close to the letter's 'armed'."
+   }
+  ],
+  "issues": [
+   "Bayhaqī 18150: the page should add that al-Bayhaqī's next report (no. 18151, 9/153) explains the deacons were targeted because they fight (يلقون القتال فيقاتلون), so the letter's 'armed' has an early gloss behind it, though it is Muḥammad b. Jaʿfar's explanation, not Abū Bakr's words; and note the chain of 18150 stops at Ṣāliḥ b. Kaysān, who did not meet Abū Bakr."
+  ],
+  "unchecked": "No modern grading found on the page."
+ },
+ {
+  "key": "Bukhārī:1846",
+  "numbering": "Fatḥ/Sulṭāniyya numbering 1846 (al-Bughā 1749)",
+  "collection_link": "https://shamela.ws/book/1681/2953",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/2966 (al-Bughā 2/655)",
+   "https://shamela.ws/book/1673/2349 (Fatḥ 4/59, text with no. 1846)"
+  ],
+  "bab": {
+   "ar": "باب دخول الحرم ومكة بغير إحرام … وإنما أمر النبي ﷺ بالإهلال لمن أراد الحج والعمرة ولم يذكر الحطابين وغيرهم",
+   "by": "al-Bukhārī (his own tarjama; Ibn Ḥajar: «هو من كلام المصنف»)",
+   "link": "https://shamela.ws/book/1673/2349"
+  },
+  "remark": {
+   "ar": "وإنما أمر النبي ﷺ بالإهلال لمن أراد الحج والعمرة ولم يذكر الحطابين وغيرهم",
+   "en": "al-Bukhārī in the tarjama: Mohammed ordered entering iḥrām only for those intending ḥajj or ʿumra, and did not mention wood-gatherers and others. (His remark concerns iḥrām, not Ibn Khaṭal.) No remark after the hadith.",
+   "link": "https://shamela.ws/book/1673/2349"
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "4/61",
+    "link": "https://shamela.ws/book/1673/2351",
+    "ar": "والسبب في قتل ابن خطل وعدم دخوله في قوله: من دخل المسجد فهو آمن ما روى ابن إسحاق في المغازي … لا يقتل أحد إلا من قاتل، إلا نفرا سماهم، فقال: اقتلوهم وإن وجدتموهم تحت أستار الكعبة … وإنما أمر بقتل ابن خطل؛ لأنه كان مسلما فبعثه رسول الله ﷺ مصدقا، وبعث معه رجلا من الأنصار، وكان معه مولى يخدمه وكان مسلما … فعدا عليه فقتله، ثم ارتد مشركا، وكانت له قينتان تغنيان بهجاء رسول الله ﷺ",
+    "en": "The reason Ibn Khaṭal was killed and not covered by 'whoever enters the mosque is safe': Ibn Isḥāq reports Mohammed said on entering Mecca that no one was to be killed except those who fought, except some he named: 'kill them even if you find them under the Kaʿba's curtains'. He was ordered killed because he had been a Muslim sent to collect alms, killed the Muslim freedman serving him, apostatised, and had two singing girls who sang satire of Mohammed.",
+    "bears": "supports",
+    "why": "Supports the page's use (Ibn Khaṭal as a named exception to the amnesty). The harms: one physical (murder of a Muslim), one verbal (satire sung by his slave girls), plus apostasy."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "4/62",
+    "link": "https://shamela.ws/book/1673/2352",
+    "ar": "لأن ابن خطل كان حربيا ولم يدخله رسول الله ﷺ في أمانه لأهل مكة، بل استثناه مع من استثنى … لكن ابن خطل عمل بموجبات القتل فلم يتحتم أن سبب قتله السب، واستدل به على جواز قتل الأسير صبرا … لكن قال الخطابي إنه ﷺ قتله بما جناه في الإسلام. وقال ابن عبد البر: قتله قودا من دم المسلم الذي غدر به وقتله ثم ارتد … واستدل به على جواز قتل الأسير من غير أن يعرض عليه الإسلام، ترجم بذلك أبو داود",
+    "en": "Ibn ʿAbd al-Barr: Ibn Khaṭal was at war and excluded from the amnesty, so the case says nothing about a dhimmī who insults Mohammed. Ibn Ḥajar: he had done several things that carry death, so insult was not necessarily the cause. Some used it for killing a captive in cold blood; al-Khaṭṭābī: he was killed for his crime as a Muslim; Ibn ʿAbd al-Barr: as retaliation for the Muslim he betrayed and killed before apostatising. It was also used for killing a captive without offering Islam (Abū Dāwūd's chapter).",
+    "bears": "supports",
+    "why": "These are the commentators' readings; they keep Ibn Khaṭal an exception for specific crimes. They also show jurists used the case for killing captives in cold blood, which the page should not deny if it touches captives."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:2739",
+  "numbering": "Fatḥ/Sulṭāniyya 2739 (al-Bughā 2588)",
+  "collection_link": "https://shamela.ws/book/1681/4335",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/4393 (al-Bughā)"
+  ],
+  "bab": {
+   "ar": "باب الوصايا وقول النبي ﷺ: وصية الرجل مكتوبة عنده",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Waṣāyā)",
+   "link": "https://shamela.ws/book/1681/4333"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "5/360",
+    "link": "https://shamela.ws/book/1673/3142",
+    "ar": "قوله: (ولا عبدا ولا أمة) أي في الرق، وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه، واستدل به على عتق أم الولد بناء على أن مارية والدة إبراهيم ابن النبي ﷺ عاشت بعد النبي ﷺ",
+    "en": "'No male or female slave' means none still in slavery. It indicates that every slave of Mohammed named in all the reports either died or was freed by him. It was also used for the freedom of the mother of a master's child, on the view that Māriya outlived him.",
+    "bears": "qualifies",
+    "why": "Supports the page that the hadith reports 'no slave at death'. But Ibn Ḥajar's reading (every recorded slave either died or was freed) goes further toward the letter's 'freed all' than the page allows; it is his inference and does not cover slaves given away or used in exchange."
+   }
+  ],
+  "issues": [
+   "Bukhārī 2739: the page should note that Ibn Ḥajar (Fatḥ 5/360) reads the hadith as showing every slave named in the reports either died or was freed, which partly backs the letter, and say this is his inference that leaves out slaves Mohammed gave away or exchanged."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:3015",
+  "numbering": "Fatḥ/Sulṭāniyya 3015 (al-Bughā 2852)",
+  "collection_link": "https://shamela.ws/book/1681/4778",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/4840 (al-Bughā 3/1098)"
+  ],
+  "bab": {
+   "ar": "باب قتل النساء في الحرب",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Jihād wa-l-siyar)",
+   "link": "https://shamela.ws/book/1681/4778"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī (he explains it under the preceding bābs and says «وقد تقدمت أحكامه في الباب الذي قبله»)",
+    "vol_page": "6/148",
+    "link": "https://shamela.ws/book/1673/3342",
+    "ar": "وهو قول الشافعي والكوفيين، وقالوا: إذا قاتلت المرأة جاز قتلها … ما كانت هذه لتقاتل فإن مفهومه أنها لو قاتلت لقتلت، واتفق الجميع كما نقل ابن بطال وغيره على منع القصد إلى قتل النساء والولدان، أما النساء فلضعفهن، وأما الولدان فلقصورهم عن فعل الكفر، ولما في استبقائهم جميعا من الانتفاع بهم إما بالرق أو بالفداء",
+    "en": "al-Shāfiʿī and the Kūfans: if a woman fights she may be killed; 'this one was not one to fight' implies she would have been killed had she fought. All agree, as Ibn Baṭṭāl and others report, on forbidding deliberately targeting women and children: women for their weakness, children because they cannot yet commit unbelief, and because keeping them all alive is useful, either as slaves or for ransom.",
+    "bears": "qualifies",
+    "why": "Supports the prohibition the page cites, but by Ibn Ḥajar's account it bans only deliberate targeting, lapses when a woman fights, and gives as one reason their value as slaves or ransom."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī, on the preceding bāb (night raids, al-Ṣaʿb hadith)",
+    "vol_page": "6/147",
+    "link": "https://shamela.ws/book/1673/3341",
+    "ar": "قوله: (هم منهم) أي: في الحكم تلك الحالة، وليس المراد إباحة قتلهم بطريق القصد إليهم، بل المراد: إذا لم يمكن الوصول إلى الآباء إلا بوطء الذرية، فإذا أصيبوا لاختلاطهم بهم، جاز قتلهم",
+    "en": "'They are of them' means in ruling in that situation: not that deliberately killing them is allowed, but that if the fathers cannot be reached without trampling the children, then if the children are struck because they are mixed in, killing them is permitted.",
+    "bears": "qualifies",
+    "why": "The protection does not cover women and children killed when mixed with fighters in a night raid."
+   }
+  ],
+  "issues": [
+   "Bukhārī 3015: the page should add Ibn Ḥajar's limits (Fatḥ 6/147-148): the ban is on deliberate targeting only, a woman who fights may be killed, women and children struck in a night raid fall under 'they are of them', and one stated reason for sparing them is their use as slaves or ransom."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:3043",
+  "numbering": "Fatḥ/Sulṭāniyya 3043",
+  "collection_link": "https://shamela.ws/book/1681/4821",
+  "bab": {
+   "ar": "باب إذا نزل العدو على حكم رجل",
+   "by": "al-Bukhārī (his own tarjama; Ibn Ḥajar: «أي فأجازه الإمام نفذ»)",
+   "link": "https://shamela.ws/book/1673/3359"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī (at 6/165 he defers: «وسيأتي شرحه في غزوة بني قريظة»; followed to no. 4121)",
+    "vol_page": "7/412",
+    "link": "https://shamela.ws/book/1673/4240",
+    "ar": "وفي رواية محمد بن صالح المذكورة حكم أن يقتل منهم كل من جرت عليه الموسى … قوله: (حكمت فيه بحكم الله، وربما قال بحكم الملك) هو بكسر اللام، والشك فيه من أحد رواته أي اللفظين قال، وفي رواية محمد بن صالح المذكورة لقد حكمت فيهم اليوم بحكم الله الذي حكم به من فوق سبع سماوات",
+    "en": "In Muḥammad b. Ṣāliḥ's version Saʿd ruled that every one of them on whom the razor had passed (every male past puberty) be killed. 'You have judged by the judgement of God', or 'of the King' (al-malik, God): the doubt is a narrator's; Muḥammad b. Ṣāliḥ's version has 'you have judged among them today by the judgement of God, which He judged from above seven heavens'.",
+    "bears": "supports",
+    "why": "Confirms the page: the killing of Qurayẓa's men was endorsed as God's own judgement, and adds that the line was drawn at puberty."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:3748",
+  "numbering": "Fatḥ/Sulṭāniyya 3748 (al-Bughā 3538)",
+  "collection_link": "https://shamela.ws/book/1681/5688",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/5743 (al-Bughā 3/1370)"
+  ],
+  "bab": {
+   "ar": "باب مناقب الحسن والحسين",
+   "by": "al-Bukhārī (his own tarjama, Kitāb Faḍāʾil al-ṣaḥāba)",
+   "link": "https://shamela.ws/book/1681/5688"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "7/96",
+    "link": "https://shamela.ws/book/1673/3924",
+    "ar": "قوله: (أتي عبيد الله بن زياد) … وكان أمير الكوفة عن يزيد بن معاوية، وقتل الحسين في إمارته كما تقدم فأتي برأسه. قوله: (فجعل ينكت) في رواية الترمذي، وابن حبان من طريق حفصة بنت سيرين عن أنس: فجعل يقول بقضيب له في أنفه، وللطبراني من حديث زيد بن أرقم: فجعل قضيبا في يده في عينه وأنفه، فقلت ارفع قضيبك فقد رأيت فم رسول الله ﷺ في موضعه",
+    "en": "ʿUbayd Allāh b. Ziyād was governor of Kūfa for Yazīd b. Muʿāwiya; al-Ḥusayn was killed under his governorship and the head was brought to him. 'He began poking': in al-Tirmidhī and Ibn Ḥibbān he pushed a stick into its nose; in al-Ṭabarānī from Zayd b. Arqam he put a stick in its eye and nose, and Zayd said: lift your stick, I have seen the mouth of the Messenger of God on that spot.",
+    "bears": "supports",
+    "why": "Confirms the page's report of a ruler handling a severed head; the abuse was physical, to a Muslim's head, and a Companion protested it."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:4028",
+  "numbering": "Fatḥ/Sulṭāniyya 4028 (al-Bughā 3804)",
+  "collection_link": "https://shamela.ws/book/1681/6037",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/6081 (al-Bughā)"
+  ],
+  "bab": {
+   "ar": "باب حديث بني النضير ومخرج رسول الله ﷺ إليهم في دية الرجلين وما أرادوا من الغدر برسول الله ﷺ",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Maghāzī; the Sulṭāniyya page header shows the short form «باب حديث بني النضير ومخرج رسول الله ﷺ إليهم»)",
+   "link": "https://shamela.ws/book/1681/6037"
+  },
+  "remark": {
+   "none": true,
+   "note": "The tarjama itself carries a dating remark from al-Zuhrī via ʿUrwa and Ibn Isḥāq (earlier record); not re-read on this pass."
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "7/332",
+    "link": "https://shamela.ws/book/1673/4160",
+    "ar": "ثم ذكر المصنف في الباب أحاديث: الأول حديث ابن عمر حاربت النضير وقريظة فأجلى بني النضير … وكان سبب وقوع المحاربة نقضهم العهد: أما النضير فبالسبب الآتي ذكره … وأما قريظة فبمظاهرتهم الأحزاب على النبي ﷺ في غزوة الخندق كما سيأتي. قوله: (حتى حاربت قريظة) سيأتي شرح ذلك بعد غزوة الخندق",
+    "en": "The first hadith of the bāb is Ibn ʿUmar's 'al-Naḍīr and Qurayẓa made war, so he expelled al-Naḍīr'. The cause of the fighting was their breaking the covenant: al-Naḍīr for the reason to be given, Qurayẓa by backing the Confederates against Mohammed at the Trench. 'Until Qurayẓa made war' is explained after the Trench campaign.",
+    "bears": "supports",
+    "why": "Supports the page's reading that Qurayẓa's men were killed after a treaty breach (aid to the Confederates). Ibn Ḥajar says nothing here on the clause 'some came over to him, were given safety and became Muslims', which the page also cites; that clause is plain in the matn."
+   }
+  ],
+  "issues": [],
+  "unchecked": "Ibn Ḥajar's fuller treatment after the Trench (Ghazwat Banī Qurayẓa, Fatḥ 7/411ff) read only for 4121 (see Bukhārī:3043)."
+ },
+ {
+  "key": "Bukhārī:4138",
+  "numbering": "Fatḥ/Sulṭāniyya 4138 (al-Bughā 3907)",
+  "collection_link": "https://shamela.ws/book/1681/6158",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/6203 (al-Bughā 4/1516)"
+  ],
+  "bab": {
+   "ar": "باب غزوة بني المصطلق من خزاعة وهي غزوة المريسيع",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Maghāzī). Note: in Fatḥ the hadith appears after a bare «باب», on which Ibn Ḥajar says «هكذا وقع هنا».",
+   "link": "https://shamela.ws/book/1681/6158"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī (at 7/431 he defers: «وسيأتي شرحه في كتاب النكاح»; followed to Bāb al-ʿazl)",
+    "vol_page": "9/307",
+    "link": "https://shamela.ws/book/1673/5396",
+    "ar": "وفي رواية ربيعة المذكورة: خرجنا مع رسول الله ﷺ في غزوة بني المصطلق فسبينا كرائم العرب، وطالت علينا العزبة ورغبنا في الفداء فأردنا أن نستمتع ونعزل … ففي هذه الرواية إشارة إلى أن سبب العزل شيئان أحدهما كراهة مجيء الولد من الأمة وهو إما أنفة من ذلك، وإما لئلا يتعذر بيع الأمة إذا صارت أم ولد",
+    "en": "In Rabīʿa's version: we went out with Mohammed on the raid on Banū al-Muṣṭaliq and captured noble Arab women; celibacy weighed on us and we wanted ransom, so we wanted to have intercourse with them and withdraw. Ibn Ḥajar: one reason for withdrawal was dislike of a child from a slave woman, either from disdain or so that selling her would not be barred once she bore her master's child.",
+    "bears": "supports",
+    "why": "Confirms the page's point that captives were used sexually and that the question was only withdrawal; ransom and resale were the motives."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "9/308",
+    "link": "https://shamela.ws/book/1673/5397",
+    "ar": "هذا واتفقت المذاهب الثلاثة على أن الحرة لا يعزل عنها إلا بإذنها وأن الأمة يعزل عنها بغير إذنها",
+    "en": "The three schools agree that a free wife's consent is needed for withdrawal and a slave woman's is not.",
+    "bears": "supports",
+    "why": "The captive's consent was not a factor."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:4287",
+  "numbering": "Fatḥ/Sulṭāniyya 4287 (first given at no. 2478)",
+  "collection_link": "https://shamela.ws/book/1681/6307",
+  "bab": {
+   "ar": "باب أين ركز النبي ﷺ الراية يوم الفتح",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Maghāzī)",
+   "link": "https://shamela.ws/book/1681/6307"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "8/17",
+    "link": "https://shamela.ws/book/1673/4364",
+    "ar": "هي واحدة الأنصاب، وهو ما ينصب للعبادة من دون الله تعالى … قوله: (فجعل يطعنها) … في حديث أبي هريرة عند مسلم يطعن في عينيه بسية القوس وفي حديث ابن عمر عند الفاكهي وصححه ابن حبان فيسقط الصنم ولا يمسه … وفعل النبي ﷺ ذلك لإذلال الأصنام وعابديها، ولإظهار أنها لا تنفع ولا تضر، ولا تدفع عن نفسها شيئا",
+    "en": "Nuṣub is something set up to be worshipped besides God. 'He began striking them': in Abū Hurayra's hadith in Muslim he struck its eyes with the end of his bow; in Ibn ʿUmar's (al-Fākihī, graded sound by Ibn Ḥibbān) the idol fell without his touching it. Mohammed did this to humiliate the idols and their worshippers and to show they can neither help nor harm nor defend themselves.",
+    "bears": "supports",
+    "why": "Confirms the page: idols at the Kaʿba were struck down by Mohammed himself, and Ibn Ḥajar gives the purpose as humiliating idols and their worshippers."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī, at the first occurrence (no. 2478, Kitāb al-Maẓālim, under al-Bukhārī's tarjama «… فإن كسر صنما أو صليبا أو طنبورا أو ما لا ينتفع بخشبه»)",
+    "vol_page": "5/121",
+    "link": "https://shamela.ws/book/1673/2903",
+    "ar": "ولا يخفى أن محل جواز كسر الصليب إذا كان مع المحاربين، أو الذمي إذا جاوز به الحد الذي عوهد عليه، فإذا لم يتجاوز وكسره مسلم كان متعديا؛ لأنهم على تقريرهم على ذلك يؤدون الجزية",
+    "en": "Ibn Ḥajar: breaking a cross is allowed only when it belongs to enemies at war, or to a dhimmī who goes beyond his covenant; if he does not, a Muslim who breaks it is a transgressor, since they pay jizya to be left as they are.",
+    "bears": "qualifies",
+    "why": "al-Bukhārī files the same hadith under breaking idols without liability; Ibn Ḥajar (his reading) limits the parallel case of crosses to enemies or covenant-breakers. If the page generalises from the Kaʿba idols to other communities' objects, it should carry that limit."
+   }
+  ],
+  "issues": [
+   "Bukhārī 4287: if the page extends Mohammed's breaking of the Kaʿba idols to the property of protected non-Muslims, add Ibn Ḥajar's limit at the first occurrence (no. 2478, Fatḥ 5/121): breaking a dhimmī's cross within his covenant is transgression."
+  ],
+  "unchecked": "Whether the page actually generalises; only the citation snippet was available."
+ },
+ {
+  "key": "Bukhārī:4372",
+  "numbering": "Fatḥ/Sulṭāniyya 4372 (al-Bughā 4114)",
+  "collection_link": "https://shamela.ws/book/1681/6404",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/6446 (al-Bughā)"
+  ],
+  "bab": {
+   "ar": "باب وفد بني حنيفة وحديث ثمامة بن أثال",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Maghāzī)",
+   "link": "https://shamela.ws/book/1681/6404"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "8/88",
+    "link": "https://shamela.ws/book/1673/4435",
+    "ar": "قوله: (إن تقتلني تقتل ذا دم) … قال النووي: معنى رواية الأكثر إن تقتل تقتل ذا دم أي صاحب دم، لدمه موقع يشتفي قاتله بقتله ويدرك ثأره لرياسته وعظمته، ويحتمل أن يكون المعنى أنه عليه دم وهو مطلوب به، فلا لوم عليك في قتله … وفي قصة ثمامة من الفوائد ربط الكافر في المسجد، والمن على الأسير الكافر وتعظيم أمر العفو عن المسيء",
+    "en": "'If you kill me you kill a man of blood': al-Nawawī reads it as a man whose blood counts, whose killer gets his revenge because of his rank; or that he owes blood and is wanted for it, so no blame on you for killing him. Lessons of the story: tying an unbeliever up in the mosque, freeing an unbelieving captive as a favour, and the weight of pardoning a wrongdoer.",
+    "bears": "supports",
+    "why": "Supports the page's use of Thumāma as a captive released unharmed."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "8/89",
+    "link": "https://shamela.ws/book/1673/4436",
+    "ar": "وفيه بعث السرايا إلى بلاد الكفار، وأسر من وجد منهم، والتخيير بعد ذلك في قتله أو الإبقاء عليه",
+    "en": "It shows sending raiding parties into unbelievers' lands, capturing whoever is found, and then the choice between killing the captive or sparing him.",
+    "bears": "supports",
+    "why": "Killing remained an option; the page presents the release as the other side, which fits."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:4907",
+  "numbering": "Fatḥ/Sulṭāniyya 4907 (same story at 4905)",
+  "collection_link": "https://shamela.ws/book/1681/7270",
+  "bab": {
+   "ar": "باب قوله: يقولون لئن رجعنا إلى المدينة ليخرجن الأعز منها الأذل",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Tafsīr, Sūrat al-Munāfiqūn); Ibn Ḥajar thinks it points to the end of the story in al-Tirmidhī's version",
+   "link": "https://shamela.ws/book/1681/7270"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī (at 8/652 he says «وقد تقدم شرحه قبل بباب»; followed to no. 4905)",
+    "vol_page": "8/650",
+    "link": "https://shamela.ws/book/1673/4997",
+    "ar": "قوله: (فقام عمر فقال: يا رسول الله، دعني أضرب عنقه) في مرسل قتادة: فقال عمر: مر معاذا أن يضرب عنقه … قوله: (دعه، لا يتحدث الناس أن محمدا يقتل أصحابه)؛ أي أتباعه … زاد ابن إسحاق: فقال: مر به معاذ بن بشر بن وقش فليقتله، فقال: لا، ولكن أذن بالرحيل … فأتى النبي ﷺ فقال: بلغني أنك تريد قتل أبي فيما بلغك عنه، فإن كنت فاعلا فمرني به فأنا أحمل إليك رأسه. فقال: بل ترفق به",
+    "en": "ʿUmar asked to strike his neck (in Qatāda's mursal: order Muʿādh to do it). 'Leave him, lest people say Mohammed kills his companions', i.e. his followers. Ibn Isḥāq adds that Mohammed refused again and ordered the march; Ibn Ubayy's son offered to bring his father's head, and Mohammed said: rather, be gentle with him.",
+    "bears": "supports",
+    "why": "Confirms the page: the letter's 'nor did he permit that they be killed' holds here, and ʿUmar's request (left out by the letter) is in the same story."
+   },
+   {
+    "work": "al-Nawawī, Sharḥ Muslim, on the parallel Muslim 2584, quoting al-Qāḍī ʿIyāḍ",
+    "vol_page": "16/139",
+    "link": "https://shamela.ws/book/1711/3630",
+    "ar": "ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر والله يتولى السرائر … قال القاضي واختلف العلماء هل بقي حكم الإغضاء عنهم وترك قتالهم أو نسخ ذلك عند ظهور الإسلام ونزول قوله تعالى جاهد الكفار والمنافقين وأنها ناسخة لما قبلها وقيل قول ثالث أنه إنما كان العفو عنهم مالم يظهروا نفاقهم فاذا أظهروه قتلوا",
+    "en": "al-Nawawī (his reading): he did not kill the hypocrites to avoid a greater harm, because they professed Islam and he was ordered to judge by the outward. al-Qāḍī ʿIyāḍ: scholars differ whether leaving them alone still holds, or was abrogated once Islam was strong and 'strive against the unbelievers and the hypocrites' came down; a third view: the pardon held only while they hid their hypocrisy, and once they showed it they were killed.",
+    "bears": "qualifies",
+    "why": "The page lets the letter's 'he did not permit their killing' stand for this episode; ʿIyāḍ reports that many held the forbearance abrogated or limited to hidden hypocrisy, so it is not a standing rule."
+   }
+  ],
+  "issues": [
+   "Bukhārī 4907: where the page lets 'nor did he permit that they be killed' stand, add al-Qāḍī ʿIyāḍ's report (in al-Nawawī, Sharḥ Muslim 16/139) that scholars disputed whether this forbearance was abrogated by Q 9:73 or held only while hypocrisy stayed hidden."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:5186",
+  "numbering": "Fatḥ/Sulṭāniyya 5186 (al-Bughā 4890)",
+  "collection_link": "https://shamela.ws/book/1681/7738",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/7837 (al-Bughā)"
+  ],
+  "bab": {
+   "ar": "باب الوصاة بالنساء",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Nikāḥ; preceded by «باب المداراة مع النساء …» and followed by «باب قوا أنفسكم وأهليكم نارا»)",
+   "link": "https://shamela.ws/book/1681/7738"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "9/253-254",
+    "link": "https://shamela.ws/book/1673/5342",
+    "ar": "بل يستفاد من هذا نكتة التشبيه وأنها عوجاء مثله لكون أصلها منه … (وإن أعوج شيء في الضلع أعلاه) … أو إشارة إلى أنها خلقت من أعوج أجزاء الضلع مبالغة في إثبات هذه الصفة لهن، ويحتمل أن يكون ضرب ذلك مثلا لأعلى المرأة لأن أعلاها رأسها، وفيه لسانها وهو الذي يحصل منه الأذى … ويحتمل أن يكون المراد بكسره الطلاق",
+    "en": "The point of the comparison is that she is crooked like the rib because her origin is from it. 'The most crooked part of the rib is its top' either stresses this or indicates she was created from the most crooked part, to affirm this trait in women strongly; or it is a figure for the top of the woman, her head, where her tongue is, from which harm (al-adhā, verbal harm) comes. 'Breaking' it may mean divorce.",
+    "bears": "supports",
+    "why": "Supports the page: the reason clause asserts an inborn crookedness, and the 'good treatment' is forbearance toward it. The harm Ibn Ḥajar names is verbal (the tongue)."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "9/254",
+    "link": "https://shamela.ws/book/1673/5343",
+    "ar": "فيؤخذ منه أن لا يتركها على الاعوجاج إذا تعدت ما طبعت عليه من النقص إلى تعاطي المعصية بمباشرتها أو ترك الواجب، وإنما المراد أن يتركها على اعوجاجها في الأمور المباحة … وفيه سياسة النساء بأخذ العفو منهن والصبر على عوجهن",
+    "en": "He is not to leave her crooked when she goes beyond the deficiency she was made with into sin or neglect of a duty; he leaves her crookedness only in permitted matters. It teaches managing women by taking what they give easily and bearing their crookedness.",
+    "bears": "supports",
+    "why": "Same reading: forbearance toward a defect, with correction for sin."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:6830",
+  "numbering": "Fatḥ/Sulṭāniyya 6830 (al-Bughā 6442)",
+  "collection_link": "https://shamela.ws/book/1681/10202",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/10283 (al-Bughā 6/2503)"
+  ],
+  "bab": {
+   "ar": "باب رجم الحبلى من الزنا إذا أحصنت",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Ḥudūd); he files ʿUmar's sermon for its stoning content",
+   "link": "https://shamela.ws/book/1681/10202"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "12/147",
+    "link": "https://shamela.ws/book/1673/7134",
+    "ar": "قوله: (فوالله ما كانت بيعة أبي بكر إلا فلتة)، بفتح الفاء وسكون اللام بعدها مثناة ثم تاء تأنيث أي فجأة … وإنما أطلقوا على بيعة أبي بكر ذلك بالنسبة لمن لم يحضرها في الحال الأول",
+    "en": "'By God, the pledge to Abū Bakr was nothing but a falta': suddenly. It was called that with respect to those not present at the first stage.",
+    "bears": "supports",
+    "why": "The hurried pledge the page points to."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "12/150",
+    "link": "https://shamela.ws/book/1673/7137",
+    "ar": "وقد بين عمر سبب إسراعهم ببيعة أبي بكر لما خشوا أن يبايع الأنصار سعد بن عبادة … وقال الداودي: معنى قوله: كانت فلتة أنها وقعت من غير مشورة مع جميع من كان ينبغي أن يشاور. وأنكر هذه الكرابيسي صاحب الشافعي وقال: بل المراد أن أبا بكر ومن معه تفلتوا في ذهابهم إلى الأنصار … وقال ابن حبان: معنى قوله: كانت فلتة أن ابتداءها كان عن غير ملأ كثير … قوله: (تغرة أن يقتلا) … أي حذرا من القتل … والمعنى أن من فعل ذلك فقد غرر بنفسه وبصاحبه وعرضهما للقتل",
+    "en": "ʿUmar explained they hurried because they feared the Anṣār would pledge to Saʿd b. ʿUbāda. al-Dāwūdī: falta means it happened without consulting all who should have been consulted. al-Karābīsī rejected that: it means Abū Bakr and those with him slipped away to the Anṣār. Ibn Ḥibbān: it began without a large assembly. 'For fear that both be killed': whoever pledges without consultation exposes himself and the man he pledges to to being killed.",
+    "bears": "supports",
+    "why": "Supports the page's 'hurried pledge'. Note al-Karābīsī's dissent from the 'without consultation' gloss (his reading); the page should not present al-Dāwūdī's gloss as the only one if it quotes it."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:7056",
+  "numbering": "Fatḥ/Sulṭāniyya 7056 (al-Bughā 6647)",
+  "collection_link": "https://shamela.ws/book/1681/10541",
+  "collection_links_other": [
+   "https://shamela.ws/book/735/10626 (al-Bughā)"
+  ],
+  "bab": {
+   "ar": "باب قول النبي ﷺ: سترون بعدي أمورا تنكرونها",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Fitan)",
+   "link": "https://shamela.ws/book/1681/10541"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "13/8",
+    "link": "https://shamela.ws/book/1673/7439",
+    "ar": "قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا … قوله: (عندكم من الله فيه برهان)؛ أي نص آية أو خبر صحيح لا يحتمل التأويل، ومقتضاه أنه لا يجوز الخروج عليهم ما دام فعلهم يحتمل التأويل … ونقل ابن التين، عن الداودي قال: الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر. وعن بعضهم لا يجوز عقد الولاية لفاسق ابتداء، فإن أحدث جورا بعد أن كان عدلا فاختلفوا في جواز الخروج عليه، والصحيح المنع إلا أن يكفر فيجب الخروج عليه",
+    "en": "al-Khaṭṭābī: bawāḥ means plain and visible. 'For which you have proof from God': Ibn Ḥajar (his gloss) says a Qurʾān text or a sound report that admits no other interpretation, so revolt is not allowed while their act admits interpretation. al-Dāwūdī: the scholars' view on unjust rulers is that if one can depose him without strife or wrong it is obligatory, otherwise patience is obligatory. Some say a sinner may not be appointed at the start; if a just ruler turns unjust they differ on revolt, and the sound view forbids it unless he becomes an unbeliever, when revolt becomes obligatory.",
+    "bears": "supports",
+    "why": "Supports the page: the bar is visible unbelief proved by a text from God. Keep the owner's distinction: al-Dāwūdī speaks of deposition without strife (obligatory if possible), while armed revolt (خروج) is forbidden short of unbelief and then obligatory."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Bukhārī:7221",
+  "numbering": "Fatḥ/Sulṭāniyya 7221",
+  "collection_link": "https://shamela.ws/book/1681/10770",
+  "bab": {
+   "ar": "باب الاستخلاف",
+   "by": "al-Bukhārī (his own tarjama, Kitāb al-Aḥkām); Ibn Ḥajar: his only purpose with this excerpt is Abū Bakr's words «خليفة نبيه»",
+   "link": "https://shamela.ws/book/1681/10770"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī",
+    "vol_page": "13/210",
+    "link": "https://shamela.ws/book/1673/7641",
+    "ar": "وكان هؤلاء القبائل ارتدوا بعد النبي ﷺ واتبعوا طليحة بن خويلد الأسدي، وكان قد ادعى النبوة … جاء وفد بزاخة من أسد وغطفان إلى أبي بكر يسألونه الصلح، فخيرهم بين الحرب المجلية والسلم المخزية … قال: ننزع منكم الحلقة والكراع ونغنم ما أصبنا منكم، وتردون علينا ما أصبتم منا وتدون لنا قتلانا، ويكون قتلاكم في النار … فإن قتلانا قاتلت على أمر الله، وأجورها على الله ليست لها ديات",
+    "en": "These tribes apostatised after Mohammed and followed Ṭulayḥa b. Khuwaylid, who claimed prophethood. The Buzākha delegation of Asad and Ghaṭafān came asking for peace; Abū Bakr gave them the choice between all-out war and a humiliating peace: we take your weapons and horses, keep what we took from you, you return what you took from us, pay blood-money for our dead, and your dead are in the Fire. ʿUmar objected only to blood-money for Muslims killed fighting for God.",
+    "bears": "supports",
+    "why": "Confirms terms imposed on the group as a body. Note for the page: by Ibn Ḥajar's account the Buzākha tribes were apostates following a prophet-claimant (Ṭulayḥa), not zakat-refusers; the page's parenthesis on the zakat-refusers' status should not be read as covering them."
+   }
+  ],
+  "issues": [],
+  "unchecked": "Full text is from al-Ḥumaydī/al-Barqānī as quoted by Ibn Ḥajar; al-Bukhārī gives only the excerpt."
+ },
+ {
+  "key": "Ibn Ḥibbān:5199",
+  "numbering": "al-Iḥsān fī taqrīb Ṣaḥīḥ Ibn Ḥibbān, ed. al-Arnaʾūṭ (book 1729), no. 5199, 11/607-609",
+  "collection_link": "https://shamela.ws/book/1729/7732",
+  "bab": {
+   "ar": "ذِكْرُ خَبَرٍ ثَالِثٍ يُصَرِّحُ بِأَنَّ الزَّجْرَ عَنِ الْمُخَابَرَةِ وَالْمُزَارَعَةِ اللَّتَيْنِ نَهَى عَنْهُمَا إِنَّمَا زَجَرَ عَنْهُ إِذَا كَانَ عَلَى شَرْطٍ مَجْهُولٍ",
+   "by": "Ibn Ḥibbān (his own «ذكر» heading, Kitāb al-Muzāraʿa): he files the report for share-cropping, not for war",
+   "link": "https://shamela.ws/book/1729/7732"
+  },
+  "remark": {
+   "none": true,
+   "in_report": {
+    "ar": "فَدَفَعَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى الزُّبَيْرِ بْنِ الْعَوَّامِ، فَمَسَّهُ بِعَذَابٍ … فَقَتَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ابْنَيْ أَبِي حَقِيقٍ … وَسَبَى … نِسَاءَهُمْ وَذَرَارِيَّهُمْ، وَقَسَمَ أَمْوَالَهُمْ لِلنَّكْثِ الَّذِي نَكَثُوهُ",
+    "en": "Mohammed handed him (Ḥuyayy's uncle) to al-Zubayr, who tortured him; then he killed the two sons of Abū al-Ḥuqayq, enslaved their women and children and divided their property, for the covenant they had broken.",
+    "link": "https://shamela.ws/book/1729/7733"
+   },
+   "chain_note": {
+    "ar": "أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ فِيمَا يحسب أبو سلمة",
+    "en": "In the chain Ḥammād b. Salama (Abū Salama) says he thinks it was ʿUbayd Allāh b. ʿUmar: a narrator's hedge.",
+    "link": "https://shamela.ws/book/1729/7732"
+   }
+  },
+  "commentary": [
+   {
+    "work": "no classical sharḥ; editor's footnote (al-Arnaʾūṭ, modern)",
+    "vol_page": "11/609",
+    "link": "https://shamela.ws/book/1729/7734",
+    "ar": "أسناده صحيح. عبد الواحد بن غياث: ثقة، روى له أبو داود، ومن فوقه ثقات من رجال الصحيح … وأخرجه بنحوه أبو داود \"٣٠٠٦\" في الخراج والإمارة: باب ماجاء في حكم أرض خيبر",
+    "en": "al-Arnaʾūṭ (modern): its chain is sound; ʿAbd al-Wāḥid b. Ghiyāth is reliable and those above him are reliable men of the Ṣaḥīḥ. Abū Dāwūd has it in similar form, no. 3006.",
+    "bears": "supports",
+    "why": "Confirms the page: the torture (physical, by al-Zubayr on Mohammed's handing over) is in a report graded sound, and the man is Ḥuyayy's uncle. Small caveat the page could add: Ḥammād's 'as he thinks' in the chain."
+   }
+  ],
+  "issues": [],
+  "unchecked": "ʿAwn al-maʿbūd on Abū Dāwūd 3006 not read (different key)."
+ },
+ {
+  "key": "Muslim:1456",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1456 (33 and 34), 2/1079-1080",
+  "collection_link": "https://shamela.ws/book/1727/3535",
+  "bab": {
+   "ar": "باب جواز وطء المسبية بعد الاستبراء، وإن كان لها زوج انفسخ نكاحها بالسبي",
+   "by": "later editors (ʿAbd al-Bāqī, expanding al-Nawawī's «باب جواز وطء المسبية بعد الاستبراء»); not Muslim's",
+   "link": "https://shamela.ws/book/1727/3535"
+  },
+  "remark": {
+   "ar": "غَيْرَ أَنَّهُ قَالَ: إِلَّا مَا مَلَكَتْ أَيْمَانُكُمْ مِنْهُنَّ فَحَلَالٌ لَكُمْ. وَلَمْ يَذْكُرْ: إِذَا انْقَضَتْ عِدَّتُهُنَّ",
+   "en": "Muslim on the second chain (34): except that he said 'except those of them your right hands possess: they are lawful to you', and did not mention 'when their waiting period ends'. (Muslim's own note on wording; no grading.)",
+   "link": "https://shamela.ws/book/1727/3536"
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "10/35-36",
+    "link": "https://shamela.ws/book/1711/2148",
+    "ar": "والمزوجات حرام على غير أزواجهن إلا ما ملكتم بالسبي فإنه ينفسخ نكاح زوجها الكافر وتحل لكم إذا انقضى استبراؤها والمراد بقوله إذا انقضت عدتهن أي استبراؤهن وهي بوضع الحمل عن الحامل وبحيضة من الحائل … واعلم أن مذهب الشافعي ومن قال بقوله من العلماء أن المسبية من عبدة الأوثان وغيرهم من الكفار الذين لا كتاب لهم لا يحل وطؤها بملك اليمين حتى تسلم فما دامت على دينها فهي محرمة وهؤلاء المسبيات كن من مشركي العرب عبدة الأوثان فيؤول هذا الحديث وشبهه على أنهن أسلمن وهذا التأويل لا بد منه",
+    "en": "Married women are forbidden to all but their husbands except those you own by capture: capture dissolves the unbelieving husband's marriage and she becomes lawful once her istibrāʾ ends ('ʿidda' here means istibrāʾ: delivery if pregnant, one menstruation if not). In al-Shāfiʿī's school a captive from idol-worshippers or other peoples without scripture may not be had by right of possession until she becomes Muslim; these captives were Arab idolaters, so the hadith must be interpreted as meaning they had converted, an interpretation 'that cannot be avoided'.",
+    "bears": "qualifies",
+    "why": "Supports concubinage after istibrāʾ, but al-Nawawī adds the Shāfiʿī condition (pagan captives only after conversion) and reads the Awṭās captives as converts; that is his school's taʾwīl, not in the text."
+   }
+  ],
+  "issues": [
+   "Muslim 1456: add al-Nawawī's Shāfiʿī condition (Sharḥ 10/36): a captive without scripture is lawful only after she becomes Muslim, so he reads the Awṭās women as converts. Label it his taʾwīl, which the hadith does not state."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:1671",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1671 (14), 3/1298",
+  "collection_link": "https://shamela.ws/book/1727/4300",
+  "bab": {
+   "ar": "باب حكم المحاربين والمرتدين",
+   "by": "later editors (ʿAbd al-Bāqī/al-Nawawī); not Muslim's",
+   "link": "https://shamela.ws/book/1727/4300"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim, quoting al-Qāḍī ʿIyāḍ",
+    "vol_page": "11/153-154",
+    "link": "https://shamela.ws/book/1711/2496",
+    "ar": "قال القاضي عياض رضي الله عنه واختلف العلماء في معنى حديث العرنيين هذا فقال بعض السلف كان هذا قبل نزول الحدود وآية المحاربة والنهي عن المثلة فهو منسوخ وقيل ليس منسوخا وفيهم نزلت آية المحاربة وإنما فعل النبي صلى الله عليه وسلم بهم ما فعل قصاصا لأنهم فعلوا بالرعاة مثل ذلك وقد رواه مسلم في بعض طرقه … وقال بعضهم النهي عن المثلة نهي تنزيه ليس بحرام",
+    "en": "ʿIyāḍ: scholars differ on the ʿUranīs. Some of the Salaf: this was before the fixed penalties, the brigandage verse and the ban on mutilation, so it is abrogated. Others: not abrogated; the brigandage verse came down about them, and Mohammed did it as retaliation because they had done the same to the herdsmen, as Muslim gives in one route. Some said the ban on mutilation is only a ban of dislike, not prohibition.",
+    "bears": "supports",
+    "why": "Matches the page's two readings (retaliation; early and abrogated), both labelled as readings. Adds a third the page may omit: that mutilation is only disliked (some, per ʿIyāḍ)."
+   },
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "11/154",
+    "link": "https://shamela.ws/book/1711/2497",
+    "ar": "وأما قوله يستسقون فلا يسقون فليس فيه أن النبي صلى الله عليه وسلم أمر بذلك ولا نهى عن سقيهم قال القاضي وقد أجمع المسلمون على أن من وجب عليه القتل فاستسقى لا يمنع الماء قصدا فيجمع عليه عذابان قلت قد ذكر في هذا الحديث الصحيح أنهم قتلوا الرعاة وارتدوا عن الإسلام وحينئذ لا يبقى لهم حرمة في سقي الماء ولا غيره",
+    "en": "'They asked for water and were not given it' does not say Mohammed ordered or forbade it. ʿIyāḍ: Muslims agree that one due to be killed who asks for water is not deliberately denied it, so as to add a second torment. al-Nawawī (his reading): they killed the herdsmen and apostatised, so they had no sanctity left, in water or anything else.",
+    "bears": "supports",
+    "why": "Relevant to the page's torture/mutilation point: the penalties were physical; al-Nawawī's view that apostate brigands lose all sanctity, even to water, is his opinion against ʿIyāḍ's reported consensus."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:1730",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1730 (1), 3/1356",
+  "collection_link": "https://shamela.ws/book/1727/4459",
+  "bab": {
+   "ar": "بَابُ جَوَازِ الْإِغَارَةِ عَلَى الْكُفَّارِ الَّذِينَ بَلَغَتْهُمْ دَعْوَةُ الْإِسْلَامِ، مِنْ غَيْرِ تَقَدُّمِ الْإِعْلَامِ بِالْإِغَارَةِ",
+   "by": "later editors (al-Nawawī's heading, printed by ʿAbd al-Bāqī); not Muslim's",
+   "link": "https://shamela.ws/book/1727/4459"
+  },
+  "remark": {
+   "none": true,
+   "in_report": {
+    "ar": "إِنَّمَا كَانَ ذَلِكَ فِي أَوَّلِ الْإِسْلَامِ",
+    "en": "Nāfiʿ (in the report): the call before fighting was only at the beginning of Islam.",
+    "link": "https://shamela.ws/book/1727/4459"
+   }
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "12/36",
+    "link": "https://shamela.ws/book/1711/2604",
+    "ar": "قوله وهم غارون … أي غافلون وفي هذا الحديث جواز الإغارة على الكفار الذين بلغتهم الدعوة من غير إنذار بالإغارة وفي هذه المسألة ثلاثة مذاهب حكاها المازري والقاضي أحدها يجب الإنذار مطلقا قال مالك وغيره وهذا ضعيف والثاني لا يجب مطلقا وهذا أضعف منه أو باطل والثالث يجب إن لم تبلغهم الدعوة ولا يجب إن بلغتهم لكن يستحب وهذا هو الصحيح … وفي هذا الحديث جواز استرقاق العرب لأن بني المصطلق عرب من خزاعة",
+    "en": "'While they were unaware': off guard. The hadith allows raiding unbelievers whom the call has reached without warning. Three views (from al-Māzirī and ʿIyāḍ): warning always required (Mālik and others; al-Nawawī calls it weak); never required (weaker or false); required if the call has not reached them, recommended if it has (al-Nawawī: correct, the majority). It also shows Arabs may be enslaved, since Banū al-Muṣṭaliq were Arabs of Khuzāʿa.",
+    "bears": "supports",
+    "why": "Supports the page: a surprise raid with no provocation named, fighters killed, the rest enslaved. The gradings of the three views are al-Nawawī's."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:1767",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1767 (63), 3/1388",
+  "collection_link": "https://shamela.ws/book/1727/4534",
+  "bab": {
+   "ar": "بَاب إِخْرَاجِ الْيَهُودِ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ",
+   "by": "later editors (ʿAbd al-Bāqī); al-Nawawī heads the material «باب إجلاء اليهود من الحجاز»; not Muslim's",
+   "link": "https://shamela.ws/book/1727/4534"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim, on the parallel «أخرجوا المشركين من جزيرة العرب» (no. 1637); he has no separate note on 1767 at 12/91-92",
+    "vol_page": "11/93",
+    "link": "https://shamela.ws/book/1711/2437",
+    "ar": "وأخذ بهذا الحديث مالك والشافعي وغيرهما من العلماء فأوجبوا إخراج الكفار من جزيرة العرب وقالوا لا يجوز تمكينهم من سكناها ولكن الشافعي خص هذا الحكم ببعض جزيرة العرب وهو الحجاز وهو عنده مكة والمدينة والميامة وأعمالها دون اليمن وغيره",
+    "en": "Mālik, al-Shāfiʿī and others made expelling unbelievers from the Arabian Peninsula obligatory and forbade letting them live there; al-Shāfiʿī limited the rule to the Ḥijāz (Mecca, Medina, al-Yamāma and their districts), not Yemen and the rest.",
+    "bears": "supports",
+    "why": "Supports the page's point that Mohammed's stated policy for Arabia left no place for Christians; the Shāfiʿī limit to the Ḥijāz is a scope detail."
+   }
+  ],
+  "issues": [],
+  "unchecked": "al-Qāḍī ʿIyāḍ, Ikmāl al-muʿlim on 1767 not opened (al-Nawawī is silent on 1767 itself but speaks to the point at the parallel)."
+ },
+ {
+  "key": "Muslim:1812",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1812 (137), 3/1444",
+  "collection_link": "https://shamela.ws/book/1727/4625",
+  "bab": {
+   "ar": "بَاب النِّسَاءِ الْغَازِيَاتِ يُرْضَخُ لَهُنَّ وَلَا يُسْهَمُ. وَالنَّهْيِ عَنْ قَتْلِ صِبْيَانِ أَهْلِ الْحَرْبِ",
+   "by": "later editors (al-Nawawī's heading); not Muslim's",
+   "link": "https://shamela.ws/book/1727/4625"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "12/191",
+    "link": "https://shamela.ws/book/1711/2757",
+    "ar": "قوله (أن رسول الله صلى الله عليه وسلم لم يكن يقتل الصبيان فلا تقتل الصبيان) فيه النهي عن قتل صبيان أهل الحرب وهو حرام إذا لم يقاتلوا وكذلك النساء فإن قاتلوا جاز قتلهم",
+    "en": "It forbids killing the children of enemies at war; it is forbidden if they do not fight, and the same for women; if they fight, killing them is allowed.",
+    "bears": "qualifies",
+    "why": "Supports the prohibition but adds a condition: it holds only when children and women do not fight."
+   }
+  ],
+  "issues": [
+   "Muslim 1812: add al-Nawawī's condition (Sharḥ 12/191): killing enemy children and women is forbidden only 'if they do not fight'; if they fight it is allowed."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:1853",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 1853 (61), 3/1480",
+  "collection_link": "https://shamela.ws/book/1727/4737",
+  "bab": {
+   "ar": "بَاب إِذَا بُويِعَ لِخَلِيفَتَيْنِ",
+   "by": "later editors (al-Nawawī's heading); not Muslim's",
+   "link": "https://shamela.ws/book/1727/4737"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "12/242",
+    "link": "https://shamela.ws/book/1711/2808",
+    "ar": "(إذا بويع لخليفتين فاقتلوا الآخر منهما) هذا محمول على ما إذا لم يندفع إلا بقتله وقد سبق إيضاح هذا في الأبواب السابقة وفيه أنه لا يجوز عقدها لخليفتين وقد سبق قريبا نقل الإجماع فيه واحتمال إمام الحرمين",
+    "en": "'Kill the latter of them' applies when he cannot be repelled except by killing. It shows the caliphate may not be contracted to two; the reported consensus and Imām al-Ḥaramayn's allowance were given just before.",
+    "bears": "qualifies",
+    "why": "Supports 'one imam', but al-Nawawī (his reading) limits the killing to when nothing less repels the second claimant, and he notes Imām al-Ḥaramayn's dissent."
+   },
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "12/232",
+    "link": "https://shamela.ws/book/1711/2798",
+    "ar": "واتفق العلماء على أنه لا يجوز أن يعقد لخليفتين في عصر واحد سواء اتسعت دار الإسلام أم لا وقال إمام الحرمين … فإن بعد ما بين الإمامين وتخللت بينهما شسوع فللاحتمال فيه مجال … وهو قول فاسد مخالف لما عليه السلف والخلف",
+    "en": "Scholars agree two caliphs may not be appointed at one time, however wide the land of Islam. Imām al-Ḥaramayn: if the two are far apart there is room for it. al-Nawawī: a corrupt view against the Salaf and later scholars.",
+    "bears": "supports",
+    "why": "The page's one-imam point, with the one named dissent."
+   }
+  ],
+  "issues": [
+   "Muslim 1853: add al-Nawawī's limit (Sharḥ 12/242) that 'kill the latter' applies only if he cannot be repelled otherwise, and name Imām al-Ḥaramayn's allowance for distant lands, which al-Nawawī rejects (12/232)."
+  ],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:22",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 22 (36), 1/53",
+  "collection_link": "https://shamela.ws/book/1727/96",
+  "bab": {
+   "ar": "باب الأمر بقتال الناس حتى يقولوا لا إله إلا الله محمد رسول الله ويقيموا الصلاة ويؤتوا الزكاة …",
+   "by": "later editors (ʿAbd al-Bāqī/al-Nawawī); not Muslim's",
+   "link": "https://shamela.ws/book/1727/96"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim, quoting al-Khaṭṭābī and al-Qāḍī ʿIyāḍ",
+    "vol_page": "1/206-207",
+    "link": "https://shamela.ws/book/1711/206",
+    "ar": "قال الخطابي رحمه الله معلوم أن المراد بهذا أهل الأوثان دون أهل الكتاب لأنهم يقولون لا إله إلا الله ثم يقاتلون ولا يرفع عنهم السيف … وأن المراد بهذا مشركو العرب وأهل الأوثان ومن لا يوحد وهم كانوا أول من دعي إلى الإسلام وقوتل عليه فأما غيرهم ممن يقر بالتوحيد فلا يكتفى في عصمته بقوله لا إله إلا الله … فلذلك جاء في الحديث الآخر وأني رسول الله ويقيم الصلاة ويؤتي الزكاة",
+    "en": "al-Khaṭṭābī: plainly the 'until they say there is no god but God' wording means idol-worshippers, not People of the Book, who say it and are still fought. ʿIyāḍ: it means Arab polytheists and idol-worshippers, the first called and fought; those who already affirm one God are not protected by saying it, hence the other version adds 'and that I am God's messenger', prayer and zakat.",
+    "bears": "supports",
+    "why": "Supports the page's use of Muslim 22 for fighting until the shahāda, prayer and zakat; by these readings it concerns polytheists, with People of the Book handled by jizya elsewhere."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:2747",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 2747 (7), 4/2104-2105",
+  "collection_link": "https://shamela.ws/book/1727/6893",
+  "bab": {
+   "ar": "باب في الحض على التوبة والفرح بها",
+   "by": "later editors; not Muslim's",
+   "link": "https://shamela.ws/book/1727/6893"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "17/61-64",
+    "link": "https://shamela.ws/book/1711/3778",
+    "ar": "not found: al-Nawawī comments on God's 'joy' (= His pleasure) and on wording, but says nothing on the slip «أخطأ من شدة الفرح».",
+    "en": "Silent on the point.",
+    "bears": "supports",
+    "why": "No commentary against the page's reading."
+   },
+   {
+    "work": "Ibn al-Qayyim, Ighāthat al-lahfān fī ḥukm ṭalāq al-ghaḍbān (classical, not a sharḥ)",
+    "vol_page": "p. 29",
+    "link": "https://shamela.ws/book/19225/52",
+    "ar": "ومن جرى على لسانه الكلام من غير قصد واختيار، بل لشدة غضب وسكر أو غير ذلك، لم يكن من كسب قلبه. ولهذا لم يؤاخذ الله سبحانه الذي اشتد فرحه بوجود راحلته … فجرى هذا اللفظ على لسانه من غير قصد، فلم يؤاخذه به … لكن، قد يقال: هذا قصد الصواب فأخطأ، فلم يؤاخذ؛ إذ كان قصد ضد ما تكلم به، بخلاف الغضبان إذا طلق، فإنه قاصد للطلاق",
+    "en": "Words that run on the tongue without intent or choice, from extreme anger, drunkenness or the like, are not what the heart earned; so God did not hold to account the man overjoyed at finding his camel: the words ran on his tongue unintended. But one may say: he meant the right thing and erred, so he was not held to account, since he meant the opposite of what he said; unlike the angry man who divorces, who does intend divorce.",
+    "bears": "supports",
+    "why": "Supports the page's reading (a slip, not unbelief), and Ibn al-Qayyim himself marks the limit: the excuse covers words said against one's intent."
+   }
+  ],
+  "issues": [],
+  "unchecked": "al-Qāḍī ʿIyāḍ, Ikmāl al-muʿlim not located on Shamela in this pass."
+ },
+ {
+  "key": "Muslim:96",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 96 (158), 1/96-97",
+  "collection_link": "https://shamela.ws/book/1727/238",
+  "bab": {
+   "ar": "باب تحريم قتل الكافر بعد أن قال: لا إله إلا الله",
+   "by": "later editors (al-Nawawī's heading); not Muslim's",
+   "link": "https://shamela.ws/book/1727/238"
+  },
+  "remark": {
+   "none": true,
+   "note": "Muslim notes only «وَهَذَا حَدِيثُ ابْنِ أَبِي شَيْبَةَ» (whose wording it is)."
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim",
+    "vol_page": "2/104",
+    "link": "https://shamela.ws/book/1711/348",
+    "ar": "وقوله صلى الله عليه وسلم أفلا شققت عن قلبه حتى تعلم أقالها أم لا الفاعل في قوله أقالها هو القلب ومعناه أنك إنما كلفت بالعمل بالظاهر وما ينطق به اللسان وأما القلب فليس لك طريق إلى معرفة ما فيه فأنكر عليه امتناعه من العمل بما ظهر باللسان",
+    "en": "'Why did you not cut open his heart to know whether it said it': the subject of 'said it' is the heart. You are bound to act on the outward and what the tongue says; you have no way into the heart, so he rebuked him for not acting on what the tongue showed.",
+    "bears": "supports",
+    "why": "Supports the page's finding that the letter's 'did you see inside his heart' is an immaterial difference in rendering."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Muslim:976",
+  "numbering": "ʿAbd al-Bāqī (book 1727), no. 976 (105, 108), 2/671",
+  "collection_link": "https://shamela.ws/book/1727/2191",
+  "collection_links_other": [
+   "https://shamela.ws/book/1727/2190 (version 105)"
+  ],
+  "bab": {
+   "ar": "باب استئذان النبي صلى الله عليه وسلم ربه عز وجل في زيارة قبر أمه",
+   "by": "later editors; not Muslim's",
+   "link": "https://shamela.ws/book/1727/2190"
+  },
+  "remark": {
+   "none": true
+  },
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Muslim, with al-Qāḍī ʿIyāḍ",
+    "vol_page": "7/45",
+    "link": "https://shamela.ws/book/1711/1456",
+    "ar": "فيه جواز زيارة المشركين في الحياة وقبورهم بعد الوفاة … وفيه النهي عن الاستغفار للكفار قال القاضي عياض رحمه الله سبب زيارته صلى الله عليه وسلم قبرها أنه قصد قوة الموعظة والذكرى بمشاهدة قبرها ويؤيده قوله صلى الله عليه وسلم في آخر الحديث فزوروا القبور فإنها تذكركم الموت",
+    "en": "It allows visiting polytheists in life and their graves after death, and it forbids asking forgiveness for unbelievers. ʿIyāḍ: he visited her grave for the force of the admonition and reminder in seeing it, as the end of the hadith shows: 'visit graves, for they remind you of death'.",
+    "bears": "supports",
+    "why": "Supports the page: the visit is a reminder of death, and prayer for the unbelieving mother's forgiveness was refused; nothing here supports venerating shrines. (The grave is a non-Muslim's; no sanctity is claimed for it.)"
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Tirmidhī:1018",
+  "numbering": "Shākir ed. (book 1435), no. 1018, 3/329",
+  "collection_link": "https://shamela.ws/book/1435/1767",
+  "bab": {
+   "ar": "باب ما جاء في دفن النبي صلى الله عليه وسلم حيث قبض",
+   "by": "al-Tirmidhī (his own heading, Abwāb al-Janāʾiz; Tuḥfa prints it as a bare «باب»)",
+   "link": "https://shamela.ws/book/1435/1767"
+  },
+  "remark": {
+   "ar": "هَذَا حَدِيثٌ غَرِيبٌ، وَعَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ المُلَيْكِيُّ يُضَعَّفُ مِنْ قِبَلِ حِفْظِهِ، وَقَدْ رُوِيَ هَذَا الحَدِيثُ مِنْ غَيْرِ هَذَا الوَجْهِ، فَرَوَاهُ ابْنُ عَبَّاسٍ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَيْضًا",
+   "en": "al-Tirmidhī: a gharīb hadith; ʿAbd al-Raḥmān b. Abī Bakr al-Mulaykī is weakened for his memory; it is also reported another way, by Ibn ʿAbbās from Abū Bakr from Mohammed. (Shamela adds al-Albānī (modern): ṣaḥīḥ.)",
+   "link": "https://shamela.ws/book/1435/1767"
+  },
+  "commentary": [
+   {
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī (book 21662; modern, d. 1353/1934)",
+    "vol_page": "4/84",
+    "link": "https://shamela.ws/book/21662/1712",
+    "ar": "(ما قبض الله نبيا إلا في الموضع الذي يحب أن يدفن فيه) إكراما له حيث لم يفعل به إلا ما يحبه ولا ينافيه كراهة الدفن في البيوت لأن من خصائص الأنبياء أنهم يدفنون حيث يموتون … وضعف هذا الحديث إنما هو لضعف عبد الرحمن بن أبي بكر بن عبيد الله بن أبي مليكة",
+    "en": "As an honour to him, God does with him only what he loves. This does not clash with the dislike of burial in houses, because it is a special trait of prophets that they are buried where they die. The weakness of the hadith is only from ʿAbd al-Raḥmān b. Abī Bakr al-Mulaykī.",
+    "bears": "supports",
+    "why": "Supports the page: a second reason (prophets buried where they die), from a weak-graded report, and the commentator treats it as a prophetic exception to the dislike of house burial."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Tirmidhī:1450",
+  "numbering": "Shākir ed. (book 1435), no. 1450, 4/53-54",
+  "collection_link": "https://shamela.ws/book/1435/2509",
+  "bab": {
+   "ar": "باب ما جاء أن لا تقطع الأيدي في الغزو",
+   "by": "al-Tirmidhī (his own heading, Abwāb al-Ḥudūd)",
+   "link": "https://shamela.ws/book/1435/2509"
+  },
+  "remark": {
+   "ar": "هَذَا حَدِيثٌ غَرِيبٌ … وَالعَمَلُ عَلَى هَذَا عِنْدَ بَعْضِ أَهْلِ العِلْمِ مِنْهُمْ: الأَوْزَاعِيُّ: لَا يَرَوْنَ أَنْ يُقَامَ الحَدُّ فِي الغَزْوِ بِحَضْرَةِ العَدُوِّ مَخَافَةَ أَنْ يَلْحَقَ مَنْ يُقَامُ عَلَيْهِ الحَدُّ بِالعَدُوِّ، فَإِذَا خَرَجَ الإِمَامُ مِنْ أَرْضِ الحَرْبِ وَرَجَعَ إِلَى دَارِ الإِسْلَامِ أَقَامَ الحَدَّ عَلَى مَنْ أَصَابَهُ",
+   "en": "al-Tirmidhī: gharīb. Some scholars act on it, among them al-Awzāʿī: they do not apply the ḥadd during a campaign in the enemy's presence for fear the punished man will join the enemy; when the imam leaves enemy land and returns to the land of Islam he applies it. (Shamela adds al-Albānī (modern): ṣaḥīḥ.)",
+   "link": "https://shamela.ws/book/1435/2509"
+  },
+  "commentary": [
+   {
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī (modern)",
+    "vol_page": "5/10-11",
+    "link": "https://shamela.ws/book/21662/2238",
+    "ar": "قوله (كذلك قال الأوزاعي) قال العزيزي في شرح الجامع الصغير والجمهور على خلاف ما قال به الأوزاعي انتهى وقال التوربشتي ولعل الأوزاعي رأى فيه احتمال افتتان المقطوع بأن يلحق بدار الحرب … قال القاضي ولعله عليه الصلاة والسلام أراد به المنع من القطع فيما يؤخذ من المغانم",
+    "en": "al-ʿAzīzī: the majority oppose al-Awzāʿī's view. al-Tūrbishtī: perhaps al-Awzāʿī feared the amputee would be tempted to join the enemy's land. al-Qāḍī (al-Bayḍāwī): perhaps Mohammed meant no amputation for taking from the spoils.",
+    "bears": "supports",
+    "why": "Supports the page: the text is narrow (a delay of the ḥadd in the field), and the majority did not even follow al-Awzāʿī's delay."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Tirmidhī:3377",
+  "numbering": "Shākir ed. (book 1435), no. 3377, 5/459",
+  "collection_link": "https://shamela.ws/book/1435/5573",
+  "bab": {
+   "ar": "باب منه",
+   "by": "al-Tirmidhī (his own heading, Abwāb al-Daʿawāt)",
+   "link": "https://shamela.ws/book/1435/5573"
+  },
+  "remark": {
+   "ar": "وَقَدْ رَوَى بَعْضُهُمْ هَذَا الحَدِيثَ عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدٍ، مِثْلَ هَذَا بِهَذَا الإِسْنَادِ، وَرَوَى بَعْضُهُمْ عَنْهُ فَأَرْسَلَهُ",
+   "en": "al-Tirmidhī: some reported it from ʿAbd Allāh b. Saʿīd like this with this chain, and some reported it from him as mursal. No grade. (Shamela adds al-Albānī (modern): ṣaḥīḥ.)",
+   "link": "https://shamela.ws/book/1435/5573"
+  },
+  "commentary": [
+   {
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī (modern)",
+    "vol_page": "9/224",
+    "link": "https://shamela.ws/book/21662/4400",
+    "ar": "قال ذكر الله قال شيخ الإسلام عز الدين بن عبد السلام في قواعده هذا الحديث مما يدل على أن الثواب لا يترتب على قدر النصب في جميع العبادات … وحديث أبي الدرداء هذا أخرجه أيضا مالك في الموطإ وأحمد في المسند وبن ماجه والحاكم … إلا أن مالكا في الموطأ وقفه عليه وقد صححه الحاكم في المستدرك",
+    "en": "ʿIzz al-Dīn b. ʿAbd al-Salām: the hadith shows reward does not always follow the effort spent; God may reward a little work more than much. Mālik, Aḥmad, Ibn Mājah, al-Ḥākim and others have it, except that Mālik in the Muwaṭṭaʾ has it as Abū al-Dardāʾ's own words; al-Ḥākim graded it sound.",
+    "bears": "supports",
+    "why": "Supports the page: the report ranks dhikr above fighting but says nothing of a 'greater jihad' or 'jihad against the ego', and Mālik's version stops at Abū al-Dardāʾ."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ },
+ {
+  "key": "Ḥākim:3218",
+  "numbering": "al-Mustadrak, Dār al-Kutub al-ʿIlmiyya ed. (book 2266), no. 3218, 2/342",
+  "collection_link": "https://shamela.ws/book/2266/3335",
+  "note": "The words quoted are Ḥudhayfa's (a mawqūf report), answering a man who said Q 5:44 concerns the Israelites; not a saying of Mohammed.",
+  "bab": {
+   "ar": "تفسير سورة المائدة",
+   "by": "al-Ḥākim (his own heading, Kitāb al-Tafsīr)",
+   "link": "https://shamela.ws/book/2266/3335"
+  },
+  "remark": {
+   "ar": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ وَلَمْ يُخْرِجَاهُ … [التعليق - من تلخيص الذهبي] على شرط البخاري ومسلم",
+   "en": "al-Ḥākim: sound by the criteria of al-Bukhārī and Muslim, who did not include it. al-Dhahabī (Talkhīṣ): by the criteria of al-Bukhārī and Muslim (he agrees).",
+   "link": "https://shamela.ws/book/2266/3335"
+  },
+  "commentary": [
+   {
+    "work": "no classical sharḥ; no editor's footnote on this page beyond al-Dhahabī's Talkhīṣ",
+    "vol_page": "2/342",
+    "link": "https://shamela.ws/book/2266/3335",
+    "ar": "فَقَالَ رَجُلٌ مِنَ الْقَوْمِ: إِنَّ هَذَا فِي بَنِي إِسْرَائِيلَ فَقَالَ حُذَيْفَةُ: «نِعْمَ الْإِخْوَةُ بَنُو إِسْرَائِيلَ إِنْ كَانَ لَكُمُ الْحُلْوُ وَلَهُمُ الْمُرُّ، كَلَّا وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى تَحْذُوا السُّنَّةَ بِالسُّنَّةِ حَذْوَ الْقُذَّةَ بِالْقُذَّةَ»",
+    "en": "A man said: this (Q 5:44) is about the Israelites. Ḥudhayfa said: what fine brothers the Israelites are, if the sweet is yours and the bitter theirs! No, by Him in whose hand my soul is, you will follow their way step for step.",
+    "bears": "supports",
+    "why": "al-Ḥākim and al-Dhahabī both grade it sound on the two shaykhs' criteria, as the page says. The page should make sure it presents the oath as Ḥudhayfa's words, not Mohammed's."
+   }
+  ],
+  "issues": [],
+  "unchecked": "none"
+ }
+]
