@@ -1,0 +1,138 @@
+{
+ "note": {
+  "id": "es-22-caliphate",
+  "cat": "false",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 22: no school makes the consensus of all Muslims a condition",
+  "en": [
+   "consensus from all Muslims"
+  ],
+  "ar": [
+   "إجماع الأمة الإسلامية"
+  ],
+  "body": "<p><b>False as a statement of the schools' rule. No Sunni school makes the consensus of all Muslims a condition; the nearest classical views are minority ones that the schools record and reject.</b></p><p>Al-Māwardī reports an unnamed group: <span lang=ar dir=rtl>لَا تَنْعَقِدُ إلَّا بِجُمْهُورِ أَهْلِ الْعَقْدِ وَالْحَلِّ مِنْ كُلِّ بَلَدٍ؛ لِيَكُونَ الرِّضَاءُ بِهِ عَامًّا وَالتَّسْلِيمُ لِإِمَامَتِهِ إجْمَاعًا</span> ('it is contracted only by the majority of those who loose and bind from every land, so that consent to him is general and submission to his imamate is by consensus'), and rejects it: <span lang=ar dir=rtl>وَهَذَا مَذْهَبٌ مَدْفُوعٌ بِبَيْعَةِ أَبِي بَكْرٍ</span> ('this view is refuted by the pledge to Abū Bakr'), <a class=\"bk\" href=\"https://shamela.ws/book/22881/16\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 23</a>. Even this group asks for a majority of electors, not all Muslims; the strongest form is the Muʿtazilī al-Aṣamm's. Al-Rāfiʿī: <span lang=ar dir=rtl>ولا يُشْترط اتفاقُ أهل الحلِّ والعقْد في سائر البلاد والأصقاع</span> ('agreement of those who loose and bind in all lands and regions is not a condition'), <a class=\"bk\" href=\"https://shamela.ws/book/13577/5720\" target=\"_blank\" rel=\"noopener\"><i>al-ʿAzīz</i> 11/72-73</a>. Al-Juwaynī: <span lang=ar dir=rtl>مما يقطع به أن الإجماع ليس شرطا في عقد الإمامة بالإجماع</span> ('it is certain, by consensus, that consensus is not a condition for contracting the imamate'), <a class=\"bk\" href=\"https://shamela.ws/book/8323/64\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-umam</i> ¶82</a>.</p><p>The Shāfiʿī manual validates even a caliph who seizes power (<a class=\"bk\" href=\"https://shamela.ws/book/499/3975\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 10/46</a>). The letter's own source, ʿUmar's sermon, calls Abū Bakr's pledge <span lang=ar dir=rtl>فلتة</span> ('a hasty affair'), made while the Anṣār, ʿAlī and al-Zubayr stood apart (<a class=\"bk\" href=\"https://shamela.ws/book/1681/10202\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 6830</a>). The classical tests would still not validate al-Baghdadi's claim. The two summaries match. See also the notes on §22.</p><p><b>Mohammed's own record.</b> He set no rule for choosing a successor. ʿUmar, asked to name one: <span lang=ar dir=rtl>وَإِنْ أَتْرُكْ فَقَدْ تَرَكَ مَنْ هُوَ خَيْرٌ مِنِّي رَسُولُ اللهِ</span> ('and if I leave it open, one better than I left it open: the Messenger of God'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/10767\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 7218</a>. In the speech the letter quotes, ʿUmar grants that Abū Bakr's pledge was a hasty affair, <span lang=ar dir=rtl>أَلَا وَإِنَّهَا قَدْ كَانَتْ كَذَلِكَ</span> ('it was indeed so', though God warded off its harm), and tells how, once the pledge was given, <span lang=ar dir=rtl>وَنَزَوْنَا عَلَى سَعْدِ بْنِ عُبَادَةَ</span> ('we leapt on Saʿd ibn ʿUbāda'), the Anṣār's candidate, <a class=\"bk\" href=\"https://shamela.ws/book/1681/10202\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 6830</a>. Both are sound by their compiler's grading.</p>",
+  "sources": [
+   "al-Māwardī, al-Aḥkām al-sulṭāniyya p. 23 (shamela.ws/book/22881/16)",
+   "al-Rāfiʿī, al-ʿAzīz 11/72-73 (shamela.ws/book/13577/5719, /5720)",
+   "al-Juwaynī, Ghiyāth al-umam ¶82 (shamela.ws/book/8323/64)",
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975)",
+   "al-Bukhārī no. 6830 (shamela.ws/book/735/10283)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 22; executive-summary/review-executive-summary.md, point 22",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام إعلان الخلافة بدون إجماع الأمة الإسلامية» sets the same condition.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-134",
+   "approved_version": "C-134",
+   "apply_text": "· severity 2 · link · note 44 (es-22-caliphate)  \n*Items: I1094*\n\n- **Problem:** No source for al-Aṣamm. Verified: al-Ashʿarī, Maqālāt al-islāmiyyīn (ed. Ritter) p. 460, «وقال الأصم: لا تنعقد إلا بإجماع المسلمين» (https://shamela.ws/book/37614/460). The same page reports that al-Aṣamm alone held an imam unnecessary if people refrained from wronging one another, which shows how isolated the only full 'consensus' view is.\n- **Now:** the strongest form is the Muʿtazilī al-Aṣamm's\n- **Proposed:** the strongest form is the Muʿtazilī al-Aṣamm's: «لا تنعقد إلا بإجماع المسلمين» ('it is contracted only by the consensus of the Muslims'), al-Ashʿarī, Maqālāt al-islāmiyyīn p. 460 (https://shamela.ws/book/37614/460), the same al-Aṣamm who alone held that an imam is not needed at all if people stop wronging one another",
+   "original_proposal": "**C-134** · severity 2 · link · note 44 (es-22-caliphate)  \n*Items: I1094*\n\n- **Problem:** No source for al-Aṣamm. Verified: al-Ashʿarī, Maqālāt al-islāmiyyīn (ed. Ritter) p. 460, «وقال الأصم: لا تنعقد إلا بإجماع المسلمين» (https://shamela.ws/book/37614/460). The same page reports that al-Aṣamm alone held an imam unnecessary if people refrained from wronging one another, which shows how isolated the only full 'consensus' view is.\n- **Now:** the strongest form is the Muʿtazilī al-Aṣamm's\n- **Proposed:** the strongest form is the Muʿtazilī al-Aṣamm's: «لا تنعقد إلا بإجماع المسلمين» ('it is contracted only by the consensus of the Muslims'), al-Ashʿarī, Maqālāt al-islāmiyyīn p. 460 (https://shamela.ws/book/37614/460), the same al-Aṣamm who alone held that an imam is not needed at all if people stop wronging one another",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-135",
+   "approved_version": "C-135",
+   "apply_text": "· severity 3 · symmetry · note 44 (es-22-caliphate), ʿUmar's sermon  \n*Items: I1105*\n\n- **Problem:** The note uses ʿUmar's sermon (al-Bukhārī 6830, https://shamela.ws/book/1681/10202) against the letter but omits that ʿUmar follows 'it was so ... God warded off its harm' with «وليس منكم من تقطع الأعناق إليه مثل أبي بكر» (Abū Bakr's case is no precedent) and twice rules «فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا», the sentence the letter quotes. Lisān al-ʿArab 5/13 (https://shamela.ws/book/1687/2597), citing Ibn al-Athīr and al-Azharī: تغرة = «خوف وقوعهما في القتل» and the pledge must come from «مشاورة الملإ من أشراف الناس واتفاقهم», i.e. the notables, not all Muslims. The letter's English 'has fooled himself' has no basis in the Arabic.\n- **Now:** the Anṣār's candidate, al-Bukhārī no. 6830.\n- **Proposed:** the Anṣār's candidate, al-Bukhārī no. 6830. In the same speech ʿUmar adds «وليس منكم من تقطع الأعناق إليه مثل أبي بكر» ('there is none among you to whom necks stretch out as to Abū Bakr'), so the hasty pledge is no precedent, and rules twice: «فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا» ('whoever pledges to a man without consulting the Muslims is not to be followed, neither he nor the one he pledged to, for fear that both be killed'). That is the sentence the letter quotes, and it supports the letter to this extent: it asks for consultation, not consensus, and Lisān al-ʿArab 5/13, citing Ibn al-Athīr, explains it as consultation and agreement of «الملإ من أشراف الناس» ('the council of the people's notables'). The letter's English adds 'has fooled himself', which is not in the Arabic.",
+   "original_proposal": "**C-135** · severity 3 · symmetry · note 44 (es-22-caliphate), ʿUmar's sermon  \n*Items: I1105*\n\n- **Problem:** The note uses ʿUmar's sermon (al-Bukhārī 6830, https://shamela.ws/book/1681/10202) against the letter but omits that ʿUmar follows 'it was so ... God warded off its harm' with «وليس منكم من تقطع الأعناق إليه مثل أبي بكر» (Abū Bakr's case is no precedent) and twice rules «فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا», the sentence the letter quotes. Lisān al-ʿArab 5/13 (https://shamela.ws/book/1687/2597), citing Ibn al-Athīr and al-Azharī: تغرة = «خوف وقوعهما في القتل» and the pledge must come from «مشاورة الملإ من أشراف الناس واتفاقهم», i.e. the notables, not all Muslims. The letter's English 'has fooled himself' has no basis in the Arabic.\n- **Now:** the Anṣār's candidate, al-Bukhārī no. 6830.\n- **Proposed:** the Anṣār's candidate, al-Bukhārī no. 6830. In the same speech ʿUmar adds «وليس منكم من تقطع الأعناق إليه مثل أبي بكر» ('there is none among you to whom necks stretch out as to Abū Bakr'), so the hasty pledge is no precedent, and rules twice: «فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا» ('whoever pledges to a man without consulting the Muslims is not to be followed, neither he nor the one he pledged to, for fear that both be killed'). That is the sentence the letter quotes, and it supports the letter to this extent: it asks for consultation, not consensus, and Lisān al-ʿArab 5/13, citing Ibn al-Athīr, explains it as consultation and agreement of «الملإ من أشراف الناس» ('the council of the people's notables'). The letter's English adds 'has fooled himself', which is not in the Arabic.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0218",
+   "approved_version": "M-0218",
+   "apply_text": "Verified (p. 23, https://shamela.ws/book/22881/16). The sentence continues باختيار من حضرها ولم ينتظر ببيعته قدوم غائب عنها ('by the choice of those present, without waiting for anyone absent to arrive'), which is the substance of the refutation and could be quoted.",
+   "original_proposal": "**M-0218** (I1093, application): Verified (p. 23, https://shamela.ws/book/22881/16). The sentence continues باختيار من حضرها ولم ينتظر ببيعته قدوم غائب عنها ('by the choice of those present, without waiting for anyone absent to arrive'), which is the substance of the refutation and could be quoted.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0219",
+   "approved_version": "M-0219",
+   "apply_text": "Quote is on 11/73 only (https://shamela.ws/book/13577/5720); 11/72 holds the preceding views.",
+   "original_proposal": "**M-0219** (I1095, link): Quote is on 11/73 only (https://shamela.ws/book/13577/5720); 11/72 holds the preceding views.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0220",
+   "approved_version": "M-0220",
+   "apply_text": "Rawḍa 10/46 validates seizure 'when the imam has died' (فإذا مات الإمام) and when the seizer 'subdues the people' (وقهر الناس بشوكته وجنوده). The note's 'validates even a caliph who seizes power' omits both conditions.",
+   "original_proposal": "**M-0220** (I1097, application): Rawḍa 10/46 validates seizure 'when the imam has died' (فإذا مات الإمام) and when the seizer 'subdues the people' (وقهر الناس بشوكته وجنوده). The note's 'validates even a caliph who seizes power' omits both conditions.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0221",
+   "approved_version": "M-0221.r1",
+   "apply_text": "'a sudden, unplanned affair' (Lisan 2/67: «فجأة ... إذا لم يكن عن تدبر ولا تردد»). 'Umar's own next words: «ألا وإنها قد كانت كذلك، ولكن الله وقى شرها» ('it was indeed so, but God averted its evil'), followed by «من بايع رجلا عن غير مشورة...», the rule against repeating it (al-Bukhari 6830).",
+   "original_proposal": "**M-0221** (I1098, lexicon): فلتة: Lisān al-ʿArab 2/67 (https://shamela.ws/book/1687/871): فجأة ... إذا لم يكن عن تدبر ولا تردد; Abū ʿUbayd: it did not wait for the common people, the senior Companions hurried to it, ثم أصفق الكل له ('then all agreed on him'); al-Azharī: البغتة, hurried to forestall unworthy claimants. 'a hasty affair' is acceptable; 'a sudden, unplanned affair' is closer and avoids a pejorative tone the lexicographers reject. Note also that the classical gloss says all later agreed on him, which is the sense of ijmāʿ Ibn Qudāma uses for Abū Bakr (al-Mughnī 12/243).",
+   "evidence": [
+    {
+     "text": "Lisan al-'Arab 2/67",
+     "url": "https://shamela.ws/book/1687/871"
+    },
+    {
+     "text": "al-Bukhari 6830 (Sultaniyya)",
+     "url": "https://shamela.ws/book/1681/10202"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0222",
+   "approved_version": "M-0222",
+   "apply_text": "Verified (al-Bukhārī 7218, Kitāb al-Aḥkām, bāb al-istikhlāf, https://shamela.ws/book/1681/10767). Only one numbering printed; al-Bughā number not confirmed by Agent 2 (expected 6792).",
+   "original_proposal": "**M-0222** (I1104, link): Verified (al-Bukhārī 7218, Kitāb al-Aḥkām, bāb al-istikhlāf, https://shamela.ws/book/1681/10767). Only one numbering printed; al-Bughā number not confirmed by Agent 2 (expected 6792).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0223",
+   "approved_version": "M-0223",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0223** (I1108, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0224",
+   "approved_version": "M-0224",
+   "apply_text": "no https://; quote on 11/73.",
+   "original_proposal": "**M-0224** (I1109, link): no https://; quote on 11/73.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0225",
+   "approved_version": "M-0225",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0225** (I1110, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0226",
+   "approved_version": "M-0226",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0226** (I1111, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0227",
+   "approved_version": "M-0227",
+   "apply_text": "no https://; al-Bughā number 6442 not printed.",
+   "original_proposal": "**M-0227** (I1112, link): no https://; al-Bughā number 6442 not printed.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

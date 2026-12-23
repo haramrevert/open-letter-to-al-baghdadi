@@ -1,0 +1,56 @@
+{
+ "note": {
+  "id": "aud-p20-dhahabi",
+  "cat": "context",
+  "severity": 1,
+  "section": "s9",
+  "title": "'I declare no one of the Umma a kāfir': accurate, an aside in al-Ashʿarī's biography",
+  "en": [
+   "used to say near the end of his life: ‘I do not declare any member of the Ummah non-Muslim"
+  ],
+  "ar": [
+   "أنا لا أكفر أحدا من الأمة"
+  ],
+  "body": "<p><b>The quotation is accurate.</b> Al-Dhahabī reports Ibn Taymiyya's words <span lang=ar dir=rtl>أنا لا أكفر أحدا من الأمة</span> ('I do not declare anyone of the Umma a kāfir') in <a class=\"bk\" href=\"https://shamela.ws/book/22669/6539\" target=\"_blank\" rel=\"noopener\"><i>Siyar aʿlām al-nubalāʾ</i> 11/393</a> in the Dār al-Ḥadīth edition (Cairo 2006), which the letter cites correctly (<a class=\"bk\" href=\"https://shamela.ws/book/10906/9359\" target=\"_blank\" rel=\"noopener\">15/88</a> in the Risāla edition). It is an oral aside in the biography of Abū al-Ḥasan al-Ashʿarī: al-Dhahabī attaches it to al-Ashʿarī's deathbed words on the people of the qibla, and the criterion that follows is 'whoever keeps to the prayers with ablution'. It records a personal restraint toward individuals, not the law on acts of kufr.</p><p>The quotation is still selective. Ibn Taymiyya's own written rulings state the opposite of the letter's 'intention' rule. In <a class=\"bk\" href=\"https://shamela.ws/book/7344/516\" target=\"_blank\" rel=\"noopener\"><i>al-Ṣārim al-maslūl</i> (p. 512)</a> insulting God or his messenger is kufr 'whether the insulter believes it is forbidden, or holds it permissible, or is heedless of his belief'. In his reply to al-Ikhnāʾī he states the same pattern, kufr of the type with the named man spared for ignorance: <span lang=ar dir=rtl>ومعلوم أن من قال مثل هذا فإنه يستتاب فإن تاب وإلا قتل ... ولو عرف أن هذا يلزم قوله لكان كافرا مرتدا، لكنه جاهل</span> ('whoever says such a thing is asked to repent; if he repents [he is spared], and if not he is killed ... had he known that this follows from his statement he would be a kāfir apostate, but he is ignorant'), <a class=\"bk\" href=\"https://shamela.ws/book/9277/342\" target=\"_blank\" rel=\"noopener\"><i>al-Radd ʿalā al-Ikhnāʾī</i> p. 435</a>.</p>",
+  "sources": [
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ 15/88, Risāla ed. (shamela.ws/book/10906/9359)",
+   "Ibn Taymiyya, al-Ṣārim al-maslūl p. 512 (shamela.ws/book/7344/516)",
+   "al-Dhahabī, Siyar aʿlām al-nubalāʾ 11/393, Dār al-Ḥadīth ed., Cairo 1427/2006 (Shamela 22669)",
+   "Ibn Taymiyya, al-Radd ʿalā al-Ikhnāʾī (Dār al-Kharrāz) p. 435 (OpenITI Shamela0009277)"
+  ],
+  "report": "Audit A, Finding 4; §4 #20; §5 (charge dropped)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Both versions quote al-Dhahabī's report and cite Siyar 11/393, correct for the Dār al-Ḥadīth edition.",
+  "verdict_line": "Accurate and correctly cited in both versions; a personal restraint, not a rule",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-265",
+   "approved_version": "C-265",
+   "apply_text": "· severity 2 · speaker · note 138 (aud-p20-dhahabi), first paragraph  \n*Items: I2964, I2967*\n\n- **Problem:** Siyar 11/393 (https://shamela.ws/book/22669/6539): after al-Ashʿarī's deathbed words «اشهد علي أني لا أكفر أحدا من أهل القبلة» al-Dhahabī writes «قلت: وبنحو هذا أدين، وكذا كان شيخنا ابن تيمية في أواخر أيامه يقول: أنا لا أكفر أحدا من الأمة». So the reporter endorses it as his own creed, and Ibn Taymiyya said it 'in his last days'. The note's 'personal restraint toward individuals' is the note's reading, stronger than the page. Agent 3's wording kept in substance; 'two major Shāfiʿī/Ḥanbalī-circle scholars' dropped.\n- **Now:** It records a personal restraint toward individuals, not the law on acts of kufr.\n- **Proposed:** Al-Dhahabī introduces it with his own agreement, قلت: وبنحو هذا أدين ('I say: something like this is what I hold as my religion'), and says Ibn Taymiyya said it في أواخر أيامه ('in his last days'). It records a stance toward Muslims who keep the prayers, shared by al-Dhahabī, rather than a ruling on acts of kufr; Ibn Taymiyya's written rulings show its limits.",
+   "original_proposal": "**C-265** · severity 2 · speaker · note 138 (aud-p20-dhahabi), first paragraph  \n*Items: I2964, I2967*\n\n- **Problem:** Siyar 11/393 (https://shamela.ws/book/22669/6539): after al-Ashʿarī's deathbed words «اشهد علي أني لا أكفر أحدا من أهل القبلة» al-Dhahabī writes «قلت: وبنحو هذا أدين، وكذا كان شيخنا ابن تيمية في أواخر أيامه يقول: أنا لا أكفر أحدا من الأمة». So the reporter endorses it as his own creed, and Ibn Taymiyya said it 'in his last days'. The note's 'personal restraint toward individuals' is the note's reading, stronger than the page. Agent 3's wording kept in substance; 'two major Shāfiʿī/Ḥanbalī-circle scholars' dropped.\n- **Now:** It records a personal restraint toward individuals, not the law on acts of kufr.\n- **Proposed:** Al-Dhahabī introduces it with his own agreement, قلت: وبنحو هذا أدين ('I say: something like this is what I hold as my religion'), and says Ibn Taymiyya said it في أواخر أيامه ('in his last days'). It records a stance toward Muslims who keep the prayers, shared by al-Dhahabī, rather than a ruling on acts of kufr; Ibn Taymiyya's written rulings show its limits.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0703",
+   "approved_version": "M-0703",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0703** (I2975, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0704",
+   "approved_version": "M-0704",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0704** (I2976, link): No link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

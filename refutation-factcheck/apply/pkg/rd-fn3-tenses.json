@@ -1,0 +1,63 @@
+{
+ "note": {
+  "id": "rd-fn3-tenses",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "Footnote 3: 'ahead of the Hour' and a past tense made future",
+  "en": [
+   "as a sign of the Final Hour",
+   "will come to those who disobey my teachings"
+  ],
+  "ar": [
+   "بعثت بالسيف بين يدي الساعة",
+   "وجعل الذل والصغار على من خالف أمري"
+  ],
+  "body": "<p>The English renders the report loosely, and both changes suit the letter's time-bound reading. <span lang=ar dir=rtl>بين يدي الساعة</span> means 'ahead of the Hour', in the period running up to it, not 'as a sign of the Final Hour'. <span lang=ar dir=rtl>وجعل الذل والصغار على من خالف أمري</span> is a past tense: 'humiliation and lowliness <b>have been placed</b> on whoever opposes my command'. The English turns it into a future, 'will come to those who disobey my teachings', and 'my command' into 'my teachings'.</p><p>The Arabic footnote keeps Ibn Taymiyya's wording unchanged, so the drift is in the English only. These are minor points next to the claim that the report has 'expired' (see the note on the preface).</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/270 (shamela.ws/book/7289/13861)"
+  ],
+  "report": "Audit Part D, Finding 5 ('Translation')",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "English only: loose rendering; the Arabic quotes the report exactly",
+  "basis": "The Arabic fn. 3 gives بين يدي الساعة and وجعل الذل والصغار على من خالف أمري verbatim; the English renders them as 'as a sign of the Final Hour' and a future 'will come'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0286",
+   "approved_version": "M-0286",
+   "apply_text": "The verdict holds (both drifts are in the English only; the Arabic fn. 3 has the Majmūʿ wording). But the body's opening claim that 'both changes suit the letter's time-bound reading' is not shown for the first change: 'as a sign of the Final Hour' does not make the report time-bound. Only the future tense 'will come' could be read so.",
+   "original_proposal": "**M-0286** (I1332, verdict): The verdict holds (both drifts are in the English only; the Arabic fn. 3 has the Majmūʿ wording). But the body's opening claim that 'both changes suit the letter's time-bound reading' is not shown for the first change: 'as a sign of the Final Hour' does not make the report time-bound. Only the future tense 'will come' could be read so.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0287",
+   "approved_version": "M-0287.r1",
+   "apply_text": "Replace 'The English renders the report loosely, and both changes suit the letter's time-bound reading.' with 'The English renders the report loosely.'",
+   "original_proposal": "**M-0287** (I1335, application): Unsupported inference: nothing on the page shows that 'as a sign of the Final Hour' serves a time-bound reading; the letter's time-bound claim rests on its own argument (preface), not on this rendering.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0288",
+   "approved_version": "M-0288",
+   "apply_text": "Lisān al-ʿArab 15/425 (https://shamela.ws/book/1687/8032) confirms the gloss: «وَيُقَالُ: إِنَّ بَيْنَ يَدَيِ السَّاعَةِ أَهْوالًا أَي قُدَّامَها» ('before the Hour there are terrors, that is, ahead of it'). The same page also gives «يَثُور الرَّهَجُ بَيْنَ يَدي الْمَطَرِ» (dust rises ahead of the rain), i.e. the phrase is used for what comes just before and heralds a thing (cf. Q 34:46 نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ). So 'as a sign of the Final Hour' is a loose paraphrase rather than a wrong one; 'ahead of the Hour' is the exact sense. The note's 'not' is slightly too strong.",
+   "original_proposal": "**M-0288** (I1336, lexicon): Lisān al-ʿArab 15/425 (https://shamela.ws/book/1687/8032) confirms the gloss: «وَيُقَالُ: إِنَّ بَيْنَ يَدَيِ السَّاعَةِ أَهْوالًا أَي قُدَّامَها» ('before the Hour there are terrors, that is, ahead of it'). The same page also gives «يَثُور الرَّهَجُ بَيْنَ يَدي الْمَطَرِ» (dust rises ahead of the rain), i.e. the phrase is used for what comes just before and heralds a thing (cf. Q 34:46 نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ). So 'as a sign of the Final Hour' is a loose paraphrase rather than a wrong one; 'ahead of the Hour' is the exact sense. The note's 'not' is slightly too strong.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0289",
+   "approved_version": "M-0289",
+   "apply_text": "Agent 2: the hadith wording is unchanged, but inside the quotation marks the letter adds «والحديث» before Ibn Taymiyya's «رواه أحمد», and then adds its own grading «والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف». 'Keeps Ibn Taymiyya's wording unchanged' is true of the hadith, not of the whole quoted passage.",
+   "original_proposal": "**M-0289** (I1345, other): Agent 2: the hadith wording is unchanged, but inside the quotation marks the letter adds «والحديث» before Ibn Taymiyya's «رواه أحمد», and then adds its own grading «والحديث رواه أحمد (٢/ ٥٠) وإسناده ضعيف». 'Keeps Ibn Taymiyya's wording unchanged' is true of the hadith, not of the whole quoted passage.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

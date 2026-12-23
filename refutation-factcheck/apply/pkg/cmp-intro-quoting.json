@@ -1,0 +1,46 @@
+{
+ "note": {
+  "id": "cmp-intro-quoting",
+  "cat": "diff",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"Quoting\" vs \"paraphrasing\"; the mosque named only in Arabic",
+  "en": [
+   "you said, paraphrasing Abu Bakr Al-Siddiq (r)"
+  ],
+  "ar": [
+   "مقتبساً من كلام سيدنا أبي بكر الصديق",
+   "الجامع النوري الكبير في الموصل"
+  ],
+  "body": "<p>Cosmetic. The Arabic says al-Baghdadi was <span lang=ar dir=rtl>مقتبساً</span> (\"quoting\") <span lang=ar dir=rtl>سيدنا أبي بكر الصديق</span> (\"our master Abu Bakr al-Siddiq\") and names the place, the Great Nuri Mosque in Mosul. The English says \"paraphrasing\" and names no mosque. The Arabic also uses the honorific <span lang=ar dir=rtl>سيدنا</span> throughout, a register aimed at a traditional Sunni readership. No effect on the argument.</p><p>The sermon date given here, 6 Ramadan 1435 / 4 July 2014, is the date printed on the Arabic cover.</p>",
+  "sources": [
+   "Letter, Arabic intro (AR p. 3)"
+  ],
+  "report": "Comparison T1 #7; Comparison §4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "مقتبساً ('quoting, adapting') against 'paraphrasing', and the mosque named only in the Arabic: both are fair descriptions; no error.",
+  "verdict_line": "Cosmetic difference; neither version wrong",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0263",
+   "approved_version": "M-0263",
+   "apply_text": "اقتبس: Lisān al-ʿArab 6/167 (root قبس), واقتبست منه علما أيضا أي استفدته ('I drew knowledge from him'), https://shamela.ws/book/1687/3179; in rhetoric iqtibās is working another's (Qur'anic or prophetic) words into one's own speech. So مقتبساً من كلام سيدنا أبي بكر is 'drawing on the words of', between quoting and paraphrasing. The basis line's 'quoting, adapting' is right; the body's bare 'quoting' overstates the contrast with the English 'paraphrasing'.",
+   "original_proposal": "**M-0263** (I1225, lexicon): اقتبس: Lisān al-ʿArab 6/167 (root قبس), واقتبست منه علما أيضا أي استفدته ('I drew knowledge from him'), https://shamela.ws/book/1687/3179; in rhetoric iqtibās is working another's (Qur'anic or prophetic) words into one's own speech. So مقتبساً من كلام سيدنا أبي بكر is 'drawing on the words of', between quoting and paraphrasing. The basis line's 'quoting, adapting' is right; the body's bare 'quoting' overstates the contrast with the English 'paraphrasing'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0264",
+   "approved_version": "M-0264",
+   "apply_text": "See I1225 (اقتبس = draw from, Lisān 6/167).",
+   "original_proposal": "**M-0264** (I1227, lexicon): See I1225 (اقتبس = draw from, Lisān 6/167).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

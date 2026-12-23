@@ -1,0 +1,74 @@
+{
+ "note": {
+  "id": "sira-christians-byzantines",
+  "cat": "sira",
+  "severity": 2,
+  "section": "s10",
+  "title": "Christian Arabs 'alongside the Prophet's army': no source given",
+  "en": [
+   "Some of their ancestors fought alongside the Prophet’s ﷺ army against the Byzantines; and thus have been citizens of the State of Medina since that time."
+  ],
+  "ar": [
+   "فمنهم من حارب مع جيش رسول الله",
+   "فهم يعتبرون مواطنين في دولة المدينة"
+  ],
+  "body": "<p><b>The letter cites no source for Christian Arabs fighting in Mohammed's army against Byzantium, and what the sīra records about Christian Arabs on that frontier points the other way.</b></p><ul><li><b>Ukaydir of Dūmat al-Jandal</b> (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1263\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/526</a>): <span lang=ar dir=rtl>وَكَانَ نَصْرَانِيًّا ... وَقَتَلُوا أَخَاهُ ... وَصَالَحَهُ عَلَى الْجِزْيَةِ</span> ('he was a Christian ... they killed his brother ... he made terms with him on the basis of jizya'). Subjection, not alliance.</li><li><b><a class=\"bk\" href=\"https://shamela.ws/book/1727/4534\" target=\"_blank\" rel=\"noopener\">Muslim 1767</a></b>: <span lang=ar dir=rtl>لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما</span> ('I will expel the Jews and the Christians from the Arabian Peninsula until I leave none but Muslims'). The letter quotes the parallel about idolaters (fn. 22) and leaves this one out.</li></ul><p>Best defence: perhaps an allusion to Christian Arabs such as Taghlib in later conquest armies. That does not reach 'alongside the Prophet's army'.</p>",
+  "sources": [
+   "Ibn Hishām 2/526 (shamela.ws/book/23833/1263)",
+   "Muslim no. 1767 (shamela.ws/book/1727/4534)"
+  ],
+  "report": "Audit Part C, Finding 5",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same unsourced claim: فمنهم من حارب مع جيش رسول الله.",
+  "verdict_line": "Unsourced in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-267",
+   "approved_version": "C-267.r1",
+   "apply_text": "The letter cites no source for Christian Arabs fighting in Mohammed's army against Byzantium, and what the sīra records about Christian Arabs on that frontier points the other way. Its «مواطنين في دولة المدينة» ('citizens of the State of Medina') and «شركاء في الوطن» ('partners in the homeland') are modern terms. Classically al-waṭan is one's birthplace or the place one lives: «الوطن: المنزل تقيم به» ('the dwelling where you live'), Lisān al-ʿArab 13/451 (https://shamela.ws/book/1687/7012); al-waṭan al-aṣlī «هو مولد الرجل والبلد الذي هو فيه» ('a man's birthplace and the town he lives in'), al-Jurjānī, al-Taʿrīfāt (https://shamela.ws/book/7312/248). Neither is a political status. The law's category for Christians under Muslim rule is ahl al-dhimma, with the terms of the Pact of ʿUmar (see that note).",
+   "original_proposal": "**C-267** · severity 2 · lexicon · note 141 (sira-christians-byzantines), first sentence (issue I3005#0)  \n*Items: I3005*\n\n- **Problem:** Letter AR §10: «وشركاء في الوطن» and «فهم يعتبرون مواطنين في دولة المدينة من ذلك الزمن» (EN 'citizens of the State of Medina'). These are modern political terms. Classically الوطن is only the place one lives: «الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله» (Lisān al-ʿArab 13/451, https://shamela.ws/book/1687/7012). The law's category for Christians under Muslim rule is ahl al-dhimma. The note does not flag the anachronism.\n- **Now:** The letter cites no source for Christian Arabs fighting in Mohammed's army against Byzantium, and what the sīra records about Christian Arabs on that frontier points the other way.\n- **Proposed:** The letter cites no source for Christian Arabs fighting in Mohammed's army against Byzantium, and what the sīra records about Christian Arabs on that frontier points the other way. Its «مواطنين في دولة المدينة» ('citizens of the State of Medina') and «شركاء في الوطن» ('partners in the homeland') are modern terms: classically al-waṭan is «المنزل تقيم به» ('the dwelling where you live'), Lisān al-ʿArab 13/451 (https://shamela.ws/book/1687/7012), and the law's category for Christians under Muslim rule is ahl al-dhimma, with the terms of the Pact of ʿUmar (see that note).",
+   "evidence": [
+    {
+     "text": "Lisān 13/451: «الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله»",
+     "url": "https://shamela.ws/book/1687/7012"
+    },
+    {
+     "text": "al-Jurjānī: «الوطن الأصلي: هو مولد الرجل والبلد الذي هو فيه»",
+     "url": "https://shamela.ws/book/7312/248"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-268",
+   "approved_version": "C-268.r1",
+   "apply_text": "Subjection, not alliance. Even ʿAbduh, whose defensive reading the letter follows, names the Christian Arabs of that frontier, in the Companions' wars, as allies of Byzantium who harmed Muslims (of what kind he does not say): وأولياؤهم من العرب المتنصرة يؤذون من يظن به من المسلمين ('and their allies among the Christianised Arabs harmed any they suspected of being Muslim'), Tafsīr al-Manār 2/173 (https://shamela.ws/book/12304/574).",
+   "original_proposal": "**C-268** · severity 2 · application · note 141 (sira-christians-byzantines), after the Ukaydir sentence (issue I3005#1)  \n*Items: I3005*\n\n- **Problem:** ʿAbduh, Tafsīr al-Manār 2/173 (https://shamela.ws/book/12304/574), the source of the letter's defensive reading, says of the Companions' wars: «فالروم كانوا يعتدون على حدود البلاد العربية ... وأولياؤهم من العرب المتنصرة يؤذون من يظن به من المسلمين». Even the letter's modern source makes the Christian Arabs of that frontier Byzantine allies, not fighters in the Muslim army. Agent 3's wording kept; 'in the Companions' wars' added because ʿAbduh speaks of the time after Mohammed.\n- **Now:** Subjection, not alliance.\n- **Proposed:** Subjection, not alliance. Even ʿAbduh, whose defensive reading the letter follows, names the Christian Arabs of that frontier, in the Companions' wars, as allies of Byzantium who harmed Muslims: وأولياؤهم من العرب المتنصرة يؤذون من يظن به من المسلمين ('and their allies among the Christianised Arabs harmed any they suspected of being Muslim'), Tafsīr al-Manār 2/173 (https://shamela.ws/book/12304/574).",
+   "evidence": [
+    {
+     "text": "al-Manār 2/173: «فالروم كانوا يعتدون على حدود البلاد العربية ... وأولياؤهم من العرب المتنصرة يؤذون من يظن به من المسلمين»",
+     "url": "https://shamela.ws/book/12304/574"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-269",
+   "approved_version": "C-269.r1",
+   "apply_text": "The letter quotes the parallel about idolaters (fn. 22) and leaves this one out. The order is for the Arabian Peninsula. Mālik and al-Shāfiʿī made the expulsion obligatory, and al-Shāfiʿī narrowed it to the Ḥijāz (al-Nawawī, Sharḥ Muslim 11/93, https://shamela.ws/book/1711/2437). It does not reach Iraq or Syria, but it is Mohammed's own order to leave none but Muslims in the Peninsula.",
+   "original_proposal": "**C-269** · severity 2 · application · note 141 (sira-christians-byzantines), Muslim 1767 sentence  \n*Items: I3008*\n\n- **Problem:** Al-Nawawī, Sharḥ Muslim 11/93 (https://shamela.ws/book/1711/2437): «وأخذ بهذا الحديث مالك والشافعي وغيرهما من العلماء فأوجبوا إخراج الكفار من جزيرة العرب ... ولكن الشافعي خص هذا الحكم ببعض جزيرة العرب وهو الحجاز». The hadith is a rule for Arabia (for al-Shāfiʿī the Ḥijāz), not a policy for Christians in Iraq and Syria. The note does not say so, and the reader may take it as wider. The expulsion is real, so the point against the letter stands.\n- **Now:** The letter quotes the parallel about idolaters (fn. 22) and leaves this one out.\n- **Proposed:** The letter quotes the parallel about idolaters (fn. 22) and leaves this one out. Mālik and al-Shāfiʿī made the expulsion obligatory, al-Shāfiʿī for the Ḥijāz only (al-Nawawī, Sharḥ Muslim 11/93, https://shamela.ws/book/1711/2437): it is Mohammed's rule for Arabia, not for Iraq or Syria.",
+   "evidence": [
+    {
+     "text": "Sharḥ Muslim 11/93: «فأوجبوا إخراج الكفار من جزيرة العرب ... ولكن الشافعي خص هذا الحكم ببعض جزيرة العرب وهو الحجاز»",
+     "url": "https://shamela.ws/book/1711/2437"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

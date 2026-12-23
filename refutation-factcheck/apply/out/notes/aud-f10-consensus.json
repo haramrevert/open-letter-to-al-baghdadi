@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "aud-f10-consensus",
+  "cat": "false",
+  "severity": 3,
+  "section": "s12",
+  "title": "'Abolished by universal consensus': not ijmāʿ in the uṣūl sense",
+  "en": [
+   "It was abolished by universal consensus.",
+   "After a century of Muslim consensus on the prohibition of slavery",
+   "has been considered forbidden by consensus for over a century"
+  ],
+  "ar": [
+   "لا يجوز الرق في الإسلام بعد انتهائه بالإجماع",
+   "وبعد إجماع المسلمين خرقتم هذا",
+   "ومحرم بالإجماع من نحو مائة سنة"
+  ],
+  "body": "<p><b>An agreement of modern states is not ijmāʿ, and by the uṣūl of the majority even a real ijmāʿ cannot cancel what the texts permit (a few, such as the Ḥanafī ʿĪsā ibn Abān, dissented: <a class=\"bk\" href=\"https://shamela.ws/book/12010/283\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-nāẓir</i> 1/265</a>, editor's note).</b> In uṣūl, ijmāʿ is the agreement of the mujtahids. The fiqh encyclopedia, giving the view of «<span lang=ar dir=rtl>جمهور أهل السنة</span>» ('the majority of the Sunnis'): <span lang=ar dir=rtl>وَلاَ عِبْرَةَ بِاتِّفَاقِ غَيْرِهِمْ مَهْمَا كَانَ مِقْدَارُ ثَقَافَتِهِمْ</span> ('the agreement of anyone else counts for nothing, however educated they are'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/650\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 2/48</a>. The letter claims «<span lang=ar dir=rtl>أجمع المسلمون - بل أجمع العالم بأكمله</span>» ('the Muslims agreed, indeed the whole world agreed') and points to the anti-slavery conventions the Muslim states have signed. Neither the agreement of the world nor a twentieth-century agreement of governments, made through treaties, is that.</p><p>Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/12010/283\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-nāẓir</i> 1/265</a>: <span lang=ar dir=rtl>ولا ينسخ بالإجماع: لأن النسخ إنما يكون لنص، والإجماع لا ينعقد على خلافه، لكونه معصوما عن الخطأ</span> ('nor is anything abrogated by consensus, because abrogation is only of a text, and consensus cannot form against it, since it is protected from error'). The letter does not say in so many words that consensus abrogated the texts; to the extent that 'a century of Muslim consensus' is meant as a legal ijmāʿ, the point applies.</p><p>The Arabic summary concedes the history the English hides: <span lang=ar dir=rtl>لا يجوز الرق في الإسلام بعد انتهائه بالإجماع</span> ('slavery is not permissible in Islam <i>after its ending</i> by consensus'), and the body dates that consensus to 'about a hundred years'. A consensus that began a century ago concedes that the ruling before it was different. The English 'abolished by universal consensus' reads as timeless. What remains open to the letter is the treaty argument (Q 17:34), which is political: it can bar enslavement today without making slavery forbidden 'in Islam'.</p><p>A modern state-sponsored fiqh encyclopedia (Kuwait) still cites, from jurists of inheritance law, the definition of slavery as a legal status <span lang=ar dir=rtl>سَبَبُهُ الْكُفْرُ</span> ('whose cause is unbelief') and lists as its first lawful source <span lang=ar dir=rtl>اسْتِرْقَاقُ الأَْسْرَى وَالسَّبْيِ مِنَ الأَْعْدَاءِ الْكُفَّارِ</span> ('enslaving prisoners and captives from the unbelieving enemy'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/13764\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 23/12</a>. Its section on what the Sharia abolished (<a class=\"bk\" href=\"https://shamela.ws/book/11430/13767\" target=\"_blank\" rel=\"noopener\">23/13</a>-<a class=\"bk\" href=\"https://shamela.ws/book/11430/13768\" target=\"_blank\" rel=\"noopener\">14</a>) bans kinds of enslavement (kidnapping, enslaving the free), not the institution, and records no abolition by ijmāʿ.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/12010/283\">Ibn Qudāma, Rawḍat al-nāẓir 1/265, with editor's note</a>",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern) <a href=\"https://shamela.ws/book/11430/650\">2/48</a>, <a href=\"https://shamela.ws/book/11430/13764\">23/12</a>, <a href=\"https://shamela.ws/book/11430/13767\">23/13</a>, <a href=\"https://shamela.ws/book/11430/13768\">23/14</a>"
+  ],
+  "report": "Audit A, Finding 10; Audit Part B, Part 1 (Summary pt 12); Comparison §5.5",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic also claims ijmāʿ (بعد انتهائه بالإجماع; محرم بالإجماع من نحو مائة سنة), though it dates it to about a century; the English 'abolished by universal consensus' reads as timeless.",
+  "verdict_line": "Not ijmāʿ in either version",
+  "redline": []
+ }
+}

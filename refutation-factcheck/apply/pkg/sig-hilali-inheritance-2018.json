@@ -1,0 +1,46 @@
+{
+ "note": {
+  "id": "sig-hilali-inheritance-2018",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "summary",
+  "title": "A signatory later overrode Q 4:11; al-Azhar University's spokesman disowned him",
+  "en": [
+   "Even then fatwas must follow Islamic legal theory as defined in the Classical texts"
+  ],
+  "ar": [
+   "ولا يجوز الاقتباس من آية في القرآن الكريم لحكم ما دون اعتبار جميع النصوص"
+  ],
+  "body": "<p><b>Sa'd al-Din al-Hilali, who signed as head of comparative fiqh at al-Azhar, later gave the kind of ruling this point forbids.</b> In November 2018 he called Tunisia's law equalising male and female inheritance <span lang=ar dir=rtl>صحيح فقهيا.. ولا يعارض كلام الله</span> ('juristically correct ... and not contrary to the word of God'). The 2:1 shares of Q 4:11 are classed in usul as definitive in transmission and meaning, and every school applies them.</p><p>Al-Azhar's Council of Senior Scholars had condemned the call for equal inheritance, without naming him, as <span lang=ar dir=rtl>عبث بالشرع</span> ('tampering with the Sharia'), made with <span lang=ar dir=rtl>خيالات جامحة وأطروحات تصادم القواعد والمحكمات، ولا تستند إلى علم صحيح</span> ('wild fancies and theses that clash with the rules and the definitive texts and rest on no sound knowledge'). Al-Azhar University's spokesman Ahmad Zari' said <span lang=ar dir=rtl>الدكتور الهلالي لا يمثل جامعة الأزهر من قريب أو بعيد، بل يمثل شخصه</span> ('Dr al-Hilali does not represent al-Azhar University in any way; he represents himself'). Hashim Islam, formerly of al-Azhar's Fatwa Committee, demanded his dismissal.</p><p>A signatory of a letter that appeals to consensus against al-Baghdadi on slavery here set aside a definitive text and the consensus of the schools on inheritance.</p>",
+  "sources": [
+   "arabi21, 27 Nov 2018, https://arabi21.com/story/1140360",
+   "Q 4:11"
+  ],
+  "report": "Signatories report §4, no. 57 Sa'd al-Din al-Hilali, items 2-4 (page fetched)",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; a signatory later broke it",
+  "basis": "EN summary 1 and AR summary 1 both require fatwas to follow the classical method and all the texts; the note concerns a signatory's 2018 record.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-011",
+   "approved_version": "C-011",
+   "apply_text": "· severity 2 · application · A signatory later overrode Q 4:11 (sig-hilali-inheritance-2018, note 5)  \n*Items: I0087*\n\n- **Problem:** No source is given for 'classed in usul as definitive in transmission and meaning' or 'every school applies them'. The arabi21 article has «القطعية» only in a quote from Salama Abdelqawi, not from the Azhar Council. A manual does apply the 2:1 rule: Ibn Qudāma, al-Mughnī 6/275 (https://shamela.ws/book/8463/2597), sons, son's sons and full and paternal brothers «يقتسمون ما ورثوا للذكر مثل حظ الأنثيين», citing Q 4:11.\n- **Now:** The 2:1 shares of Q 4:11 are classed in usul as definitive in transmission and meaning, and every school applies them.\n- **Proposed:** The 2:1 share of Q 4:11 is an explicit Quranic number, and the manuals apply it as settled law: sons and daughters «يقتسمون ما ورثوا للذكر مثل حظ الأنثيين» ('divide what they inherit, to the male the share of two females'), Ibn Qudāma, al-Mughnī 6/275 (https://shamela.ws/book/8463/2597).",
+   "original_proposal": "**C-011** · severity 2 · application · A signatory later overrode Q 4:11 (sig-hilali-inheritance-2018, note 5)  \n*Items: I0087*\n\n- **Problem:** No source is given for 'classed in usul as definitive in transmission and meaning' or 'every school applies them'. The arabi21 article has «القطعية» only in a quote from Salama Abdelqawi, not from the Azhar Council. A manual does apply the 2:1 rule: Ibn Qudāma, al-Mughnī 6/275 (https://shamela.ws/book/8463/2597), sons, son's sons and full and paternal brothers «يقتسمون ما ورثوا للذكر مثل حظ الأنثيين», citing Q 4:11.\n- **Now:** The 2:1 shares of Q 4:11 are classed in usul as definitive in transmission and meaning, and every school applies them.\n- **Proposed:** The 2:1 share of Q 4:11 is an explicit Quranic number, and the manuals apply it as settled law: sons and daughters «يقتسمون ما ورثوا للذكر مثل حظ الأنثيين» ('divide what they inherit, to the male the share of two females'), Ibn Qudāma, al-Mughnī 6/275 (https://shamela.ws/book/8463/2597).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0015",
+   "approved_version": "M-0015.r1",
+   "apply_text": "'... here set aside a definitive text that every school applies.' And: 'Al-Azhar's Council of Senior Scholars condemned the call for equal inheritance, without naming him, ...' (drop 'had' unless a date for the statement is added).",
+   "original_proposal": "**M-0015** (I0092, application): 'the consensus of the schools on inheritance' is unsourced (see I0087). The Azhar Council statement in the article does not name al-Hilālī; the article gives no separate date for it, so 'had condemned' (before him) is not shown.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

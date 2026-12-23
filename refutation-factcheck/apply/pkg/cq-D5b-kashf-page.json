@@ -1,0 +1,78 @@
+{
+ "note": {
+  "id": "cq-D5b-kashf-page",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s14",
+  "title": "Arabic footnote 47: Kashf al-khafāʾ has no page 654 in volume 2",
+  "en": [],
+  "ar": [
+   "كما في كشف الخفاء للمحدث العجلوني (٢/ ٦٥٤)"
+  ],
+  "body": "<p><b>The reference is wrong: the entry al-Mizzī's grading comes from is no. 1665, at 2/49–50.</b> Al-ʿAjlūnī's <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i></a> has al-Mizzī's words there, <span lang=ar dir=rtl>وقال المزي: إن طرقه تبلغ رتبة الحسن</span> ('al-Mizzī said: its routes reach the grade of ḥasan'), as reported from al-Sakhāwī's <i>al-Maqāṣid</i>. Volume 2 ends at p. 424, 523 or 570 in the editions read (Hindāwī 2/49–50; al-Qudsī 2/44–45; al-Qallāsh 2/56–57).</p>",
+  "sources": [
+   "al-ʿAjlūnī, Kashf al-khafāʾ no. 1665, 2/49–50 (ed. Hindāwī, al-Maktaba al-ʿAṣriyya 2000; Shamela 9576)"
+  ],
+  "report": "classical-quotes-audit.md D5b and Summary",
+  "src": "r4-cq"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic only: wrong volume and page",
+  "basis": "Only the Arabic fn. 21-47 cites Kashf al-khafāʾ; the English fn. 47 does not.",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "العجلوني (٢/ ٦٥٤)",
+    "fix": "العجلوني (٢/ ٤٩-٥٠، رقم ١٦٦٥)"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0893",
+   "approved_version": "M-0893",
+   "apply_text": "'has no page 654 in volume 2' is confirmed only for the Hindāwī edition (vol. 2 ends p. 523); the al-Qudsī and al-Qallāsh end-pages and entry pages were not checkable by Agent 2.",
+   "original_proposal": "**M-0893** (I3671, verdict): 'has no page 654 in volume 2' is confirmed only for the Hindāwī edition (vol. 2 ends p. 523); the al-Qudsī and al-Qallāsh end-pages and entry pages were not checkable by Agent 2.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0894",
+   "approved_version": "M-0894",
+   "apply_text": "The letter's exact wording 'روي من طرق تبلغ رتبة الحسن' is also on this page, inside Ibn Ḥajar's passage ('وقال المزي: روي من طرق تبلغ رتبة الحسن', Kashf 2/49, https://shamela.ws/book/9576/598). The note quotes the other phrasing (from al-Sakhāwī). Quoting the letter's own wording would show the source more exactly.",
+   "original_proposal": "**M-0894** (I3676, speaker): The letter's exact wording 'روي من طرق تبلغ رتبة الحسن' is also on this page, inside Ibn Ḥajar's passage ('وقال المزي: روي من طرق تبلغ رتبة الحسن', Kashf 2/49, https://shamela.ws/book/9576/598). The note quotes the other phrasing (from al-Sakhāwī). Quoting the letter's own wording would show the source more exactly.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0895",
+   "approved_version": "M-0895.r1",
+   "apply_text": "Replace with: 'Volume 2 ends at p. 523 in the Hindāwī edition; in the al-Qudsī and al-Qallāsh editions the entry is at 2/44–45 and 2/56–57, and their volume 2 ends at p. [424/570, pair each with its edition once checked].' Make the edition count match the citation table.",
+   "original_proposal": "**M-0895** (I3677, other): 'Volume 2 ends at p. 424, 523 or 570 in the editions read (Hindāwī 2/49–50; al-Qudsī 2/44–45; al-Qallāsh 2/56–57)' pairs three end-pages with three editions in an unstated order; only Hindāwī (523) is confirmed.",
+   "evidence": [
+    {
+     "text": "Hindāwī ed. vol. 2 last page id 1071 = p. 523; entry at 2/49 (/598)",
+     "url": "https://shamela.ws/book/9576/1071"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0898",
+   "approved_version": "M-0898.r1",
+   "apply_text": "Apply the M-0895 fix.",
+   "original_proposal": "**M-0898** (I3681, other): See I3677.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0899",
+   "approved_version": "M-0899",
+   "apply_text": "No page link; https://shamela.ws/book/9576/598.",
+   "original_proposal": "**M-0899** (I3682, link): No page link; https://shamela.ws/book/9576/598.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

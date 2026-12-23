@@ -1,0 +1,80 @@
+{
+ "note": {
+  "id": "sira-coercion-pressure",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s4",
+  "title": "\"Not through coercion\": the letter's own ʿUmar sources",
+  "en": [
+   "and not through severity and coercion"
+  ],
+  "ar": [
+   "وليس بالشدة والإكراه"
+  ],
+  "body": "<p><b>ʿUmar's own terms, in the sources the letter appeals to in §10, put legal pressure toward conversion on Christians.</b></p><ul><li>The Pact of ʿUmar binds Christians <span lang=ar dir=rtl>ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام</span> ('nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam') (Ibn al-Qayyim, <a class=\"bk\" href=\"https://shamela.ws/book/218/918\" target=\"_blank\" rel=\"noopener\"><i>Aḥkām ahl al-dhimma</i> 2/272–274</a>).</li><li>ʿUmar's terms with Banū Taghlib: <span lang=ar dir=rtl>وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span> ('he stipulated that they not baptise their children as Christians') (Abū ʿUbayd, <a class=\"bk\" href=\"https://shamela.ws/book/12999/69\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> no. 71</a>).</li></ul><p>These are pressures, not forced conversion. They sit uneasily with 'not through severity and coercion'.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/272–274 (shamela.ws/book/218/917-919)",
+   "Abū ʿUbayd, al-Amwāl no. 71 (shamela.ws/book/12999/69)"
+  ],
+  "report": "Audit Part C, Finding 8 (side note only; main claim out of scope)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic says the same: وليس بالشدة والإكراه.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-168",
+   "approved_version": "C-168.r1",
+   "apply_text": "(After the al-Amwal no. 71 sentence add:) The same settlement, as reported by Dawud b. Kurdus, who negotiated it, reads «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم» ('that they not baptise their children, and that they not be forced into a religion other than their own'), and Dawud himself concludes «ليس لبني تغلب ذمة، قد صبغوا في دينهم» ('Banu Taghlib have no protection [dhimma]: they baptised [their children] in their religion'), al-Amwal no. 70. So the terms bar forcing the adults while making the children's Christianity cost the whole tribe its protection. (Keep: 'These are pressures, not forced conversion. They sit uneasily with ...'; keep the title.) Add source: Abu ʿUbayd, al-Amwal no. 70 (shamela.ws/book/12999/68).",
+   "original_proposal": "**C-168** · severity 2 · symmetry · note 76 (sira-coercion-pressure)  \n*Items: I1695, I1697, I1699, I1702*\n\n- **Problem:** Al-Amwāl no. 70 (https://shamela.ws/book/12999/68), the report of Dāwūd ibn Kurdūs, who negotiated the same Taghlib settlement, includes «ولا يكرهوا على دين غير دينهم» ('and they are not to be forced into a religion other than their own'). The note quotes no. 71's clause against baptising children and leaves out the explicit no-coercion clause of the same settlement, which supports the letter's wording. Its 'one-sided' verdict is itself one-sided.\n- **Now:** These are pressures, not forced conversion. They sit uneasily with 'not through severity and coercion'.\n- **Proposed:** The same settlement, as reported by Dāwūd ibn Kurdūs, who negotiated it, also states ولا يكرهوا على دين غير دينهم (\"and they are not to be forced into a religion other than their own\"), al-Amwāl no. 70. So ʿUmar's terms combine a ban on forced conversion with pressure on the next generation. These are pressures, not forced conversion. They sit uneasily with 'not through severity and coercion'. Retitle: '\"Not through coercion\": true of ʿUmar's terms, with the pressure left out'. Add source: Abū ʿUbayd, al-Amwāl no. 70 (shamela.ws/book/12999/68).",
+   "evidence": [
+    {
+     "text": "al-Amwal no. 70: «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم ... فكان داود يقول: ليس لبني تغلب ذمة، قد صبغوا في دينهم»",
+     "url": "https://shamela.ws/book/12999/68"
+    },
+    {
+     "text": "al-Amwal no. 71: «واشترط عليهم أن لا ينصروا أولادهم»",
+     "url": "https://shamela.ws/book/12999/69"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0392",
+   "approved_version": "M-0392.r1",
+   "apply_text": "Replace ''Umar's own terms' with 'terms the Christians of al-Jazira offered and 'Umar approved («أن أمض لهم ما سألوا»), adding two clauses of his own'. Chain: Isma'il b. 'Ayyash from unnamed «غير واحد من أهل العلم», and 'Isa b. Khalid al-Himsi, whom the editors call «مستور لم أجد من وثقه»; they cite other routes in support (Ahkam ahl al-dhimma 2/272 fn 1). Then add Ibn al-Qayyim: «وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول وذكروها في كتبهم واحتجوا بها ... وقد أنفذها بعده الخلفاء وعملوا بموجبها» ('the fame of these conditions makes a chain unnecessary: the imams received them with acceptance, cited them in their books and argued from them ... and the caliphs after him enforced them and acted on them'), Ahkam ahl al-dhimma 2/277 (shamela.ws/book/218/922).",
+   "original_proposal": "**M-0392** (I1698, speaker): The Shurūṭ are written in the first person by the Christians of al-Jazīra to ʿAbd al-Raḥmān ibn Ghanm; ʿUmar approved them and added two clauses (Aḥkām ahl al-dhimma 2/272–274, https://shamela.ws/book/218/917–919). The editors (2/272 fn 1) note one transmitter, ʿĪsā ibn Khālid al-Ḥimṣī, is «مستور لم أجد من وثَّقه», with other routes in support. 'Binds Christians' is right; 'ʿUmar's own terms' should say approved by ʿUmar. Grading not mentioned.",
+   "evidence": [
+    {
+     "text": "ورواته المسمون ثقات مشاهير، إلا عيسى بن خالد الحمصي، فهو مستور لم أجد من وثقه. ولكتاب الشروط طرق أخرى وشواهد تعضده",
+     "url": "https://shamela.ws/book/218/917"
+    },
+    {
+     "text": "وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول وذكروها في كتبهم واحتجوا بها ... وقد أنفذها بعده الخلفاء وعملوا بموجبها",
+     "url": "https://shamela.ws/book/218/922"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0393",
+   "approved_version": "M-0393",
+   "apply_text": "'917-919' is not a page URL; give three links.",
+   "original_proposal": "**M-0393** (I1703, link): '917-919' is not a page URL; give three links.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0394",
+   "approved_version": "M-0394",
+   "apply_text": "Add no. 70.",
+   "original_proposal": "**M-0394** (I1704, link): Add no. 70.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

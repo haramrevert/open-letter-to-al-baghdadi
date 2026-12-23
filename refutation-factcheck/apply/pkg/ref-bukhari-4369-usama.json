@@ -1,0 +1,89 @@
+{
+ "note": {
+  "id": "ref-bukhari-4369-usama",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s9",
+  "title": "Usama hadith is Bukhari 4269, not 4369",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Maghazi, no. 4369"
+  ],
+  "ar": [
+   "رواها البخاري (٤٣٦٩) في كتاب المغازي"
+  ],
+  "body": "<p>Both versions give the wrong number for al-Bukhārī's report of Usāma ibn Zayd killing a man who had said 'there is no god but God'. In the standard (Fatḥ al-Bārī) numbering the Usāma report in Kitāb al-Maghāzī is <a class=\"bk\" href=\"https://shamela.ws/book/735/6330\" target=\"_blank\" rel=\"noopener\">no. 4269</a>: Mohammed sent them against al-Ḥuraqa, and Usāma speared a man after he had said <i>lā ilāha illā Allāh</i>. <a class=\"bk\" href=\"https://shamela.ws/book/735/6442\" target=\"_blank\" rel=\"noopener\">No. 4369</a> is the report on the delegation of ʿAbd al-Qays (Ibn ʿAbbās).</p><p>The Muslim reference in the same note (Kitāb al-Īmān, <a class=\"bk\" href=\"https://shamela.ws/book/1727/238\" target=\"_blank\" rel=\"noopener\">no. 96</a>) is correct. The slip is one digit, and the report is real and says what the letter says it does.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, nos. 4269 and 4369 (fawazahmed0/hadith-api, ara-/eng-bukhari)",
+   "Muslim, Sahih, no. 96 (same dataset, Abd al-Baqi numbering)"
+  ],
+  "report": "new: verified in hadith-api dataset (Fath al-Bari numbering)",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same number: رواها البخاري (٤٣٦٩) في كتاب المغازي.",
+  "verdict_line": "Wrong in both versions: al-Bukhārī 4269, not 4369",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "no. 4369",
+    "fix": "no. 4269"
+   },
+   {
+    "lang": "ar",
+    "strike": "٤٣٦٩",
+    "fix": "٤٢٦٩"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0708",
+   "approved_version": "M-0708",
+   "apply_text": "Correct: Fatḥ/ʿAbd al-Bāqī 4269 = al-Bughā 4021 (https://shamela.ws/book/735/6330); 4369 = Bughā 4111 (ʿAbd al-Qays). The link goes to the al-Bughā edition, whose page shows 4021, so both numbers should be printed. Repeat at Fatḥ 6872 (Bughā 6478).",
+   "original_proposal": "**M-0708** (I2986, link): Correct: Fatḥ/ʿAbd al-Bāqī 4269 = al-Bughā 4021 (https://shamela.ws/book/735/6330); 4369 = Bughā 4111 (ʿAbd al-Qays). The link goes to the al-Bughā edition, whose page shows 4021, so both numbers should be printed. Repeat at Fatḥ 6872 (Bughā 6478).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0710",
+   "approved_version": "M-0710",
+   "apply_text": "See I2986.",
+   "original_proposal": "**M-0710** (I2994, link): See I2986.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0711",
+   "approved_version": "M-0711",
+   "apply_text": "See I2986.",
+   "original_proposal": "**M-0711** (I2996, link): See I2986.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0712",
+   "approved_version": "M-0712",
+   "apply_text": "'says what the letter says it does' holds. ʿAbd al-Bāqī's footnote on Muslim 96 (https://shamela.ws/book/1727/238) explains أفلا شققت عن قلبه as 'you were charged only to act on the outward and what the tongue utters', which is the letter's reading. Not used, but it supports the conclusion.",
+   "original_proposal": "**M-0712** (I2999, application): 'says what the letter says it does' holds. ʿAbd al-Bāqī's footnote on Muslim 96 (https://shamela.ws/book/1727/238) explains أفلا شققت عن قلبه as 'you were charged only to act on the outward and what the tongue utters', which is the letter's reading. Not used, but it supports the conclusion.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0713",
+   "approved_version": "M-0713",
+   "apply_text": "Source list cites a GitHub dataset only.",
+   "original_proposal": "**M-0713** (I3000, link): Source list cites a GitHub dataset only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0714",
+   "approved_version": "M-0714",
+   "apply_text": "Dataset only.",
+   "original_proposal": "**M-0714** (I3001, link): Dataset only.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

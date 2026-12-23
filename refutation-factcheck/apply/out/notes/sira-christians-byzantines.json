@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "sira-christians-byzantines",
+  "cat": "sira",
+  "severity": 2,
+  "section": "s10",
+  "title": "Christian Arabs 'alongside the Prophet's army': no source given",
+  "en": [
+   "Some of their ancestors fought alongside the Prophet’s ﷺ army against the Byzantines; and thus have been citizens of the State of Medina since that time."
+  ],
+  "ar": [
+   "فمنهم من حارب مع جيش رسول الله",
+   "فهم يعتبرون مواطنين في دولة المدينة"
+  ],
+  "body": "<p><b>The letter cites no source for Christian Arabs fighting in Mohammed's army against Byzantium, and what the sīra records about Christian Arabs on that frontier points the other way.</b> Its <span lang=ar dir=rtl>مواطنين في دولة المدينة</span> ('citizens of the State of Medina') and <span lang=ar dir=rtl>شركاء في الوطن</span> ('partners in the homeland') are modern terms. Classically <i>al-waṭan</i> is one's birthplace or the place one lives: <span lang=ar dir=rtl>الوطن: المنزل تقيم به</span> ('the dwelling where you live'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/7012\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 13/451</a>; <i>al-waṭan al-aṣlī</i> <span lang=ar dir=rtl>هو مولد الرجل والبلد الذي هو فيه</span> ('a man's birthplace and the town he lives in'), <a class=\"bk\" href=\"https://shamela.ws/book/7312/248\" target=\"_blank\" rel=\"noopener\">al-Jurjānī, al-Taʿrīfāt p. 253</a>. Neither is a political status. The law's category for Christians under Muslim rule is ahl al-dhimma, with the terms of the Pact of ʿUmar (see that note).</p><ul><li><b>Ukaydir of Dūmat al-Jandal</b> (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1263\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/526</a>): <span lang=ar dir=rtl>وَكَانَ نَصْرَانِيًّا ... وَقَتَلُوا أَخَاهُ ... وَصَالَحَهُ عَلَى الْجِزْيَةِ</span> ('he was a Christian ... they killed his brother ... he made terms with him on the basis of jizya'). Subjection, not alliance. Even ʿAbduh, whose defensive reading the letter follows, names the Christian Arabs of that frontier, in the Companions' wars, as allies of Byzantium who harmed Muslims (of what kind he does not say): <span lang=ar dir=rtl>وأولياؤهم من العرب المتنصرة يؤذون من يظن به من المسلمين</span> ('and their allies among the Christianised Arabs harmed any they suspected of being Muslim'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/574\" target=\"_blank\" rel=\"noopener\">Tafsīr al-Manār 2/173</a> (modern).</li><li><b><a class=\"bk\" href=\"https://shamela.ws/book/1727/4534\" target=\"_blank\" rel=\"noopener\">Muslim 1767</a></b>: <span lang=ar dir=rtl>لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما</span> ('I will expel the Jews and the Christians from the Arabian Peninsula until I leave none but Muslims'). The letter quotes the parallel about idolaters (fn. 22) and leaves this one out. The order is for the Arabian Peninsula. Mālik and al-Shāfiʿī made the expulsion obligatory, and al-Shāfiʿī narrowed it to the Ḥijāz (al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/2437\" target=\"_blank\" rel=\"noopener\">Sharḥ Muslim 11/93</a>). It does not reach Iraq or Syria, but it is Mohammed's own order to leave none but Muslims in the Peninsula.</li></ul><p>Best defence: perhaps an allusion to Christian Arabs such as Taghlib in later conquest armies. That does not reach 'alongside the Prophet's army'.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/23833/1263\">Ibn Hishām 2/526</a>",
+   "<a href=\"https://shamela.ws/book/1727/4534\">Muslim no. 1767</a>",
+   "<a href=\"https://shamela.ws/book/1687/7012\">Ibn Manẓūr, Lisān al-ʿArab 13/451 (w-ṭ-n)</a>",
+   "<a href=\"https://shamela.ws/book/7312/248\">al-Jurjānī, al-Taʿrīfāt p. 253</a>",
+   "<a href=\"https://shamela.ws/book/12304/574\">ʿAbduh and Riḍā, Tafsīr al-Manār 2/173 (modern)</a>",
+   "<a href=\"https://shamela.ws/book/1711/2437\">al-Nawawī, Sharḥ Muslim 11/93</a>"
+  ],
+  "report": "Audit Part C, Finding 5",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same unsourced claim: فمنهم من حارب مع جيش رسول الله.",
+  "verdict_line": "Unsourced in both versions",
+  "redline": []
+ }
+}

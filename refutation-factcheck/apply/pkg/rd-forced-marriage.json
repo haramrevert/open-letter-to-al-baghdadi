@@ -1,0 +1,159 @@
+{
+ "note": {
+  "id": "rd-forced-marriage",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s14",
+  "title": "Forced marriage and house confinement: what three schools allow",
+  "en": [
+   "they are forced to marry your fighters",
+   "they are not allowed to leave their homes"
+  ],
+  "ar": [
+   "وتجبرون النساء على الزواج من مقاتليكم",
+   "ولا يخرجن"
+  ],
+  "body": "<p>The charge may well be true of ISIS, but the letter presents compulsion and confinement as against Islam as such, and leaves out what the manuals allow a father and a husband. Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/2850\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/40</a>, on the adult virgin: <span lang=ar dir=rtl>لَهُ إجْبَارُهَا عَلَى النِّكَاحِ، وَتَزْوِيجُهَا بِغَيْرِ إذْنِهَا ... وَهَذَا مَذْهَبُ مَالِكٍ، وَابْنِ أَبِي لَيْلَى، وَالشَّافِعِيِّ، وَإِسْحَاقَ</span> ('he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq'). It is also the Ḥanbalī school's relied-upon view. Al-Mardāwī, <a class=\"bk\" href=\"https://shamela.ws/book/21609/3598\" target=\"_blank\" rel=\"noopener\"><i>al-Inṣāf</i> 8/55</a>: <span lang=ar dir=rtl>البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب</span> ('the adult virgin: he may compel her too, according to the sound view of the school, without qualification ... and most of the school's authorities hold it'). The other report from Aḥmad, chosen by Abū Bakr ʿAbd al-ʿAzīz and Ibn Taymiyya, requires her consent, as do al-Awzāʿī, al-Thawrī and the Ḥanafīs according to Ibn Qudāma.</p><p>On leaving the house, <a class=\"bk\" href=\"https://shamela.ws/book/8463/3105\" target=\"_blank\" rel=\"noopener\">7/295</a>: <span lang=ar dir=rtl>وَلِلزَّوْجِ مَنْعُهَا مِنْ الْخُرُوجِ مِنْ مَنْزِلِهِ إلَى مَا لَهَا مِنْهُ بُدٌّ سَوَاءٌ أَرَادَتْ زِيَارَةَ وَالِدَيْهَا، أَوْ عِيَادَتَهُمَا، أَوْ حُضُورَ جِنَازَة أَحَدِهِمَا</span> ('the husband may prevent her from leaving his house for anything she can do without, whether to visit her parents, visit them when sick, or attend the funeral of one of them').</p><p>So the position the letter treats as un-Islamic is, for the father's compulsion, the relied-upon Ḥanbalī view and, as Ibn Qudāma reports them, the Mālikī and Shāfiʿī schools; for confinement, the Ḥanbalī manual.</p><p>The word the letter chose is itself a term of the schools. <i>Ijbār</i> names a lawful power of the guardian (the father, for some also the grandfather) to marry off a minor daughter in all four schools, and an adult virgin in three. Fighters who are not the woman's guardian hold no such power, so what the letter describes is, in the schools' own terms, <i>ikrāh</i> (coercion), which is unlawful. The letter is right that it is unlawful. But the Arabic goes on to ask «كيف يصح ذلك» ('how can that be right?'), which reads as a rejection of compelled marriage as such; for adult women only the Ḥanafīs and Ibn Taymiyya reject it.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 7/40 (shamela.ws/book/8463/2850)",
+   "Ibn Qudāma, al-Mughnī 7/295 (shamela.ws/book/8463/3105)",
+   "al-Mardāwī, al-Inṣāf 8/55 (shamela.ws/book/21609/3598)"
+  ],
+  "report": "Audit Part D2, Finding F5",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions",
+  "basis": "The Arabic lists the same complaints (ولا يخرجن; وتجبرون النساء على الزواج من مقاتليكم) without the schools' rulings.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-312",
+   "approved_version": "C-312.r1",
+   "apply_text": "for confinement, the Ḥanbalī manual gives the power to a husband over his own wife, not to a ruler over women in general. But the Qurʾān itself orders women to stay at home: وَقَرْنَ فِي بُيُوتِكُنَّ وَلَا تَبَرَّجْنَ تَبَرُّجَ الْجَاهِلِيَّةِ الْأُولَىٰ ('And abide in your houses and do not display yourselves as [was] the display of the former times of ignorance', Q 33:33, Sahih International). It is addressed to Mohammed's wives, and al-Qurṭubī extends it to all women: معنى هذه الآية الأمر بلزوم البيت، وإن كان الخطاب لنساء النبي فقد دخل غيرهن فيه بالمعنى ... كيف والشريعة طافحة بلزوم النساء بيوتهن، والانكفاف عن الخروج منها إلا لضرورة ('the verse commands staying in the house; though addressed to the Prophet's wives, other women are included by its meaning ... the Sharia is full of [the command] that women keep to their houses and refrain from going out except out of necessity'), al-Jāmiʿ 14/179 (his reading). So the letter's objection to keeping women at home is not 'Islam' either; what the classical texts do not give is that power to an armed group over women who are not its wives.",
+   "original_proposal": "**C-312** · severity 2 · symmetry · Note rd-forced-marriage (s14), 'Forced marriage and house confinement: what three schools allow', summary sentence  \n*Items: I3619*\n\n- **Problem:** The letter's 'they are not allowed to leave their homes' (ولا يخرجن, §14) is a charge against a ruling group's policy for all women. The note answers with a husband's right over his own wife (al-Mughnī 7/295, https://shamela.ws/book/8463/3105). The manual gives that power to a husband, not to a ruler or armed group over women in general, so it does not show that the letter's objection is un-classical.\n- **Now:** for confinement, the Ḥanbalī manual.\n- **Proposed:** for confinement, the Ḥanbalī manual gives the power to a husband over his own wife, not to a ruler over women in general, so it does not answer the letter's charge as made.",
+   "evidence": [
+    {
+     "text": "al-Qurtubi 14/179 on 33:33: «معنى هذه الآية الأمر بلزوم البيت، وإن كان الخطاب لنساء النبي ﷺ فقد دخل غيرهن فيه بالمعنى ... والشريعة طافحة بلزوم النساء بيوتهن، والانكفاف عن الخروج منها إلا لضرورة»",
+     "url": "https://shamela.ws/book/20855/5358"
+    },
+    {
+     "text": "al-Mughni 7/295: «وللزوج منعها من الخروج من منزله إلى ما لها منه بد»",
+     "url": "https://shamela.ws/book/8463/3105"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-313",
+   "approved_version": "C-313",
+   "apply_text": "· severity 2 · application · Note rd-forced-marriage (s14), quote of al-Mughnī 7/40  \n*Items: I3623*\n\n- **Problem:** The ruling in the base text (al-Khiraqī) that Ibn Qudāma comments on carries a condition the note drops: وإذا زوج الرجل ابنته البكر، فوضعها في كفاءة، فالنكاح ثابت، وإن كرهت، كبيرة كانت أو صغيرة (al-Mughnī 7/40, https://shamela.ws/book/8463/2850): only to a suitable match. And al-Inṣāf 8/55 (https://shamela.ws/book/21609/3598): فعلى المذهب: يستحب إذنها. وكذا إذن أمها. Speaker: the quoted words are Ibn Qudāma setting out the first of two reports from Aḥmad; the Mālikī and Shāfiʿī attribution is his report (the note says so).\n- **Now:** ('he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq')\n- **Proposed:** ('he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq'), provided he marries her to a suitable match (فوضعها في كفاءة), as the base text states; on the school's view her consent, and her mother's, is recommended, not required (al-Inṣāf 8/55: فعلى المذهب: يستحب إذنها. وكذا إذن أمها)",
+   "original_proposal": "**C-313** · severity 2 · application · Note rd-forced-marriage (s14), quote of al-Mughnī 7/40  \n*Items: I3623*\n\n- **Problem:** The ruling in the base text (al-Khiraqī) that Ibn Qudāma comments on carries a condition the note drops: وإذا زوج الرجل ابنته البكر، فوضعها في كفاءة، فالنكاح ثابت، وإن كرهت، كبيرة كانت أو صغيرة (al-Mughnī 7/40, https://shamela.ws/book/8463/2850): only to a suitable match. And al-Inṣāf 8/55 (https://shamela.ws/book/21609/3598): فعلى المذهب: يستحب إذنها. وكذا إذن أمها. Speaker: the quoted words are Ibn Qudāma setting out the first of two reports from Aḥmad; the Mālikī and Shāfiʿī attribution is his report (the note says so).\n- **Now:** ('he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq')\n- **Proposed:** ('he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq'), provided he marries her to a suitable match (فوضعها في كفاءة), as the base text states; on the school's view her consent, and her mother's, is recommended, not required (al-Inṣāf 8/55: فعلى المذهب: يستحب إذنها. وكذا إذن أمها)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-314",
+   "approved_version": "C-314.r1",
+   "apply_text": "or attend the funeral of one of them'). Aḥmad: طاعة زوجها أوجب عليها من أمها، إلا أن يأذن لها ('obeying her husband is more binding on her than [visiting] her mother, unless he permits it'); and Ibn Qudāma cites Ibn Baṭṭa's report from Anas, given without its chain, that Mohammed twice told a wife whose husband had forbidden her to go out اتقي الله، ولا تخالفي زوجك ('fear God and do not disobey your husband'), when her father fell ill and when he died, and that God then forgave her father for her obedience. He adds: ولكن لا ينبغي للزوج منعها من عيادة والديها، وزيارتهما؛ لأن في ذلك قطيعة لهما ('but the husband should not stop her visiting her parents, because that cuts them off'), which 'is not living together in kindness'. On mosques al-Qāḍī, with the Shāfiʿī school, lets him stop her, while Ibn Qudāma says وظاهر الحديث يمنعه من منعها ('the plain sense of the hadith forbids him to stop her'), citing «لا تمنعوا إماء الله مساجد الله». The right stands; using it against parents is discouraged, not forbidden (al-Mughnī 7/295).",
+   "original_proposal": "**C-314** · severity 2 · application · Note rd-forced-marriage (s14), quote of al-Mughnī 7/295  \n*Items: I3627*\n\n- **Problem:** Ibn Qudāma limits the rule on the same page (7/295, https://shamela.ws/book/8463/3105): ولكن لا ينبغي للزوج منعها من عيادة والديها، وزيارتهما؛ لأن في ذلك قطيعة لهما ... وقد أمر الله تعالى بالمعاشرة بالمعروف، وليس هذا من المعاشرة بالمعروف; and on mosques: وظاهر الحديث يمنعه من منعها. The note quotes the right and drops the author's own limit.\n- **Now:** or attend the funeral of one of them').\n- **Proposed:** or attend the funeral of one of them'). He adds on the same page: ولكن لا ينبغي للزوج منعها من عيادة والديها، وزيارتهما؛ لأن في ذلك قطيعة لهما ('but the husband should not stop her visiting her parents when sick or otherwise, because that cuts them off'), which 'is not living together in kindness'; and on mosques, وظاهر الحديث يمنعه من منعها ('the plain sense of the hadith forbids him to stop her'). The right stands; using it against parents is discouraged.",
+   "evidence": [
+    {
+     "text": "al-Mughni 7/295: «قال أحمد ... طاعة زوجها أوجب عليها من أمها، إلا أن يأذن لها. وقد روى ابن بطة ... عن أنس ... اتقي الله، ولا تخالفي زوجك ... ولكن لا ينبغي للزوج منعها من عيادة والديها ... فقال القاضي: له منعها من الخروج إلى المساجد. وهو مذهب الشافعي. وظاهر الحديث يمنعه من منعها»",
+     "url": "https://shamela.ws/book/8463/3105"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-315",
+   "approved_version": "C-315.r1",
+   "apply_text": "So if the letter's objection is to compelled marriage as such, the position it rejects is, for the father's compulsion of an adult virgin, the relied-upon (muʿtamad) view of three of the four schools: Mālikī (Khalīl, with al-Dardīr, the father compels البكر، ولو عانسا, and al-Dasūqī: هو المشهور, al-Sharḥ al-kabīr 2/222), Shāfiʿī (al-Nawawī, Minhāj al-ṭālibīn p. 206: وللأب تزويج البكر صغيرة وكبيرة بغير إذنها) and Ḥanbalī (al-Inṣāf 8/55: على الصحيح من المذهب); for confinement, the Ḥanbalī manual (a husband's power over his wife) and the Qurʾān's own order to stay at home (Q 33:33).",
+   "original_proposal": "**C-315** · severity 2 · application · Note rd-forced-marriage (s14), summary sentence  \n*Items: I3628*\n\n- **Problem:** The letter does not say who forces the women ('they are forced to marry your fighters'). The note's summary assumes the letter condemns a father's ijbār, while its own last paragraph says fighters who are not guardians commit ikrāh, which the schools also forbid. The summary should be conditional.\n- **Now:** So the position the letter treats as un-Islamic is, for the father's compulsion,\n- **Proposed:** So if the letter's objection is to compelled marriage as such, the position it rejects is, for the father's compulsion,",
+   "evidence": [
+    {
+     "text": "al-Sharh al-kabir 2/222 (Khalil + al-Dardir + al-Dasuqi): «(و) جبر (البكر، ولو عانسا) بلغت ستين سنة أو أكثر ... وما ذكره من جبر البكر، ولو عانسا هو المشهور خلافا لابن وهب»",
+     "url": "https://shamela.ws/book/21604/772"
+    },
+    {
+     "text": "al-Insaf 8/55: «البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب»",
+     "url": "https://shamela.ws/book/21609/3598"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-316",
+   "approved_version": "C-316.r1",
+   "apply_text": "for adult women, the relied-upon view of three of the four schools (Mālikī, Shāfiʿī, Ḥanbalī) allows it; among the four schools only the Ḥanafīs reject it. Outside those relied-upon views, the other report from Aḥmad (chosen by Abū Bakr ʿAbd al-ʿAzīz, and by Ibn Taymiyya), al-Awzāʿī, al-Thawrī, Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir also require her consent (al-Mughnī 7/40).",
+   "original_proposal": "**C-316** · severity 2 · consistency · Note rd-forced-marriage (s14), last sentence  \n*Items: I3636*\n\n- **Problem:** 'For adult women only the Ḥanafīs and Ibn Taymiyya reject it' contradicts the note's own first paragraph and the cited page, al-Mughnī 7/40 (https://shamela.ws/book/8463/2850): والثانية، ليس له ذلك، اختارها أبو بكر. وهو مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر.\n- **Now:** for adult women only the Ḥanafīs and Ibn Taymiyya reject it.\n- **Proposed:** for adult women, among the four schools only the Ḥanafīs reject it, along with a report from Aḥmad (chosen by Abū Bakr and Ibn Taymiyya), al-Awzāʿī, al-Thawrī, Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir.",
+   "evidence": [
+    {
+     "text": "al-Mughni 7/40: «والثانية، ليس له ذلك، اختارها أبو بكر. وهو مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر»",
+     "url": "https://shamela.ws/book/8463/2850"
+    },
+    {
+     "text": "al-Sharh al-kabir 2/222: «جبر البكر، ولو عانسا هو المشهور»",
+     "url": "https://shamela.ws/book/21604/772"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0878",
+   "approved_version": "M-0878",
+   "apply_text": "'وعليه جماهير الأصحاب' = 'and the great majority of the school's authorities hold it'; 'most' is fine. 'مطلقا' = 'without qualification' is right.",
+   "original_proposal": "**M-0878** (I3625, translation): 'وعليه جماهير الأصحاب' = 'and the great majority of the school's authorities hold it'; 'most' is fine. 'مطلقا' = 'without qualification' is right.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0879",
+   "approved_version": "M-0879.r2",
+   "apply_text": "Lead line: 'In the relied-upon (mu'tamad) view of three of the four schools, the father may marry off his adult virgin daughter without her consent.'\n- Maliki: Khalil's matn as explained by al-Dardir: the father compels «(البكر، ولو عانسا) بلغت ستين سنة أو أكثر» ('the virgin, even a spinster who has reached sixty or more'); al-Dasuqi: «وما ذكره من جبر البكر، ولو عانسا هو المشهور» ('compelling the virgin, even a spinster, is the mashhur view'). al-Sharh al-kabir with Hashiyat al-Dasuqi 2/222.\n- Shafi'i: al-Nawawi, Minhaj al-talibin p.206: «وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ويستحب استئذانها» ('the father may marry off the virgin, young or adult, without her permission; asking her is recommended').\n- Hanbali: al-Mardawi, al-Insaf 8/55: «البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب» ('the adult virgin: he may compel her too, by the sound view of the school').\n- Hanafi: requires the adult woman's consent.\nThen the dissent: 'Against it stand the Hanafis, a second report from Ahmad (chosen by Abu Bakr 'Abd al-'Aziz and Ibn Taymiyya; al-Fa'iq calls it al-asahh), and early jurists Ibn Qudama names: al-Awza'i, al-Thawri, Abu 'Ubayd, Abu Thawr, Ibn al-Mundhir (al-Mughni 7/40). Their proof is a hadith in both Sahihs: «لا تنكح الأيم حتى تستأمر، ولا تنكح البكر حتى تستأذن».' Last line becomes: 'for adult virgins, three schools in their relied-upon view allow it; the Hanafis and a minority within the others reject it.'",
+   "original_proposal": "**M-0879** (I3626, application): Ibn Qudāma's list for the consent view also has Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir (7/40); al-Inṣāf adds that al-Fāʾiq calls it 'الأصح' and al-Zarkashī 'أظهر'. The minority view inside the school has weighty backers.",
+   "evidence": [
+    {
+     "text": "Maliki: al-Sharh al-kabir and Hashiyat al-Dasuqi 2/222",
+     "url": "https://shamela.ws/book/21604/772"
+    },
+    {
+     "text": "Shafi'i: Minhaj al-talibin p.206",
+     "url": "https://shamela.ws/book/12096/233"
+    },
+    {
+     "text": "Hanbali: al-Insaf 8/55",
+     "url": "https://shamela.ws/book/21609/3598"
+    },
+    {
+     "text": "Dissent list: al-Mughni 7/40",
+     "url": "https://shamela.ws/book/8463/2850"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0880",
+   "approved_version": "M-0880.r1",
+   "apply_text": "(the father; for the Shafi'is also the grandfather when there is no father: al-Nawawi, Minhaj al-talibin p. 206, «وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ... والجد كالأب عند عدمه», 'the father may marry off a virgin, minor or adult, without her consent ... and the grandfather is like the father when there is none')",
+   "original_proposal": "**M-0880** (I3630, lexicon): Ijbār as the guardian's power is a fiqh term (Ibn al-Mundhir's consensus on the father marrying off a minor virgin, al-Mughnī 7/40). 'For some also the grandfather' (the Shāfiʿī view) is not on the cited pages.",
+   "evidence": [
+    {
+     "text": "al-Nawawi, Minhaj al-talibin p. 206",
+     "url": "https://shamela.ws/book/12096/233"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0881",
+   "approved_version": "M-0881",
+   "apply_text": "'كيف يصح ذلك والله تعالى يقول ...' = 'how can that be valid, when God says ...' (يصح = be valid/sound; in fiqh usage of a contract 'valid'). The question continues with Q 4:1 and a hadith on women; 'how can that be right' is acceptable.",
+   "original_proposal": "**M-0881** (I3635, translation): 'كيف يصح ذلك والله تعالى يقول ...' = 'how can that be valid, when God says ...' (يصح = be valid/sound; in fiqh usage of a contract 'valid'). The question continues with Q 4:1 and a hadith on women; 'how can that be right' is acceptable.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

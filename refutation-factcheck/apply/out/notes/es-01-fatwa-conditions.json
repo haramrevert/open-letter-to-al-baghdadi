@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "es-01-fatwa-conditions",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 1: the rule against partial citation, broken by the letter itself",
+  "en": [
+   "strict subjective and objective prerequisites"
+  ],
+  "ar": [
+   "لا يجوز في الإسلام الإفتاء"
+  ],
+  "body": "<p><b>Contradicted by the letter's own body. The Arabic sets the mujtahid's bar, the strict end of a real uṣūl position, and the letter then quotes its own authorities in part, the same fault this point forbids for scripture; in §24 it commits it with scripture itself.</b></p><p>The strict form is real. The Ḥanafī Ibn al-Humām, <a class=\"bk\" href=\"https://shamela.ws/book/21744/3352\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 7/256</a>: <span lang=ar dir=rtl>وقد استقر رأي الأصوليين على أن المفتي هو المجتهد</span> ('the uṣūl scholars have settled that the mufti is the mujtahid'). The schools' practice is lighter. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/2186/43\" target=\"_blank\" rel=\"noopener\"><i>al-Majmūʿ</i> 1/44</a>, adopting Ibn al-Ṣalāḥ's grades, accepts a mufti who knows, transmits and understands his school in clear and hard cases but is weak in arguing its proofs: <span lang=ar dir=rtl>فهذا يعتمد نقله وفتواه به</span> ('his transmission and his fatwa by it are relied on'). Neither summary says that the schools differ.</p><p>The second rule, to look at 'everything that the Qur'an and Hadith teach', is the one the letter breaks. It quotes al-Juwaynī's list of the mufti's sciences and leaves out his lighter chosen view and his <span lang=ar dir=rtl>لا يشترط أن يكون غواصا في بحور اللغة</span> ('he need not be a diver in the seas of language'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> ¶1484, 1491-1492</a>. It cites al-Ghazālī, <a class=\"bk\" href=\"https://shamela.ws/book/5459/340\" target=\"_blank\" rel=\"noopener\"><i>al-Mustaṣfā</i> p. 342</a>, from a chapter that argues for lowering the bar. In §24 it settles emigration with one hadith and leaves out the rest. Both scholars are quoted accurately but stripped of their context.</p><p>On the Arabic «شروط الاجتهاد» against the English 'learning requirements', see the note on that wording. See also the notes on §1.</p><p><b>Mohammed's own record.</b> Here it supports the letter. A man with a head wound was told by his companions that he had no concession to use dust in place of washing; he washed and died, and Mohammed said: <span lang=ar dir=rtl>قَتَلوهُ قَتَلَهُمُ اللهُ، ألا سألوا إذْ لم يَعلَموا</span> ('they killed him, may God kill them! Why did they not ask, when they did not know?'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/382\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 336</a>. Al-Arnaʾūṭ, the editor, grades that route weak: <span lang=ar dir=rtl>إسناده ضعيف ... والمحفوظ حديث عطاء عن ابن عباس</span> ('its chain is weak ... the preserved version is ʿAṭāʾ's from Ibn ʿAbbās'); Abū Dāwūd himself is silent. He grades Ibn ʿAbbās's version, <a class=\"bk\" href=\"https://shamela.ws/book/117359/383\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 337</a>, a good hadith on a broken chain, and adds that Ibn Ḥibbān, Ibn Khuzayma and al-Ḥākim graded another route (al-Walīd ibn ʿUbayd Allāh) sound. Muʿādh's 'I will use my own judgement', which the jurists use for the qualified mufti, has a weak chain: al-Tirmidhī finds it not connected (<a class=\"bk\" href=\"https://shamela.ws/book/1435/2299\" target=\"_blank\" rel=\"noopener\">no. 1328</a>) and al-Arnaʾūṭ grades it weak (<a class=\"bk\" href=\"https://shamela.ws/book/117359/3026\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 3592</a>), though he notes that several scholars accepted it, among them al-Juwaynī, al-Khaṭīb, Ibn Taymiyya, Ibn Kathīr and Ibn al-Qayyim.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/21744/3352\">Ibn al-Humām, Fatḥ al-qadīr 7/256</a>",
+   "<a href=\"https://shamela.ws/book/2186/43\">al-Nawawī, al-Majmūʿ 1/44</a>",
+   "<a href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\">al-Juwaynī, al-Burhān ¶1484, 1491-1492</a>",
+   "<a href=\"https://shamela.ws/book/5459/340\">al-Ghazālī, al-Mustaṣfā pp. 342-345</a>",
+   "<a href=\"https://shamela.ws/book/117359/382\">Abū Dāwūd nos. 336-337, ed. al-Arnaʾūṭ</a>",
+   "<a href=\"https://shamela.ws/book/117359/3026\">Abū Dāwūd no. 3592, ed. al-Arnaʾūṭ</a>",
+   "<a href=\"https://shamela.ws/book/1435/2299\">al-Tirmidhī no. 1328</a>"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 1; executive-summary/review-executive-summary.md, point 1",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Broken by the letter's own body in both versions",
+  "basis": "The Arabic states the same rule against partial citation («ولا يجوز الاقتباس من آية ... دون اعتبار جميع النصوص»), and both bodies quote al-Juwaynī and al-Ghazālī without their qualifications.",
+  "redline": []
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "note": {
+  "id": "sira-caravan-raids",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Who struck first: Nakhla and the Badr caravan",
+  "en": [
+   "Thus, jihad is tied to safety, freedom of religion, having been wronged, and eviction from one’s land."
+  ],
+  "ar": [
+   "فالجهاد مرتبط بالأمن"
+  ],
+  "body": "<p><b>The letter moves from persecution in Mecca to 'no offensive jihad' and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started.</b> Nakhla, <a class=\"bk\" href=\"https://shamela.ws/book/23833/626\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 1/603–605</a>: <span lang=ar dir=rtl>فِي آخِرِ يَوْمٍ مِنْ رَجَبٍ ... وَأَجْمَعُوا عَلَى قَتْلِ مَنْ قَدَرُوا عَلَيْهِ مِنْهُمْ، وَأَخْذِ مَا مَعَهُمْ</span> ('the last day of Rajab [a sacred month] ... they agreed to kill whomever of them they could and take what they had'). Ibn Hishām: <span lang=ar dir=rtl>وَهِيَ أَوَّلُ غَنِيمَةٍ غَنِمَهَا الْمُسْلِمُونَ. وَعَمْرُو بْنُ الْحَضْرَمِيِّ أَوَّلُ مَنْ قَتَلَهُ الْمُسْلِمُونَ</span> ('this was the first booty the Muslims took, and ʿAmr ibn al-Ḥaḍramī was the first man the Muslims killed'). Chain: a <i>mursal</i> of ʿUrwa.</p><p>Badr began as a caravan interception. Kaʿb ibn Mālik, <a class=\"bk\" href=\"https://shamela.ws/book/735/6004\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3951 (al-Bughā 3735)</a>: <span lang=ar dir=rtl>إِنَّمَا خَرَجَ رَسُولُ اللَّهِ ﷺ يُرِيدُ عِيرَ قُرَيْشٍ</span> ('the messenger of God only went out intending the Quraysh caravan'). And <a class=\"bk\" href=\"https://shamela.ws/book/735/4088\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2541 (al-Bughā 2403)</a>: he <span lang=ar dir=rtl>أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ</span> ('raided Banū al-Muṣṭaliq while they were unaware').</p><p>Best defence: Quraysh had expelled the Muslims, so this continued an existing war. Inside the tradition that holds, but it is not what the letter tells its reader.</p>",
+  "sources": [
+   "Ibn Hishām 1/603–605, 1/607 (shamela.ws/book/23833/626-630)",
+   "al-Bukhārī no. 3951 (al-Bughā 3735) (shamela.ws/book/735/6004)",
+   "al-Bukhārī no. 2541 (al-Bughā 2403) (shamela.ws/book/735/4088)"
+  ],
+  "report": "Audit Part C, Finding 3(b) and Finding 1(e)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic draws the same conclusion (فالجهاد مرتبط بالأمن ...) and omits the same raids.",
+  "verdict_line": "Omitted in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-206",
+   "approved_version": "C-206",
+   "apply_text": "· severity 2 · symmetry · note 95 (sira-caravan-raids), first paragraph  \n*Items: I2117*\n\n- **Problem:** The note charges the letter with omission but omits the same pages' context. Mohammed's written order was reconnaissance: «فترصد بها قريشا وتعلم لنا من أخبارهم» (Ibn Hishām 1/602, https://shamela.ws/book/23833/625). On their return he rebuked the raiders, «ما أمرتكم بقتال في الشهر الحرام», held the caravan and the two captives and refused to take anything (1/603, https://shamela.ws/book/23833/626); he took it only after 2:217 came down (1/604, https://shamela.ws/book/23833/627). Severity 3 lowered to 2: the facts quoted are right; the framing is selective.\n- **Now:** The letter moves from persecution in Mecca to 'no offensive jihad' and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started.\n- **Proposed:** The letter moves from persecution in Mecca to 'no offensive jihad' and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started. Mohammed's written order was only to watch Quraysh and bring news (فترصد بها قريشا وتعلم لنا من أخبارهم); on their return he rebuked the raiders, ما أمرتكم بقتال في الشهر الحرام ('I did not order you to fight in the sacred month'), and held the booty, then took it and ransomed the captives after 2:217 came down (Ibn Hishām 1/602-604).",
+   "original_proposal": "**C-206** · severity 2 · symmetry · note 95 (sira-caravan-raids), first paragraph  \n*Items: I2117*\n\n- **Problem:** The note charges the letter with omission but omits the same pages' context. Mohammed's written order was reconnaissance: «فترصد بها قريشا وتعلم لنا من أخبارهم» (Ibn Hishām 1/602, https://shamela.ws/book/23833/625). On their return he rebuked the raiders, «ما أمرتكم بقتال في الشهر الحرام», held the caravan and the two captives and refused to take anything (1/603, https://shamela.ws/book/23833/626); he took it only after 2:217 came down (1/604, https://shamela.ws/book/23833/627). Severity 3 lowered to 2: the facts quoted are right; the framing is selective.\n- **Now:** The letter moves from persecution in Mecca to 'no offensive jihad' and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started.\n- **Proposed:** The letter moves from persecution in Mecca to 'no offensive jihad' and leaves out that the first killing, first captives and first booty were taken by Muslims in a raid they started. Mohammed's written order was only to watch Quraysh and bring news (فترصد بها قريشا وتعلم لنا من أخبارهم); on their return he rebuked the raiders, ما أمرتكم بقتال في الشهر الحرام ('I did not order you to fight in the sacred month'), and held the booty, then took it and ransomed the captives after 2:217 came down (Ibn Hishām 1/602-604).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-207",
+   "approved_version": "C-207.r1",
+   "apply_text": "('the messenger of God only went out intending the Quraysh caravan'; Ibn Hajar glosses: أي ولم يرد القتال, 'that is, he did not intend battle', Fath al-Bari 7/286; the aim was still to seize Quraysh's caravan, a move the Muslims began).",
+   "original_proposal": "**C-207** · severity 1 · application · note 95 (sira-caravan-raids), second paragraph  \n*Items: I2122*\n\n- **Problem:** Ibn Ḥajar glosses Kaʿb's sentence «إنما خرج النبي ﷺ يريد عير قريش» as «أي ولم يرد القتال» and «على غير ميعاد أي ولا إرادة قتال» (Fatḥ al-Bārī 7/286, https://shamela.ws/book/1673/4114). Seizing a caravan is still a first move, but the reader should not take 'Badr began as a caravan interception' as a planned battle.\n- **Now:** ('the messenger of God only went out intending the Quraysh caravan').\n- **Proposed:** ('the messenger of God only went out intending the Quraysh caravan'; Ibn Ḥajar: أي ولم يرد القتال, 'that is, he did not intend battle', Fatḥ al-Bārī 7/286).",
+   "evidence": [
+    {
+     "text": "Fath 7/286: «إنما خرج النبي يريد عير قريش أي ولم يرد القتال ... على غير ميعاد أي ولا إرادة قتال»",
+     "url": "https://shamela.ws/book/1673/4114"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-208",
+   "approved_version": "C-208.r1",
+   "apply_text": "And al-Bukhari no. 2541 (al-Bugha 2403), Ibn ʿUmar's report via Nafiʿ, who was in the army: he أغار على بني المصطلق وهم غارون، وأنعامهم تسقى على الماء ('raided Banu al-Mustaliq while they were unaware, and their herds were being watered'). | Best defence: Quraysh had expelled the Muslims, so this continued an existing war; and for Banu al-Mustaliq, Ibn Ishaq's report that «بلغ رسول الله صلى الله عليه وسلم أن بني المصطلق يجمعون له» ('Mohammed heard that Banu al-Mustaliq were gathering against him', Ibn Hisham 2/290). Answer: that report is a mursal from three Successors (ʿAsim b. ʿUmar b. Qatada, ʿAbd Allah b. Abi Bakr, Muhammad b. Yahya b. Habban); it has the two sides advancing on each other (فتزاحف الناس), which contradicts the sound report's وهم غارون; and at most it is a claimed threat: a raid launched on a claimed threat is still an attack the Muslims began (see note 14). Add source: Ibn Hisham 2/290 (shamela.ws/book/23833/1027).",
+   "original_proposal": "**C-208** · severity 2 · application · note 95 (sira-caravan-raids), second and third paragraphs  \n*Items: I2123*\n\n- **Problem:** al-Bukhārī 2541 is Nāfiʿ writing to Ibn ʿAwn, from Ibn ʿUmar who was in the army (al-Bughā 2403, https://shamela.ws/book/735/4088). The note's 'best defence' covers only Quraysh. For Banū al-Muṣṭaliq Ibn Isḥāq gives a reason: «بلغ رسول الله صلى الله عليه وسلم أن بني المصطلق يجمعون له» (Ibn Hishām 2/290, https://shamela.ws/book/23833/1027). Checked on the page, so Agent 3's 'after checking on a PC' is no longer needed.\n- **Now:** And al-Bukhārī no. 2541 (al-Bughā 2403): he أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ ('raided Banū al-Muṣṭaliq while they were unaware'). | Best defence: Quraysh had expelled the Muslims, so this continued an existing war.\n- **Proposed:** And al-Bukhārī no. 2541 (al-Bughā 2403), Ibn ʿUmar's report via Nāfiʿ: he أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ ('raided Banū al-Muṣṭaliq while they were unaware'). | Best defence: Quraysh had expelled the Muslims, so this continued an existing war; and Ibn Isḥāq says Mohammed had heard that Banū al-Muṣṭaliq were gathering against him (بلغ رسول الله صلى الله عليه وسلم أن بني المصطلق يجمعون له, Ibn Hishām 2/290). Add source: Ibn Hishām 2/290 (shamela.ws/book/23833/1027).",
+   "evidence": [
+    {
+     "text": "al-Bukhari (al-Bugha) 2403: «إن النبي أغار على بني المصطلق وهم غارون، وأنعامهم تسقى على الماء ... حدثني به عبد الله بن عمر، وكان في ذلك الجيش»",
+     "url": "https://shamela.ws/book/735/4088"
+    },
+    {
+     "text": "Ibn Hisham 2/290: «فحدثني عاصم بن عمر بن قتادة وعبد الله بن أبي بكر، ومحمد بن يحيى بن حبان ... قالوا: بلغ رسول الله أن بني المصطلق يجمعون له ... فتزاحف الناس»",
+     "url": "https://shamela.ws/book/23833/1027"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0497",
+   "approved_version": "M-0497",
+   "apply_text": "'no offensive jihad' drops the letter's qualifier 'aggressive ... just because people have different religions or opinions'.",
+   "original_proposal": "**M-0497** (I2116, application): 'no offensive jihad' drops the letter's qualifier 'aggressive ... just because people have different religions or opinions'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0498",
+   "approved_version": "M-0498",
+   "apply_text": "This sentence is Ibn Hishām's own addition on 1/605 (https://shamela.ws/book/23833/628); body links 1/603.",
+   "original_proposal": "**M-0498** (I2119, link): This sentence is Ibn Hishām's own addition on 1/605 (https://shamela.ws/book/23833/628); body links 1/603.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0499",
+   "approved_version": "M-0499",
+   "apply_text": "'626-630' is not a single URL.",
+   "original_proposal": "**M-0499** (I2126, link): '626-630' is not a single URL.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

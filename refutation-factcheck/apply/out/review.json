@@ -1,0 +1,107 @@
+[
+ {
+  "where": "mp-s22-dilemma (new note, §22 'you face one of two conclusions')",
+  "severity": 2,
+  "problem": "The closing sentence says the letter's conclusion against ISIS 'can still stand on another ground' (the electors must be recognised notables). That covers the election route only. It leaves out the conquest route, where under K-01.r2 (and the owner's ruling) the 2014 pledge was binding on every Muslim while al-Baghdadi held shawka. Read alone, the note implies his caliphate fails outright, which goes against K-01.r2 and the appendix and rec-holds-caliphate wording.",
+  "evidence": "New body: 'Its conclusion against ISIS can still stand on another ground: in the classical theory the electors are the recognised notables of the Muslims, not a militia's own council'. K-01.r2: 'On the conquest route ... his imamate was binding on every Muslim, not only those inside his territory ... On the election route the conditions are still disputed.'",
+  "fix": "Limit the sentence to the election route and add the conquest route, e.g. 'On the election route its conclusion can still stand on another ground (the electors are the recognised notables ...), though that is disputed; on the conquest route the classical books made the 2014 pledge binding on every Muslim while he held power (see {{note:rec-holds-caliphate}}).'"
+ },
+ {
+  "where": "rd-heads-displayed (C-327.r1), 'Net' paragraph against B(4) and F(1)",
+  "severity": 2,
+  "problem": "'Net: with chains, Companions both carried heads (... Ibn al-Zubayr)' counts the Ibn al-Zubayr report as chained. It is al-Zuhrī's statement in Saʿīd b. Manṣūr no. 2651, which the same note (F1) describes as a later Successor's word that Maʿmar took from an unnamed man (صاحب لي). This breaks rule 1 (weigh athar by their chain). The wording comes from the approved C-327.r1 text; it was applied faithfully, but the text contradicts itself.",
+  "evidence": "Saʿīd b. Manṣūr no. 2651 (https://shamela.ws/book/13122/2715): «عن معمر، قال: حدثني صاحب لي، عن الزهري قال: ... وأول من حملت إليه الرءوس عبد الله بن الزبير». The note's own F(1) says this.",
+  "fix": "In 'Net', drop Ibn al-Zubayr from the 'with chains' list, or add '(Ibn al-Zubayr only through al-Zuhrī via an unnamed man)'."
+ },
+ {
+  "where": "es-06-innocent (C-041.r1), night-raid paragraph",
+  "severity": 2,
+  "problem": "'Muslim's very first chapter on jihad is «باب جواز الإغارة ...»' credits the chapter title to Muslim. The bāb headings of Ṣaḥīḥ Muslim were not written by Muslim; in the linked edition (shamela 1727) they are later headings (al-Nawawī's tradition). Rule 9 requires each quote to be credited to its real speaker. The wording is in the approved C-041.r1 text, so the application is faithful.",
+  "evidence": "New body: 'Muslim's very first chapter on jihad is باب جواز الإغارة على الكفار ...'; link https://shamela.ws/book/1727/4459.",
+  "fix": "'The first chapter on jihad in Ṣaḥīḥ Muslim, as headed in the standard edition (the headings are later, not Muslim's own), is ...'."
+ },
+ {
+  "where": "rec-holds-evil (M-0154.r1)",
+  "severity": 1,
+  "problem": "The approved sentence was added, but the same Arabic clause and translation had already been inserted one sentence earlier, so the note now prints «وإلى الفاعلين لهما من عباده فعلا واكتسابا» twice in a row.",
+  "evidence": "'... فهما مضافان إليه ... وإلى الفاعلين لهما من عباده فعلا واكتسابا (\"... and to the servants who do them as doing and acquiring\"). The same passage keeps the human as doer: «وإلى الفاعلين لهما من عباده فعلا واكتسابا» (\"and to the servants who do them as doing and acquiring\").'",
+  "fix": "Keep the full quote and replace the repeat with 'The last clause keeps the human as doer.'"
+ },
+ {
+  "where": "rd-q4-66-hypocrites (C-374, log 'conflict')",
+  "severity": 1,
+  "problem": "Besides the approved C-374.r4 and r1, the writer also added the C-374.r2 oath fatwa (islamweb 202420). In approved-before.md, r2 has 'decision: None'. The writer justified it by the owner's chat ruling on citizenship. The material is consistent with that ruling, but no approved version asked for it.",
+  "evidence": "out/notes/rd-q4-66-hypocrites.log.json C-374: 'Also included the r2 oath fatwa (islamweb 202420, verified) because the owner's 21 Dec ruling and C-368.r1 point to it; r3 ... left out'.",
+  "fix": "Owner to confirm that the r2 paragraph stays, or remove it."
+ },
+ {
+  "where": "mp-s21-takfir-rule (new note)",
+  "severity": 1,
+  "problem": "'The premise is also ISIS's own: its takfīr of the rulers rests on the same rule' is a factual claim about ISIS doctrine with no source, and the next sentence says the point 'needs no outside source'.",
+  "evidence": "New body, last paragraph.",
+  "fix": "Source it to an ISIS text, or cut the sentence and keep the consistency argument."
+ },
+ {
+  "where": "mp-intro-other-media (new note)",
+  "severity": 1,
+  "problem": "'both were in ISIS's own published speech, which the letter does not cite' is asserted without a source.",
+  "evidence": "New body, second paragraph; the Sources line cites only the letter.",
+  "fix": "Add the source for al-Baghdadi's speech or al-ʿAdnānī's statement, or soften the claim to 'both are reported from ISIS's own speeches'."
+ },
+ {
+  "where": "cmp-s12-sabaya (C-292.r1), Ibn Taymiyya quote",
+  "severity": 1,
+  "problem": "The quote reads «ووطئوهن»; the linked page has «ووطئوهم». The correction is probably right, but it is silent.",
+  "evidence": "https://shamela.ws/book/7289/15602: «الصحابة سبوا العربيات والوثنيات ووطئوهم».",
+  "fix": "Print it as on the page with [كذا], or mark the emendation."
+ },
+ {
+  "where": "cmp-s12-sabaya (C-292.r1), Aḥmad's «لا أدري، أكانوا أسلموا أم لا»",
+  "severity": 1,
+  "problem": "The words are Aḥmad's answer as reported by Ibn al-Qayyim (from Muḥammad b. al-Ḥakam). They end a paragraph with no link and no named reporter; the page (Tahdhīb Sunan Abī Dāwūd 1/478) is linked only in the next paragraph.",
+  "evidence": "https://shamela.ws/book/201/529: «وسأل محمد بن الحكم أحمد عن ذلك، فقال: لا أدري, أكانوا أسلموا أم لا».",
+  "fix": "'Aḥmad, asked by Muḥammad b. al-Ḥakam (Ibn al-Qayyim reports), said ... ([Tahdhīb 1/478](https://shamela.ws/book/201/529)).'"
+ },
+ {
+  "where": "es-21-rebellion (C-129.r1); aud-f5-quietism-accurate (C-122.r1, Faḍl Murād); es-06-innocent (Ibn Ḥajar «وهي مدرجة»)",
+  "severity": 1,
+  "problem": "Rule 7 gaps inside approved texts: 'its connected support is Abū Dāwūd no. 4244' has no link; Faḍl Murād's quote (modern, 1/203) has no link; Ibn Ḥajar's mudraj remark has no page.",
+  "evidence": "New bodies of these notes.",
+  "fix": "Add the page links (Abū Dāwūd: shamela 117359; Fatḥ al-bārī page for the mudraj remark), or mark Faḍl Murād as 'print only, no online copy'."
+ },
+ {
+  "where": "cmp_glossary.json, jizya entry",
+  "severity": 1,
+  "problem": "The entry still renders saghirun as 'abased'. The owner's ruling and rule 6 ask for 'humiliated'. The saghirun entry itself was fixed ('abased, humiliated').",
+  "evidence": "jizya def: 'paid \"while they are saghirun\", abased in the gloss of the lexicons and of al-Tabari'.",
+  "fix": "'... saghirun, \"humiliated\" (abased) in the gloss of the lexicons ...'."
+ },
+ {
+  "where": "late-onrecord-s21-syria and aud-f5-quietism-accurate",
+  "severity": 1,
+  "problem": "The same signatory is spelled two ways: 'al-Yacoubi' (no. 123, after M-0949) and 'al-Yaqoubi' (note 39, appendices).",
+  "evidence": "late-onrecord-s21-syria: 'Muhammad al-Yacoubi (no. 123)'; aud-f5-quietism-accurate: 'Muhammad al-Yaqoubi'.",
+  "fix": "Use one spelling, and give the letter's spelling once in brackets."
+ },
+ {
+  "where": "es-22-caliphate, cmp-s22-umar-taghirra (تغرة)",
+  "severity": 1,
+  "problem": "BRIEF rule 10 says taghrir means 'to deceive' (al-Azharī), but the page follows the later approved M-1000.r1: al-Azharī via Lisān 5/13, 'when you throw him into danger'. The page is consistent with M-1000.r1. This is flagged only because rule 10 and M-1000.r1 disagree.",
+  "evidence": "Lisān 5/13 (https://shamela.ws/book/1687/2597): «التغرة مصدر غررته إذا ألقيته في الغرر».",
+  "fix": "No change unless the owner wants rule 10's 'deceive' sense noted. Update BRIEF rule 10 to match M-1000.r1."
+ },
+ {
+  "where": "K-01.r2, 'Death of Jahiliyya assessment point 5'",
+  "severity": 2,
+  "problem": "Still open. Phase 2B skipped it because the assessment is not in source/ (it is in another artifact). K-01.r2 asks for it to be corrected to match.",
+  "evidence": "phase2B.log.json: 'K-01.r2 Death of Jahiliyya assessment point 5 skipped'.",
+  "fix": "Apply K-01.r2's wording in the artifact that holds that assessment."
+ },
+ {
+  "where": "Skipped items M-0419, M-0030, M-0663, M-0583",
+  "severity": 1,
+  "problem": "Still open. They need hosts that are blocked here (Al Jazeera, news sites) or a page nobody located. Each is logged as skipped with its reason, and the page text was left as it was.",
+  "evidence": "out/notes/*.log.json; phase2B.log.json phase1-issues entries.",
+  "fix": "Check them from the PC (pc-check-list.md)."
+ }
+]

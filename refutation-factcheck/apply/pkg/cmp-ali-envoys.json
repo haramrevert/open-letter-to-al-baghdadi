@@ -1,0 +1,37 @@
+{
+ "note": {
+  "id": "cmp-ali-envoys",
+  "cat": "diff",
+  "severity": 2,
+  "section": "ali",
+  "title": "Arabic calls the kidnapped journalists \"envoys sent\" to ISIS",
+  "en": [
+   "indeed the ‘Islamic State’ slaughtered them by the hundreds. They also killed journalists."
+  ],
+  "ar": [
+   "أو بحرمة عهد الرسل الموفدين إليها كالصحفيين"
+  ],
+  "body": "<p>Each version says something the other does not. The Arabic says ISIS did not honour <span lang=ar dir=rtl>حرمة عهد الرسل الموفدين إليها كالصحفيين</span>, \"the sanctity owed to envoys <i>sent to it</i>, such as journalists\". The journalists were not sent to ISIS; Foley and Sotloff were kidnapped. The phrasing is made to fit &sect;7's argument that journalists are envoys. The English drops it and says only \"they also killed journalists\".</p><p>The English, for its part, adds that ISIS \"slaughtered\" the Sha'etat \"by the hundreds\", a charge not in the Arabic appendix (though the body, &sect;8d, gives a figure for Sha'etat captives killed in both versions).</p>",
+  "sources": [
+   "Letter, appendix (AR p. 28)"
+  ],
+  "report": "Comparison T1 #38; Audit Part B, Part 1 (Appendix)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "basis": "The Arabic calls the kidnapped journalists الرسل الموفدين إليها ('envoys sent to it'), which is false; the English only says 'they also killed journalists'. The English 'by the hundreds' is not in the Arabic appendix but matches the body.",
+  "verdict_line": "Wrong in the Arabic only: the journalists were kidnapped, not sent",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-1090",
+   "approved_version": "M-1090",
+   "apply_text": "No source for the kidnapping facts (Foley, Nov 2012; Sotloff, Aug 2013).",
+   "original_proposal": "**M-1090** (I4507, link): No source for the kidnapping facts (Foley, Nov 2012; Sotloff, Aug 2013).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

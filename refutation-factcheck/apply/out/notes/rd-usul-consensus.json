@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-usul-consensus",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "'Universal consensus among all usul scholars': no source given",
+  "en": [
+   "with a universal consensus among all usul scholars"
+  ],
+  "ar": [
+   "وأجمعَ عليه علماء الأصول على بَكرة أبيهم"
+  ],
+  "body": "<p>The method described, reconciling texts where possible before preferring one, is what al-Shāfiʿī's <i>al-Risāla</i> teaches (Shākir ed. <a class=\"bk\" href=\"https://shamela.ws/book/8180/306\" target=\"_blank\" rel=\"noopener\">pp. 216–217</a>, <a class=\"bk\" href=\"https://shamela.ws/book/8180/430\" target=\"_blank\" rel=\"noopener\">341</a>–<a class=\"bk\" href=\"https://shamela.ws/book/8180/431\" target=\"_blank\" rel=\"noopener\">342</a>), and the audit found the substance defensible. The consensus formula is given without a source. The Arabic adds the idiom <span lang=ar dir=rtl>على بَكرة أبيهم</span>, 'all of them, to the last man', as <a class=\"bk\" href=\"https://shamela.ws/book/1687/2040\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 4/80</a> explains it: <span lang=ar dir=rtl>وجاؤوا عَلَى بَكْرَةِ أَبيهم إِذا جاؤوا جَمِيعًا عَلَى آخِرِهِمْ</span> ('they came on their father's young camel: when they came all together, to the last of them'). The English already says 'universal consensus among all usul scholars', so the two say much the same.</p><p><b>The order of the steps is not agreed.</b> The Ḥanafī <i>uṣūl</i> work shown here, Ibn al-Humām's <i>al-Taḥrīr</i> with Ibn Amīr Ḥājj's commentary, puts abrogation and preference before reconciliation. Ibn Amīr Ḥājj, commenting on Ibn al-Humām's <i>al-Taḥrīr</i>: <span lang=ar dir=rtl>(الترجيح) لأحدهما على الآخر بطريقه إن أمكن (ثم الجمع) بينهما إن أمكن إذا لم يمكن ترجيح أحدهما على الآخر</span> ('[the ruling is] preference of one over the other by its method if possible, then reconciliation if preference is not possible'), <a class=\"bk\" href=\"https://shamela.ws/book/21605/652\" target=\"_blank\" rel=\"noopener\"><i>al-Taqrīr wa-l-taḥbīr</i> 3/3</a>. The letter's 'or' fixes no order, so its method survives in this loose form; 'to the last man' does not.</p><p>A claim of consensus needs someone who reports it. The letter names no one here, and it uses similar consensus formulas for other claims that do not hold (see the notes on slavery and on the caliphate).</p>",
+  "sources": [
+   "Letter §1 (AR p. 6)",
+   "al-Shāfiʿī, al-Risāla (ed. Shākir) <a href=\"https://shamela.ws/book/8180/306\">pp. 216–217</a>, <a href=\"https://shamela.ws/book/8180/430\">p. 341</a>, <a href=\"https://shamela.ws/book/8180/431\">p. 342</a>",
+   "<a href=\"https://shamela.ws/book/21605/652\">Ibn Amīr Ḥājj, al-Taqrīr wa-l-taḥbīr 3/3 (Dār al-Kutub al-ʿIlmiyya)</a>",
+   "<a href=\"https://shamela.ws/book/1687/2040\">Ibn Manẓūr, Lisān al-ʿArab 4/80</a>"
+  ],
+  "report": "Audit Part D, inventory no. 13 and 'Arabic-only wording'",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Method accurate in both versions; 'consensus to the last man' overstated",
+  "basis": "Both versions claim consensus; the Arabic adds the idiom على بكرة أبيهم ('to the last man').",
+  "redline": []
+ }
+}

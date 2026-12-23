@@ -1,0 +1,118 @@
+{
+ "note": {
+  "id": "cmp-s8-greater-jihad",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Q 25:52: \"great jihad\" against unbelievers, not the ego",
+  "en": [
+   "struggle against them therewith with a great endeavour [lit. a great jihad]",
+   "‘Therewith’ in this verse refers to the Qur’an"
+  ],
+  "ar": [
+   "هنا إشارة إلى القرآن الكريم"
+  ],
+  "body": "<p>The gloss of the pronoun is right; the use of the verse is not. Both versions say <span lang=ar dir=rtl>به</span> (\"therewith\") refers to the Qur'an and then treat the verse as proof of the \"greater jihad\" against the ego. The object of the striving is <span lang=ar dir=rtl>هم</span>, \"them\", the unbelievers named in the same verse, and the verse says <span lang=ar dir=rtl>كبيرا</span> (\"great\"), not <span lang=ar dir=rtl>أكبر</span> (\"greater\").</p><p><a class=\"bk\" href=\"https://shamela.ws/book/43/11005\" target=\"_blank\" rel=\"noopener\">Al-Tabari</a>: <span lang=ar dir=rtl>ولكن جاهدهم بهذا القرآن جهادا كبيرا، حتى ينقادوا للإقرار بما فيه من فرائض الله، ويدينوا به ويذعنوا للعمل بجميعه طوعا وكرها</span> (\"strive against them with this Qur'an with a great striving, until they submit to its duties, take it as their religion and yield to acting on all of it, willingly or unwillingly\"). He also records Ibn Zayd, who read <span lang=ar dir=rtl>به</span> as Islam and identified the \"great jihad\" with the harshness verses 9:73 and 9:123: <span lang=ar dir=rtl>هذا الجهاد الكبير</span>. Nothing in al-Tabari connects the verse to the ego.</p><p>Best defence: with <span lang=ar dir=rtl>به</span> as the Qur'an (Ibn 'Abbas), the striving in this Meccan verse is preaching and argument rather than fighting. That reading is old and real, but it shows non-violent jihad against unbelievers, not jihad against the self.</p><p><b>The occasion confirms the outward reading.</b> al-Furqān is <span lang=ar dir=rtl>مكية كلها في قول الجمهور</span> (\"Meccan in its entirety according to the majority\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/4815\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 13/1</a>, and he rejects \"with the sword\" <span lang=ar dir=rtl>لأن السورة مكية نزلت قبل الأمر بالقتال</span> (\"because the sūra is Meccan, revealed before the command to fight\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/4872\" target=\"_blank\" rel=\"noopener\">13/58</a>. Ibn al-Qayyim: <span lang=ar dir=rtl>والجهاد فيها هو التبليغ، وجهاد الحجة</span> (\"the jihad in it is conveying the message and the jihad of argument\"), <a class=\"bk\" href=\"https://shamela.ws/book/21713/969\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 3/63</a>. Ibn Kathīr pairs it with 9:73, \"wage jihad on the unbelievers and the hypocrites and be harsh with them\" (<a class=\"bk\" href=\"https://shamela.ws/book/8473/3021\" target=\"_blank\" rel=\"noopener\">6/116</a>).</p><p>The concept the letter wants does have classical backers, from other texts: Ibn al-Qayyim makes jihad of the self the root (<i>aṣl</i>) of jihad against the outer enemy (<a class=\"bk\" href=\"https://shamela.ws/book/21713/912\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 3/6</a>), and Ibn al-Mubārak reads jihad of the self into 22:78 (Ibn al-Jawzī, <a class=\"bk\" href=\"https://shamela.ws/book/23619/1436\" target=\"_blank\" rel=\"noopener\"><i>Zād al-masīr</i> 3/253</a>). The letter picked the wrong proof-text for a defensible idea.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 19/280-281 (shamela.ws/book/43/11004, /11005)",
+   "al-Qurṭubī, al-Jāmiʿ 13/1, 13/58 (shamela.ws/book/20855)",
+   "Ibn al-Qayyim, Zād al-maʿād 3/6, 3/63 (shamela.ws/book/21713)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 6/116 (shamela.ws/book/8473)",
+   "Ibn al-Jawzī, Zād al-masīr 3/253 (shamela.ws/book/23619)",
+   "(<a href=\"https://shamela.ws/book/20855/4815\">al-Qurṭubī 13/1 | 13/58</a>, <a href=\"https://shamela.ws/book/20855/4872\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/21713/912\">Zād al-maʿād 3/6 | 3/63</a>, <a href=\"https://shamela.ws/book/21713/969\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/8473/3021\">Ibn Kathīr (Salāma) 6/116</a>)",
+   "(<a href=\"https://shamela.ws/book/23619/1436\">Zād al-masīr 3/253</a>)"
+  ],
+  "report": "Audit Part B, Part 2 #5",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic uses Q 25:52 the same way (هنا إشارة إلى القرآن الكريم as proof of the greater jihad).",
+  "verdict_line": "Misused in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0454",
+   "approved_version": "M-0454",
+   "apply_text": "«حتى ينقادوا للإقرار بما فيه من فرائض الله» = 'until they are brought to acknowledge the duties God laid down in it'; the page's 'until they submit to its duties' drops الإقرار (acknowledgment).",
+   "original_proposal": "**M-0454** (I1956, translation): «حتى ينقادوا للإقرار بما فيه من فرائض الله» = 'until they are brought to acknowledge the duties God laid down in it'; the page's 'until they submit to its duties' drops الإقرار (acknowledgment).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0455",
+   "approved_version": "M-0455",
+   "apply_text": "Zād al-masīr 3/252-253 (https://shamela.ws/book/23619/1436): Ibn al-Mubārak's 'jihad of the self' is the third of three views; the majority view is 'doing all acts of obedience' («فعل جميع الطاعات، هذا قول الأكثرين»), also a non-military reading.",
+   "original_proposal": "**M-0455** (I1971, application): Zād al-masīr 3/252-253 (https://shamela.ws/book/23619/1436): Ibn al-Mubārak's 'jihad of the self' is the third of three views; the majority view is 'doing all acts of obedience' («فعل جميع الطاعات، هذا قول الأكثرين»), also a non-military reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0456",
+   "approved_version": "M-0456",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0456** (I1976, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0457",
+   "approved_version": "M-0457",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0457** (I1977, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0458",
+   "approved_version": "M-0458",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0458** (I1978, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0459",
+   "approved_version": "M-0459",
+   "apply_text": "Sources line links book home only.",
+   "original_proposal": "**M-0459** (I1979, link): Sources line links book home only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0460",
+   "approved_version": "M-0460",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0460** (I1980, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0461",
+   "approved_version": "M-0461",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0461** (I1981, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0462",
+   "approved_version": "M-0462",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0462** (I1982, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0463",
+   "approved_version": "M-0463",
+   "apply_text": "Raw HTML shown as literal text in the Sources list.",
+   "original_proposal": "**M-0463** (I1983, link): Raw HTML shown as literal text in the Sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

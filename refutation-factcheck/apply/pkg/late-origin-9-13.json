@@ -1,0 +1,58 @@
+{
+ "note": {
+  "id": "late-origin-9-13",
+  "cat": "origin",
+  "severity": 3,
+  "section": "s10",
+  "title": "9:29 limited by 9:13: the letter's own splice of al-Manār",
+  "en": [
+   "As is clarified by a preceding verse in this Surah (chapter of the Qur’an), those intended by this verse are parties who pre-emptively attacked Muslims"
+  ],
+  "ar": [
+   "فالمقصود هنا هو من بدأ بمحاربة المسلمين"
+  ],
+  "body": "<p><b>The two halves of this argument come from Muḥammad ʿAbduh and Rashīd Riḍā (modern). Joining 9:13 to 9:29 appears first in the letter.</b></p><p>ʿAbduh ties the verses of Barāʾa to the covenant-breakers: <span lang=ar dir=rtl>وكذلك آيات سورة براءة نزلت في ناكثي العهد من المشركين</span> ('likewise the verses of Barāʾa came down about the polytheists who broke the covenant'), quoting 9:13, <a class=\"bk\" href=\"https://shamela.ws/book/12304/574\" target=\"_blank\" rel=\"noopener\"><i>al-Manār</i> 2/173</a>. Those are Arab polytheists. Riḍā glosses 9:29 separately, by Byzantine aggression: <span lang=ar dir=rtl>أي قاتلوا من ذكر عند وجود ما يقتضي وجوب القتال كالاعتداء عليكم أو على بلادكم</span> ('fight those mentioned when there is something that makes fighting obligatory, such as aggression against you or your lands'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4125\" target=\"_blank\" rel=\"noopener\">10/255</a>.</p><p>Riḍā admits the fiqh books say otherwise. He writes against <span lang=ar dir=rtl>من يظن أن هذا واجب في الإسلام بالإجماع لما يراه في بعض كتب الفقه</span> ('whoever thinks this is obligatory in Islam by consensus because of what he sees in some fiqh books'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4141\" target=\"_blank\" rel=\"noopener\">10/271</a>. The letter drops that admission and presents the restriction as the plain sense of the sūra. On 9:13 itself al-Ṭabarī reads Quraysh, not the People of the Book (see the note on fn. 41).</p>",
+  "sources": [
+   "ʿAbduh and Riḍā, Tafsīr al-Manār 2/173, 10/255, 10/271 (al-Hayʾa al-Miṣriyya ed.; OpenITI ShamAY0012304)"
+  ],
+  "report": "Where the claims come from §3; trace-jihad.md Claim 2",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: no earlier source found links 9:13 to 9:29",
+  "basis": "Arabic «فالمقصود هنا هو من بدأ بمحاربة المسلمين ... (التوبة، ٩: ١٣)» and the English 'parties who pre-emptively attacked Muslims' make the same inference.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-276",
+   "approved_version": "C-276",
+   "apply_text": "· severity 2 · application · note 147 (late-origin-9-13), second paragraph  \n*Items: I3147*\n\n- **Problem:** Same ʿAbduh passage (al-Manār 2/173, https://shamela.ws/book/12304/574) goes on to apply the self-defence reading to the Byzantine and Persian wars: «فالروم كانوا يعتدون على حدود البلاد العربية التي دخلت حوزة الإسلام ويؤذونهم ... وكان الفرس أشد إيذاء للمؤمنين». ʿAbduh is closer to the letter than 'Those are Arab polytheists' suggests.\n- **Now:** Those are Arab polytheists.\n- **Proposed:** Those are Arab polytheists, though ʿAbduh goes on to read the wars against Byzantium and Persia as self-defence too.",
+   "original_proposal": "**C-276** · severity 2 · application · note 147 (late-origin-9-13), second paragraph  \n*Items: I3147*\n\n- **Problem:** Same ʿAbduh passage (al-Manār 2/173, https://shamela.ws/book/12304/574) goes on to apply the self-defence reading to the Byzantine and Persian wars: «فالروم كانوا يعتدون على حدود البلاد العربية التي دخلت حوزة الإسلام ويؤذونهم ... وكان الفرس أشد إيذاء للمؤمنين». ʿAbduh is closer to the letter than 'Those are Arab polytheists' suggests.\n- **Now:** Those are Arab polytheists.\n- **Proposed:** Those are Arab polytheists, though ʿAbduh goes on to read the wars against Byzantium and Persia as self-defence too.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-277",
+   "approved_version": "C-277.r1",
+   "apply_text": "Riḍā sides with \"some scholars\" (بعض العلماء) who hold that starting war on the people of war for the jizya is not obligatory, \"against whoever thinks this is obligatory in Islam by consensus because of what he sees in some fiqh books\", and so grants that fiqh books state it. He writes against",
+   "original_proposal": "**C-277** · severity 2 · speaker · note 147 (late-origin-9-13), third paragraph  \n*Items: I3149*\n\n- **Problem:** Al-Manār 10/271 (https://shamela.ws/book/12304/4141): «ومع هذا يقول بعض العلماء: إنه لا يجب بدء الحربيين بالقتال لأجل الجزية ... خلافا لمن يظن أن هذا واجب في الإسلام بالإجماع لما يراه في بعض كتب الفقه». Riḍā reports 'some scholars'; the words are not in his own voice, so 'Riḍā admits' is not on the page. The substance (some fiqh books treat it as obligatory by consensus) is there.\n- **Now:** Riḍā admits the fiqh books say otherwise. He writes against\n- **Proposed:** Riḍā reports that \"some scholars\" (بعض العلماء) say otherwise than some fiqh books, writing against",
+   "evidence": [
+    {
+     "text": "al-Manār 10/271: «ومع هذا يقول بعض العلماء: إنه لا يجب بدء الحربيين بالقتال لأجل الجزية ... خلافا لمن يظن أن هذا واجب في الإسلام بالإجماع لما يراه في بعض كتب الفقه ... التي يحتج ببعضها هؤلاء القليلو الاطلاع»",
+     "url": "https://shamela.ws/book/12304/4141"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0745",
+   "approved_version": "M-0745",
+   "apply_text": "OpenITI id instead of page links.",
+   "original_proposal": "**M-0745** (I3154, link): OpenITI id instead of page links.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

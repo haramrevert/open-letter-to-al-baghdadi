@@ -1,0 +1,39 @@
+{
+ "note": {
+  "id": "ref-bukhari-4369-usama",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s9",
+  "title": "Usama hadith is Bukhari 4269, not 4369",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Maghazi, no. 4369"
+  ],
+  "ar": [
+   "رواها البخاري (٤٣٦٩) في كتاب المغازي"
+  ],
+  "body": "<p>Both versions give the wrong number for al-Bukhārī's report of Usāma ibn Zayd killing a man who had said 'there is no god but God'. In the standard (Fatḥ al-Bārī) numbering the Usāma report in Kitāb al-Maghāzī is <a class=\"bk\" href=\"https://shamela.ws/book/735/6330\" target=\"_blank\" rel=\"noopener\">no. 4269 (al-Bughā 4021)</a>: Mohammed sent them against al-Ḥuraqa, and Usāma speared a man after he had said <i>lā ilāha illā Allāh</i>. <a class=\"bk\" href=\"https://shamela.ws/book/735/6442\" target=\"_blank\" rel=\"noopener\">No. 4369 (al-Bughā 4111)</a> is the report on the delegation of ʿAbd al-Qays (Ibn ʿAbbās). Al-Bukhārī repeats the Usāma report at no. 6872 (al-Bughā 6478).</p><p>The Muslim reference in the same note (Kitāb al-Īmān, <a class=\"bk\" href=\"https://shamela.ws/book/1727/238\" target=\"_blank\" rel=\"noopener\">no. 96</a>) is correct. The slip is one digit, and the report is real and says what the letter says it does. ʿAbd al-Bāqī's footnote on Muslim 96 (modern editor) explains <span lang=ar dir=rtl>أفلا شققت عن قلبه</span> as meaning that Usāma was charged only to act on the outward and on what the tongue utters, which is the letter's reading (<a class=\"bk\" href=\"https://shamela.ws/book/1727/238\" target=\"_blank\" rel=\"noopener\">Muslim no. 96, note</a>).</p>",
+  "sources": [
+   "al-Bukhārī, Ṣaḥīḥ: <a href=\"https://shamela.ws/book/735/6330\">no. 4269 (al-Bughā 4021)</a>, <a href=\"https://shamela.ws/book/735/6442\">no. 4369 (al-Bughā 4111)</a>",
+   "<a href=\"https://shamela.ws/book/1727/238\">Muslim, Ṣaḥīḥ, no. 96 (ʿAbd al-Bāqī numbering)</a>"
+  ],
+  "report": "new: verified in hadith-api dataset (Fath al-Bari numbering)",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same number: رواها البخاري (٤٣٦٩) في كتاب المغازي.",
+  "verdict_line": "Wrong in both versions: al-Bukhārī 4269, not 4369",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "no. 4369",
+    "fix": "no. 4269"
+   },
+   {
+    "lang": "ar",
+    "strike": "٤٣٦٩",
+    "fix": "٤٢٦٩"
+   }
+  ]
+ }
+}

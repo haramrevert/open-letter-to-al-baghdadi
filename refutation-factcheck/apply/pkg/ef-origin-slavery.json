@@ -1,0 +1,113 @@
+{
+ "note": {
+  "id": "ef-origin-slavery",
+  "cat": "origin",
+  "severity": 3,
+  "section": "s12",
+  "title": "'Islam aims to abolish slavery': ʿAbduh, through al-Kawākibī, 1906",
+  "en": [
+   "No scholar of Islam disputes that one of Islam’s aims is to abolish slavery."
+  ],
+  "ar": [
+   "من أهداف الإسلام التي لا ينكرها أحد من العلماء القضاء على"
+  ],
+  "body": "<p><b>'The aim of the Sharia is to abolish slavery' is a modern view. Its first Arabic statement found is ʿAbduh's, as reported by al-Kawākibī (d. 1902) and printed in <i>al-Manār</i> in January 1906, and its own premises concede that Islam permitted slavery.</b></p><p>Al-Kawākibī puts the words in the mouth of <span lang=ar dir=rtl>لي صديق من علماء العرب المسلمين</span> ('a friend of mine among the Arab Muslim scholars'), and Riḍā, the editor, names him: <span lang=ar dir=rtl>لا يخفى على القارئ أنه يعني بهذا الصديق: الأستاذ الإمام</span> ('the reader will see that by this friend he means the Ustādh al-Imām', Riḍā's name for ʿAbduh), <a class=\"bk\" href=\"https://shamela.ws/book/6947/1715\" target=\"_blank\" rel=\"noopener\"><i>al-Manār</i> 8/841</a>, issue of 16 Dhū al-Qaʿda 1323 / 11 January 1906: <span lang=ar dir=rtl>إن الدين الإسلامي جوز الرق كسائر الأديان ولكن ... ضيق دائرة الرق جدًا بحيث يظهر بكل وضوح أن قصد الشريعة الإسلامية إبطال الرق أساسًا بالتدريج</span> ('the Islamic religion permitted slavery like the other religions, but ... narrowed its scope so much that it appears with full clarity that the aim of the Sharia is to abolish slavery at root, gradually'). The same passage keeps enslavement of prisoners of lawful war.</p><p>Al-Zuḥaylī, the nearest modern source, is more careful than the letter: Islam <span lang=ar dir=rtl>لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه</span> ('does not conflict with abolishing slavery; it urges it'), and he dates abolition by European treaties, from Vienna 1815 to Geneva 1956 (<a class=\"bk\" href=\"https://shamela.ws/book/384/1953\" target=\"_blank\" rel=\"noopener\">3/2020</a>). He also concedes <span lang=ar dir=rtl>والحكمة من الإبقاء على مشروعية الرق في النصوص الشرعية</span> ('the wisdom in keeping slavery lawful in the texts'), <a class=\"bk\" href=\"https://shamela.ws/book/384/5731\" target=\"_blank\" rel=\"noopener\">8/5916</a>. The letter's 'no scholar disputes' and 'forbidden by consensus' go beyond both; the letter's 'consensus' matches his treaty history, not an agreement of jurists.</p><p><b>Riḍā, who printed al-Kawākibī, states the aim with an exception the letter drops.</b> <span lang=ar dir=rtl>قد شرع الله تعالى لإبطال الرق طريقتين</span> ('God legislated two methods for abolishing slavery'), the first being that Islam forbade enslavement <span lang=ar dir=rtl>إلا استرقاق الأسرى والسبايا في الحرب</span> ('except the enslavement of captives and captive women in war'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4615\" target=\"_blank\" rel=\"noopener\"><i>Tafsīr al-Manār</i> 11/237</a>, excursus on 10:1-2. Ibn ʿĀshūr calls 90:13 a root of <span lang=ar dir=rtl>تشوف الشارع إلى الحرية</span> ('the Lawgiver's yearning for freedom', <a class=\"bk\" href=\"https://shamela.ws/book/9776/10778\" target=\"_blank\" rel=\"noopener\">30/358</a>), and on 47:4 says of enslavement <span lang=ar dir=rtl>وهو الأصل في الأسرى</span> ('it is the default ruling for captives', <a class=\"bk\" href=\"https://shamela.ws/book/9776/8906\" target=\"_blank\" rel=\"noopener\">26/81</a>).</p><p>The classical statement is the opposite of 'no scholar disputes'. Ibn al-Qayyim lists Mohammed's rulings on captives, killing, release, ransom and enslavement, and concludes: <span lang=ar dir=rtl>وهذه أحكام لم ينسخ منها شيء</span> ('these are rulings none of which has been abrogated'), and on Ibn ʿAbbās's report of the four options: <span lang=ar dir=rtl>وهذا هو الحق الذي لا قول سواه</span> ('this is the truth, and there is no other view'), <a class=\"bk\" href=\"https://shamela.ws/book/21713/1948\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 5/59-61</a>.</p>",
+  "sources": [
+   "al-Kawākibī, 'Tijārat al-raqīq', Majallat al-Manār 8/841 (shamela.ws/book/6947/1715)",
+   "al-Zuḥaylī, al-Fiqh al-islāmī wa-adillatuh 3/2020, 8/5916 (shamela.ws/book/384/1953, /5731)",
+   "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 26/81, 30/358 (shamela.ws/book/9776)",
+   "Ibn al-Qayyim, Zād al-maʿād 5/59-61 (shamela.ws/book/21713)",
+   "Riḍā, Tafsīr al-Manār 11/237, excursus on 10:1-2 (shamela.ws/book/12304/4615)",
+   "(<a href=\"https://shamela.ws/book/9776/8906\">al-Taḥrīr wa-l-tanwīr 26/81 | 30/358</a>, <a href=\"https://shamela.ws/book/9776/10778\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/21713/1948\">Zād al-maʿād 5/60</a>)"
+  ],
+  "report": "Audit Part E, Claim 6",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a modern view stated as undisputed",
+  "basis": "Arabic «لا ينكرها أحد من العلماء» and English 'No scholar of Islam disputes' make the same claim.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-286",
+   "approved_version": "C-286.r1",
+   "apply_text": "It appears in Arabic in Aḥmad Shafīq's al-Riqq fī al-Islām (modern: written in French in 1891 against Cardinal Lavigerie's anti-slavery campaign, Arabic translation by Aḥmad Zakī first printed 1892): لم تأمر الديانة الإسلامية بإلغاء الاسترقاق مرة واحدة ... فعملت على إنضاب منبعه ('the Islamic religion did not order slavery abolished at one stroke ... it worked to dry up its source'), https://archive.org/details/wuquf-openiti-1352ahmadzaki.riqqfiislam-cdafb5f87fee; and in a statement of ʿAbduh's reported by al-Kawākibī (d. 1902) and printed in al-Manār in January 1906, | 16 Dhū al-Qaʿda 1323 / January 1906",
+   "original_proposal": "**C-286** · severity 2 · application · note 156 (ef-origin-slavery), first and second paragraphs  \n*Items: I3292*\n\n- **Problem:** 'Its first Arabic statement found is ʿAbduh's ... 1906' is a search-limited priority claim. Agent 3 reports an earlier Arabic text, Aḥmad Shafīq, al-Riqq fī al-Islām (French 1891, Arabic tr. Aḥmad Zakī 1892), written against Cardinal Lavigerie's campaign, with «لم تأمر الديانة الإسلامية بإلغاء الاسترقاق مرة واحدة ... فعملت على إنضاب منبعه». The book and its dates are well known; the quote was not re-read by me (OpenITI, not Shamela). Date: 16 Dhū al-Qaʿda 1323 is 12 January 1906 by the tabular calendar (note says 11).\n- **Now:** Its first Arabic statement found is ʿAbduh's, as reported by al-Kawākibī (d. 1902) and printed in al-Manār in January 1906, | 16 Dhū al-Qaʿda 1323 / 11 January 1906\n- **Proposed:** It appears in Arabic in Aḥmad Shafīq's al-Riqq fī al-Islām (Arabic translation 1892), written against Cardinal Lavigerie's anti-slavery campaign, and in a statement of ʿAbduh's reported by al-Kawākibī (d. 1902) and printed in al-Manār in January 1906, | 16 Dhū al-Qaʿda 1323 / January 1906",
+   "evidence": [
+    {
+     "text": "مقدمة الطبعة الثانية: «طبعت هذه الترجمة أول مرة سنة 1892»; text: «لم تأمر الديانة الإسلامية بإلغاء الاسترقاق مرة واحدة ... فعملت على إنضاب منبعه»",
+     "url": "https://archive.org/details/wuquf-openiti-1352ahmadzaki.riqqfiislam-cdafb5f87fee"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-287",
+   "approved_version": "C-287",
+   "apply_text": "· severity 2 · symmetry · note 156 (ef-origin-slavery), third paragraph  \n*Items: I3297*\n\n- **Problem:** Al-Zuḥaylī 3/2020 (https://shamela.ws/book/384/1953): «أن الإسلام لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه، ويرغب في استئصال موارده». The note stops before 'and wants its sources uprooted', which brings him closer to the letter than 'more careful' suggests. Speaker al-Zuḥaylī (Agent 1's 'the letter' was wrong).\n- **Now:** لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه ('does not conflict with abolishing slavery; it urges it')\n- **Proposed:** لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه، ويرغب في استئصال موارده ('does not conflict with abolishing slavery in the world; it urges it and wants its sources uprooted')",
+   "original_proposal": "**C-287** · severity 2 · symmetry · note 156 (ef-origin-slavery), third paragraph  \n*Items: I3297*\n\n- **Problem:** Al-Zuḥaylī 3/2020 (https://shamela.ws/book/384/1953): «أن الإسلام لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه، ويرغب في استئصال موارده». The note stops before 'and wants its sources uprooted', which brings him closer to the letter than 'more careful' suggests. Speaker al-Zuḥaylī (Agent 1's 'the letter' was wrong).\n- **Now:** لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه ('does not conflict with abolishing slavery; it urges it')\n- **Proposed:** لا يتعارض مع إلغاء الرق من العالم، بل يحض عليه، ويرغب في استئصال موارده ('does not conflict with abolishing slavery in the world; it urges it and wants its sources uprooted')",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-288",
+   "approved_version": "C-288.r1",
+   "apply_text": "The classical works treat enslavement of captives as a standing, unabrogated option. Ibn al-Qayyim: وهذه أحكام لم ينسخ منها شيء، بل يخير الإمام فيها بحسب المصلحة ('none of these rulings was abrogated; the imam chooses among them as the interest requires'), and he cites Ibn ʿAbbās, خير رسول الله في الأسرى بين الفداء والمن والقتل والاستعباد ('Mohammed was given the choice over captives between ransom, release, killing and enslavement'), adding وهذا هو الحق الذي لا قول سواه ('this is the truth, beside which there is no other view'), Zād al-maʿād 5/60-61. He also notes that the known report is that Mohammed did not enslave an adult man (ولكن المعروف أنه لم يسترق رجلا بالغا, 5/60). No classical text read describes enslavement as a rule meant to be phased out.",
+   "original_proposal": "**C-288** · severity 2 · application · note 156 (ef-origin-slavery), last paragraph  \n*Items: I3308*\n\n- **Problem:** Zād al-maʿād 5/60-61 (https://shamela.ws/book/21713/1948, /1949): «وهذه أحكام لم ينسخ منها شيء، بل يخير الإمام فيها بحسب المصلحة» and, after «واسترق الصحابة من سبي بني حنيفة، ولم يكونوا كتابيين», Ibn ʿAbbās's report with «وهذا هو الحق الذي لا قول سواه». These answer those who limit enslavement to People of the Book; they show enslavement as a standing, unabrogated option, which refutes 'forbidden by consensus', but they say nothing about an 'aim'. The same page has «ولكن المعروف أنه لم يسترق رجلا بالغا», which the note omits.\n- **Now:** The classical statement is the opposite of 'no scholar disputes'.\n- **Proposed:** The classical works treat enslavement of captives as an unabrogated option; no classical text read describes it as a rule meant to be phased out.",
+   "evidence": [
+    {
+     "text": "Zad 5/60: «وهذه أحكام لم ينسخ منها شيء، بل يخير الإمام فيها بحسب المصلحة»; «ولكن المعروف أنه لم يسترق رجلا بالغا»",
+     "url": "https://shamela.ws/book/21713/1948"
+    },
+    {
+     "text": "Zad 5/61: «خير رسول الله ﷺ في الأسرى بين الفداء والمن والقتل والاستعباد، يفعل ما شاء، وهذا هو الحق الذي لا قول سواه»",
+     "url": "https://shamela.ws/book/21713/1949"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0772",
+   "approved_version": "M-0772",
+   "apply_text": "«وهذا هو الحق الذي لا قول سواه» is on 5/61 (https://shamela.ws/book/21713/1949), not 5/60.",
+   "original_proposal": "**M-0772** (I3310, link): «وهذا هو الحق الذي لا قول سواه» is on 5/61 (https://shamela.ws/book/21713/1949), not 5/60.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0773",
+   "approved_version": "M-0773",
+   "apply_text": "Book home link or incomplete page link.",
+   "original_proposal": "**M-0773** (I3313, link): Book home link or incomplete page link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0774",
+   "approved_version": "M-0774",
+   "apply_text": "Book home link or incomplete page link.",
+   "original_proposal": "**M-0774** (I3314, link): Book home link or incomplete page link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0775",
+   "approved_version": "M-0775.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 9776/10778 as '30/358' (not 'p. 2'); 9776/8906 is 26/81. Ibn ʿĀshūr is modern (d. 1973): mark him so (rule 5).",
+   "original_proposal": "**M-0775** (I3316, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0776",
+   "approved_version": "M-0776",
+   "apply_text": "Book home link or incomplete page link.",
+   "original_proposal": "**M-0776** (I3317, link): Book home link or incomplete page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

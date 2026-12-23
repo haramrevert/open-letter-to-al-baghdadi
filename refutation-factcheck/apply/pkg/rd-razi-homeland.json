@@ -1,0 +1,99 @@
+{
+ "note": {
+  "id": "rd-razi-homeland",
+  "cat": "context",
+  "severity": 2,
+  "section": "s23",
+  "title": "Al-Rāzī's 'leaving one's land' is said in praise of the emigrants",
+  "en": [
+   "Fakhr Al-Din Al-Razi commented: ‘Leaving one’s land is equal to slaying oneself",
+   "Al-Anfal, 8:75"
+  ],
+  "ar": [
+   "جعل مفارقة الأوطان مُعَادِلَة لقتل النفس",
+   "عند تفسير الآية 75 من سورة الأنفال"
+  ],
+  "body": "<p><b>The words are exact; their context is left out.</b> Al-Rāzī writes them in praise of those who <b>left</b> their homeland to emigrate, <a class=\"bk\" href=\"https://shamela.ws/book/23635/2712\" target=\"_blank\" rel=\"noopener\"><i>Mafātīḥ al-ghayb</i> 15/515</a> on Q 8:72: <span lang=ar dir=rtl>وَهاجَرُوا يَعْنِي: فَارَقُوا الْأَوْطَانَ، وَتَرَكُوا الْأَقَارِبَ وَالْجِيرَانَ فِي طَلَبِ مَرْضَاةِ اللَّه</span> ('{and emigrated}, meaning: they left their homelands and abandoned relatives and neighbours seeking God's pleasure'). He then cites Q 4:66, <span lang=ar dir=rtl>جَعَلَ مُفَارَقَةَ الْأَوْطَانِ مُعَادِلَةً لِقَتْلِ النَّفْسِ</span>, and concludes: <span lang=ar dir=rtl>فَهَؤُلَاءِ ... تَرَكُوا الْأَقَارِبَ وَالْخِلَّانَ وَالْأَوْطَانَ وَالْجِيرَانَ لِمَرْضَاةِ اللَّه تَعَالَى</span> ('these people ... left relatives, friends, homelands and neighbours for God's pleasure').</p><p>The passage ranks emigration high because leaving home is as hard as dying. The letter gives the sentence as one of the proofs that love of one's country is 'instinctual and a Sunnah' (§23). Said in praise of those who left their homelands for God, it cannot carry 'a Sunnah', and it sits badly beside the letter's case against ISIS's call to emigrate (§24). Both footnotes also give the verse as 8:75; the passage is on 8:72, on the same page.</p><p>Elsewhere al-Rāzī treats attachment to the homeland as the obstacle to emigration. On 4:97–99 he explains why pardon is hedged for those who failed to emigrate: <span lang=ar dir=rtl>وهو أن الإنسان لشدة نفرته عن مفارقة الوطن ربما ظن نفسه عاجزا عنها مع أنه لا يكون كذلك في الحقيقة</span> ('because of his strong aversion to leaving the homeland, a man may think himself unable to, when in truth he is not'), <a class=\"bk\" href=\"https://shamela.ws/book/23635/1862\" target=\"_blank\" rel=\"noopener\">11/197</a>.</p><p>Best defence: the sentence does show that al-Rāzī took attachment to the homeland as natural and strong, which supports 'instinctual'.</p>",
+  "sources": [
+   "al-Rāzī, Mafātīḥ al-ghayb 15/515 (shamela.ws/book/23635/2712)",
+   "al-Rāzī, Mafātīḥ al-ghayb 11/197 (OpenITI Shamela0023635)"
+  ],
+  "report": "Audit Part D2, Finding F2; D2 §3 (fn 56 sentence and page verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Context omitted in both versions; both give 8:75 for 8:72",
+  "basis": "The Arabic quotes the same sentence and its fn. 56 also says الآية 75 من سورة الأنفال; the English fn. 56 says 8:75.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Al-Anfal, 8:75",
+    "fix": "Al-Anfal, 8:72"
+   },
+   {
+    "lang": "ar",
+    "strike": "الآية 75",
+    "fix": "الآية 72"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-1034",
+   "approved_version": "M-1034",
+   "apply_text": "'both give 8:75 for 8:72' is stronger than the page allows. On Mafātīḥ al-ghayb 15/515 (shamela.ws/book/23635/2712) al-Rāzī treats 8:72-75 as one section, and the gloss is on 8:72. So '8:75' is imprecise rather than wrong.",
+   "original_proposal": "**M-1034** (I4268, verdict): 'both give 8:75 for 8:72' is stronger than the page allows. On Mafātīḥ al-ghayb 15/515 (shamela.ws/book/23635/2712) al-Rāzī treats 8:72-75 as one section, and the gloss is on 8:72. So '8:75' is imprecise rather than wrong.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1035",
+   "approved_version": "M-1035",
+   "apply_text": "See I4268: the redline is right for the verse glossed, but the footnote's 8:75 falls within the same section of al-Rāzī.",
+   "original_proposal": "**M-1035** (I4269, verdict): See I4268: the redline is right for the verse glossed, but the footnote's 8:75 falls within the same section of al-Rāzī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1036",
+   "approved_version": "M-1036",
+   "apply_text": "Same as I4269 for the Arabic footnote.",
+   "original_proposal": "**M-1036** (I4270, verdict): Same as I4269 for the Arabic footnote.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1037",
+   "approved_version": "M-1037",
+   "apply_text": "In the letter (s23) the Rāzī sentence follows 'Patriotism and love for one's country have many proofs from the Qur'an and Sunnah'. It is offered as proof of patriotism, not of 'instinctual and a Sunnah', which is the letter's earlier sentence.",
+   "original_proposal": "**M-1037** (I4278, application): In the letter (s23) the Rāzī sentence follows 'Patriotism and love for one's country have many proofs from the Qur'an and Sunnah'. It is offered as proof of patriotism, not of 'instinctual and a Sunnah', which is the letter's earlier sentence.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1038",
+   "approved_version": "M-1038",
+   "apply_text": "Same as I4278.",
+   "original_proposal": "**M-1038** (I4279, application): Same as I4278.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1039",
+   "approved_version": "M-1039",
+   "apply_text": "See I4268.",
+   "original_proposal": "**M-1039** (I4284, verdict): See I4268.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1040",
+   "approved_version": "M-1040",
+   "apply_text": "Agent 2 read the exact page on shamela (title ج11 ص197). The body already links it, but the sources list still gives only the OpenITI reference.",
+   "original_proposal": "**M-1040** (I4289, link): Agent 2 read the exact page on shamela (title ج11 ص197). The body already links it, but the sources list still gives only the OpenITI reference.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

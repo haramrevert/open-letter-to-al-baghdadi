@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "cmp-s3-albab",
+  "cat": "context",
+  "severity": 1,
+  "section": "s3",
+  "title": "\"People of cores\": a sign the Arabic is the base text",
+  "en": [
+   "But only people of cores remember."
+  ],
+  "ar": [
+   "إنما يتذكر أولوا الألباب"
+  ],
+  "body": "<p>The English here translates <span lang=ar dir=rtl>أولو الألباب</span> word for word (<i>lubb</i>, 'core, kernel'), a calque that only makes sense from the Arabic. In classical Arabic <i>lubb</i> is both 'kernel' and 'intellect' («<span lang=ar dir=rtl>واللب: العقل</span>», 'al-lubb: the intellect', <a class=\"bk\" href=\"https://shamela.ws/book/1687/730\" target=\"_blank\" rel=\"noopener\"><i>Lisan al-'Arab</i> 1/730</a>), so <span lang=ar dir=rtl>أولو الألباب</span> are 'people of understanding'. It is one of several places where the English follows the Arabic closely: the Arabic quotes the classical sources in full, in some footnotes with editions (e.g. AR fn. 09-11, «<span lang=ar dir=rtl>طبع مؤسسة الرسالة</span>»), and the English often keeps Arabic sentence order. The English moves the summary to the front and gives full web addresses where the Arabic names only the site.</p><p>The Arabic is Modern Standard Arabic in the register of an Azhar-style fatwa: classical quotation and disputation formulas (<span lang=ar dir=rtl>فإن قلتم … فالجواب</span>) beside modern calques.</p>",
+  "sources": [
+   "Letter §3 (Q 13:19); Comparison §4"
+  ],
+  "report": "Comparison §4 (Fusha; which came first)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

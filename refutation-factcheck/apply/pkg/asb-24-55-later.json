@@ -1,0 +1,124 @@
+{
+ "note": {
+  "id": "asb-24-55-later",
+  "cat": "asbab",
+  "severity": 2,
+  "section": "s2",
+  "title": "24:55: the mufassirūn did apply it to later ages",
+  "en": [
+   "as applying to an event that has occurred 1400 years after the verse was revealed",
+   "he should have said: ‘this is of God’s promise’"
+  ],
+  "ar": [
+   "على حدث حصل بعد ١٤٠٠ عام من نزول القرآن",
+   "كان عليه أن يقول"
+  ],
+  "body": "<p><b>As a rule, \"a verse may not be applied to an event 1400 years later\" is contradicted by the tafsīr of this very verse. The letter's narrower objection, that no group may name itself <i>the</i> fulfilment, is defensible.</b></p><p>The occasion is the early Medinan fear: <span lang=ar dir=rtl>رمتهم العرب عن قوس واحدة</span> (\"the Arabs united against them as one [lit. shot at them from a single bow]\"), Ubayy b. Kaʿb in <a class=\"bk\" href=\"https://shamela.ws/book/11314/325\" target=\"_blank\" rel=\"noopener\">al-Wāḥidī 1/328</a>. The mufassirūn carry it past that moment. Abū al-ʿĀliya, in <a class=\"bk\" href=\"https://shamela.ws/book/43/10929\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 19/209</a>, says God later brought the fear back, and a transmitter names the occasion: <span lang=ar dir=rtl>بقتلهم عثمان بن عفان</span> (\"by their killing of ʿUthmān\"). Ibn Kathīr, after listing the conquests to al-Andalus and China: <span lang=ar dir=rtl>فها نحن نتقلب فيما وعدنا الله ورسوله</span> (\"here we are, enjoying what God and his Messenger promised us\"), and of the twelve just caliphs still to come: <span lang=ar dir=rtl>ومنهم المهدي</span> (\"among them is the Mahdī\"), <a class=\"bk\" href=\"https://shamela.ws/book/23604/2519\" target=\"_blank\" rel=\"noopener\">6/70-72</a>.</p><p>What none of them does is name a later claimant as the fulfilment, other than the first caliphs and, in prospect, the Mahdī. That supports the letter's \"this is <i>of</i> God's promise\", which is an argument about conditions, not about dates.</p>",
+  "sources": [
+   "al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/328 (shamela.ws/book/11314)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 19/209 (on 24:55) (shamela.ws/book/43)",
+   "Ibn Kathīr, Tafsīr, ed. Shams al-Dīn (Dār al-Kutub al-ʿIlmiyya) 6/70-72 (shamela.ws/book/23604)",
+   "(<a href=\"https://shamela.ws/book/11314/325\">al-Wāḥidī, Asbāb p. 328</a>)",
+   "(<a href=\"https://shamela.ws/book/43/10929\">al-Ṭabarī 19/209</a>)",
+   "(<a href=\"https://shamela.ws/book/23604/2519\">Ibn Kathīr (ʿIlmiyya) 6/71 | 6/72</a>, <a href=\"https://shamela.ws/book/23604/2520\">p. 2</a>)"
+  ],
+  "report": "Asbab findings, table row 24:55; asbab-compulsion §5 and Corrections #7",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Rule overstated in both versions; the narrower point holds",
+  "basis": "The Arabic states the same rule (لكن لا يجوز أن تحمل آية ... على حدث حصل بعد ١٤٠٠ عام) and the same \"هذا من وعد الله\".",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-155",
+   "approved_version": "C-155",
+   "apply_text": "· severity 2 · application · note 66 (asb-24-55-later), first sentence  \n*Items: I1482, I1486, I1487*\n\n- **Problem:** The note puts in quotation marks a paraphrase that drops the letter's qualifier. Arabic §2 (ar/p01-11 l.39): «لكن لا يجوز أن تُحمل آية من آيات القرآن الكريم بشكل خاص على حَدَثٍ حصل بعد ١٤٠٠ عام»; English: 'it is not permissible to invoke a specific verse from the Qur'an as applying to an event that has occurred 1400 years after'. The tafsīr cited (al-Ṭabarī 19/209, https://shamela.ws/book/43/10929; Ibn Kathīr 6/71-72, https://shamela.ws/book/23604/2519) mostly applies the promise generally, so 'contradicted' is too strong against the Arabic. The English 'a specific verse' puts «بشكل خاص» on the verse instead of on the applying.\n- **Now:** As a rule, \"a verse may not be applied to an event 1400 years later\" is contradicted by the tafsīr of this very verse.\n- **Proposed:** As a rule, \"a verse may not be applied specifically to an event 1400 years later\" (Arabic «بشكل خاص») is only partly borne out by the tafsīr of this very verse, which carries the promise forward to later ages and, in places, to particular later events. The English 'a specific verse' misplaces «بشكل خاص», which qualifies the applying, not the verse.",
+   "original_proposal": "**C-155** · severity 2 · application · note 66 (asb-24-55-later), first sentence  \n*Items: I1482, I1486, I1487*\n\n- **Problem:** The note puts in quotation marks a paraphrase that drops the letter's qualifier. Arabic §2 (ar/p01-11 l.39): «لكن لا يجوز أن تُحمل آية من آيات القرآن الكريم بشكل خاص على حَدَثٍ حصل بعد ١٤٠٠ عام»; English: 'it is not permissible to invoke a specific verse from the Qur'an as applying to an event that has occurred 1400 years after'. The tafsīr cited (al-Ṭabarī 19/209, https://shamela.ws/book/43/10929; Ibn Kathīr 6/71-72, https://shamela.ws/book/23604/2519) mostly applies the promise generally, so 'contradicted' is too strong against the Arabic. The English 'a specific verse' puts «بشكل خاص» on the verse instead of on the applying.\n- **Now:** As a rule, \"a verse may not be applied to an event 1400 years later\" is contradicted by the tafsīr of this very verse.\n- **Proposed:** As a rule, \"a verse may not be applied specifically to an event 1400 years later\" (Arabic «بشكل خاص») is only partly borne out by the tafsīr of this very verse, which carries the promise forward to later ages and, in places, to particular later events. The English 'a specific verse' misplaces «بشكل خاص», which qualifies the applying, not the verse.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-156",
+   "approved_version": "C-156",
+   "apply_text": "· severity 2 · application · note 66 (asb-24-55-later)  \n*Items: I1494*\n\n- **Problem:** Ibn Kathīr 6/72 (https://shamela.ws/book/23604/2520): «وهم أبو بكر، ثم عمر، ثم عثمان، ثم علي، ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله ... ومنهم المهدي». He counts unnamed later rulers among the twelve, so 'other than the first caliphs and the Mahdī' is too narrow. 'Name' still holds, so the s2 section verdict can stay.\n- **Now:** What none of them does is name a later claimant as the fulfilment, other than the first caliphs and, in prospect, the Mahdī.\n- **Proposed:** What none of them does is name a later claimant as the fulfilment: Ibn Kathīr counts some unnamed later rulers among the twelve, and names only the first four and, in prospect, the Mahdī.",
+   "original_proposal": "**C-156** · severity 2 · application · note 66 (asb-24-55-later)  \n*Items: I1494*\n\n- **Problem:** Ibn Kathīr 6/72 (https://shamela.ws/book/23604/2520): «وهم أبو بكر، ثم عمر، ثم عثمان، ثم علي، ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله ... ومنهم المهدي». He counts unnamed later rulers among the twelve, so 'other than the first caliphs and the Mahdī' is too narrow. 'Name' still holds, so the s2 section verdict can stay.\n- **Now:** What none of them does is name a later claimant as the fulfilment, other than the first caliphs and, in prospect, the Mahdī.\n- **Proposed:** What none of them does is name a later claimant as the fulfilment: Ibn Kathīr counts some unnamed later rulers among the twelve, and names only the first four and, in prospect, the Mahdī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0336",
+   "approved_version": "M-0336",
+   "apply_text": "Single-volume edition (al-Ḥumaydān): 'p. 328', not '1/328'.",
+   "original_proposal": "**M-0336** (I1489, link): Single-volume edition (al-Ḥumaydān): 'p. 328', not '1/328'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0337",
+   "approved_version": "M-0337",
+   "apply_text": "Quotes are on 6/71 and 6/72 (https://shamela.ws/book/23604/2519, /2520), not '6/70-72'.",
+   "original_proposal": "**M-0337** (I1492, link): Quotes are on 6/71 and 6/72 (https://shamela.ws/book/23604/2519, /2520), not '6/70-72'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0338",
+   "approved_version": "M-0338",
+   "apply_text": "Ibn Kathīr 6/72 (https://shamela.ws/book/23604/2520): the twelve are not 'still to come': «وقد وجد منهم أربعة على الولاء ... ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله، ثم قد يوجد منهم من بقي في الوقت الذي يعلمه الله تعالى. ومنهم المهدي». Four came in succession, then some after a gap, some may remain; the Mahdī is among them.",
+   "original_proposal": "**M-0338** (I1493, translation): Ibn Kathīr 6/72 (https://shamela.ws/book/23604/2520): the twelve are not 'still to come': «وقد وجد منهم أربعة على الولاء ... ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله، ثم قد يوجد منهم من بقي في الوقت الذي يعلمه الله تعالى. ومنهم المهدي». Four came in succession, then some after a gap, some may remain; the Mahdī is among them.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0339",
+   "approved_version": "M-0339",
+   "apply_text": "Book-home link; 'p. 328' not '1/328'.",
+   "original_proposal": "**M-0339** (I1497, link): Book-home link; 'p. 328' not '1/328'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0340",
+   "approved_version": "M-0340",
+   "apply_text": "Book-home link.",
+   "original_proposal": "**M-0340** (I1498, link): Book-home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0341",
+   "approved_version": "M-0341",
+   "apply_text": "Book-home link; pages 6/71–72.",
+   "original_proposal": "**M-0341** (I1499, link): Book-home link; pages 6/71–72.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0342",
+   "approved_version": "M-0342",
+   "apply_text": "Raw HTML shown as text; duplicate.",
+   "original_proposal": "**M-0342** (I1500, link): Raw HTML shown as text; duplicate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0343",
+   "approved_version": "M-0343",
+   "apply_text": "Raw HTML shown as text; duplicate.",
+   "original_proposal": "**M-0343** (I1501, link): Raw HTML shown as text; duplicate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0344",
+   "approved_version": "M-0344",
+   "apply_text": "Raw HTML shown as text; duplicate.",
+   "original_proposal": "**M-0344** (I1502, link): Raw HTML shown as text; duplicate.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

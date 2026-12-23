@@ -1,0 +1,36 @@
+{
+ "note": {
+  "id": "cmp-accurate-renderings",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s9",
+  "title": "Renderings checked: most accurate, two softened",
+  "en": [
+   "Did you see inside his heart to know whether or not he meant it?"
+  ],
+  "ar": [
+   "أفلا شققت عن قلبه"
+  ],
+  "body": "<p><b>Several of the letter's renderings are accurate or differ only immaterially.</b> Usāma's report (<a class=\"bk\" href=\"https://shamela.ws/book/1727/238\" target=\"_blank\" rel=\"noopener\">Muslim no. 96</a>), <span lang=ar dir=rtl>أفلا شققت عن قلبه</span> ('why did you not split open his heart [to see]?'), rendered 'did you see inside his heart'; Ibn Masʿūd's <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span>, 'the Sunnah continues that emissaries are never killed' (more exactly 'so it became the established practice that envoys are not killed': <span lang=ar dir=rtl>مضت</span> is 'became settled', and 'never' adds emphasis; immaterial to the argument); <span lang=ar dir=rtl>ارحموا ترحموا</span>, 'have mercy and you will be shown mercy'; Q 2:190; Q 60:8. Two renderings are not accurate. Al-Ṭabarī's <span lang=ar dir=rtl>مع إقرارهم بالصغار</span> in footnote 41 is rendered 'agree to being subdued'; al-ṣaghār is <span lang=ar dir=rtl>الذل والضيم</span> ('abasement and humiliation'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/2419\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 4/459</a>, so 'acknowledging their abasement' is closer, and the shift matches the softened 9:29. 'Do not loot' for <span lang=ar dir=rtl>ولا تغلل</span> in Abū Bakr's orders is wrong: ghulūl is theft from the common spoils, <span lang=ar dir=rtl>وهو الخيانة في المغنم والسرقة من الغنيمة</span> ('betrayal in the spoils and theft from the booty', Ibn al-Athīr in <a class=\"bk\" href=\"https://shamela.ws/book/1687/5678\" target=\"_blank\" rel=\"noopener\">Lisān 11/500</a>; see the note \"Do not steal from the spoils\" became \"do not be severe\").</p><p>Apart from these word choices, no pattern of softening appears in the force of the rulings: the Arabic <span lang=ar dir=rtl>لا يجوز</span> and <span lang=ar dir=rtl>حرام</span> map onto 'forbidden' and 'not permissible' throughout.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1727/238\">Muslim no. 96 (Usāma)</a>",
+   "<a href=\"https://shamela.ws/book/1687/2419\">Ibn Manẓūr, Lisān al-ʿArab 4/459 (ṣ-gh-r)</a>",
+   "<a href=\"https://shamela.ws/book/1687/5677\">Ibn Manẓūr, Lisān al-ʿArab 11/499 (gh-l-l)</a>",
+   "<a href=\"https://shamela.ws/book/1687/5678\">Ibn Manẓūr, Lisān al-ʿArab 11/500 (gh-l-l)</a>"
+  ],
+  "report": "Audit Part B, Part 2 ('Other renderings checked and found accurate'); Part 1 ('No difference was found in')",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "Most renderings are accurate in both versions; two are not: 'agree to being subdued' for مع إقرارهم بالصغار and 'do not loot' for ولا تغلل.",
+  "verdict_line": "Mostly accurate; two renderings wrong in the English",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "agree to being subdued",
+    "fix": "acknowledging their abasement"
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "note": {
+  "id": "rec-onrecord-caliphate",
+  "cat": "onrecord",
+  "severity": 3,
+  "section": "s22",
+  "title": "Caliphate by consensus of all: Shāfiʿī and Ḥanbalī authorities say no",
+  "en": [
+   "It is forbidden in Islam to declare a caliphate without consensus from all Muslims.",
+   "a new caliphate requires consensus from Muslims"
+  ],
+  "ar": [
+   "إعلان الخلافة بدون إجماع الأمة الإسلامية",
+   "لكن الخلافة الجديدة تتطلب إجماعا من المسلمين"
+  ],
+  "body": "<p><b>Modern Saudi authorities and the Shāfiʿī manuals the signers follow reject the condition by name; several also validate a caliphate taken by force.</b></p><p><b>Muḥammad ibn Ṣāliḥ al-ʿUthaymīn (d. 2001), member of the Council of Senior Scholars and the leading Ḥanbalī jurist of his generation</b>, <a class=\"bk\" href=\"https://shamela.ws/book/10649/6158\" target=\"_blank\" rel=\"noopener\"><i>al-Sharḥ al-mumtiʿ</i> 14/396 to 397</a>: the imamate is gained by designation, by <span lang=ar dir=rtl>وجهاء البلاد</span> (\"the notables of the land\"), or <span lang=ar dir=rtl>بالقهر، بأن يخرج إمام على شخص فيقهره، ويقهر الناس، ويستولي</span> (\"by force: one rises against a ruler, overpowers him and the people, and takes control\").</p><p><b>Ṣāliḥ al-Fawzān (b. 1935), member of the Council of Senior Scholars and the Permanent Committee, Grand Mufti of Saudi Arabia since 2025</b>, <a class=\"bk\" href=\"https://shamela.ws/book/31295/11\" target=\"_blank\" rel=\"noopener\"><i>Muhimmāt ḥawla al-jihād</i> pp. 18</a> to 19, quotes al-Shāfiʿī with approval: <span lang=ar dir=rtl>كل من غلب على الخلافة بالسيف حتى يسمى خليفة ويجمع الناس عليه فهو خليفة</span> (\"whoever takes the caliphate by the sword until he is called caliph and the people unite on him is caliph\").</p><p>The Shāfiʿī al-Rāfiʿī (d. 623/1226), <a class=\"bk\" href=\"https://shamela.ws/book/13577/5720\" target=\"_blank\" rel=\"noopener\"><i>al-ʿAzīz sharḥ al-Wajīz</i> 11/73</a>, as the soundest view: <span lang=ar dir=rtl>ولا يشترط اتفاق أهل الحل والعقد في سائر البلاد والأصقاع، بل إذا وصل الخبر إلى أهل البلاد البعيدة، فعليهم الموافقة والمتابعة</span> (\"agreement of those who loose and bind in all lands and regions is not required; when the news reaches distant lands, they must agree and follow\").</p><p>The Ḥanbalī Ibn Qudāma (d. 620/1223), <a class=\"bk\" href=\"https://shamela.ws/book/6910/6380\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 12/243</a>: one who overpowers the imam and the people until they pledge to him <span lang=ar dir=rtl>صار إماما يحرم قتاله، والخروج عليه</span> (\"becomes imam, and fighting him or rising against him is forbidden\").</p><p>Al-Māwardī, al-Nawawī's <i>Rawḍa</i> and al-Juwaynī are quoted in the notes on this sentence and on the origin of the view. How these rulings bear on ISIS's own claim is taken up in the note on \"who gave you authority\".</p>",
+  "sources": [
+   "Ibn ʿUthaymīn, al-Sharḥ al-mumtiʿ 14/396–397 (https://shamela.ws/book/10649/6158; https://shamela.ws/book/10649/6159)",
+   "al-Fawzān, Muhimmāt ḥawla al-jihād pp. 18–19 (https://shamela.ws/book/31295/11)",
+   "al-Rāfiʿī, al-ʿAzīz sharḥ al-Wajīz 11/73 (Dār al-Kutub al-ʿIlmiyya) (https://shamela.ws/book/13577/5720)",
+   "Ibn Qudāma, al-Mughnī (ed. al-Turkī) 12/243 (https://shamela.ws/book/6910/6380)"
+  ],
+  "report": "Refusals report §4a nos. 3, 5 and §4b nos. 2, 7 (point 22); §4b no. 3 (al-Māwardī) already in ef-origin-consensus; al-Nawawī's Sharḥ Muslim 12/77 is cited in the report only via IslamQA and is left out; quotes re-read Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic summary (بدون إجماع الأمة الإسلامية) and body (تتطلب إجماعا من المسلمين) set the same condition as the English."
+ },
+ "changes": [
+  {
+   "id": "C-132",
+   "approved_version": "C-132",
+   "apply_text": "· severity 2 · verdict · note 43 (rec-onrecord-caliphate)  \n*Items: I1072*\n\n- **Problem:** Verdict 'Contradicted on record' holds for consensus as a necessary condition. But the Ḥanbalī books cited use the letter's own word for one route: al-Khiraqī «وإذا اتفق المسلمون على إمام» and Ibn Qudāma «فإن أبا بكر ثبتت إمامته بإجماع الصحابة على بيعته» (al-Mughnī 12/243, https://shamela.ws/book/6910/6380); Ibn ʿUthaymīn sums up «النص، والإجماع، والقهر» (14/397, https://shamela.ws/book/10649/6159). The letter's error is making it a condition, not inventing the term.\n- **Now:** Modern Saudi authorities and the Shāfiʿī manuals the signers follow reject the condition by name; several also validate a caliphate taken by force.\n- **Proposed:** Add after this opening sentence (as revised under I1075): 'The same books do use the letter's word for one route: al-Khiraqī's Ḥanbalī base text begins «وإذا اتفق المسلمون على إمام» ('when the Muslims agree on an imam'), and Ibn Qudāma says Abū Bakr's imamate was established «بإجماع الصحابة على بيعته» ('by the Companions' consensus on pledging to him'), al-Mughnī 12/243; Ibn ʿUthaymīn calls the electors' route «الإجماع» (14/397). In this usage the word means the agreement of the electors, and it is one sufficient route, not a condition.'",
+   "original_proposal": "**C-132** · severity 2 · verdict · note 43 (rec-onrecord-caliphate)  \n*Items: I1072*\n\n- **Problem:** Verdict 'Contradicted on record' holds for consensus as a necessary condition. But the Ḥanbalī books cited use the letter's own word for one route: al-Khiraqī «وإذا اتفق المسلمون على إمام» and Ibn Qudāma «فإن أبا بكر ثبتت إمامته بإجماع الصحابة على بيعته» (al-Mughnī 12/243, https://shamela.ws/book/6910/6380); Ibn ʿUthaymīn sums up «النص، والإجماع، والقهر» (14/397, https://shamela.ws/book/10649/6159). The letter's error is making it a condition, not inventing the term.\n- **Now:** Modern Saudi authorities and the Shāfiʿī manuals the signers follow reject the condition by name; several also validate a caliphate taken by force.\n- **Proposed:** Add after this opening sentence (as revised under I1075): 'The same books do use the letter's word for one route: al-Khiraqī's Ḥanbalī base text begins «وإذا اتفق المسلمون على إمام» ('when the Muslims agree on an imam'), and Ibn Qudāma says Abū Bakr's imamate was established «بإجماع الصحابة على بيعته» ('by the Companions' consensus on pledging to him'), al-Mughnī 12/243; Ibn ʿUthaymīn calls the electors' route «الإجماع» (14/397). In this usage the word means the agreement of the electors, and it is one sufficient route, not a condition.'",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-133",
+   "approved_version": "C-133",
+   "apply_text": "· severity 2 · application · note 43 (rec-onrecord-caliphate), opening line  \n*Items: I1075*\n\n- **Problem:** 'Reject the condition by name' holds for al-Rāfiʿī (al-ʿAzīz 11/73, https://shamela.ws/book/13577/5720) and al-Juwaynī, not for Ibn ʿUthaymīn or al-Fawzān on the pages cited, and Ibn Qudāma lists agreement of the Muslims as the first route. The conquest rule also carries conditions the line drops: al-Shāfiʿī via al-Fawzān «حتى يسمى خليفة ويجمع الناس عليه», Ibn Qudāma «حتى أقروا له، وأذعنوا بطاعته، وبايعوه» (12/243, https://shamela.ws/book/6910/6380).\n- **Now:** Modern Saudi authorities and the Shāfiʿī manuals the signers follow reject the condition by name; several also validate a caliphate taken by force.\n- **Proposed:** The Shāfiʿī manuals the signers follow reject the condition by name, and Ḥanbalī and modern Saudi authorities list other valid routes; several validate a caliphate taken by force once the people have submitted to the victor.",
+   "original_proposal": "**C-133** · severity 2 · application · note 43 (rec-onrecord-caliphate), opening line  \n*Items: I1075*\n\n- **Problem:** 'Reject the condition by name' holds for al-Rāfiʿī (al-ʿAzīz 11/73, https://shamela.ws/book/13577/5720) and al-Juwaynī, not for Ibn ʿUthaymīn or al-Fawzān on the pages cited, and Ibn Qudāma lists agreement of the Muslims as the first route. The conquest rule also carries conditions the line drops: al-Shāfiʿī via al-Fawzān «حتى يسمى خليفة ويجمع الناس عليه», Ibn Qudāma «حتى أقروا له، وأذعنوا بطاعته، وبايعوه» (12/243, https://shamela.ws/book/6910/6380).\n- **Now:** Modern Saudi authorities and the Shāfiʿī manuals the signers follow reject the condition by name; several also validate a caliphate taken by force.\n- **Proposed:** The Shāfiʿī manuals the signers follow reject the condition by name, and Ḥanbalī and modern Saudi authorities list other valid routes; several validate a caliphate taken by force once the people have submitted to the victor.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0214",
+   "approved_version": "M-0214",
+   "apply_text": "Item metadata credits the Council of Senior Scholars; the speaker is Ibn ʿUthaymīn (note body correct). وجهاء البلاد is on 14/396 (https://shamela.ws/book/10649/6158); his list continues وشرفاء البلاد، وأعيان البلاد. Translation fine.",
+   "original_proposal": "**M-0214** (I1076, speaker): Item metadata credits the Council of Senior Scholars; the speaker is Ibn ʿUthaymīn (note body correct). وجهاء البلاد is on 14/396 (https://shamela.ws/book/10649/6158); his list continues وشرفاء البلاد، وأعيان البلاد. Translation fine.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0215",
+   "approved_version": "M-0215",
+   "apply_text": "Verified (Muhimmāt ḥawla al-jihād p. 18, https://shamela.ws/book/31295/11). Chain: al-Fawzān quotes al-Bayhaqī, Manāqib al-Shāfiʿī, from Ḥarmala, from al-Shāfiʿī. The quote itself sets a condition (ويجمع الناس عليه, 'and the people unite on him'), which the note's lead sentence leaves out. 'pp. 18 to 19': the quote is on p. 18.",
+   "original_proposal": "**M-0215** (I1078, speaker): Verified (Muhimmāt ḥawla al-jihād p. 18, https://shamela.ws/book/31295/11). Chain: al-Fawzān quotes al-Bayhaqī, Manāqib al-Shāfiʿī, from Ḥarmala, from al-Shāfiʿī. The quote itself sets a condition (ويجمع الناس عليه, 'and the people unite on him'), which the note's lead sentence leaves out. 'pp. 18 to 19': the quote is on p. 18.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0216",
+   "approved_version": "M-0216",
+   "apply_text": "Verified (al-Mughnī 12/243). The condition is حتى أقروا له، وأذعنوا بطاعته، وبايعوه ('until they acknowledged him, submitted to his rule and pledged to him'); the note's 'until they pledge to him' is a fair short form. The same paragraph opens with agreement of the Muslims as the first route (see I1072).",
+   "original_proposal": "**M-0216** (I1080, application): Verified (al-Mughnī 12/243). The condition is حتى أقروا له، وأذعنوا بطاعته، وبايعوه ('until they acknowledged him, submitted to his rule and pledged to him'); the note's 'until they pledge to him' is a fair short form. The same paragraph opens with agreement of the Muslims as the first route (see I1072).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0217",
+   "approved_version": "M-0217",
+   "apply_text": "Quote on p. 18 only.",
+   "original_proposal": "**M-0217** (I1085, link): Quote on p. 18 only.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "note": {
+  "id": "rd-caliphate-obligatory",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s22",
+  "title": "A caliphate is obligatory by agreement; lost in 1924: accurate",
+  "en": [
+   "There is agreement (ittifaq) among scholars that a caliphate is an obligation upon the Ummah.",
+   "The Ummah has lacked a caliphate since 1924 CE."
+  ],
+  "ar": [
+   "الخلافة أمر واجب على الأمة باتفاق",
+   "وقد افتقدت الأمة الخلافة بعد سقوطها عام ١٩٢٤م"
+  ],
+  "body": "<p>Accurate. Al-Māwardī, <a class=\"bk\" href=\"https://shamela.ws/book/22881/8\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 15</a>, on appointing an imam: <span lang=ar dir=rtl>وَاجِبٌ بِالْإِجْمَاعِ وَإِنْ شَذَّ عَنْهُمْ الْأَصَمُّ</span> ('obligatory by consensus, though al-Aṣamm dissented'). The letter even uses the softer word 'agreement' (ittifāq). The Ottoman caliphate was abolished in March 1924.</p><p>What does not follow is the next step, that a new caliphate needs 'consensus from Muslims'; no school sets that condition (see the note beside it).</p>",
+  "sources": [
+   "al-Māwardī, al-Aḥkām al-sulṭāniyya p. 15 (shamela.ws/book/22881/8)"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate) and inventory nos. 25–26",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions state the obligation by agreement (باتفاق) and the 1924 date.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0987",
+   "approved_version": "M-0987",
+   "apply_text": "'the softer word agreement (ittifāq)': in uṣūl, ijmāʿ is itself defined as ittifāq (al-Jurjānī: الإجماع ... اتفاق المجتهدين; the note 204 quotes the Mawsūʿa: اتفاق جميع المجتهدين). ittifāq is not softer in this register; a bare باتفاق is the ordinary way to report a consensus.",
+   "original_proposal": "**M-0987** (I4059, lexicon): 'the softer word agreement (ittifāq)': in uṣūl, ijmāʿ is itself defined as ittifāq (al-Jurjānī: الإجماع ... اتفاق المجتهدين; the note 204 quotes the Mawsūʿa: اتفاق جميع المجتهدين). ittifāq is not softer in this register; a bare باتفاق is the ordinary way to report a consensus.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0988",
+   "approved_version": "M-0988",
+   "apply_text": "'no school sets that condition': note 198 shows al-Aṣamm (Muʿtazilī) set it, and al-Māwardī reports an unnamed group asking for most electors in every land. 'no school of law' would be exact.",
+   "original_proposal": "**M-0988** (I4062, consistency): 'no school sets that condition': note 198 shows al-Aṣamm (Muʿtazilī) set it, and al-Māwardī reports an unnamed group asking for most electors in every land. 'no school of law' would be exact.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

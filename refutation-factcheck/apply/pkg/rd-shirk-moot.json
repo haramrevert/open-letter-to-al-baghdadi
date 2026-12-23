@@ -1,0 +1,80 @@
+{
+ "note": {
+  "id": "rd-shirk-moot",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s9",
+  "title": "'Shirk among the Arabs is moot': al-Bukhārī predicts its return",
+  "en": [
+   "the issue of shirk among the Arabs is moot"
+  ],
+  "ar": [
+   "فموضوع الشرك هنا غير وارد عند العرب"
+  ],
+  "body": "<p>The cited report and its reading are accurate, but a sound report on the other side is left out. <a class=\"bk\" href=\"https://shamela.ws/book/1727/7037\" target=\"_blank\" rel=\"noopener\">Muslim no. 2812</a>, with al-Nawawī: <span lang=ar dir=rtl>مَعْنَاهُ أَيِسَ أَنْ يَعْبُدَهُ أَهْلُ جَزِيرَةِ الْعَرَبِ وَلَكِنَّهُ سَعَى فِي التَّحْرِيشِ بَيْنَهُمْ</span> ('it means he despaired of being worshipped by the people of the Peninsula, but worked to sow discord among them'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/3871\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 17/156</a>.</p><p>Al-Bukhārī has a chapter headed <span lang=ar dir=rtl>باب تغيير الزمان حتى تعبد الأوثان</span> ('Time will change until idols are worshipped'), with the report <span lang=ar dir=rtl>لَا تَقُومُ السَّاعَةُ حَتَّى تَضْطَرِبَ أَلَيَاتُ نِسَاءِ دَوْسٍ عَلَى ذِي الْخَلَصَةِ</span> ('the Hour will not come until the buttocks of the women of Daws sway around Dhū al-Khalaṣa'), the idol of Daws in Arabia (<a class=\"bk\" href=\"https://shamela.ws/book/735/10698\" target=\"_blank\" rel=\"noopener\">no. 7116 Fatḥ, al-Bughā 6699</a>).</p><p>'Moot' is too strong when the tradition's most trusted collection predicts the return of idol worship in Arabia.</p>",
+  "sources": [
+   "al-Nawawī, Sharḥ Muslim 17/156 (shamela.ws/book/1711/3871)",
+   "al-Bukhārī no. 7116 (al-Bughā 6699) (shamela.ws/book/735/10698)"
+  ],
+  "report": "Audit Part D, Finding 16; D §3 (fn 40 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions",
+  "basis": "The Arabic says the same (فموضوع الشرك هنا غير وارد عند العرب) with the same proof, Muslim 2812.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-266",
+   "approved_version": "C-266.r1",
+   "apply_text": "Proposed alternative: Title: 'Shirk among the Arabs is moot': a promise about Satan's despair, not a guarantee. Keep al-Bukhārī 7116 but add: Ibn Ḥajar, citing Muslim's report from ʿĀʾisha, places it after God sends a wind that takes everyone with a grain of faith: فيبقى من لا خير فيه، فيرجعون إلى دين آبائهم (Fatḥ al-bārī 13/77). The letter's own hadith says Satan has despaired (أيس) of being worshipped by المصلون in the Peninsula; it reports his despair and does not make kufr among Arabs who pray impossible: within months of Mohammed's death 'those of the Arabs who disbelieved, disbelieved' (وكفر من كفر من العرب, al-Bukhārī 1399). Replace the last sentence with: 'Moot' is too strong as a rule; the hadith speaks of Satan's despair, not of what Arabs who pray cannot do.",
+   "original_proposal": "**C-266** · severity 2 · application · note 139 (rd-shirk-moot), title, second and third paragraphs  \n*Items: I2977, I2983*\n\n- **Problem:** Ibn Ḥajar on the Dhū al-Khalaṣa chapter (Fatḥ 13/77, https://shamela.ws/book/1673/7508) places the return of idol worship after God's wind takes every believer, citing Muslim's ʿĀʾisha report: «فيبقى من لا خير فيه، فيرجعون إلى دين آبائهم»; on 13/76 (/7507) he quotes Ibn Baṭṭāl that Islam remains until the Hour but weakens. So the Bukhārī report concerns people who are no longer Muslims at the end of time; it does not touch the letter's point. The letter's own hadith (AR §9) says «أن يعبده المصلون في جزيرة العرب», 'those who pray in the Peninsula', which the letter widens to «غير وارد عند العرب». The note's argument is undercut by the standard commentary; severity lowered from 3 to 2 (the note is category 1 and the factual quotes are right).\n- **Now:** Title: 'Shirk among the Arabs is moot': al-Bukhārī predicts its return | 'Moot' is too strong when the tradition's most trusted collection predicts the return of idol worship in Arabia.\n- **Proposed:** Title: 'Shirk among the Arabs is moot': the hadith says 'those who pray' | But Ibn Ḥajar, citing Muslim's report from ʿĀʾisha, places this after God sends a wind that takes everyone with a grain of faith: فيبقى من لا خير فيه، فيرجعون إلى دين آبائهم ('those with no good in them remain, and they return to the religion of their fathers'), Fatḥ al-bārī 13/77 (https://shamela.ws/book/1673/7508). So the report concerns people who are no longer Muslims at the end of time. The letter's own hadith speaks of المصلون, 'those who pray', in the Peninsula; 'moot' holds for them, and is too broad only as a statement about 'the Arabs'.",
+   "evidence": [
+    {
+     "text": "Fatḥ 13/77: «فيبقى من لا خير فيه، فيرجعون إلى دين آبائهم»",
+     "url": "https://shamela.ws/book/1673/7508"
+    },
+    {
+     "text": "Sharḥ Muslim 17/156: «إن الشيطان قد أيس أن يعبده المصلون في جزيرة العرب»",
+     "url": "https://shamela.ws/book/1711/3871"
+    },
+    {
+     "text": "al-Bukhārī 1399 (al-Bughā 1335): «وكفر من كفر من العرب»",
+     "url": "https://shamela.ws/book/735/2269"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0705",
+   "approved_version": "M-0705",
+   "apply_text": "al-Nawawī's gloss (17/156 https://shamela.ws/book/1711/3871) continues بالخصومات والشحناء والحروب والفتن ('with quarrels, hatred, wars and strife') and calls the hadith one of the miracles of prophethood; his أهل جزيرة العرب glosses the hadith's المصلون. Quote accurate.",
+   "original_proposal": "**M-0705** (I2980, translation): al-Nawawī's gloss (17/156 https://shamela.ws/book/1711/3871) continues بالخصومات والشحناء والحروب والفتن ('with quarrels, hatred, wars and strife') and calls the hadith one of the miracles of prophethood; his أهل جزيرة العرب glosses the hadith's المصلون. Quote accurate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0706",
+   "approved_version": "M-0706",
+   "apply_text": "Heading is al-Bukhārī's own tarjama, on https://shamela.ws/book/735/10697 (note links /10698).",
+   "original_proposal": "**M-0706** (I2981, link): Heading is al-Bukhārī's own tarjama, on https://shamela.ws/book/735/10697 (note links /10698).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0707",
+   "approved_version": "M-0707.r1",
+   "apply_text": "'... around Dhū al-Khalaṣa', which a narrator glosses in the report as «طاغية دوس التي كانوا يعبدون في الجاهلية» ('the idol of Daws that they worshipped before Islam') (no. 7116 Fatḥ, al-Bughā 6699; also Muslim 2906).",
+   "original_proposal": "**M-0707** (I2982, speaker): Words are Mohammed's (Abū Hurayra narrating); the gloss 'the idol of Daws' is in the report (وذو الخلصة طاغية دوس التي كانوا يعبدون في الجاهلية). Also in Muslim 2906.",
+   "evidence": [
+    {
+     "text": "(لا تقوم الساعة حتى تضطرب أليات نساء دوس على ذي الخلصة) . وذو الخلصة: طاغية دوس التي كانوا يعبدون في الجاهلية. أخرجه مسلم في الفتن",
+     "url": "https://shamela.ws/book/735/10698"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "cmp-s7-ittifaq",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s7",
+  "title": "Arabic claims scholarly agreement the English drops",
+  "en": [
+   "What you have done is unquestionably forbidden (haraam)."
+  ],
+  "ar": [
+   "وما فعلتموه حرام بالاتفاق"
+  ],
+  "body": "<p>The Arabic claims scholarly agreement, which the English leaves out. <span lang=ar dir=rtl>حرام بالاتفاق</span> means \"forbidden <i>by the agreement</i> [of the scholars]\" (ittifaq). The English \"unquestionably forbidden\" is only emphasis.</p><p>The Arabic claim is the stronger one and it is unsupported. The letter's own definition of an envoy is \"people who are sent from one group of people to another\" for reconciliation or to deliver a message. Foley, Sotloff and Haines were kidnapped; nobody sent them to ISIS. The classical rule that envoys are not killed (Ibn Mas'ud's report, which the letter quotes correctly; Ibn Masʿūd himself later had Ibn al-Nawwāḥa beheaded once he was no longer an envoy; see the note on the envoys' sequel) does not by itself reach them, and no scholarly agreement that it does is cited.</p><p>The word may be the modest one. Al-Kafawī: <span lang=ar dir=rtl>وَالْإِجْمَاع: اتِّفَاق جَمِيع الْعلمَاء، والاتفاق: اتِّفَاق معظمهم وَأَكْثَرهم</span> ('<i>ijmāʿ</i> is the agreement of all the scholars; <i>ittifāq</i>, the agreement of most of them'), <a class=\"bk\" href=\"https://shamela.ws/book/7037/28\" target=\"_blank\" rel=\"noopener\"><i>al-Kulliyyāt</i> p. 42</a>. But the usage is not fixed: on the same page al-Kafawī gives the lexical sense of <span lang=ar dir=rtl>إجماع</span> as plain <span lang=ar dir=rtl>اتفاق</span> («<span lang=ar dir=rtl>أجمع القوم على كذا: إذا اتفقوا</span>», 'the people <i>ajmaʿū</i> on something: when they agreed'), and Ibn Ḥazm states his consensus claims with <span lang=ar dir=rtl>اتفقوا</span>, adding «<span lang=ar dir=rtl>ولا نقطع على انه إجماع</span>» ('we do not affirm that it is a consensus') where he is unsure (<a class=\"bk\" href=\"https://shamela.ws/book/12446/109\" target=\"_blank\" rel=\"noopener\"><i>Marātib al-ijmāʿ</i> p. 114</a>). Read either way, the claim is unsupported. Even in that weaker sense the claim holds only for killing an envoy on his mission, where the fiqh encyclopedia records a single Shāfiʿī dissent, al-Rūyānī's, for an envoy who brings threats, which the Shāfiʿī school's relied-upon view rejects (<a class=\"bk\" href=\"https://shamela.ws/book/11430/23896\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 37/179</a>). No source records an agreement, of most scholars or of all, that journalists or aid workers are envoys. Treated as captives rather than envoys, they fall under a rule that is disputed, not agreed: Ibn Ḥazm lists the killing, ransom or release of captives from the People of the Book as a matter of disagreement («<span lang=ar dir=rtl>واختلفوا في قتلهم وفدائهم واطلاقهم</span>», 'they disagreed on killing them, ransoming them and releasing them'), <a class=\"bk\" href=\"https://shamela.ws/book/12446/109\" target=\"_blank\" rel=\"noopener\"><i>Marātib al-ijmāʿ</i> p. 114</a>.</p>",
+  "sources": [
+   "Letter §7 (AR p. 10)",
+   "<a href=\"https://shamela.ws/book/7037/28\">al-Kafawī, al-Kulliyyāt p. 42</a>",
+   "<a href=\"https://shamela.ws/book/12446/109\">Ibn Ḥazm, Marātib al-ijmāʿ p. 114</a>",
+   "<a href=\"https://shamela.ws/book/11430/23896\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 37/179 (modern)</a>"
+  ],
+  "report": "Comparison T1 #11",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "basis": "The Arabic claims حرام بالاتفاق, a scholarly agreement it never shows; the English 'unquestionably forbidden' is only emphasis.",
+  "verdict_line": "Wrong in the Arabic only: unsupported «بالاتفاق»",
+  "redline": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "note": {
+  "id": "rd-muslim-976-mother",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s20",
+  "title": "Visiting his mother's grave: Muslim's version adds a refusal",
+  "en": [
+   "Permission has been granted for Muhammad to visit his mother’s grave"
+  ],
+  "ar": [
+   "فَقَدْ أُذِنَ لِمُحَمَّدٍ فِي زِيَارَةِ قَبْرِ أُمِّهِ"
+  ],
+  "body": "<p>The clause about his mother is not in <a class=\"bk\" href=\"https://shamela.ws/book/1727/2192\" target=\"_blank\" rel=\"noopener\">Muslim no. 977</a>, the first reference given; and the report beside it in Muslim, <a class=\"bk\" href=\"https://shamela.ws/book/1727/2190\" target=\"_blank\" rel=\"noopener\">no. 976</a>, pairs the permission with a refusal: <span lang=ar dir=rtl>اسْتَأْذَنْتُ رَبِّي أَنْ أَسْتَغْفِرَ لِأُمِّي فَلَمْ يَأْذَنْ لِي. وَاسْتَأْذَنْتُهُ أَنْ أَزُورَ قَبْرَهَا فأذن لي</span> ('I asked my Lord's permission to ask forgiveness for my mother and he did not permit me; I asked to visit her grave and he permitted me').</p><p>The clause is in the letter's second reference, <a class=\"bk\" href=\"https://shamela.ws/book/1435/1830\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 1054</a>: <span lang=ar dir=rtl>قد كنت نهيتكم عن زيارة القبور، فقد أذن لمحمد في زيارة قبر أمه، فزوروها فإنها تذكر الآخرة</span>, which al-Tirmidhī grades <i>ḥasan ṣaḥīḥ</i>. So the wording is accurate to that source; the fault is putting Muslim 977 first and leaving out Muslim 976.</p><p>The letter quotes the permission and leaves out, in the same collection, that Mohammed was refused leave to pray for her forgiveness.</p>",
+  "sources": [
+   "Muslim no. 977 (shamela.ws/book/1727/2192)",
+   "Muslim no. 976 (shamela.ws/book/1727/2190)",
+   "al-Tirmidhī no. 1054, Shākir ed. 3/361 (shamela.ws/book/1435/1830)"
+  ],
+  "report": "Audit Part D2, Finding F7 ('Omission next to fn. 49')",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Omission in both versions",
+  "basis": "The Arabic quotes the same wording with the same references (Muslim 977, Tirmidhī 1054) as the English.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0934",
+   "approved_version": "M-0934",
+   "apply_text": "The version of no. 976 closest to the letter's wording is the second (108, https://shamela.ws/book/1727/2191): Mohammed weeps at his mother's grave, says he was refused leave to ask forgiveness for her and allowed to visit, and ends 'فزوروا القبور فإنها تذكر الموت'. The refusal is inside the very hadith that carries the visiting command.",
+   "original_proposal": "**M-0934** (I3832, application): The version of no. 976 closest to the letter's wording is the second (108, https://shamela.ws/book/1727/2191): Mohammed weeps at his mother's grave, says he was refused leave to ask forgiveness for her and allowed to visit, and ends 'فزوروا القبور فإنها تذكر الموت'. The refusal is inside the very hadith that carries the visiting command.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "note": {
+  "id": "cmp-s9b-daesh",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Daesh\" in Arabic, the formal name in English",
+  "en": [
+   "affiliated with what was known at the time as the Islamic State in Iraq and the Levant (ISIL)"
+  ],
+  "ar": [
+   "داعش"
+  ],
+  "body": "<p>Cosmetic. The Arabic says Shaker Wahib was <span lang=ar dir=rtl>المنتمي لـ\"داعش\" (في حينها)</span>, using the derogatory acronym the group rejects. The English uses the formal name. The Arabic also adds <span lang=ar dir=rtl>(في حينها)</span>, \"as it was then\", since the video predates the declaration of the caliphate and the change of name. The English renders that by \"what was known at the time as\". No change in the argument; the difference is one of tone toward the group, sharper in Arabic.</p>",
+  "sources": [
+   "Letter §9b (AR p. 16)"
+  ],
+  "report": "Comparison T1 #20",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "داعش (في حينها) against 'what was known at the time as ISIL': a difference of tone; both are accurate.",
+  "verdict_line": "Difference of tone; neither version wrong",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0667",
+   "approved_version": "M-0667",
+   "apply_text": "'the derogatory acronym the group rejects' has no source; low stakes.",
+   "original_proposal": "**M-0667** (I2811, other): 'the derogatory acronym the group rejects' has no source; low stakes.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0668",
+   "approved_version": "M-0668.r1",
+   "apply_text": "The Arabic also adds «(في حينها)», 'as it was then', since the group still went by that name when the video was made (the letter dates it to June 2014; the caliphate and the new name were proclaimed on 29 June 2014).",
+   "original_proposal": "**M-0668** (I2814, other): 'since the video predates the declaration of the caliphate and the change of name' is unsourced; the letter dates the upload June 2014 (AR fn 16-36: في شهر ٦/ ٢٠١٤), the caliphate was declared 29 June 2014. Needs a dated news source or softening.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

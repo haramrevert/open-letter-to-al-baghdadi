@@ -1,0 +1,42 @@
+[
+ {
+  "id": "C-337",
+  "status": "applied",
+  "detail": "FSA quote completed: '... civilians, population centers, and institutions' (from the earlier source check; islamqa.org not re-read from here)."
+ },
+ {
+  "id": "M-0944",
+  "status": "applied",
+  "detail": "Ranking confirmed; added that only the islamqa repost names Bin Bayyah, Daily Sabah and IBTimes name Gomaa only."
+ },
+ {
+  "id": "M-0945",
+  "status": "applied",
+  "detail": "Revision r1: demands attributed to the English release as posted on islamqa.org; note that the Arabic original was not located."
+ },
+ {
+  "id": "M-0946",
+  "status": "applied",
+  "detail": "Unconfirmed Arabic wording of the Cairo call taken out of quotation marks and paraphrased, flagged as not yet confirmed verbatim; added that Bin Bayyah is not said to have signed it. The PC check of the Al Jazeera text is still open."
+ },
+ {
+  "id": "M-0947",
+  "status": "applied",
+  "detail": "Revision r1: the letter's removal route (ahl al-ḥall wa-l-ʿaqd, without fitna) added; diplomatic isolation vs joining the uprising distinguished."
+ },
+ {
+  "id": "M-0948",
+  "status": "conflict",
+  "detail": "M-0947.r1 and M-0948.r1 both rewrite the sentence equating FSA support with \"armed rebellion\". Merged into one sentence: M-0947.r1's two-route frame plus M-0948.r1's \"in our reading\", \"materially and morally\" and the \"defending civilians\" framing sentence; nothing of either approved text dropped in substance."
+ },
+ {
+  "id": "M-0949",
+  "status": "applied",
+  "detail": "Spelling \"Muhammad al-Yacoubi\" (no. 123, as in en_sign.json); Sky News 19 Jun 2012 and al-Majalla 13 Aug 2013 named in the source line (no URLs given in the proposal)."
+ },
+ {
+  "id": "M-0950",
+  "status": "applied",
+  "detail": "\"repost of 31 Aug 2012\" changed to \"reposted 31 Aug 2012\"."
+ }
+]

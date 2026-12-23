@@ -1,0 +1,117 @@
+{
+ "note": {
+  "id": "cmp-s21-bawah",
+  "cat": "diff",
+  "severity": 3,
+  "section": "s21",
+  "title": "Kufr bawah: consensus moved from the act to the person",
+  "en": [
+   "where all Muslims are in consensus regarding such a person being a non-Muslim"
+  ],
+  "ar": [
+   "مما انعقد إجماع المسلمين على التكفير به"
+  ],
+  "body": "<p>The English raises an already raised bar. The Arabic: <span lang=ar dir=rtl>أي بكفر اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به</span>, kufr he has openly admitted, of a kind on which Muslims agree by consensus <i>that it is kufr</i>. In the English the consensus is about the <i>person</i> being a non-Muslim, a test that can hardly ever be met.</p><p>Both versions add a condition the hadith lacks. <a class=\"bk\" href=\"https://shamela.ws/book/1687/1220\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>إلا أن يكون كفرا بواحا أي جهارا</span> (\"i.e. public\"). <a class=\"bk\" href=\"https://shamela.ws/book/1673/7439\" target=\"_blank\" rel=\"noopener\">Ibn Hajar, quoting al-Khattabi</a>: bawah means <span lang=ar dir=rtl>ظاهرا باديا</span> (\"manifest, evident\"), and \"proof from God\" means <span lang=ar dir=rtl>نص آية أو خبر صحيح لا يحتمل التأويل</span> (\"a verse or sound report that admits no other interpretation\"). Bawah describes how visible the act is, not a confession. Both versions also state only the prohibition. Ibn Hajar also reports, from 'some of them', that the correct view on a ruler who turns unjust is that rising against him is forbidden <span lang=ar dir=rtl>إلا أن يكفر فيجب الخروج عليه</span> ('unless he commits kufr, and then rising against him is obligatory'). On that view, once the ruler commits kufr, rebellion becomes <i>obligatory</i>. None of the fiqh dictionaries searched has an entry for <i>bawāḥ</i>; the term lives in hadith commentary.</p><p>Best defence: \"admits no interpretation\" is close to a consensus test, and Ibn Hajar bars rebellion while the act admits interpretation. The self-admission condition has no support in the passages read.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 2/416 (b-w-h)",
+   "Ibn Hajar, Fath al-Bari 13/8 (shamela.ws/book/1673/7439)",
+   "al-Bukhari, kufr bawah hadith, before no. 7057"
+  ],
+  "report": "Comparison T1 #31; Comparison T2 (بَواح); Audit Part B, Part 2 #10",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both add a condition the hadith lacks (Arabic اعترف هو به صراحة مما انعقد إجماع المسلمين على التكفير به, consensus on the act); the English moves the consensus onto the person.",
+  "verdict_line": "Wrong in both versions; the English raises the bar further",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "such a person being a non-Muslim",
+    "fix": "such an act being kufr"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-343",
+   "approved_version": "C-343",
+   "apply_text": "· severity 2 · speaker · Note cmp-s21-bawah (s21), 'Kufr bawah: consensus moved from the act to the person'  \n*Items: I3945*\n\n- **Problem:** The sentence makes al-Khaṭṭābī the source of both glosses. On Fatḥ al-Bārī 13/8 (https://shamela.ws/book/1673/7439) only the bawāḥ gloss is his (قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا); the burhān gloss (أي نص آية أو خبر صحيح لا يحتمل التأويل) is a separate lemma in Ibn Ḥajar's own voice. Note aud-f5-kufr-bawah credits it to Ibn Ḥajar, so the two notes disagree.\n- **Now:** Ibn Hajar, quoting al-Khattabi: bawah means ظاهرا باديا (\"manifest, evident\"), and \"proof from God\" means\n- **Proposed:** Al-Khattabi, quoted by Ibn Hajar: bawah means ظاهرا باديا (\"manifest, evident\"). Ibn Hajar himself explains \"proof from God\" as",
+   "original_proposal": "**C-343** · severity 2 · speaker · Note cmp-s21-bawah (s21), 'Kufr bawah: consensus moved from the act to the person'  \n*Items: I3945*\n\n- **Problem:** The sentence makes al-Khaṭṭābī the source of both glosses. On Fatḥ al-Bārī 13/8 (https://shamela.ws/book/1673/7439) only the bawāḥ gloss is his (قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا); the burhān gloss (أي نص آية أو خبر صحيح لا يحتمل التأويل) is a separate lemma in Ibn Ḥajar's own voice. Note aud-f5-kufr-bawah credits it to Ibn Ḥajar, so the two notes disagree.\n- **Now:** Ibn Hajar, quoting al-Khattabi: bawah means ظاهرا باديا (\"manifest, evident\"), and \"proof from God\" means\n- **Proposed:** Al-Khattabi, quoted by Ibn Hajar: bawah means ظاهرا باديا (\"manifest, evident\"). Ibn Hajar himself explains \"proof from God\" as",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-344",
+   "approved_version": "C-344",
+   "apply_text": "· severity 2 · lexicon · Note cmp-s21-bawah (s21)  \n*Items: I3947*\n\n- **Problem:** 'Bawah describes how visible the act is, not a confession' is right for the hadith, but the root also covers self-disclosure: Lisān al-ʿArab 2/416 (https://shamela.ws/book/1687/1220) وباح بسره: أظهره; al-Khaṭṭābī derives bawāḥ from باح بالشيء ... إذا أذاعه وأظهره (Fatḥ 13/8). The note should say why the confession reading still fails: the hadith's verb is تروا ('you see'), and Lisān glosses this hadith أي جهارا. Same point as I3906 in note aud-f5-kufr-bawah; keep the two notes worded alike.\n- **Now:** Bawah describes how visible the act is, not a confession.\n- **Proposed:** The root can mean disclosing a secret (باح بسره, Lisān al-ʿArab 2/416), but in the hadith the kufr is something 'you see' (إلا أن تروا), and both glosses describe how visible it is to others, not a confession.",
+   "original_proposal": "**C-344** · severity 2 · lexicon · Note cmp-s21-bawah (s21)  \n*Items: I3947*\n\n- **Problem:** 'Bawah describes how visible the act is, not a confession' is right for the hadith, but the root also covers self-disclosure: Lisān al-ʿArab 2/416 (https://shamela.ws/book/1687/1220) وباح بسره: أظهره; al-Khaṭṭābī derives bawāḥ from باح بالشيء ... إذا أذاعه وأظهره (Fatḥ 13/8). The note should say why the confession reading still fails: the hadith's verb is تروا ('you see'), and Lisān glosses this hadith أي جهارا. Same point as I3906 in note aud-f5-kufr-bawah; keep the two notes worded alike.\n- **Now:** Bawah describes how visible the act is, not a confession.\n- **Proposed:** The root can mean disclosing a secret (باح بسره, Lisān al-ʿArab 2/416), but in the hadith the kufr is something 'you see' (إلا أن تروا), and both glosses describe how visible it is to others, not a confession.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0956",
+   "approved_version": "M-0956",
+   "apply_text": "جهارا is an adverb, 'openly'; 'i.e. public' is acceptable but 'openly' is closer. Lisān 2/416 also has the parallel hadith إلا أن يكون معصية بواحا أي جهارا ('unless it is open disobedience'), which shows bawāḥ qualifies the deed's visibility, not a confession. https://shamela.ws/book/1687/1220",
+   "original_proposal": "**M-0956** (I3943, translation): جهارا is an adverb, 'openly'; 'i.e. public' is acceptable but 'openly' is closer. Lisān 2/416 also has the parallel hadith إلا أن يكون معصية بواحا أي جهارا ('unless it is open disobedience'), which shows bawāḥ qualifies the deed's visibility, not a confession. https://shamela.ws/book/1687/1220",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0957",
+   "approved_version": "M-0957",
+   "apply_text": "ظاهرا باديا is al-Khaṭṭābī's gloss (Fatḥ 13/8, https://shamela.ws/book/1673/7439), and it agrees with Lisān 2/416. Al-Khaṭṭābī's own derivation is باح بالشيء ... إذا أذاعه وأظهره ('when he spread it and made it known'), so the root sense of disclosure is acknowledged in the source the note uses.",
+   "original_proposal": "**M-0957** (I3944, lexicon): ظاهرا باديا is al-Khaṭṭābī's gloss (Fatḥ 13/8, https://shamela.ws/book/1673/7439), and it agrees with Lisān 2/416. Al-Khaṭṭābī's own derivation is باح بالشيء ... إذا أذاعه وأظهره ('when he spread it and made it known'), so the root sense of disclosure is acknowledged in the source the note uses.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0958",
+   "approved_version": "M-0958",
+   "apply_text": "'Both versions also state only the prohibition' is true of the kufr case. The letter does go further for the sinful ruler (removal by ahl al-ḥall wa-l-ʿaqd if possible without fitna), which matches al-Dāwūdī's report on the same Fatḥ page: الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر ('the scholars' position on unjust rulers: if he can be removed without fitna or wrong, it is obligatory; otherwise patience is obligatory'), Fatḥ 13/8, https://shamela.ws/book/1673/7439.",
+   "original_proposal": "**M-0958** (I3948, consistency): 'Both versions also state only the prohibition' is true of the kufr case. The letter does go further for the sinful ruler (removal by ahl al-ḥall wa-l-ʿaqd if possible without fitna), which matches al-Dāwūdī's report on the same Fatḥ page: الذي عليه العلماء في أمراء الجور أنه إن قدر على خلعه بغير فتنة ولا ظلم وجب، وإلا فالواجب الصبر ('the scholars' position on unjust rulers: if he can be removed without fitna or wrong, it is obligatory; otherwise patience is obligatory'), Fatḥ 13/8, https://shamela.ws/book/1673/7439.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0959",
+   "approved_version": "M-0959",
+   "apply_text": "The 'some of them' report sits inside Ibn Ḥajar's quotation of Ibn al-Tīn from al-Dāwūdī (ونقل ابن التين عن الداودي ... وعن بعضهم ...), Fatḥ 13/8. It is not Ibn Ḥajar's own preference. The note says 'reports', which is correct; adding the chain would make the attribution precise.",
+   "original_proposal": "**M-0959** (I3949, speaker): The 'some of them' report sits inside Ibn Ḥajar's quotation of Ibn al-Tīn from al-Dāwūdī (ونقل ابن التين عن الداودي ... وعن بعضهم ...), Fatḥ 13/8. It is not Ibn Ḥajar's own preference. The note says 'reports', which is correct; adding the chain would make the attribution precise.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0960",
+   "approved_version": "M-0960",
+   "apply_text": "The negative claim names no dictionaries, so the reader cannot check it. Not re-tested here. It should name the works searched (e.g. al-Taʿrīfāt, Anīs al-fuqahāʾ, al-Muṭliʿ, Muʿjam lughat al-fuqahāʾ) or be dropped.",
+   "original_proposal": "**M-0960** (I3952, lexicon): The negative claim names no dictionaries, so the reader cannot check it. Not re-tested here. It should name the works searched (e.g. al-Taʿrīfāt, Anīs al-fuqahāʾ, al-Muṭliʿ, Muʿjam lughat al-fuqahāʾ) or be dropped.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0961",
+   "approved_version": "M-0961",
+   "apply_text": "Same as I3952.",
+   "original_proposal": "**M-0961** (I3953, lexicon): Same as I3952.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0962",
+   "approved_version": "M-0962",
+   "apply_text": "No link. Lisān 2/416 = https://shamela.ws/book/1687/1220 (page title ج2 ص416 checked).",
+   "original_proposal": "**M-0962** (I3957, link): No link. Lisān 2/416 = https://shamela.ws/book/1687/1220 (page title ج2 ص416 checked).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0963",
+   "approved_version": "M-0963",
+   "apply_text": "'before no. 7057' is the Fatḥ layout (isnad 7055, matn 7056). The hadith is no. 7056 (al-Bughā 6647), https://shamela.ws/book/735/10626, as note 190 cites it.",
+   "original_proposal": "**M-0963** (I3959, link): 'before no. 7057' is the Fatḥ layout (isnad 7055, matn 7056). The hadith is no. 7056 (al-Bughā 6647), https://shamela.ws/book/735/10626, as note 190 cites it.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

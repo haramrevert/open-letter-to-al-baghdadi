@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "cmp-intro-nasiha",
+  "cat": "translation",
+  "severity": 1,
+  "section": "intro",
+  "title": "\"[Rectifying]\" is added to nasiha",
+  "en": [
+   "Religion is [rectifying] advice"
+  ],
+  "ar": [
+   "الدين النصيحة"
+  ],
+  "body": "<p>The bracketed word is an addition. <a class=\"bk\" href=\"https://shamela.ws/book/1687/1420\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab 2/616</a>, quoting Ibn al-Athir: <span lang=ar dir=rtl>النصيحة كلمة يعبر بها عن جملة هي إرادة الخير للمنصوح له … وأصل النصح: الخلوص</span> (\"nasiha is one word for a whole idea: wanting good for the one advised... the root meaning of nush is purity, sincerity\"). In the hadith the word means sincere goodwill. The root does have a mending sense: «<span lang=ar dir=rtl>نصحت الثوب إذا خطته</span>» (\"I naṣaḥtu the garment: I sewed it\"), a «<span lang=ar dir=rtl>موضع إصلاح وخياطة</span>» (\"place of repair and sewing\"), <a class=\"bk\" href=\"https://shamela.ws/book/1687/1421\" target=\"_blank\" rel=\"noopener\">2/617</a>, and al-Jawharī derives <i>al-tawba al-naṣūḥ</i> from mending. So \"[rectifying]\" is not baseless lexically, but for <i>al-dīn al-naṣīḥa</i> Ibn al-Athīr's \"wanting good\" is the sense, and \"rectifying\" casts the letter as a correction of al-Baghdadi before it begins.</p><p>The same passage glosses <i>naṣīḥa</i> to rulers: «<span lang=ar dir=rtl>ونصيحة الأئمة: أن يطيعهم في الحق ولا يرى الخروج عليهم إذا جاروا</span>» (\"counsel to the imams is to obey them in what is right and not to hold with rising against them when they are unjust\"), <a class=\"bk\" href=\"https://shamela.ws/book/1687/1420\" target=\"_blank\" rel=\"noopener\">2/616</a>. That is Ibn al-Athīr's opinion (d. 606), the later majority position the letter takes in §21, which the note on §21 shows is disputed.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab (n-s-h) <a href=\"https://shamela.ws/book/1687/1420\">2/616</a>, <a href=\"https://shamela.ws/book/1687/1421\">2/617</a>"
+  ],
+  "report": "Comparison T2 (النصيحة)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic has only الدين النصيحة; '[rectifying]' is an English addition.",
+  "verdict_line": "Wrong in the English only: «النصيحة» is sincere goodwill",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "[rectifying] advice",
+    "fix": "sincere goodwill (nasiha)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "cq-D5b-kashf-page",
+  "cat": "reference",
+  "severity": 1,
+  "section": "s14",
+  "title": "Arabic footnote 47: Kashf al-khafāʾ has no page 654 in volume 2",
+  "en": [],
+  "ar": [
+   "كما في كشف الخفاء للمحدث العجلوني (٢/ ٦٥٤)"
+  ],
+  "body": "<p><b>The reference is wrong: the entry al-Mizzī's grading comes from is no. 1665, at 2/49–50.</b> Al-ʿAjlūnī's <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i></a> has al-Mizzī's words there twice. The letter's own wording is inside Ibn Ḥajar's passage, <span lang=ar dir=rtl>وقال المزي: روي من طرق تبلغ رتبة الحسن</span> ('al-Mizzī said: it is reported by routes that reach the grade of ḥasan'), and again as reported from al-Sakhāwī's <i>al-Maqāṣid</i>: <span lang=ar dir=rtl>وقال المزي: إن طرقه تبلغ رتبة الحسن</span> ('al-Mizzī said: its routes reach the grade of ḥasan'), <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\">2/49</a>. Volume 2 ends at <a class=\"bk\" href=\"https://shamela.ws/book/9576/1071\" target=\"_blank\" rel=\"noopener\">p. 523</a> in the Hindāwī edition, the one checked. In the al-Qudsī and al-Qallāsh editions the entry is reported at 2/44–45 and 2/56–57, and their second volumes end at p. 424 and p. 570; which length belongs to which edition, and these entry pages, were not checked, but no edition read has a page 654 in volume 2.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/9576/598\">al-ʿAjlūnī, Kashf al-khafāʾ no. 1665, 2/49–50 (ed. Hindāwī, al-Maktaba al-ʿAṣriyya 2000)</a>"
+  ],
+  "report": "classical-quotes-audit.md D5b and Summary",
+  "src": "r4-cq"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic only: wrong volume and page",
+  "basis": "Only the Arabic fn. 21-47 cites Kashf al-khafāʾ; the English fn. 47 does not.",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "العجلوني (٢/ ٦٥٤)",
+    "fix": "العجلوني (٢/ ٤٩-٥٠، رقم ١٦٦٥)"
+   }
+  ]
+ }
+}

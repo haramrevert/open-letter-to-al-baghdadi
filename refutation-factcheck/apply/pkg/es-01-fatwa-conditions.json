@@ -1,0 +1,88 @@
+{
+ "note": {
+  "id": "es-01-fatwa-conditions",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 1: the rule against partial citation, broken by the letter itself",
+  "en": [
+   "strict subjective and objective prerequisites"
+  ],
+  "ar": [
+   "لا يجوز في الإسلام الإفتاء"
+  ],
+  "body": "<p><b>Contradicted by the letter's own body. The Arabic sets the mujtahid's bar, the strict end of a real uṣūl position, and the letter then quotes its own authorities in part, which is what this point forbids.</b></p><p>The strict form is real. The Ḥanafī Ibn al-Humām, <a class=\"bk\" href=\"https://shamela.ws/book/21744/3352\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 7/256</a>: <span lang=ar dir=rtl>وقد استقر رأي الأصوليين على أن المفتي هو المجتهد</span> ('the uṣūl scholars have settled that the mufti is the mujtahid'). The schools' practice is lighter. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/2186/43\" target=\"_blank\" rel=\"noopener\"><i>al-Majmūʿ</i> 1/44</a>, adopting Ibn al-Ṣalāḥ's grades, accepts the mufti who only transmits his school: <span lang=ar dir=rtl>فهذا يعتمد نقله وفتواه به</span> ('his transmission and his fatwa by it are relied on'). Neither summary says that the schools differ.</p><p>The second rule, to look at 'everything that the Qur'an and Hadith teach', is the one the letter breaks. It quotes al-Juwaynī's list of the mufti's sciences and leaves out his lighter chosen view and his <span lang=ar dir=rtl>لا يشترط أن يكون غواصا في بحور اللغة</span> ('he need not be a diver in the seas of language'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> ¶1484, 1491-1492</a>. It cites al-Ghazālī, <a class=\"bk\" href=\"https://shamela.ws/book/5459/340\" target=\"_blank\" rel=\"noopener\"><i>al-Mustaṣfā</i> p. 342</a>, from a chapter that argues for lowering the bar. In §24 it settles emigration with one hadith and leaves out the rest. Both scholars are quoted accurately but stripped of their context.</p><p>On the Arabic «شروط الاجتهاد» against the English 'learning requirements', see the note on that wording. See also the notes on §1.</p><p><b>Mohammed's own record.</b> Here it supports the letter. A man with a head wound was told by his companions that he had no concession to use dust in place of washing; he washed and died, and Mohammed said: <span lang=ar dir=rtl>قَتَلوهُ قَتَلَهُمُ اللهُ، ألا سألوا إذْ لم يَعلَموا</span> ('they killed him, may God kill them! Why did they not ask, when they did not know?'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/382\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 336</a>. Al-Arnaʾūṭ grades that route weak, and Ibn ʿAbbās's version, <a class=\"bk\" href=\"https://shamela.ws/book/117359/383\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 337</a>, a good hadith on a broken chain. Muʿādh's 'I will use my own judgement', which the jurists use for the qualified mufti, is graded weak by al-Arnaʾūṭ (<a class=\"bk\" href=\"https://shamela.ws/book/117359/3026\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 3592</a>), and al-Tirmidhī finds its chain not connected.</p>",
+  "sources": [
+   "Ibn al-Humām, Fatḥ al-qadīr 7/256 (OpenITI Shamela0021744)",
+   "al-Nawawī, al-Majmūʿ 1/44 (OpenITI Shamela0002186)",
+   "al-Juwaynī, al-Burhān ¶1491-1492",
+   "al-Ghazālī, al-Mustaṣfā pp. 342-345"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 1; executive-summary/review-executive-summary.md, point 1",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Broken by the letter's own body in both versions",
+  "basis": "The Arabic states the same rule against partial citation («ولا يجوز الاقتباس من آية ... دون اعتبار جميع النصوص»), and both bodies quote al-Juwaynī and al-Ghazālī without their qualifications.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-012",
+   "approved_version": "C-012",
+   "apply_text": "· severity 2 · application · Point 1: the rule against partial citation, broken by the letter itself (es-01-fatwa-conditions, note 6)  \n*Items: I0099*\n\n- **Problem:** Point 1's second rule (AR p. 30: «ولا يجوز الاقتباس من آية في القرآن الكريم لحكم ما دون اعتبار جميع النصوص»; EN: a portion of a verse without 'everything that the Qur'an and Hadith teach') concerns scripture. Quoting al-Juwaynī or al-Ghazālī in part is the same kind of fault but not what the point literally forbids. Only the §24 case (one hadith on emigration) breaks the rule as written.\n- **Now:** and the letter then quotes its own authorities in part, which is what this point forbids.\n- **Proposed:** and the letter then quotes its own authorities in part, the same fault this point forbids for scripture; in §24 it commits it with scripture itself.",
+   "original_proposal": "**C-012** · severity 2 · application · Point 1: the rule against partial citation, broken by the letter itself (es-01-fatwa-conditions, note 6)  \n*Items: I0099*\n\n- **Problem:** Point 1's second rule (AR p. 30: «ولا يجوز الاقتباس من آية في القرآن الكريم لحكم ما دون اعتبار جميع النصوص»; EN: a portion of a verse without 'everything that the Qur'an and Hadith teach') concerns scripture. Quoting al-Juwaynī or al-Ghazālī in part is the same kind of fault but not what the point literally forbids. Only the §24 case (one hadith on emigration) breaks the rule as written.\n- **Now:** and the letter then quotes its own authorities in part, which is what this point forbids.\n- **Proposed:** and the letter then quotes its own authorities in part, the same fault this point forbids for scripture; in §24 it commits it with scripture itself.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-013",
+   "approved_version": "C-013",
+   "apply_text": "· severity 2 · application · es-01-fatwa-conditions (note 6), al-Majmūʿ quote  \n*Items: I0103*\n\n- **Problem:** al-Majmūʿ 1/44 (https://shamela.ws/book/2186/43), the fourth grade: «أن يقوم بحفظ المذهب ونقله وفهمه في الواضحات والمشكلات ولكن عنده ضعف في تقرير أدلته وتحرير أقيسته فهذا يعتمد نقله وفتواه به». He must know, transmit and understand the school; 'only transmits' understates the bar.\n- **Now:** accepts the mufti who only transmits his school\n- **Proposed:** accepts a mufti who knows, transmits and understands his school in clear and hard cases but is weak in arguing its proofs",
+   "original_proposal": "**C-013** · severity 2 · application · es-01-fatwa-conditions (note 6), al-Majmūʿ quote  \n*Items: I0103*\n\n- **Problem:** al-Majmūʿ 1/44 (https://shamela.ws/book/2186/43), the fourth grade: «أن يقوم بحفظ المذهب ونقله وفهمه في الواضحات والمشكلات ولكن عنده ضعف في تقرير أدلته وتحرير أقيسته فهذا يعتمد نقله وفتواه به». He must know, transmit and understand the school; 'only transmits' understates the bar.\n- **Now:** accepts the mufti who only transmits his school\n- **Proposed:** accepts a mufti who knows, transmits and understands his school in clear and hard cases but is weak in arguing its proofs",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-014",
+   "approved_version": "C-014",
+   "apply_text": "· severity 1 · verdict · es-01-fatwa-conditions (note 6), 'Mohammed's own record'  \n*Items: I0116*\n\n- **Problem:** The note already gives no. 337 as 'a good hadith on a broken chain' (al-Arnaʾūṭ: «حديث حسن، وهذا إسناد منقطع», https://shamela.ws/book/117359/383). Al-Arnaʾūṭ adds on the same page that Ibn Ḥibbān, Ibn Khuzayma and al-Ḥākim graded the al-Walīd route sound. The note omits this, so the support for the letter looks weaker than the graders make it.\n- **Now:** Abū Dāwūd no. 337, a good hadith on a broken chain.\n- **Proposed:** Abū Dāwūd no. 337, a good hadith on a broken chain; al-Arnaʾūṭ adds that Ibn Ḥibbān, Ibn Khuzayma and al-Ḥākim graded another route (al-Walīd ibn ʿUbayd Allāh) sound.",
+   "original_proposal": "**C-014** · severity 1 · verdict · es-01-fatwa-conditions (note 6), 'Mohammed's own record'  \n*Items: I0116*\n\n- **Problem:** The note already gives no. 337 as 'a good hadith on a broken chain' (al-Arnaʾūṭ: «حديث حسن، وهذا إسناد منقطع», https://shamela.ws/book/117359/383). Al-Arnaʾūṭ adds on the same page that Ibn Ḥibbān, Ibn Khuzayma and al-Ḥākim graded the al-Walīd route sound. The note omits this, so the support for the letter looks weaker than the graders make it.\n- **Now:** Abū Dāwūd no. 337, a good hadith on a broken chain.\n- **Proposed:** Abū Dāwūd no. 337, a good hadith on a broken chain; al-Arnaʾūṭ adds that Ibn Ḥibbān, Ibn Khuzayma and al-Ḥākim graded another route (al-Walīd ibn ʿUbayd Allāh) sound.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-015",
+   "approved_version": "C-015",
+   "apply_text": "· severity 2 · symmetry · es-01-fatwa-conditions (note 6), Muʿādh hadith  \n*Items: I0119*\n\n- **Problem:** The refutation faults the letter for one-sided gradings, but here gives only the negative. Al-Arnaʾūṭ on Abū Dāwūd no. 3592 (https://shamela.ws/book/117359/3026): «إسناده ضعيف ... لكن مال إلى القول بصحته غير واحد من المحققين», naming al-Juwaynī (whom this note cites), Ibn al-ʿArabī, al-Khaṭīb, Ibn Taymiyya, Ibn Kathīr, Ibn al-Qayyim and al-Shawkānī. Al-Tirmidhī (no. 1328, https://shamela.ws/book/1435/2299): «ليس إسناده عندي بمتصل».\n- **Now:** is graded weak by al-Arnaʾūṭ (Abū Dāwūd no. 3592), and al-Tirmidhī finds its chain not connected.\n- **Proposed:** has a weak chain: al-Tirmidhī finds it not connected (no. 1328, https://shamela.ws/book/1435/2299) and al-Arnaʾūṭ grades it weak (Abū Dāwūd no. 3592, https://shamela.ws/book/117359/3026), though he notes that several scholars accepted it, among them al-Juwaynī, al-Khaṭīb, Ibn Taymiyya, Ibn Kathīr and Ibn al-Qayyim.",
+   "original_proposal": "**C-015** · severity 2 · symmetry · es-01-fatwa-conditions (note 6), Muʿādh hadith  \n*Items: I0119*\n\n- **Problem:** The refutation faults the letter for one-sided gradings, but here gives only the negative. Al-Arnaʾūṭ on Abū Dāwūd no. 3592 (https://shamela.ws/book/117359/3026): «إسناده ضعيف ... لكن مال إلى القول بصحته غير واحد من المحققين», naming al-Juwaynī (whom this note cites), Ibn al-ʿArabī, al-Khaṭīb, Ibn Taymiyya, Ibn Kathīr, Ibn al-Qayyim and al-Shawkānī. Al-Tirmidhī (no. 1328, https://shamela.ws/book/1435/2299): «ليس إسناده عندي بمتصل».\n- **Now:** is graded weak by al-Arnaʾūṭ (Abū Dāwūd no. 3592), and al-Tirmidhī finds its chain not connected.\n- **Proposed:** has a weak chain: al-Tirmidhī finds it not connected (no. 1328, https://shamela.ws/book/1435/2299) and al-Arnaʾūṭ grades it weak (Abū Dāwūd no. 3592, https://shamela.ws/book/117359/3026), though he notes that several scholars accepted it, among them al-Juwaynī, al-Khaṭīb, Ibn Taymiyya, Ibn Kathīr and Ibn al-Qayyim.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-016",
+   "approved_version": "C-016",
+   "apply_text": "· severity 2 · link · es-01-fatwa-conditions (note 6), sources[1] and sources[2]  \n*Items: I0121, I0122*\n\n- **Problem:** Two source entries give only OpenITI ids, no page link. Pages read: Fatḥ al-qadīr 7/256 = https://shamela.ws/book/21744/3352; al-Majmūʿ 1/44 = https://shamela.ws/book/2186/43.\n- **Now:** Ibn al-Humām, Fatḥ al-qadīr 7/256 (OpenITI Shamela0021744) || al-Nawawī, al-Majmūʿ 1/44 (OpenITI Shamela0002186)\n- **Proposed:** Ibn al-Humām, Fatḥ al-qadīr 7/256, https://shamela.ws/book/21744/3352 || al-Nawawī, al-Majmūʿ 1/44, https://shamela.ws/book/2186/43",
+   "original_proposal": "**C-016** · severity 2 · link · es-01-fatwa-conditions (note 6), sources[1] and sources[2]  \n*Items: I0121, I0122*\n\n- **Problem:** Two source entries give only OpenITI ids, no page link. Pages read: Fatḥ al-qadīr 7/256 = https://shamela.ws/book/21744/3352; al-Majmūʿ 1/44 = https://shamela.ws/book/2186/43.\n- **Now:** Ibn al-Humām, Fatḥ al-qadīr 7/256 (OpenITI Shamela0021744) || al-Nawawī, al-Majmūʿ 1/44 (OpenITI Shamela0002186)\n- **Proposed:** Ibn al-Humām, Fatḥ al-qadīr 7/256, https://shamela.ws/book/21744/3352 || al-Nawawī, al-Majmūʿ 1/44, https://shamela.ws/book/2186/43",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0016",
+   "approved_version": "M-0016",
+   "apply_text": "Verified on page https://shamela.ws/book/117359/382 (no. 336 begins at /381). Grading 'weak' is the editor al-Arnaʾūṭ's: «إسناده ضعيف ... والمحفوظ حديث عطاء عن ابن عباس»; Abū Dāwūd himself is silent.",
+   "original_proposal": "**M-0016** (I0117, other): Verified on page https://shamela.ws/book/117359/382 (no. 336 begins at /381). Grading 'weak' is the editor al-Arnaʾūṭ's: «إسناده ضعيف ... والمحفوظ حديث عطاء عن ابن عباس»; Abū Dāwūd himself is silent.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0017",
+   "approved_version": "M-0017",
+   "apply_text": "Body cites ¶1484 as well; list omits it.",
+   "original_proposal": "**M-0017** (I0123, link): Body cites ¶1484 as well; list omits it.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

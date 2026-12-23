@@ -1,0 +1,127 @@
+{
+ "note": {
+  "id": "sira-badr-two",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s8",
+  "title": "Badr: the two executions and the stated reason",
+  "en": [
+   "he only ordered that two captives be killed at the Battle of Badr: Uqbah ibn Abi Mu’ayt and Nadr ibn Al-Harith",
+   "They were leaders of war and war criminals"
+  ],
+  "ar": [
+   "أمر بقتل اثنين في معركة بدر",
+   "وجميع من قتلوا هم قادة ومجرمو حرب"
+  ],
+  "body": "<p><b>The sources give no war crime and no trial for these two killings, and the letter's account of one rests on an unnamed informant.</b> Ibn Isḥāq (Ibn Hishām, <a class=\"bk\" href=\"https://shamela.ws/book/23833/667\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 1/644</a>) reports al-Naḍr's killing <span lang=ar dir=rtl>كَمَا أَخْبَرَنِي بَعْضُ أَهْلِ الْعِلْمِ مِنْ أَهْلِ مَكَّةَ</span> ('as some people of knowledge from Mecca told me'). Of ʿUqba: <span lang=ar dir=rtl>فَمَنْ لِلصِّبْيَةِ يَا مُحَمَّدُ؟ قَالَ: النَّارُ</span> ('\"Then who will look after my children, Mohammed?\" He said: \"The Fire.\"').</p><p>Both men were bound captives, killed on the march home days after the battle. Their offence in the sīra is what they did in Mecca. 'War criminal' and the Nuremberg comparison are the letter's own framing.</p><p><b>The two versions make different claims.</b> The English adds 'only': two captives at Badr and no others. The Arabic says two at Badr and then <span lang=ar dir=rtl>وجميع مَنْ قتلوا هم قادة ومجرمو حرب</span> ('all who were killed were leaders and war criminals'), which concedes there were more than two and says every one of them was a leader. The notes on the conquest of Mecca and on Khaybar test that.</p><p><b>'Only two' is the first clause of a standard list, cut before the next.</b> Ibn al-Qayyim: <span lang=ar dir=rtl>فقتل يوم بدر من الأسرى عقبة بن أبي معيط، والنضر بن الحارث. وقتل من يهود جماعة كثيرين من الأسرى</span> ('at Badr he killed of the captives ʿUqba b. Abī Muʿayṭ and al-Naḍr b. al-Ḥārith, and of the Jews he killed a large number of captives'), <a class=\"bk\" href=\"https://shamela.ws/book/21713/1948\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 5/60</a> <i>(corrected 20 Dec 2026: was \"5/59\")</i>. Ibn ʿĀshūr, on 47:4, gives the longer list as <span lang=ar dir=rtl>ثبت في «الصحيح» ثبوتا مستفيضا</span> ('firmly established in the Ṣaḥīḥ through many reports'): al-Naḍr, ʿUqba, the Qurayẓa captives, two men at the conquest of Mecca and Abū ʿAzza after Uḥud (<a class=\"bk\" href=\"https://shamela.ws/book/9776/8906\" target=\"_blank\" rel=\"noopener\">26/81</a>). Ibn Isḥāq counts the Qurayẓa men at six or seven hundred, or eight to nine hundred (<a class=\"bk\" href=\"https://shamela.ws/book/23833/978\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/240-241</a>). No source before the letter says 'only two'.</p>",
+  "sources": [
+   "Ibn Hishām, al-Sīra al-nabawiyya 1/644 (shamela.ws/book/23833/667)",
+   "Ibn al-Qayyim, Zād al-maʿād 5/60 (shamela.ws/book/21713/1948)",
+   "Ibn ʿĀshūr, al-Taḥrīr wa-l-tanwīr 26/81",
+   "Ibn Hishām, al-Sīra al-nabawiyya 2/240-241 (shamela.ws/book/23833)",
+   "(<a href=\"https://shamela.ws/book/21713/1948\">Zād al-maʿād 5/60</a>; <i>(corrected 20 Dec 2026: was \"5/59\")</i>)",
+   "(<a href=\"https://shamela.ws/book/9776/8906\">al-Taḥrīr wa-l-tanwīr 26/81</a>)",
+   "(<a href=\"https://shamela.ws/book/23833/978\">Sīrat Ibn Hishām 2/241</a>)"
+  ],
+  "report": "Audit Part C, intro and Finding 1(a); Comparison T1 #13",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The English adds 'only' (two captives); the Arabic says وجميع من قتلوا هم قادة ومجرمو حرب. Both call them war criminals, which the sources do not.",
+  "verdict_line": "Wrong in both versions, in different ways",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-231",
+   "approved_version": "C-231.r1",
+   "apply_text": "al-Naḍr, ʿUqba, the Qurayẓa captives, two men at the conquest of Mecca and Abū ʿAzza after Uḥud (26/81; not all of these are in the two Ṣaḥīḥs). Ibn ʿĀshūr (modern) adds his own view that وظاهر هذه الآية يعضد ما ذهب إليه الحسن وعطاء ('the apparent sense of this verse supports al-Ḥasan and ʿAṭāʾ', who held killing the captive forbidden), though in the same passage he says the killings do not contradict the verse لأنها جعلت التخيير لولي الأمر ('because it gave the choice to the ruler'). Against his reading of the verse stand Mohammed's own killings of captives, which he lists.",
+   "original_proposal": "**C-231** · severity 2 · application · note 110 (sira-badr-two), last paragraph  \n*Items: I2486*\n\n- **Problem:** On the same page Ibn ʿĀshūr notes al-Naḍr was killed before the verse came down, and adds: «وقال الحسن وعطاء: التخيير بين المن والفداء فقط دون قتل الأسير، فقتل الأسير يكون محظورا. وظاهر هذه الآية يعضد ما ذهب إليه الحسن وعطاء» (26/81, https://shamela.ws/book/9776/8906). This is the strongest classical support for the letter's reading of 47:4, and no note reports it. 'ثبت في الصحيح' is his claim; Abū ʿAzza is not in the two Ṣaḥīḥs.\n- **Now:** al-Naḍr, ʿUqba, the Qurayẓa captives, two men at the conquest of Mecca and Abū ʿAzza after Uḥud (26/81).\n- **Proposed:** al-Naḍr, ʿUqba, the Qurayẓa captives, two men at the conquest of Mecca and Abū ʿAzza after Uḥud (26/81; not all of these are in the two Ṣaḥīḥs). The same page grants the letter's reading of the verse: وظاهر هذه الآية يعضد ما ذهب إليه الحسن وعطاء ('the apparent sense of this verse supports al-Ḥasan and ʿAṭāʾ', who held killing the captive forbidden), right after listing the killings.",
+   "evidence": [
+    {
+     "text": "al-Taḥrīr wa-l-tanwīr 26/81: «وذلك كله لا يعارض هذه الآية لأنها جعلت التخيير لولي الأمر ... وظاهر هذه الآية يعضد ما ذهب إليه الحسن وعطاء»",
+     "url": "https://shamela.ws/book/9776/8906"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-232",
+   "approved_version": "C-232",
+   "apply_text": "· severity 2 · application · note 110 (sira-badr-two), last sentence  \n*Items: I2489*\n\n- **Problem:** 'No source before the letter says only two' needs qualifying. Al-Zuḥaylī's Āthār al-ḥarb (the modern work behind the letter's fn 20) has «فإذا قتل المسلمون اثنين من أسرى بدر الخمسين لأنهم كانوا قساة على المسلمين», footnoted to Haykal's Ḥayāt Muḥammad, so the words are Haykal's, quoted by al-Zuḥaylī. He then writes «وإنى دفعت هذا التعارض بأن قتل الأسرى فى السنة كان لحالات خاصة ... وتكون القاعدة المطردة في الأسرى هي العفو», and his footnote reports «موسى بن عقبة ينكر في مغازيه أن يكون الرسول قتل أحدا من الأسرى غير عقبة بن أبي معيط» (archive.org OCR, read in /home/user/w3-C2/dl/athar.txt; printed page not legible). Mūsā ibn ʿUqba's words were not checked at source. Agent 3 missed that the 'two of fifty' sentence is Haykal's.\n- **Now:** No source before the letter says 'only two'.\n- **Proposed:** No classical source says 'only two'. The nearest is modern: al-Zuḥaylī's Āthār al-ḥarb, the work behind the letter's fn. 20, quotes Haykal that the Muslims killed 'two of the fifty Badr captives', calls the Sunna's killings of captives 'special cases' and the steady rule pardon (وتكون القاعدة المطردة في الأسرى هي العفو), and reports in a footnote that Mūsā ibn ʿUqba denied that any captive but ʿUqba was killed (Āthār al-ḥarb, ch. 4; page to be added from the scan).",
+   "original_proposal": "**C-232** · severity 2 · application · note 110 (sira-badr-two), last sentence  \n*Items: I2489*\n\n- **Problem:** 'No source before the letter says only two' needs qualifying. Al-Zuḥaylī's Āthār al-ḥarb (the modern work behind the letter's fn 20) has «فإذا قتل المسلمون اثنين من أسرى بدر الخمسين لأنهم كانوا قساة على المسلمين», footnoted to Haykal's Ḥayāt Muḥammad, so the words are Haykal's, quoted by al-Zuḥaylī. He then writes «وإنى دفعت هذا التعارض بأن قتل الأسرى فى السنة كان لحالات خاصة ... وتكون القاعدة المطردة في الأسرى هي العفو», and his footnote reports «موسى بن عقبة ينكر في مغازيه أن يكون الرسول قتل أحدا من الأسرى غير عقبة بن أبي معيط» (archive.org OCR, read in /home/user/w3-C2/dl/athar.txt; printed page not legible). Mūsā ibn ʿUqba's words were not checked at source. Agent 3 missed that the 'two of fifty' sentence is Haykal's.\n- **Now:** No source before the letter says 'only two'.\n- **Proposed:** No classical source says 'only two'. The nearest is modern: al-Zuḥaylī's Āthār al-ḥarb, the work behind the letter's fn. 20, quotes Haykal that the Muslims killed 'two of the fifty Badr captives', calls the Sunna's killings of captives 'special cases' and the steady rule pardon (وتكون القاعدة المطردة في الأسرى هي العفو), and reports in a footnote that Mūsā ibn ʿUqba denied that any captive but ʿUqba was killed (Āthār al-ḥarb, ch. 4; page to be added from the scan).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0586",
+   "approved_version": "M-0586.r1",
+   "apply_text": "The sources give no war crime and no trial for these two killings. The letter cites no source for al-Naḍr's. Ibn Isḥāq reports it without a chain, and for who killed him (ʿAlī) he cites only كَمَا أَخْبَرَنِي بَعْضُ أَهْلِ الْعِلْمِ مِنْ أَهْلِ مَكَّةَ ('as some people of knowledge from Mecca told me').",
+   "original_proposal": "**M-0586** (I2472, application): The unnamed informant is Ibn Isḥāq's source for who killed al-Naḍr and where; the letter cites no source for al-Naḍr.",
+   "evidence": [
+    {
+     "text": "حتى إذا كان رسول الله ... بالصفراء قتل النضر بن الحارث، قتله علي بن أبي طالب، كما أخبرني بعض أهل العلم من أهل مكة",
+     "url": "https://shamela.ws/book/23833/667"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0587",
+   "approved_version": "M-0587",
+   "apply_text": "'Their offence in the sīra is what they did in Mecca' has no source in the note. al-Zuḥaylī (modern) gives it: لشدة إيذائهما للرسول (al-Fiqh al-islāmī 8/5915, https://shamela.ws/book/384/5730); classical: Ibn Hishām on al-Naḍr in Mecca (not located in this pass).",
+   "original_proposal": "**M-0587** (I2476, link): 'Their offence in the sīra is what they did in Mecca' has no source in the note. al-Zuḥaylī (modern) gives it: لشدة إيذائهما للرسول (al-Fiqh al-islāmī 8/5915, https://shamela.ws/book/384/5730); classical: Ibn Hishām on al-Naḍr in Mecca (not located in this pass).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0588",
+   "approved_version": "M-0588",
+   "apply_text": "Body and sources show an internal editing note '(corrected 20 Dec 2026: was \"5/59\")'.",
+   "original_proposal": "**M-0588** (I2485, other): Body and sources show an internal editing note '(corrected 20 Dec 2026: was \"5/59\")'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0589",
+   "approved_version": "M-0589",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0589** (I2492, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0590",
+   "approved_version": "M-0590",
+   "apply_text": "Book-home link.",
+   "original_proposal": "**M-0590** (I2493, link): Book-home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0591",
+   "approved_version": "M-0591",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0591** (I2494, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0592",
+   "approved_version": "M-0592",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0592** (I2495, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0593",
+   "approved_version": "M-0593",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0593** (I2496, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "late-origin-9-13",
+  "cat": "origin",
+  "severity": 3,
+  "section": "s10",
+  "title": "9:29 limited by 9:13: the letter's own splice of al-Manār",
+  "en": [
+   "As is clarified by a preceding verse in this Surah (chapter of the Qur’an), those intended by this verse are parties who pre-emptively attacked Muslims"
+  ],
+  "ar": [
+   "فالمقصود هنا هو من بدأ بمحاربة المسلمين"
+  ],
+  "body": "<p><b>The two halves of this argument come from Muḥammad ʿAbduh and Rashīd Riḍā (modern). Joining 9:13 to 9:29 appears first in the letter.</b></p><p>ʿAbduh ties the verses of Barāʾa to the covenant-breakers: <span lang=ar dir=rtl>وكذلك آيات سورة براءة نزلت في ناكثي العهد من المشركين</span> ('likewise the verses of Barāʾa came down about the polytheists who broke the covenant'), quoting 9:13, <a class=\"bk\" href=\"https://shamela.ws/book/12304/574\" target=\"_blank\" rel=\"noopener\"><i>al-Manār</i> 2/173</a>. Those are Arab polytheists, though ʿAbduh goes on to read the wars against Byzantium and Persia as self-defence too: «<span lang=ar dir=rtl>فالروم كانوا يعتدون على حدود البلاد العربية التي دخلت حوزة الإسلام ويؤذونهم ... وكان الفرس أشد إيذاء للمؤمنين</span>» (\"the Byzantines were attacking the borders of the Arab lands that had come under Islam and harming them ... and the Persians harmed the believers even more\"). Riḍā glosses 9:29 separately, by Byzantine aggression: <span lang=ar dir=rtl>أي قاتلوا من ذكر عند وجود ما يقتضي وجوب القتال كالاعتداء عليكم أو على بلادكم</span> ('fight those mentioned when there is something that makes fighting obligatory, such as aggression against you or your lands'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4125\" target=\"_blank\" rel=\"noopener\">10/255</a>.</p><p>Riḍā sides with \"some scholars\" (<span lang=ar dir=rtl>بعض العلماء</span>) who hold that starting war on the people of war for the jizya is not obligatory, and so grants that fiqh books state it. He writes against <span lang=ar dir=rtl>من يظن أن هذا واجب في الإسلام بالإجماع لما يراه في بعض كتب الفقه</span> ('whoever thinks this is obligatory in Islam by consensus because of what he sees in some fiqh books'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/4141\" target=\"_blank\" rel=\"noopener\">10/271</a>. The letter drops that admission and presents the restriction as the plain sense of the sūra. On 9:13 itself al-Ṭabarī reads Quraysh, not the People of the Book (see the note on fn. 41).</p>",
+  "sources": [
+   "Riḍā (and ʿAbduh), Tafsīr al-Manār <a href=\"https://shamela.ws/book/12304/574\">2/173</a>, <a href=\"https://shamela.ws/book/12304/4125\">10/255</a>, <a href=\"https://shamela.ws/book/12304/4141\">10/271</a>"
+  ],
+  "report": "Where the claims come from §3; trace-jihad.md Claim 2",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: no earlier source found links 9:13 to 9:29",
+  "basis": "Arabic «فالمقصود هنا هو من بدأ بمحاربة المسلمين ... (التوبة، ٩: ١٣)» and the English 'parties who pre-emptively attacked Muslims' make the same inference.",
+  "redline": []
+ }
+}

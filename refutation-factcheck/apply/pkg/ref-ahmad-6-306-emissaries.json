@@ -1,0 +1,54 @@
+{
+ "note": {
+  "id": "ref-ahmad-6-306-emissaries",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s7",
+  "title": "Ibn Masʿūd on envoys: Musnad 6/306 is right in the Risāla edition",
+  "en": [
+   "Narrated by Imam Ahmad in his Musnad, (Vol. 6, p. 306)."
+  ],
+  "ar": [
+   "رواه الإمام أحمد في مسنده (٦/ ٣٠٦)"
+  ],
+  "body": "<p><b>The reference is correct in the edition the letter uses.</b> In the Risāla edition of Aḥmad's <i>Musnad</i> (ed. al-Arnaʾūṭ), <a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">vol. 6, p. 306</a> holds no. 3761, Ibn Masʿūd's report on Musaylima's two envoys, which ends <span lang=ar dir=rtl>فمضت السنة أن الرسل لا تقتل</span> ('so the Sunna was established that envoys are not killed'). In the older Maymaniyya pagination the same report is at <a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">1/396</a>.</p><p>Al-Arnaʾūṭ grades the ḥadīth sound but this chain weak. The letter is not consistent in its editions: here it uses the Risāla volume and page, while its note 64 on «ارحموا ترحموا» uses the Maymaniyya pagination.</p>",
+  "sources": [
+   "Aḥmad, al-Musnad, Risāla ed., 6/306 no. 3761 (shamela.ws/book/25794/2791)",
+   "Aḥmad, al-Musnad, Maymaniyya pagination 1/396 (OpenITI 0241IbnHanbal.Musnad.JK000145)"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Correct in the Risāla edition (6/306 no. 3761).",
+  "verdict_line": "Correct in the edition the letter uses",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0421",
+   "approved_version": "M-0421",
+   "apply_text": "The Maymaniyya reference 1/396 is linked to the Risāla page (book/25794/2791), which shows 6/306, not 1/396. Agent 2 confirmed 1/396 only in OpenITI.",
+   "original_proposal": "**M-0421** (I1821, link): The Maymaniyya reference 1/396 is linked to the Risāla page (book/25794/2791), which shows 6/306, not 1/396. Agent 2 confirmed 1/396 only in OpenITI.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0422",
+   "approved_version": "M-0422",
+   "apply_text": "Editor also points to a sound chain at no. 3642 («وتقدم بإسناد صحيح برقم (٣٦٤٢)»), https://shamela.ws/book/25794/2791.",
+   "original_proposal": "**M-0422** (I1822, other): Editor also points to a sound chain at no. 3642 («وتقدم بإسناد صحيح برقم (٣٦٤٢)»), https://shamela.ws/book/25794/2791.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0423",
+   "approved_version": "M-0423",
+   "apply_text": "Per Agent 2 (OpenITI Maymaniyya): «ارحموا ترحموا» is at 2/165 (and 2/219); 2/160 holds the companion report «الراحمون يرحمهم الرحمن». So the letter's fn 64 is off by five pages as well as being in another edition. Not re-read by me (OpenITI only).",
+   "original_proposal": "**M-0423** (I1824, application): Per Agent 2 (OpenITI Maymaniyya): «ارحموا ترحموا» is at 2/165 (and 2/219); 2/160 holds the companion report «الراحمون يرحمهم الرحمن». So the letter's fn 64 is off by five pages as well as being in another edition. Not re-read by me (OpenITI only).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

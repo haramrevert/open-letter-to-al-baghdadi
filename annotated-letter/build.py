@@ -252,18 +252,24 @@ def main():
                     if found: break
                 if not found: misses.append((n['id'], lang, s)); continue
                 n['hits'][lang].append(found)
-        first = None
+        first = None; firstsec = None
         for lang in ('en', 'ar'):
             for (sec, kind, key, para, r) in n['hits'][lang]:
                 k = (secpos[sec], 0 if kind == 'p' else 1, key if isinstance(key, int) else 999, r[0])
-                if first is None or k < first: first = k
+                if first is None or k < first: first = k; firstsec = sec
         n['_sort'] = first or (secpos.get(n['section'], 99), 9, 999, 0)
-        n['home'] = (n['hits']['en'] or n['hits']['ar'] or [(n['section'],)])[0][0]
+        # B-5: a note is shown in the section of the hit that fixes its number, so numbers run in order on the page
+        n['home'] = firstsec or n['section']
     notes.sort(key=lambda n: n['_sort'])
     meta = {}
     for i, n in enumerate(notes, 1):
         n['num'] = i
         meta[n['id']] = dict(cat=n['cat'], severity=n['severity'], num=i, wrong_in=n['wrong_in'], vl=n['verdict_line'])
+    _numof = {n['id']: n['num'] for n in notes}
+    for n in notes:
+        n['body'] = resolve_note_refs(n['body'], _numof)
+        n['basis'] = NOTE_TOKEN.sub(lambda m: f"note {_numof.get(m[1], '')}", n['basis'] or '')
+        n['verdict_line'] = NOTE_TOKEN.sub(lambda m: f"note {_numof.get(m[1], '')}", n['verdict_line'] or '')
     for n in notes:
         for lang in ('en', 'ar'):
             for j, (sec, kind, key, para, (a, b)) in enumerate(n['hits'][lang]):
@@ -396,49 +402,23 @@ def main():
         return t
     def link(u, t='source'):
         return f'<a href="{html.escape(u)}" rel="noopener">{t}</a>' if u else ''
-    # signatory ranking
-    sg = EX['sig']; arm = {int(k): v for k, v in (sg.get('ar_match') or {}).items()}
-    ar_by_no = {}
-    for no, name, title in ar_sig:
-        try: ar_by_no[int(no.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')))] = name
-        except ValueError: pass
-    rows = sorted(sg['signatories'], key=lambda x: (x.get('rank') or 999, x['en_no']))
-    app.append('<section class="app" id="app-ranking" data-sec="app-ranking"><h2>The signatories against the letter\'s own standard <span class="sub">The Arabic summary makes "the conditions of ijtihad" the bar for giving a fatwa. "Not shown" means no source found shows that the person meets those conditions; it is not a judgement on anyone\'s learning.</span></h2>')
-    app.append(f'<div class="prose">{sg.get("summary_html","")}</div>')
-    app.append('<div class="filterrow"><input type="search" id="sigq" placeholder="Filter by name, training or verdict" aria-label="Filter signatories"></div>')
-    app.append('<div class="tablewrap"><table class="reftab sigtab"><thead><tr><th>Rank</th><th>Signatory (EN no. / AR name)</th><th>Training</th><th>Meets the bar</th><th>Verdict</th><th></th></tr></thead><tbody>')
-    for x in rows:
-        arn = ar_by_no.get(arm.get(x['en_no'])) or ''
-        mb = {'no': 'not shown', 'unknown': 'unknown', 'yes': 'yes', 'arguably': 'arguably'}.get(x.get('meets_bar'), E(x.get('meets_bar')))
-        app.append(f'<tr><td>{E(x.get("rank") or "–")}</td><td><b>{E(x["name"])}</b> <span class="muted">EN {x["en_no"]}</span><br><span lang="ar" dir="rtl" class="gar">{E(arn)}</span></td><td>{E(x.get("training"))}<br><span class="muted">{E(x.get("tier"))}</span></td><td class="mb mb-{E(x.get("meets_bar"))}">{mb}</td><td>{E(x.get("verdict"))}</td><td>{link(x.get("source_url"))}</td></tr>')
-    app.append('</tbody></table></div>')
-    if sg.get('method_audit'):
-        app.append('<h3>Do the leading signatories keep to their own letter?</h3><dl class="gloss">')
-        for m in sg['method_audit']:
-            app.append(f'<div class="gi"><dt>{E(m["name"])} <span class="gen">EN {E(m["en_no"])}</span></dt><dd>{E(m["finding"])}</dd></div>')
-        app.append('</dl>')
+    # al-Baghdadi by the letter's own books
+    sg = EX['sig']
     if sg.get('baghdadi_html'):
-        app.append(f'<h3>Al-Baghdadi by the same books</h3><div class="prose">{sg["baghdadi_html"]}</div>')
-    app.append('</section>')
-    app.append('<section class="app" id="app-arabic" data-sec="app-arabic"><h2>Mastery of Arabic <span class="sub">The letter\'s summary point 2, applied to its own signatories</span></h2>' + open(os.path.join(HERE, 'ann/app_arabic.html')).read() + '</section>')
+        app.append(f'<section class="app" id="app-baghdadi" data-sec="app-baghdadi"><h2>Al-Baghdadi by the classical books <span class="sub">His training, and his imamate on the election and conquest routes</span></h2><div class="prose">{sg["baghdadi_html"]}</div></section>')
     # critics, silent, on record
     rc = EX['rec3']
-    app.append('<section class="app" id="app-critics" data-sec="app-critics"><h2>Who objected, who stayed silent, and who contradicted the letter on record</h2>')
+    app.append('<section class="app" id="app-critics" data-sec="app-critics"><h2>Who objected, and who contradicted the letter on record</h2>')
     app.append(f'<div class="prose">{rc.get("summary_html","")}</div>')
     onr = [n for n in notes if n['cat'] == 'onrecord']
     if onr:
         app.append('<h3>Senior scholars on record against the letter\'s claims</h3><ul class="onr">' + ''.join(f'<li><a href="#note-{n["id"]}" class="nlink" data-id="{n["id"]}">{n["num"]}. {E(n["title"])}</a></li>' for n in onr) + '</ul>')
     if rc.get('conclusion_html'): app.append(f'<div class="prose">{rc["conclusion_html"]}</div>')
-    if rc.get('refused'): app.append(f'<h3>Asked to sign and refused</h3><p>{E(rc["refused"])}</p>')
-    if rc.get('later_signers'): app.append(f'<h3>Later signatories</h3><p>{E(rc["later_signers"])}</p>')
     app.append('<h3>Open critics of the letter</h3><div class="tablewrap"><table class="reftab"><thead><tr><th>Critic</th><th>Tier</th><th>Position</th><th>What they said</th><th>Date</th><th></th></tr></thead><tbody>')
     for c in rc.get('critics', []):
         app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("rank_tier"))}</td><td>{E(c.get("position"))}</td><td>{E(c.get("what_they_said"))}</td><td>{E(c.get("date"))}</td><td>{link(c.get("source_url"))}</td></tr>')
     app.append('</tbody></table></div>')
-    app.append('<h3>Senior scholars of 2014 who did not sign</h3><div class="tablewrap"><table class="reftab"><thead><tr><th>Scholar</th><th>Office in 2014</th><th>Tier</th><th>Note</th><th></th></tr></thead><tbody>')
-    for c in rc.get('silent', []):
-        app.append(f'<tr><td><b>{E(c["name"])}</b></td><td>{E(c.get("office_2014"))}</td><td>{E(c.get("tier"))}</td><td>{LK(c.get("note"), c.get("links"))}</td><td>{link(c.get("source_url"))}</td></tr>')
-    app.append('</tbody></table></div></section>')
+    app.append('</section>')
     # origins
     ot = list(EX['ef'].get('origins_table', []))
     for r_ in EX['late'].get('origins_table_add', []):
@@ -467,8 +447,12 @@ def main():
     app.append('<div class="filterrow"><label><input type="checkbox" class="rt-f" value="ok" checked> correct</label> <label><input type="checkbox" class="rt-f" value="wrong" checked> wrong</label> <label><input type="checkbox" class="rt-f" value="unchecked" checked> not reached</label></div>')
     app.append('<div class="tablewrap"><table class="reftab"><thead><tr><th>Where</th><th>Cited as</th><th>Result</th><th>Note</th></tr></thead><tbody>')
     numof = {n['id']: n['num'] for n in notes}
-    def refnote(t):
+    def refnote(t, links=None):
         t = html.escape(t)
+        for l in links or []:
+            et = html.escape(l['text'])
+            if et in t:
+                t = t.replace(et, f'<a class="bk" href="{html.escape(l["url"])}" target="_blank" rel="noopener">{et}</a>', 1)
         def rep(m):
             k = m[1].rstrip('.;,')
             return f'(<a href="#note-{k}">note {numof[k]}</a>)' if k in numof else ''
@@ -476,7 +460,7 @@ def main():
         return t.strip()
     order = {'wrong': 0, 'unchecked': 2, 'ok': 1}
     for r in sorted(reftab, key=lambda r: order.get(r['status'], 3)):
-        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{(LK(r["cited"], r.get("links")) if r.get("links") else (f'<a class="bk" href="{html.escape(r["url"])}" target="_blank" rel="noopener">{html.escape(r["cited"])}</a>' if r.get("url") else html.escape(r["cited"])))}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""))}</td></tr>')
+        app.append(f'<tr class="st-{r["status"]}"><td>{html.escape(r["where"])}</td><td>{(LK(r["cited"], r.get("links")) if r.get("links") else (f'<a class="bk" href="{html.escape(r["url"])}" target="_blank" rel="noopener">{html.escape(r["cited"])}</a>' if r.get("url") else html.escape(r["cited"])))}</td><td><span class="st">{ {"ok":"correct","wrong":"wrong","unchecked":"not reached"}.get(r["status"], r["status"]) }</span></td><td>{refnote(r.get("note",""), r.get("note_links"))}</td></tr>')
     app.append('</tbody></table></div></section>')
 
     # ------------------------------------------------ toc + legend + stats
@@ -488,7 +472,7 @@ def main():
         dots = ''.join(f'<i class="dot c-{c}"></i>' for c in CATKEYS if cats.get(c))
         tochtml.append(f'<li><a href="#sec-{sec}" data-sec="{sec}"><span class="tn">{("§" + num) if num else ""}</span><span class="tt">{html.escape(te)}</span><span class="tc">{nnum or ""}</span></a></li>')
     tochtml.append('<li class="tocsep"></li>')
-    for aid, lab in (('app-ranking', 'Signatories ranked'), ('app-arabic', 'Mastery of Arabic'), ('app-critics', 'Critics and scholars on record'), ('app-origins', 'Where the claims come from'), ('app-ibnashur', 'Ibn ʿĀshūr and 2:256'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
+    for aid, lab in (('app-baghdadi', 'Al-Baghdadi by the classical books'), ('app-critics', 'Critics and scholars on record'), ('app-origins', 'Where the claims come from'), ('app-ibnashur', 'Ibn ʿĀshūr and 2:256'), ('app-glossary', 'Glossary'), ('app-citations', 'Citation check'), ('app-method', 'Method and sources')):
         tochtml.append(f'<li><a href="#{aid}" data-sec="{aid}"><span class="tn"></span><span class="tt">{lab}</span><span class="tc"></span></a></li>')
 
     tpl = open(P('template.html'), encoding='utf-8').read()
@@ -507,8 +491,77 @@ def main():
 
 WLAB = {'both': '✗ Wrong in both versions', 'en': '✗ Wrong in the English only', 'ar': '✗ Wrong in the Arabic only', 'none': ''}
 
+SRC_A = re.compile(r'<a\s+href="(https?://[^"]+)"[^>]*>(.*?)</a>', re.S)
+URL_RE = re.compile(r'https?://[^\s<>"]+[^\s<>".,;:)]')
+
+def render_src(s):
+    # B-1: Sources entries carry plain <a href="https://...">label</a> links. Render those links;
+    # escape everything else, and turn a bare URL into a link.
+    out, pos = [], 0
+    def plain(t):
+        t = html.unescape(t)
+        res, p = [], 0
+        for m in URL_RE.finditer(t):
+            res.append(html.escape(t[p:m.start()], quote=False))
+            res.append(f'<a class="bk" href="{html.escape(m[0])}" target="_blank" rel="noopener">{html.escape(m[0], quote=False)}</a>')
+            p = m.end()
+        res.append(html.escape(t[p:], quote=False))
+        return ''.join(res)
+    for m in SRC_A.finditer(s):
+        out.append(plain(s[pos:m.start()]))
+        label = html.escape(html.unescape(re.sub(r'<[^>]+>', '', m[2])), quote=False)
+        out.append(f'<a class="bk" href="{html.escape(html.unescape(m[1]))}" target="_blank" rel="noopener">{label}</a>')
+        pos = m.end()
+    out.append(plain(s[pos:]))
+    return ''.join(out)
+
+NOTE_TOKEN = re.compile(r'\{\{note:([\w-]+)\}\}')
+
+def resolve_note_refs(t, numof):
+    # {{note:<id>}} in a note body becomes a link that shows the note's current number
+    def rep(m):
+        k = m[1]
+        if k not in numof:
+            print('unknown note reference', k); return 'the note'
+        return f'<a href="#note-{k}" class="nlink" data-id="{k}">note {numof[k]}</a>'
+    return NOTE_TOKEN.sub(rep, t)
+
+
+HAD = None
+def hadith_block(nid):
+    global HAD
+    if HAD is None:
+        try: HAD = json.load(open(P('ann', 'hadith.json'), encoding='utf-8'))
+        except FileNotFoundError: HAD = {}
+    items = [v for k, v in sorted(HAD.items(), key=lambda kv: (kv[0].split(':')[0], int(kv[0].split(':')[1]) if kv[0].split(':')[1].isdigit() else 0)) if nid in v.get('notes', [])]
+    if not items: return ''
+    E = lambda t: html.escape(t or '', quote=False)
+    A = lambda t: f'<span lang=ar dir=rtl>\u00ab{E(t)}\u00bb</span>' if t else ''
+    L = lambda u, t: f'<a class="bk" href="{html.escape(u)}" target="_blank" rel="noopener">{E(t)}</a>' if u and u.startswith('http') else E(t)
+    BEARS = {'supports': 'supports the note', 'qualifies': 'adds a limit', 'against': 'against the note'}
+    lis = []
+    for v in items:
+        c, num = v['key'].split(':', 1)
+        head = L(v.get('collection_link'), f'{c} {num}') + (f' <span class="hcn">({E(v.get("numbering"))})</span>' if v.get('numbering') else '')
+        b = v.get('bab') or {}
+        bab = f'<div><i>Chapter:</i> {A(b.get("ar"))} {("(" + E(b.get("by")) + ")") if b.get("by") else ""}</div>' if b.get('ar') else ''
+        r = v.get('remark') or {}
+        if r.get('ar'):
+            rem = f'<div><i>Collector\'s remark:</i> {L(r.get("link"), "") if False else ""}{A(r["ar"])}' + (f' (\u2018{E(r.get("en"))}\u2019)' if r.get('en') else '') + (f' {L(r.get("link"), "page")}' if r.get('link') else '') + '</div>'
+        else:
+            rem = '<div><i>Collector\'s remark:</i> none</div>'
+        com = ''
+        for m in v.get('commentary') or []:
+            tag = BEARS.get(m.get('bears'), '')
+            com += (f'<div class="hcc"><i>Commentary:</i> {L(m.get("link"), (m.get("work") or "") + " " + (m.get("vol_page") or ""))}: {A(m.get("ar"))}'
+                    + (f' (\u2018{E(m.get("en"))}\u2019)' if m.get('en') else '')
+                    + (f' <span class="hcb hcb-{E(m.get("bears"))}">{tag}</span>' if tag else '')
+                    + (f' {E(m.get("why"))}' if m.get('bears') in ('qualifies', 'against') and m.get('why') else '') + '</div>')
+        lis.append(f'<li><b>{head}</b>{bab}{rem}{com}</li>')
+    return f'<details class="srcs hc"><summary>Hadith: chapter and commentary ({len(items)})</summary><ul>{"".join(lis)}</ul></details>'
+
 def render_note(n):
-    srcs = ''.join(f'<li>{html.escape(s)}</li>' for s in n.get('sources') or [])
+    srcs = ''.join(f'<li>{render_src(s)}</li>' for s in n.get('sources') or [])
     label = dict((k, l) for k, l, _ in CATS)[n['cat']]
     sev = {3: 'central', 2: 'significant', 1: 'minor'}.get(n['severity'], '')
     jump = []
@@ -522,6 +575,7 @@ def render_note(n):
             + (f'<div class="wline w-{n["wrong_in"]}"><b>{html.escape(n["verdict_line"])}</b>' + (f' <span class="basis">{html.escape(n["basis"])}</span>' if n['basis'] else '') + '</div>' if n['verdict_line'] else '')
             + f'<div class="nbody">{n["body"]}</div>'
             + (f'<details class="srcs"><summary>Sources</summary><ul>{srcs}</ul></details>' if srcs else '')
+            + hadith_block(n['id'])
             + f'<div class="nfoot">{"".join(jump)}</div></li>')
 
 if __name__ == '__main__':

@@ -1,0 +1,108 @@
+{
+ "note": {
+  "id": "es-16-hudud",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 16: 'justice and mercy' without the penalties",
+  "en": [
+   "procedures that ensure justice and mercy"
+  ],
+  "ar": [
+   "إجراءات تضمن العدالة والرحمة"
+  ],
+  "body": "<p><b>Accurate but incomplete. Strict proof and averting penalties by shubha are real in every school, but 'justice and mercy' hides what the fixed penalties are, and the body's 'any doubt' overstates a technical rule.</b></p><p>The schools' penalties include stoning the married adulterer, amputation, the penalties of Q 5:33 for ḥirāba (killing, crucifixion, cross-amputation) and the death of the apostate. Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/3917\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/3</a>: <span lang=ar dir=rtl>وأجمع أهل العلم على وجوب قتل المرتد</span> ('the people of knowledge agree that killing the apostate is obligatory'). The letter names none of them, though its own Arabic §8 calls ISIS's fighting <span lang=ar dir=rtl>حرابة</span>, the crime of 5:33.</p><p>Shubha is a defined category, not 'any doubt'. Al-Marghīnānī, <a class=\"bk\" href=\"https://shamela.ws/book/11820/464\" target=\"_blank\" rel=\"noopener\"><i>al-Hidāya</i> 2/344</a>: <span lang=ar dir=rtl>ثم الشبهة نوعان شبهة في الفعل وتسمى شبهة اشتباه وشبهة في المحل وتسمى شبهة حكمية</span> ('shubha is of two kinds: in the act, called the shubha of confusion, and in the object, called the legal shubha'). 'Avert the ḥudūd by doubts' is stated as a maxim; al-Bukhārī judged Ibn Masʿūd's own words its soundest form (<a class=\"bk\" href=\"https://shamela.ws/book/1218/6414\" target=\"_blank\" rel=\"noopener\"><i>Nayl al-awṭār</i> 13/269-270</a>). 'No amputation for fruit' is the Ḥanafī rule for perishables; Mālik and al-Shāfiʿī amputate for food (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4023\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/109</a>). The two summaries match. See also the notes on §16.</p><p><b>Mohammed's own record.</b> Split. For the procedures: Māʿiz was sent away three times, and at the fourth Mohammed asked <span lang=ar dir=rtl>أَبِهِ جُنُونٌ؟</span> ('is he mad?') and <span lang=ar dir=rtl>أَشَرِبَ خَمْرًا؟</span> ('has he been drinking?'), and had his breath smelled, before ordering him stoned, <a class=\"bk\" href=\"https://shamela.ws/book/1727/4371\" target=\"_blank\" rel=\"noopener\">Muslim no. 1695</a>; when men killed him as he fled, he said <span lang=ar dir=rtl>هلا تركتموه، لعله أن يتُوب</span> ('why did you not leave him? Perhaps he would have repented'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/3710\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4419</a>, sound through other routes per al-Arnaʾūṭ. Against 'mercy': in the same report al-Ghāmidiyya was sent home until she had weaned her son, then <span lang=ar dir=rtl>فَحُفِرَ لَهَا إِلَى صَدْرِهَا. وَأَمَرَ النَّاسَ فَرَجَمُوهَا</span> ('a pit was dug for her up to her chest, and he ordered the people to stone her'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4372\" target=\"_blank\" rel=\"noopener\">Muslim no. 1695</a>. He had a Jewish couple stoned on the Torah's verse, the man bending over the woman <span lang=ar dir=rtl>يَقِيهَا الْحِجَارَةَ</span> ('to shield her from the stones'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/5555\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3635</a>. The Ṣaḥīḥ reports are sound by their compilers' grading.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/3, 9/109 (OpenITI Shamela0008463; shamela.ws/book/8463/4023)",
+   "al-Marghīnānī, al-Hidāya 2/344 (OpenITI Shamela0011820)",
+   "al-Shawkānī, Nayl al-awṭār 13/269-270 (shamela.ws/book/1218/6413)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 16",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام إقامة الحدود بدون إجراءات تضمن العدالة والرحمة» matches the English.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0129",
+   "approved_version": "M-0129",
+   "apply_text": "Stoning, amputation and ḥirāba penalties have no page here.",
+   "original_proposal": "**M-0129** (I0804, other): Stoning, amputation and ḥirāba penalties have no page here.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0130",
+   "approved_version": "M-0130",
+   "apply_text": "Nayl 13/270 (https://shamela.ws/book/1218/6414): al-Shawkānī reports «قال البخاري ... قال: وأصح ما فيه حديث سفيان ... عن عبد الله بن مسعود». Sources list links 6413 (13/269).",
+   "original_proposal": "**M-0130** (I0810, speaker): Nayl 13/270 (https://shamela.ws/book/1218/6414): al-Shawkānī reports «قال البخاري ... قال: وأصح ما فيه حديث سفيان ... عن عبد الله بن مسعود». Sources list links 6413 (13/269).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0131",
+   "approved_version": "M-0131.r1",
+   "apply_text": "Replace \"'No amputation for fruit' is the Ḥanafī rule\" with \"No amputation for fruit, the letter's 'no hudud for the theft of fruits and vegetables', is the Ḥanafī rule\".",
+   "original_proposal": "**M-0131** (I0813, other): 'No amputation for fruit' in quotes is not the letter's wording ('no hudud for the theft of fruits and vegetables').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0132",
+   "approved_version": "M-0132",
+   "apply_text": "AD 4419 quote stops before «فيتوب الله عز وجل عليه».",
+   "original_proposal": "**M-0132** (I0820, other): AD 4419 quote stops before «فيتوب الله عز وجل عليه».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0133",
+   "approved_version": "M-0133.r1",
+   "apply_text": "Add: 'When Khalid cursed her after the stone he threw spattered him with her blood, Mohammed said: «مهلا يا خالد، فوالذي نفسي بيده لقد تابت توبة لو تابها صاحب مكس لغفر له» (\"Easy, Khalid: she repented with a repentance that would have been forgiven even a tax-taker\"), then had prayer said over her and she was buried (Muslim 1695). The rebuke rests on her repentance and her having suffered the hadd; it came after the stoning, which he had ordered once her child was weaned, and changed nothing of it.'",
+   "original_proposal": "**M-0133** (I0821, symmetry): Same report (Muslim 1695, https://shamela.ws/book/1727/4372): Mohammed rebukes Khālid for cursing her, says she repented, and prays over her.",
+   "evidence": [
+    {
+     "text": "Muslim 1695 ('Abd al-Baqi ed. 3/1323-1324)",
+     "url": "https://shamela.ws/book/1727/4372"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0134",
+   "approved_version": "M-0134",
+   "apply_text": "al-Bukhārī 3635 given with one numbering.",
+   "original_proposal": "**M-0134** (I0823, link): al-Bukhārī 3635 given with one numbering.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0135",
+   "approved_version": "M-0135",
+   "apply_text": "9/3 has no link.",
+   "original_proposal": "**M-0135** (I0824, link): 9/3 has no link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0136",
+   "approved_version": "M-0136",
+   "apply_text": "OpenITI id only.",
+   "original_proposal": "**M-0136** (I0825, link): OpenITI id only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0137",
+   "approved_version": "M-0137",
+   "apply_text": "Links 13/269 (6413); words are on 13/270.",
+   "original_proposal": "**M-0137** (I0826, link): Links 13/269 (6413); words are on 13/270.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

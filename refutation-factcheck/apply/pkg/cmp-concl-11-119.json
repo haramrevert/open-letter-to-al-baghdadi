@@ -1,0 +1,84 @@
+{
+ "note": {
+  "id": "cmp-concl-11-119",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "conclusion",
+  "title": "Q 11:119: one report from Ibn 'Abbas, against al-Tabari's verdict",
+  "en": [
+   "Linguistically, ‘that’ refers back to the closest noun, which is ‘mercy’, not ‘differ’. This is the opinion of Ibn Abbas"
+  ],
+  "ar": [
+   "وهذا رأي ابن عباس"
+  ],
+  "body": "<p>One-sided, in both versions. Al-Tabari gives two reports from Ibn 'Abbas. Via 'Ikrima: <span lang=ar dir=rtl>للرحمة خلقهم ولم يخلقهم للعذاب</span> (\"for mercy he created them, and he did not create them for punishment\"). Via 'Ali b. Abi Talha: <span lang=ar dir=rtl>خلقهم فريقين: فريقا يرحم فلا يختلف، وفريقا لا يرحم يختلف</span> (\"he created them as two groups: one shown mercy which does not differ, one not shown mercy which differs\"). Al-Tabari's own verdict: <span lang=ar dir=rtl>وأولى القولين في ذلك بالصواب، قول من قال: وللاختلاف بالشقاء والسعادة خلقهم</span> (\"the more correct view is that he created them for difference, in damnation and bliss\").</p><p>The letter gives one of the two reports and presents the \"nearest noun\" argument as settled grammar. The leading early tafsir weighs the evidence and rules the other way. The mercy reading is defensible as <i>a</i> view, not as <i>the</i> reading.</p><p>The page the letter itself cites, <a class=\"bk\" href=\"https://shamela.ws/book/23635/3137\" target=\"_blank\" rel=\"noopener\">al-Rāzī 18/412</a>, labels its reading Muʿtazilī and rejects it. <span lang=ar dir=rtl>الْقَوْلُ الْأَوَّلُ: قَالَ ابْنُ عَبَّاسٍ: وَلِلرَّحْمَةِ خَلَقَهُمْ، وَهَذَا اخْتِيَارُ جُمْهُورِ الْمُعْتَزِلَةِ ... وَالْقَوْلُ الثَّالِثُ: وَهُوَ الْمُخْتَارُ أَنَّهُ خَلَقَ أَهْلَ الرَّحْمَةِ لِلرَّحْمَةِ وَأَهْلَ الِاخْتِلَافِ لِلِاخْتِلَافِ</span> ('the first view: Ibn ʿAbbās said \"for mercy he created them\", and this is the choice of the majority of the Muʿtazila ... the third view, which is the chosen one: he created the people of mercy for mercy and the people of difference for difference'). On the same page al-Rāzī gives a second Ibn ʿAbbās report, <span lang=ar dir=rtl>وَأَهْلَ الْعَذَابِ لِأَنْ يَخْتَلِفُوا، وَخَلَقَ الْجَنَّةَ وَخَلَقَ لَهَا أَهْلًا، وَخَلَقَ النَّارَ وَخَلَقَ لَهَا أَهْلًا</span>, and cites the verse's continuation, 'I will fill Hell with jinn and men all together', where the letter's quotation stops. The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.</p><p>The mercy reading is early, not a late invention: al-Ṭabarī reports <span lang=ar dir=rtl>عن مجاهد: (ولذلك خلقهم) ، قال: للرحمة</span> ('from Mujāhid: for mercy'). The same page gives Mālik's reading: <span lang=ar dir=rtl>خلقهم ليكونوا فريقين: فريقٌ في الجنة، وفريقٌ في السعير</span> ('he created them to be two parties: a party in Paradise and a party in the Blaze'), <a class=\"bk\" href=\"https://shamela.ws/book/43/8697\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> (Shākir ed.) 15/536</a>. The letter's fault is presenting one early reading as plain grammar and the only one.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan 15/536-537 (shamela.ws/book/43/8697, /8698)",
+   "al-Rāzī, Mafātīḥ al-ghayb 18/412 (shamela.ws/book/23635/3137)",
+   "al-Ṭabarī, Jāmiʿ al-bayān (Shākir ed.) 15/536 (shamela.ws/book/43/8697)"
+  ],
+  "report": "Audit Part B, Part 2 #11",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same single report (وهذا رأي ابن عباس) and the same grammar argument.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-382",
+   "approved_version": "C-382",
+   "apply_text": "· severity 2 · application · Note cmp-concl-11-119 (conclusion), 'Q 11:119: one report from Ibn ʿAbbās, against al-Ṭabarī's verdict'  \n*Items: I4385, I4386, I4389*\n\n- **Problem:** 'Labels its reading Muʿtazilī and rejects it' overstates al-Rāzī (Mafātīḥ al-ghayb 18/412, https://shamela.ws/book/23635/3137). He credits the mercy reading first to Ibn ʿAbbās and reports it as اختيار جمهور المعتزلة; he does not reject it outright but chooses a third reading combining both: وهو المختار أنه خلق أهل الرحمة للرحمة وأهل الاختلاف للاختلاف. Agent 3 also says al-Rāzī answers the gender objection on the mercy reading's behalf; on the page that argument sits inside the Muʿtazila's case (قالوا ...), so that part of Agent 3's finding is not adopted.\n- **Now:** The page the letter itself cites, al-Rāzī 18/412, labels its reading Muʿtazilī and rejects it. ... The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.\n- **Proposed:** The page the letter itself cites, al-Rāzī 18/412, credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most of the Muʿtazila, and prefers a third reading. ... The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.",
+   "original_proposal": "**C-382** · severity 2 · application · Note cmp-concl-11-119 (conclusion), 'Q 11:119: one report from Ibn ʿAbbās, against al-Ṭabarī's verdict'  \n*Items: I4385, I4386, I4389*\n\n- **Problem:** 'Labels its reading Muʿtazilī and rejects it' overstates al-Rāzī (Mafātīḥ al-ghayb 18/412, https://shamela.ws/book/23635/3137). He credits the mercy reading first to Ibn ʿAbbās and reports it as اختيار جمهور المعتزلة; he does not reject it outright but chooses a third reading combining both: وهو المختار أنه خلق أهل الرحمة للرحمة وأهل الاختلاف للاختلاف. Agent 3 also says al-Rāzī answers the gender objection on the mercy reading's behalf; on the page that argument sits inside the Muʿtazila's case (قالوا ...), so that part of Agent 3's finding is not adopted.\n- **Now:** The page the letter itself cites, al-Rāzī 18/412, labels its reading Muʿtazilī and rejects it. ... The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.\n- **Proposed:** The page the letter itself cites, al-Rāzī 18/412, credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most of the Muʿtazila, and prefers a third reading. ... The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1070",
+   "approved_version": "M-1070",
+   "apply_text": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "original_proposal": "**M-1070** (I4378, link): The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1071",
+   "approved_version": "M-1071",
+   "apply_text": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "original_proposal": "**M-1071** (I4380, link): The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1072",
+   "approved_version": "M-1072",
+   "apply_text": "The English letter says 'closest noun', not 'nearest noun'; the note puts its own word in quotation marks.",
+   "original_proposal": "**M-1072** (I4381, other): The English letter says 'closest noun', not 'nearest noun'; the note puts its own word in quotation marks.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1073",
+   "approved_version": "M-1073.r1",
+   "apply_text": "Replace with: 'On the same page al-Rāzī gives a second Ibn ʿAbbās report, by the route of Abū Ṣāliḥ: خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا، وخلق الجنة وخلق لها أهلا، وخلق النار وخلق لها أهلا (\"God created the people of mercy so that they would not differ, and the people of punishment so that they would differ; He created Paradise and created people for it, and created the Fire and created people for it\"), as support for his chosen view, and cites ...' Grade the Abū Ṣāliḥ route by the same standard applied to the letter's report.",
+   "original_proposal": "**M-1073** (I4387, application): The quote starts mid-sentence; the omitted start is «خَلَقَ اللَّه أَهْلَ الرَّحْمَةِ لِئَلَّا يَخْتَلِفُوا،». It is the Abū Ṣāliḥ route from Ibn ʿAbbās; by the same grading standard the refutation applies to the letter, its route should be named. No English given.",
+   "evidence": [
+    {
+     "text": "والقول الثالث: وهو المختار ... روى أبو صالح عن ابن عباس أنه قال: خلق الله أهل الرحمة لئلا يختلفوا، وأهل العذاب لأن يختلفوا",
+     "url": "https://shamela.ws/book/23635/3137"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1074",
+   "approved_version": "M-1074",
+   "apply_text": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "original_proposal": "**M-1074** (I4395, link): The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

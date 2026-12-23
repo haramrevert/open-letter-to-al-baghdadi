@@ -1,0 +1,68 @@
+{
+ "note": {
+  "id": "sig-titles-both",
+  "cat": "context",
+  "severity": 1,
+  "section": "signatories",
+  "title": "Two titles both versions overstate",
+  "en": [
+   "34. HE Sheikh Dr. Ra’ed Abdullah Budair",
+   "77. Prof. Judge Maher Alyan Khudair"
+  ],
+  "ar": [
+   "الشيخ الدكتور رائد عبد الله بدير",
+   "الأستاذ الدكتور القاضي ماهر عليان خضير"
+  ],
+  "body": "<p><b>Both versions give two signatories titles their own records do not support.</b></p><ul><li>Ra'ed Badir (34) is styled 'Dr.' (<span lang=ar dir=rtl>الدكتور</span>). His published record lists a BA in Arabic and Islamic law (Baqa al-Gharbiyya, 1998) and an MA in Islamic law (al-Najah, 2004), and no doctorate.</li><li>Maher Alyan Khudair (77) is styled 'Prof.' (<span lang=ar dir=rtl>الأستاذ الدكتور</span>). His own CV of about 2019 makes him a part-time <i>associate</i> professor at al-Azhar (Zagazig). It also lists his Dar al-Ulum BA (1984), MA in fiqh and usul (2007) and PhD in fiqh (2010).</li></ul>",
+  "sources": [
+   "https://www.mdpi.com/2077-1444/14/1/98",
+   "https://berkleycenter.georgetown.edu/people/ra-ed-bader",
+   "http://unscin.org/wp-content/uploads/2019/11/السيرة-الذاتية-للأستاذ-الدكتور-ماهر-خضير.pdf"
+  ],
+  "report": "Signatories report §7 summary; §7.2 nos. 34, 77",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: no doctorate; associate, not full, professor",
+  "basis": "EN 'Dr.'/'Prof.' and AR «الدكتور»/«الأستاذ الدكتور» match each other; the persons' own CVs show no doctorate (34) and associate rank (77).",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Sheikh Dr. Ra’ed",
+    "fix": "Sheikh Ra’ed"
+   },
+   {
+    "lang": "ar",
+    "strike": "الشيخ الدكتور رائد",
+    "fix": "الشيخ رائد"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-1109",
+   "approved_version": "M-1109",
+   "apply_text": "Absence of a doctorate is an argument from silence; the 2023 MDPI bio postdates the letter.",
+   "original_proposal": "**M-1109** (I4577, application): Absence of a doctorate is an argument from silence; the 2023 MDPI bio postdates the letter.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1110",
+   "approved_version": "M-1110.r1",
+   "apply_text": "Add: 'The CV's file name on unscin.org styles him «الأستاذ الدكتور», but the rank the CV gives is associate professor.'",
+   "original_proposal": "**M-1110** (I4579, other): The CV's own file title reads «للأستاذ الدكتور»; he styles himself so.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1112",
+   "approved_version": "M-1112.r1",
+   "apply_text": "Add: 'The CV's file name on unscin.org styles him «الأستاذ الدكتور», but the rank the CV gives is associate professor.'",
+   "original_proposal": "**M-1112** (I4583, other): The CV's own file title reads «للأستاذ الدكتور»; he styles himself so.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

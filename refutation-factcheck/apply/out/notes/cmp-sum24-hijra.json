@@ -1,0 +1,34 @@
+{
+ "note": {
+  "id": "cmp-sum24-hijra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "\"Not necessarily\" becomes \"does not require anyone\"",
+  "en": [
+   "After the death of the Prophet ﷺ, Islam does not require anyone to emigrate anywhere."
+  ],
+  "ar": [
+   "لا هجرة بالضرورة بعد النبي"
+  ],
+  "body": "<p>The English turns a hedged Arabic sentence into an absolute. The Arabic summary reads <span lang=ar dir=rtl>لا هجرة بالضرورة بعد النبي ﷺ في الإسلام</span>, 'in Islam there is no emigration, <i>necessarily</i>, after the Prophet'. <span lang=ar dir=rtl>بالضرورة</span> leaves room for the classical duty to emigrate from a land where one cannot practise the religion. The English says Islam 'does not require anyone to emigrate anywhere'.</p><p>The classical schools do not hold the English version: Ibn Qudāma gives the continuing duty as the view of 'the generality of the people of knowledge' (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4208\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/294</a>; see the note on §24). The Arabic wording is compatible with that view. Its body, though, quotes only «<span lang=ar dir=rtl>لا هجرة بعد الفتح ولكن جهاد ونية</span>», the hadith Ibn Qudāma gives as the proof of those who say emigration ended («<span lang=ar dir=rtl>وقال قوم: قد انقطعت الهجرة</span>», <a class=\"bk\" href=\"https://shamela.ws/book/8463/4208\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/294</a>), and names no remaining duty. The English is not.</p>",
+  "sources": [
+   "Letter, Arabic summary point 24 (AR p. 31)",
+   "<a href=\"https://shamela.ws/book/8463/4208\">Ibn Qudāma, al-Mughnī 9/294</a>"
+  ],
+  "report": "Comparison T1 #4; Audit A, Finding 3",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic hedges: لا هجرة بالضرورة بعد النبي ('not necessarily'); the English drops the hedge and makes it absolute.",
+  "verdict_line": "Wrong in the English; the Arabic summary hedges («بالضرورة»), but the Arabic body's only proof is the unqualified «لا هجرة بعد الفتح»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "does not require anyone to emigrate anywhere",
+    "fix": "does not necessarily require emigration"
+   }
+  ]
+ }
+}

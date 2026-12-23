@@ -1,0 +1,331 @@
+[
+ {
+  "item_ids": [
+   "I1334",
+   "I1339",
+   "I1345",
+   "I1347",
+   "I1348",
+   "I1350",
+   "I1355",
+   "I1357",
+   "I1361",
+   "I1362",
+   "I1363",
+   "I1364",
+   "I1368",
+   "I1370",
+   "I1371",
+   "I1625",
+   "I1626"
+  ],
+  "report": "«بُعِثْتُ بِالسَّيْفِ بَيْنَ يَدَيِ السَّاعَةِ ... وَجُعِلَ رِزْقِي تَحْتَ ظِلِّ رُمْحِي، وَجُعِلَ الذِّلَّةُ وَالصَّغَارُ عَلَى مَنْ خَالَفَ أَمْرِي، وَمَنْ تَشَبَّهَ بِقَوْمٍ فَهُوَ مِنْهُمْ» (Ibn ʿUmar)",
+  "collections": [
+   {
+    "collection": "Musnad Aḥmad",
+    "numbers": "5114 and 5115 (Risāla ed.); also 5667. Maymaniyya 2/50 (the letter's citation), 2/92",
+    "link": "https://shamela.ws/book/25794/4005 (Risāla 9/126, no. 5115); no. 5114 at 9/123",
+    "bab": "Musnad ʿAbd Allāh ibn ʿUmar (no bāb)",
+    "collector_remark": "none (Aḥmad gives no grading). Editors (al-Arnaʾūṭ et al., modern): no. 5115 «إسناده ضعيف، عبد الرحمن بن ثابت بن ثوبان قد سلف الكلام عليه»; no. 5114 «إسناده ضعيف على نكارة في بعض ألفاظه»"
+   },
+   {
+    "collection": "Ṣaḥīḥ al-Bukhārī",
+    "numbers": "no number: suspended (taʿlīq) in the heading of Kitāb al-Jihād, bāb 88 (Fatḥ; bāb 87 al-Bughā) «باب ما قيل في الرماح», before Fatḥ/ʿAbd al-Bāqī no. 2914 = al-Bughā no. 2757",
+    "link": "https://shamela.ws/book/735/4685 (al-Bughā 3/1067)",
+    "bab": "بَاب: مَا قِيلَ فِي الرِّمَاحِ (al-Bukhārī's own heading)",
+    "collector_remark": "«وَيُذْكَرُ عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ﷺ: جُعِلَ رِزْقِي تَحْتَ ظِلِّ رُمْحِي، وَجُعِلَ الذِّلَّةُ وَالصَّغَارُ عَلَى مَنْ خَالَفَ أَمْرِي» ('It is mentioned from Ibn ʿUmar ...'): passive formula (ṣīghat al-tamrīḍ), by which al-Bukhārī does not vouch for it; only two clauses, not 'sent with the sword'."
+   },
+   {
+    "collection": "Sunan Abī Dāwūd",
+    "numbers": "4031 (short version: «مَنْ تَشَبَّهَ بِقَوْمٍ فَهُوَ مِنْهُمْ»), same chain",
+    "link": "not opened in this pass; graded by Ibn Taymiyya, Iqtiḍāʾ 1/269 (ed. al-ʿAql): «وهذا إسناد جيد» (https://shamela.ws/book/11620/258)",
+    "bab": "Kitāb al-Libās, bāb fī lubs al-shuhra (per standard numbering; not verified on page)",
+    "collector_remark": "not checked on page"
+   },
+   {
+    "collection": "Muṣannaf Ibn Abī Shayba (mursal corroboration)",
+    "numbers": "via al-Awzāʿī from Saʿīd ibn Jabala, mursal",
+    "link": "cited by Ibn Ḥajar, Fatḥ 6/98 (https://shamela.ws/book/1673/3292); Muṣannaf page not opened",
+    "bab": "n/a",
+    "collector_remark": "Ibn Ḥajar: «وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادِ حَسَنٍ»"
+   }
+  ],
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī (Salafiyya) 6/98",
+    "link": "https://shamela.ws/book/1673/3292",
+    "meaning": "Part of Aḥmad's report; Ibn Thawbān disputed, Abū Munīb's name unknown, mursal corroboration with a ḥasan chain. On meaning: «وَفِي الْحَدِيثِ إِشَارَةٌ إِلَى فَضْلِ الرُّمْحِ، وَإِلَى حِلِّ الْغَنَائِمِ لِهَذِهِ الْأُمَّةِ ... وَالْمُرَادُ بِالصَّغَارِ ... بَذْلُ الْجِزْيَةِ، وَفِي قَوْلِهِ: تَحْتَ ظِلِّ رُمْحِي إِشَارَةٌ إِلَى أَنَّ ظِلَّهُ مَمْدُودٌ إِلَى أَبَدِ الْآبَادِ» ('the spear's shade extends to the end of time'; ṣaghār = paying the jizya).",
+    "effect": "Undercuts the letter's time-bound reading (Ibn Ḥajar reads the report as lasting forever) and supports the refutation's treatment of the report; on grading, Ibn Ḥajar is less negative than the note says (see 03-application I1348)."
+   },
+   {
+    "work": "al-Baṣṣāra, Anīs al-sārī 7/4978–4979 (modern takhrīj of Fatḥ)",
+    "link": "https://shamela.ws/book/14317/4969",
+    "meaning": "Collects: al-Dhahabī «إسناده صالح»; Ibn Taymiyya «هذا إسناد جيد»; al-ʿIrāqī «سنده صحيح»; Ibn Ḥajar elsewhere «أخرجه أبو داود بسند حسن»; al-Baṣṣāra grades the short version ḥasan.",
+    "effect": "Supports the note that the grading is disputed, and shows Ibn Ḥajar on the favourable side."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1614",
+   "I1615",
+   "I1618",
+   "I1619",
+   "I1627",
+   "I1628",
+   "I1629",
+   "I1632",
+   "I1634"
+  ],
+  "report": "«لَا تُشَدِّدُوا عَلَى أَنْفُسِكُمْ فَيُشَدَّدَ عَلَيْكُمْ ...» (Anas, via Sahl ibn Abī Umāma)",
+  "collections": [
+   {
+    "collection": "Sunan Abī Dāwūd",
+    "numbers": "4904 (al-Arnaʾūṭ ed. and Muḥyī al-Dīn ʿAbd al-Ḥamīd ed.)",
+    "link": "https://shamela.ws/book/117359/4153 (7/264) and /4154 (7/265)",
+    "bab": "Kitāb al-Adab, «باب في الحسد» (Abū Dāwūd's heading)",
+    "collector_remark": "none (Abū Dāwūd adds no comment). Editors (al-Arnaʾūṭ et al.) 7/265 n. 2: «حديث حسن لغيره، وهذا إسناد محتمل للتحسين ...»; Ibn Abī al-ʿAmyāʾ «مقبول» (Taqrīb); al-Haythamī: «وهو ثقة» (Majmaʿ 6/390); «وصحح إسناده البوصيري» (Itḥāf 5/258)."
+   }
+  ],
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd (Shams al-Ḥaqq al-ʿAẓīmābādī) on no. 4904",
+    "link": "not located on Shamela in this pass",
+    "meaning": "not read",
+    "effect": "unknown"
+   }
+  ],
+  "note": "Al-Albānī's ḍaʿīf and the gradings of Muḥyī al-Dīn ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī are from the hadith-api dataset, not read on a page."
+ },
+ {
+  "item_ids": [
+   "I1614",
+   "I1616",
+   "I1621",
+   "I1630",
+   "I1633",
+   "I1635",
+   "I1636"
+  ],
+  "report": "«مَنْ قَالَ فِي القُرْآنِ بِغَيْرِ عِلْمٍ فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ» (Ibn ʿAbbās)",
+  "collections": [
+   {
+    "collection": "Jāmiʿ al-Tirmidhī",
+    "numbers": "2950 (Shākir numbering)",
+    "link": "https://shamela.ws/book/1435/5031 (5/199)",
+    "bab": "Abwāb tafsīr al-Qurʾān, «باب ما جاء في الذي يفسر القرآن برأيه» (al-Tirmidhī's heading)",
+    "collector_remark": "«هَذَا حَدِيثٌ حَسَنٌ» ('this is a ḥasan hadith') in the Shākir edition; some copies reportedly «حسن صحيح»; al-Suyūṭī, Jamʿ al-jawāmiʿ 9/702 (https://shamela.ws/book/127677/7160) cites it as «ت صحيح». Al-Albānī: ḍaʿīf (Ḍaʿīf al-Jāmiʿ no. 5737, https://shamela.ws/book/1663/5683)."
+   }
+  ],
+  "commentary": [
+   {
+    "work": "Tuḥfat al-aḥwadhī (al-Mubārakfūrī) on no. 2950",
+    "link": "not located on Shamela in this pass",
+    "meaning": "not read",
+    "effect": "unknown"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1749",
+   "I1750",
+   "I1751",
+   "I1752",
+   "I1753",
+   "I1755",
+   "I1756",
+   "I1757"
+  ],
+  "report": "ʿUmar: «دَعْنِي أَضْرِبْ عُنُقَ هَذَا الْمُنَافِقِ»; Mohammed: «دَعْهُ، لَا يَتَحَدَّثُ النَّاسُ أَنَّ مُحَمَّدًا يَقْتُلُ أَصْحَابَهُ» (Jābir)",
+  "collections": [
+   {
+    "collection": "Ṣaḥīḥ al-Bukhārī",
+    "numbers": "4907 (Fatḥ/ʿAbd al-Bāqī) = 4624 (al-Bughā); same story 4905 = 4622 (al-Bughā)",
+    "link": "Fatḥ 8/652 https://shamela.ws/book/1673/4999 (no. 4907); Fatḥ 8/648 https://shamela.ws/book/1673/4995 (no. 4905); al-Bughā https://shamela.ws/book/735/7354, /7358",
+    "bab": "Kitāb al-Tafsīr, Sūrat al-Munāfiqūn: «باب قوله: يقولون لئن رجعنا إلى المدينة ليخرجن الأعز منها الأذل» (no. 4907) and «باب قوله: سواء عليهم أستغفرت لهم» (no. 4905); al-Bukhārī's own headings",
+    "collector_remark": "none"
+   },
+   {
+    "collection": "Ṣaḥīḥ Muslim",
+    "numbers": "2584 (63) (ʿAbd al-Bāqī)",
+    "link": "https://shamela.ws/book/1727/6518 (4/1998–1999)",
+    "bab": "Kitāb al-Birr wa-l-ṣila, «باب نصر الأخ ظالما أو مظلوما» (heading by later editors, not Muslim)",
+    "collector_remark": "none (only «واللفظ لابن أبي شيبة»)"
+   }
+  ],
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 16/138–139",
+    "link": "https://shamela.ws/book/1711/3629 ; https://shamela.ws/book/1711/3630",
+    "meaning": "«فِيهِ ... تَرْكُ بَعْضِ الْأُمُورِ الْمُخْتَارَةِ وَالصَّبْرِ عَلَى بَعْضِ الْمَفَاسِدِ خَوْفًا مِنْ أَنْ تَتَرَتَّبَ عَلَى ذَلِكَ مَفْسَدَةٌ أَعْظَمُ مِنْهُ ... وَلَمْ يَقْتُلِ الْمُنَافِقِينَ لِهَذَا الْمَعْنَى وَلِإِظْهَارِهِمُ الْإِسْلَامَ وَقَدْ أُمِرَ بِالْحُكْمِ بِالظَّاهِرِ وَاَللَّهُ يَتَوَلَّى السَّرَائِرَ» (two reasons: avoiding a greater harm, and their outward profession of Islam, by which he was commanded to judge).",
+    "effect": "Undercuts the note's claim that the reason was only appearance and not unlawfulness; supports the letter."
+   },
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī 8/648–652",
+    "link": "https://shamela.ws/book/1673/4996 ; https://shamela.ws/book/1673/4999",
+    "meaning": "Glosses أصحابه as «أَيْ أَتْبَاعَهُ» (his followers); notes Qatāda's mursal in which ʿUmar asks that Muʿādh kill him; the heading of no. 4907 points to the end of the hadith (al-Tirmidhī's version with Ibn Ubayy's son).",
+    "effect": "Neutral; supports rendering 'followers'."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1759",
+   "I1760",
+   "I1762",
+   "I1763",
+   "I1764",
+   "I1765",
+   "I1789",
+   "I1790"
+  ],
+  "report": "«لَوْ كُنْتُ قَاتِلًا رَسُولًا لَقَتَلْتُكُمَا» ... «فَمَضَتِ السُّنَّةُ أَنَّ الرُّسُلَ لَا تُقْتَلُ» (Ibn Masʿūd, via Abū Wāʾil)",
+  "collections": [
+   {
+    "collection": "Musnad Aḥmad",
+    "numbers": "3761 (Risāla); with a sound chain at 3642; also 3708",
+    "link": "https://shamela.ws/book/25794/2791 (6/306)",
+    "bab": "Musnad ʿAbd Allāh ibn Masʿūd",
+    "collector_remark": "none in the Musnad. Asked whether the last sentence is Ibn Masʿūd's or Abū Wāʾil's, Aḥmad answered «كذا الحديث» (al-Jāmiʿ li-ʿulūm al-imām Aḥmad 15/116 no. 581, https://shamela.ws/book/20868/590). Editors: «حديث صحيح، وهذا إسناد ضعيف»."
+   }
+  ],
+  "commentary": [
+   {
+    "work": "none located for the Musnad passage",
+    "link": "",
+    "meaning": "",
+    "effect": ""
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1759",
+   "I1766",
+   "I1767",
+   "I1768",
+   "I1791"
+  ],
+  "report": "Ibn Masʿūd has Ibn al-Nawwāḥa executed: «سمعتُ رسولَ الله ﷺ يقول: لولا أنك رسولٌ لضربتُ عُنقَك، فأنتَ اليومَ لستَ برَسُولٍ»",
+  "collections": [
+   {
+    "collection": "Sunan Abī Dāwūd",
+    "numbers": "2762 (al-Arnaʾūṭ ed. 4/390); the preceding no. 2761 (Nuʿaym ibn Masʿūd: «أما والله لولا أن الرسل لا تقتل لضربت أعناقكما») is in the same bāb, not opened in this pass",
+    "link": "https://shamela.ws/book/117359/2279",
+    "bab": "Kitāb al-Jihād, «باب في الرسل» (Abū Dāwūd's heading)",
+    "collector_remark": "none. Editors: «إسناده صحيح ... وهو في مسند أحمد (٣٦٤٢)»."
+   }
+  ],
+  "commentary": [
+   {
+    "work": "ʿAwn al-maʿbūd on no. 2762",
+    "link": "not located on Shamela in this pass",
+    "meaning": "not read",
+    "effect": "unknown"
+   }
+  ],
+  "note": "The men were arrested because «يؤمنون بمسيلمة»; Ibn Masʿūd asked the others to repent; the execution is for following Musaylima once envoy status had ended."
+ },
+ {
+  "item_ids": [
+   "I1388",
+   "I1391",
+   "I1392",
+   "I1395"
+  ],
+  "report": "Ibn ʿAbbās on Q 15:91: «هُمْ أَهْلُ الْكِتَابِ، جَزَّءُوهُ أَجْزَاءً، فَآمَنُوا بِبَعْضِهِ وَكَفَرُوا بِبَعْضِهِ»",
+  "collections": [
+   {
+    "collection": "Ṣaḥīḥ al-Bukhārī",
+    "numbers": "4705 (Fatḥ/ʿAbd al-Bāqī) = 4428 (al-Bughā)",
+    "link": "Fatḥ 8/382 https://shamela.ws/book/1673/4729 ; al-Bughā 4/1738 https://shamela.ws/book/735/6975",
+    "bab": "Kitāb al-Tafsīr, Sūrat al-Ḥijr, «باب قوله: الذين جعلوا القرآن عضين» (al-Bukhārī's heading; he glosses al-muqtasimīn as «الذين حلفوا»)",
+    "collector_remark": "none beyond the heading glosses"
+   }
+  ],
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-bārī 8/382–383",
+    "link": "https://shamela.ws/book/1673/4729 ; https://shamela.ws/book/1673/4730",
+    "meaning": "Gives the other readings: Qatāda «عَضَهُوهُ وَبَهَتُوهُ», ʿIkrima «الْعَضْهُ السِّحْرُ بِلِسَانِ قُرَيْشٍ», ʿAṭāʾ and Mujāhid: they called it sorcery, madness, soothsaying.",
+    "effect": "Supports the note: on every reading the verse is about non-Muslims who rejected the Qur'an. Also makes al-Bukhārī the better source for the Ibn ʿAbbās quotation than Lisān (see I1392)."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1360",
+   "I1463",
+   "I1467",
+   "I1468",
+   "I1469",
+   "I1478"
+  ],
+  "report": "Saying of ʿAlī: «إِذَا رَأَيْتُمُ الرَّايَاتِ السُّودَ فَالْزَمُوا الْأَرْضَ ... ثُمَّ يُؤْتِي اللَّهُ الْحَقَّ مَنْ يَشَاءُ» (mawqūf, not a hadith of Mohammed)",
+  "collections": [
+   {
+    "collection": "Nuʿaym ibn Ḥammād, al-Fitan (not a Ṣaḥīḥ or Sunan collection)",
+    "numbers": "573",
+    "link": "https://shamela.ws/book/13047/575 (1/210)",
+    "bab": "«في خروج بني العباس» (page heading)",
+    "collector_remark": "none. Chain: al-Walīd and Rishdīn, from Ibn Lahīʿa, from Abū Qabīl, from Abū Rūmān, from ʿAlī."
+   }
+  ],
+  "commentary": [
+   {
+    "work": "al-Dhahabī, Siyar 9/26 (on Nuʿaym, not on the report)",
+    "link": "https://shamela.ws/book/22669/4867",
+    "meaning": "Reports al-Dawlābī quoting al-Nasāʾī «نعيم ضعيف», followed by Ibn ʿAdī «ابن حماد متهم فيما يقول».",
+    "effect": "Partly supports 'weak'; the stronger ground is Ibn Lahīʿa and Rishdīn in the chain."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1737",
+   "I1740"
+  ],
+  "report": "«نَهَى أَنْ تُقْطَعَ الْأَيْدِي فِي الْغَزْوِ» / «لَا تُقْطَعُ الْأَيْدِي فِي الْغَزْوِ» (Busr ibn Arṭāt), cited by Ibn al-Qayyim",
+  "collections": [
+   {
+    "collection": "Sunan Abī Dāwūd (as cited by Ibn al-Qayyim: «رَوَاهُ أَبُو دَاوُد»)",
+    "numbers": "not verified in this pass (standard numbering 4408, Kitāb al-Ḥudūd; wording there reportedly «في السفر»)",
+    "link": "Iʿlām al-muwaqqiʿīn (ʿIlmiyya) 3/13: https://shamela.ws/book/11496/609",
+    "bab": "not verified",
+    "collector_remark": "not verified"
+   }
+  ],
+  "commentary": [
+   {
+    "work": "Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 3/13",
+    "link": "https://shamela.ws/book/11496/609",
+    "meaning": "«فَهَذَا حَدٌّ مِنْ حُدُودِ اللَّهِ تَعَالَى، وَقَدْ نَهَى عَنْ إقَامَتِهِ فِي الْغَزْوِ خَشْيَةَ أَنْ يَتَرَتَّبَ عَلَيْهِ مَا هُوَ أَبْغَضُ إلَى اللَّهِ مِنْ تَعْطِيلِهِ أَوْ تَأْخِيرِهِ» (a ḥadd whose application was forbidden on campaign for fear of a worse harm); cited as an example of fatwas changing with circumstances; Ibn Qudāma (via Ibn al-Qayyim) calls it the Companions' consensus.",
+    "effect": "Undercuts the note's claim that for Ibn al-Qayyim the ḥudūd are outside change (see I1737)."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I1489"
+  ],
+  "report": "Ubayy ibn Kaʿb on the occasion of Q 24:55: «رمتهم العرب عن قوس واحدة ...»",
+  "collections": [
+   {
+    "collection": "al-Wāḥidī, Asbāb nuzūl al-Qurʾān (not a hadith collection)",
+    "numbers": "p. 328 (ed. al-Ḥumaydān)",
+    "link": "https://shamela.ws/book/11314/325",
+    "bab": "Sūrat al-Nūr",
+    "collector_remark": "none; chain al-Rabīʿ ibn Anas from Abū al-ʿĀliya from Ubayy"
+   }
+  ],
+  "commentary": [
+   {
+    "work": "al-Ṭabarī 19/209 (Abū al-ʿĀliya)",
+    "link": "https://shamela.ws/book/43/10929",
+    "meaning": "God later brought the fear back after they were ungrateful; a transmitter: «بقتلهم عثمان بن عفان».",
+    "effect": "Supports the note that the verse was applied to later events."
+   }
+  ]
+ }
+]

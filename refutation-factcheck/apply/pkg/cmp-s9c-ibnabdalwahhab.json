@@ -1,0 +1,51 @@
+{
+ "note": {
+  "id": "cmp-s9c-ibnabdalwahhab",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Al-Shaykh\" for Ibn 'Abd al-Wahhab in Arabic only",
+  "en": [
+   "the books of Muhammad bin Abdel-Wahhab"
+  ],
+  "ar": [
+   "كتب الشيخ محمد عبد الوهاب"
+  ],
+  "body": "<p>A difference of tone. The Arabic gives him the title <span lang=ar dir=rtl>الشيخ</span>, a mark of respect toward an Arabic readership that includes his followers, and drops <span lang=ar dir=rtl>بن</span> (a slip: the name should read Muhammad ibn ʿAbd al-Wahhab). The English is neutral.</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #19; Comparison §4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "basis": "The Arabic reads كتب الشيخ محمد عبد الوهاب, dropping بن; the English name is right. The title الشيخ is a matter of tone.",
+  "verdict_line": "Wrong in the Arabic only: «بن» missing from the name",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "محمد عبد الوهاب",
+    "fix": "محمد بن عبد الوهاب"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0700",
+   "approved_version": "M-0700.r1",
+   "apply_text": "Verdict line: 'Difference of tone; neither version clearly wrong'. Body: '... and writes محمد عبد الوهاب without بن (not the standard form of this name, though modern Arabic, especially Egyptian, often drops بن).' Remove redline 1.",
+   "original_proposal": "**M-0700** (I2952, other): Writing 'محمد عبد الوهاب' without بن follows a common modern Arabic (especially Egyptian) convention of dropping بن between given name and father's name; it is not clearly a slip. Also a redline changes the letter's Arabic, but quotations are never altered; this should be a note, not a redline.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0701",
+   "approved_version": "M-0701",
+   "apply_text": "See I2952: redline alters the letter's text.",
+   "original_proposal": "**M-0701** (I2953, other): See I2952: redline alters the letter's text.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

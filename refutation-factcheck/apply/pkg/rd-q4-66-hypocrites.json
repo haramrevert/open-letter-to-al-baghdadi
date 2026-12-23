@@ -1,0 +1,108 @@
+{
+ "note": {
+  "id": "rd-q4-66-hypocrites",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s23",
+  "title": "Q 4:66 as proof of patriotism: the classical critics used it against",
+  "en": [
+   "Patriotism and love for one’s country have many proofs from the Qur’an and Sunnah",
+   "Leave your habitations"
+  ],
+  "ar": [
+   "فلحب الأوطان والانتماء إليها شواهد كثيرة في القرآن والسنة"
+  ],
+  "body": "<p>The letter's only Qurʾānic proof for love of the homeland is the verse a hadith critic used to refute that very idea. ʿAlī al-Qārī, <a class=\"bk\" href=\"https://shamela.ws/book/6056/180\" target=\"_blank\" rel=\"noopener\"><i>al-Asrār al-marfūʿa</i> no. 164</a>, reports al-Manūfī on 'love of the homeland is part of faith':</p><p><span lang=ar dir=rtl>مَا ادَّعَاهُ مِنْ صِحَّةِ مَعْنَاهُ عَجِيبٌ إِذْ لَا مُلَازَمَةَ بَيْنَ حُبِّ الْوَطَنِ وَبَيْنَ الْإِيمَانِ وَيَرُدُّهُ قَوْلُهُ تَعَالَى {وَلَوْ أَنَّا كتبنَا عَلَيْهِم} فَإِنَّهُ دلّ على حبهم وطنهم مَعَ عَدَمِ تَلَبُّسِهِمْ بِالْإِيمَانِ إِذْ ضمير عَلَيْهِم لِلْمُنَافِقِينَ</span> ('his claim that its meaning is sound is strange, since there is no necessary link between love of the homeland and faith, and {And had We prescribed for them} refutes it: it shows their love of their homeland while they were not clothed in faith, for \"them\" refers to the hypocrites').</p><p>The verse describes people who would not leave their homes even if commanded. It shows that love of home exists in those without faith, not that it 'stems from faith'. Al-Qārī also records a rejoinder that such love 'does not contradict faith', which matches the letter's first clause, and he notes that the meaning finds support in the believers' words in 2:246, <span lang=ar dir=rtl>وقد أخرجنا من ديارنا</span> ('when we have been driven from our homes'). His own preferred reading takes the country out of the saying: <span lang=ar dir=rtl>ثم الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة</span> ('the most apparent meaning, if its wording is sound, is that the homeland meant is Paradise'), <a class=\"bk\" href=\"https://shamela.ws/book/6056/181\" target=\"_blank\" rel=\"noopener\">p. 181</a>. On that reading it is not about one's country at all, and the step to 'a Sunnah' has no support.</p>",
+  "sources": [
+   "ʿAlī al-Qārī, al-Asrār al-marfūʿa pp. 180–181 no. 164 (shamela.ws/book/6056/180, /181)"
+  ],
+  "report": "Audit Part D2, Finding F3 (Evidence 2)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites Q 4:66 as the first Qurʾānic شاهد for love of the homeland, as the English does.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-374",
+   "approved_version": "C-374.r4",
+   "apply_text": "Add these entries to list F (modern opinions):\n\n1. Nasir al-Fahd (modern, Saudi), visa fatwa, quoted in al-Tabri'a p.110. He says the visa IS an aman by custom and must be kept: «أن التأشيرة تعتبر كعقد الأمان عرفا ولا بد من الوفاء بهذا العقد... فلا يجوز له بعد ذلك الغدر». He makes an exception for the leaders of kufr, treated as a single legal person like Ka'b b. al-Ashraf: «كشخصية اعتبارية أشبهت من هذا الوجه كعب بن الأشرف... يجوز الاحتيال عليهم ولو بإعطائهم الأمان». So he does NOT say visas are void. He says the aman does not protect those who 'harm God and His messenger'. The base text is list A: Ka'b's killers (Bukhari 4037), read through Ibn Taymiyya, al-Sarim al-maslul 2/179.\n\n2. Nasir al-Fahd, fatwa on fighting Americans outside Iraq, quoted in al-Tabri'a p.149: «أما العهد: فلا والله، ليس بيننا وبينهم عهد، بل هم حربيون أينما حلوا وأقاموا... فليس العهد الذي قامت به الحكومات مع هؤلاء الصليبيين شرعياً، بل هو بناء على مواثيق الأمم المتحدة الطاغوتية... وحتى لو كان العهد شرعياً فإن نواقض هذا العهد... بالمئات». ('As for the covenant: no, by God, there is no covenant between us and them. They are harbis wherever they stay... The covenant the governments made with these crusaders is not lawful. It rests on the taghut charters of the UN... and even if it were lawful, the breaches of it number in the hundreds.') The fatwa refers to his book al-Tibyan fi kufr man a'ana al-Amrikan.\n\n3. Hamud al-'Uqla (modern, Saudi), quoted in al-Tabri'a p.31: «فاعلم أن أمريكا دولة كافرة معادية للإسلام والمسلمين».\n\n4. Al-Zawahiri, al-Tabri'a p.39: treaties that let bases be used to strike Muslims are «معاهدات باطلة من أصلها» ('void from their root').\n\n5. Al-Zawahiri, al-Tabri'a p.97: names those who backed or welcomed the 9/11 attacks despite the visa issue: Nasir al-Fahd, Hamud al-'Uqla, Husayn b. Mahfuz, Abu Muhammad al-Maqdisi, Abu Qatada and 'Abd Allah al-Rushud. He himself calls the question «مسألة خلافية تقديرية اجتهادية» ('a disputed question of judgement and ijtihad').\n\nOn the retraction: al-Fahd's 2003 retraction was made in prison, after his arrest, and under state pressure. It is not a free change of view, so his pre-arrest fatwas stand as his position. Al-Tabri'a p.45 quotes al-Maqdisi's article \"al-Sijn jannat wa-nar\" on the retractions of al-Fahd and al-Khudayr. In it al-Maqdisi tells people not to be misled by «ما صدر عنهم من الفتاوى أو التراجعات في الأسر» ('the fatwas or retractions issued by them in captivity').",
+   "original_proposal": "**C-374** · severity 3 · application · Note rd-q4-66-hypocrites (s23), 'Q 4:66 as proof of patriotism: the classical critics used it against'  \n*Items: I4255, I4262, I4264*\n\n- **Problem:** Three misreadings of al-Qārī, al-Asrār al-marfūʿa pp. 181-182 (https://shamela.ws/book/6056/181, /182; same text in Kashf al-khafāʾ 1/399, https://shamela.ws/book/9576/416). (1) He does not 'note that the meaning finds support in 2:246': he quotes that claim (قوله: ومعناه صحيح نظرا إلى قوله تعالى ... وقد أخرجنا من ديارنا) and answers فصحت معارضته بقوله تعالى {ولو أنا كتبنا عليهم}, i.e. 4:66 validly opposes it; he first sides with al-Manūfī (a sign must belong to believers alone). (2) 'Preferred reading' (Paradise) is the first of four: Paradise, Mecca, return to God, or the ordinary homeland loved for kin and the poor. (3) He ends: ثم التحقيق أنه لا يلزم من كون الشيء علامة له اختصاصه به مطلقا بل يكفي غالبا, which answers al-Manūfī's 4:66 argument. So the 'refutation' was itself answered by the scholar the note cites. 'Hadith critic' for al-Manūfī is not shown on the page.\n- **Now:** The letter's only Qurʾānic proof for love of the homeland is the verse a hadith critic used to refute that very idea. ... Al-Qārī also records a rejoinder that such love 'does not contradict faith', which matches the letter's first clause, and he notes that the meaning finds support in the believers' words in 2:246, وقد أخرجنا من ديارنا ('when we have been driven from our homes'). His own preferred reading takes the country out of the saying: ثم الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة ('the most apparent meaning, if its wording is sound, is that the homeland meant is Paradise'), p. 181.\n- **Proposed:** The letter's only Qurʾānic proof for love of the homeland is the verse al-Manūfī used against the saying 'love of the homeland is part of faith'. ... Al-Qārī also records a rejoinder that such love 'does not contradict faith', which matches the letter's first clause. He then quotes the claim that 2:246, وقد أخرجنا من ديارنا ('when we have been driven from our homes'), supports the saying's meaning, and answers that 4:66 validly opposes it (فصحت معارضته, p. 181). His first reading takes the country out of the saying: ثم الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة ('the most apparent meaning, if its wording is sound, is that the homeland meant is Paradise'), p. 181. He also allows Mecca, return to God, or one's town loved for kin and its poor, and ends by answering al-Manūfī: ثم التحقيق أنه لا يلزم من كون الشيء علامة له اختصاصه به مطلقا بل يكفي غالبا ('the sound view is that a sign of something need not belong to it alone; it is enough that it mostly does'), p. 182.",
+   "evidence": [
+    {
+     "text": "al-Tabri'a p.110: al-Fahd, visa = aman by custom; exception for leaders of kufr (Ka'b)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n109/mode/1up"
+    },
+    {
+     "text": "al-Tabri'a p.149: al-Fahd, no lawful covenant, UN charters",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n148/mode/1up"
+    },
+    {
+     "text": "al-Tabri'a p.31: Hamud al-'Uqla",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n30/mode/1up"
+    },
+    {
+     "text": "al-Tabri'a p.39: treaties void from their root",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n38/mode/1up"
+    },
+    {
+     "text": "al-Tabri'a p.97: list of supporters; 'disputed question'",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n96/mode/1up"
+    },
+    {
+     "text": "al-Tabri'a p.45: al-Maqdisi on al-Fahd's and al-Khudayr's prison retractions",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n44/mode/1up"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1029",
+   "approved_version": "M-1029",
+   "apply_text": "The verdict category is 'misquote', but the verdict line says 'Misapplied' and the note never says the letter misquotes Q 4:66 (the letter's rendering of 4:66 is correct). The title also says 'the classical critics' (plural), but only one critic, al-Manūfī, is cited (al-Asrār no. 164, shamela.ws/book/6056/180).",
+   "original_proposal": "**M-1029** (I4253, verdict): The verdict category is 'misquote', but the verdict line says 'Misapplied' and the note never says the letter misquotes Q 4:66 (the letter's rendering of 4:66 is correct). The title also says 'the classical critics' (plural), but only one critic, al-Manūfī, is cited (al-Asrār no. 164, shamela.ws/book/6056/180).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1030",
+   "approved_version": "M-1030",
+   "apply_text": "Logically sound against 'stems from faith' only if a trait shared with unbelievers cannot come from faith. Al-Qārī's التحقيق (p. 182) denies exactly that premise. The note should state the premise and the reply.",
+   "original_proposal": "**M-1030** (I4261, consistency): Logically sound against 'stems from faith' only if a trait shared with unbelievers cannot come from faith. Al-Qārī's التحقيق (p. 182) denies exactly that premise. The note should state the premise and the reply.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1031",
+   "approved_version": "M-1031",
+   "apply_text": "The rejoinder is by an unnamed scholar («وتعقبه بعضهم», p. 181, shamela.ws/book/6056/181), reported by al-Qārī. The note says 'records', which is correct; this is a pass with a note to keep 'an unnamed scholar' explicit.",
+   "original_proposal": "**M-1031** (I4263, speaker): The rejoinder is by an unnamed scholar («وتعقبه بعضهم», p. 181, shamela.ws/book/6056/181), reported by al-Qārī. The note says 'records', which is correct; this is a pass with a note to keep 'an unnamed scholar' explicit.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1032",
+   "approved_version": "M-1032.r1",
+   "apply_text": "As the auto-fix, but write: 'al-Zarkashi says لم أقف عليه (\"I have not found it\"); al-Sakhawi says the same and adds ومعناه صحيح (\"its meaning is sound\"), his opinion, which al-Manufi rejects with Q 4:66 (al-Asrar al-marfu'a p. 180).'",
+   "original_proposal": "**M-1032** (I4266, application): True of the Paradise reading only; on al-Qārī's fourth reading the saying is about one's town (with a condition). The step to 'a Sunnah' still has no support: none of the readings and none of the sources calls patriotism a Sunnah, and al-Qārī doubts the saying's wording («إن صح مبناه»; al-Zarkashī and al-Sakhāwī «لم أقف عليه»).",
+   "evidence": [
+    {
+     "text": "قال الزركشي لم أقف عليه ... قال السخاوي لم أقف عليه ومعناه صحيح وقال المنوفي ما ادعاه من صحة معناه عجيب إذ لا ملازمة بين حب الوطن وبين الإيمان ويرده قوله تعالى {ولو أنا كتبنا عليهم}",
+     "url": "https://shamela.ws/book/6056/180"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1033",
+   "approved_version": "M-1033",
+   "apply_text": "Entry 164 runs to p. 182 (shamela.ws/book/6056/182), where al-Qārī's other readings and his التحقيق are.",
+   "original_proposal": "**M-1033** (I4267, link): Entry 164 runs to p. 182 (shamela.ws/book/6056/182), where al-Qārī's other readings and his التحقيق are.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

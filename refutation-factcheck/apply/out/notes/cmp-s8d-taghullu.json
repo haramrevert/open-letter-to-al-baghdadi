@@ -1,0 +1,38 @@
+{
+ "note": {
+  "id": "cmp-s8d-taghullu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Do not steal from the spoils\" became \"do not be severe\"",
+  "en": [
+   "Wage war but do not be severe",
+   "and do not loot"
+  ],
+  "ar": [
+   "اغزوا ولا تغلّوا",
+   "ولا تغلل"
+  ],
+  "body": "<p>Mistranslation, and it runs one way. <span lang=ar dir=rtl>ولا تَغُلُّوا</span> is from ghulul, which Lisan al-'Arab defines as <span lang=ar dir=rtl>الخيانة في المغنم خاصة</span>, \"embezzlement from the spoils specifically\" (<a class=\"bk\" href=\"https://shamela.ws/book/1687/5679\" target=\"_blank\" rel=\"noopener\">11/501</a>). The Ḥanafī glossary of legal terms, explaining this very hadith, gives the same: <span lang=ar dir=rtl>الْغُلُولُ ... هُوَ الْخِيَانَةُ فِي الْمَغْنَمِ</span> ('<i>ghulūl</i> ... is embezzlement from the spoils'), <a class=\"bk\" href=\"https://shamela.ws/book/6039/79\" target=\"_blank\" rel=\"noopener\">al-Nasafī, <i>Ṭilbat al-ṭalaba</i> p. 80</a>. The English turns a rule about property into a general rule of mildness that the hadith does not contain, and the letter then makes mildness its theme. \"Be severe\" would need a different root, ghala yaghlu (excess), whose prohibitive (with <i>lā</i>, jussive) <span lang=ar dir=rtl>تَغْلُوا</span> has no shadda, as in «<span lang=ar dir=rtl>فلا تغلوا ولا تقصروا</span>» ('do not go to excess and do not fall short'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/3621\" target=\"_blank\" rel=\"noopener\">al-Nawawi, <i>Sharh Muslim</i> 16/130</a>. The letter's Arabic carries the shadda, and the same paragraph renders the same verb in Abu Bakr's orders (<span lang=ar dir=rtl>ولا تغلل</span>) correctly as \"do not loot\".</p><p>Three further points. The letter starts the hadith after <span lang=ar dir=rtl>قاتلوا من كفر بالله</span> (\"fight whoever disbelieves in God\", <a class=\"bk\" href=\"https://shamela.ws/book/1727/4462\" target=\"_blank\" rel=\"noopener\">Muslim no. 1731</a>), the clause naming unbelief as the object of the raid, in a paragraph arguing that jihad is only defensive. Al-Nawawi on the same hadith grades mutilation <span lang=ar dir=rtl>كراهة المثلة</span>, disapproved (makruh), not forbidden, though summary point 18 calls it forbidden. In his list that word stands beside «<span lang=ar dir=rtl>تحريم الغدر</span>» and «<span lang=ar dir=rtl>تحريم الغلول</span>», so 'disapproved' as against 'forbidden' is the right reading in his usage, and he calls the whole list «<span lang=ar dir=rtl>فوائد مجمع عليها</span>» ('points agreed upon'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/2605\" target=\"_blank\" rel=\"noopener\">12/37</a>. He is not the only word: other jurists call mutilation forbidden (see the note on mutilation). And he limits the ban on killing boys to <span lang=ar dir=rtl>إذا لم يقاتلوا</span>, \"when they do not fight\".</p><p>Best defence: unvocalised, the word can be misread. That explains the error but sits badly with a letter whose second point forbids rulings without mastery of Arabic.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1727/4462\">Muslim no. 1731</a>, in al-Nawawi, Sharh Muslim <a href=\"https://shamela.ws/book/1711/2605\">12/37</a>",
+   "Ibn Manzur, Lisan al-'Arab <a href=\"https://shamela.ws/book/1687/5678\">11/500</a>, <a href=\"https://shamela.ws/book/1687/5679\">11/501</a>",
+   "<a href=\"https://shamela.ws/book/1711/3621\">al-Nawawi, Sharh Muslim 16/130</a>",
+   "<a href=\"https://shamela.ws/book/6039/79\">al-Nasafī, Ṭilbat al-ṭalaba p. 80</a>"
+  ],
+  "report": "Audit Part B, Part 2 #1; Part B, Part 1 (§8d)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic hadith is correct (اغزوا ولا تغلّوا), but it starts at the same place as the English, omitting قاتلوا من كفر بالله; 'do not be severe' is English-only.",
+  "verdict_line": "English mistranslates «تغلّوا»; both cut the opening clause",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "do not be severe",
+    "fix": "do not steal from the spoils"
+   }
+  ]
+ }
+}

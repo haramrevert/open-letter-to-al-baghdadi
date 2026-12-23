@@ -1,0 +1,25 @@
+{
+ "note": {
+  "id": "cmp-summary-placement",
+  "cat": "diff",
+  "severity": 2,
+  "section": "summary",
+  "title": "Executive summary: front in English, appendix in Arabic",
+  "en": [],
+  "ar": [
+   "مختصر تنفيذي"
+  ],
+  "body": "<p>The two versions are built for different readers. The English opens with the 24 numbered headlines (\"It is forbidden in Islam...\"), on EN pp. 1-2, before any argument. In the Arabic the <span lang=ar dir=rtl>مختصر تنفيذي</span> (executive summary) comes last, on AR pp. 30-31, after the appendix on the saying attributed to Ali.</p><p>The Western reader receives the headlines as the message. The Arabic reader receives a scholarly argument with the headlines as an appendix. The English puts the headlines first, as a press document would. Several headlines also differ in wording from the Arabic summary (points 1, 12 and 24 are noted separately).</p>",
+  "sources": [
+   "Letter, Arabic PDF pp. 30-31; English PDF pp. 1-2"
+  ],
+  "report": "Comparison T1 #2; Audit Part B, Part 1 (Executive summary)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "A difference of layout (summary first in English, last in Arabic as مختصر تنفيذي); neither text is false.",
+  "verdict_line": "Different layout; neither version wrong",
+  "redline": []
+ }
+}

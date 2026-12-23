@@ -1,0 +1,114 @@
+{
+ "note": {
+  "id": "asb-10-99",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s13",
+  "title": "10:99: not abrogated, as the letter implies",
+  "en": [
+   "Would you then compel people until they are believers?"
+  ],
+  "ar": [
+   "أفأنت تكره الناس حتى يكونوا مؤمنين"
+  ],
+  "body": "<p><b>The leading naskh author is on the letter's side for 10:99, though the tafsīr reads the verse as about predestination.</b> Ibn al-Jawzī rejects Muqātil b. Sulaymān's claim that the sword verse abrogated it: <span lang=ar dir=rtl>والصحيح أنها محكمة</span> (\"the correct view is that it is in force\"), because <span lang=ar dir=rtl>الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل</span> (\"faith is not valid under compulsion, being an act of the heart; compulsion can only be conceived over utterance, not over belief\"), <a class=\"bk\" href=\"https://shamela.ws/book/2176/444\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/479</a>.</p><p>The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam. al-Qurṭubī gives Ibn ʿAbbās's reading: God told Mohammed <span lang=ar dir=rtl>أنه لا يؤمن إلا من سبقت له السعادة في الذكر الأول</span> (\"that none believes except one for whom felicity was decreed beforehand in the First Record\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/3327\" target=\"_blank\" rel=\"noopener\">8/385</a>.</p>",
+  "sources": [
+   "Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/479 (shamela.ws/book/2176)",
+   "al-Qurṭubī, al-Jāmiʿ 8/385 (shamela.ws/book/20855)",
+   "(<a href=\"https://shamela.ws/book/2176/444\">Nawāsikh al-Qurʾān 2/479</a>)",
+   "(<a href=\"https://shamela.ws/book/20855/3327\">al-Qurṭubī 8/385</a>)"
+  ],
+  "report": "Asbab findings, table row 10:99; asbab-compulsion §2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Defensible in both versions; the verse concerns belief, not profession",
+  "basis": "Both versions cite 10:99 without comment; the non-abrogation it presupposes is Ibn al-Jawzī's view.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-298",
+   "approved_version": "C-298",
+   "apply_text": "· severity 2 · application · note 162 (asb-10-99), first and second paragraphs  \n*Items: I3441*\n\n- **Problem:** Nawāsikh 2/479 (https://shamela.ws/book/2176/444): «والصحيح أنها محكمة وبيان. ذلك: أن الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل». Ibn al-Jawzī explains why the verse is not abrogated; he does not rule on compelled profession. The note's 'so the verse is no bar on compelling people to profess Islam' is stronger than the source. Also the printed word is العقل ('the mind'), not 'belief'; the meaning (inner assent) is plausible, but the rendering should follow the page.\n- **Now:** compulsion can only be conceived over utterance, not over belief | The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam.\n- **Proposed:** compulsion can only be conceived over utterance, not over the mind | His reasoning concerns belief only: compulsion can reach the tongue, and he says nothing here against compelling a profession, so the verse, read his way, does not settle that question.",
+   "original_proposal": "**C-298** · severity 2 · application · note 162 (asb-10-99), first and second paragraphs  \n*Items: I3441*\n\n- **Problem:** Nawāsikh 2/479 (https://shamela.ws/book/2176/444): «والصحيح أنها محكمة وبيان. ذلك: أن الإيمان لا يصح مع الإكراه، لأنه من أعمال القلب وإنما يتصور الإكراه على النطق لا على العقل». Ibn al-Jawzī explains why the verse is not abrogated; he does not rule on compelled profession. The note's 'so the verse is no bar on compelling people to profess Islam' is stronger than the source. Also the printed word is العقل ('the mind'), not 'belief'; the meaning (inner assent) is plausible, but the rendering should follow the page.\n- **Now:** compulsion can only be conceived over utterance, not over belief | The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam.\n- **Proposed:** compulsion can only be conceived over utterance, not over the mind | His reasoning concerns belief only: compulsion can reach the tongue, and he says nothing here against compelling a profession, so the verse, read his way, does not settle that question.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0808",
+   "approved_version": "M-0808",
+   "apply_text": "Verdict sound. 'The leading naskh author' is an evaluative label; the editor of Nawāsikh (fn 4, https://shamela.ws/book/2176/444) adds that most naskh authors did not even raise the abrogation claim for 10:99, which supports the verdict more strongly than Ibn al-Jawzī alone.",
+   "original_proposal": "**M-0808** (I3437, verdict): Verdict sound. 'The leading naskh author' is an evaluative label; the editor of Nawāsikh (fn 4, https://shamela.ws/book/2176/444) adds that most naskh authors did not even raise the abrogation claim for 10:99, which supports the verdict more strongly than Ibn al-Jawzī alone.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0809",
+   "approved_version": "M-0809",
+   "apply_text": "محكمة: in naskh literature = not abrogated, still in force. 'In force' is correct.",
+   "original_proposal": "**M-0809** (I3440, lexicon): محكمة: in naskh literature = not abrogated, still in force. 'In force' is correct.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0810",
+   "approved_version": "M-0810",
+   "apply_text": "Printed word is العقل ('the mind'), rendered 'belief'. The sense (inner conviction) is right but the word is not; it may be a misprint for العقد (conviction).",
+   "original_proposal": "**M-0810** (I3441, translation): Printed word is العقل ('the mind'), rendered 'belief'. The sense (inner conviction) is right but the word is not; it may be a misprint for العقد (conviction).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0811",
+   "approved_version": "M-0811",
+   "apply_text": "Speaker is Ibn ʿAbbās as reported by al-Qurṭubī without isnād (8/385, https://shamela.ws/book/20855/3327); the note says so correctly. al-Qurṭubī adds a second Ibn ʿAbbās report that 'the people' here means Abū Ṭālib. No change needed.",
+   "original_proposal": "**M-0811** (I3442, speaker): Speaker is Ibn ʿAbbās as reported by al-Qurṭubī without isnād (8/385, https://shamela.ws/book/20855/3327); the note says so correctly. al-Qurṭubī adds a second Ibn ʿAbbās report that 'the people' here means Abū Ṭālib. No change needed.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0812",
+   "approved_version": "M-0812",
+   "apply_text": "Book-home link; exact page https://shamela.ws/book/2176/444 (ج2 ص479).",
+   "original_proposal": "**M-0812** (I3443, link): Book-home link; exact page https://shamela.ws/book/2176/444 (ج2 ص479).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0813",
+   "approved_version": "M-0813",
+   "apply_text": "Book-home link; exact page https://shamela.ws/book/20855/3327 (8/385).",
+   "original_proposal": "**M-0813** (I3444, link): Book-home link; exact page https://shamela.ws/book/20855/3327 (8/385).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0814",
+   "approved_version": "M-0814.r1",
+   "apply_text": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+   "original_proposal": "**M-0814** (I3445, other): Raw-HTML duplicate in Sources list; build.py line 511 html.escape()s sources, so the reader sees literal '<a href=...>'. Link correct.",
+   "evidence": [
+    {
+     "text": "data-page-num matches Nawāsikh al-Qurʾān 2/479",
+     "url": "https://shamela.ws/book/2176/444"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0815",
+   "approved_version": "M-0815.r1",
+   "apply_text": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+   "original_proposal": "**M-0815** (I3446, other): Raw-HTML duplicate in Sources list (see I3445).",
+   "evidence": [
+    {
+     "text": "data-page-num matches al-Qurṭubī 8/385",
+     "url": "https://shamela.ws/book/20855/3327"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

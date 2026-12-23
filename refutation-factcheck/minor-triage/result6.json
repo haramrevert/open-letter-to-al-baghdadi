@@ -1,0 +1,723 @@
+[
+ {
+  "id": "M-0814",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 2/479; the LINK-PAGE flag is a false alarm, Shamela page id 444 is printed page 2/479).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Nawāsikh al-Qurʾān 2/479",
+    "url": "https://shamela.ws/book/2176/444"
+   },
+   {
+    "text": "srcs = ''.join(f'<li>{html.escape(s)}</li>' for s in n.get('sources') or [])",
+    "url": "file:///mnt/project-files/annotated-letter/source/build.py#L511"
+   }
+  ]
+ },
+ {
+  "id": "M-0815",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 8/385).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Qurṭubī 8/385",
+    "url": "https://shamela.ws/book/20855/3327"
+   }
+  ]
+ },
+ {
+  "id": "M-0821",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 18/10).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Ṭabarī 18/10",
+    "url": "https://shamela.ws/book/43/10008"
+   }
+  ]
+ },
+ {
+  "id": "M-0822",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 2/505; the LINK-PAGE flag is a false alarm).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Nawāsikh al-Qurʾān 2/505",
+    "url": "https://shamela.ws/book/2176/469"
+   }
+  ]
+ },
+ {
+  "id": "M-0836",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 5/408).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Ṭabarī 5/408",
+    "url": "https://shamela.ws/book/43/2715"
+   }
+  ]
+ },
+ {
+  "id": "M-0837",
+  "v": "revise",
+  "why": "Confirmed: escaped HTML plus an internal editing remark ('corrected 20 Dec 2026 ...') shown in the Sources list. The plain entry already gives /3669 and notes the heading on /3668. The page has about 8 such 'corrected 19/20 Dec 2026' remarks in reader text (e.g. note 194's body); all should go.",
+  "fix": "Delete this escaped entry and its '(corrected 20 Dec 2026 ...)' remark; keep the plain entry 'Abū Dāwūd, al-Sunan no. 2682, 3/58-59 (shamela.ws/book/1726/3669)'. Remove the other 'corrected 19/20 Dec 2026' remarks from reader-visible text too.",
+  "evidence": [
+   {
+    "text": "page 3/58 (no. 2682)",
+    "url": "https://shamela.ws/book/1726/3669"
+   }
+  ]
+ },
+ {
+  "id": "M-0838",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows p. 259 (no volume; the plain entry's '1/259' should read 'p. 259')).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Naḥḥās p. 259",
+    "url": "https://shamela.ws/book/13073/221"
+   }
+  ]
+ },
+ {
+  "id": "M-0839",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 3/280).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Qurṭubī 3/280",
+    "url": "https://shamela.ws/book/20855/1188"
+   }
+  ]
+ },
+ {
+  "id": "M-0840",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 1/299).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Nawāsikh 1/299",
+    "url": "https://shamela.ws/book/2176/270"
+   }
+  ]
+ },
+ {
+  "id": "M-0841",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 8/90).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Ibn Kathīr (ʿIlmiyya) 8/90",
+    "url": "https://shamela.ws/book/23604/3537"
+   }
+  ]
+ },
+ {
+  "id": "M-0854",
+  "v": "ok",
+  "why": "Verified: al-Mahdī b. Ḥamīda gives only «ثم سمي من جديد شيخا لجامع الزيتونة في سنة ١٩٤٥م». 1945 straddles 1364 and 1365 AH, so '1364/1945' puts a conversion into his mouth. Write 'in 1945'.",
+  "evidence": [
+   {
+    "text": "استقال من مشيخة جامع الزيتونة بعد سنة (سبتمبر سنة ١٩٣٣م) ثم سمي من جديد شيخا لجامع الزيتونة في سنة ١٩٤٥م",
+    "url": "https://shamela.ws/book/9776/4"
+   }
+  ]
+ },
+ {
+  "id": "M-0855",
+  "v": "no",
+  "why": "No error found, only a note that kalemtayeb.com could not be opened (still blocked here). The page already credits it as an anonymous article. Keep the claim and leave it on the PC-check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-0861",
+  "v": "no",
+  "why": "Same as M-0855: unverifiable from the container, not shown to be wrong. Leave on the PC-check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-0862",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 1/135; /1282 and /1283 are 3/26 and 3/27).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Taḥrīr 1/135, 3/26, 3/27",
+    "url": "https://shamela.ws/book/9776/166"
+   }
+  ]
+ },
+ {
+  "id": "M-0863",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 4/317; /43/2715 is al-Ṭabarī 5/408).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Abū Dāwūd 2682 (Arnaʾūṭ 4/317)",
+    "url": "https://shamela.ws/book/117359/2206"
+   }
+  ]
+ },
+ {
+  "id": "M-0864",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 5/83).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Zād al-maʿād 5/83",
+    "url": "https://shamela.ws/book/21713/1971"
+   }
+  ]
+ },
+ {
+  "id": "M-0865",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 3/31).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Tafsīr al-Manār 3/31",
+    "url": "https://shamela.ws/book/12304/825"
+   }
+  ]
+ },
+ {
+  "id": "M-0866",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 6/174).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Aʿlām 6/174",
+    "url": "https://shamela.ws/book/12286/5476"
+   }
+  ]
+ },
+ {
+  "id": "M-0867",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 11/155; /5032 follows).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches al-Khiḍr Ḥusayn 11/1:155",
+    "url": "https://shamela.ws/book/14579/5031"
+   }
+  ]
+ },
+ {
+  "id": "M-0869",
+  "v": "revise",
+  "why": "Ibn Bāz's offices (Grand Mufti 1993-1999, head of the Council and the Permanent Committee) are standard facts; a source is nice but not needed. 'The leading Ḥanbalī jurist of his generation' is the page's own praise and does no work in the argument. Drop it.",
+  "fix": "Replace 'member of the Council of Senior Scholars and the leading Ḥanbalī jurist of his generation' with 'member of the Council of Senior Scholars'. Optionally source Ibn Bāz's offices.",
+  "evidence": []
+ },
+ {
+  "id": "M-0895",
+  "v": "revise",
+  "why": "Right: the three end-pages are listed in a different order from the three editions, and only Hindāwī's (523) was confirmed. Whichever way they pair, all three are below 654, so the verdict stands. Note too that the citation table (I5304) says 'four editions read' while this note names three.",
+  "fix": "Replace with: 'Volume 2 ends at p. 523 in the Hindāwī edition; in the al-Qudsī and al-Qallāsh editions the entry is at 2/44–45 and 2/56–57, and their volume 2 ends at p. [424/570, pair each with its edition once checked].' Make the edition count match the citation table.",
+  "evidence": [
+   {
+    "text": "Hindāwī ed. vol. 2 last page id 1071 = p. 523; entry at 2/49 (/598)",
+    "url": "https://shamela.ws/book/9576/1071"
+   }
+  ]
+ },
+ {
+  "id": "M-0896",
+  "v": "no",
+  "why": "No error shown; the al-Qudsī edition is just not online here. Keep it on the PC-check list (the M-0895 fix covers the pairing).",
+  "evidence": []
+ },
+ {
+  "id": "M-0897",
+  "v": "no",
+  "why": "Same as M-0896 for the al-Qallāsh edition.",
+  "evidence": []
+ },
+ {
+  "id": "M-0898",
+  "v": "revise",
+  "why": "Duplicate of M-0895 (I3681 is the same sentence).",
+  "fix": "Apply the M-0895 fix.",
+  "evidence": []
+ },
+ {
+  "id": "M-0903",
+  "v": "revise",
+  "why": "Verified: al-Mughnī 13/8 lists bulūgh among the seven conditions of the duty of jihad and grounds it in Ibn ʿUmar's report of being refused at Uḥud aged fourteen, a chained report (agreed upon, per Ibn Qudāma). That gives the claim a citation, and an athar, not only a jurist's list (rule 1). Scope the negative to what was read.",
+  "fix": "Replace 'No manual makes jihad a duty before bulūgh.' with: 'No manual read makes jihad a duty before bulūgh. Ibn Qudāma lists it among the conditions of the duty, ويشترط لوجوب الجهاد سبعة شروط؛ الإسلام، والبلوغ، والعقل ... and cites Ibn ʿUmar: عرضت على رسول الله يوم أحد وأنا ابن أربع عشرة، فلم يجزني في المقاتلة (\"I was presented to the Messenger of God on the day of Uḥud at fourteen, and he did not let me fight\"), al-Mughnī 13/8 (shamela.ws/book/6910/6696).'",
+  "evidence": [
+   {
+    "text": "ويشترط لوجوب الجهاد سبعة شروط؛ الإسلام، والبلوغ، والعقل ... وقد روى ابن عمر، قال: عرضت على رسول الله يوم أحد وأنا ابن أربع عشرة، فلم يجزنى في المقاتلة. متفق عليه",
+    "url": "https://shamela.ws/book/6910/6696"
+   }
+  ]
+ },
+ {
+  "id": "M-0911",
+  "v": "revise",
+  "why": "Checked: the cross-reference holds. Nayl 13/270's editor identifies him as Rishdīn ibn Saʿd (fn 7), and the page's own appendix note gives Nuʿaym's al-Fitan no. 573 chain «حدثنا الوليد، ورشدين، عن ابن لهيعة». But «ورشدين ضعيف» is al-Bayhaqī's verdict as al-Shawkānī reports it, not al-Shawkānī's (rule 9), and naming him in full makes the link checkable.",
+  "fix": "'One route listed there runs through Rishdīn ibn Saʿd (so identified by the editor), of whom al-Bayhaqī, as al-Shawkānī reports him, says «ورشدين ضعيف»; the same Rishdīn is in the chain of ʿAlī's black-banners saying in Nuʿaym's al-Fitan no. 573 (see the appendix note).'",
+  "evidence": [
+   {
+    "text": "قال البيهقي: رواية وكيع أقرب إلى الصواب. قال: ورواه رشدين عن عقيل عن الزهري ورشدين ضعيف ... (٧) رشدين بن سعد، مصري، أبو الحجاج المهري",
+    "url": "https://shamela.ws/book/1218/6413"
+   }
+  ]
+ },
+ {
+  "id": "M-0912",
+  "v": "revise",
+  "why": "Right: no citation, and Qalʿajī's Muʿjam lughat al-fuqahāʾ is a modern dictionary (rule 5, rule 7). The same paragraph also calls al-Mawsūʿa al-fiqhiyya 'the dictionaries'; it is a modern encyclopedia.",
+  "fix": "Either drop 'Qalʿajī lists its named kinds.' or write 'The modern Muʿjam lughat al-fuqahāʾ of Qalʿajī (1985) lists its named kinds' with a page link. Change 'In the dictionaries a shubha is' to 'In the modern Kuwaiti fiqh encyclopedia a shubha is'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0928",
+  "v": "revise",
+  "why": "'Part D2' is a production label (it appears twice, also in the §23 reading) and must go. 'Q 2:125 ... not a grave' does answer the letter: it cites the verse for shrines of prophets, and the station is not a grave, so the point stays, framed as a weak analogy. The disinterment credit is fair and belongs in the verdict (rule 9).",
+  "fix": "Replace 'Part D2 adds that ... not a grave.' with: 'The levelling hadiths in Muslim carry no exemption for prophets or Companions, and Q 2:125 concerns a stone or the sanctuary, not a grave, so it is a weak analogy for shrines. The letter is right that blowing up graves and disinterring remains is a separate question from removing structures over them.' Also delete 'Part D2 adds that' in the §23 reading.",
+  "evidence": []
+ },
+ {
+  "id": "M-0977",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 4/295).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Mīzān al-iʿtidāl 4/295",
+    "url": "https://shamela.ws/book/1692/2325"
+   }
+  ]
+ },
+ {
+  "id": "M-0978",
+  "v": "revise",
+  "why": "Verified: 10/355 (/5620) has only no. 12052 (Saʿīd al-Makkī from Ṭāwūs) and the start of 12053; the Ibn Ṭāwūs items the note uses, هي به كفر and «قال ابن طاوس: وليس كمن كفر بالله», are nos. 12054-12055 on 10/356 (/5621). The note's inline link also goes only to /5620.",
+  "fix": "Merge as for the other duplicates, linking both pages: 'al-Ṭabarī, Jāmiʿ al-bayān (Shākir) 10/355–356 (shamela.ws/book/43/5620, /5621)'; give the inline 'al-Ṭabarī 10/355–356' link the same two pages.",
+  "evidence": [
+   {
+    "text": "عن ابن طاوس، عن أبيه قال: قال رجل لابن عباس ... قال هي به كفر= قال: ابن طاوس: وليس كمن كفر بالله وملائكته وكتبه ورسله",
+    "url": "https://shamela.ws/book/43/5621"
+   }
+  ]
+ },
+ {
+  "id": "M-0979",
+  "v": "revise",
+  "why": "Verified: Madārij 1/345 (/318) has «تعطيل الحكم بجميعه وببعضه»; the second quote, «وإن اعتقد أنه غير واجب، وأنه مخير فيه ... كفر أكبر», is on 1/346 (/319). The inline link also points only to /318.",
+  "fix": "Merge as for the other duplicates and link both pages: 'Ibn al-Qayyim, Madārij al-sālikīn 1/345–346 (shamela.ws/book/8370/318, /319)'; same for the inline link.",
+  "evidence": [
+   {
+    "text": "وإن اعتقد أنه غير واجب، وأنه مخير فيه، مع تيقنه أنه حكم الله، فهذا كفر أكبر",
+    "url": "https://shamela.ws/book/8370/319"
+   }
+  ]
+ },
+ {
+  "id": "M-0980",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 3/131).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Ibn Kathīr (Salāma) 3/131",
+    "url": "https://shamela.ws/book/8473/1396"
+   }
+  ]
+ },
+ {
+  "id": "M-0981",
+  "v": "revise",
+  "why": "Confirmed: build.py line 511 escapes the source string, so the reader sees literal <a href=...> text duplicating a plain entry. The link is right (Shamela shows 5/130; /2439 is 5/131).",
+  "fix": "Fold the page link into the matching plain Sources entry and delete the escaped duplicate (or let render_note pass <a> through unescaped). Do not just delete the duplicate: the plain entry lacks the page link that rule 7 needs.",
+  "evidence": [
+   {
+    "text": "data-page-num matches Minhāj al-sunna 5/130-131",
+    "url": "https://shamela.ws/book/927/2438"
+   }
+  ]
+ },
+ {
+  "id": "M-0985",
+  "v": "revise",
+  "why": "Verified on Shamela 21772/930-932 (2nd collection 2/137-139): fatwa 21517 on al-Ḥalabī's two books, signed by Āl al-Shaykh, Bakr Abū Zayd, al-Fawzān and al-Ghudayyān, banning print and circulation. 'Its own signatories' misreads as the Committee's; al-Ḥalabī is the letter's signatory (EN no. 49, AR no. 65). Also the Committee's words are 'denial, belying and istiḥlāl of the heart', not 'deliberate istiḥlāl'. The note has no primary-page link (rule 7).",
+  "fix": "'Saudi Arabia's highest fatwa body censured Ali al-Halabi, himself a signatory of the letter (EN no. 49, AR no. 65), for his position on this question.' Change 'limiting kufr to denial or deliberate istiḥlāl' to 'limiting kufr to denial, belying and istiḥlāl of the heart (يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي)'. Add to Sources: 'Fatāwā al-Lajna al-Dāʾima, second collection 2/137–139 (shamela.ws/book/21772/930, /931, /932)', keeping the English translation as secondary.",
+  "evidence": [
+   {
+    "text": "الفتوى رقم (٢١٥١٧) ... علي حسن الحلبي ... بناه مؤلفه على مذهب المرجئة البدعي الباطل الذين يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي",
+    "url": "https://shamela.ws/book/21772/930"
+   },
+   {
+    "text": "لا يجوز طبعهما ولا نشرهما ولا تداولهما ... عبد العزيز بن عبد الله آل الشيخ",
+    "url": "https://shamela.ws/book/21772/932"
+   }
+  ]
+ },
+ {
+  "id": "M-0989",
+  "v": "revise",
+  "why": "Agreed that 'first author found' is scoped. The death date is unsourced and slightly off: al-Dhahabī, Siyar 9/402, gives «مات: سنة إحدى ومائتين».",
+  "fix": "Change '(d. c. 200)' to '(d. 201/816–17)' and add to Sources 'al-Dhahabī, Siyar aʿlām al-nubalāʾ (Risāla) 9/402 (shamela.ws/book/10906/6068)'.",
+  "evidence": [
+   {
+    "text": "أبو بكر الأصم * شيخ المعتزلة ... مات: سنة إحدى ومائتين",
+    "url": "https://shamela.ws/book/10906/6068"
+   }
+  ]
+ },
+ {
+  "id": "M-0993",
+  "v": "revise",
+  "why": "Right that the quoted words are not the letter's. But the letter's English does have a close phrase: point 22 says 'without consensus from all Muslims'. Quote that, so the quotation marks hold.",
+  "fix": "'So the letter's \"consensus from all Muslims\" (point 22) goes beyond its nearest modern source too.' Apply the same to the note title ''Caliphate needs consensus of all Muslims''.",
+  "evidence": []
+ },
+ {
+  "id": "M-1017",
+  "v": "revise",
+  "why": "Verified on 2/1120: Yusrī quotes al-Dajawī («على أبواب الكفر») from al-Subayyil, Majallat al-Majmaʿ al-fiqhī no. 4 (1989) p. 150, and reports that in Tunisia and Algeria the naturalised were treated as apostates. 'In the 1930s' is not on the page. Yusrī is modern and the quote reaches him second-hand (rules 5, 9).",
+  "fix": "'When Tunisians asked al-Azhar's scholars, Yūsuf al-Dajawī put voluntary French naturalisation ... «على أبواب الكفر» (\"at the doors of unbelief\"), and in Tunisia and Algeria the naturalised were treated as apostates (the modern Yusrī, Fiqh al-nawāzil 2/1120, quoting al-Subayyil 1989 p. 150).' Keep the link shamela.ws/book/17800/1109 (page id 1109 = 2/1120, so the LINK-PAGE flag is a false alarm).",
+  "evidence": [
+   {
+    "text": "جرى اعتبار من يتجنس بالجنسية الفرنسية ملتحقا بخدمة الكفار، ومرتدا عن الدين الإسلامي ... فلسنا نشك في أن هؤلاء المتجنسين بالجنسية الفرنسية على أبواب الكفر ... (١) التجنس بجنسية دولة غير إسلامية، محمد عبد الله السبيل ... ١٩٨٩ م، (ص ١٥٠)",
+    "url": "https://shamela.ws/book/17800/1109"
+   }
+  ]
+ },
+ {
+  "id": "M-1026",
+  "v": "revise",
+  "why": "Right: 'the century's leading hadith critic' is praise in the page's own voice, and it appears twice (summary and body). The argument needs only who he is.",
+  "fix": "Summary: 'Al-Albānī, the Salafi hadith critic, rejected both the saying and its meaning; ...'. Body: '(d. 1999), the most cited Salafi hadith critic of his century and teacher of the signatory ʿAlī al-Ḥalabī'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1072",
+  "v": "ok",
+  "why": "Confirmed: the letter's English reads 'refers back to the closest noun'. Change the note's quoted 'nearest noun' to 'closest noun'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1091",
+  "v": "no",
+  "why": "Checked: the letter's §8 has a sub-part 'd. The Rules of Conduct of Jihad', which contains the prisoner list with the 700 Shaʿetat captives, and the appendix table uses the same '§8d'. The label is right.",
+  "evidence": []
+ },
+ {
+  "id": "M-1098",
+  "v": "no",
+  "why": "No error shown. azhar.eg is unreachable here and has no Wayback copy, so it stays on the PC-check list. The faculty name follows the cited al-Azhar profile; the note's point is the university (al-Azhar, not Mansoura University), which the name difference does not touch.",
+  "evidence": []
+ },
+ {
+  "id": "M-1099",
+  "v": "no",
+  "why": "No error shown. azhar.eg is unreachable here and has no Wayback copy, so it stays on the PC-check list. The faculty name follows the cited al-Azhar profile; the note's point is the university (al-Azhar, not Mansoura University), which the name difference does not touch.",
+  "evidence": []
+ },
+ {
+  "id": "M-1100",
+  "v": "no",
+  "why": "No error shown. azhar.eg is unreachable here and has no Wayback copy, so it stays on the PC-check list. The faculty name follows the cited al-Azhar profile; the note's point is the university (al-Azhar, not Mansoura University), which the name difference does not touch.",
+  "evidence": []
+ },
+ {
+  "id": "M-1101",
+  "v": "no",
+  "why": "No error shown. azhar.eg is unreachable here and has no Wayback copy, so it stays on the PC-check list. The faculty name follows the cited al-Azhar profile; the note's point is the university (al-Azhar, not Mansoura University), which the name difference does not touch.",
+  "evidence": []
+ },
+ {
+  "id": "M-1103",
+  "v": "revise",
+  "why": "Right, and honesty needs it said: the profile the note cites for his degrees is titled «الدكتور محمد طلابي» (visible in its URL). That weakens the charge that the English 'Dr.' goes beyond the sources. The profile could not be re-read here, so the fix should not assert what else it lists.",
+  "fix": "After 'His degree is a licence in history, plus a diploma for school inspectors.' add: 'The wasatyea.net profile itself styles him «الدكتور» in its title, but [names / does not name] a doctorate.' Then adjust 'raises titles above both the Arabic and the sources' for Tallabi to 'above the Arabic'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1106",
+  "v": "revise",
+  "why": "Right, and honesty needs it said: the profile the note cites for his degrees is titled «الدكتور محمد طلابي» (visible in its URL). That weakens the charge that the English 'Dr.' goes beyond the sources. The profile could not be re-read here, so the fix should not assert what else it lists.",
+  "fix": "After 'His degree is a licence in history, plus a diploma for school inspectors.' add: 'The wasatyea.net profile itself styles him «الدكتور» in its title, but [names / does not name] a doctorate.' Then adjust 'raises titles above both the Arabic and the sources' for Tallabi to 'above the Arabic'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1110",
+  "v": "revise",
+  "why": "Fair point, but the file name may be the uploader's (unscin.org), not his. In Egyptian usage «الأستاذ الدكتور» is the full-professor title, and the CV gives associate rank, so the note's point stands. It should say so openly.",
+  "fix": "Add: 'The CV's file name on unscin.org styles him «الأستاذ الدكتور», but the rank the CV gives is associate professor.'",
+  "evidence": []
+ },
+ {
+  "id": "M-1112",
+  "v": "revise",
+  "why": "Fair point, but the file name may be the uploader's (unscin.org), not his. In Egyptian usage «الأستاذ الدكتور» is the full-professor title, and the CV gives associate rank, so the note's point stands. It should say so openly.",
+  "fix": "Add: 'The CV's file name on unscin.org styles him «الأستاذ الدكتور», but the rank the CV gives is associate professor.'",
+  "evidence": []
+ },
+ {
+  "id": "M-1143",
+  "v": "revise",
+  "why": "Right: rank is not the test. On the uṣūl writers' definition the page itself uses (glossary: 'the agreement of the mujtahids of one age'), recorded dissent by qualified contemporaries defeats a consensus claim. The fatwas cited are from the same period as the modern 'consensus'. Rule 1: present it as the uṣūl writers' rule, not 'the tradition's'. The result does not change.",
+  "fix": "Replace with: 'On the uṣūl writers' own definition, consensus is the agreement of the mujtahids of one age, so a claim of consensus fails where qualified jurists of that age are on record against it, and these rulings (1970s to 2000s) come from the same age as the consensus the letter claims.'",
+  "evidence": []
+ },
+ {
+  "id": "M-1145",
+  "v": "revise",
+  "why": "Could not re-check: muslimmatters.org and the Wayback copy were unreachable here. If the article carries no byline, the credit to Amad Shaikh and the 'Abu Reem' handle need a stated basis (rule 9).",
+  "fix": "Check the byline on an archive copy (Wayback 20141003185301). If none, credit the row as 'MuslimMatters (unsigned; attributed to Amad Shaikh)' and drop 'Abu Reem' unless a source for it is given.",
+  "evidence": []
+ },
+ {
+  "id": "M-1150",
+  "v": "ok",
+  "why": "Low stakes. The date (3 Oct 2014) comes from Agent 2's reading; askdrbrown.org could not be opened here and has no Wayback copy. Fill it in as '2014-10-03'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1168",
+  "v": "revise",
+  "why": "Verified al-Manār 3/31: «غزوة بني النضير كانت في ربيع الأول من السنة الرابعة», and it adds al-Bukhārī's dating before Uḥud (year 3). So '3/4' means 'AH 3 or 4' but reads as volume/page.",
+  "fix": "'... date it to the expulsion of al-Naḍīr (AH 4 in al-Manār, Rabīʿ I; AH 3 in the dating al-Manār cites from al-Bukhārī)'.",
+  "evidence": [
+   {
+    "text": "فإن غزوة بني النضير كانت في ربيع الأول من السنة الرابعة. وقال البخاري: إنها كانت قبل غزوة أحد التي لا خلاف في أنها كانت في شوال سنة ثلاث",
+    "url": "https://shamela.ws/book/12304/825"
+   }
+  ]
+ },
+ {
+  "id": "M-1171",
+  "v": "no",
+  "why": "Extraction artifact. The page reads 'The 9:13-9:29 link first appears in the letter', which is correct.",
+  "evidence": []
+ },
+ {
+  "id": "M-1179",
+  "v": "revise",
+  "why": "Verified that al-Manār 33/224 (1933, a contemporary source) reports a strike of Zaytūna students and most of their shaykhs. It does not report the author's removal or the date. Add it as partial support and keep the rest credited to the modern accounts. Kraïem's '1956' date should also be checked when the book is read.",
+  "fix": "After the Kraïem sentence add: 'Riḍā, writing at the time, reports the strike: إضراب طلاب العلم في جامعة الزيتونة الأعظم وأكثر شيوخهم عن الدروس (Majallat al-Manār 33/224), but not the removal.'",
+  "evidence": [
+   {
+    "text": "كان أعظم مظهر لهيجان الشعب التونسي إضراب طلاب العلم في جامعة الزيتونة الأعظم وأكثر شيوخهم عن الدروس",
+    "url": "https://shamela.ws/book/6947/4270"
+   }
+  ]
+ },
+ {
+  "id": "M-1181",
+  "v": "no",
+  "why": "No change proposed: just 'not re-checked'. The sentence is scoped ('such as al-Raysūnī'). Leave it on the check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-1203",
+  "v": "no",
+  "why": "Checked: Bayhaqī, al-Zuhd p. 165 no. 373, with «هذا إسناد ضعيف», as the row says. No change.",
+  "evidence": [
+   {
+    "text": "قدمتم خير مقدم من الجهاد الأصغر إلى الجهاد الأكبر ... هذا إسناد ضعيف",
+    "url": "https://shamela.ws/book/13025/387"
+   }
+  ]
+ },
+ {
+  "id": "M-1204",
+  "v": "ok",
+  "why": "Verified both collector remarks. Add them to the row (rule 1, weigh by chain): al-Tirmidhī 3377 gives no grade and notes that some transmit it mursal; al-Ḥākim 1825: «هذا حديث صحيح الإسناد، ولم يخرجاه».",
+  "evidence": [
+   {
+    "text": "وقد روى بعضهم هذا الحديث عن عبد الله بن سعيد، مثل هذا بهذا الإسناد، وروى بعضهم عنه فأرسله",
+    "url": "https://shamela.ws/book/1435/5573"
+   },
+   {
+    "text": "هذا حديث صحيح الإسناد، ولم يخرجاه",
+    "url": "https://shamela.ws/book/2266/1859"
+   }
+  ]
+ },
+ {
+  "id": "M-1205",
+  "v": "no",
+  "why": "Nothing proposed beyond 'not checked'. Note 217 links Musnad 2/165 (Risāla ed.). Leave on the check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-1206",
+  "v": "no",
+  "why": "Nothing proposed beyond 'not checked'; leave on the check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-1207",
+  "v": "revise",
+  "why": "This row says 'four editions read' but note 174 names three (Hindāwī, al-Qudsī, al-Qallāsh). Make them agree.",
+  "fix": "Either name the fourth edition in note 174 or change the row to 'in three editions read'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1208",
+  "v": "ok",
+  "why": "Confirmed: the page's epigraph reads 'Lo! man is a state of loss'; Pickthall has 'is in a state of loss'. Change the row's 'Pickthall verbatim' to 'Pickthall, but drops \"in\"', and say whether the slip is the letter's or the transcription's.",
+  "evidence": []
+ },
+ {
+  "id": "M-1209",
+  "v": "revise",
+  "why": "Right that fn 56 is in §23 (note 211 says so). The row is also wrong on the result: note 211 shows that both versions give 8:75 for a passage on 8:72.",
+  "fix": "Row: 'where: s23 fn56 | result: wrong | note: Mafātīḥ 15/515 is on Q 8:72, not 8:75; Arabic gives the same verse (note 211)'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1210",
+  "v": "no",
+  "why": "Nothing proposed. The page's own link for Musnad 2/50 exists (shamela.ws/book/25794/4005). Leave as is.",
+  "evidence": []
+ },
+ {
+  "id": "M-1211",
+  "v": "no",
+  "why": "Nothing proposed; the row links an archive copy for 2/870. Leave as is.",
+  "evidence": []
+ },
+ {
+  "id": "M-1212",
+  "v": "no",
+  "why": "Nothing proposed; leave on the check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-1213",
+  "v": "no",
+  "why": "Checked for consistency: note 77 gives the passage as p. 175 of the one-volume Shamela edition (/173) and 1/420 in the Risāla edition the letter cites. The row is consistent.",
+  "evidence": []
+ },
+ {
+  "id": "M-1215",
+  "v": "no",
+  "why": "Nothing proposed; the row already says which parts are unchecked.",
+  "evidence": []
+ },
+ {
+  "id": "M-1216",
+  "v": "no",
+  "why": "Nothing proposed; leave on the check list.",
+  "evidence": []
+ },
+ {
+  "id": "M-1217",
+  "v": "revise",
+  "why": "The row says 'not reached', but note 103 quotes Ibn Abī Shayba 6/498 no. 33276 with a working link (al-Ḥūt ed., page 6/498 confirmed). The row contradicts the page.",
+  "fix": "Row: 'result: correct | note: 6/498 nos. 33276–33277 (al-Ḥūt ed.), see note 103'.",
+  "evidence": [
+   {
+    "text": "page id 37759 = vol. 6 p. 498",
+    "url": "https://shamela.ws/book/9944/37759"
+   }
+  ]
+ },
+ {
+  "id": "M-1218",
+  "v": "revise",
+  "why": "The row says 'not reached', but note 105 quotes the report and the next one (no. 18151) from al-Bayhaqī's Kubrā (ʿIlmiyya ed. 9/153, 'the page the letter cites as 9/90') and links al-Marwazī's Musnad Abī Bakr.",
+  "fix": "Row: 'result: found | note: report at Kubrā (ʿIlmiyya) 9/153; 9/90 is another edition; al-Marwazī also found (note 105)'.",
+  "evidence": [
+   {
+    "text": "page id 20651 = vol. 9 p. 153",
+    "url": "https://shamela.ws/book/7861/20651"
+   }
+  ]
+ },
+ {
+  "id": "M-1219",
+  "v": "no",
+  "why": "Nothing proposed and not found elsewhere on the page; leave as 'not reached'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1220",
+  "v": "no",
+  "why": "Nothing proposed and not found elsewhere on the page; leave as 'not reached'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1221",
+  "v": "no",
+  "why": "Nothing proposed and not found elsewhere on the page; leave as 'not reached'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1222",
+  "v": "revise",
+  "why": "The row says 'not reached', but note 211 quotes Mafātīḥ 15/515 with a link (page confirmed 15/515).",
+  "fix": "Row: 'result: wrong verse | note: page 15/515 correct; the passage is on 8:72, not 8:75 (note 211)'.",
+  "evidence": [
+   {
+    "text": "page id 2712 = vol. 15 p. 515",
+    "url": "https://shamela.ws/book/23635/2712"
+   }
+  ]
+ },
+ {
+  "id": "M-1223",
+  "v": "revise",
+  "why": "The row says 'not reached', but note 215 cites and links al-Rāzī 18/412 ('the page the letter itself cites ... labels its reading Muʿtazilī'); page confirmed.",
+  "fix": "Row: 'result: correct page | note: 18/412 holds the passage, which al-Rāzī labels Muʿtazilī and rejects (note 215)'.",
+  "evidence": [
+   {
+    "text": "page id 3137 = vol. 18 p. 412",
+    "url": "https://shamela.ws/book/23635/3137"
+   }
+  ]
+ },
+ {
+  "id": "M-1224",
+  "v": "revise",
+  "why": "Verified both pages (al-Qurṭubī /3052 = 8/110 on 9:29 jizya; al-Ḥākim /3336 = 2/342 with no. 3219, the Ṭāwūs/Ibn ʿAbbās report). The page's own notes already link them, so the 'not reached' rows contradict the page. Four more rows are in the same state.",
+  "fix": "Update the citation-table rows rather than the method sentence: al-Qurṭubī 8/110 (I5443; notes 153-154) and al-Ḥākim 2/342 no. 3219 (I5445; note 194) become verified, as do Ibn Abī Shayba 6/498, al-Bayhaqī 9/90, al-Rāzī 15/515 and 18/412 (see M-1217, M-1218, M-1222, M-1223). The method sentence then stays true for the rows left.",
+  "evidence": [
+   {
+    "text": "page 8/110 on Q 9:29",
+    "url": "https://shamela.ws/book/20855/3052"
+   },
+   {
+    "text": "٣٢١٩ ... عن طاوس، قال: قال ابن عباس ... ليس كفرا ينقل عنه الملة",
+    "url": "https://shamela.ws/book/2266/3336"
+   }
+  ]
+ },
+ {
+  "id": "M-1225",
+  "v": "revise",
+  "why": "Verified both pages (al-Qurṭubī /3052 = 8/110 on 9:29 jizya; al-Ḥākim /3336 = 2/342 with no. 3219, the Ṭāwūs/Ibn ʿAbbās report). The page's own notes already link them, so the 'not reached' rows contradict the page. Four more rows are in the same state.",
+  "fix": "Update the citation-table rows rather than the method sentence: al-Qurṭubī 8/110 (I5443; notes 153-154) and al-Ḥākim 2/342 no. 3219 (I5445; note 194) become verified, as do Ibn Abī Shayba 6/498, al-Bayhaqī 9/90, al-Rāzī 15/515 and 18/412 (see M-1217, M-1218, M-1222, M-1223). The method sentence then stays true for the rows left.",
+  "evidence": [
+   {
+    "text": "page 8/110 on Q 9:29",
+    "url": "https://shamela.ws/book/20855/3052"
+   },
+   {
+    "text": "٣٢١٩ ... عن طاوس، قال: قال ابن عباس ... ليس كفرا ينقل عنه الملة",
+    "url": "https://shamela.ws/book/2266/3336"
+   }
+  ]
+ }
+]

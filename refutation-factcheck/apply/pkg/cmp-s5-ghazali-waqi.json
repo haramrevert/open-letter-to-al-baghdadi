@@ -1,0 +1,67 @@
+{
+ "note": {
+  "id": "cmp-s5-ghazali-waqi",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s5",
+  "title": "Al-Ghazali's \"al-waqi'\" means \"what falls in\", not reality",
+  "en": [
+   "As for practicalities that dictate necessities, it is not far-fetched that independent reasoning (ijtihad) may lead to them"
+  ],
+  "ar": [
+   "أما الواقع في رتبة الضرورات فلا بُعد في أن يؤدي إليه اجتهاد"
+  ],
+  "body": "<p>The letter misreads a word, in both versions, and the English rendering hides the misreading. In <a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\">al-Ghazālī's sentence</a> <span lang=ar dir=rtl>أما الواقع في رتبة الضرورات</span>, <span lang=ar dir=rtl>الواقع</span> is a participle: '[a public interest] that <i>falls</i> within the rank of necessities'. It has nothing to do with 'reality'. The letter files the line under <i>fiqh al-wāqiʿ</i> ('jurisprudence of reality'), to which it is linked only by the look of the word. The English 'practicalities that dictate necessities' gives the word a meaning that fits the heading and is not in the Arabic.</p><p>The sentence is about <i>istiṣlāḥ</i> (unattested public interest), and al-Ghazālī's very next sentence is his example: shooting through Muslim captives used as human shields (see the note on the cut).</p>",
+  "sources": [
+   "al-Ghazali, al-Mustasfa 1/420 (as cited by the letter, fn. 11); OpenITI 0505Ghazali.Mustasfa.ShamAY0034180; = Shamela 5459, 1/175 (page link pending)"
+  ],
+  "report": "Comparison T1 #10",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both file al-Ghazālī's أما الواقع في رتبة الضرورات under fiqh al-wāqiʿ; the English rendering adds a meaning not in the Arabic.",
+  "verdict_line": "Misread in both versions; the English mistranslates too",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "practicalities that dictate necessities",
+    "fix": "what falls within the rank of necessities"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0395",
+   "approved_version": "M-0395",
+   "apply_text": "Correct, and well grounded by the parallel on the same page: «الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ» two lines earlier (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173). Classical وَقَعَ = to fall, occur, come to be in. Note: الواقع as 'what is actually the case' is not purely modern (later scholastic usage: الصدق مطابقة الخبر للواقع), but 'fiqh al-wāqiʿ' is a modern term and the sense does not apply here. Also: the letter drops «مجتهد» from «اجتهادُ مجتهدٍ», widening 'the ijtihād of a mujtahid' to 'independent reasoning'.",
+   "original_proposal": "**M-0395** (I1706, lexicon): Correct, and well grounded by the parallel on the same page: «الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ» two lines earlier (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173). Classical وَقَعَ = to fall, occur, come to be in. Note: الواقع as 'what is actually the case' is not purely modern (later scholastic usage: الصدق مطابقة الخبر للواقع), but 'fiqh al-wāqiʿ' is a modern term and the sense does not apply here. Also: the letter drops «مجتهد» from «اجتهادُ مجتهدٍ», widening 'the ijtihād of a mujtahid' to 'independent reasoning'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0396",
+   "approved_version": "M-0396",
+   "apply_text": "Letter drops «مجتهد» after «اجتهاد» (al-Mustaṣfā p. 175: «فَلَا بُعْدَ فِي أَنْ يُؤَدِّيَ إلَيْهِ اجْتِهَادُ مُجْتَهِدٍ»).",
+   "original_proposal": "**M-0396** (I1708, other): Letter drops «مجتهد» after «اجتهاد» (al-Mustaṣfā p. 175: «فَلَا بُعْدَ فِي أَنْ يُؤَدِّيَ إلَيْهِ اجْتِهَادُ مُجْتَهِدٍ»).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0398",
+   "approved_version": "M-0398",
+   "apply_text": "'Linked only by the look of the word' is an inference; the letter may file it under fiqh al-wāqiʿ because the passage concerns acting on necessities in real circumstances (the human-shield case). The misreading of الواقع is clear; the motive is not.",
+   "original_proposal": "**M-0398** (I1716, application): 'Linked only by the look of the word' is an inference; the letter may file it under fiqh al-wāqiʿ because the passage concerns acting on necessities in real circumstances (the human-shield case). The misreading of الواقع is clear; the motive is not.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0399",
+   "approved_version": "M-0399",
+   "apply_text": "Shamela 5459 is single-volume: 'p. 175', and the link exists.",
+   "original_proposal": "**M-0399** (I1721, link): Shamela 5459 is single-volume: 'p. 175', and the link exists.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

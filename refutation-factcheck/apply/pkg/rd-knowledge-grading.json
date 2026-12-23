@@ -1,0 +1,72 @@
+{
+ "note": {
+  "id": "rd-knowledge-grading",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s14",
+  "title": "'Seeking knowledge is obligatory': the Arabic gives only the kind grading",
+  "en": [
+   "The pursuit of knowledge is obligatory upon every Muslim"
+  ],
+  "ar": [
+   "قال الحافظ المزي: «روي من طرق تبلغ رتبة الحسن»",
+   "طلب العلم فريضة على كل مسلم"
+  ],
+  "body": "<p>The saying is defensible, but the Arabic footnote gives one favourable grading and leaves out the weakness of the number it cites. <a class=\"bk\" href=\"https://shamela.ws/book/1198/267\" target=\"_blank\" rel=\"noopener\">Ibn Mājah no. 224</a>, with its notes: <i>al-Zawāʾid</i>, <span lang=ar dir=rtl>إسناده ضعيف لضعف حفص بن سليمان</span> ('its chain is weak because Ḥafṣ ibn Sulaymān is weak'). Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/497/247\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā</i> p. 249</a>: <span lang=ar dir=rtl>هو حديث: ضعيف، وإِن كان معناه صحيحًا</span> ('it is a weak hadith, though its meaning is sound').</p><p>On the other side, al-Mizzī (quoted by the letter) holds that its routes reach ḥasan, al-Suyūṭī counted fifty routes, and al-Albānī grades it ṣaḥīḥ <span lang=ar dir=rtl>دون قوله وواضع العلم الخ فإنه ضعيف جدا</span>, that is, except its second half, 'whoever places knowledge with the unfit is like one who hangs jewels, pearls and gold on pigs', which he calls very weak.</p><p>The entry the Arabic footnote draws on, al-ʿAjlūnī's <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\"><i>Kashf al-khafāʾ</i> no. 1665</a>, lists the critics before al-Mizzī: Ibn ʿAbd al-Barr, <span lang=ar dir=rtl>كلها معلولة لا حجة في شيء منها عند أهل العلم بالحديث من جهة الإسناد</span> ('all of them are defective; as far as the chains go, none of them is evidence for the experts in hadith'), and al-Bayhaqī, <span lang=ar dir=rtl>متنه مشهور، وإسناده ضعيف</span> ('its text is well known, its chain weak'), preceded by Aḥmad, <span lang=ar dir=rtl>لا يثبت عندنا في هذا الباب شيء</span> ('in our view nothing on this subject is established'), <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\">2/49</a>. The same entry restricts the meaning to the religious knowledge one needs, citing Ibn al-Mubārak (<a class=\"bk\" href=\"https://shamela.ws/book/9576/599\" target=\"_blank\" rel=\"noopener\">2/50</a>).</p><p>Compare the letter's treatment of 'sent with the sword', where it gives only the weak side.</p>",
+  "sources": [
+   "Ibn Mājah no. 224 with al-Būṣīrī and al-Albānī notes (shamela.ws/book/1198/267)",
+   "al-Nawawī, Fatāwā p. 249 (shamela.ws/book/497/247)",
+   "al-ʿAjlūnī, Kashf al-khafāʾ no. 1665, 2/49–50 (ed. Hindāwī, al-Maktaba al-ʿAṣriyya 2000; Shamela 9576)"
+  ],
+  "report": "Audit Part D2, Finding F12",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic only: one grading given, the weak ones left out",
+  "basis": "The Arabic fn. 47 adds al-Mizzī's 'ḥasan' via Kashf al-khafāʾ; the English fn. 47 gives the same references and no grading.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0882",
+   "approved_version": "M-0882",
+   "apply_text": "The note faults the letter for giving only the favourable grading, but its own list of favourable gradings omits two on the very page it cites: al-ʿIrāqī ('قد صحح بعض الأئمة بعض طرقه') and Ibn Ḥajar, who calls Ibn Mājah's wording, pig clause included, 'حسن' (Kashf al-khafāʾ 2/49, https://shamela.ws/book/9576/598). 'al-Suyūṭī counted fifty routes' has no page.",
+   "original_proposal": "**M-0882** (I3641, symmetry): The note faults the letter for giving only the favourable grading, but its own list of favourable gradings omits two on the very page it cites: al-ʿIrāqī ('قد صحح بعض الأئمة بعض طرقه') and Ibn Ḥajar, who calls Ibn Mājah's wording, pig clause included, 'حسن' (Kashf al-khafāʾ 2/49, https://shamela.ws/book/9576/598). 'al-Suyūṭī counted fifty routes' has no page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0883",
+   "approved_version": "M-0883",
+   "apply_text": "The grading is al-Būṣīrī's (Miṣbāḥ al-zujāja), quoted in ʿAbd al-Bāqī's editorial note under Ibn Mājah no. 224 (https://shamela.ws/book/1198/267); Ibn Mājah himself gives no grading. The note's 'with its notes: al-Zawāʾid' is correct but could name al-Būṣīrī.",
+   "original_proposal": "**M-0883** (I3642, speaker): The grading is al-Būṣīrī's (Miṣbāḥ al-zujāja), quoted in ʿAbd al-Bāqī's editorial note under Ibn Mājah no. 224 (https://shamela.ws/book/1198/267); Ibn Mājah himself gives no grading. The note's 'with its notes: al-Zawāʾid' is correct but could name al-Būṣīrī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0884",
+   "approved_version": "M-0884",
+   "apply_text": "al-Albānī's grading is printed without link; it is the grading appended on the Shamela Ibn Mājah page (https://shamela.ws/book/1198/267), not al-Albānī's own book.",
+   "original_proposal": "**M-0884** (I3644, link): al-Albānī's grading is printed without link; it is the grading appended on the Shamela Ibn Mājah page (https://shamela.ws/book/1198/267), not al-Albānī's own book.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0885",
+   "approved_version": "M-0885",
+   "apply_text": "Chain of quotation: al-ʿAjlūnī quotes al-Sakhāwī (al-Maqāṣid al-ḥasana), who quotes Ibn ʿAbd al-Barr, al-Bayhaqī and (via Ibn al-Jawzī) Aḥmad. The note credits each to the original speaker and the entry to al-ʿAjlūnī: acceptable. al-ʿAjlūnī's own conclusion on the page is the favourable side (al-Mizzī, Ibn Ḥajar), so 'lists the critics before al-Mizzī' is accurate.",
+   "original_proposal": "**M-0885** (I3646, speaker): Chain of quotation: al-ʿAjlūnī quotes al-Sakhāwī (al-Maqāṣid al-ḥasana), who quotes Ibn ʿAbd al-Barr, al-Bayhaqī and (via Ibn al-Jawzī) Aḥmad. The note credits each to the original speaker and the entry to al-ʿAjlūnī: acceptable. al-ʿAjlūnī's own conclusion on the page is the favourable side (al-Mizzī, Ibn Ḥajar), so 'lists the critics before al-Mizzī' is accurate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0886",
+   "approved_version": "M-0886",
+   "apply_text": "No page link; entry starts 2/48 (https://shamela.ws/book/9576/597), quotes on 2/49 (/598), Ibn al-Mubārak 2/50 (/599).",
+   "original_proposal": "**M-0886** (I3654, link): No page link; entry starts 2/48 (https://shamela.ws/book/9576/597), quotes on 2/49 (/598), Ibn al-Mubārak 2/50 (/599).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

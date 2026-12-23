@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "cmp-s8d-harsh",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "9:123 \"during war\", but a standing duty in al-Tabari",
+  "en": [
+   "this is during war, not after it",
+   "O you who believe, fight those of the disbelievers who are near to you"
+  ],
+  "ar": [
+   "فهذا أثناء القتال وليس بعده"
+  ],
+  "body": "<p>Partly defensible, but the letter's wider use of 9:123 runs against the tafsir it relies on elsewhere. Al-Tabari ties the harshness to <span lang=ar dir=rtl>هؤلاء الكفار الذين تقاتلونهم</span> (\"these unbelievers whom you fight\", <a class=\"bk\" href=\"https://shamela.ws/book/43/8147\" target=\"_blank\" rel=\"noopener\">14/576</a>), which supports \"during war\". But in &sect;8c the letter uses 9:123 to show that the aims of jihad were limited to Arabia and fulfilled there. Al-Tabari reads it as a standing duty after the conquests: <span lang=ar dir=rtl>فإن الفرض على أهل كل ناحية، قتال من وليهم من الأعداء دون الأبعد منهم</span> (\"the duty on the people of every region is to fight the enemies nearest them rather than those farther away\", <a class=\"bk\" href=\"https://shamela.ws/book/43/8146\" target=\"_blank\" rel=\"noopener\">14/575</a>). Ibn Zayd, quoted by al-Tabari on 25:52 under «<span lang=ar dir=rtl>وقال آخرون</span>» ('others said'), calls 9:73 and 9:123 «<span lang=ar dir=rtl>هذا الجهاد الكبير</span>» (\"this is the great jihad\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/11005\" target=\"_blank\" rel=\"noopener\">19/281</a>; al-Tabari's own reading of 25:52 is jihad \"with this Qur'an\".</p><p><b>9:73 is aimed at the hypocrites too, who were not at war.</b> Ibn ʿAbbās, in a group al-Ṭabarī files under 'others said' (<span lang=ar dir=rtl>وقال آخرون</span>): <span lang=ar dir=rtl>فأمره الله بجهاد الكفار بالسيف، والمنافقين باللسان، وأذهب الرفق عنهم</span> (\"God commanded him to wage jihad on the unbelievers with the sword and on the hypocrites with the tongue, and took gentleness away from them\"); al-Ḥasan: <span lang=ar dir=rtl>والمنافقين بالحدود، أقم عليهم حدود الله</span> (\"and on the hypocrites with the ḥadd penalties: impose God's ḥadd penalties on them\"); Qatāda the same, <a class=\"bk\" href=\"https://shamela.ws/book/43/7930\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 14/359</a>. Al-Ṭabarī's own preference is Ibn Masʿūd's view, «<span lang=ar dir=rtl>بيده، فإن لم يستطع فبلسانه، فإن لم يستطع فبقلبه</span>» ('with his hand; if he cannot, with his tongue; if he cannot, with his heart', <a class=\"bk\" href=\"https://shamela.ws/book/43/7929\" target=\"_blank\" rel=\"noopener\">14/358</a>): «<span lang=ar dir=rtl>وأولى الأقوال في تأويل ذلك عندي بالصواب، ما قال ابن مسعود: من أن الله أمر نبيه ﷺ من جهاد المنافقين، بنحو الذي أمره به من جهاد المشركين</span>» ('the most correct view to me is Ibn Masʿūd's: that God commanded his prophet to wage jihad on the hypocrites in the way he commanded him to wage it on the polytheists', <a class=\"bk\" href=\"https://shamela.ws/book/43/7930\" target=\"_blank\" rel=\"noopener\">14/359</a>), against those who openly persist in unbelief. His own gloss: <span lang=ar dir=rtl>واشدد عليهم بالجهاد والقتال والإرهاب</span> (\"be severe with them by jihad, fighting and intimidation\"; <i>irhāb</i> in its classical sense, frightening, as Shākir's note corrects the printed <span lang=ar dir=rtl>الإرعاب</span>), <a class=\"bk\" href=\"https://shamela.ws/book/43/7931\" target=\"_blank\" rel=\"noopener\">14/360</a>. Ibn al-Qayyim: <span lang=ar dir=rtl>جهاد المنافقين إنما هو بتبليغ الحجة</span> (\"jihad against the hypocrites is only by conveying the proof\"), <a class=\"bk\" href=\"https://shamela.ws/book/21713/911\" target=\"_blank\" rel=\"noopener\"><i>Zād al-maʿād</i> 3/5</a>. Ibn ʿAbbās, al-Ḥasan and Qatāda put that jihad in speech or in ḥadd penalties; al-Ṭabarī himself prefers Ibn Masʿūd's view that it is waged as against the polytheists. On either reading the harshness of 9:73 is not limited to wartime. For 9:123 the letter's \"during war\" is close to al-Ṭabarī. The letter's real point, that harshness does not license killing non-combatants on purpose, is not touched by these glosses.</p>",
+  "sources": [
+   "al-Tabari, Jami' al-bayan <a href=\"https://shamela.ws/book/43/8145\">14/574</a>, <a href=\"https://shamela.ws/book/43/8146\">14/575</a>, <a href=\"https://shamela.ws/book/43/8147\">14/576</a> (on 9:123); <a href=\"https://shamela.ws/book/43/7929\">14/358</a>, <a href=\"https://shamela.ws/book/43/7930\">14/359</a>, <a href=\"https://shamela.ws/book/43/7931\">14/360</a> (on 9:73); <a href=\"https://shamela.ws/book/43/11005\">19/281</a> (on 25:52)",
+   "<a href=\"https://shamela.ws/book/21713/911\">Ibn al-Qayyim, Zād al-maʿād 3/5</a>"
+  ],
+  "report": "Audit Part B, Part 2 #9",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same 'during war' claim (فهذا أثناء القتال وليس بعده) and the same use of 9:123.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ }
+}

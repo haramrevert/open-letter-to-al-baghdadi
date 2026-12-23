@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "sira-abubakr-chain",
+  "cat": "grading",
+  "severity": 2,
+  "section": "s8",
+  "title": "Abū Bakr's army orders: broken chains, several routes",
+  "en": [
+   "when Abu Bakr Al-Siddiq prepared an army and sent it to the Levant"
+  ],
+  "ar": [
+   "حينما جهز جيشاً وبعثه للشام"
+  ],
+  "body": "<p><b>The letter presents a report graded weak for a broken chain as settled conduct.</b> Its Arabic matches al-Bayhaqī, <a class=\"bk\" href=\"https://shamela.ws/book/7861/20650\" target=\"_blank\" rel=\"noopener\"><i>al-Sunan al-kubrā</i> no. 18150</a> (ʿIlmiyya ed. 9/153; the letter cites 9/90, the Hyderabad pagination), from Ibn Isḥāq ← Ṣāliḥ ibn Kaysān, a Successor who did not witness Abū Bakr, except the closing verse: al-Bayhaqī has <span lang=ar dir=rtl>وليعلم الله من ينصره ورسله بالغيب</span> (Q 57:25), and the letter opens it with Q 22:40's <span lang=ar dir=rtl>ولينصرن الله من ينصره</span> ('and God will surely support those who support Him'). The Mālik route (<a class=\"bk\" href=\"https://shamela.ws/book/28107/2044\" target=\"_blank\" rel=\"noopener\"><i>Muwaṭṭaʾ</i> no. 1627</a>) is Yaḥyā ibn Saʿīd ← Abū Bakr, with the narrator's hedge <span lang=ar dir=rtl>فَزَعَمُوا</span> ('they claim').</p><p>Ḥallāq, editor of <a class=\"bk\" href=\"https://shamela.ws/book/1218/6812\" target=\"_blank\" rel=\"noopener\"><i>Nayl al-awṭār</i> 14/120</a>: <span lang=ar dir=rtl>إسناده ضعيف، لانقطاعه، فإن يحيى بن سعيد لم يدرك أبا بكر، وبه أعله البيهقي</span> ('its chain is weak because it is broken; Yaḥyā ibn Saʿīd did not meet Abū Bakr, and al-Bayhaqī identified this defect'). The editor of <a class=\"bk\" href=\"https://shamela.ws/book/25800/1291\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-uṣūl</i> 2/598</a> (of the Mālik route): <span lang=ar dir=rtl>وفيه انقطاع</span> ('it has a break'). The orders come through several Successors, none of whom met Abū Bakr: Yaḥyā ibn Saʿīd, Saʿīd ibn al-Musayyab, Yazīd ibn Abī Mālik and Ṣāliḥ ibn Kaysān (al-Bayhaqī <a class=\"bk\" href=\"https://shamela.ws/book/7861/20649\" target=\"_blank\" rel=\"noopener\">9/152</a>-<a class=\"bk\" href=\"https://shamela.ws/book/7861/20650\" target=\"_blank\" rel=\"noopener\">153</a>). Every route is broken. Several broken routes are often counted as supporting each other, but none of them is connected to Abū Bakr. The letter gives none of this.</p><p>Symmetry: the same caliph ordering a man burned alive comes through an equally broken Ibn Isḥāq route (see the note on 'do not burn').</p>",
+  "sources": [
+   "al-Bayhaqī, al-Sunan al-kubrā nos. 18148-18150: <a href=\"https://shamela.ws/book/7861/20649\">9/152</a>, <a href=\"https://shamela.ws/book/7861/20650\">9/153</a>",
+   "<a href=\"https://shamela.ws/book/28107/2044\">Mālik, al-Muwaṭṭaʾ no. 1627, 3/635</a>",
+   "<a href=\"https://shamela.ws/book/1218/6812\">al-Shawkānī, Nayl al-awṭār 14/120, Ḥallāq's note (modern editor)</a>",
+   "<a href=\"https://shamela.ws/book/25800/1291\">Ibn al-Athīr, Jāmiʿ al-uṣūl 2/598, editor's note (modern editor)</a>"
+  ],
+  "report": "Audit Part C, Finding 4(a); isnād symmetry table row 2",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic presents the same report (حينما جهز جيشاً وبعثه للشام) without grading.",
+  "verdict_line": "Weak chain unmentioned in both versions",
+  "redline": []
+ }
+}

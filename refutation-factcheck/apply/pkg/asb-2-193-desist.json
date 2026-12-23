@@ -1,0 +1,105 @@
+{
+ "note": {
+  "id": "asb-2-193-desist",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "'If they desist' turned into a truce clause",
+  "en": [
+   "it is permissible for them to cease combat, even if this goal has not been achieved"
+  ],
+  "ar": [
+   "فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف"
+  ],
+  "body": "<p><b>The letter reads \"then if they desist\" (2:193) as leave for commanders to stop fighting before the goal is reached. In al-Ṭabarī, \"desist\" means stopping the fight and entering Islam together.</b></p><p>al-Ṭabarī, <a class=\"bk\" href=\"https://shamela.ws/book/43/1708\" target=\"_blank\" rel=\"noopener\">3/572</a>: <span lang=ar dir=rtl>فإن انتهى الذين يقاتلونكم من الكفار عن قتالكم، ودخلوا في ملتكم، وأقروا بما ألزمكم الله من فرائضه، وتركوا ما هم عليه من عبادة الأوثان، فدعوا الاعتداء عليهم وقتالهم</span> (\"if the unbelievers who fight you desist from fighting you, enter your religion, accept the duties God has laid on you, and abandon the idol-worship they are on, then leave off attacking them and fighting them\"). He then cites Qatāda and ʿIkrima: the wrongdoer is whoever refuses to say there is no god but God.</p><p>So the clause ends the war on conversion, not on a commander's judgment. A ruler's power to make a truce is a real rule of fiqh, and the letter also cites Ḥudaybiya for it. That precedent can carry the point; this verse, as al-Ṭabarī reads it, does not.</p><p><b>Best defence:</b> Mujāhid glosses the same clause <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> (\"do not fight except whoever fights you\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/1710\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 3/574</a>. That supports a reciprocal reading of the clause, not a truce before the goal is reached. ʿAbduh's step is to keep the first half of al-Ṭabarī's 'desist' and drop 'enter Islam'.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 3/572, 3/574 (on 2:193) (shamela.ws/book/43)",
+   "(<a href=\"https://shamela.ws/book/43/1708\">al-Ṭabarī 3/572 | 3/574</a>, <a href=\"https://shamela.ws/book/43/1710\">p. 2</a>)"
+  ],
+  "report": "Asbab findings, table row 2:193; asbab-warfare §3 and Corrections #2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Same truce reading of 2:193 in both versions",
+  "basis": "The Arabic has the same reading: فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف ... لقوله تعالى: فإن انتهوا.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-222",
+   "approved_version": "C-222.r1",
+   "apply_text": "Tafsīr al-Manār, in the lessons of ʿAbduh as written up by Riḍā, offers it as one possible meaning: ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة ('it may mean: if they desist from the fighting and persecution they were engaged in'), 2/170: the first half of al-Ṭabarī's 'desist' without the entry into Islam. Add source: Tafsīr al-Manār 2/170 (shamela.ws/book/12304/571).",
+   "original_proposal": "**C-222** · severity 2 · link · note 101 (asb-2-193-desist), last sentence  \n*Items: I2311*\n\n- **Problem:** No source is given for ʿAbduh. Found: Tafsīr al-Manār 2/170 (https://shamela.ws/book/12304/571): «ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة فلا عدوان بعد ذلك إلا على من كان منهم ظالما ... أي: فلا يحاربون عامة». He offers it as a permitted alternative ('it may mean').\n- **Now:** ʿAbduh's step is to keep the first half of al-Ṭabarī's 'desist' and drop 'enter Islam'.\n- **Proposed:** ʿAbduh offers, as one possible meaning, ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة ('it may mean: if they desist from the fighting and persecution they were engaged in'), Tafsīr al-Manār 2/170: the first half of al-Ṭabarī's 'desist' without the entry into Islam. Add source: Tafsīr al-Manār 2/170 (shamela.ws/book/12304/571).",
+   "evidence": [
+    {
+     "text": "al-Manār 2/170: «ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة ... أي: فلا يحاربون عامة»",
+     "url": "https://shamela.ws/book/12304/571"
+    },
+    {
+     "text": "2/169: «ورده الأستاذ الإمام بأنه يخرج الآيات عن سياقها»",
+     "url": "https://shamela.ws/book/12304/570"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0542",
+   "approved_version": "M-0542",
+   "apply_text": "Quotation stops at وقتالهم; the page continues وجهادهم in the same phrase, without ellipsis (3/572, https://shamela.ws/book/43/1708).",
+   "original_proposal": "**M-0542** (I2303, application): Quotation stops at وقتالهم; the page continues وجهادهم in the same phrase, without ellipsis (3/572, https://shamela.ws/book/43/1708).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0543",
+   "approved_version": "M-0543",
+   "apply_text": "Qatāda and ʿIkrima reports are on 3/573-574 (https://shamela.ws/book/43/1709), not 3/572.",
+   "original_proposal": "**M-0543** (I2304, link): Qatāda and ʿIkrima reports are on 3/573-574 (https://shamela.ws/book/43/1709), not 3/572.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0544",
+   "approved_version": "M-0544.r1",
+   "apply_text": "A ruler's power to make a truce is in the manuals, but it is fenced. Ibn Qudāma allows the yearly campaign to be left by a truce for weakness or benefit: «فَيَجُوزُ تَرْكُهُ بِهُدْنَةٍ، فَإِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ صَالَحَ قُرَيْشًا عَشْرَ سِنِينَ» ('it may be left by a truce, for Mohammed made peace with Quraysh for ten years'), al-Mughnī 9/198 (shamela.ws/book/8463/4112). He allows it only «للنظر للمسلمين» ('in the Muslims' interest'), and never open-ended: «لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية» ('a truce without a fixed term is not permitted, because it leads to abandoning jihad altogether'), 9/297 (shamela.ws/book/8463/4211); see note 16. The letter also cites Ḥudaybiya for it.",
+   "original_proposal": "**M-0544** (I2306, other): 'A ruler's power to make a truce is a real rule of fiqh' has no source in the note. The trace report cites Ibn Qudāma, al-Mughnī 9/198 (truce for weakness or benefit, citing Ḥudaybiya) and al-Shāfiʿī, al-Umm 4/200; not re-read in this pass.",
+   "evidence": [
+    {
+     "text": "ولا يجوز ذلك إلا للنظر للمسلمين ... فإنه لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية",
+     "url": "https://shamela.ws/book/8463/4211"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0545",
+   "approved_version": "M-0545.r1",
+   "apply_text": "ʿAbduh's step is to keep the first half of al-Ṭabarī's 'desist' and drop 'enter your religion' (دخلوا في ملتكم).",
+   "original_proposal": "**M-0545** (I2310, application): 'enter Islam' is given in quote marks but paraphrases دخلوا في ملتكم.",
+   "evidence": [
+    {
+     "text": "ودخلوا في ملتكم",
+     "url": "https://shamela.ws/book/43/1708"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0546",
+   "approved_version": "M-0546",
+   "apply_text": "Book-home link.",
+   "original_proposal": "**M-0546** (I2312, link): Book-home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0547",
+   "approved_version": "M-0547",
+   "apply_text": "Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "original_proposal": "**M-0547** (I2313, link): Raw HTML shown as literal text in the Sources list; link labels 'p. 2/3/4' are uninformative.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

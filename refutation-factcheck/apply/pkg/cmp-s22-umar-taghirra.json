@@ -1,0 +1,103 @@
+{
+ "note": {
+  "id": "cmp-s22-umar-taghirra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "\"Has fooled himself\" is not in 'Umar's words",
+  "en": [
+   "has fooled himself",
+   "for he has risked both their lives"
+  ],
+  "ar": [
+   "تغرة أن يُقتلا"
+  ],
+  "body": "<p>The English adds a phrase. The Arabic quotes 'Umar: <span lang=ar dir=rtl>فمن بايع رجلاً على غير مشورة من المسلمين فلا يُتابَع هو ولا الذي بايعه تغرّةَ أن يُقتلا</span>, \"whoever pledges allegiance to a man without consulting the Muslims: neither he nor the one he pledged to is to be followed, lest both expose themselves to being killed\". \"Has fooled himself\" has no basis in the text or the word. <a class=\"bk\" href=\"https://shamela.ws/book/1687/2597\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>التغرة مصدر غررته إذا ألقيته في الغرر … تقديره خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل</span> (\"exposing someone to danger... i.e. for fear of both being killed\"). \"Risked both their lives\" is close.</p><p>The Arabic reads <span lang=ar dir=rtl>فلا يُتابَع</span> where the edition of Bukhari checked reads <span lang=ar dir=rtl>فلا يبايع</span>. Both readings are reported, and the difference does not affect the point.</p>",
+  "sources": [
+   "al-Bukhari, Sahih, k. al-Hudud, no. 6830 (letter fn. 53)",
+   "Ibn Manzur, Lisan al-'Arab 5/13 (gh-r-r)"
+  ],
+  "report": "Comparison T1 #34; Comparison T2 (تغرّة)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic quotes ʿUmar with no such phrase (فلا يُتابَع هو ولا الذي بايعه تغرّة أن يُقتلا).",
+  "verdict_line": "Wrong in the English only: 'has fooled himself' is not in ʿUmar's words",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "has fooled himself;",
+    "fix": "[not in ʿUmar's words]"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-362",
+   "approved_version": "C-362",
+   "apply_text": "· severity 2 · consistency · Note cmp-s22-umar-taghirra (s22), last sentence  \n*Items: I4108, I4109, I4110*\n\n- **Problem:** Factual error. In the edition linked (al-Bughā), ʿUmar states the rule twice: mid-sermon من بايع رجلا عن غير مشورة من المسلمين فلا يبايع هو ولا الذي تابعه, and at the end فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا, identical to the letter (al-Bukhārī 6830, 6/2507, https://shamela.ws/book/735/10283). Ibn Ḥajar on the first: فلا يبايع بالموحدة، وجاء بالمثناة وهو أولى (Fatḥ 12/150, https://shamela.ws/book/1673/7137).\n- **Now:** The Arabic reads فلا يُتابَع where the edition of Bukhari checked reads فلا يبايع. Both readings are reported, and the difference does not affect the point.\n- **Proposed:** The Arabic quotes the closing sentence of the sermon word for word (al-Bukhārī 6830, al-Bughā 6/2507); earlier in the same sermon ʿUmar states the rule as فلا يبايع هو ولا الذي تابعه, where Ibn Ḥajar prefers the reading فلا يتابع (Fatḥ al-Bārī 12/150).",
+   "original_proposal": "**C-362** · severity 2 · consistency · Note cmp-s22-umar-taghirra (s22), last sentence  \n*Items: I4108, I4109, I4110*\n\n- **Problem:** Factual error. In the edition linked (al-Bughā), ʿUmar states the rule twice: mid-sermon من بايع رجلا عن غير مشورة من المسلمين فلا يبايع هو ولا الذي تابعه, and at the end فمن بايع رجلا على غير مشورة من المسلمين، فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا, identical to the letter (al-Bukhārī 6830, 6/2507, https://shamela.ws/book/735/10283). Ibn Ḥajar on the first: فلا يبايع بالموحدة، وجاء بالمثناة وهو أولى (Fatḥ 12/150, https://shamela.ws/book/1673/7137).\n- **Now:** The Arabic reads فلا يُتابَع where the edition of Bukhari checked reads فلا يبايع. Both readings are reported, and the difference does not affect the point.\n- **Proposed:** The Arabic quotes the closing sentence of the sermon word for word (al-Bukhārī 6830, al-Bughā 6/2507); earlier in the same sermon ʿUmar states the rule as فلا يبايع هو ولا الذي تابعه, where Ibn Ḥajar prefers the reading فلا يتابع (Fatḥ al-Bārī 12/150).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0998",
+   "approved_version": "M-0998",
+   "apply_text": "The likely origin of 'has fooled himself': Ibn Ḥajar explains تغرة as والمعنى أن من فعل ذلك فقد غرر بنفسه وبصاحبه وعرضهما للقتل ('whoever does that has endangered himself and his companion and exposed them both to being killed'), Fatḥ 12/150, https://shamela.ws/book/1673/7137. غرّر بنفسه means 'put himself at risk'; read as غرّ ('deceive') it becomes 'fooled himself'. The redline is right.",
+   "original_proposal": "**M-0998** (I4099, translation): The likely origin of 'has fooled himself': Ibn Ḥajar explains تغرة as والمعنى أن من فعل ذلك فقد غرر بنفسه وبصاحبه وعرضهما للقتل ('whoever does that has endangered himself and his companion and exposed them both to being killed'), Fatḥ 12/150, https://shamela.ws/book/1673/7137. غرّر بنفسه means 'put himself at risk'; read as غرّ ('deceive') it becomes 'fooled himself'. The redline is right.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0999",
+   "approved_version": "M-0999",
+   "apply_text": "'lest both expose themselves to being killed': Lisān (Ibn al-Athīr) gives خوف وقوعهما في القتل ('for fear of both falling into being killed'); Ibn Ḥajar حذرا من القتل ('for fear of being killed'). 'expose themselves' adds agency that is only implied. The letter's own Arabic footnote 53 glosses تغرة: أي حذراً وكراهةً ('i.e. out of caution and aversion'); the note should mention that gloss, since it partly matches Ibn Ḥajar.",
+   "original_proposal": "**M-0999** (I4102, translation): 'lest both expose themselves to being killed': Lisān (Ibn al-Athīr) gives خوف وقوعهما في القتل ('for fear of both falling into being killed'); Ibn Ḥajar حذرا من القتل ('for fear of being killed'). 'expose themselves' adds agency that is only implied. The letter's own Arabic footnote 53 glosses تغرة: أي حذراً وكراهةً ('i.e. out of caution and aversion'); the note should mention that gloss, since it partly matches Ibn Ḥajar.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1000",
+   "approved_version": "M-1000.r1",
+   "apply_text": "\"Has fooled himself\" has no basis in the text. Form I غرّ can mean 'deceive', but تغرة is the verbal noun of Form II غرّر: al-Azhari (d. 370), quoted in Lisan al-'Arab 5/13: «التغرة مصدر غررته إذا ألقيته في الغرر» ('the verbal noun of gharrartuhu: when you throw him into danger'); Ibn al-Athir there reads the phrase as 'for fear that both fall into being killed'.",
+   "original_proposal": "**M-1000** (I4104, lexicon): 'no basis in ... the word' is too strong: the root gh-r-r does carry 'deceive' (غرّه), and Lisān lists that sense on the same entry. What has no basis is that sense here: Lisān and Fatḥ both gloss تغرة as exposing to danger.",
+   "evidence": [
+    {
+     "text": "Lisan al-'Arab 5/13 (al-Azhari, Ibn al-Athir)",
+     "url": "https://shamela.ws/book/1687/2597"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1001",
+   "approved_version": "M-1001.r1",
+   "apply_text": "\"Has fooled himself\" has no basis in the text. Form I غرّ can mean 'deceive', but تغرة is the verbal noun of Form II غرّر: al-Azhari (d. 370, al-Tahdhib), quoted in Lisan al-'Arab 5/13: «التغرة مصدر غررته إذا ألقيته في الغرر» ('the verbal noun of gharrartuhu: when you throw him into danger'); Ibn al-Athir, quoted on the same page, reads the phrase as «خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل» ('for fear that both fall into being killed').",
+   "original_proposal": "**M-1001** (I4105, speaker): The two parts joined by '…' come from two speakers: التغرة مصدر غررته إذا ألقيته في الغرر is al-Azharī (al-Tahdhīb), تقديره خوف تغرة في أن يقتلا ... is Ibn al-Athīr, both quoted by Ibn Manẓūr. Lisān 5/13, https://shamela.ws/book/1687/2597.",
+   "evidence": [
+    {
+     "text": "التهذيب: ... التغرة مصدر غررته إذا ألقيته في الغرر ... قال ابن الأثير: ... تقديره خوف تغرة في أن يقتلا ... قال الأزهري ... لم يؤمر واحد منهما تغرة بمكر المؤمر منهما، لئلا يقتلا أو أحدهما",
+     "url": "https://shamela.ws/book/1687/2597"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1002",
+   "approved_version": "M-1002",
+   "apply_text": "No link, no al-Bughā number.",
+   "original_proposal": "**M-1002** (I4111, link): No link, no al-Bughā number.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1003",
+   "approved_version": "M-1003",
+   "apply_text": "No link. Lisān 5/13 = https://shamela.ws/book/1687/2597.",
+   "original_proposal": "**M-1003** (I4112, link): No link. Lisān 5/13 = https://shamela.ws/book/1687/2597.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

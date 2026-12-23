@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "cmp-s9c-ibnabdalwahhab",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s9",
+  "title": "\"Al-Shaykh\" for Ibn 'Abd al-Wahhab in Arabic only",
+  "en": [
+   "the books of Muhammad bin Abdel-Wahhab"
+  ],
+  "ar": [
+   "كتب الشيخ محمد عبد الوهاب"
+  ],
+  "body": "<p>A difference of tone. The Arabic gives him the title <span lang=ar dir=rtl>الشيخ</span>, a mark of respect toward an Arabic readership that includes his followers, and writes <span lang=ar dir=rtl>محمد عبد الوهاب</span> without <span lang=ar dir=rtl>بن</span> (not the standard form of this name, though modern Arabic, especially Egyptian, often drops <span lang=ar dir=rtl>بن</span>). The English is neutral.</p>",
+  "sources": [
+   "Letter §9c (AR p. 17)"
+  ],
+  "report": "Comparison T1 #19; Comparison §4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The Arabic reads كتب الشيخ محمد عبد الوهاب: the title الشيخ is a matter of tone, and dropping بن follows a common modern convention.",
+  "verdict_line": "Difference of tone; neither version clearly wrong",
+  "redline": []
+ }
+}

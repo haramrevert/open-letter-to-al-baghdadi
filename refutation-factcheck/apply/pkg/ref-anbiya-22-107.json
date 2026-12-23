@@ -1,0 +1,43 @@
+{
+ "note": {
+  "id": "ref-anbiya-22-107",
+  "cat": "reference",
+  "severity": 1,
+  "section": "intro",
+  "title": "English cites a non-existent verse, 22:107",
+  "en": [
+   "Al-Anbiya’, 22: 107"
+  ],
+  "ar": [
+   "(الأنبياء،٢١ :١٠٧)"
+  ],
+  "body": "<p>The English gives the wrong sura number. Al-Anbiyaʾ is sura 21, and sura 22 (al-Hajj) has only 78 verses, so “22: 107” points to nothing. The Arabic original cites it correctly as (الأنبياء ٢١: ١٠٧).</p><p>The quoted words are Q 21:107: <span lang=ar dir=rtl>وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ</span> (“We did not send you except as a mercy to the worlds”). This is the verse the whole opening argument against al-Adnani rests on, so the English reader who checks the reference finds nothing. It is a typesetting slip, not a misquotation: the wording matches the verse.</p>",
+  "sources": [
+   "Q 21:107 and sura 22 verse count, quranjson (semarketir/quranjson, surah_21.json, surah_22.json)"
+  ],
+  "report": "new: verified against fetched Qur'an text (quranjson) and the Arabic transcription p-04",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic cites (الأنبياء، ٢١: ١٠٧) correctly; the English has 22: 107.",
+  "verdict_line": "Wrong in the English only: Al-Anbiyaʾ is sura 21",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Al-Anbiya’, 22: 107",
+    "fix": "Al-Anbiya’, 21: 107"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "M-0279",
+   "approved_version": "M-0279",
+   "apply_text": "Cited to a GitHub dataset with no link. A page link: al-Ṭabarī, Jāmiʿ al-bayān 18/550-551 on Q 21:107 (https://shamela.ws/book/43/10569, /10570); al-Ṭabarī's sura list shows al-Ḥajj as sura 22 following al-Anbiyāʾ.",
+   "original_proposal": "**M-0279** (I1302, link): Cited to a GitHub dataset with no link. A page link: al-Ṭabarī, Jāmiʿ al-bayān 18/550-551 on Q 21:107 (https://shamela.ws/book/43/10569, /10570); al-Ṭabarī's sura list shows al-Ḥajj as sura 22 following al-Anbiyāʾ.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "cmp-s5-ghazali-waqi",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s5",
+  "title": "Al-Ghazali's \"al-waqi'\" means \"what falls in\", not reality",
+  "en": [
+   "As for practicalities that dictate necessities, it is not far-fetched that independent reasoning (ijtihad) may lead to them"
+  ],
+  "ar": [
+   "أما الواقع في رتبة الضرورات فلا بُعد في أن يؤدي إليه اجتهاد"
+  ],
+  "body": "<p>The letter misreads a word, in both versions, and the English rendering hides the misreading. In <a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\">al-Ghazālī's sentence</a> <span lang=ar dir=rtl>أما الواقع في رتبة الضرورات</span>, <span lang=ar dir=rtl>الواقع</span> is a participle: '[a public interest] that <i>falls</i> within the rank of necessities' (classical <i>waqaʿa</i>, to fall, occur, come to be in). The same page has the parallel «<span lang=ar dir=rtl>الْوَاقِعُ فِي الرُّتْبَتَيْنِ الْأَخِيرَتَيْنِ</span>» ('what falls within the last two ranks') two lines earlier (<a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\"><i>al-Mustaṣfā</i> p. 175</a>). <i>Al-wāqiʿ</i> as 'what is actually the case' is not purely modern (later scholastic usage: «<span lang=ar dir=rtl>الصدق مطابقة الخبر للواقع</span>»), but <i>fiqh al-wāqiʿ</i> is a modern term and that sense does not apply here. The letter files the line under <i>fiqh al-wāqiʿ</i> ('jurisprudence of reality'). The misreading of <span lang=ar dir=rtl>الواقع</span> is clear; the motive is not: the letter may file it there because the passage concerns acting on necessities in real circumstances. The English 'practicalities that dictate necessities' gives the word a meaning that fits the heading and is not in the Arabic. The letter also drops «<span lang=ar dir=rtl>مجتهد</span>» from «<span lang=ar dir=rtl>فَلَا بُعْدَ فِي أَنْ يُؤَدِّيَ إلَيْهِ اجْتِهَادُ مُجْتَهِدٍ</span>», widening 'the ijtihād of a mujtahid' to 'independent reasoning'.</p><p>The sentence is about <i>istiṣlāḥ</i> (unattested public interest), and al-Ghazālī's very next sentence is his example: shooting through Muslim captives used as human shields (see the note on the cut).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/5459/173\">al-Ghazali, al-Mustasfa p. 175 (Shamela 5459, single volume) = 1/420 as cited by the letter, fn. 11</a>"
+  ],
+  "report": "Comparison T1 #10",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both file al-Ghazālī's أما الواقع في رتبة الضرورات under fiqh al-wāqiʿ; the English rendering adds a meaning not in the Arabic.",
+  "verdict_line": "Misread in both versions; the English mistranslates too",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "practicalities that dictate necessities",
+    "fix": "what falls within the rank of necessities"
+   }
+  ]
+ }
+}

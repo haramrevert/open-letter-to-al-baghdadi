@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "asb-2-193-desist",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "'If they desist' turned into a truce clause",
+  "en": [
+   "it is permissible for them to cease combat, even if this goal has not been achieved"
+  ],
+  "ar": [
+   "فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف"
+  ],
+  "body": "<p><b>The letter reads \"then if they desist\" (2:193) as leave for commanders to stop fighting before the goal is reached. In al-Ṭabarī, \"desist\" means stopping the fight and entering Islam together.</b></p><p>al-Ṭabarī, <a class=\"bk\" href=\"https://shamela.ws/book/43/1708\" target=\"_blank\" rel=\"noopener\">3/572</a>: <span lang=ar dir=rtl>فإن انتهى الذين يقاتلونكم من الكفار عن قتالكم، ودخلوا في ملتكم، وأقروا بما ألزمكم الله من فرائضه، وتركوا ما هم عليه من عبادة الأوثان، فدعوا الاعتداء عليهم وقتالهم وجهادهم</span> (\"if the unbelievers who fight you desist from fighting you, enter your religion, accept the duties God has laid on you, and abandon the idol-worship they are on, then leave off attacking them, fighting them and waging jihad against them\"). He then cites Qatāda and ʿIkrima: the wrongdoer is whoever refuses to say there is no god but God (<a class=\"bk\" href=\"https://shamela.ws/book/43/1709\" target=\"_blank\" rel=\"noopener\">3/573-574</a>).</p><p>So the clause ends the war on conversion, not on a commander's judgment. A ruler's power to make a truce is in the manuals, but it is fenced. Ibn Qudāma allows the yearly campaign to be left by a truce for weakness or benefit: <span lang=ar dir=rtl>فيجوز تركه بهدنة فإن النبي قد صالح قريشا عشر سنين</span> ('it may be left by a truce, for Mohammed made peace with Quraysh for ten years'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4112\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/198</a>. He allows it only <span lang=ar dir=rtl>للنظر للمسلمين</span> ('in the Muslims' interest'), and never open-ended: <span lang=ar dir=rtl>لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية</span> ('a truce without a fixed term is not permitted, because it leads to abandoning jihad altogether'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4211\" target=\"_blank\" rel=\"noopener\">9/297</a>; see note 16. The letter also cites Ḥudaybiya for it. That precedent can carry the point; this verse, as al-Ṭabarī reads it, does not.</p><p><b>Best defence:</b> Mujāhid glosses the same clause <span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> (\"do not fight except whoever fights you\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/1710\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 3/574</a>. That supports a reciprocal reading of the clause, not a truce before the goal is reached. <i>Tafsīr al-Manār</i>, in the lessons of ʿAbduh as written up by Riḍā, offers it as one possible meaning: <span lang=ar dir=rtl>ويجوز أن يكون المعنى: فإن انتهوا عما كانوا عليه من القتال والفتنة</span> ('it may mean: if they desist from the fighting and persecution they were engaged in'), <a class=\"bk\" href=\"https://shamela.ws/book/12304/571\" target=\"_blank\" rel=\"noopener\">2/170</a>: the first half of al-Ṭabarī's 'desist' without 'enter your religion' (<span lang=ar dir=rtl>دخلوا في ملتكم</span>).</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān <a href=\"https://shamela.ws/book/43/1708\">3/572</a>, <a href=\"https://shamela.ws/book/43/1709\">3/573-574</a>, <a href=\"https://shamela.ws/book/43/1710\">3/574</a> (on 2:193)",
+   "Ibn Qudāma, al-Mughnī <a href=\"https://shamela.ws/book/8463/4112\">9/198</a>, <a href=\"https://shamela.ws/book/8463/4211\">9/297</a>",
+   "<a href=\"https://shamela.ws/book/12304/571\">ʿAbduh and Riḍā (modern), Tafsīr al-Manār 2/170</a>"
+  ],
+  "report": "Asbab findings, table row 2:193; asbab-warfare §3 and Corrections #2",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Same truce reading of 2:193 in both versions",
+  "basis": "The Arabic has the same reading: فلأمراء الجهاد أن يوقفوا القتال دون ذلك الهدف ... لقوله تعالى: فإن انتهوا.",
+  "redline": []
+ }
+}

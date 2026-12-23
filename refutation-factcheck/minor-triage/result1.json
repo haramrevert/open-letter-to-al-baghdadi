@@ -1,0 +1,857 @@
+[
+ {
+  "id": "M-0370",
+  "v": "ok",
+  "why": "Verified: the gloss follows «قلنا» in al-Arnaʾūṭ's footnote and reads «إلا فلين الحديث» (no و). Credit it to the editors (paraphrasing Ibn Ḥajar's Taqrīb preface) and drop the added و.",
+  "evidence": [
+   {
+    "text": "قال الحافظ في التقريب: مقبول. قلنا: يعني عند المتابعة، إلا فلين الحديث. كما نص عليه الحافظ في المقدمة",
+    "url": "https://shamela.ws/book/117359/4154"
+   }
+  ]
+ },
+ {
+  "id": "M-0382",
+  "v": "ok",
+  "why": "Verified on Rawḍa 11/117: after reporting two views, the aṣḥāb conclude the layman must adopt one school («هذا كلام الأصحاب»); asking whom he likes is al-Nawawī's own view («والذي يقتضيه الدليل»). Rewording strengthens the note and attributes correctly.",
+  "evidence": [
+   {
+    "text": "فعلى هذا يلزمه أن يختار مذهبا يقلده في كل شيء ... هذا كلام الأصحاب. والذي يقتضيه الدليل أنه لا يلزمه التمذهب بمذهب، بل يستفتي من شاء ... لكن من غير تلقط للرخص",
+    "url": "https://shamela.ws/book/499/4435"
+   }
+  ]
+ },
+ {
+  "id": "M-0392",
+  "v": "revise",
+  "why": "Verified: the Shurūṭ are the Jazīra Christians' own first-person offer to ʿAbd al-Raḥmān b. Ghanm, which ʿUmar approved («أن أمض لهم ما سألوا») adding two clauses. Rule 1 also needs the chain: besides the mastūr ʿĪsā b. Khālid, Ismāʿīl b. ʿAyyāsh has it from unnamed «غير واحد من أهل العلم».",
+  "fix": "Replace 'ʿUmar's own terms' with 'terms the Christians of al-Jazīra offered and ʿUmar approved («أن أمض لهم ما سألوا»), adding two clauses of his own'. Add: 'Chain: Ismāʿīl b. ʿAyyāsh from unnamed «غير واحد من أهل العلم», and ʿĪsā b. Khālid al-Ḥimṣī, whom the editors call «مستور لم أجد من وثقه»; they cite other routes in support (Aḥkām ahl al-dhimma 2/272 fn 1).'",
+  "evidence": [
+   {
+    "text": "حدثنا إسماعيل بن عياش، قال: حدثنا غير واحد من أهل العلم قالوا: كتب أهل الجزيرة إلى عبد الرحمن بن غنم ... عيسى بن خالد الحمصي، فهو مستور لم أجد من وثقه",
+    "url": "https://shamela.ws/book/218/917"
+   },
+   {
+    "text": "فكتب إليه عمر: أن أمض لهم ما سألوا، وألحق فيهم حرفين أشترطهما عليهم",
+    "url": "https://shamela.ws/book/218/919"
+   }
+  ]
+ },
+ {
+  "id": "M-0401",
+  "v": "ok",
+  "why": "Verified: al-Ghazālī voices it as «فيجوز أن يقول قائل» and then adopts it under conditions. 'He concludes' should become 'he lets it be said ... and adopts it only under conditions'.",
+  "evidence": [
+   {
+    "text": "فيجوز أن يقول قائل: هذا الأسير مقتول بكل حال فحفظ جميع المسلمين أقرب إلى مقصود الشرع",
+    "url": "https://shamela.ws/book/5459/174"
+   }
+  ]
+ },
+ {
+  "id": "M-0405",
+  "v": "revise",
+  "why": "The first half is already on the page: note 79 gives «فقالوا» and then says he argues it as his own. The second half is useful and fair to the letter: the same passage uses the two-kinds rule to justify ʿUmar's change.",
+  "fix": "Keep the existing wording and add one sentence: 'He uses the same rule to justify ʿUmar's own change, making the triple divorce binding as a discretionary penalty, so it is a theory of permitted change as much as a limit on it.'",
+  "evidence": [
+   {
+    "text": "Page note 79 already reads: he first gives it as the answer of those who excused ʿUmar (فقالوا), then argues it at length as his own",
+    "url": "https://shamela.ws/book/11688/334"
+   }
+  ]
+ },
+ {
+  "id": "M-0411",
+  "v": "ok",
+  "why": "Verified: Musnad 3761 reads «قال عبد الله: قال: فمضت السنة», and in al-Jāmiʿ 15/116 Aḥmad answers only «كذا الحديث» ('that is how the hadith goes'). He does not settle the speaker. Add his answer after the question the page already gives.",
+  "evidence": [
+   {
+    "text": "قال عبد الله: \" قال: فمضت السنة أن الرسل لا تقتل \"",
+    "url": "https://shamela.ws/book/25794/2791"
+   },
+   {
+    "text": "قيل له: هو في الحديث عن عبد الله بن مسعود أو من كلام أبي وائل؟ قال الإمام أحمد: كذا الحديث",
+    "url": "https://shamela.ws/book/20868/590"
+   }
+  ]
+ },
+ {
+  "id": "M-0429",
+  "v": "revise",
+  "why": "Correct, and it goes further. The ban wording «ولا تعتدوا بالقتال فتبدءوهم» (2/168) is in the unmarked running text, which is Riḍā's write-up. The passage explicitly credited to ʿAbduh («وهاك ما قاله الأستاذ الإمام», 2/173-174) says that where no one blocks the call «فالله تعالى لا يفرض علينا القتال», and it makes offering the call a condition of fighting. So the 'ban' form belongs to al-Manār as written by Riḍā; ʿAbduh's marked words say 'not obligatory'.",
+  "fix": "Replace 'The step from 'not obligatory' to 'not allowed' is ʿAbduh's (al-Manār 2/168-173)' with: 'The step from 'not obligatory' to 'not allowed' is made in Tafsīr al-Manār: «ولا تعتدوا بالقتال فتبدءوهم» (2/168, Riḍā's write-up of ʿAbduh's lessons, not marked as ʿAbduh's words). The passage marked as ʿAbduh's (2/173-174) says that where no one blocks the call «فالله تعالى لا يفرض علينا القتال» ('God does not impose fighting on us').' Make the same change wherever the page writes 'ʿAbduh (2:190 as a standing ban)' or 'is ʿAbduh's (al-Manār 2/172-173)'.",
+  "evidence": [
+   {
+    "text": "(ولا تعتدوا) بالقتال فتبدءوهم، ولا في القتال فتقتلوا من لا يقاتل [unmarked]",
+    "url": "https://shamela.ws/book/12304/569"
+   },
+   {
+    "text": "وهاك ما قاله الأستاذ الإمام: محصل تفسير الآيات",
+    "url": "https://shamela.ws/book/12304/573"
+   },
+   {
+    "text": "وإذا لم يوجد من يمنع الدعوة ويؤذي الدعاة ... فالله تعالى لا يفرض علينا القتال",
+    "url": "https://shamela.ws/book/12304/574"
+   },
+   {
+    "text": "ورده الأستاذ الإمام / قال الأستاذ الإمام (explicit markers on 2/169-170)",
+    "url": "https://shamela.ws/book/12304/570"
+   }
+  ]
+ },
+ {
+  "id": "M-0440",
+  "v": "ok",
+  "why": "Verified: the bracketed «(قتال الكفار)» is al-Ḥajjāwī's matn and the rest is al-Buhūtī's commentary; the source reads «... وقطاع الطريق، وغيرهم». Mark matn and commentary and restore «وغيرهم».",
+  "evidence": [
+   {
+    "text": "وشرعا: (قتال الكفار) خاصة، بخلاف المسلمين من البغاة وقطاع الطريق، وغيرهم",
+    "url": "https://shamela.ws/book/622/2830"
+   }
+  ]
+ },
+ {
+  "id": "M-0450",
+  "v": "revise",
+  "why": "Verified: the line comes after al-Khaṭīb's quotation, which closes with «انتهى», and itself ends «انتهى», so it may close a quoted source rather than be al-ʿAjlūnī's own voice. The page also gives no English.",
+  "fix": "'The entry then says (closing with «انتهى», so possibly still quoting): «والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار» ('what is commonly said is \"we have returned from the lesser jihad to the greater jihad\", without the rest, which is an abridgement'), Kashf al-khafāʾ no. 1362, 1/486.'",
+  "evidence": [
+   {
+    "text": "مجاهدة العبد هواه ، انتهى. والمشهور على الألسنة: رجعنا من الجهاد الأصغر إلى الجهاد الأكبر, دون باقيه ففيه اقتصار، انتهى",
+    "url": "https://shamela.ws/book/9576/503"
+   }
+  ]
+ },
+ {
+  "id": "M-0493",
+  "v": "ok",
+  "why": "Verified: the elided words are «عند جمهور الفقهاء». Under rule 1 the page should say the Mawsūʿa gives this as the majority's definition.",
+  "evidence": [
+   {
+    "text": "والحرابة اصطلاحا عند جمهور الفقهاء - وتسمى قطع الطريق - البروز لأخذ مال",
+    "url": "https://shamela.ws/book/11430/27372"
+   }
+  ]
+ },
+ {
+  "id": "M-0496",
+  "v": "ok",
+  "why": "Verified: al-Bābartī introduces the definition with «قيل». Mark it as a reported definition.",
+  "evidence": [
+   {
+    "text": "قيل: الجهاد هو الدعاء إلى الدين الحق والقتال مع من امتنع عن القبول بالنفس والمال",
+    "url": "https://shamela.ws/book/9403/2495"
+   }
+  ]
+ },
+ {
+  "id": "M-0506",
+  "v": "ok",
+  "why": "Verified: the 1915 Majallat al-Manār article (vol. 18) is headed «الكاتب: محمد رشيد رضا». Credit the quoted sentence to Riḍā alone.",
+  "evidence": [
+   {
+    "text": "الكاتب: محمد رشيد رضا ... وأما الجهاد العام في الإسلام فلا يكون إلا دفاعا",
+    "url": "https://shamela.ws/book/6947/2850"
+   }
+  ]
+ },
+ {
+  "id": "M-0508",
+  "v": "ok",
+  "why": "Verified: the footnote reads «رسالة القتال لابن تيمية: ١ ص ١١٨، زاد المعاد لابن قيم: ٢/ ٥٨». Add Zād al-maʿād 2/58.",
+  "evidence": [
+   {
+    "text": "(١) رسالة القتال لابن تيمية: ١ ص ١١٨، زاد المعاد لابن قيم: ٢/ ٥٨",
+    "url": "https://shamela.ws/book/384/6236"
+   }
+  ]
+ },
+ {
+  "id": "M-0515",
+  "v": "ok",
+  "why": "Verified: «من أبرز الذين صنفوا في ذلك» is al-Qaraḍāwī's description (fn 6, المرجع السابق), and the note body already says so. The fix is to the item metadata only; the page needs no change.",
+  "evidence": [
+   {
+    "text": "فابن تيمية (من أبرز الذين صنفوا في ذلك) (٦) ، أي: في نفي جهاد الطلب",
+    "url": "https://shamela.ws/book/769/1304"
+   }
+  ]
+ },
+ {
+  "id": "M-0519",
+  "v": "revise",
+  "why": "The abridgment point is right. But the added quote is not al-Juwaynī's own formula: he reports it from the uṣūl scholars and then chooses it («المختار عندي في هذا مسلك الأصوليين، فإنهم قالوا: ...»). Rule 1: present it as his chosen view, not as the school's.",
+  "fix": "Add after the Rawḍa quotes: 'This is al-Rāfiʿī's text as abridged by al-Nawawī, adopted without a قلت objection. On the same page al-Juwaynī prefers the uṣūl scholars' view, «الجهاد دعوة قهرية، فيجب إقامته بحسب الإمكان حتى لا يبقى إلا مسلم أو مسالم» ('jihad is a call by force, to be carried out as far as possible until none remains but a Muslim or one at peace'), against the once-a-year rule (Rawḍa 10/209).'",
+  "evidence": [
+   {
+    "text": "وقال الإمام: المختار عندي في هذا مسلك الأصوليين، فإنهم قالوا: الجهاد دعوة قهرية، فيجب إقامته بحسب الإمكان حتى لا يبقى إلا مسلم أو مسالم",
+    "url": "https://shamela.ws/book/499/4138"
+   }
+  ]
+ },
+ {
+  "id": "M-0555",
+  "v": "ok",
+  "why": "Verified: al-Dasūqī reproduces al-Bannānī («قال بن»), who quotes Ibn Shās («ونصه»). Use 'Ibn Shās, quoted by al-Bannānī in al-Dasūqī's Ḥāshiya'.",
+  "evidence": [
+   {
+    "text": "قال بن وفيه نظر ... ولهذا لم يذكره ابن شاس في الأمور التي يمتاز فيها قتالهم عن قتال الكفار ونصه يمتاز قتال البغاة",
+    "url": "https://shamela.ws/book/21604/1931"
+   }
+  ]
+ },
+ {
+  "id": "M-0563",
+  "v": "no",
+  "why": "Unneeded: the page already credits the whole sentence, including «وبه أعله البيهقي», to the editor Ḥallāq, which is what the proposal asks. The claim that al-Bayhaqī makes no remark was not checked against the Hyderabad Kubrā that Ḥallāq cites, so it should not go on the page.",
+  "evidence": [
+   {
+    "text": "Page: 'Ḥallāq, editor of Nayl al-awṭār 14/120: «إسناده ضعيف ... وبه أعله البيهقي»'",
+    "url": "https://shamela.ws/book/1218/6812"
+   }
+  ]
+ },
+ {
+  "id": "M-0618",
+  "v": "ok",
+  "why": "Verified: Bā Mūsā's page names al-Albānī's own places, Difāʿ ʿan al-ḥadīth al-nabawī p. 41 and al-Ḍaʿīfa no. 1163, and adds that many scholars cited the hadith without grading it. Adding these cites al-Albānī directly.",
+  "evidence": [
+   {
+    "text": "وقال في \"الضعيفة\" (١١٦٣) ... \"دفاع عن الحديث النبوي والسيرة\" (ص: ٤١) . قلت: وقد ذكر هذا الحديث جمع من أهل العلم ولم يتكلموا عليه صحة أوضعفا",
+    "url": "https://shamela.ws/book/862/95"
+   }
+  ]
+ },
+ {
+  "id": "M-0649",
+  "v": "ok",
+  "why": "Verified: Lisān has «قال أبو عبيد: قال الكسائي وغيره التبيين التثبت في الأمر والتأني فيه ... والمعنيان متقاربان». Credit the gloss to al-Kisāʾī via Abū ʿUbayd, as rule 6 prefers.",
+  "evidence": [
+   {
+    "text": "قال أبو عبيد: قال الكسائي وغيره التبيين التثبت في الأمر والتأني فيه، وقرئ ... فتثبتوا ، والمعنيان متقاربان",
+    "url": "https://shamela.ws/book/1687/6631"
+   }
+  ]
+ },
+ {
+  "id": "M-0659",
+  "v": "revise",
+  "why": "Partly right. The text has both «قال: سألت جابرا» (Abū Sufyān) and «فسأله رجل» (an unnamed man asked the question). The editor grades Abū Yaʿlā's chain «إسناد صحيح». No. 415 at 2/160 needs adding to the sources with its link.",
+  "fix": "'Abū Sufyān reports a visit to Jābir in Mecca at which a man asked him whether they called anyone of the people of the Qiblah a polytheist ... «هل كنتم تدعون أحدا منهم كافرا؟ قال: لا» ... al-Haythamī: «ورجاله رجال الصحيح»; the editor calls Abū Yaʿlā's chain «إسناد صحيح» (Majmaʿ al-zawāʾid no. 415, 2/160).' Add 'no. 415, 2/160 (shamela.ws/book/96615/627)' to Sources.",
+  "evidence": [
+   {
+    "text": "٤١٥ - وعن أبي سفيان قال: سألت جابرا وهو مجاور بمكة ... فسأله رجل: هل كنتم تدعون أحدا من أهل القبلة مشركا؟ ... وهذا إسناد صحيح",
+    "url": "https://shamela.ws/book/96615/627"
+   }
+  ]
+ },
+ {
+  "id": "M-0660",
+  "v": "revise",
+  "why": "Same item as M-0659 (I2775 is the quote in the same sentence); apply the same fix.",
+  "fix": "As M-0659.",
+  "evidence": [
+   {
+    "text": "سألت جابرا ... فسأله رجل",
+    "url": "https://shamela.ws/book/96615/627"
+   }
+  ]
+ },
+ {
+  "id": "M-0669",
+  "v": "ok",
+  "why": "Verified: Ibn Nujaym quotes al-Fatāwā al-ṣughrā («وقال قبله»), which quotes al-Jāmiʿ al-aṣghar. The case clause defines the view and should be translated. The first mention should give the chain.",
+  "evidence": [
+   {
+    "text": "وقال قبله وفي الجامع الأصغر إذا أطلق الرجل كلمة الكفر عمدا لكنه لم يعتقد الكفر قال بعض أصحابنا لا يكفر",
+    "url": "https://shamela.ws/book/12227/1706"
+   }
+  ]
+ },
+ {
+  "id": "M-0707",
+  "v": "revise",
+  "why": "The gloss is in the report but after the quotation closes: «وذو الخلصة: طاغية دوس التي كانوا يعبدون في الجاهلية» is a narrator's explanation, not Mohammed's words. The Muslim parallel is confirmed by the editor's note.",
+  "fix": "'... around Dhū al-Khalaṣa', which a narrator glosses in the report as «طاغية دوس التي كانوا يعبدون في الجاهلية» ('the idol of Daws that they worshipped before Islam') (no. 7116 Fatḥ, al-Bughā 6699; also Muslim 2906).",
+  "evidence": [
+   {
+    "text": "(لا تقوم الساعة حتى تضطرب أليات نساء دوس على ذي الخلصة) . وذو الخلصة: طاغية دوس التي كانوا يعبدون في الجاهلية. أخرجه مسلم في الفتن",
+    "url": "https://shamela.ws/book/735/10698"
+   }
+  ]
+ },
+ {
+  "id": "M-0730",
+  "v": "ok",
+  "why": "Verified: the sentence is introduced «قال علماؤنا» (the Mālikīs), who add «وهذا إجماع من العلماء على أن الجزية إنما توضع على جماجم الرجال الأحرار البالغين». Credit it so (with the consensus as their claim, rule 1) and add the missing English.",
+  "evidence": [
+   {
+    "text": "قال علماؤنا رحمة الله عليهم: والذي دل عليه القرآن أن الجزية تؤخذ من الرجال المقاتلين ... وهذا إجماع من العلماء",
+    "url": "https://shamela.ws/book/20855/3054"
+   }
+  ]
+ },
+ {
+  "id": "M-0742",
+  "v": "revise",
+  "why": "Verified, and it matters for the verdict wording. In al-Umm al-Shāfiʿī reports the gloss from 'a number of scholars', endorses it, and then says «فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه». So the gloss explains the humbling; it does not remove it. 'Supports subdued without humiliation' overstates the defence (rule 6: ṣāghirūn = humiliated).",
+  "fix": "'Best defence: al-Shāfiʿī reports from «عدداً من أهل العلم» that ṣaghār is «أن يجري عليهم حكم الإسلام» ('that the rule of Islam is applied to them') and endorses it, adding «فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه» ('once its rule applies to them, they are humbled by it'), al-Umm 4/186 (Lisān gives it as his, with «حكم المسلمين»). It locates the humiliation in subjection to Muslim law rather than in degrading treatment at payment. It does not support \"readily\".' Add al-Umm 4/186 (shamela.ws/book/1655/1042) to Sources.",
+  "evidence": [
+   {
+    "text": "وسمعت عددا من أهل العلم يقولون الصغار أن يجري عليهم حكم الإسلام. (قال الشافعي) : وما أشبه ما قالوا بما قالوا ... فإذا جرى عليهم حكمه، فقد أصغروا بما يجري عليهم منه",
+    "url": "https://shamela.ws/book/1655/1042"
+   },
+   {
+    "text": "وقال الشافعي ... أي يجري عليهم حكم المسلمين",
+    "url": "https://shamela.ws/book/1687/2419"
+   }
+  ]
+ },
+ {
+  "id": "M-0783",
+  "v": "ok",
+  "why": "Verified: 8/5845 reads «واصطلاحا عند الحنفية». Note 97 already says 'Ḥanafī', but note 159 still says 'the schools' definition'; change it to 'the Ḥanafī definition'.",
+  "evidence": [
+   {
+    "text": "واصطلاحا عند الحنفية: هو الدعاء إلى الدين الحق وقتال من لم يقبله بالمال والنفس",
+    "url": "https://shamela.ws/book/384/5660"
+   }
+  ]
+ },
+ {
+  "id": "M-0794",
+  "v": "ok",
+  "why": "No page change. The note already credits Ibn al-Jawzī; 'al-Ghāshiya' is an item-metadata error, and the plain-text Arabic is handled under I3420.",
+  "evidence": []
+ },
+ {
+  "id": "M-0811",
+  "v": "ok",
+  "why": "No page change. The note already gives Ibn ʿAbbās as reported without isnād by al-Qurṭubī.",
+  "evidence": [
+   {
+    "text": "8/385",
+    "url": "https://shamela.ws/book/20855/3327"
+   }
+  ]
+ },
+ {
+  "id": "M-0816",
+  "v": "revise",
+  "why": "Verified: the sentence follows the Ibn ʿAbbās report via ʿAlī b. Abī Ṭalḥa with no break, so the speaker is uncertain, and that report itself reads the verse as predestination. Under rule 1 the 'threat' reading is better carried by the reports with chains that follow on the same page: Mujāhid «وعيد من الله» and Ibn Zayd «هذا كله وعيد».",
+  "fix": "'al-Ṭabarī, 18/10: «وليس هذا بإطلاق ... وإنما هو تهديد ووعيد» (it follows directly on Ibn ʿAbbās's report «من شاء الله له الإيمان آمن ومن شاء الله له الكفر كفر», and may be al-Ṭabarī's comment or the end of that report). He then cites Mujāhid, «وعيد من الله», and Ibn Zayd, «هذا كله وعيد ليس مصانعة ولا مراشاة ولا تفويضا», each with a chain.'",
+  "evidence": [
+   {
+    "text": "عن ابن عباس ... يقول: من شاء الله له الإيمان آمن، ومن شاء الله له الكفر كفر ... وليس هذا بإطلاق من الله الكفر لمن شاء ... عن مجاهد ... قال: وعيد من الله ... قال ابن زيد ... هذا كله وعيد",
+    "url": "https://shamela.ws/book/43/10008"
+   }
+  ]
+ },
+ {
+  "id": "M-0818",
+  "v": "ok",
+  "why": "Verified: Ibn al-Jawzī rejects al-Suddī's claim of abrogation and gives «وإنما هو وعيد وتهديد، وليس بأمر (كذلك قال الزجاج وغيره)», adopting it. Credit al-Zajjāj as the source he follows.",
+  "evidence": [
+   {
+    "text": "وهذا تخليط في الكلام، وإنما هو وعيد وتهديد، وليس بأمر (كذلك قال الزجاج وغيره) ولا وجه للنسخ",
+    "url": "https://shamela.ws/book/2176/469"
+   }
+  ]
+ },
+ {
+  "id": "M-0829",
+  "v": "ok",
+  "why": "Verified: abrogation is the second of two views and Ibn al-Jawzī does not choose; the editor says «اكتفى المؤلف ... بنقل الآراء والأدلة من جهتين دون ترجيح». 'Gives the reason' should become 'reports, as the second of two views, without choosing'.",
+  "evidence": [
+   {
+    "text": "والقول الثاني: أنه منسوخ، (لأن هذه الآية) نزلت قبل الأمر بالقتال ثم نسخت بآية السيف، وهذا قول الضحاك والسدي وابن زيد",
+    "url": "https://shamela.ws/book/2176/270"
+   },
+   {
+    "text": "قلت: اكتفى المؤلف رحمه الله هنا بنقل الآراء والأدلة من جهتين دون ترجيح",
+    "url": "https://shamela.ws/book/2176/271"
+   }
+  ]
+ },
+ {
+  "id": "M-0846",
+  "v": "revise",
+  "why": "Verified: 'after Tabūk' sits in the view introduced «وقالت طائفة», which Ibn al-Qayyim then argues for. 'Year 9' is not on the page, and the same page dates Barāʾa to «سنة ثمان».",
+  "fix": "'In the view Ibn al-Qayyim reports («وقالت طائفة») and argues for, the jizya verse came down after Tabūk (Zād al-maʿād 5/83; the same page dates the revelation of Barāʾa to year 8).' Delete 'in year 9'.",
+  "evidence": [
+   {
+    "text": "ثم لما نزلت (براءة) سنة ثمان ... وقالت طائفة ... لأنهم أسلموا كلهم قبل نزول آية الجزية، فإنها نزلت بعد تبوك",
+    "url": "https://shamela.ws/book/21713/1971"
+   }
+  ]
+ },
+ {
+  "id": "M-0852",
+  "v": "ok",
+  "why": "Verified: the date sentence is in the section opened «(التفسير) أقول:», so it is Riḍā's. Credit it 'Riḍā, Tafsīr al-Manār 3/31'.",
+  "evidence": [
+   {
+    "text": "(التفسير) أقول: ... فإن غزوة بني النضير كانت في ربيع الأول من السنة الرابعة",
+    "url": "https://shamela.ws/book/12304/825"
+   }
+  ]
+ },
+ {
+  "id": "M-0872",
+  "v": "ok",
+  "why": "Correct attribution; the note's wording is neutral. The al-Albānī point (she is counted a Companion) may be added. Not re-verified beyond the Ṭabarānī link.",
+  "evidence": [
+   {
+    "text": "al-Muʿjam al-kabīr 24/311 no. 785",
+    "url": "https://shamela.ws/book/1733/25657"
+   }
+  ]
+ },
+ {
+  "id": "M-0883",
+  "v": "ok",
+  "why": "Verified: the grading is in ʿAbd al-Bāqī's note quoting al-Zawāʾid (al-Būṣīrī). Naming al-Būṣīrī is more exact.",
+  "evidence": [
+   {
+    "text": "[تعليق محمد فؤاد عبد الباقي] في الزوائد إسناده ضعيف لضعف حفص بن سليمان",
+    "url": "https://shamela.ws/book/1198/267"
+   }
+  ]
+ },
+ {
+  "id": "M-0885",
+  "v": "ok",
+  "why": "No change. Spot-check confirms the chain of quotation; al-ʿAjlūnī ends on the favourable side (al-Mizzī, Ibn Ḥajar).",
+  "evidence": [
+   {
+    "text": "كذا في المقاصد. لكن قال الحافظ ابن حجر ... وهو حسن",
+    "url": "https://shamela.ws/book/9576/598"
+   }
+  ]
+ },
+ {
+  "id": "M-0890",
+  "v": "ok",
+  "why": "No change: the chapter headings are editorial and the note does not cite them.",
+  "evidence": []
+ },
+ {
+  "id": "M-0894",
+  "v": "ok",
+  "why": "Verified: Ibn Ḥajar's passage on the same page has the letter's own wording «وقال المزي: روي من طرق تبلغ رتبة الحسن». Quote that wording and say it comes inside Ibn Ḥajar's passage.",
+  "evidence": [
+   {
+    "text": "وقال المزي: روي من طرق تبلغ رتبة الحسن ... انتهى. أي: كلام ابن حجر",
+    "url": "https://shamela.ws/book/9576/598"
+   }
+  ]
+ },
+ {
+  "id": "M-0926",
+  "v": "revise",
+  "why": "Verified: Ibn Isḥāq opens with «وزعم رجال من بني مخزوم». Rules 1 and 10 say the page should keep the distancing verb and weigh the chain, not only say 'through unnamed men'.",
+  "fix": "'Against: Ibn Isḥāq: «وزعم رجال من بني مخزوم» ('men of Banū Makhzūm claimed', unnamed) that Ibn Masʿūd used to say of Abū Jahl at Badr: ...'",
+  "evidence": [
+   {
+    "text": "قال ابن إسحاق: وزعم رجال من بني مخزوم، أن ابن مسعود كان يقول ... ثم احتززت رأسه",
+    "url": "https://shamela.ws/book/23833/659"
+   }
+  ]
+ },
+ {
+  "id": "M-0927",
+  "v": "ok",
+  "why": "No change: Mujāhid's gloss is reported with a chain and the translation is correct.",
+  "evidence": [
+   {
+    "text": "al-Ṭabarī 12/377-378",
+    "url": "https://shamela.ws/book/43/6810"
+   }
+  ]
+ },
+ {
+  "id": "M-0937",
+  "v": "ok",
+  "why": "Correct: Muslim's bāb headings in the ʿAbd al-Bāqī edition are editorial. Write 'Muslim no. 968 (under the editors' heading 'the command to level graves')'.",
+  "evidence": []
+ },
+ {
+  "id": "M-0938",
+  "v": "revise",
+  "why": "The 'chosen view' is not al-Ḥaṣkafī's. It is in parentheses, so it is the matn (al-Tumurtāshī, Tanwīr al-abṣār), and al-Ḥaṣkafī only traces it («كما في كراهة السراجية»). The net effect, with Ibn ʿĀbidīn's correction, stays right.",
+  "fix": "'The matn, al-Tumurtāshī's Tanwīr al-abṣār, says no building is raised over a grave, then «وقيل: لا بأس به، وهو المختار» ...; al-Ḥaṣkafī (al-Durr al-mukhtār 2/237) traces this to al-Sirājiyya.' Keep Ibn ʿĀbidīn's correction.",
+  "evidence": [
+   {
+    "text": "(ولا يطين، ولا يرفع عليه بناء. وقيل: لا بأس به، وهو المختار) كما في كراهة السراجية",
+    "url": "https://shamela.ws/book/21613/893"
+   }
+  ]
+ },
+ {
+  "id": "M-0943",
+  "v": "revise",
+  "why": "The current verdict already keeps ʿIyāḍ separate ('the letter's exceptions are close to al-Qāḍī ʿIyāḍ's'), so that part needs no change. What does need changing, under rule 1, is 'the later majority and creedal view (al-Nawawī)': al-Nawawī's words are a claim of consensus.",
+  "fix": "'The ban on armed revolt against sinful rulers is al-Nawawī's claim of consensus («وأما الخروج عليهم وقتالهم فحرام بإجماع المسلمين وإن كانوا فسقة ظالمين», Sharḥ Muslim 12/229) and the later creedal view, but the schools disputed it ...' Rest unchanged.",
+  "evidence": []
+ },
+ {
+  "id": "M-0945",
+  "v": "revise",
+  "why": "Right in principle, but I could not check it: islamqa.org is blocked from here. If the bullets are the release's summary ('... is urging:'), the page should not put them in quotation marks as the declaration's own words. The substance (backing the FSA) is unaffected.",
+  "fix": "'The English release of the declaration, as posted on islamqa.org, reports that it urges ...'; keep the quoted phrases attributed to that release, and note that the Arabic original was not located.",
+  "evidence": []
+ },
+ {
+  "id": "M-0959",
+  "v": "ok",
+  "why": "Verified: the 'some of them' report sits inside «ونقل ابن التين، عن الداودي ... وعن بعضهم». Write 'Ibn Ḥajar also reports, via Ibn al-Tīn, from 'some of them' ...'.",
+  "evidence": [
+   {
+    "text": "ونقل ابن التين، عن الداودي قال: ... وعن بعضهم لا يجوز عقد الولاية لفاسق ابتداء ... والصحيح المنع إلا أن يكفر فيجب الخروج عليه",
+    "url": "https://shamela.ws/book/1673/7439"
+   }
+  ]
+ },
+ {
+  "id": "M-0968",
+  "v": "raise",
+  "why": "The proposal is right that al-Kinānī's reading (leaving all that was revealed, tawḥīd and Islam included) is broader than 'the whole Sharia'. But checking the source shows a bigger problem: the note quotes only the greater-kufr half of Ibn al-Qayyim. On the same pages he calls Ibn ʿAbbās's 'not kufr that removes from the faith' 'the reading of Ibn ʿAbbās and most Companions', and his own ruling is lesser kufr for a ruler who holds the law obligatory and departs from it out of sin. That supports the letter. 'The letter's own Ḥanbalī authorities rule otherwise' then overclaims (rule 9).",
+  "fix": "'Ibn al-Qayyim rejects ʿAbd al-ʿAzīz al-Kinānī's reading that the threat is only for abandoning all that was revealed, tawḥīd and Islam included: «إذ الوعيد على نفي الحكم بالمنزل، وهو يتناول تعطيل الحكم بجميعه وببعضه». His own ruling has two sides: «إن اعتقد وجوب الحكم بما أنزل الله في هذه الواقعة، وعدل عنه عصيانا ... فهذا كفر أصغر، وإن اعتقد أنه غير واجب، وأنه مخير فيه، مع تيقنه أنه حكم الله، فهذا كفر أكبر» (Madārij 1/345-346), and he gives Ibn ʿAbbās's «ليس بكفر ينقل عن الملة» as the reading of Ibn ʿAbbās and most Companions. So he supports the letter's 'kufr short of kufr' for the sinning ruler, and makes it greater kufr only where the ruler denies that the law is binding.' Then reword 'the letter's own Ḥanbalī authorities rule otherwise' to rest on Ibn Kathīr's Yāsa ruling, or soften it.",
+  "evidence": [
+   {
+    "text": "وهذا تأويل ابن عباس وعامة الصحابة ... قال ابن عباس: ليس بكفر ينقل عن الملة ... وهذا تأويل عبد العزيز الكناني، وهو أيضا بعيد، إذ الوعيد على نفي الحكم بالمنزل، وهو يتناول تعطيل الحكم بجميعه وببعضه",
+    "url": "https://shamela.ws/book/8370/318"
+   },
+   {
+    "text": "والصحيح أن الحكم بغير ما أنزل الله يتناول الكفرين ... إن اعتقد وجوب الحكم ... وعدل عنه عصيانا ... فهذا كفر أصغر، وإن اعتقد أنه غير واجب ... فهذا كفر أكبر",
+    "url": "https://shamela.ws/book/8370/319"
+   }
+  ]
+ },
+ {
+  "id": "M-1001",
+  "v": "raise",
+  "why": "Verified: the two parts are al-Azharī (al-Tahdhīb, «التغرة مصدر غررته إذا ألقيته في الغرر») and Ibn al-Athīr («قال ابن الأثير: ... تقديره خوف تغرة في أن يقتلا»), both quoted in Lisān. Separating them brings up rule 10, which says taghrīr means 'to deceive' (al-Azharī). Note 200 renders al-Azharī's line 'exposing someone to danger' and rules that the letter's 'has fooled himself' 'has no basis in the text or the word'. By rule 10, deception is in the word, so the verdict 'Wrong in the English only' may need softening. That is the owner's call.",
+  "fix": "Split the speakers: 'al-Azharī (al-Tahdhīb, via Lisān 5/13): «التغرة مصدر غررته إذا ألقيته في الغرر» ('taghirra is the verbal noun of gharartuhu: I led him by deception into peril'); Ibn al-Athīr: «تقديره خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل» ('i.e. for fear that both fall into being killed').' Then decide whether to change 'has no basis in the text or the word' to: ''Has fooled himself' is loose (the text has no reflexive and its point is the risk of both being killed), but deception is in the word's root sense.'",
+  "evidence": [
+   {
+    "text": "التهذيب: وفي حديث عمر ... تغرة أن يقتلا ؛ التغرة مصدر غررته إذا ألقيته في الغرر وهو من التغرير كالتعلة من التعليل؛ قال ابن الأثير: وفي الكلام مضاف محذوف تقديره خوف تغرة في أن يقتلا",
+    "url": "https://shamela.ws/book/1687/2597"
+   }
+  ]
+ },
+ {
+  "id": "M-1006",
+  "v": "revise",
+  "why": "Verified: the conquest passage comes after al-Nawawī's inserted «قلت ... والله أعلم» ends, so it is al-Rāfiʿī's text as abridged by al-Nawawī, left without objection. Crediting the Rawḍa to al-Nawawī is the convention, but 'holds' should say so.",
+  "fix": "'Al-Nawawī's Rawḍat al-ṭālibīn 10/46 (abridging al-Rāfiʿī, without objection) holds the caliphate contracted ...'",
+  "evidence": [
+   {
+    "text": "والله أعلم. فصل وأما الطريق الثالث، فهو القهر والاستيلاء ... فإن لم يكن جامعا للشرائط بأن كان فاسقا، أو جاهلا، فوجهان، أصحهما: انعقادها",
+    "url": "https://shamela.ws/book/499/3975"
+   }
+  ]
+ },
+ {
+  "id": "M-1018",
+  "v": "ok",
+  "why": "Verified: in al-Aṣl's question-and-answer form, «قال» is the master answering al-Shaybānī's «قلت». The context is loyalists driven by rebels into non-Muslim territory under safe-conduct. Credit it 'al-Aṣl (al-Shaybānī reporting Abū Ḥanīfa's answers)' and state the context.",
+  "evidence": [
+   {
+    "text": "قلت: فلو أن أهل البغي ظهروا على أهل العدل حتى ألجأوهم إلى دار الشرك، فدخلوا دار الشرك بأمان ... فأنا أكره للمسلمين أن يقاتلوا أهل الشرك مع أهل الشرك",
+    "url": "https://shamela.ws/book/14285/4179"
+   }
+  ]
+ },
+ {
+  "id": "M-1019",
+  "v": "revise",
+  "why": "The proposal only says 'see I4180'. Checking the source: the eighth nullifier is one of Muḥammad b. ʿAbd al-Wahhāb's Nawāqiḍ al-Islām, reproduced in Ibn Bāz's booklet. Ibn Bāz is a modern source (rule 5).",
+  "fix": "Sentence and Sources: 'Muḥammad b. ʿAbd al-Wahhāb's eighth nullifier of Islam, «مظاهرة المشركين ومعاونتهم على المسلمين», as reproduced by Ibn Bāz (d. 1999), al-ʿAqīda al-ṣaḥīḥa p. 38.'",
+  "evidence": [
+   {
+    "text": "الثامن: مظاهرة المشركين ومعاونتهم على المسلمين والدليل قوله تعالى: {ومن يتولهم منكم فإنه منهم}",
+    "url": "https://shamela.ws/book/311/37"
+   }
+  ]
+ },
+ {
+  "id": "M-1020",
+  "v": "ok",
+  "why": "Verified: the editor's footnote on al-Maqāṣid 2/404 cites «وقال القاري: \"لا أصل له عند الحفاظ\". \"المصنوع\" (٩١) رقم (١٠٦)». Write 'al-Qārī (al-Maṣnūʿ p. 91 no. 106, as cited by the editor)'.",
+  "evidence": [
+   {
+    "text": "وحكم عليه الصغاني بالوضع ... وقال القاري: \"لا أصل له عند الحفاظ\". \"المصنوع\" (٩١) رقم (١٠٦)",
+    "url": "https://shamela.ws/book/1266/1008"
+   }
+  ]
+ },
+ {
+  "id": "M-1031",
+  "v": "ok",
+  "why": "Accept: keep 'an unnamed scholar' («وتعقبه بعضهم») explicit. The same formula appears in the al-Maqāṣid footnote.",
+  "evidence": [
+   {
+    "text": "وتعقبه بعضهم",
+    "url": "https://shamela.ws/book/6056/181"
+   }
+  ]
+ },
+ {
+  "id": "M-1084",
+  "v": "ok",
+  "why": "Rule 5: name al-Arnaʾūṭ as the modern editor (d. 2016) and say the grade is his, not Aḥmad's, before 'by the letter's own standard'.",
+  "evidence": [
+   {
+    "text": "11/619 no. 7041",
+    "url": "https://shamela.ws/book/25794/5510"
+   }
+  ]
+ },
+ {
+  "id": "M-1085",
+  "v": "ok",
+  "why": "Duplicate of M-1084 (same sentence); same fix.",
+  "evidence": []
+ },
+ {
+  "id": "M-1086",
+  "v": "ok",
+  "why": "Verified: «روى عنه البخاري مقرونا» is in Tahdhīb al-tahdhīb 10/458, in the al-Mizzī material that Ibn Ḥajar abridges. Add English ('al-Bukhārī narrated from him only paired with another narrator') and credit 'al-Mizzī, via Ibn Ḥajar'.",
+  "evidence": [
+   {
+    "text": "روى عنه البخاري مقرونا وروى له الباقون سوى النسائي",
+    "url": "https://shamela.ws/book/3310/4748"
+   }
+  ]
+ },
+ {
+  "id": "M-1142",
+  "v": "ok",
+  "why": "No page change: the sentence already credits 'against consensus' to Taqi Usmani. Optionally add, from the same source, that he limits enslavement to a jihad sanctioned by the Sharia, and per rule 1 call his line his claim of consensus. Arabic not checked.",
+  "evidence": []
+ },
+ {
+  "id": "M-1144",
+  "v": "ok",
+  "why": "Verified: al-Haytamī quotes 'some Ḥanbalīs' (introduced «نعم», closed «انتهى») without objecting. Drop 'Ashʿarī' from the list or source it, since no cited page shows it for al-Rāfiʿī.",
+  "evidence": [
+   {
+    "text": "نعم قال بعض الحنابلة: ... وتجب المبادرة لهدمها وهدم القباب التي على القبور ... ولا يصح وقفه ونذره انتهى",
+    "url": "https://shamela.ws/book/21629/242"
+   }
+  ]
+ },
+ {
+  "id": "M-1154",
+  "v": "ok",
+  "why": "The page already says al-Qaradāghī is 'covered by the IUMS statement' and does not claim he is named. Add 'the report does not name him' for clarity. Enab Baladi is blocked here, so not re-checked.",
+  "evidence": []
+ },
+ {
+  "id": "M-1156",
+  "v": "no",
+  "why": "Both items flagged as not found are sourced in note 97. Al-Rumayḥī 2/1303 quotes al-Qaraḍāwī 1/407 quoting al-Jalāl: «فإذا استستلم -كالمنافق والذمي- لم يجز قتاله» (fighting until submission). The 1915 restatement is Majallat al-Manār 18/30 (vol. 18, Riḍā). At most, add the same references to the appendix row.",
+  "evidence": [
+   {
+    "text": "ومما قاله الجلال (إن آية السيف مختصة بالمحاربين … فإذا استستلم-كالمنافق والذمي- لم يجز قتاله",
+    "url": "https://shamela.ws/book/769/1305"
+   },
+   {
+    "text": "الكاتب: محمد رشيد رضا ... فلا يكون إلا دفاعا",
+    "url": "https://shamela.ws/book/6947/2850"
+   }
+  ]
+ },
+ {
+  "id": "M-1162",
+  "v": "no",
+  "why": "Same as M-1156: both claims are sourced (al-Rumayḥī 2/1303 for al-Jalāl's 'until submission'; Majallat al-Manār 18/30 for 1915).",
+  "evidence": [
+   {
+    "text": "فإذا استستلم-كالمنافق والذمي- لم يجز قتاله",
+    "url": "https://shamela.ws/book/769/1305"
+   }
+  ]
+ },
+ {
+  "id": "M-1164",
+  "v": "no",
+  "why": "The page already says the speaker is the quoted author, not Ibn Nujaym ('the author of al-Jāmiʿ al-aṣghar, whom Ibn Nujaym quotes'). Whether «عندي» is the author of al-Jāmiʿ al-aṣghar or of al-Fatāwā al-ṣughrā cannot be settled from «وقال قبله وفي الجامع الأصغر ... وهو الصحيح عندي ... اه». At most write 'the quoted author'.",
+  "evidence": [
+   {
+    "text": "وقال قبله وفي الجامع الأصغر ... وقال بعضهم يكفر وهو الصحيح عندي لأنه استخف بدينه اه",
+    "url": "https://shamela.ws/book/12227/1706"
+   }
+  ]
+ },
+ {
+  "id": "M-1169",
+  "v": "revise",
+  "why": "The premise is wrong: al-Manār 2/169-174 does have explicit ʿAbduh markers («ورده الأستاذ الإمام», «قال الأستاذ الإمام», «وهاك ما قاله الأستاذ الإمام»). The conclusion still holds, as in M-0429: the ban wording is unmarked running text (Riḍā's write-up), and ʿAbduh's marked words say 'not obligatory'. For al-Sarakhsī's 'superseded stage', cite al-Mabsūṭ 10/2 as note 85 does.",
+  "fix": "Row 15: 'As a ban: Tafsīr al-Manār 2/168 (Riḍā's write-up of ʿAbduh's lessons, unmarked); ʿAbduh's marked words (2/173-174) say God does not impose fighting where the call is unobstructed.' Add 'al-Mabsūṭ 10/2' after 'a superseded stage (al-Sarakhsī'.",
+  "evidence": [
+   {
+    "text": "وهاك ما قاله الأستاذ الإمام",
+    "url": "https://shamela.ws/book/12304/573"
+   },
+   {
+    "text": "فالله تعالى لا يفرض علينا القتال",
+    "url": "https://shamela.ws/book/12304/574"
+   }
+  ]
+ },
+ {
+  "id": "M-1170",
+  "v": "revise",
+  "why": "Same item as M-1169 (I5130 is that row's citation); same fix.",
+  "fix": "As M-1169.",
+  "evidence": []
+ },
+ {
+  "id": "M-1173",
+  "v": "ok",
+  "why": "Verified: Kashf no. 1362 reads «وهو من كلام إبراهيم بن عيلة». Say Ibn Ḥajar's attribution is read via al-ʿAjlūnī, and note the spelling (Ibn Abī ʿAbla in the rijāl books).",
+  "evidence": [
+   {
+    "text": "قال الحافظ ابن حجر في تسديد القوس: هو مشهور على الألسنة وهو من كلام إبراهيم بن عيلة، انتهى",
+    "url": "https://shamela.ws/book/9576/503"
+   }
+  ]
+ },
+ {
+  "id": "M-1174",
+  "v": "ok",
+  "why": "Verified: «هذا ما يظهر لنا في معنى الآية، والله أعلم» closes his whole three-type reading on 3/27, while the date is given with «فالظاهر» on 3/26. Cite «فالظاهر» for the date, and quote the 3/27 phrase in full as his closing on the reading.",
+  "evidence": [
+   {
+    "text": "كما نسخ حديث «أمرت أن أقاتل الناس» ، هذا ما يظهر لنا في معنى الآية، والله أعلم. ولأهل العلم قبلنا فيها قولان",
+    "url": "https://shamela.ws/book/9776/1283"
+   }
+  ]
+ },
+ {
+  "id": "M-1180",
+  "v": "ok",
+  "why": "Accept: say that both quotes are taken from al-Fāyiz's 2010 forum post (modern, rule 5) and that the books were not read. The page already says 'summarised by al-Fāyiz'.",
+  "evidence": []
+ },
+ {
+  "id": "M-1182",
+  "v": "ok",
+  "why": "Same as M-1174 (I5225 is the same claim); same fix. The item metadata 'al-Ḍaḥḥāk' is wrong; the speaker is Ibn ʿĀshūr.",
+  "evidence": [
+   {
+    "text": "هذا ما يظهر لنا في معنى الآية",
+    "url": "https://shamela.ws/book/9776/1283"
+   }
+  ]
+ },
+ {
+  "id": "M-1191",
+  "v": "ok",
+  "why": "Verified: «وسبب الجهاد عندنا كونهم حربا علينا وعند الشافعي هو كفرهم كذا في النهاية». The glossary should credit it to al-Nihāya, quoted by Ibn Nujaym.",
+  "evidence": [
+   {
+    "text": "وسبب الجهاد عندنا كونهم حربا علينا وعند الشافعي هو كفرهم كذا في النهاية",
+    "url": "https://shamela.ws/book/12227/1648"
+   }
+  ]
+ },
+ {
+  "id": "M-1196",
+  "v": "ok",
+  "why": "Verified in Fatḥ 13/8: «قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا». Credit the gloss to al-Khaṭṭābī via Ibn Ḥajar.",
+  "evidence": [
+   {
+    "text": "قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا، من قولهم باح بالشيء",
+    "url": "https://shamela.ws/book/1673/7439"
+   }
+  ]
+ },
+ {
+  "id": "M-0010",
+  "v": "no",
+  "why": "Already on the page: note 4 continues 'In practice every school lets a muqallid relay his school's rulings' with the Mawsūʿa's «فتيا مجازا», and note 6 adds al-Nawawī, al-Majmūʿ 1/44.",
+  "evidence": []
+ },
+ {
+  "id": "M-0015",
+  "v": "revise",
+  "why": "Right on both counts. Rule 1: 'the consensus of the schools' is unsourced, so state what the earlier sentence shows ('every school applies them'). The Council statement's date relative to al-Hilālī (Nov 2018) is not shown, and arabi21.com is blocked here.",
+  "fix": "'... here set aside a definitive text that every school applies.' And: 'Al-Azhar's Council of Senior Scholars condemned the call for equal inheritance, without naming him, ...' (drop 'had' unless a date for the statement is added).",
+  "evidence": []
+ },
+ {
+  "id": "M-0020",
+  "v": "ok",
+  "why": "Accept as context. The quote is exact; adding that it concludes a conditional, with Darrāz's footnote that Arabic alone does not make a mujtahid, is fair and honest.",
+  "evidence": [
+   {
+    "text": "al-Muwāfaqāt 5/52-53",
+    "url": "https://shamela.ws/book/11435/2344"
+   }
+  ]
+ },
+ {
+  "id": "M-0025",
+  "v": "ok",
+  "why": "Correct attribution. Add the Arabic «ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه» with its link (rule 7), and note that the context is inkār.",
+  "evidence": [
+   {
+    "text": "Sharḥ Muslim 2/23",
+    "url": "https://shamela.ws/book/1711/267"
+   }
+  ]
+ },
+ {
+  "id": "M-0031",
+  "v": "ok",
+  "why": "Accept: say Mukhtar Odah rejected the fatwa itself («لا يوجد لها سند شرعي»), not just the label. Al Jazeera is not reachable from here to re-check.",
+  "evidence": []
+ },
+ {
+  "id": "M-0032",
+  "v": "ok",
+  "why": "Accept: the letter's own translation keeps 'except by right', so the contradiction is between its 'any soul' gloss and its own quotations, not between it and the verses. That is a more precise charge.",
+  "evidence": []
+ },
+ {
+  "id": "M-0036",
+  "v": "ok",
+  "why": "Verified: Ibn Qudāma's 'once a year' continues «إلا من عذر» (weakness, reinforcements, hope of conversion, other benefit) and allows truce, citing Ḥudaybiya's ten years. Rule 9: keep it.",
+  "evidence": [
+   {
+    "text": "وأقل ما يفعل مرة في كل عام ... إلا من عذر ... أو يعلم من عدوه حسن الرأي في الإسلام ... فيجوز تركه بهدنة فإن النبي صلى الله عليه وسلم قد صالح قريشا عشر سنين",
+    "url": "https://shamela.ws/book/8463/4112"
+   }
+  ]
+ },
+ {
+  "id": "M-0042",
+  "v": "ok",
+  "why": "Verified: Ibn Bāz's sentence goes on «أو يؤدي الجزية إن كان من أهلها». Restore the clause. Rule 1: it is Ibn Bāz's statement of the known view.",
+  "evidence": [
+   {
+    "text": "حتى يدخل في دين الله، أو يؤدي الجزية إن كان من أهلها كما تقدم. وهذا هو المعروف في كلام أهل العلم",
+    "url": "https://shamela.ws/book/21537/1158"
+   }
+  ]
+ },
+ {
+  "id": "M-0043",
+  "v": "revise",
+  "why": "The committee's endorsement is real and should be kept (rule 9). But it answers a hypothetical question («لو قال قائل: هل تمكن الهدنة ... أو يكون بينهم عقد صلح»), and the text has no 'lasting'.",
+  "fix": "'... fatwa 17300, 12/296: asked whether a truce or peace treaty to spare blood is possible, the committee says it «لكان قولا متجها ... والقصد إليه قصدا نبيلا» ('would be a sound view ... and a noble aim'), but only «عند عدم إمكان أخذ الجزية» ('when taking the jizya is not possible').'",
+  "evidence": [
+   {
+    "text": "رابعا: لو قال قائل: هل تمكن الهدنة بين هؤلاء أو يكون",
+    "url": "https://shamela.ws/book/8381/8967"
+   },
+   {
+    "text": "بينهم عقد صلح؛ حقنا للدماء ... لو قيل ذلك لكان قولا متجها ... والقصد إليه قصدا نبيلا ... لكن يكون ذلك عند عدم إمكان أخذ الجزية",
+    "url": "https://shamela.ws/book/8381/8968"
+   }
+  ]
+ }
+]

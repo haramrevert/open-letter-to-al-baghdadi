@@ -1,0 +1,102 @@
+{
+ "note": {
+  "id": "aud-f1-fard-kifaya",
+  "cat": "context",
+  "severity": 2,
+  "section": "s8",
+  "title": "Communal obligation: the schools' label, which in the manuals means the yearly campaign",
+  "en": [
+   "Imam Shafi’i, the other three imams, and indeed all the scholars see that jihad is a communal obligation (fard kifayah) and not an individual obligation (fard ayn)"
+  ],
+  "ar": [
+   "أن الجهاد فرض كفاية وليس فرض عين"
+  ],
+  "body": "<p><b>The schools' label, but in the manuals the communal obligation is the yearly offensive campaign, and it turns individual in three cases the letter leaves out.</b> Al-Qudūrī: <span lang=ar dir=rtl>الجهاد فرض على الكفاية إذا قام به فريق من الناس سقط عن الباقين</span> (\"jihad is a communal obligation: if one group carries it out, the rest are released from it\"), <a class=\"bk\" href=\"https://shamela.ws/book/124336/221\" target=\"_blank\" rel=\"noopener\"><i>Mukhtaṣar</i> p. 231</a>.</p><p>In the same manuals, defence of an attacked land becomes an <i>individual</i> duty of its people. Ibn Qudāma: <span lang=ar dir=rtl>إذا نزل الكفار ببلد، تعين على أهله قتالهم</span> (\"when the unbelievers descend on a land, fighting them becomes an individual duty of its people\"), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4111\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/197</a>. The <i>farḍ kifāya</i> that the letter cites is the yearly campaign of Khalīl and Ibn Qudāma (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4112\" target=\"_blank\" rel=\"noopener\">9/198</a>).</p><p>Ibn Qudāma lists the three cases: when the armies meet, when the unbelievers descend on a land, and <span lang=ar dir=rtl>إذا استنفر الإمام قوما لزمهم النفير معه</span> ('when the imam calls a people out, they must go with him'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4111\" target=\"_blank\" rel=\"noopener\">9/197</a>. 'All the scholars' also overstates: <span lang=ar dir=rtl>والجهاد من فروض الكفايات، في قول عامة أهل العلم. وحكي عن سعيد بن المسيب، أنه من فروض الأعيان</span> ('jihad is one of the communal obligations in the view of the generality of scholars; it is reported from Saʿīd ibn al-Musayyab that it is an individual obligation'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4110\" target=\"_blank\" rel=\"noopener\">9/196</a>. The letter's proof-text, 4:95, is the one Ibn Qudāma uses.</p><p>Defence can still be communal for Muslims outside the attacked land, so the two claims are not strictly contradictory. But the letter's own label points to the offensive duty it denies.</p><p>The Ḥanafī fatwā-view names the content of the communal duty: <span lang=ar dir=rtl>وَلَيْسَ بِتَطَوُّعٍ أَصْلًا هُوَ الصَّحِيحُ فَيَجِبُ عَلَى الْإِمَامِ أَنْ يَبْعَثَ سَرِيَّةً إلَى دَارِ الْحَرْبِ كُلَّ سَنَةٍ مَرَّةً أَوْ مَرَّتَيْنِ</span> ('it is not voluntary at all; this is the correct view. So the imam must send a raiding party into dār al-ḥarb once or twice every year'), with the condition that he is a match for them, Ibn ʿĀbidīn, <a class=\"bk\" href=\"https://shamela.ws/book/21613/2253\" target=\"_blank\" rel=\"noopener\"><i>Radd al-muḥtār</i> 4/122</a>. Al-Shirbīnī applies the duty to unbelievers <span lang=ar dir=rtl>غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ</span> ('not aiming at any of the Muslims' lands'), <a class=\"bk\" href=\"https://shamela.ws/book/11444/2736\" target=\"_blank\" rel=\"noopener\"><i>Mughnī al-muḥtāj</i> 6/8</a>.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar p. 231 (shamela.ws/book/124336/221)",
+   "Ibn Qudāma, al-Mughnī 9/197–198 (shamela.ws/book/8463/4111)",
+   "Ibn ʿĀbidīn, Radd al-muḥtār 4/122 (shamela.ws/book/21613/2253)",
+   "al-Shirbīnī, Mughnī al-muḥtāj 6/8 (shamela.ws/book/11444/2736)",
+   "Ibn Qudāma, al-Mughnī 9/196 (OpenITI Shamela0008463)"
+  ],
+  "report": "Audit A, Finding 1 ('A tension in the letter'); §4 #21",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Both versions use the schools' term farḍ kifāya with 4:95, the manuals' own proof-text; neither gives the individual cases or the yearly raid the term names.",
+  "verdict_line": "Label correct in both versions; its content is the yearly campaign",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-185",
+   "approved_version": "C-185",
+   "apply_text": "· severity 2 · other · note 85 (aud-f1-fard-kifaya), first paragraph  \n*Items: I1862*\n\n- **Problem:** The next sentence of al-Qudūrī on the same page answers the letter's §8b directly: «وقتال الكفار واجب وإن لم يبدؤونا» ('fighting the unbelievers is obligatory even if they do not start it'), Mukhtaṣar p. 231 (https://shamela.ws/book/124336/221). Not used.\n- **Now:** (\"jihad is a communal obligation: if one group carries it out, the rest are released from it\"), Mukhtaṣar p. 231.\n- **Proposed:** (\"jihad is a communal obligation: if one group carries it out, the rest are released from it\"), and he goes on: وقتال الكفار واجب وإن لم يبدؤونا (\"fighting the unbelievers is obligatory even if they do not start it\"), Mukhtaṣar p. 231.",
+   "original_proposal": "**C-185** · severity 2 · other · note 85 (aud-f1-fard-kifaya), first paragraph  \n*Items: I1862*\n\n- **Problem:** The next sentence of al-Qudūrī on the same page answers the letter's §8b directly: «وقتال الكفار واجب وإن لم يبدؤونا» ('fighting the unbelievers is obligatory even if they do not start it'), Mukhtaṣar p. 231 (https://shamela.ws/book/124336/221). Not used.\n- **Now:** (\"jihad is a communal obligation: if one group carries it out, the rest are released from it\"), Mukhtaṣar p. 231.\n- **Proposed:** (\"jihad is a communal obligation: if one group carries it out, the rest are released from it\"), and he goes on: وقتال الكفار واجب وإن لم يبدؤونا (\"fighting the unbelievers is obligatory even if they do not start it\"), Mukhtaṣar p. 231.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-186",
+   "approved_version": "C-186",
+   "apply_text": "· severity 1 · link · note 85 (aud-f1-fard-kifaya), second paragraph and sources  \n*Items: I1865*\n\n- **Problem:** 'Khalīl' is named for the yearly campaign but this note cites no Mukhtaṣar Khalīl page. The page exists and is already cited in the sister note aud-f1-defensive-schools: «الجهاد في أهم جهة كل سنة» (Mukhtaṣar Khalīl 1/405, https://shamela.ws/book/14605/296). So add the citation rather than drop the name.\n- **Now:** The farḍ kifāya that the letter cites is the yearly campaign of Khalīl and Ibn Qudāma (9/198).\n- **Proposed:** The farḍ kifāya that the letter cites is the yearly campaign of Khalīl (الجهاد في أهم جهة كل سنة, 'jihad on the most important front, every year', Mukhtaṣar 1/405) and Ibn Qudāma (9/198). Add source: Khalīl, al-Mukhtaṣar 1/405 (shamela.ws/book/14605/296).",
+   "original_proposal": "**C-186** · severity 1 · link · note 85 (aud-f1-fard-kifaya), second paragraph and sources  \n*Items: I1865*\n\n- **Problem:** 'Khalīl' is named for the yearly campaign but this note cites no Mukhtaṣar Khalīl page. The page exists and is already cited in the sister note aud-f1-defensive-schools: «الجهاد في أهم جهة كل سنة» (Mukhtaṣar Khalīl 1/405, https://shamela.ws/book/14605/296). So add the citation rather than drop the name.\n- **Now:** The farḍ kifāya that the letter cites is the yearly campaign of Khalīl and Ibn Qudāma (9/198).\n- **Proposed:** The farḍ kifāya that the letter cites is the yearly campaign of Khalīl (الجهاد في أهم جهة كل سنة, 'jihad on the most important front, every year', Mukhtaṣar 1/405) and Ibn Qudāma (9/198). Add source: Khalīl, al-Mukhtaṣar 1/405 (shamela.ws/book/14605/296).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-187",
+   "approved_version": "C-187.r1",
+   "apply_text": "(after '(9/198)' add:) , which may be put off only for a reason of the Muslims' interest («إلا من عذر ... ونحو ذلك مما يرى المصلحة معه في ترك القتال»): weakness in numbers or arms, waiting for reinforcements, an impassable road, or the hope that the enemy will accept Islam if fighting is delayed; it may be left by a truce («فيجوز تركه بهدنة»), but Ibn Qudama allows a truce only for the Muslims' interest and for a fixed term, never open-ended, 'because it leads to abandoning jihad altogether' (9/297; see note 16). And «وإن دعت الحاجة إلى القتال في عام أكثر من مرة وجب ذلك» ('if need calls for fighting more than once a year, that is obligatory').",
+   "original_proposal": "**C-187** · severity 2 · symmetry · note 85 (aud-f1-fard-kifaya), second paragraph  \n*Items: I1865*\n\n- **Problem:** Ibn Qudāma's yearly-campaign rule (al-Mughnī 9/198, https://shamela.ws/book/8463/4112) has broad exceptions in the same sentence: «إلا من عذر، مثل أن يكون بالمسلمين ضعف ... أو يعلم من عدوه حسن الرأي في الإسلام، فيطمع في إسلامهم إن أخر قتالهم ... فيجوز تركه بهدنة». The note reports the Ḥanafī 'match' condition but not these.\n- **Now:** The farḍ kifāya that the letter cites is the yearly campaign of Khalīl and Ibn Qudāma (9/198).\n- **Proposed:** (after '(9/198)' add:) , which may be left for a valid reason, including weakness, a truce, or the hope that the enemy will accept Islam if the fighting is delayed (إلا من عذر ... فيجوز تركه بهدنة).",
+   "evidence": [
+    {
+     "text": "al-Mughni 9/198: «إلا من عذر، مثل أن يكون بالمسلمين ضعف ... ونحو ذلك مما يرى المصلحة معه في ترك القتال، فيجوز تركه بهدنة ... وإن دعت الحاجة إلى القتال في عام أكثر من مرة وجب ذلك»",
+     "url": "https://shamela.ws/book/8463/4112"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-188",
+   "approved_version": "C-188",
+   "apply_text": "· severity 2 · speaker · note 85 (aud-f1-fard-kifaya), last paragraph  \n*Items: I1874*\n\n- **Problem:** The quoted words are not Ibn ʿĀbidīn's: he writes «قال في الدر المنتقى ...» and the passage ends «قهستاني عن الزاهدي. اهـ» (Radd al-muḥtār 4/122, https://shamela.ws/book/21613/2253). Ibn ʿĀbidīn does not dissent. 'Fatwā-view' is not on the page; the page says «هو الصحيح». The condition is in the same passage: «وهذا إذا غلب على ظنه أنه يكافئهم وإلا فلا يباح قتالهم».\n- **Now:** The Ḥanafī fatwā-view names the content of the communal duty: ... with the condition that he is a match for them, Ibn ʿĀbidīn, Radd al-muḥtār 4/122.\n- **Proposed:** The Ḥanafī view marked as correct names the content of the communal duty: ... on condition that he thinks he is a match for them, وإلا فلا يباح قتالهم ('otherwise fighting them is not permitted'): al-Durr al-muntaqā (citing al-Quhistānī from al-Zāhidī), quoted by Ibn ʿĀbidīn, Radd al-muḥtār 4/122.",
+   "original_proposal": "**C-188** · severity 2 · speaker · note 85 (aud-f1-fard-kifaya), last paragraph  \n*Items: I1874*\n\n- **Problem:** The quoted words are not Ibn ʿĀbidīn's: he writes «قال في الدر المنتقى ...» and the passage ends «قهستاني عن الزاهدي. اهـ» (Radd al-muḥtār 4/122, https://shamela.ws/book/21613/2253). Ibn ʿĀbidīn does not dissent. 'Fatwā-view' is not on the page; the page says «هو الصحيح». The condition is in the same passage: «وهذا إذا غلب على ظنه أنه يكافئهم وإلا فلا يباح قتالهم».\n- **Now:** The Ḥanafī fatwā-view names the content of the communal duty: ... with the condition that he is a match for them, Ibn ʿĀbidīn, Radd al-muḥtār 4/122.\n- **Proposed:** The Ḥanafī view marked as correct names the content of the communal duty: ... on condition that he thinks he is a match for them, وإلا فلا يباح قتالهم ('otherwise fighting them is not permitted'): al-Durr al-muntaqā (citing al-Quhistānī from al-Zāhidī), quoted by Ibn ʿĀbidīn, Radd al-muḥtār 4/122.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-189",
+   "approved_version": "C-189",
+   "apply_text": "· severity 2 · other · note 85 (aud-f1-fard-kifaya), last paragraph  \n*Items: I1875*\n\n- **Problem:** On the same page al-Shirbīnī reports a consensus that fighting unbelievers settled in their own lands is a communal obligation: «ففرض كفاية كما دل عليه سير الخلفاء الراشدين، وحكى القاضي عبد الوهاب فيه الإجماع» (Mughnī al-muḥtāj 6/8, https://shamela.ws/book/11444/2736). A direct answer to the letter's 'all the scholars'.\n- **Now:** Al-Shirbīnī applies the duty to unbelievers غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ ('not aiming at any of the Muslims' lands'), Mughnī al-muḥtāj 6/8.\n- **Proposed:** Al-Shirbīnī applies the duty to unbelievers غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ ('not aiming at any of the Muslims' lands'), and reports that al-Qāḍī ʿAbd al-Wahhāb claimed consensus on it (وحكى القاضي عبد الوهاب فيه الإجماع), Mughnī al-muḥtāj 6/8.",
+   "original_proposal": "**C-189** · severity 2 · other · note 85 (aud-f1-fard-kifaya), last paragraph  \n*Items: I1875*\n\n- **Problem:** On the same page al-Shirbīnī reports a consensus that fighting unbelievers settled in their own lands is a communal obligation: «ففرض كفاية كما دل عليه سير الخلفاء الراشدين، وحكى القاضي عبد الوهاب فيه الإجماع» (Mughnī al-muḥtāj 6/8, https://shamela.ws/book/11444/2736). A direct answer to the letter's 'all the scholars'.\n- **Now:** Al-Shirbīnī applies the duty to unbelievers غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ ('not aiming at any of the Muslims' lands'), Mughnī al-muḥtāj 6/8.\n- **Proposed:** Al-Shirbīnī applies the duty to unbelievers غَيْرَ قَاصِدِينَ شَيْئًا مِنْ بِلَادِ الْمُسْلِمِينَ ('not aiming at any of the Muslims' lands'), and reports that al-Qāḍī ʿAbd al-Wahhāb claimed consensus on it (وحكى القاضي عبد الوهاب فيه الإجماع), Mughnī al-muḥtāj 6/8.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0437",
+   "approved_version": "M-0437",
+   "apply_text": "Quote drops «ودفعهم» at the end without marking.",
+   "original_proposal": "**M-0437** (I1864, other): Quote drops «ودفعهم» at the end without marking.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0438",
+   "approved_version": "M-0438",
+   "apply_text": "al-Qudūrī words defence more widely: «وإن هجم العدو على بلد وجب على جميع المسلمين الدفع» (p. 231). The note's 'Defence can still be communal for Muslims outside the attacked land' holds for Ibn Qudāma but not on al-Qudūrī's wording.",
+   "original_proposal": "**M-0438** (I1872, consistency): al-Qudūrī words defence more widely: «وإن هجم العدو على بلد وجب على جميع المسلمين الدفع» (p. 231). The note's 'Defence can still be communal for Muslims outside the attacked land' holds for Ibn Qudāma but not on al-Qudūrī's wording.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0439",
+   "approved_version": "M-0439",
+   "apply_text": "Sources line cites OpenITI; Shamela page exists.",
+   "original_proposal": "**M-0439** (I1880, link): Sources line cites OpenITI; Shamela page exists.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

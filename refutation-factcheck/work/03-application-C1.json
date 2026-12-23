@@ -1,0 +1,2726 @@
+[
+ {
+  "id": "I1797",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Body is internally inconsistent: first sentence calls «حرام بالاتفاق» 'a consensus claim', later the same note argues via al-Kafawī that اتفاق is the weaker word ('agreement of most'). Title and verdict basis also say 'scholarly agreement'. The two framings should be reconciled.",
+    "proposed_change": "Replace 'The Arabic makes a consensus claim the English leaves out.' with 'The Arabic claims scholarly agreement, which the English leaves out.'"
+   }
+  ]
+ },
+ {
+  "id": "I1798",
+  "ok": true
+ },
+ {
+  "id": "I1799",
+  "ok": true
+ },
+ {
+  "id": "I1800",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "al-Kafawī's ijmāʿ/ittifāq split (al-Kulliyyāt p. 42, https://shamela.ws/book/7037/28) is one technical usage. On the same page al-Kafawī gives the lexical sense of إجماع as plain الاتفاق («أجمع القوم على كذا: إذا اتفقوا»). Jurists commonly state consensus with اتفقوا: Ibn Ḥazm's whole Marātib al-ijmāʿ is written that way, and he hedges explicitly when it is not ijmāʿ: «واتفقوا فيما نعلم ... ولا نقطع على أنه إجماع» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). So the reading of بالاتفاق as 'by consensus' is at least as natural as 'by most'.",
+    "proposed_change": "Replace 'The word chosen is the modest one. Al-Kafawī: ...' with 'The word may be the modest one. Al-Kafawī: ... (al-Kulliyyāt p. 42). But the usage is not fixed: on the same page al-Kafawī gives the lexical sense of إجماع as plain اتفاق, and Ibn Ḥazm states his consensus claims with اتفقوا, adding «ولا نقطع على أنه إجماع» where he is unsure (Marātib al-ijmāʿ p. 114). Read either way, the claim is unsupported.'"
+   }
+  ]
+ },
+ {
+  "id": "I1801",
+  "ok": true
+ },
+ {
+  "id": "I1802",
+  "ok": true
+ },
+ {
+  "id": "I1803",
+  "ok": true
+ },
+ {
+  "id": "I1804",
+  "ok": true
+ },
+ {
+  "id": "I1805",
+  "ok": true
+ },
+ {
+  "id": "I1806",
+  "ok": true
+ },
+ {
+  "id": "I1807",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Factual claim about the kidnappings has no source.",
+    "proposed_change": "Add a news source for the kidnappings (to be chosen and checked by the person on a PC)."
+   }
+  ]
+ },
+ {
+  "id": "I1808",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn Masʿūd himself later had Ibn al-Nawwāḥa beheaded once he was no longer an envoy: «لولا أنك رسول لضربت عنقك، فأنت اليوم لست برسول» (Abū Dāwūd no. 2762, https://shamela.ws/book/1726/3789; al-Albānī: ṣaḥīḥ). This supports the note's 'on his mission' limit and is worth citing.",
+    "proposed_change": "After 'does not by itself reach them' add: '(the immunity lasts only while the envoy is an envoy: Ibn Masʿūd later had Ibn al-Nawwāḥa beheaded, «فأنت اليوم لست برسول», Abū Dāwūd no. 2762)'."
+   }
+  ]
+ },
+ {
+  "id": "I1809",
+  "ok": true
+ },
+ {
+  "id": "I1810",
+  "ok": true
+ },
+ {
+  "id": "I1811",
+  "ok": true
+ },
+ {
+  "id": "I1812",
+  "ok": true
+ },
+ {
+  "id": "I1813",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The Mawsūʿa page (37/179, https://shamela.ws/book/11430/23896) reports al-Rūyānī's تفصيل and then says «إلا أن المعتمد عند الشافعية الأول» (the school's relied-upon view is that the envoy is safe). The note calls it 'a single Shāfiʿī dissent' without saying the school rejects it. Speaker: the Mawsūʿa cites Rawḍat al-ṭālibīn 10/251, 299 (al-Nawawī reporting al-Rūyānī).",
+    "proposed_change": "After 'for an envoy who brings threats' add: ', which the Shāfiʿī school's relied-upon view rejects'."
+   }
+  ]
+ },
+ {
+  "id": "I1814",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "Missing point that cuts harder against «حرام بالاتفاق»: the same Mawsūʿa page treats an envoy without protection 'like a captive' (يتخير الإمام فيه بين الخصال الأربع كأسير), and the classical captive rule lets the imam choose among killing, enslaving, ransom or release; Ibn Ḥazm lists the fate of captives under disagreement, not agreement: «واختلفوا في قتلهم وفدائهم واطلاقهم» (Marātib al-ijmāʿ p. 114, https://shamela.ws/book/12446/109). So for kidnapped Westerners held as captives there is no agreement that killing them is forbidden.",
+    "proposed_change": "Add at the end: 'Treated as captives rather than envoys, they fall under a rule that is disputed, not agreed: Ibn Ḥazm lists the killing, ransom or release of captives as a matter of disagreement («واختلفوا في قتلهم وفدائهم واطلاقهم», Marātib al-ijmāʿ p. 114).'"
+   }
+  ]
+ },
+ {
+  "id": "I1815",
+  "ok": true
+ },
+ {
+  "id": "I1816",
+  "ok": true
+ },
+ {
+  "id": "I1817",
+  "ok": true
+ },
+ {
+  "id": "I1818",
+  "ok": true
+ },
+ {
+  "id": "I1819",
+  "ok": true
+ },
+ {
+  "id": "I1820",
+  "ok": true
+ },
+ {
+  "id": "I1821",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The Maymaniyya reference 1/396 is linked to the Risāla page (book/25794/2791), which shows 6/306, not 1/396. Agent 2 confirmed 1/396 only in OpenITI.",
+    "proposed_change": "Write '1/396 (Maymaniyya; OpenITI page marker, no Shamela page)' and do not link the Risāla page for it."
+   }
+  ]
+ },
+ {
+  "id": "I1822",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Editor also points to a sound chain at no. 3642 («وتقدم بإسناد صحيح برقم (٣٦٤٢)»), https://shamela.ws/book/25794/2791.",
+    "proposed_change": "Append: ', and he points to a sound chain at no. 3642'."
+   }
+  ]
+ },
+ {
+  "id": "I1823",
+  "ok": true
+ },
+ {
+  "id": "I1824",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI Maymaniyya): «ارحموا ترحموا» is at 2/165 (and 2/219); 2/160 holds the companion report «الراحمون يرحمهم الرحمن». So the letter's fn 64 is off by five pages as well as being in another edition. Not re-read by me (OpenITI only).",
+    "proposed_change": "Add: 'and even in that edition the wording it quotes is at 2/165, not 2/160.' (after the person checks OpenITI)."
+   }
+  ]
+ },
+ {
+  "id": "I1825",
+  "ok": true
+ },
+ {
+  "id": "I1826",
+  "ok": true
+ },
+ {
+  "id": "I1827",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Verdict says 'the letter's list of names comes from a 1949 printing of an abridgement attributed to Ibn Taymiyya'. No note in s8 (C1) supports a '1949 printing'; the relevant note (ef-origin-defensive) says 'The list of names is Ibn Taymiyya's, in his signed fatwas' (Majmūʿ 20/101-102) and only adds that the same split is in the attributed Qāʿida mukhtaṣara. Verdict and note disagree on the origin.",
+    "proposed_change": "Replace 'the letter's list of names comes from a 1949 printing of an abridgement attributed to Ibn Taymiyya' with 'the letter's list of names is Ibn Taymiyya's (Majmūʿ al-fatāwā 20/101-102, also in the Qāʿida mukhtaṣara attributed to him), where it concerns whom one may kill, not whether one may attack'."
+   },
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "'The attack-first view the letter gives to Abū Ḥanīfa' is ambiguous: it reads as 'Muslims attack first', the opposite of what is meant (al-Thawrī: fighting not obligatory unless the enemy starts).",
+    "proposed_change": "Replace 'The attack-first view' with 'The view that fighting waits until the enemy attacks'."
+   },
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'false against their schools' manuals' is stronger than note ef-origin-defensive allows: Ibn Taymiyya himself writes that for Abū Ḥanīfa «من لا حراب فيه لا يقاتل», with Mālik and Aḥmad in one view (Majmūʿ 20/101). The letter's claim misreads a real classical statement rather than inventing one.",
+    "proposed_change": "Replace 'is false against their schools' manuals' with 'misreads a classical statement about whom to fight (those capable of war, not those who attacked first) and is false against their schools' manuals'."
+   }
+  ]
+ },
+ {
+  "id": "I1828",
+  "ok": true
+ },
+ {
+  "id": "I1829",
+  "ok": true
+ },
+ {
+  "id": "I1830",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'fight only those who fight you' is in quotation marks as the letter's words but is a paraphrase. Letter: 'to fight those who fight them, not to fight anyone who does not fight them'.",
+    "proposed_change": "Replace '\"fight only those who fight you\"' with '\"to fight those who fight them, not to fight anyone who does not fight them\"'."
+   }
+  ]
+ },
+ {
+  "id": "I1831",
+  "ok": true
+ },
+ {
+  "id": "I1832",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The letter grounds the §8b rule on 22:39-40, not 2:190 (2:190 is quoted in §8 intro). The link is the refutation's reading.",
+    "proposed_change": "Replace 'The letter turns 2:190 into a standing rule' with 'The letter quotes 2:190 and then states as a standing rule'."
+   }
+  ]
+ },
+ {
+  "id": "I1833",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 3,
+    "finding": "'The tafsīr gives the verse two readings, and neither is this one' is wrong for the first reading. al-Ṭabarī's first camp says exactly that the verse commanded fighting those who fight and refraining from those who refrain: «أمر فيها المسلمون بقتال من قاتلهم من المشركين، والكف عمن كف عنهم، ثم نسخت ب\"براءة\"»; al-Rabīʿ: «كان رسول الله ﷺ يقاتل من يقاتله، ويكف عمن كف عنه، حتى نزلت براءة» (3/561-562, https://shamela.ws/book/43/1696, /1697). That reading IS the letter's rule, but as a stage that was abrogated.",
+    "proposed_change": "Replace 'The tafsīr gives the verse two readings, and neither is this one.' with 'The tafsīr gives the verse two readings. One is the letter's rule, but as an early stage later abrogated; the other keeps the verse in force but makes it about non-combatants. Neither makes it a standing rule.' Also replace 'Neither reading gives \"only those who attacked first\".' with 'Neither reading gives \"only those who attacked first\" as the rule in force.'"
+   }
+  ]
+ },
+ {
+  "id": "I1834",
+  "ok": true
+ },
+ {
+  "id": "I1835",
+  "ok": true
+ },
+ {
+  "id": "I1836",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "'women, children and monks' is inside ʿUmar b. ʿAbd al-ʿAzīz's report («أي: لا تقاتل من لا يقاتلك، يعني: النساء والصبيان والرهبان», no. 3095), not al-Ṭabarī's own specification. al-Ṭabarī's own words: «دون من لم يكن منه قتال من نسائهم وذراريهم» (3/563, https://shamela.ws/book/43/1698). The other report from ʿUmar (no. 3091) adds «ومن لم ينصب لك الحرب منهم», which is broader and closer to the letter.",
+    "proposed_change": "Replace 'and specifies it as women, children and monks (3/563)' with 'which ʿUmar's report explains as women, children and monks; in another report he adds «ومن لم ينصب لك الحرب منهم» (\"and those of them who have not set up war against you\"); al-Ṭabarī's own gloss is \"their women and children\" (3/562-563)'."
+   }
+  ]
+ },
+ {
+  "id": "I1837",
+  "ok": true
+ },
+ {
+  "id": "I1838",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The quote «حتى ينيبوا إلى طاعتي...» is al-Ṭabarī 3/563 (https://shamela.ws/book/43/1698); the next citation '(1/107)' belongs to al-Naḥḥās. In the body this is right; make sure the link sits after the Ṭabarī words.",
+    "proposed_change": "After the Ṭabarī quote add '(3/563)'."
+   }
+  ]
+ },
+ {
+  "id": "I1839",
+  "ok": true
+ },
+ {
+  "id": "I1840",
+  "ok": true
+ },
+ {
+  "id": "I1841",
+  "ok": true
+ },
+ {
+  "id": "I1842",
+  "ok": true
+ },
+ {
+  "id": "I1843",
+  "ok": true
+ },
+ {
+  "id": "I1844",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 3,
+    "finding": "'none of them makes it a ban' is contradicted by the note's own evidence: Mujāhid's gloss is in prohibitive form, «لا تقاتلوا إلا من قاتلكم» (do not fight except whoever fights you), al-Ṭabarī 3/574 (https://shamela.ws/book/43/1710), and the abrogation camp describes a command to refrain («والكف عمن كف عنهم»). Note cmp-s8-fitna translates the same Mujāhid words as 'do not fight except whoever fights you' and presents them as 'early support the letter could have cited'. Also, Mujāhid on 2:190 itself reads it as a general order to fight the unbelievers («أمروا بقتال الكفار», al-Ṭabarī 3/562 no. 3092), so his 2:193 gloss concerns those who have desisted, not a general rule.",
+    "proposed_change": "Replace 'The rule has early holders, as a minority, and none of them makes it a ban.' with 'The rule has early holders, as a minority. Al-Thawrī makes it a limit on obligation, not a ban; Mujāhid words his gloss of 2:193 as a ban, but on 2:190 he reads the verse as a general order to fight the unbelievers (al-Ṭabarī 3/562).' and replace 'The step from \"not obligatory\" to \"not allowed\" is ʿAbduh's' with 'The step to \"not allowed\" as the standing rule is ʿAbduh's'. Translate Mujāhid the same way in both notes: 'do not fight except whoever fights you'."
+   }
+  ]
+ },
+ {
+  "id": "I1845",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sharḥ al-Siyar al-kabīr on Shamela 5434 shows ص187 without volume (A2).",
+    "proposed_change": "Replace '1/187' with 'p. 187'."
+   }
+  ]
+ },
+ {
+  "id": "I1846",
+  "ok": true
+ },
+ {
+  "id": "I1847",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The 2/168 gloss «ولا تعتدوا بالقتال فتبدءوهم» is not tagged as ʿAbduh's; it is Riḍā's write-up (A2).",
+    "proposed_change": "Replace \"is ʿAbduh's (al-Manār 2/168-173)\" with \"is al-Manār's (ʿAbduh and Riḍā, 2/168-173)\"."
+   }
+  ]
+ },
+ {
+  "id": "I1848",
+  "ok": true
+ },
+ {
+  "id": "I1849",
+  "ok": true
+ },
+ {
+  "id": "I1850",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Replace with page links: https://shamela.ws/book/43/1696 , /1697 , /1698."
+   }
+  ]
+ },
+ {
+  "id": "I1851",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "al-Naḥḥās (al-Nāsikh p. 107, https://shamela.ws/book/13073/62) prefers Ibn ʿAbbās's 'in force' reading, but Ibn ʿAbbās's list of the protected includes «ولا من ألقى إليكم السلم وكف يده» (whoever offers you peace and holds back his hand). That goes beyond non-combatants and is the nearest classical support for the letter; the note's summary 'do not attack the enemy's non-combatants' leaves it out.",
+    "proposed_change": "After 'al-Naḥḥās agrees (1/107)' add: '; his Ibn ʿAbbās report also protects «من ألقى إليكم السلم وكف يده» (\"whoever offers you peace and holds back his hand\"), which is the nearest the tafsīr comes to the letter'. Cite as 'p. 107' (no volume on Shamela)."
+   }
+  ]
+ },
+ {
+  "id": "I1852",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use https://shamela.ws/book/8473/572 and /573."
+   }
+  ]
+ },
+ {
+  "id": "I1853",
+  "ok": true
+ },
+ {
+  "id": "I1854",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link in Sources line.",
+    "proposed_change": "Add https://shamela.ws/book/43/1710."
+   }
+  ]
+ },
+ {
+  "id": "I1855",
+  "ok": true
+ },
+ {
+  "id": "I1856",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown in Sources list (render escapes it); also the «أمر فيها...» quote is on 3/561 (book/43/1696), not 3/562.",
+    "proposed_change": "Render as link; add 3/561 (https://shamela.ws/book/43/1696)."
+   }
+  ]
+ },
+ {
+  "id": "I1857",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as a proper link (build fix)."
+   }
+  ]
+ },
+ {
+  "id": "I1858",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as a proper link (build fix)."
+   }
+  ]
+ },
+ {
+  "id": "I1859",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as a proper link (build fix)."
+   }
+  ]
+ },
+ {
+  "id": "I1860",
+  "ok": true
+ },
+ {
+  "id": "I1861",
+  "ok": true
+ },
+ {
+  "id": "I1862",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "The very next sentence of al-Qudūrī answers the letter's §8b directly: «وقتال الكفار واجب وإن لم يبدؤونا» (fighting the unbelievers is obligatory even if they do not start it), Mukhtaṣar p. 231 (https://shamela.ws/book/124336/221). Not used in this note.",
+    "proposed_change": "After the Qudūrī quote add: 'and he goes on: «وقتال الكفار واجب وإن لم يبدؤونا» (\"fighting the unbelievers is obligatory even if they do not start it\")'."
+   }
+  ]
+ },
+ {
+  "id": "I1863",
+  "ok": true
+ },
+ {
+  "id": "I1864",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Quote drops «ودفعهم» at the end without marking.",
+    "proposed_change": "Write «إذا نزل الكفار ببلد، تعين على أهله قتالهم ودفعهم» or add an ellipsis."
+   }
+  ]
+ },
+ {
+  "id": "I1865",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "'Khalīl' is named as a source for the yearly campaign but no Mukhtaṣar Khalīl page is cited in the note.",
+    "proposed_change": "Either cite Mukhtaṣar Khalīl with page link, or drop 'Khalīl and' and keep Ibn Qudāma."
+   },
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Ibn Qudāma's yearly-campaign rule (9/198, https://shamela.ws/book/8463/4112) has broad exceptions in the same sentence: weakness, waiting for reinforcements, no water or fodder on the route, or «أن يعلم من عدوه حسن الرأي في الإسلام فيطمع في إسلامهم إن أخر قتالهم», and he allows a truce («فيجوز تركه بهدنة»). The note reports the Ḥanafī 'match' condition but not these.",
+    "proposed_change": "After '(9/198)' add: ', which may be left for a valid reason, including a truce or the hope that the enemy will accept Islam if the fighting is delayed'."
+   }
+  ]
+ },
+ {
+  "id": "I1866",
+  "ok": true
+ },
+ {
+  "id": "I1867",
+  "ok": true
+ },
+ {
+  "id": "I1868",
+  "ok": true
+ },
+ {
+  "id": "I1869",
+  "ok": true
+ },
+ {
+  "id": "I1870",
+  "ok": true
+ },
+ {
+  "id": "I1871",
+  "ok": true
+ },
+ {
+  "id": "I1872",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "al-Qudūrī words defence more widely: «وإن هجم العدو على بلد وجب على جميع المسلمين الدفع» (p. 231). The note's 'Defence can still be communal for Muslims outside the attacked land' holds for Ibn Qudāma but not on al-Qudūrī's wording.",
+    "proposed_change": "Add '(in Ibn Qudāma's wording; al-Qudūrī makes it binding on all Muslims)'."
+   }
+  ]
+ },
+ {
+  "id": "I1873",
+  "ok": true
+ },
+ {
+  "id": "I1874",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "The quoted words are not Ibn ʿĀbidīn's: he quotes al-Durr al-muntaqā (al-Ḥaṣkafī), which itself ends «قهستاني عن الزاهدي. اهـ» (Radd al-muḥtār 4/122, https://shamela.ws/book/21613/2253). Ibn ʿĀbidīn does not dissent. 'fatwā-view' is not on the page; the page says «هو الصحيح». The condition is stated in full: «وإلا فلا يباح قتالهم» (otherwise fighting them is not permitted).",
+    "proposed_change": "Replace 'The Ḥanafī fatwā-view names the content of the communal duty:' with 'The Ḥanafī view marked as correct names the content of the communal duty:' and replace 'with the condition that he is a match for them, Ibn ʿĀbidīn, Radd al-muḥtār 4/122' with 'on condition that he thinks he is a match for them, «وإلا فلا يباح قتالهم» (\"otherwise fighting them is not permitted\"): al-Ḥaṣkafī, al-Durr al-muntaqā, quoted by Ibn ʿĀbidīn, Radd al-muḥtār 4/122'."
+   }
+  ]
+ },
+ {
+  "id": "I1875",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "On the same page al-Shirbīnī reports a consensus: «وحكى القاضي عبد الوهاب فيه الإجماع» (Mughnī al-muḥtāj 6/8, https://shamela.ws/book/11444/2736), i.e. that fighting unbelievers settled in their own lands is a communal obligation. Direct answer to the letter's 'all the scholars' claim on the defensive side.",
+    "proposed_change": "Add after the Shirbīnī quote: ', and reports that al-Qāḍī ʿAbd al-Wahhāb claimed consensus on this'."
+   }
+  ]
+ },
+ {
+  "id": "I1876",
+  "ok": true
+ },
+ {
+  "id": "I1877",
+  "ok": true
+ },
+ {
+  "id": "I1878",
+  "ok": true
+ },
+ {
+  "id": "I1879",
+  "ok": true
+ },
+ {
+  "id": "I1880",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line cites OpenITI; Shamela page exists.",
+    "proposed_change": "Use https://shamela.ws/book/8463/4110 (ج9 ص196)."
+   }
+  ]
+ },
+ {
+  "id": "I1881",
+  "ok": true
+ },
+ {
+  "id": "I1882",
+  "ok": true
+ },
+ {
+  "id": "I1883",
+  "ok": true
+ },
+ {
+  "id": "I1884",
+  "ok": true
+ },
+ {
+  "id": "I1885",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Fairness: Ibn Taymiyya does not call war on rebels (bughāt) jihad either; his jihad-against-professed-Muslims is for a «طائفة ممتنعة» refusing manifest laws, which he claims scholars agree must be fought (28/545, https://shamela.ws/book/7289/14136). So the dispute is over who counts as within Islam, not a break with the manuals' rule. Ibn Ḥajar also records the manuals' view: calling the fight against those who leave the imam's obedience 'jihad' is the questioner's belief, «وإن كان الصواب عند غيره خلافه، وأن الذي ورد في الترغيب في الجهاد خاص بقتال الكفار، بخلاف قتال البغاة» (Fatḥ al-Bārī 8/184, https://shamela.ws/book/1673/4531). That passage shows both that the usage existed early and that it was judged wrong.",
+    "proposed_change": "After 'not a \"firmly established principle\"' add: 'Ibn Taymiyya keeps the line for rebels; he extends \"jihad\" to groups that refuse the law while professing Islam (28/545). Ibn Ḥajar notes the same wider usage in Ibn ʿUmar's time and calls it wrong: the merit of jihad «خاص بقتال الكفار، بخلاف قتال البغاة» (Fatḥ al-Bārī 8/184).'"
+   }
+  ]
+ },
+ {
+  "id": "I1886",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "(قتال الكفار) in brackets is al-Ḥajjāwī's matn (al-Iqnāʿ); «خاصة، بخلاف المسلمين...» is al-Buhūtī's commentary. Quote also drops «وغيرهم».",
+    "proposed_change": "Write 'al-Buhūtī, explaining al-Iqnāʿ' and add '...' after «قطاع الطريق»."
+   }
+  ]
+ },
+ {
+  "id": "I1887",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English given for «عبارة عن قتال الكفار خاصة».",
+    "proposed_change": "Add ('a term for fighting unbelievers specifically')."
+   }
+  ]
+ },
+ {
+  "id": "I1888",
+  "ok": true
+ },
+ {
+  "id": "I1889",
+  "ok": true
+ },
+ {
+  "id": "I1890",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English given; also the quoted sentence uses قتال, not جهاد (the جهاد wording is two sentences later).",
+    "proposed_change": "Add ('fighting the Tatars who came to Syria is obligatory by the Book and the Sunna')."
+   }
+  ]
+ },
+ {
+  "id": "I1891",
+  "ok": true
+ },
+ {
+  "id": "I1892",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Quote ends at «الإسلام», omitting «أو أكثرها كالتتار» without an ellipsis; the omitted words name the Tatars.",
+    "proposed_change": "Quote to the end: «... من شرائع الإسلام أو أكثرها كالتتار»."
+   }
+  ]
+ },
+ {
+  "id": "I1893",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The jihādihim at 28/413 refers to apostates following false prophets, who are not 'groups that profess Islam'. But the same page has a stronger sentence: Ibn Taymiyya says the steadfast «يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته» (Majmūʿ 28/413, https://shamela.ws/book/7289/14004).",
+    "proposed_change": "Replace 'At 28/413 he calls the war on the apostates of Abū Bakr's time «جهادهم».' with 'At 28/413 he applies the verb to the Tatars themselves: the faithful «يجاهد ... الذين ... تكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته» (\"wages jihad on those ... some of whom pronounced the two testimonies and called themselves Muslims without keeping its law\").'"
+   }
+  ]
+ },
+ {
+  "id": "I1894",
+  "ok": true
+ },
+ {
+  "id": "I1895",
+  "ok": true
+ },
+ {
+  "id": "I1896",
+  "ok": true
+ },
+ {
+  "id": "I1897",
+  "ok": true
+ },
+ {
+  "id": "I1898",
+  "ok": true
+ },
+ {
+  "id": "I1899",
+  "ok": true
+ },
+ {
+  "id": "I1900",
+  "ok": true
+ },
+ {
+  "id": "I1901",
+  "ok": true
+ },
+ {
+  "id": "I1902",
+  "ok": true
+ },
+ {
+  "id": "I1903",
+  "ok": true
+ },
+ {
+  "id": "I1904",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'(offensive)' is the refutation's gloss; Ibn Qudāma's reason is only that jihad is farḍ kifāya and filial duty farḍ ʿayn (9/208).",
+    "proposed_change": "Replace '(offensive)' with '(which in the manuals includes the yearly campaign)'."
+   }
+  ]
+ },
+ {
+  "id": "I1905",
+  "ok": true
+ },
+ {
+  "id": "I1906",
+  "ok": true
+ },
+ {
+  "id": "I1907",
+  "ok": true
+ },
+ {
+  "id": "I1908",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'If that were so, the consent rule ... would have almost nothing to apply to' conflicts with note aud-f1-fard-kifaya, which concedes that 'Defence can still be communal for Muslims outside the attacked land'. On the letter's own view, helping an attacked land from outside is communal and so needs parents' consent. The rule still has room under the letter's thesis.",
+    "proposed_change": "Replace 'If that were so, the consent rule it claims \"all scholars agree\" on would have almost nothing to apply to.' with 'If that were so, the consent rule would apply only to Muslims going to help an attacked land from outside, a narrower field than the letter's \"all scholars agree\" suggests.'"
+   }
+  ]
+ },
+ {
+  "id": "I1909",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Ibn Ḥajar on this hadith: «ويؤخذ منه أن كل شيء يتعب النفس يسمى جهادا» (Fatḥ al-Bārī 6/140, https://shamela.ws/book/1673/3334). Not needed here, but it is classical support for the letter's wider use of 'jihad' (relevant to notes on greater jihad and on 'jihad never against Muslims').",
+    "proposed_change": "Optional: cite in cmp-s8-greater-jihad as classical support for 'struggle' as jihad."
+   }
+  ]
+ },
+ {
+  "id": "I1910",
+  "ok": true
+ },
+ {
+  "id": "I1911",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "«وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما» is al-Khiraqī's matn (masʾala 7431), which Ibn Qudāma explains; «وبه قال مالك ... وسائر أهل العلم» is Ibn Qudāma's. al-Mughnī 9/208, https://shamela.ws/book/8463/4122. Same for 9/209: «وإذا خوطب بالجهاد فلا إذن لهما» is al-Khiraqī; «يعني إذا وجب...» (the part quoted) is Ibn Qudāma (correctly credited).",
+    "proposed_change": "Replace 'Ibn Qudāma: «وإذا كان أبواه مسلمين...»' with 'al-Khiraqī: «وإذا كان أبواه مسلمين...» ..., and Ibn Qudāma adds «وبه قال مالك...»'."
+   }
+  ]
+ },
+ {
+  "id": "I1912",
+  "ok": true
+ },
+ {
+  "id": "I1913",
+  "ok": true
+ },
+ {
+  "id": "I1914",
+  "ok": true
+ },
+ {
+  "id": "I1915",
+  "ok": true
+ },
+ {
+  "id": "I1916",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'(Fatḥ numbering)' but links al-Bughā page.",
+    "proposed_change": "Add Sulṭāniyya link https://shamela.ws/book/1681/4758 for no. 3004."
+   }
+  ]
+ },
+ {
+  "id": "I1917",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home.",
+    "proposed_change": "Use https://shamela.ws/book/8463/4122."
+   }
+  ]
+ },
+ {
+  "id": "I1918",
+  "ok": true
+ },
+ {
+  "id": "I1919",
+  "ok": true
+ },
+ {
+  "id": "I1920",
+  "ok": true
+ },
+ {
+  "id": "I1921",
+  "ok": true
+ },
+ {
+  "id": "I1922",
+  "ok": true
+ },
+ {
+  "id": "I1923",
+  "ok": true
+ },
+ {
+  "id": "I1924",
+  "ok": true
+ },
+ {
+  "id": "I1925",
+  "ok": true
+ },
+ {
+  "id": "I1926",
+  "ok": true
+ },
+ {
+  "id": "I1927",
+  "ok": true
+ },
+ {
+  "id": "I1928",
+  "ok": true
+ },
+ {
+  "id": "I1929",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Fairness: the hadith Ibn Taymiyya quotes, «والمجاهد من جاهد نفسه في ذات الله», shows the letter's concept (striving against the self called jihad) has a prophetic text he accepts. Ibn Ḥajar similarly: «كل شيء يتعب النفس يسمى جهادا» (Fatḥ 6/140, https://shamela.ws/book/1673/3334). The note says Ibn Taymiyya 'rejects the report, not striving against the self' but does not draw the conclusion that the concept stands on better evidence than the letter used.",
+    "proposed_change": "After the Majmūʿ 11/197 sentence add: 'So the idea has a sound basis; the letter chose the weakest text for it.'"
+   }
+  ]
+ },
+ {
+  "id": "I1930",
+  "ok": true
+ },
+ {
+  "id": "I1931",
+  "ok": true
+ },
+ {
+  "id": "I1932",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "al-Khaṭīb's wording adds «وقدمتم» («قدمتم خير مقدم وقدمتم من الجهاد الأصغر...»); 'Both sources read' is loose.",
+    "proposed_change": "Replace 'Both sources read' with 'al-Bayhaqī reads (al-Khaṭīb nearly the same)'."
+   }
+  ]
+ },
+ {
+  "id": "I1933",
+  "ok": true
+ },
+ {
+  "id": "I1934",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "The link https://shamela.ws/book/736/8884 opens ed. Bashshār 15/685, not the DKI 13/523 the note prints.",
+    "proposed_change": "Write '13/523 (Dār al-Kutub al-ʿIlmiyya) = 15/685 (ed. Bashshār ʿAwwād, linked)'."
+   }
+  ]
+ },
+ {
+  "id": "I1935",
+  "ok": true
+ },
+ {
+  "id": "I1936",
+  "ok": true
+ },
+ {
+  "id": "I1937",
+  "ok": true
+ },
+ {
+  "id": "I1938",
+  "ok": true
+ },
+ {
+  "id": "I1939",
+  "ok": true
+ },
+ {
+  "id": "I1940",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Page reads «إبراهيم بن عيلة» (Kashf al-khafāʾ 1/486, https://shamela.ws/book/9576/503); the note's 'Ibrāhīm b. [Abī] ʿAbla' is an editorial correction that should be marked as such.",
+    "proposed_change": "Write 'Ibrāhīm b. ʿAbla (so the print; read Ibrāhīm b. Abī ʿAbla)'."
+   }
+  ]
+ },
+ {
+  "id": "I1941",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The 'abridgement' sentence ends «انتهى», so al-ʿAjlūnī is probably closing a quotation, not speaking in his own voice. Page: https://shamela.ws/book/9576/503. No English given for the quote.",
+    "proposed_change": "Replace 'He calls the letter's wording a popular abridgement:' with 'Al-ʿAjlūnī reports that the letter's wording is a popular abridgement:' and add translation ('the form commonly repeated, \"We have returned from the lesser jihad to the greater jihad\", without the rest, is a shortening')."
+   }
+  ]
+ },
+ {
+  "id": "I1942",
+  "ok": true
+ },
+ {
+  "id": "I1943",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line gives OpenITI only.",
+    "proposed_change": "Add https://shamela.ws/book/13025/387 (p. 165)."
+   }
+  ]
+ },
+ {
+  "id": "I1944",
+  "ok": true
+ },
+ {
+  "id": "I1945",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "al-ʿIrāqī is listed in Sources but not used in the body; he reports Bayhaqī's verdict as «فيه ضعف» while Bayhaqī has «هذا إسناد ضعيف».",
+    "proposed_change": "Either use or drop the al-ʿIrāqī source entry."
+   }
+  ]
+ },
+ {
+  "id": "I1946",
+  "ok": true
+ },
+ {
+  "id": "I1947",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link in Sources line.",
+    "proposed_change": "Add https://shamela.ws/book/9576/503."
+   }
+  ]
+ },
+ {
+  "id": "I1948",
+  "ok": true
+ },
+ {
+  "id": "I1949",
+  "ok": true
+ },
+ {
+  "id": "I1950",
+  "ok": true
+ },
+ {
+  "id": "I1951",
+  "ok": true
+ },
+ {
+  "id": "I1952",
+  "ok": true
+ },
+ {
+  "id": "I1953",
+  "ok": true
+ },
+ {
+  "id": "I1954",
+  "ok": true
+ },
+ {
+  "id": "I1955",
+  "ok": true
+ },
+ {
+  "id": "I1956",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "«حتى ينقادوا للإقرار بما فيه من فرائض الله» = 'until they are brought to acknowledge the duties God laid down in it'; the page's 'until they submit to its duties' drops الإقرار (acknowledgment).",
+    "proposed_change": "Replace the translation with: 'strive against them with this Qur'an with a great striving, until they are brought to acknowledge the duties God laid down in it, take it as their religion and yield to acting on all of it, willingly or unwillingly'."
+   }
+  ]
+ },
+ {
+  "id": "I1957",
+  "ok": true
+ },
+ {
+  "id": "I1958",
+  "ok": true
+ },
+ {
+  "id": "I1959",
+  "ok": true
+ },
+ {
+  "id": "I1960",
+  "ok": true
+ },
+ {
+  "id": "I1961",
+  "ok": true
+ },
+ {
+  "id": "I1962",
+  "ok": true
+ },
+ {
+  "id": "I1963",
+  "ok": true
+ },
+ {
+  "id": "I1964",
+  "ok": true
+ },
+ {
+  "id": "I1965",
+  "ok": true
+ },
+ {
+  "id": "I1966",
+  "ok": true
+ },
+ {
+  "id": "I1967",
+  "ok": true
+ },
+ {
+  "id": "I1968",
+  "ok": true
+ },
+ {
+  "id": "I1969",
+  "ok": true
+ },
+ {
+  "id": "I1970",
+  "ok": true
+ },
+ {
+  "id": "I1971",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Zād al-masīr 3/252-253 (https://shamela.ws/book/23619/1436): Ibn al-Mubārak's 'jihad of the self' is the third of three views; the majority view is 'doing all acts of obedience' («فعل جميع الطاعات، هذا قول الأكثرين»), also a non-military reading.",
+    "proposed_change": "Replace 'and Ibn al-Mubārak reads jihad of the self into 22:78' with 'and for 22:78 the majority reading is \"all acts of obedience\", with Ibn al-Mubārak reading it as jihad against the self'."
+   }
+  ]
+ },
+ {
+  "id": "I1972",
+  "ok": true
+ },
+ {
+  "id": "I1973",
+  "ok": true
+ },
+ {
+  "id": "I1974",
+  "ok": true
+ },
+ {
+  "id": "I1975",
+  "ok": true
+ },
+ {
+  "id": "I1976",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body (A2 list)."
+   }
+  ]
+ },
+ {
+  "id": "I1977",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body (A2 list)."
+   }
+  ]
+ },
+ {
+  "id": "I1978",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body (A2 list)."
+   }
+  ]
+ },
+ {
+  "id": "I1979",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body (A2 list)."
+   }
+  ]
+ },
+ {
+  "id": "I1980",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I1981",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I1982",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I1983",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I1984",
+  "ok": true
+ },
+ {
+  "id": "I1985",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "Redline fix 'fitna (unbelief)' picks one of two classical readings. Lisān 13/319 (https://shamela.ws/book/1687/6880) gives both unbelief (Ibn Sīda, for this verse) and persecution: «والفتنة: العذاب نحو تعذيب الكفار ضعفى المؤمنين في أول الإسلام ليصدوهم عن الإيمان». The note itself cites Ibn ʿUmar and Ibn al-Humām for persecution, and Ibn Isḥāq glosses fitna in 2:217 the same way: «أي قد كانوا يفتنون المسلم في دينه، حتى يردوه إلى الكفر» (Ibn Hishām 1/604, https://shamela.ws/book/23833/627).",
+    "proposed_change": "Replace the redline fix 'till there is no fitna (unbelief)' with 'till there is no fitna (unbelief, or persecution for religion)'."
+   }
+  ]
+ },
+ {
+  "id": "I1986",
+  "ok": true
+ },
+ {
+  "id": "I1987",
+  "ok": true
+ },
+ {
+  "id": "I1988",
+  "ok": true
+ },
+ {
+  "id": "I1989",
+  "ok": true
+ },
+ {
+  "id": "I1990",
+  "ok": true
+ },
+ {
+  "id": "I1991",
+  "ok": true
+ },
+ {
+  "id": "I1992",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'the war ends when shirk ends, which is the opposite of \"a means to peace\"' overstates. On that reading war is still a means, to the end of shirk, not an end in itself; what changes is the goal (religion, not peace).",
+    "proposed_change": "Replace 'which is the opposite of \"a means to peace\"' with 'so it is a means to the end of shirk, not to peace'."
+   }
+  ]
+ },
+ {
+  "id": "I1993",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "§8c uses 2:193 for 'the goal of jihad once war has been waged' and for ceasing combat ('if they desist'), not for 'means to peace' (A2 verified).",
+    "proposed_change": "Replace 'for exactly that claim' with 'in §8 for that claim and in §8c for the goal of jihad and for a truce'."
+   }
+  ]
+ },
+ {
+  "id": "I1994",
+  "ok": true
+ },
+ {
+  "id": "I1995",
+  "ok": true
+ },
+ {
+  "id": "I1996",
+  "ok": true
+ },
+ {
+  "id": "I1997",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "The same Mujāhid gloss is offered here as 'early support the letter could have cited' while note asb-2-190-omits says of the same early holders 'none of them makes it a ban'. Translations also differ between the two notes. Context: Mujāhid's gloss explains «فإن انتهوا» (if they desist); on 2:190 he reads a general order to fight (al-Ṭabarī 3/562, https://shamela.ws/book/43/1697).",
+    "proposed_change": "Keep this note; fix asb-2-190-omits (see I1844) and add here: '(on 2:190 itself Mujāhid reads a general order to fight the unbelievers, 3/562)'."
+   }
+  ]
+ },
+ {
+  "id": "I1998",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "«اعتدوا عليهم بمثل ما اعتدوا عليكم» echoes 2:194; 'attack them as they attacked you' loses the measure-for-measure sense.",
+    "proposed_change": "Translate: 'retaliate against them in the same measure as they transgressed against you'."
+   }
+  ]
+ },
+ {
+  "id": "I1999",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Context: Ibn ʿUmar says this to refuse fighting in the civil war of Ibn al-Zubayr's time (Bukhārī 4513-4514, Fatḥ 8/184, https://shamela.ws/book/1673/4531). Bukhārī's wording at 4514 is «إما قتلوه وإما يعذبونه»; the 'يوثقوه' wording quoted is Ibn Kathīr's (from another Bukhārī route, 4650, not opened).",
+    "proposed_change": "Add: '(said to refuse fighting in the civil war of Ibn al-Zubayr's time; al-Bukhārī nos. 4513-4514, 4650)'."
+   }
+  ]
+ },
+ {
+  "id": "I2000",
+  "ok": true
+ },
+ {
+  "id": "I2001",
+  "ok": true
+ },
+ {
+  "id": "I2002",
+  "ok": true
+ },
+ {
+  "id": "I2003",
+  "ok": true
+ },
+ {
+  "id": "I2004",
+  "ok": true
+ },
+ {
+  "id": "I2005",
+  "ok": true
+ },
+ {
+  "id": "I2006",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "'Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words' cites no al-Zuḥaylī page; only Ibn al-Humām is linked. The letter's fn 20 is al-Zuḥaylī's Aḥkām/Āthār al-ḥarb.",
+    "proposed_change": "Either add the al-Zuḥaylī page (Āthār al-ḥarb, page to be found) or replace 'Al-Zuḥaylī glosses 2:193 with Ibn al-Humām's words' with 'Ibn al-Humām glosses 2:193'."
+   }
+  ]
+ },
+ {
+  "id": "I2007",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "«واجب وإن لم يبدءونا» is the matn of al-Hidāya (al-Marghīnānī); Ibn al-Humām explains and agrees («لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم»), Fatḥ al-qadīr 5/441, https://shamela.ws/book/21744/2501.",
+    "proposed_change": "Replace 'the same Ibn al-Humām rules' with 'the Hidāya, on which Ibn al-Humām is commenting, rules, and he agrees:'."
+   }
+  ]
+ },
+ {
+  "id": "I2008",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The verse al-Shāfiʿī cites is 8:39 (with «كله»), not 2:193 (al-Umm 4/181, https://shamela.ws/book/1655/1037). He introduces the gloss with «فقيل» and adopts it.",
+    "proposed_change": "Replace 'on the same command' with 'on the parallel 8:39'."
+   }
+  ]
+ },
+ {
+  "id": "I2009",
+  "ok": true
+ },
+ {
+  "id": "I2010",
+  "ok": true
+ },
+ {
+  "id": "I2011",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Maqāyīs is listed but not used; its root sense (ابتلاء واختبار, 'trial, testing', 4/472) is neither 'sedition' nor 'unbelief'.",
+    "proposed_change": "Either use it ('root sense: trial') or drop the entry; add link https://shamela.ws/book/21710/2012."
+   }
+  ]
+ },
+ {
+  "id": "I2012",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2013",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2014",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2015",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use the page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2016",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2017",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2018",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2019",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2020",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2021",
+  "ok": true
+ },
+ {
+  "id": "I2022",
+  "ok": true
+ },
+ {
+  "id": "I2023",
+  "ok": true
+ },
+ {
+  "id": "I2024",
+  "ok": true
+ },
+ {
+  "id": "I2025",
+  "ok": true
+ },
+ {
+  "id": "I2026",
+  "ok": true
+ },
+ {
+  "id": "I2027",
+  "ok": true
+ },
+ {
+  "id": "I2028",
+  "ok": true
+ },
+ {
+  "id": "I2029",
+  "ok": true
+ },
+ {
+  "id": "I2030",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "ʿAbd al-Bāqī numbers the Muwaṭṭaʾ per book: this is Kitāb al-Qurʾān (15) no. 24, 1/211 (https://shamela.ws/book/1699/645). '492' is a running number from the cited dataset, not printed in that edition.",
+    "proposed_change": "Replace 'no. 492 in ʿAbd al-Bāqī's edition' with 'Kitāb al-Qurʾān no. 24 (1/211) in ʿAbd al-Bāqī's edition, no. 492 in running numbering'. Same in the redlines (I2022, I2023): «(١٥/ ٢٤) في كتاب القرآن، من قول أبي الدرداء»."
+   }
+  ]
+ },
+ {
+  "id": "I2031",
+  "ok": true
+ },
+ {
+  "id": "I2032",
+  "ok": true
+ },
+ {
+  "id": "I2033",
+  "ok": true
+ },
+ {
+  "id": "I2034",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "Unverified: in ʿAbd al-Bāqī Kitāb al-Qurʾān no. 21 is «سبحان الله وبحمده» and no. 22 is the post-prayer tasbīḥ; if 24 = 492 then 490 = no. 22, not «سبحان الله وبحمده». Also not checked: whether some edition with running numbers (and a book titled كتاب النداء للصلاة) puts this report at 490, which would mean the letter cited another edition, not a wrong book.",
+    "proposed_change": "Until checked on a PC, replace 'No. 490 is a different report, Abū Hurayra on «سبحان الله وبحمده», not in \"Kitab al-Nidaʾ li-l-Salah\".' with 'In ʿAbd al-Bāqī's edition there is no book of that name, and the number does not match.'"
+   }
+  ]
+ },
+ {
+  "id": "I2035",
+  "ok": true
+ },
+ {
+  "id": "I2036",
+  "ok": true
+ },
+ {
+  "id": "I2037",
+  "ok": true
+ },
+ {
+  "id": "I2038",
+  "ok": true
+ },
+ {
+  "id": "I2039",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "al-Arnaʾūṭ grading of Ibn Mājah 3790 not seen on a page (dataset only).",
+    "proposed_change": "Add page link to Ibn Mājah (Risāla ed., al-Arnaʾūṭ) or drop the Arnaʾūṭ clause."
+   }
+  ]
+ },
+ {
+  "id": "I2040",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English for «أخرجه الموطأ والترمذي، إلا أن الموطأ وقفه على أبي الدرداء».",
+    "proposed_change": "Add ('the Muwaṭṭaʾ and al-Tirmidhī transmit it, except that the Muwaṭṭaʾ stops it at Abū al-Dardāʾ')."
+   }
+  ]
+ },
+ {
+  "id": "I2041",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page cited for al-Tirmidhī's remark; nearest link is Jāmiʿ al-uṣūl.",
+    "proposed_change": "Add '(al-Tirmidhī no. 3377, https://shamela.ws/book/1435/5573)'."
+   }
+  ]
+ },
+ {
+  "id": "I2042",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English for «هذا حديث صحيح الإسناد».",
+    "proposed_change": "Add ('this hadith has a sound chain')."
+   }
+  ]
+ },
+ {
+  "id": "I2043",
+  "ok": true
+ },
+ {
+  "id": "I2044",
+  "ok": true
+ },
+ {
+  "id": "I2045",
+  "ok": true
+ },
+ {
+  "id": "I2046",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Dataset reference only.",
+    "proposed_change": "Add https://shamela.ws/book/1699/645."
+   }
+  ]
+ },
+ {
+  "id": "I2047",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Dataset reference only.",
+    "proposed_change": "Add https://shamela.ws/book/1435/5573 and https://shamela.ws/book/1198/5245."
+   }
+  ]
+ },
+ {
+  "id": "I2048",
+  "ok": true
+ },
+ {
+  "id": "I2049",
+  "ok": true
+ },
+ {
+  "id": "I2050",
+  "ok": true
+ },
+ {
+  "id": "I2051",
+  "ok": true
+ },
+ {
+  "id": "I2052",
+  "ok": true
+ },
+ {
+  "id": "I2053",
+  "ok": true
+ },
+ {
+  "id": "I2054",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The «وقيل ... الجهاد» sentence starts on 7/389 (https://shamela.ws/book/20855/2926); only 7/390 is linked.",
+    "proposed_change": "Add link for 7/389."
+   },
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "al-Qurṭubī's reported jihad reading gives the classical offensive rationale «لأن العدو إذا لم يُغزَ غزا» (if the enemy is not raided he raids), 7/389-390. Not needed for this note's narrow verdict; could serve the notes on offensive jihad.",
+    "proposed_change": "Optional: cite in ef-origin-defensive or aud-f1-fard-kifaya."
+   }
+  ]
+ },
+ {
+  "id": "I2055",
+  "ok": true
+ },
+ {
+  "id": "I2056",
+  "ok": true
+ },
+ {
+  "id": "I2057",
+  "ok": true
+ },
+ {
+  "id": "I2058",
+  "ok": true
+ },
+ {
+  "id": "I2059",
+  "ok": true
+ },
+ {
+  "id": "I2060",
+  "ok": true
+ },
+ {
+  "id": "I2061",
+  "ok": true
+ },
+ {
+  "id": "I2062",
+  "ok": true
+ },
+ {
+  "id": "I2063",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2064",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2065",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2066",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2067",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2068",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2069",
+  "ok": true
+ },
+ {
+  "id": "I2070",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Redline fix 'ḥirāba (armed brigandage)' is fine as a gloss of the fiqh term; given I2079, keep the word and gloss it neutrally.",
+    "proposed_change": "Fix: 'ḥirāba (the jurists' term for armed brigandage)'."
+   }
+  ]
+ },
+ {
+  "id": "I2071",
+  "ok": true
+ },
+ {
+  "id": "I2072",
+  "ok": true
+ },
+ {
+  "id": "I2073",
+  "ok": true
+ },
+ {
+  "id": "I2074",
+  "ok": true
+ },
+ {
+  "id": "I2075",
+  "ok": true
+ },
+ {
+  "id": "I2076",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'To call the fighting hiraba is to classify the fighters as muḥāribūn and to place them under those penalties' is the refutation's inference; the letter names no penalties and pairs the word with إجرام ('criminality'), which suggests a moral-legal charge rather than a ḥadd ruling.",
+    "proposed_change": "Replace 'is to classify the fighters as muharibun and to place them under those penalties' with 'is, in fiqh terms, to class the fighters as muḥāribūn, who are liable to those penalties'."
+   }
+  ]
+ },
+ {
+  "id": "I2077",
+  "ok": true
+ },
+ {
+  "id": "I2078",
+  "ok": true
+ },
+ {
+  "id": "I2079",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 3,
+    "finding": "'Here the Arabic uses the term in its proper fiqh sense' and 'the Arabic charge is legally coherent' are contestable. In the manuals an armed group with a religious taʾwīl and strength is classed as bughāt (rebels), and the Khawārij are put with them by Abū Ḥanīfa, al-Shāfiʿī and the majority; only those who rebel without taʾwīl, or a tiny band, are quṭṭāʿ ṭarīq (muḥāribūn): «قوم امتنعوا من طاعته وخرجوا عن قبضته بغير تأويل، فهؤلاء قطاع طريق ... الثالث: الخوارج ... فظاهر قول الفقهاء ... أنهم بغاة، حكمهم حكمهم. وهذا قول أبي حنيفة والشافعي وجمهور الفقهاء» (Ibn Qudāma, al-Mughnī 8/524, https://shamela.ws/book/8463/3900). The letter itself grants ISIS 'the intent of jihad' (نية الجهاد) in the same paragraph, i.e. a taʾwīl. Lexically: the noun حرابة is not a lexicon headword; Lisān gives the root's 'plunder' sense («الحاربُ: المشلِّح»; «حَرَبه: أخذ ماله») and «حاربه محاربةً وحِراباً» for fighting (Lisān 1/303, https://shamela.ws/book/1687/303). So the Arabic word can be the jurists' term or loose 'war-making and crime'.",
+    "proposed_change": "Replace 'Here the Arabic uses the term in its proper fiqh sense.' with 'If the Arabic means the fiqh term, it is a contested classification: the manuals put armed groups with a religious claim (taʾwīl) among the rebels (bughāt), and Abū Ḥanīfa, al-Shāfiʿī and the majority put the Khawārij there too; only those without a taʾwīl are brigands (al-Mughnī 8/524). The letter itself grants ISIS \"the intent of jihad\".' and replace 'So the Arabic charge is legally coherent; only the English loses it.' with 'Either way the English loses a legal category the Arabic names.' Also replace 'have put ISIS fighters in the category whose punishment includes crucifixion' with 'use the jurists' word for the crime whose Qurʾānic penalties include crucifixion'."
+   }
+  ]
+ },
+ {
+  "id": "I2080",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Elided words are «عند جمهور الفقهاء»: the definition is the Mawsūʿa's summary of the majority, under the entry نهب (41/380).",
+    "proposed_change": "Write 'al-Mawsūʿa al-fiqhiyya 41/380, giving the majority definition:'."
+   }
+  ]
+ },
+ {
+  "id": "I2081",
+  "ok": true
+ },
+ {
+  "id": "I2082",
+  "ok": true
+ },
+ {
+  "id": "I2083",
+  "ok": true
+ },
+ {
+  "id": "I2084",
+  "ok": true
+ },
+ {
+  "id": "I2085",
+  "ok": true
+ },
+ {
+  "id": "I2086",
+  "ok": true
+ },
+ {
+  "id": "I2087",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Letter EN renders سبب الجهاد as 'The Reason behind Jihad'; the note's 'cause of jihad' is the fiqh sense. Fine, but say the English heading is 'reason'.",
+    "proposed_change": "Add: '(the English heading: \"The Reason behind Jihad\")'."
+   }
+  ]
+ },
+ {
+  "id": "I2088",
+  "ok": true
+ },
+ {
+  "id": "I2089",
+  "ok": true
+ },
+ {
+  "id": "I2090",
+  "ok": true
+ },
+ {
+  "id": "I2091",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "The note's reading of «كونهم حربا علينا» as a status (not an act of attack) is correct, and the classical lexicon supports it directly: «وفلانٌ حَرْبٌ لي أي عدوٌّ مُحارِبٌ، وإن لم يكن مُحارِباً» ('X is ḥarb to me' means an enemy at war with me even if he is not actually fighting), and «دار الحرب: بلاد المشركين الذين لا صلح بينهم وبين المسلمين» (Lisān al-ʿArab 1/303, https://shamela.ws/book/1687/303). Ibn Nujaym also limits the duty to «من بحيث يحارب» (those capable of being fought), 5/76.",
+    "proposed_change": "After 'a status of being at war' add: '(the lexicon: «فلان حرب لي أي عدو محارب، وإن لم يكن محارباً», Lisān al-ʿArab 1/303)'."
+   }
+  ]
+ },
+ {
+  "id": "I2092",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "Ibn Nujaym closes the sentence «كذا في النهاية»: he is quoting al-Sighnāqī's al-Nihāya (al-Baḥr al-rāʾiq 5/76, https://shamela.ws/book/12227/1648). He agrees.",
+    "proposed_change": "Replace 'Ibn Nujaym, al-Baḥr al-rāʾiq 5/76:' with 'Ibn Nujaym, quoting al-Nihāya, al-Baḥr al-rāʾiq 5/76:'."
+   }
+  ]
+ },
+ {
+  "id": "I2093",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "«الجهاد فرض كفاية ابتداء» is the Kanz matn (al-Nasafī). 'at our initiative' is borne out by Ibn Nujaym's own explanation on the next page: «الثالث افتراضه، وإن لم يبدؤنا للعمومات. وأما قوله تعالى {فإن قاتلوكم فاقتلوهم} فمنسوخ» (5/77, https://shamela.ws/book/12227/1649).",
+    "proposed_change": "Replace 'followed by «الجهاد فرض كفاية ابتداء»' with 'followed by the Kanz's «الجهاد فرض كفاية ابتداء», which Ibn Nujaym explains as «افتراضه، وإن لم يبدؤنا» (\"its being obligatory even if they do not start\"), 5/77'."
+   }
+  ]
+ },
+ {
+  "id": "I2094",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "«واجب وإن لم يبدءونا» is the Hidāya matn; «لأن الأدلة...» is Ibn al-Humām (5/441).",
+    "proposed_change": "Replace 'Ibn al-Humām, Fatḥ al-qadīr 5/441:' with 'al-Hidāya with Ibn al-Humām's explanation, Fatḥ al-qadīr 5/441:'."
+   }
+  ]
+ },
+ {
+  "id": "I2095",
+  "ok": true
+ },
+ {
+  "id": "I2096",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "al-Bābartī introduces the definition with «قيل» (reported).",
+    "proposed_change": "Write 'Ḥanafī (as reported by al-Bābartī):'."
+   }
+  ]
+ },
+ {
+  "id": "I2097",
+  "ok": true
+ },
+ {
+  "id": "I2098",
+  "ok": true
+ },
+ {
+  "id": "I2099",
+  "ok": true
+ },
+ {
+  "id": "I2100",
+  "ok": true
+ },
+ {
+  "id": "I2101",
+  "ok": true
+ },
+ {
+  "id": "I2102",
+  "ok": true
+ },
+ {
+  "id": "I2103",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "'Al-Zuḥaylī, the letter's fn. 20 source, gives the same shortened form' cites al-Fiqh al-islāmī wa-adillatuh 8/6425, not the book the letter cites (Aḥkām/Āthār al-ḥarb). Also his footnote cites Ibn Taymiyya's Risālat al-qitāl p. 118 (the attributed Qāʿida) and Zād al-maʿād 2/58, not al-Siyāsa al-sharʿiyya; so 'The letter's formula is Ibn Taymiyya's [Siyāsa], without its condition' presents a likely route as a fact.",
+    "proposed_change": "Replace 'Al-Zuḥaylī, the letter's fn. 20 source, gives the same shortened form and cites Ibn Taymiyya for it' with 'Al-Zuḥaylī, the author of the letter's fn. 20 source, gives the same shortened form in another work and cites for it the Risālat al-qitāl attributed to Ibn Taymiyya and Ibn al-Qayyim's Zād al-maʿād'; and replace 'The letter's formula is Ibn Taymiyya's, without its condition.' with 'The letter's formula matches a sentence of Ibn Taymiyya's, without its condition.'"
+   }
+  ]
+ },
+ {
+  "id": "I2104",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "The Aḥkām ahl al-dhimma passage is introduced by «قالوا» (the argument of those who take jizya from all unbelievers, which Ibn al-Qayyim supports), and it opens with «القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر» (killing is due in return for ḥirāb, not for unbelief), 1/26, https://shamela.ws/book/218/87. That is the strongest classical sentence for the letter; the note's 'Answer' (war ends only with Islam, truce or jizya) does not meet it head on. The answer is that ḥirāb here means being of the fighting kind, since the same passage exempts women, children, the chronically ill, the blind and monks.",
+    "proposed_change": "Replace 'Best reply (Ibn al-Qayyim, Aḥkām ahl al-dhimma 1/26): \"we fight whoever wars against us\".' with 'Best reply: Ibn al-Qayyim, presenting the view he supports, writes «القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر ... بل نقاتل من حاربنا» (Aḥkām ahl al-dhimma 1/26).' and add before 'on the same page': 'his examples of those without ḥirāb are women, children, the chronically ill, the blind and monks, so ḥirāb means capacity for war; and'."
+   }
+  ]
+ },
+ {
+  "id": "I2105",
+  "ok": true
+ },
+ {
+  "id": "I2106",
+  "ok": true
+ },
+ {
+  "id": "I2107",
+  "ok": true
+ },
+ {
+  "id": "I2108",
+  "ok": true
+ },
+ {
+  "id": "I2109",
+  "ok": true
+ },
+ {
+  "id": "I2110",
+  "ok": true
+ },
+ {
+  "id": "I2111",
+  "ok": true
+ },
+ {
+  "id": "I2112",
+  "ok": true
+ },
+ {
+  "id": "I2113",
+  "ok": true
+ },
+ {
+  "id": "I2114",
+  "ok": true
+ },
+ {
+  "id": "I2115",
+  "ok": true
+ },
+ {
+  "id": "I2116",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'no offensive jihad' drops the letter's qualifier 'aggressive ... just because people have different religions or opinions'.",
+    "proposed_change": "Replace 'no offensive jihad' with 'no offensive, aggressive jihad just because of religion'."
+   }
+  ]
+ },
+ {
+  "id": "I2117",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 3,
+    "finding": "The note charges the letter with omission but itself omits the same page's context: Mohammed's written order was reconnaissance, «فترصد بها قريشا وتعلم لنا من أخبارهم» (Ibn Hishām 1/602, https://shamela.ws/book/23833/625); on their return he rebuked the raiders, «ما أمرتكم بقتال في الشهر الحرام», held the caravan and captives and refused to take anything (1/603, https://shamela.ws/book/23833/626); only after 2:217 was revealed did he take the caravan and ransom the captives (1/604, https://shamela.ws/book/23833/627).",
+    "proposed_change": "After 'in a raid they started' add: 'Mohammed's written order was only to watch Quraysh and bring news; he first rebuked the raiders for fighting in the sacred month and held the booty, then took it and ransomed the captives after 2:217 was revealed (Ibn Hishām 1/602-604).'"
+   }
+  ]
+ },
+ {
+  "id": "I2118",
+  "ok": true
+ },
+ {
+  "id": "I2119",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This sentence is Ibn Hishām's own addition on 1/605 (https://shamela.ws/book/23833/628); body links 1/603.",
+    "proposed_change": "Add link to 1/605."
+   }
+  ]
+ },
+ {
+  "id": "I2120",
+  "ok": true
+ },
+ {
+  "id": "I2121",
+  "ok": true
+ },
+ {
+  "id": "I2122",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Ibn Ḥajar reads Kaʿb's sentence as «أي ولم يرد القتال ... على غير ميعاد أي ولا إرادة قتال» (he went for the caravan, not intending battle), Fatḥ al-Bārī 7/286, https://shamela.ws/book/1673/4114. Taking a caravan is still a first move, but 'Badr began as a caravan interception' should not imply a planned battle.",
+    "proposed_change": "After the Kaʿb quote add: '(Ibn Ḥajar: aiming at the caravan, not at battle, Fatḥ al-Bārī 7/286)'."
+   }
+  ]
+ },
+ {
+  "id": "I2123",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Speaker of 2541: Nāfiʿ, writing to Ibn ʿAwn, from Ibn ʿUmar who was in the army. The note's 'Best defence' covers Quraysh only; for Banū al-Muṣṭaliq the sīra sources give a reason (that they were gathering against Medina), which the note does not mention. Not checked on a page by me (Ibn Hishām 2/289 is the expected place).",
+    "proposed_change": "Add: '(Ibn ʿUmar's report, via Nāfiʿ)' and, after checking Ibn Hishām on a PC, add to the best defence: 'the sīra says Banū al-Muṣṭaliq were gathering against Medina'."
+   }
+  ]
+ },
+ {
+  "id": "I2124",
+  "ok": true
+ },
+ {
+  "id": "I2125",
+  "ok": true
+ },
+ {
+  "id": "I2126",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'626-630' is not a single URL.",
+    "proposed_change": "List https://shamela.ws/book/23833/626 , /627 , /628 , /630."
+   }
+  ]
+ },
+ {
+  "id": "I2127",
+  "ok": true
+ },
+ {
+  "id": "I2128",
+  "ok": true
+ },
+ {
+  "id": "I2129",
+  "ok": true
+ },
+ {
+  "id": "I2130",
+  "ok": true
+ },
+ {
+  "id": "I2131",
+  "ok": true
+ },
+ {
+  "id": "I2132",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'given without isnād' is wrong: Ibn Saʿd gives a chain, «أخبرنا جرير بن عبد الحميد عن منصور عن مجاهد» (al-Ṭabaqāt 3/176, https://shamela.ws/book/1686/854), so it is Mujāhid's mursal in Ibn Saʿd too, the same as Ibn Abī Shayba. The same report says the tortured gave the persecutors what they asked (recanted under torture), which supports 'persecution'.",
+    "proposed_change": "Replace 'given without isnād.' with 'from Mujāhid, a Successor, so mursal, as also in'. Then shorten the next sentence to 'Ibn Abī Shayba no. 38515 (same chain).'"
+   }
+  ]
+ },
+ {
+  "id": "I2133",
+  "ok": true
+ },
+ {
+  "id": "I2134",
+  "ok": true
+ },
+ {
+  "id": "I2135",
+  "ok": true
+ },
+ {
+  "id": "I2136",
+  "ok": true
+ },
+ {
+  "id": "I2137",
+  "ok": true
+ },
+ {
+  "id": "I2138",
+  "ok": true
+ },
+ {
+  "id": "I2139",
+  "ok": true
+ },
+ {
+  "id": "I2140",
+  "ok": true
+ },
+ {
+  "id": "I2141",
+  "ok": true
+ },
+ {
+  "id": "I2142",
+  "ok": true
+ },
+ {
+  "id": "I2143",
+  "ok": true
+ },
+ {
+  "id": "I2144",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2145",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2146",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources line links book home only.",
+    "proposed_change": "Use page links already in the body."
+   }
+  ]
+ },
+ {
+  "id": "I2147",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2148",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2149",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Raw HTML shown as literal text in the Sources list.",
+    "proposed_change": "Render as proper links."
+   }
+  ]
+ },
+ {
+  "id": "I2150",
+  "ok": true
+ },
+ {
+  "id": "I2151",
+  "ok": true
+ },
+ {
+  "id": "I2152",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "The note's key move, that Ibn Taymiyya's 'one in whom there is no ḥirāb is not fought' is about who may be killed, is right but under-argued. Evidence that ḥirāb means being of the fighting kind: Ibn Taymiyya's own Siyāsa (28/354, already cited) lists those 'not of the people of resistance and fighting' as women, children, monks, the old, the blind and the chronically ill; Ibn al-Qayyim's ḥirāb passage exempts the same list (Aḥkām ahl al-dhimma 1/26); Ibn Nujaym limits the command to «من بحيث يحارب» (5/76); the lexicon has «حاربه محاربةً وحِراباً» and «فلان حرب لي ... وإن لم يكن محارباً» (Lisān 1/303, https://shamela.ws/book/1687/303).",
+    "proposed_change": "After the Majmūʿ 20/101-102 quote add: 'ḥirāb here is capacity for war: in his Siyāsa the people without it are women, children, monks, the old, the blind and the chronically ill (28/354).'"
+   }
+  ]
+ },
+ {
+  "id": "I2153",
+  "ok": true
+ },
+ {
+  "id": "I2154",
+  "ok": true
+ },
+ {
+  "id": "I2155",
+  "ok": true
+ },
+ {
+  "id": "I2156",
+  "ok": true
+ },
+ {
+  "id": "I2157",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "al-Jaṣṣāṣ 4/312 (https://shamela.ws/book/23579/1458) states his own school's view on the same page: «وقال آخرون على الإمام والمسلمين أن يغزوهم أبدا حتى يسلموا أو يؤدوا الجزية وهو مذهب أصحابنا». 'reads it as a communal duty' understates. Also the note cites al-Jaṣṣāṣ in two editions (Qamḥāwī 4/312; DKI 2/278) without saying so.",
+    "proposed_change": "Replace 'and reads it as a communal duty' with 'against his own school, which holds «على الإمام والمسلمين أن يغزوهم أبدا حتى يسلموا أو يؤدوا الجزية» (\"the imam and the Muslims must raid them perpetually until they accept Islam or pay the jizya\")'. Mark the editions: '4/312 (ed. Qamḥāwī)', '2/278 (Dār al-Kutub al-ʿIlmiyya)'."
+   }
+  ]
+ },
+ {
+  "id": "I2158",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The Abū Ḥanīfa quote is cut: «الجهاد واجب على المسلمين، إلا أنهم في سعة من ذلك حتى يحتاج إليهم» (al-Sarakhsī, Sharḥ al-Siyar p. 187, https://shamela.ws/book/5434/187). The omitted clause ('but they have latitude until they are needed') qualifies the duty and is closer to the letter than the note shows.",
+    "proposed_change": "Quote in full: «الجهاد واجب على المسلمين، إلا أنهم في سعة من ذلك حتى يحتاج إليهم» ('jihad is obligatory on the Muslims, but they have latitude in it until they are needed')."
+   }
+  ]
+ },
+ {
+  "id": "I2159",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "Shamela 769 is al-Rumayḥī, al-Ārāʾ al-fiqhiyya al-muʿāṣira al-maḥkūm ʿalayhā bi-l-shudhūdh fī l-ʿibādāt, not 'Jihād al-ṭalab'. Three layers: al-Jalāl via al-Qaraḍāwī via al-Rumayḥī (2/1303, https://shamela.ws/book/769/1305); the page has the typo «استستلم».",
+    "proposed_change": "Replace 'al-Rumayḥī, Jihād al-ṭalab' with 'al-Rumayḥī, al-Ārāʾ al-fiqhiyya al-muʿāṣira al-maḥkūm ʿalayhā bi-l-shudhūdh' (body and Sources)."
+   }
+  ]
+ },
+ {
+  "id": "I2160",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The 1915 Majallat al-Manār article is Riḍā's (ʿAbduh died 1905).",
+    "proposed_change": "Replace \"the absolute form is ʿAbduh's and Rashīd Riḍā's\" with \"the absolute form is Rashīd Riḍā's, building on ʿAbduh's tafsīr lessons\"."
+   }
+  ]
+ },
+ {
+  "id": "I2161",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Riḍā's 'Tafsīr 2/205' is the first-print pagination; the linked Shamela edition has the passage at 2/168 (book/12304/569).",
+    "proposed_change": "Write 'Tafsīr 2/205 (first print) = 2/168 (Shamela edition)'."
+   }
+  ]
+ },
+ {
+  "id": "I2162",
+  "ok": true
+ },
+ {
+  "id": "I2163",
+  "ok": true
+ },
+ {
+  "id": "I2164",
+  "ok": true
+ },
+ {
+  "id": "I2165",
+  "ok": true
+ },
+ {
+  "id": "I2166",
+  "ok": true
+ },
+ {
+  "id": "I2167",
+  "ok": true
+ },
+ {
+  "id": "I2168",
+  "ok": true
+ },
+ {
+  "id": "I2169",
+  "ok": true
+ },
+ {
+  "id": "I2170",
+  "ok": true
+ },
+ {
+  "id": "I2171",
+  "ok": true
+ },
+ {
+  "id": "I2172",
+  "ok": true
+ },
+ {
+  "id": "I2173",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "al-Zuḥaylī's footnote cites both Risālat al-qitāl p. 118 and Zād al-maʿād 2/58.",
+    "proposed_change": "Add 'and Ibn al-Qayyim's Zād al-maʿād 2/58'."
+   }
+  ]
+ },
+ {
+  "id": "I2174",
+  "ok": true
+ },
+ {
+  "id": "I2175",
+  "ok": true
+ },
+ {
+  "id": "I2176",
+  "ok": true
+ },
+ {
+  "id": "I2177",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "al-Jaṣṣāṣ's 'no jurist forbids' is accurate for jurists but Mujāhid's prohibitive gloss of 2:193 (al-Ṭabarī 3/574) is an exegetical exception, which the fitna note itself cites. Say 'jurist' deliberately.",
+    "proposed_change": "After the quote add: '(an exegete like Mujāhid could word it as a ban, see the note on fitna; no jurist did)'."
+   }
+  ]
+ },
+ {
+  "id": "I2178",
+  "ok": true
+ },
+ {
+  "id": "I2179",
+  "ok": true
+ },
+ {
+  "id": "I2180",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'Riḍā himself concedes there is no consensus on the sword except against attack' misframes 10/271 (https://shamela.ws/book/12304/4141): «ليس في مسألة جهاد العدو بالسيف إجماع من المسلمين إلا في حال اعتداء الأعداء» is Riḍā's argument for his view (offensive jihad is disputed), not a concession. It is answerable: al-Shirbīnī reports al-Qāḍī ʿAbd al-Wahhāb's claim of consensus on fighting unbelievers in their own lands as a communal duty (Mughnī al-muḥtāj 6/8, https://shamela.ws/book/11444/2736), and al-Jaṣṣāṣ reports agreement that the ban on fighting was abrogated (2/278).",
+    "proposed_change": "Replace 'and Riḍā himself concedes there is no consensus on the sword except against attack (10/271)' with 'Riḍā argues there is consensus on the sword only against attack (10/271), against al-Qāḍī ʿAbd al-Wahhāb's claim of consensus on the communal duty (al-Shirbīnī, Mughnī al-muḥtāj 6/8)'."
+   }
+  ]
+ },
+ {
+  "id": "I2181",
+  "ok": true
+ },
+ {
+  "id": "I2182",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'see the note on 9:13' points outside this note; al-Manār 2/173 cites 9:13.",
+    "proposed_change": "Check the cross-reference resolves to an existing note."
+   }
+  ]
+ },
+ {
+  "id": "I2183",
+  "ok": true
+ },
+ {
+  "id": "I2184",
+  "ok": true
+ },
+ {
+  "id": "I2185",
+  "ok": true
+ },
+ {
+  "id": "I2186",
+  "ok": true
+ },
+ {
+  "id": "I2187",
+  "ok": true
+ },
+ {
+  "id": "I2188",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No links in Sources line.",
+    "proposed_change": "Add https://shamela.ws/book/12304/573 , /574 , /4141."
+   }
+  ]
+ },
+ {
+  "id": "I2189",
+  "ok": true
+ },
+ {
+  "id": "I2190",
+  "ok": true
+ },
+ {
+  "id": "I2191",
+  "ok": true
+ },
+ {
+  "id": "I2192",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 2,
+    "finding": "Wrong title (see I2159).",
+    "proposed_change": "Fix title."
+   }
+  ]
+ },
+ {
+  "id": "I2193",
+  "ok": true
+ },
+ {
+  "id": "I2194",
+  "ok": true
+ },
+ {
+  "id": "I2195",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Duplicate Sources entry (two without link).",
+    "proposed_change": "Delete duplicates."
+   }
+  ]
+ },
+ {
+  "id": "I2196",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Duplicate Sources entry (two without link).",
+    "proposed_change": "Delete duplicates."
+   }
+  ]
+ },
+ {
+  "id": "I2197",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Duplicate Sources entry (two without link).",
+    "proposed_change": "Delete duplicates."
+   }
+  ]
+ }
+]

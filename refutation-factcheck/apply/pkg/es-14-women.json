@@ -1,0 +1,131 @@
+{
+ "note": {
+  "id": "es-14-women",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 14: three schools let a father marry off his adult virgin daughter",
+  "en": [
+   "deny women their rights"
+  ],
+  "ar": [
+   "سلب حقوق النساء"
+  ],
+  "body": "<p><b>Accurate but incomplete. No school lets a fighter force a woman into marriage, but 'women's rights' is stated as a rule of Islam while three schools let a father marry off his adult virgin daughter without her consent.</b></p><p>Mālikī: al-Dardīr, <a class=\"bk\" href=\"https://shamela.ws/book/21604/772\" target=\"_blank\" rel=\"noopener\"><i>al-Sharḥ al-kabīr</i> 2/222</a>, the father compels <span lang=ar dir=rtl>(البكر، ولو عانسا) بلغت ستين سنة أو أكثر</span> ('the virgin, even a spinster who has reached sixty years or more'), and al-Dasūqī's gloss on the same page: <span lang=ar dir=rtl>وما ذكره من جبر البكر، ولو عانسا هو المشهور</span> ('compelling the virgin even when a spinster is the mashhūr view'), against Ibn Wahb. Ḥanbalī: al-Mardāwī, <a class=\"bk\" href=\"https://shamela.ws/book/21609/3598\" target=\"_blank\" rel=\"noopener\"><i>al-Inṣāf</i> 8/55</a>: <span lang=ar dir=rtl>البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب</span> ('the adult virgin: he may compel her too, on the sound view of the school'). The Shāfiʿī school holds the same (<a class=\"bk\" href=\"https://shamela.ws/book/499/2726\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 7/53-54</a>). The Ḥanafīs require her consent, and theirs is the view the letter states as Islam.</p><p>The summary does not say which rights. The body lists modern ones (school, work, movement) and consent to marriage. It leaves out the husband's right to keep his wife from leaving the house (<a class=\"bk\" href=\"https://shamela.ws/book/8463/3105\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/295</a>) and captive women, whom the letter treats under slavery (§12). The Arabic «سلب» and the English 'deny' match. See also the notes on §14.</p><p><b>Mohammed's own record.</b> Mostly against the absolute. In his farewell sermon: <span lang=ar dir=rtl>فَإِنْ فَعَلْنَ ذَلِكَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ</span> ('if they do that, beat them, but not severely'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/2876\" target=\"_blank\" rel=\"noopener\">Muslim no. 1218</a>. Of women captured at Awṭās who had polytheist husbands, Q 4:24 was explained as <span lang=ar dir=rtl>فَهُنَّ لَكُمْ حَلَالٌ إِذَا انْقَضَتْ عِدَّتُهُنَّ</span> ('they are lawful to you once their waiting period is over'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/3535\" target=\"_blank\" rel=\"noopener\">Muslim no. 1456</a>. Both are sound by their compiler's grading. For the letter: he first forbade beating wives, then allowed it at ʿUmar's complaint, then said of the men many wives came to complain of <span lang=ar dir=rtl>لَيسَ أولئك بخيارِكُم</span> ('those are not the best of you'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/1749\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2146</a>, sound chain per al-Arnaʾūṭ.</p>",
+  "sources": [
+   "al-Dardīr, al-Sharḥ al-kabīr, with al-Dasūqī, Ḥāshiya 2/222 (shamela.ws/book/21604/772)",
+   "al-Mardāwī, al-Inṣāf 8/55",
+   "al-Nawawī, Rawḍat al-ṭālibīn 7/53-54",
+   "Ibn Qudāma, al-Mughnī 7/295"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 14; executive-summary/review-executive-summary.md, point 14",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «لا يجوز في الإسلام سلب حقوق النساء» and the English state the same rule; the note concerns what the schools allow a father and a husband.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-097",
+   "approved_version": "C-097.r1",
+   "apply_text": "('the adult virgin: he may compel her too, on the sound view of the school, unconditionally', «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب», 'held by the great majority of the school's authorities'), https://shamela.ws/book/21609/3598. A second narration from Aḥmad, chosen by Abū Bakr and Ibn Taymiyya and called «الأصح» in al-Fāʾiq, requires her consent; it is not the school's relied-on view.",
+   "original_proposal": "**C-097** · severity 2 · application · Point 14: three schools let a father marry off his adult virgin daughter (es-14-women, note 29)  \n*Items: I0754*\n\n- **Problem:** al-Inṣāf 8/55 (https://shamela.ws/book/21609/3598) goes on: «وعنه: لا يجبرها. اختاره أبو بكر. والشيخ تقي الدين ... قال في الفائق: وهو الأصح. قال الزركشي: هي أظهر». The quote also drops «مطلقا». The Ḥanbalī dissent is strong and is left out. No page link in the note.\n- **Now:** ('the adult virgin: he may compel her too, on the sound view of the school').\n- **Proposed:** ('the adult virgin: he may compel her too, on the sound view of the school'), https://shamela.ws/book/21609/3598. A second narration from Aḥmad, chosen by Abū Bakr and Ibn Taymiyya and called «الأصح» in al-Fāʾiq, requires her consent.",
+   "evidence": [
+    {
+     "text": "البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب ... وعنه: لا يجبرها. اختاره أبو بكر. والشيخ تقي الدين ... قال في الفائق: وهو الأصح",
+     "url": "https://shamela.ws/book/21609/3598"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-098",
+   "approved_version": "C-098",
+   "apply_text": "· severity 2 · application · es-14-women (note 29)  \n*Items: I0756*\n\n- **Problem:** al-Mughnī 7/40 (https://shamela.ws/book/8463/2850): the consent view is «مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر» and one narration from Aḥmad. Not only Ḥanafī, and no page is given.\n- **Now:** The Ḥanafīs require her consent, and theirs is the view the letter states as Islam.\n- **Proposed:** The Ḥanafīs, a narration from Aḥmad, al-Awzāʿī, al-Thawrī, Abū Thawr and Ibn al-Mundhir require her consent (al-Mughnī 7/40, https://shamela.ws/book/8463/2850), and that is the view the letter states as Islam.",
+   "original_proposal": "**C-098** · severity 2 · application · es-14-women (note 29)  \n*Items: I0756*\n\n- **Problem:** al-Mughnī 7/40 (https://shamela.ws/book/8463/2850): the consent view is «مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر» and one narration from Aḥmad. Not only Ḥanafī, and no page is given.\n- **Now:** The Ḥanafīs require her consent, and theirs is the view the letter states as Islam.\n- **Proposed:** The Ḥanafīs, a narration from Aḥmad, al-Awzāʿī, al-Thawrī, Abū Thawr and Ibn al-Mundhir require her consent (al-Mughnī 7/40, https://shamela.ws/book/8463/2850), and that is the view the letter states as Islam.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-099",
+   "approved_version": "C-099.r1",
+   "apply_text": "In his farewell sermon, of wives who let anyone the husband dislikes onto his furnishings (that is, into his home: any man or woman, even her own close relatives, as the jurists read it), فَإِنْ فَعَلْنَ ذَلِكَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ ('if they do that, beat them, but not severely'), Muslim no. 1218 (https://shamela.ws/book/1727/2876)",
+   "original_proposal": "**C-099** · severity 2 · application · es-14-women (note 29), 'Mohammed's own record'  \n*Items: I0765*\n\n- **Problem:** 'That' refers to «ولكم عليهن أن لا يوطئن فرشكم أحدا تكرهونه» (Muslim no. 1218, https://shamela.ws/book/1727/2876); al-Nawawī quotes al-Māzarī that it means letting men be alone with them, not adultery (Sharḥ Muslim 8/183, https://shamela.ws/book/1711/1827). Without it the reader may take it as beating for any disobedience.\n- **Now:** In his farewell sermon: فَإِنْ فَعَلْنَ ذَلِكَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ ('if they do that, beat them, but not severely')\n- **Proposed:** In his farewell sermon, of wives who let anyone the husband dislikes onto his furnishings: فَإِنْ فَعَلْنَ ذَلِكَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ ('if they do that, beat them, but not severely')",
+   "evidence": [
+    {
+     "text": "ولكم عليهن أن لا يوطئن فرشكم أحدا تكرهونه. فإن فعلن ذلك فاضربوهن ... أنها لا يحل لها أن تأذن لرجل ولا امرأة، لا محرم ولا غيره، في دخول منزل الزوج إلا من علمت أو ظنت أن الزوج لا يكرهه",
+     "url": "https://shamela.ws/book/1727/2876"
+    },
+    {
+     "text": "قال المازري قيل المراد بذلك أن لا يستخلين بالرجال ولم يرد زناها",
+     "url": "https://shamela.ws/book/1711/1827"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0118",
+   "approved_version": "M-0118.r1",
+   "apply_text": "Replace \"'women's rights' is stated as a rule of Islam\" with \"'It is forbidden in Islam to deny women their rights' is stated as a rule\".",
+   "original_proposal": "**M-0118** (I0750, other): Quotation marks around a paraphrase.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0119",
+   "approved_version": "M-0119",
+   "apply_text": "«(البكر، ولو عانسا)» is Khalīl's matn; «بلغت ستين سنة أو أكثر» is al-Dardīr's commentary.",
+   "original_proposal": "**M-0119** (I0752, speaker): «(البكر، ولو عانسا)» is Khalīl's matn; «بلغت ستين سنة أو أكثر» is al-Dardīr's commentary.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0120",
+   "approved_version": "M-0120",
+   "apply_text": "Lisān al-ʿArab 1/471 (https://shamela.ws/book/1687/471): «سلبه الشيء ... واستلبه إياه ... والاستلاب: الاختلاس» (to strip someone of what he has). 'Deny' is weaker.",
+   "original_proposal": "**M-0120** (I0761, lexicon): Lisān al-ʿArab 1/471 (https://shamela.ws/book/1687/471): «سلبه الشيء ... واستلبه إياه ... والاستلاب: الاختلاس» (to strip someone of what he has). 'Deny' is weaker.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0121",
+   "approved_version": "M-0121.r1",
+   "apply_text": "Add: 'al-Bukhari: لا تعرف له صحبة (\"his companionship is not known\"); Abu Hatim and Abu Zur'a affirm it, and Ibn Hajar prefers it and grades the chain sound in al-Isaba (all as quoted by al-Arna'ut).'",
+   "original_proposal": "**M-0121** (I0768, other): AD 2146 verified (https://shamela.ws/book/117359/1749), al-Arnaʾūṭ «إسناده صحيح»; he notes that al-Bukhārī knew no companionship for Iyās ibn ʿAbdallāh, against Abū Ḥātim and Abū Zurʿa.",
+   "evidence": [
+    {
+     "text": "لا تعرف له صحبة، وخالفه أبو حاتم وأبوزرعة، فأثبتا صحته كما في الجرح والتعديل ٢/ ٢٨٠، ورجح الحافظ صحبته في تهذيب التهذيب، وصحح إسناد حديثه هذا في الإصابة",
+     "url": "https://shamela.ws/book/117359/1750"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0122",
+   "approved_version": "M-0122",
+   "apply_text": "No link in sources list.",
+   "original_proposal": "**M-0122** (I0770, link): No link in sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0123",
+   "approved_version": "M-0123",
+   "apply_text": "No link in sources list.",
+   "original_proposal": "**M-0123** (I0771, link): No link in sources list.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0124",
+   "approved_version": "M-0124",
+   "apply_text": "No link in sources list.",
+   "original_proposal": "**M-0124** (I0772, link): No link in sources list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

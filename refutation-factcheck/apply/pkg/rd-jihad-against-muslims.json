@@ -1,0 +1,90 @@
+{
+ "note": {
+  "id": "rd-jihad-against-muslims",
+  "cat": "false",
+  "severity": 2,
+  "section": "s8",
+  "title": "'Jihad' never against Muslims? The manuals say so; Ibn Taymiyya does not",
+  "en": [
+   "The word ‘jihad’ is an Islamic term that cannot be applied to armed conflict against any other Muslim; this much is a firmly established principle."
+  ],
+  "ar": [
+   "وكلمة الجهاد مصطلح إسلامي لا يصح أن يستعمل ضد أي مسلم آخر، وهذا أصل وأساس"
+  ],
+  "body": "<p><b>Overstated. The Ḥanbalī definitions do reserve the word for war on unbelievers, but Ibn Taymiyya applies it to groups that profess Islam, so this is a habit of classification, not a 'firmly established principle'.</b></p><p>For the letter: al-Buhūtī, <a class=\"bk\" href=\"https://shamela.ws/book/622/2830\" target=\"_blank\" rel=\"noopener\"><i>Kashshāf al-qināʿ</i> 7/5</a>: <span lang=ar dir=rtl>وشرعًا: (قتال الكفَّار) خاصة، بخلاف المسلمين من البُغاةِ وقُطَّاع الطريق</span> ('technically: fighting unbelievers specifically, as against Muslims such as rebels and highway robbers'); al-Baʿlī, <a class=\"bk\" href=\"https://shamela.ws/book/11809/289\" target=\"_blank\" rel=\"noopener\"><i>al-Muṭliʿ</i> p. 247</a>: <span lang=ar dir=rtl>عبارة عن قتال الكفار خاصة</span>. War on Muslim rebels is filed under <i>qitāl ahl al-baghy</i>.</p><p>Against it: Ibn Taymiyya, asked about soldiers who refused to fight the Tatars, who professed Islam: <span lang=ar dir=rtl>قِتَالُ التَّتَارِ الَّذِينَ قَدِمُوا إلَى بِلَادِ الشَّامِ وَاجِبٌ بِالْكِتَابِ وَالسُّنَّةِ</span>. He argues from the people of al-Ṭāʾif, who <span lang=ar dir=rtl>دَخَلُوا فِي الْإِسْلَامِ وَالْتَزَمُوا الصَّلَاةَ وَالصِّيَامَ</span> but kept usury: <span lang=ar dir=rtl>فَإِذَا كَانَ هَؤُلَاءِ مُحَارِبِينَ لِلَّهِ وَرَسُولِهِ يَجِبُ جِهَادُهُمْ فَكَيْفَ بِمَنْ يَتْرُكُ كَثِيرًا مِنْ شَرَائِعِ الْإِسْلَامِ</span> ('if these are at war with God and his Messenger and jihad against them is obligatory, how much more one who abandons many of the laws of Islam'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/14135\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ</i> 28/544</a>. At <a class=\"bk\" href=\"https://shamela.ws/book/7289/14004\" target=\"_blank\" rel=\"noopener\">28/413</a> he calls the war on the apostates of Abū Bakr's time <span lang=ar dir=rtl>جهادهم</span>.</p><p>The same definitions cut the other way for §8b: a jihad that is 'fighting unbelievers specifically' is defined by who the enemy is, not by who attacked first.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/544 (shamela.ws/book/7289/14135)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/413 (shamela.ws/book/7289/14004)",
+   "al-Buhūtī, Kashshāf al-qināʿ 7/5 (shamela.ws/book/622/2830)",
+   "al-Baʿlī, al-Muṭliʿ ʿalā alfāẓ al-Muqniʿ p. 247 (shamela.ws/book/11809/289)"
+  ],
+  "report": "Audit Part D, Finding 2; Part E, Claim 9; Part F §1 rows 15-16",
+  "src": "r2-d",
+  "note": "delete; content folded into rd-jihad-against-muslims"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions: true of the manuals' definition, not of Ibn Taymiyya",
+  "basis": "The Arabic says the same (لا يصح أن يستعمل ضد أي مسلم آخر، وهذا أصل وأساس) with no source, as the English does.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-190",
+   "approved_version": "C-190.r1",
+   "apply_text": "so this is a habit of classification, not a 'firmly established principle'. Ibn Taymiyya extends 'jihad' to a group that refuses manifest laws while professing Islam (الطائفة الممتنعة), claiming the scholars' agreement that it must be fought (28/545). Ibn Hajar notes the same wider usage in the man who questioned Ibn ʿUmar, 'by his own belief, though the correct view according to others is otherwise' (وإن كان الصواب عند غيره خلافه), and gives his own view that the merit of jihad خاص بقتال الكفار، بخلاف قتال البغاة ('is specific to fighting unbelievers, unlike fighting rebels'), which is lawful but less rewarded, Fath al-Bari 8/184. Add sources: Majmuʿ 28/545 (shamela.ws/book/7289/14136); Fath al-Bari 8/184 (shamela.ws/book/1673/4531).",
+   "original_proposal": "**C-190** · severity 2 · application · note 86 (rd-jihad-against-muslims), first paragraph  \n*Items: I1885*\n\n- **Problem:** Ibn Taymiyya's 'jihad' on professing Muslims is for a «الطائفة الممتنعة» refusing manifest laws, which he says scholars agree must be fought (Majmūʿ 28/545, https://shamela.ws/book/7289/14136). Ibn Ḥajar records the wider usage in the questioner of Ibn ʿUmar and says the correct view of others differs: «وإن كان الصواب عند غيره خلافه، وأن الذي ورد في الترغيب في الجهاد خاص بقتال الكفار، بخلاف قتال البغاة» (Fatḥ al-Bārī 8/184, https://shamela.ws/book/1673/4531). That shows both that the usage existed early and that it was judged wrong. Agent 3's 'Ibn Taymiyya keeps the line for rebels' was not checked on a page and is dropped.\n- **Now:** so this is a habit of classification, not a 'firmly established principle'.\n- **Proposed:** so this is a habit of classification, not a 'firmly established principle'. Ibn Taymiyya extends 'jihad' to a group that refuses manifest laws while professing Islam (الطائفة الممتنعة, 28/545). Ibn Ḥajar notes the same wider usage in Ibn ʿUmar's time and records that the correct view is otherwise: the merit of jihad خاص بقتال الكفار، بخلاف قتال البغاة ('is specific to fighting unbelievers, unlike fighting rebels'), Fatḥ al-Bārī 8/184. Add sources: Majmūʿ 28/545 (shamela.ws/book/7289/14136); Fatḥ al-Bārī 8/184 (shamela.ws/book/1673/4531).",
+   "evidence": [
+    {
+     "text": "Majmuʿ 28/545: «وقد اتفق علماء المسلمين على أن الطائفة الممتنعة إذا امتنعت عن بعض واجبات الإسلام الظاهرة المتواترة فإنه يجب قتالها»",
+     "url": "https://shamela.ws/book/7289/14136"
+    },
+    {
+     "text": "Fath 8/184: «أطلق على قتال من يخرج عن طاعة الإمام جهادا ... بحسب اعتقاده وإن كان الصواب عند غيره خلافه ... فإنه وإن كان مشروعا لكنه لا يصل الثواب فيه»",
+     "url": "https://shamela.ws/book/1673/4531"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-191",
+   "approved_version": "C-191",
+   "apply_text": "· severity 2 · application · note 86 (rd-jihad-against-muslims), 'Against it' paragraph  \n*Items: I1893*\n\n- **Problem:** The «جهادهم» at 28/413 refers to apostates following false prophets (Musaylima, Ṭulayḥa), not to 'groups that profess Islam'. The same page has the stronger sentence: «فإنه يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته» (Majmūʿ 28/413, https://shamela.ws/book/7289/14004).\n- **Now:** At 28/413 he calls the war on the apostates of Abū Bakr's time جهادهم.\n- **Proposed:** At 28/413 he applies the verb to the Tatars themselves: the steadfast believer يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته ('wages jihad on those who have turned on their heels ... who rose against the people of Islam, some of whom pronounced the two testimonies and called themselves Muslims without keeping its law').",
+   "original_proposal": "**C-191** · severity 2 · application · note 86 (rd-jihad-against-muslims), 'Against it' paragraph  \n*Items: I1893*\n\n- **Problem:** The «جهادهم» at 28/413 refers to apostates following false prophets (Musaylima, Ṭulayḥa), not to 'groups that profess Islam'. The same page has the stronger sentence: «فإنه يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته» (Majmūʿ 28/413, https://shamela.ws/book/7289/14004).\n- **Now:** At 28/413 he calls the war on the apostates of Abū Bakr's time جهادهم.\n- **Proposed:** At 28/413 he applies the verb to the Tatars themselves: the steadfast believer يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته ('wages jihad on those who have turned on their heels ... who rose against the people of Islam, some of whom pronounced the two testimonies and called themselves Muslims without keeping its law').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0440",
+   "approved_version": "M-0440",
+   "apply_text": "(قتال الكفار) in brackets is al-Ḥajjāwī's matn (al-Iqnāʿ); «خاصة، بخلاف المسلمين...» is al-Buhūtī's commentary. Quote also drops «وغيرهم».",
+   "original_proposal": "**M-0440** (I1886, speaker): (قتال الكفار) in brackets is al-Ḥajjāwī's matn (al-Iqnāʿ); «خاصة، بخلاف المسلمين...» is al-Buhūtī's commentary. Quote also drops «وغيرهم».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0441",
+   "approved_version": "M-0441",
+   "apply_text": "No English given for «عبارة عن قتال الكفار خاصة».",
+   "original_proposal": "**M-0441** (I1887, translation): No English given for «عبارة عن قتال الكفار خاصة».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0442",
+   "approved_version": "M-0442",
+   "apply_text": "No English given; also the quoted sentence uses قتال, not جهاد (the جهاد wording is two sentences later).",
+   "original_proposal": "**M-0442** (I1890, translation): No English given; also the quoted sentence uses قتال, not جهاد (the جهاد wording is two sentences later).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0443",
+   "approved_version": "M-0443",
+   "apply_text": "Quote ends at «الإسلام», omitting «أو أكثرها كالتتار» without an ellipsis; the omitted words name the Tatars.",
+   "original_proposal": "**M-0443** (I1892, other): Quote ends at «الإسلام», omitting «أو أكثرها كالتتار» without an ellipsis; the omitted words name the Tatars.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

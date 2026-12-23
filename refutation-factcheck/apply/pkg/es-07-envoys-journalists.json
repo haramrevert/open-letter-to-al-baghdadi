@@ -1,0 +1,85 @@
+{
+ "note": {
+  "id": "es-07-envoys-journalists",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 7: envoys yes; journalists by the authors' own analogy",
+  "en": [
+   "hence it is forbidden to kill journalists and aid workers"
+  ],
+  "ar": [
+   "وبالتالي لا يجوز قتل الصحفيين"
+  ],
+  "body": "<p><b>The first clause is accurate. The second is the authors' own analogy, with no classical text found, stated as 'Islam'.</b></p><p>The envoy rule is agreed. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/4173\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 10/244</a>: <span lang=ar dir=rtl>لا يجوز قتل رسول الكفار</span> ('it is not permitted to kill the unbelievers' envoy'). Ibn Qudāma gives its ground, a safe-conduct and reciprocity: <span lang=ar dir=rtl>فإننا لو قتلنا رسلهم، لقتلوا رسلنا، فتفوت مصلحة المراسلة</span> ('if we killed their envoys, they would kill ours, and the benefit of exchanging messages would be lost'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4158\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/244</a>. The immunity belongs to the mission: Ibn Masʿūd later had the same envoy, Ibn al-Nawwāḥa, beheaded once he was no longer an envoy (<a class=\"bk\" href=\"https://shamela.ws/book/117359/2279\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2762</a>).</p><p>The letter's own definition, someone sent from one party to another, does not fit Foley, Sotloff or Haines, who were seized, not sent. 'Emissaries of truth' and 'of mercy' are metaphors used as a legal premise. The Arabic body adds <span lang=ar dir=rtl>حرام بالاتفاق</span> ('forbidden by agreement') and gives no source; no senior scholar was found on record either for the analogy or against it. The Arabic summary names only journalists; the English adds 'aid workers'. See also the notes on §7.</p><p><b>Mohammed's own record.</b> It supports the first clause. To Musaylima's two envoys: <span lang=ar dir=rtl>أما واللهِ لولا أنَّ الرُّسلَ لا تُقتَلُ لضربتُ أعناقَكُما</span> ('by God, were it not that envoys are not killed, I would have your heads struck off'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2278\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2761</a>; and <span lang=ar dir=rtl>إني لا أخِيسُ بالعَهْدِ ولا أحبِسُ البُرُدَ</span> ('I do not break a covenant, and I do not hold back envoys'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2276\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2758</a>. Al-Arnaʾūṭ grades the first sound through its routes and the second's chain sound. It cuts against the analogy to journalists. Of Kaʿb ibn al-Ashraf, whose offence was his words, Mohammed asked <span lang=ar dir=rtl>مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ</span> ('who will deal with Kaʿb ibn al-Ashraf? He has offended God and his messenger'), and Kaʿb was lured out at night by a ruse and killed, <a class=\"bk\" href=\"https://shamela.ws/book/735/6089\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4037</a>, sound by its compiler's grading.</p>",
+  "sources": [
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/244 (OpenITI Shamela0000499)",
+   "Ibn Qudāma, al-Mughnī 9/244 (OpenITI Shamela0008463)",
+   "Abū Dāwūd no. 2762 (shamela.ws/book/117359/2279)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 7",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Extension unsupported in both versions; the English adds aid workers",
+  "basis": "The Arabic draws the same inference («وبالتالي لا يجوز قتل الصحفيين») and its body claims «حرام بالاتفاق»; the English summary adds 'aid workers'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-043",
+   "approved_version": "C-043",
+   "apply_text": "· severity 2 · application · Point 7: envoys yes; journalists by the authors' own analogy (es-07-envoys-journalists, note 15)  \n*Items: I0299*\n\n- **Problem:** Abū Dāwūd no. 2762 (https://shamela.ws/book/117359/2279): Ibn Masʿūd brought in followers of Musaylima and asked them to repent, «غير ابن النواحة», telling him «فأنت اليوم لست برسول», and had him beheaded. He was killed as an apostate follower of Musaylima, denied the repentance offered to the others; the lapse of envoy status is why he was no longer spared, not the cause.\n- **Now:** Ibn Masʿūd later had the same envoy, Ibn al-Nawwāḥa, beheaded once he was no longer an envoy\n- **Proposed:** Years later Ibn Masʿūd had the same man, Ibn al-Nawwāḥa, beheaded as a follower of Musaylima, without the offer of repentance made to the others, telling him «فأنت اليوم لست برسول» ('today you are not an envoy')",
+   "original_proposal": "**C-043** · severity 2 · application · Point 7: envoys yes; journalists by the authors' own analogy (es-07-envoys-journalists, note 15)  \n*Items: I0299*\n\n- **Problem:** Abū Dāwūd no. 2762 (https://shamela.ws/book/117359/2279): Ibn Masʿūd brought in followers of Musaylima and asked them to repent, «غير ابن النواحة», telling him «فأنت اليوم لست برسول», and had him beheaded. He was killed as an apostate follower of Musaylima, denied the repentance offered to the others; the lapse of envoy status is why he was no longer spared, not the cause.\n- **Now:** Ibn Masʿūd later had the same envoy, Ibn al-Nawwāḥa, beheaded once he was no longer an envoy\n- **Proposed:** Years later Ibn Masʿūd had the same man, Ibn al-Nawwāḥa, beheaded as a follower of Musaylima, without the offer of repentance made to the others, telling him «فأنت اليوم لست برسول» ('today you are not an envoy')",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-044",
+   "approved_version": "C-044.r1",
+   "apply_text": "Abu Dawud no. 2761; and to Abu Rafi', the envoy of Quraysh, who was drawn to Islam on seeing him and did not want to go back (he was sent back, and returned and became Muslim later),",
+   "original_proposal": "**C-044** · severity 2 · application · es-07-envoys-journalists (note 15), 'Mohammed's own record'  \n*Items: I0311*\n\n- **Problem:** Abū Dāwūd no. 2758 (https://shamela.ws/book/117359/2276) was said to Abū Rāfiʿ, Quraysh's envoy, who had become Muslim and did not want to go back; the note's layout makes both sayings to Musaylima's envoys. Abū Dāwūd adds his own remark after it: «هذا كان في ذلك الزمان، فأما اليوم فلا يصلح».\n- **Now:** Abū Dāwūd no. 2761; and\n- **Proposed:** Abū Dāwūd no. 2761; and to Abū Rāfiʿ, the envoy of Quraysh, who had become Muslim and wished to stay,",
+   "evidence": [
+    {
+     "text": "«بعثتني قريش ... ألقي في قلبي الإسلام ... إني لا أخيس بالعهد ولا أحبس البرد، ولكن ارجع ... ثم أتيت النبي فأسلمت»",
+     "url": "https://shamela.ws/book/117359/2276"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-045",
+   "approved_version": "C-045.r1",
+   "apply_text": "Of Ka'b ibn al-Ashraf, a poet whose offence in the reports was verbal: he «كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش» ('was a poet; he satirised the messenger of God and stirred up the unbelievers of Quraysh against him', Abu Dawud and al-Tirmidhi from al-Zuhri), and, Ibn Hajar adds, «تشبب بنساء المسلمين حتى آذاهم» ('wrote love verses about the Muslims' women until he harmed them'), Fath al-Bari 7/337 (https://shamela.ws/book/1673/4165),",
+   "original_proposal": "**C-045** · severity 2 · application · es-07-envoys-journalists (note 15)  \n*Items: I0313*\n\n- **Problem:** 'whose offence was his words' is partial. Fatḥ al-Bārī 7/337 (https://shamela.ws/book/1673/4165) reports «كان شاعرا، وكان يهجو رسول الله ﷺ ويحرض عليه كفار قريش». His words included incitement to war, not only satire. Agent 3's rewrite ('does not support a protection') softens the point, which still stands: a man killed for what he said and wrote.\n- **Now:** Of Kaʿb ibn al-Ashraf, whose offence was his words,\n- **Proposed:** Of Kaʿb ibn al-Ashraf, a poet whose offence was his words, satire of Mohammed and incitement of Quraysh to fight him (Fatḥ al-Bārī 7/337, https://shamela.ws/book/1673/4165),",
+   "evidence": [
+    {
+     "text": "Fath 7/337: «وتشبب بنساء المسلمين حتى آذاهم ... كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش»",
+     "url": "https://shamela.ws/book/1673/4165"
+    },
+    {
+     "text": "Approved M-0597.r1 (approved-before.md): harm verbal: satire, love verses, inciting Quraysh",
+     "url": "https://shamela.ws/book/1673/4165"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-046",
+   "approved_version": "C-046",
+   "apply_text": "· severity 1 · link · es-07-envoys-journalists (note 15)  \n*Items: I0314*\n\n- **Problem:** Link is al-Bughā (https://shamela.ws/book/735/6089), number shown 3811; only one numbering printed. Also in Muslim no. 1801.\n- **Now:** al-Bukhārī no. 4037,\n- **Proposed:** al-Bukhārī no. 4037 (al-Bughā no. 3811; also Muslim no. 1801),",
+   "original_proposal": "**C-046** · severity 1 · link · es-07-envoys-journalists (note 15)  \n*Items: I0314*\n\n- **Problem:** Link is al-Bughā (https://shamela.ws/book/735/6089), number shown 3811; only one numbering printed. Also in Muslim no. 1801.\n- **Now:** al-Bukhārī no. 4037,\n- **Proposed:** al-Bukhārī no. 4037 (al-Bughā no. 3811; also Muslim no. 1801),",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-047",
+   "approved_version": "C-047",
+   "apply_text": "· severity 2 · link · es-07-envoys-journalists (note 15), sources[0] and sources[1]  \n*Items: I0315, I0316*\n\n- **Problem:** OpenITI ids only. Read: Rawḍa 10/244 «لا يجوز قتل رسول الكفار» at https://shamela.ws/book/499/4173; al-Mughnī 9/244 «لقتلوا رسلنا» at https://shamela.ws/book/8463/4158.\n- **Now:** al-Nawawī, Rawḍat al-ṭālibīn 10/244 (OpenITI Shamela0000499) || Ibn Qudāma, al-Mughnī 9/244 (OpenITI Shamela0008463)\n- **Proposed:** al-Nawawī, Rawḍat al-ṭālibīn 10/244, https://shamela.ws/book/499/4173 || Ibn Qudāma, al-Mughnī 9/244, https://shamela.ws/book/8463/4158",
+   "original_proposal": "**C-047** · severity 2 · link · es-07-envoys-journalists (note 15), sources[0] and sources[1]  \n*Items: I0315, I0316*\n\n- **Problem:** OpenITI ids only. Read: Rawḍa 10/244 «لا يجوز قتل رسول الكفار» at https://shamela.ws/book/499/4173; al-Mughnī 9/244 «لقتلوا رسلنا» at https://shamela.ws/book/8463/4158.\n- **Now:** al-Nawawī, Rawḍat al-ṭālibīn 10/244 (OpenITI Shamela0000499) || Ibn Qudāma, al-Mughnī 9/244 (OpenITI Shamela0008463)\n- **Proposed:** al-Nawawī, Rawḍat al-ṭālibīn 10/244, https://shamela.ws/book/499/4173 || Ibn Qudāma, al-Mughnī 9/244, https://shamela.ws/book/8463/4158",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

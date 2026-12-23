@@ -1,0 +1,310 @@
+{
+ "slice": 3,
+ "notes_checked": 31,
+ "quotes_checked": 233,
+ "links_checked": 127,
+ "findings": [
+  {
+   "note": "aud-f10-consensus",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The two Arabic quotations given for Mawsūʿa 23/12 (سببه الكفر; استرقاق الأسرى والسبي) are not on the linked Shamela page 11430/13764 (which ends at «عجز»); they are on the next Shamela page, 11430/13765, which is also printed 23/12. Same fix needed in the sources line.",
+   "evidence": [
+    {
+     "text": "حُكْمِيٌّ يَقُومُ بِالإِْنْسَانِ سَبَبُهُ الْكُفْرُ ... أَوَّلاً: اسْتِرْقَاقُ الأَْسْرَى وَالسَّبْيِ مِنَ الأَْعْدَاءِ الْكُفَّارِ",
+     "url": "https://shamela.ws/book/11430/13765"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/11430/13764\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 23/12</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/11430/13765\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 23/12</a>"
+  },
+  {
+   "note": "aud-f11-kahf-mosque",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Abū Yaʿlā no. 902 runs over two pages: Khālid's second visit, the killing of the woman and «تلك العزى» are on 2/227 (181/878), not on the linked 2/226 (181/877). The sources line already says 2/226-227.",
+   "evidence": [
+    {
+     "text": "فأتاها خالدٌ، فإذا امرأةٌ عريانةٌ ناشرةٌ شعرها ... فعمَّمها بالسيف حتى قتلها ... قال: \"تِلْكَ الْعُزَّى\"",
+     "url": "https://shamela.ws/book/181/878"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/181/877\" target=\"_blank\" rel=\"noopener\">Abū Yaʿlā no. 902</a>",
+   "new": "Abū Yaʿlā no. 902 (<a class=\"bk\" href=\"https://shamela.ws/book/181/877\" target=\"_blank\" rel=\"noopener\">2/226</a>-<a class=\"bk\" href=\"https://shamela.ws/book/181/878\" target=\"_blank\" rel=\"noopener\">227</a>)"
+  },
+  {
+   "note": "aud-f11-kahf-mosque",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Aḥmad's «تهدم» answers a question about churches the dhimmīs built and new additions to them, and he limits it to cities the Muslims founded (فيما مصّره المسلمون). The note leaves out that limit, so the answer reads as a rule for all churches.",
+   "evidence": [
+    {
+     "text": "سُئِلَ أَبُو عَبْدِ اللَّهِ عَنِ الْبِيَعِ وَالْكَنَائِسِ الَّتِي بَنَاهَا أَهْلُ الذِّمَّةِ، وَمَا أَحْدَثُوا فِيهَا مِمَّا لَمْ يَكُنْ؟ قَالَ: تُهْدَمُ، وَلَيْسَ لَهُمْ أَنْ يُحْدِثُوا شَيْئًا مِنْ ذَلِكَ فِيمَا مَصَّرَهُ الْمُسْلِمُونَ، يُمْنَعُونَ مِنْ ذَلِكَ إِلَّا مِمَّا صُولِحُوا عَلَيْهِ",
+     "url": "https://shamela.ws/book/21747/1054"
+    }
+   ],
+   "old": "Aḥmad, asked about churches the dhimmīs built, said «<span lang=ar dir=rtl>تهدم</span>» ('they are demolished'), outside what a treaty grants",
+   "new": "Aḥmad, asked about churches the dhimmīs built and what they added to them, said «<span lang=ar dir=rtl>تهدم</span>» ('they are demolished'), in cities the Muslims founded and outside what a treaty grants"
+  },
+  {
+   "note": "aud-f11-kahf-mosque",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "For the second view in al-Mughnī 13/240 (churches in land taken by force may stay), Ibn Qudāma gives more than the Companions' practice: ʿUmar ibn ʿAbd al-ʿAzīz's order not to demolish any church, and a claimed ijmāʿ. That view protects churches standing on land that belongs to the Muslims, with no treaty and no ownership by the dhimmīs. So the closing rule, 'a treaty or ownership', is stronger than the page. Under the owner's rules the ijmāʿ claim is opinion and should be labelled.",
+   "evidence": [
+    {
+     "text": "والثانى، يجوزُ؛ ... ولأنَّ الصحابَةَ، رَضِىَ اللَّهُ عنهم، فَتَحُوا كثيرًا من البلادِ عَنْوَةً، فلم يَهْدِمُوا شيئًا من الكنائِس ... وقد كَتَبَ عمرُ بن عبد العزيز ... أَنْ لا يهدِمُوا بِيعَةً ولا كنيسةً ولا بَيْتَ نارٍ. ولأنَّ الإجْماعَ قد حَصَلَ على ذلك",
+     "url": "https://shamela.ws/book/6910/6928"
+    }
+   ],
+   "old": "What protects a non-Muslim building or grave in this law is a treaty or ownership, never a sanctity of its own.",
+   "new": "What protects a non-Muslim building or grave in this law is a treaty, ownership, or, on Ibn Qudāma's second view, the Companions' practice of leaving old churches standing (he adds ʿUmar ibn ʿAbd al-ʿAzīz's order and a claimed ijmāʿ, «<span lang=ar dir=rtl>ولأن الإجماع قد حصل على ذلك</span>», which is his opinion), never a sanctity of its own."
+  },
+  {
+   "note": "aud-f11-kahf-mosque",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "The closing sentence measures the letter against the rules for non-Muslim graves and houses of worship. But the graves the letter protects are those of prophets and Companions, which in this law are Muslims' graves, so those rules do not reach them. The counter-evidence that applies to them is already in the note: the curse hadith (al-Bukhārī 1390) and the levelling order (Muslim 969). As written, the sentence does not follow from the paragraph.",
+   "evidence": [
+    {
+     "text": "لا يجوز في الإسلام تدمير قبور الأنبياء والصحابة ومقاماتهم",
+     "url": "letter, Arabic summary point 20"
+    }
+   ],
+   "old": "The letter's protection of shrines meets none of these.",
+   "new": "These rules concern non-Muslims. The graves the letter names, of prophets and Companions, count in this law as Muslims' graves; against building over them and protecting shrines over them stand the curse hadith and the levelling order (Muslim no. 969) above."
+  },
+  {
+   "note": "aud-f11-kahf-mosque",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The number 3020 is the Sulṭāniyya/Fatḥ number, but the link opens al-Bughā's edition, where the page shows no. 2857. The same applies to 'al-Bukhārī no. 4355', whose link (735/6422) shows al-Bughā no. 4097.",
+   "evidence": [
+    {
+     "text": "٢٨٥٧ - حَدَّثَنَا مُسَدَّدٌ ... فَانْطَلَقَ إِلَيْهَا فَكَسَرَهَا وَحَرَّقَهَا",
+     "url": "https://shamela.ws/book/735/4850"
+    },
+    {
+     "text": "٤٠٩٧ - حَدَّثَنَا مُسَدَّدٌ ... فَكَسَرْنَاهُ. وَقَتَلْنَا مَنْ وَجَدْنَا عِنْدَهُ",
+     "url": "https://shamela.ws/book/735/6422"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/735/4850\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3020</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/735/4850\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3020</a> (al-Bughā no. 2857)"
+  },
+  {
+   "note": "aud-f11-burial",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "'al-Bukhārī no. 1390' links to al-Bughā's page, which numbers the report 1324; likewise 'no. 1391' (ʿĀʾisha's will) links to al-Bughā no. 1327. The Sulṭāniyya pages with these numbers are 1681/2236 (no. 1390) and 1681/2240 (no. 1391).",
+   "evidence": [
+    {
+     "text": "١٣٩٠ - حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ ... لَوْلَا ذَلِكَ أُبْرِزَ قَبْرُهُ",
+     "url": "https://shamela.ws/book/1681/2236"
+    },
+    {
+     "text": "١٣٩١ - وَعَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ... لَا تَدْفِنِّي مَعَهُمْ",
+     "url": "https://shamela.ws/book/1681/2240"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/735/2254\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1390</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/1681/2236\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1390</a> (al-Bughā no. 1324)"
+  },
+  {
+   "note": "aud-f13a-sword-grading",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Duḥaym's 'thiqa' and Abū Ḥātim's 'mustaqīm al-ḥadīth' for Ibn Thawbān, and al-ʿIjlī on Abū Munīb, are on Iqtiḍāʾ 1/270 (11620/259), not on the linked 1/269.",
+   "evidence": [
+    {
+     "text": "وقال عبد الرحمن بن إبراهيم دحيم هو ثقة وقال أبو حاتم هو مستقيم الحديث. وأما أبو منيب الجرشي فقال: فيه أحمد بن عبد الله العجلي هو ثقة وما علمت أحدا ذكره بسوء",
+     "url": "https://shamela.ws/book/11620/259"
+    }
+   ],
+   "old": "with Duḥaym calling him reliable (thiqa) and Abū Ḥātim 'sound in hadith' (mustaqīm al-ḥadīth), <a class=\"bk\" href=\"https://shamela.ws/book/11620/258\" target=\"_blank\" rel=\"noopener\">1/269</a>",
+   "new": "with Duḥaym calling him reliable (thiqa) and Abū Ḥātim 'sound in hadith' (mustaqīm al-ḥadīth), <a class=\"bk\" href=\"https://shamela.ws/book/11620/258\" target=\"_blank\" rel=\"noopener\">1/269</a>-<a class=\"bk\" href=\"https://shamela.ws/book/11620/259\" target=\"_blank\" rel=\"noopener\">270</a>"
+  },
+  {
+   "note": "aud-f13b-greater-jihad",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "The translation gives the name as 'Ibrāhīm b. ʿAbla' while the same parenthesis says the page prints عيلة and that the note reads it as Ibn Abī ʿAbla. The translation should render what is printed, so the correction is visible.",
+   "evidence": [
+    {
+     "text": "وهو من كلام إبراهيم بن عيلة",
+     "url": "https://shamela.ws/book/9576/503"
+    }
+   ],
+   "old": "it is from the words of Ibrāhīm b. ʿAbla'",
+   "new": "it is from the words of Ibrāhīm b. ʿAyla'"
+  },
+  {
+   "note": "aud-f13c-1400-rule",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "Softer than the source. The note gives al-Nasāʾī's 'weak' only through al-Dawlābī and then Ibn ʿAdī's doubt about al-Dawlābī, which suggests the verdict rests on a suspect reporter. On the next page al-Dhahabī gives al-Nasāʾī's verdict directly ('not reliable', once 'weak') and his own: no one may use him as proof. The black-banners note in this slice quotes 9/27 correctly.",
+   "evidence": [
+    {
+     "text": "وقال النسائي: ليس بثقة وقال مرة ضعيف ... قلت: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير",
+     "url": "https://shamela.ws/book/22669/4868"
+    }
+   ],
+   "old": "Nuʿaym himself is disputed: al-Dhahabī reports al-Nasāʾī's 'weak' through al-Dawlābī, and then Ibn ʿAdī's charge that al-Dawlābī is suspect in what he says of Nuʿaym (<a class=\"bk\" href=\"https://shamela.ws/book/22669/4867\" target=\"_blank\" rel=\"noopener\"><i>Siyar</i> 9/26</a>).",
+   "new": "Nuʿaym himself is disputed: al-Dhahabī reports al-Nasāʾī's 'weak' through al-Dawlābī, with Ibn ʿAdī's charge that al-Dawlābī is suspect in what he says of Nuʿaym (<a class=\"bk\" href=\"https://shamela.ws/book/22669/4867\" target=\"_blank\" rel=\"noopener\"><i>Siyar</i> 9/26</a>), but then gives al-Nasāʾī's verdict directly, «<span lang=ar dir=rtl>ليس بثقة وقال مرة ضعيف</span>» ('not reliable', and once 'weak'), and his own: no one may use him as proof (<a class=\"bk\" href=\"https://shamela.ws/book/22669/4868\" target=\"_blank\" rel=\"noopener\">9/27</a>)."
+  },
+  {
+   "note": "aud-p16-noncombatants",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "'[if spared]' is not what the text says. Al-Shirbīnī reads the clause as a consequence of the permission to kill: 'since killing them is permitted, they may be enslaved'; on the view that bars killing them they become slaves by capture itself. The bracket turns a consequence into a condition.",
+   "evidence": [
+    {
+     "text": "وَإِذَا جَازَ قَتْلُ الْمَذْكُورِينَ (فَيُسْتَرَقُّونَ وَتُسْبَى نِسَاؤُهُمْ) وَصِبْيَانُهُمْ وَمَجَانِينُهُمْ (وَ) تُغْنَمُ (أَمْوَالُهُمْ) وَإِذَا مَنَعْنَا قَتْلَهُمْ رَقُّوا بِنَفْسِ الْأَسْرِ",
+     "url": "https://shamela.ws/book/11444/2758"
+    }
+   ],
+   "old": "('[if spared] they are enslaved, and their women and property are taken')",
+   "new": "('so they may be enslaved, and their women and property taken'; al-Shirbīnī: since killing them is permitted they may be enslaved, and on the view that bars killing them they become slaves by capture itself)"
+  },
+  {
+   "note": "cmp-sum1-ijtihad",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The quoted words «ليست شرطا للولاية بل للأولوية» are Ibn al-Humām's restatement. The Hidāya's own wording on the page is «فالصحيح أن أهلية الاجتهاد شرط الأولوية».",
+   "evidence": [
+    {
+     "text": "وأما الثاني فالصحيح أن أهلية الاجتهاد شرط الأولوية ... وأما الثاني وهو اشتراط أهلية الاجتهاد فالصحيح أنها ليست شرطا للولاية بل للأولوية",
+     "url": "https://shamela.ws/book/21744/3352"
+    }
+   ],
+   "old": "The Hidāya text he explains on the same page makes ijtihad, for the judge, a condition of preference and not of validity: «<span lang=ar dir=rtl>لَيْسَتْ شَرْطًا لِلْوِلَايَةِ بَلْ لِلْأَوْلَوِيَّةِ</span>»",
+   "new": "The Hidāya text he explains on the same page makes ijtihad, for the judge, a condition of preference and not of validity («<span lang=ar dir=rtl>فالصحيح أن أهلية الاجتهاد شرط الأولوية</span>»), and he restates it: «<span lang=ar dir=rtl>لَيْسَتْ شَرْطًا لِلْوِلَايَةِ بَلْ لِلْأَوْلَوِيَّةِ</span>»"
+  },
+  {
+   "note": "cmp-sum1-ijtihad",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Probably the wrong side. In al-Muwāfaqāt 5/104 the editor's note 2 is keyed to «أم بأثقلهما» (taking the heavier view), and it goes on «قلت: والقائلون بالأخذ بأثقل القولين ذهبوا إليه للاحتياط». So Abū Manṣūr's report about the Ẓāhirīs most likely concerns the heavier view, not 'the more merciful' one the note says they defend. I could not reach al-Baḥr al-muḥīṭ 6/322 to confirm. Safest fix: drop the Ẓāhirīs from the list of defenders.",
+   "evidence": [
+    {
+     "text": "هَلْ يَجِبُ الْأَخْذُ بِأَخَفِّ الْقَوْلَيْنِ، أَمْ١ بِأَثْقَلِهِمَا٢؟ ... ٢ حكاه أبو منصور عن أهل الظاهر، وهذا القول ومقابله لا يصحان ... قلت: والقائلون بالأخذ بأثقل القولين ذهبوا إليه للاحتياط!!",
+     "url": "https://shamela.ws/book/11435/2395"
+    }
+   ],
+   "old": "; and the Ẓāhirīs, as Abū Manṣūr reports (<a class=\"bk\" href=\"https://shamela.ws/book/11435/2395\" target=\"_blank\" rel=\"noopener\">5/104 n. 2</a>).",
+   "new": "."
+  },
+  {
+   "note": "cmp-intro-nasiha",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The quote stops before an objection on the same page. Straight after Ibn al-Athīr's gloss the Lisān says it is open to question, because barring revolt against unjust rulers entails obeying them in what is not right. The note labels the gloss as opinion and disputed, but it should show that its own source records the objection.",
+   "evidence": [
+    {
+     "text": "وفي شرح هذا الحديث نظر وذلك في قوله نصيحة الأئمة أن يطيعهم في الحق ولا يرى الخروج عليهم إذا جاروا فأي فائدة في تقييد لفظه بقوله يطيعهم في الحق مع إطلاق قوله ولا يرى الخروج عليهم إذا جاروا وإذا منعه الخروج إذا جاروا لزم أن يطيعهم في غير الحق",
+     "url": "https://shamela.ws/book/1687/1420"
+    }
+   ],
+   "old": "That is Ibn al-Athīr's opinion (d. 606), the later majority position the letter takes in §21, which the note on §21 shows is disputed.",
+   "new": "That is Ibn al-Athīr's opinion (d. 606), the later majority position the letter takes in §21, which the note on §21 shows is disputed. The Lisān objects on the spot: «<span lang=ar dir=rtl>وفي شرح هذا الحديث نظر</span>» ('this explanation is open to question'), since if revolt against unjust rulers is barred, «<span lang=ar dir=rtl>لزم أن يطيعهم في غير الحق</span>» ('it follows that he obeys them in what is not right'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/1420\" target=\"_blank\" rel=\"noopener\">2/616</a>."
+  },
+  {
+   "note": "cmp-s2-istikhlaf-lexicon",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Ibn Kathīr does not make Abū Bakr's caliphate the first fulfilment. He first lists what was fulfilled in Mohammed's lifetime (Mecca, Khaybar, Bahrain, Arabia, Yemen, jizya from Hajar) and then Abū Bakr.",
+   "evidence": [
+    {
+     "text": "وقد فعل تبارك وتعالى ذلك وله الحمد والمنة فإنه لم يمت رسول الله حتى فتح الله عليه مكة وخيبر والبحرين وسائر جزيرة العرب ... ثم لما مات رسول الله ... قام بالأمر بعده خليفته أبو بكر الصديق فلم شعث ما وهى عند موته",
+     "url": "https://shamela.ws/book/1509/4635"
+    }
+   ],
+   "old": "Ibn Kathīr's own Tafsīr on 24:55 makes Abū Bakr's caliphate the first fulfilment of the promise:",
+   "new": "Ibn Kathīr's own Tafsīr on 24:55 makes Mohammed's own conquests the first fulfilment of the promise and Abū Bakr's caliphate the next:"
+  },
+  {
+   "note": "cmp-s2-istikhlaf-lexicon",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The Mawsūʿa's technical definition is general: «استنابة الإنسان غيره لإتمام عمله» ('a person deputing another to complete his work', on 3/251, Shamela 11430/1835). The prayer-leader is its first example, not its first sense.",
+   "evidence": [
+    {
+     "text": "وَفِي الاِصْطِلاَحِ: اسْتِنَابَةُ الإِْنْسَانِ غَيْرَهُ لإِِتْمَامِ ... عمله ومنه استخلاف الإمام غيره من المأمومين",
+     "url": "https://shamela.ws/book/11430/1835"
+    }
+   ],
+   "old": "The modern fiqh encyclopedia's first listed sense of <i>istikhlāf</i> is the prayer-leader appointing a replacement;",
+   "new": "The modern fiqh encyclopedia defines <i>istikhlāf</i> as a person deputing another to complete his work (<a class=\"bk\" href=\"https://shamela.ws/book/11430/1835\" target=\"_blank\" rel=\"noopener\">3/251</a>), and its first example is the prayer-leader appointing a replacement;"
+  },
+  {
+   "note": "cmp-s8-fitna",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The wording «واجب وإن لم يبدءونا» is Ibn al-Humām's restatement in his commentary (the Hidāya's own text reads «وإن لم يبدءوا للعمومات»), and he gives his reason: the proofs do not tie the obligation to their starting.",
+   "evidence": [
+    {
+     "text": "قوله وقتال الكفار الذين لم يسلموا ... واجب وإن لم يبدءونا لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم وهذا معنى قوله للعمومات",
+     "url": "https://shamela.ws/book/21744/2501"
+    }
+   ],
+   "old": "Four pages later the Hidāya, on which Ibn al-Humām is commenting, rules <span lang=ar dir=rtl>واجب وإن لم يبدءونا</span> ('[fighting them] is obligatory even if they do not start the fighting'), and he agrees",
+   "new": "Four pages later the Hidāya, on which Ibn al-Humām is commenting, rules that fighting them is obligatory even if they do not start it, and he explains: <span lang=ar dir=rtl>واجب وإن لم يبدءونا لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم</span> ('obligatory even if they do not start against us, because the proofs that make it obligatory do not tie the obligation to their starting')"
+  },
+  {
+   "note": "cmp-s8-fitna",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Ibn Ḥajar's comment on 'so-and-so' («لم أقف على تعيين اسم فلان») is on Fatḥ 8/184 (1673/4531). The 8/183 link after it holds al-Bukhārī's «وزاد عثمان بن صالح» line, not the comment.",
+   "evidence": [
+    {
+     "text": "وقوله أخبرني فلان وحيوة بن شريح لم أقف على تعيين اسم فلان وقيل إنه عبد الله بن لهيعة",
+     "url": "https://shamela.ws/book/1673/4531"
+    }
+   ],
+   "old": "it is said he is ʿAbd Allāh ibn Lahīʿa'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4530\" target=\"_blank\" rel=\"noopener\">Fatḥ 8/183</a>",
+   "new": "it is said he is ʿAbd Allāh ibn Lahīʿa', <a class=\"bk\" href=\"https://shamela.ws/book/1673/4531\" target=\"_blank\" rel=\"noopener\">8/184</a>), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4530\" target=\"_blank\" rel=\"noopener\">Fatḥ 8/183</a>"
+  },
+  {
+   "note": "cmp-s8-greater-jihad",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The quoted «فعل جميع الطاعات، هذا قول الأكثرين» starts on Zād al-masīr 3/252 (23619/1435) and ends on 3/253; only 3/253 is linked.",
+   "evidence": [
+    {
+     "text": "قوله تعالى وجاهدوا في الله في هذا الجهاد ثلاثة أقوال أحدها أنه فعل جميع الطاعات",
+     "url": "https://shamela.ws/book/23619/1435"
+    }
+   ],
+   "old": "(<a class=\"bk\" href=\"https://shamela.ws/book/23619/1436\" target=\"_blank\" rel=\"noopener\"><i>Zād al-masīr</i> 3/252-253</a>)",
+   "new": "(<i>Zād al-masīr</i> <a class=\"bk\" href=\"https://shamela.ws/book/23619/1435\" target=\"_blank\" rel=\"noopener\">3/252</a>-<a class=\"bk\" href=\"https://shamela.ws/book/23619/1436\" target=\"_blank\" rel=\"noopener\">253</a>)"
+  },
+  {
+   "note": "cmp-s8d-dharari",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Only Ibn Ḥajar (Fatḥ 6/147) has «أي في الحكم تلك الحالة». Muslim's editor glosses the answer differently, after al-Nawawī: «هم من آبائهم أي لا بأس بذلك».",
+   "evidence": [
+    {
+     "text": "قوله هم منهم أي في الحكم تلك الحالة",
+     "url": "https://shamela.ws/book/1673/3341"
+    },
+    {
+     "text": "فقال: هم من آبائهم. أي لا بأس بذلك",
+     "url": "https://shamela.ws/book/1727/4489"
+    }
+   ],
+   "old": "Ibn Ḥajar and Muslim's editor gloss it «<span lang=ar dir=rtl>أي في الحكم تلك الحالة</span>», 'that is, in ruling, in that situation'",
+   "new": "Ibn Ḥajar glosses it «<span lang=ar dir=rtl>أي في الحكم تلك الحالة</span>», 'that is, in ruling, in that situation', <a class=\"bk\" href=\"https://shamela.ws/book/1673/3341\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ</i> 6/147</a>"
+  }
+ ],
+ "unchecked": [
+  "aud-f11-burial: al-Tirmidhī no. 1018 number not seen on a Tirmidhī page; the gharīb grading confirmed via al-Suyūṭī, Jamʿ al-jawāmiʿ («ت غريب») and Ibn Kathīr, Musnad Abī Bakr.",
+  "aud-f11-kahf-mosque: al-Nasāʾī, al-Kubrā no. 11547 taken from Abū Yaʿlā's editor (not opened). Ibn Ḥibbān's and al-ʿUqaylī's weakening of al-Walīd b. Jumayʿ confirmed via search results (al-ʿUqaylī: «في حديثه اضطراب»), not on the linked page.",
+  "aud-f13a-sword-grading: al-Dhahabī's «إسناده صالح» (Siyar 15/509) and al-ʿIrāqī's «سنده صحيح» seen only as al-Baṣṣāra quotes them, as the note itself says.",
+  "aud-f13b-greater-jihad: Taʾrīkh Baghdād 13/523 in the Dār al-Kutub al-ʿIlmiyya edition not opened; only Bashshār's 15/685 seen.",
+  "cmp-sum1-ijtihad: al-Burhān: the quote (¶1492) is on archive.org leaf n826 (OCR checked). The printed vol./page 2/870 of ed. al-Dīb could not be checked (the scan's own page label is 828). The signatories figures (7 of 114, 41) come from another project report and were not checked. Al-Baḥr al-muḥīṭ was not reached for the Abū Manṣūr/Ẓāhirī report. The identification of «الرازي» as al-Jaṣṣāṣ is the note's own and could not be checked.",
+  "cmp-cover-date, cmp-summary-placement, cmp-intro-*: checked against the letter's text files (dates, order of sections, wording), not against the PDF page images.",
+  "cmp-s2-hakimiyya: the claim that ḥākimiyya in this sense is not in the classical lexicons was not searched exhaustively.",
+  "cmp-s2-istikhlaf-lexicon: the letter's 'al-Ṭabarī 9/28' edition not identified (the note already says so)."
+ ]
+}

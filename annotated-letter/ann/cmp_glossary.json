@@ -14,8 +14,8 @@
  {
   "term_ar": "تقليد",
   "translit": "taqlid",
-  "en": "following a school",
-  "def": "Following the rulings of a school or jurist without deriving them oneself. Every school has the muqallid mufti, who relays his school's rulings without being a mujtahid."
+  "en": "following another's ruling",
+  "def": "Following another's ruling without knowing its proof (al-Jurjani, al-Ta'rifat); following one specific school is a common form of it. Every school has the muqallid mufti, who relays his school's rulings without being a mujtahid."
  },
  {
   "term_ar": "فتوى",
@@ -63,19 +63,19 @@
   "term_ar": "كفر بواح",
   "translit": "kufr bawah",
   "en": "manifest unbelief",
-  "def": "Unbelief in a ruler that is open and proved by an unambiguous text, in the hadith on rebellion. Al-Khattabi glosses bawah as \"manifest, evident\"; it says nothing of the ruler's own admission."
+  "def": "Unbelief in a ruler that is open and proved by an unambiguous text, in the hadith on rebellion. Al-Khattabi, as quoted by Ibn Hajar (Fath al-Bari 13/8), glosses bawah as \"manifest, evident\", and Lisan al-'Arab as \"openly\" (2/416); it says nothing of the ruler's own admission."
  },
  {
   "term_ar": "شرك",
   "translit": "shirk",
   "en": "associating others with God",
-  "def": "Worshipping or ascribing divinity to anything besides God, the gravest sin in the tradition. Al-Tabari reads the fitna of Q 2:193 as shirk."
+  "def": "Worshipping or ascribing divinity to anything besides God, the gravest sin in the tradition. Al-Tabari reads the fitna of Q 2:193 as shirk; Ibn 'Umar read it as persecution (see fitna)."
  },
  {
   "term_ar": "فتنة",
   "translit": "fitna",
   "en": "trial; unbelief; civil strife",
-  "def": "A word with several senses: trial, temptation, civil strife. For Q 2:193 Lisan al-'Arab and al-Tabari give \"unbelief\" or \"shirk\", not \"sedition\"."
+  "def": "A word with several senses: trial, temptation, civil strife. For Q 2:193 Lisān al-ʿArab (Ibn Sīda) and al-Ṭabarī give \"unbelief\" or \"shirk\"; Ibn ʿUmar read it as the persecution of believers (al-Bukhārī 4514), a sense Lisān also lists (13/319). None gives \"sedition\"."
  },
  {
   "term_ar": "جهاد",
@@ -117,13 +117,13 @@
   "term_ar": "جزية",
   "translit": "jizya",
   "en": "poll tax on non-Muslims",
-  "def": "The tax taken from non-Muslim subjects under Q 9:29, paid \"while they are saghirun\", abased in the gloss of the lexicons and of al-Tabari."
+  "def": "The tax taken from non-Muslim subjects under Q 9:29, paid \"while they are saghirun\", \"humiliated\" in the gloss of the lexicons and of al-Tabari; al-Shafi'i's opinion reads it as submission to Muslim rule (Lisan 4/459), but 'Umar's orders to seal the necks of jizya-payers show a visible humiliation (see the note on 9:29)."
  },
  {
   "term_ar": "صاغرون",
   "translit": "saghirun",
-  "en": "abased, humbled",
-  "def": "Those paying jizya in Q 9:29. Lisan al-'Arab, al-Qamus, Maqayis and al-Tabari all gloss it as abasement; the letter renders it \"readily being subdued\"."
+  "en": "abased, humiliated",
+  "def": "Those paying jizya in Q 9:29. Lisān al-ʿArab glosses it أذلاء ('humiliated') and the ṣāghir as الراضي بالذل والضيم ('one who submits to humiliation and injustice'); al-Shāfiʿī's opinion, recorded there, reads it as 'the rule of the Muslims is applied to them' (4/459); al-Ṭabarī: أذلاء مقهورون; ʿUmar's orders to seal the necks of jizya-payers show a visible humiliation (see the note on 9:29). The letter renders it 'readily being subdued', which drops the humiliation."
  },
  {
   "term_ar": "ذمة",
@@ -135,13 +135,13 @@
   "term_ar": "أهل الكتاب",
   "translit": "ahl al-kitab",
   "en": "People of the Book",
-  "def": "Jews and Christians, from whom jizya is taken and whose women and slaughter are lawful to Muslims. Magians are \"treated as\" People of the Book for jizya by a hadith that presupposes they are not."
+  "def": "Jews and Christians, from whom jizya is taken and whose women and slaughter are lawful to Muslims. Magians are \"treated as\" People of the Book for jizya by a hadith («سنوا بهم سنة أهل الكتاب»; Ibn Ḥajar, Fatḥ al-Bārī 6/261, says of the Muwaṭṭaʾ version «وهذا منقطع مع ثقة رجاله», 'its chain is broken, though its narrators are reliable') that presupposes they are not."
  },
  {
   "term_ar": "مجوس",
   "translit": "majus",
   "en": "Magians, Zoroastrians",
-  "def": "Followers of the Persian religion. A hadith says \"treat them as the People of the Book are treated\"; the letter, without a source, counts the Yazidis among them."
+  "def": "Followers of the Persian religion. A hadith says \"treat them as the People of the Book are treated\" (Ibn Ḥajar, Fatḥ al-Bārī 6/261, on the Muwaṭṭaʾ version: «وهذا منقطع مع ثقة رجاله», 'its chain is broken, though its narrators are reliable'); the letter, without a source, counts the Yazidis among them."
  },
  {
   "term_ar": "سبايا",
@@ -165,13 +165,13 @@
   "term_ar": "طلقاء",
   "translit": "tulaqa'",
   "en": "spared captives",
-  "def": "Captives released without being enslaved, the name given to the Meccans at the conquest. Tha'lab also glosses it as \"those brought into Islam by force\"."
+  "def": "Captives released without being enslaved, the name given to the Meccans at the conquest. Tha'lab also glosses it as \"those brought into Islam by force\". Al-Bayhaqī holds that they were released under the earlier conditional guarantee of safety."
  },
  {
   "term_ar": "غلول",
   "translit": "ghulul",
   "en": "stealing from the spoils",
-  "def": "Embezzling from the booty before it is divided, \"specifically\" so in Lisan al-'Arab. The hadith \"do not commit ghulul\" is rendered in the letter as \"do not be severe\"."
+  "def": "Embezzling from the booty before it is divided: \"from the spoils specifically\" in Abu ʿUbayd's gloss in Lisan al-'Arab, which also gives the wider sense, any secret betrayal (al-Zajjaj, Ibn al-Athir; 11/500-501); al-Hidaya: \"ghulul is theft from the spoils\". The hadith \"do not commit ghulul\" is rendered in the letter as \"do not be severe\"."
  },
  {
   "term_ar": "حسبة",
@@ -183,7 +183,7 @@
   "term_ar": "هجرة",
   "translit": "hijra",
   "en": "emigration",
-  "def": "Moving from a land where one cannot practise Islam to Muslim rule. Ibn Qudama reports that the generality of scholars hold the duty remains until the Day of Resurrection."
+  "def": "Moving from a land where one cannot practise Islam to Muslim rule. Ibn Qudama reports that the generality of scholars hold that the ruling of emigration remains until the Day of Resurrection (al-Mughni 9/294); it is a duty for one who can leave and cannot practise his religion where he is."
  },
  {
   "term_ar": "استخلاف",
@@ -195,19 +195,19 @@
   "term_ar": "خلافة",
   "translit": "khilafa",
   "en": "caliphate",
-  "def": "Succession to Mohammed in rule over the Muslims. Abu Bakr's pledge, the model, was by 'Umar's own account a falta, made without deliberation and over the Ansar's opposition."
+  "def": "Succession to Mohammed in rule over the Muslims. Abu Bakr's pledge, the model, was by 'Umar's own account a falta, made suddenly, without prior deliberation (Lisan 2/67), after the Ansar had first opposed it. 'Umar added «ولكن الله وقى شرها» (\"but God averted its evil\") and forbade repeating it: «من بايع رجلا عن غير مشورة...» (al-Bukhari 6830)."
  },
  {
   "term_ar": "فلتة",
   "translit": "falta",
-  "en": "hasty, unplanned act",
-  "def": "\"Anything done without reflection\" (Lisan al-'Arab). 'Umar's word for the pledge to Abu Bakr in Bukhari 6830, the speech the letter quotes."
+  "en": "sudden, unplanned act",
+  "def": "A sudden, unplanned affair: فجأة ... إذا لم يكن عن تدبر ولا تردد (Lisān al-ʿArab 2/67). Ibn al-Athīr, quoted there: 'anything done without reflection', hastened 'for fear the matter would spread', and such a pledge was apt to stir up evil and strife. ʿUmar's own next words: ألا وإنها قد كانت كذلك، ولكن الله وقى شرها ('it was indeed so, but God averted its evil'), al-Bukhārī 6830, the speech the letter quotes. (<a class=\"bk\" href=\"https://shamela.ws/book/1687/871\" target=\"_blank\" rel=\"noopener\">Lisān 2/67</a>)"
  },
  {
   "term_ar": "الحاكمية",
   "translit": "al-hakimiyya",
   "en": "God's sovereignty as political programme",
-  "def": "The modern Islamist doctrine, associated with Mawdudi and Sayyid Qutb, that only God's law may govern. The Arabic letter names it; the English renders it \"rulership\"."
+  "def": "A modern coinage (al-Mawdūdī, Quṭb): God's sole sovereignty as a political programme. The Arabic letter uses it once, setting istikhlāf against it ('not ḥākimiyya but dwelling in their land'); the English renders it 'rulership', which loses the target (see the note on ḥākimiyya in §2)."
  },
  {
   "term_ar": "الأحكام السلطانية",
@@ -237,7 +237,7 @@
   "term_ar": "حديث موضوع",
   "translit": "mawdu'",
   "en": "fabricated report",
-  "def": "A hadith judged forged by the critics. Al-Sakhawi says of \"love of the homeland is part of faith\" only that he found no source; later critics called it mawdu'."
+  "def": "A hadith judged forged by the critics. Al-Ṣaghānī (d. 650) listed \"love of the homeland is part of faith\" as fabricated (as al-Maqāṣid's editor reports); al-Sakhāwī (d. 902) found no source but judged its meaning sound (his opinion); al-Qārī: it has no basis."
  },
  {
   "term_ar": "دولة",
@@ -248,32 +248,32 @@
  {
   "term_ar": "مرسل",
   "translit": "mursal",
-  "en": "chain missing its Companion",
-  "def": "A report whose chain skips the Companion between a later narrator and Mohammed; usually graded weak, though some schools accept it."
+  "en": "Successor's report from Mohammed",
+  "def": "What a Successor attributes directly to Mohammed («ما رفعه التابعي»); the missing link is unknown, not necessarily a Companion, and jurists and usul writers use mursal for any broken chain. Usually graded weak, though some schools accept it."
  },
  {
   "term_ar": "إجبار",
   "translit": "ijbār",
   "en": "a guardian's power to compel marriage",
-  "def": "The father's right, in the Mālikī and Shāfiʿī schools and one Ḥanbalī report, to marry off a virgin daughter without her consent."
+  "def": "The guardian's right to marry off a virgin daughter, even an adult one, without her consent: in the relied-upon view of the Mālikī, Shāfiʿī and Ḥanbalī schools (al-Inṣāf 8/55: «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»; the same page records the contrary report, chosen by Abū Bakr and Ibn Taymiyya, which al-Fāʾiq calls «الأصح»); for the Shāfiʿīs the grandfather too when there is no father (Minhāj p. 206); the Ḥanafīs give it over minors only."
  },
  {
   "term_ar": "دار الإسلام",
   "translit": "dar al-islam",
   "en": "abode of Islam",
-  "def": "Any land where the rulings of Islam prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). Defined by whose law rules, not by who attacked whom."
+  "def": "Any land where the rulings of Islam prevail openly (al-Mawsuʿa al-fiqhiyya 20/201, a modern compilation citing al-Badaʾiʿ 7/130-131). The same page gives the wider Shafiʿi definition: land Muslims inhabit, or once conquered, stays dar al-Islam. Defined by whose law rules, not by who attacked whom."
  },
  {
   "term_ar": "دار الحرب",
   "translit": "dar al-harb",
   "en": "abode of war",
-  "def": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201). The manuals' yearly raid is sent into it."
+  "def": "Any land where the rulings of unbelief prevail openly (al-Mawsuʿa al-fiqhiyya 20/201, a modern compilation citing al-Badaʾiʿ 7/130-131); for a land of Islam to become one, Abu Hanifa adds that it border dar al-harb and that no Muslim or dhimmi remain safe under the first guarantee (20/202). The manuals' yearly raid is sent into it."
  },
  {
   "term_ar": "حربي",
   "translit": "harbi",
   "en": "enemy alien; one at war",
-  "def": "A non-Muslim of a land without a covenant with the Muslims. Being harb ('at war') is a status, not an act: the Hanafis call it the cause of jihad and in the same lines make jihad an obligation Muslims initiate."
+  "def": "A non-Muslim of a land without a covenant with the Muslims. Being harb ('at war') is a status, not an act: the Hanafis call it the cause of jihad (Ibn Nujaym, al-Bahr al-ra'iq 5/76, quoting al-Nihaya) and in the same lines make jihad an obligation Muslims initiate."
  },
  {
   "term_ar": "علة",
@@ -285,7 +285,7 @@
   "term_ar": "ابتداءً",
   "translit": "ibtida'an",
   "en": "as an initiative",
-  "def": "Used of jihad as a communal duty that Muslims start, as against defence of an attacked land, which is an individual duty (Ibn Nujaym, al-Bahr al-ra'iq 5/76)."
+  "def": "Used of jihad as a communal duty that Muslims start, as against defence of an attacked land, which is an individual duty (Ibn Nujaym, al-Bahr al-ra'iq 5/76; on 5/77 he explains it: obligatory \"even if they do not begin against us\")."
  },
  {
   "term_ar": "غزو",
@@ -297,19 +297,19 @@
   "term_ar": "تغلب",
   "translit": "taghallub",
   "en": "seizure of power by force",
-  "def": "One of the recognised ways an imamate is contracted in the Shafi'i and Hanbali texts, alongside election by those who loose and bind and designation by the previous ruler."
+  "def": "One of the recognised ways an imamate is contracted, explicit in the Shāfiʿī and Ḥanbalī texts, held by Ibn al-Humām for the Ḥanafīs, and recorded by al-Zuḥaylī (modern) for all four schools (al-Fiqh al-islāmī 8/6166), alongside election by those who loose and bind and designation by the previous ruler."
  },
  {
   "term_ar": "رق",
   "translit": "riqq",
   "en": "slavery",
-  "def": "A legal status of being owned, defined in the fiqh literature as a legal incapacity whose cause is unbelief; war captivity is its first listed source (al-Mawsuʿa al-fiqhiyya 23/12)."
+  "def": "A legal status of being owned: in the modern al-Mawsuʿa al-fiqhiyya (23/12), \"a person's being owned by another person\"; some jurists of inheritance and fiqh define it as a legal incapacity whose cause is unbelief. War captivity is its first listed source."
  },
  {
   "term_ar": "مثلة",
   "translit": "muthla",
   "en": "mutilation",
-  "def": "Mutilating the living or the dead. Forbidden in the Hanafi Hidaya, which treats the mutilation in the 'Urani report as abrogated."
+  "def": "Mutilating the living or the dead. The Ḥanafī Hidāya says Muslims \"should not\" mutilate and treats the ʿUranī case as abrogated; al-Nawawī lists it as disapproved (karāha) beside things forbidden; al-Qāḍī ʿIyāḍ reports that only \"some\" read the ban as mere dislike. Mohammed had the ʿUranī raiders' hands and feet cut off and their eyes put out (al-Bukhārī 6804), which the Hidāya calls abrogated, and Mālik and al-Shāfiʿī allow retaliation in kind (al-Mughnī 8/304)."
  },
  {
   "term_ar": "بغاة",
@@ -327,7 +327,7 @@
   "term_ar": "كراهة",
   "translit": "karaha",
   "en": "disapproval, dislike",
-  "def": "A ruling short of prohibition: the act is discouraged but not forbidden. Al-Hasan and 'Ata' are reported to have disliked killing prisoners, not to have forbidden it."
+  "def": "In the later schools, a ruling short of prohibition. In the usage of the early generations the word could also mean prohibition: Ibn al-Qayyim warns that later followers wrongly read their imams' \"I dislike it\" as \"permitted\" (Iʿlām al-muwaqqiʿīn 1/32-34). So the reports that ʿAṭāʾ and al-Ḥasan \"disliked\" killing prisoners do not settle whether they forbade it; al-Ṭabarī lists ʿAṭāʾ, who \"disliked killing a polytheist in cold blood\", among those who held it not permitted, and al-Ḥasan forbade killing captives except in battle (Tafsīr 21/185-186)."
  },
  {
   "term_ar": "سبب النزول",
@@ -357,7 +357,7 @@
   "term_ar": "أمين الفتوى",
   "translit": "amin al-fatwa",
   "en": "fatwa secretary",
-  "def": "A staff mufti at Egypt's Dar al-Ifta. Several signatories hold or have held this mid-level post."
+  "def": "A staff mufti at Egypt's Dar al-Ifta."
  },
  {
   "term_ar": "لازم المذهب",

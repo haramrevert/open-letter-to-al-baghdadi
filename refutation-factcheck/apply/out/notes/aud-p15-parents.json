@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "aud-p15-parents",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s8",
+  "title": "Parents' consent: only for the communal jihad the letter denies",
+  "en": [
+   "Furthermore, all scholars agree that jihad is conditional upon the consent of one’s parents"
+  ],
+  "ar": [
+   "وجميع العلماء يرون أن الجهاد مشروط بإذن من الوالدين"
+  ],
+  "body": "<p><b>Overgeneralised, and it contradicts the letter's own thesis.</b> Ibn Qudāma limits the parents' permission to jihad that has not become obligatory: <span lang=ar dir=rtl>يعني إذا وجب عليه الجهاد. لم يعتبر إذن والديه</span> (\"when jihad becomes obligatory on him, his parents' permission is not considered\"), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4123\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/209</a>.</p><p>So consent applies only to the voluntary, communal jihad, which in the manuals is the campaign not forced by an enemy attack (9/197). Defence of a land that is attacked is an individual duty (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4111\" target=\"_blank\" rel=\"noopener\">9/197</a>), and there no consent is needed. The letter says only defensive jihad exists. If that were so, the consent rule would apply only to Muslims going from outside to help an attacked land, a narrower field than the letter's \"all scholars agree\" suggests.</p><p>The hadith reference itself is correct: al-Bukhārī no. 3004 (Fatḥ numbering) is <a class=\"bk\" href=\"https://shamela.ws/book/735/4820\" target=\"_blank\" rel=\"noopener\">al-Bughā no. 2842</a>, <span lang=ar dir=rtl>فَفِيهِمَا فَجَاهِدْ</span> ('then make your jihad in [serving] them').</p><p>Credit where it is due: for <i>voluntary</i> jihad the agreement is real. al-Khiraqī, in the text Ibn Qudāma explains: <span lang=ar dir=rtl>وإذا كان أبواه مسلمين، لم يجاهد تطوعا إلا بإذنهما</span> ('if his parents are Muslims, he does not go on jihad as a voluntary act except with their permission'), and Ibn Qudāma adds <span lang=ar dir=rtl>وبه قال مالك، والأوزاعي، والثوري، والشافعي، وسائر أهل العلم</span> ('Mālik, al-Awzāʿī, al-Thawrī, al-Shāfiʿī and the rest of the scholars hold this'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4122\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/208</a>. The letter's 'all scholars agree' is accurate for that case and drops the word 'voluntary'.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī <a href=\"https://shamela.ws/book/8463/4111\">9/197</a>, <a href=\"https://shamela.ws/book/8463/4123\">9/209</a>",
+   "al-Bukhārī no. 3004 (Fatḥ numbering) = <a href=\"https://shamela.ws/book/735/4820\">al-Bughā no. 2842</a>",
+   "<a href=\"https://shamela.ws/book/8463/4122\">al-Khiraqī with Ibn Qudāma, al-Mughnī 9/208</a>"
+  ],
+  "report": "Audit A, §4 #15",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same unqualified claim: وجميع العلماء يرون أن الجهاد مشروط بإذن من الوالدين.",
+  "verdict_line": "Overgeneralised in both versions",
+  "redline": []
+ }
+}

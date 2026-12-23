@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "sig-hilali-inheritance-2018",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "summary",
+  "title": "A signatory later overrode Q 4:11; al-Azhar University's spokesman disowned him",
+  "en": [
+   "Even then fatwas must follow Islamic legal theory as defined in the Classical texts"
+  ],
+  "ar": [
+   "ولا يجوز الاقتباس من آية في القرآن الكريم لحكم ما دون اعتبار جميع النصوص"
+  ],
+  "body": "<p><b>Sa'd al-Din al-Hilali, who signed as head of comparative fiqh at al-Azhar, later gave the kind of ruling this point forbids.</b> In November 2018 he called Tunisia's law equalising male and female inheritance <span lang=ar dir=rtl>صحيح فقهيا.. ولا يعارض كلام الله</span> ('juristically correct ... and not contrary to the word of God'). The 2:1 share of Q 4:11 is an explicit Quranic number, and the manuals apply it as settled law: sons and daughters «<span lang=ar dir=rtl>يقتسمون ما ورثوا للذكر مثل حظ الأنثيين</span>» (\"divide what they inherit, to the male the share of two females\"), Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/2597\" target=\"_blank\" rel=\"noopener\">al-Mughnī 6/275</a>.</p><p>Al-Azhar's Council of Senior Scholars condemned the call for equal inheritance, without naming him, as <span lang=ar dir=rtl>عبث بالشرع</span> ('tampering with the Sharia'), made with <span lang=ar dir=rtl>خيالات جامحة وأطروحات تصادم القواعد والمحكمات، ولا تستند إلى علم صحيح</span> ('wild fancies and theses that clash with the rules and the definitive texts and rest on no sound knowledge'). Al-Azhar University's spokesman Ahmad Zari' said <span lang=ar dir=rtl>الدكتور الهلالي لا يمثل جامعة الأزهر من قريب أو بعيد، بل يمثل شخصه</span> ('Dr al-Hilali does not represent al-Azhar University in any way; he represents himself'). Hashim Islam, formerly of al-Azhar's Fatwa Committee, demanded his dismissal.</p><p>A signatory of a letter that appeals to consensus against al-Baghdadi on slavery here set aside a definitive text that every school applies.</p>",
+  "sources": [
+   "<a href=\"https://arabi21.com/story/1140360\">arabi21, 27 Nov 2018</a>",
+   "Q 4:11",
+   "<a href=\"https://shamela.ws/book/8463/2597\">Ibn Qudāma, al-Mughnī 6/275</a>"
+  ],
+  "report": "Signatories report §4, no. 57 Sa'd al-Din al-Hilali, items 2-4 (page fetched)",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Rule stated in both versions; a signatory later broke it",
+  "basis": "EN summary 1 and AR summary 1 both require fatwas to follow the classical method and all the texts; the note concerns a signatory's 2018 record.",
+  "redline": []
+ }
+}

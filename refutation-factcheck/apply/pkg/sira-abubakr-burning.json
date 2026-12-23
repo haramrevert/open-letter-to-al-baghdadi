@@ -1,0 +1,66 @@
+{
+ "note": {
+  "id": "sira-abubakr-burning",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "The same caliph had a man burned alive",
+  "en": [
+   "do not burn or"
+  ],
+  "ar": [
+   "ولا تحرقن نخلا"
+  ],
+  "body": "<p><b>Abū Bakr's ban on burning palms sits beside a report, of the same chain type, of him burning a man.</b> Al-Ṭabarī, <a class=\"bk\" href=\"https://shamela.ws/book/9783/1538\" target=\"_blank\" rel=\"noopener\"><i>Taʾrīkh</i> 3/265</a>, Ibn Ḥumayd ← Salama ← Ibn Isḥāq ← ʿAbd Allāh ibn Abī Bakr: <span lang=ar dir=rtl>اخرج بِهِ إلى هذا البقيع فحرّقه فيه بالنار</span> ('take him out to this Baqīʿ and burn him there with fire'). The man was al-Fujāʾa, a Muslim who had turned to robbery and killing. A second version through Sayf ibn ʿUmar (<a class=\"bk\" href=\"https://shamela.ws/book/9783/1537\" target=\"_blank\" rel=\"noopener\">3/264</a>): <span lang=ar dir=rtl>ثُمَّ رمي بِهِ فيها مقموطا</span> ('then he was thrown into it with his hands and feet tied').</p><p>The Ibn Isḥāq route is <i>mursal</i>: ʿAbd Allāh ibn Abī Bakr is a late Successor. So is the letter's own Abū Bakr report, so chain grounds cannot keep one and drop the other.</p>",
+  "sources": [
+   "al-Ṭabarī, Taʾrīkh 3/264–265 (shamela.ws/book/9783/1537-1538)"
+  ],
+  "report": "Audit Part C, Finding 4(c); isnād symmetry table row 2",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic quotes the same orders (ولا تحرقن نخلا) and omits the same report.",
+  "verdict_line": "Omitted in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0571",
+   "approved_version": "M-0571.r1",
+   "apply_text": "The man was al-Fujāʾa, who came to Abū Bakr saying 'I am a Muslim', took arms, and then raided Muslims and apostates alike. Abū Bakr's letter calls him عدو الله ... يزعم أنه مسلم ('the enemy of God ... who claims to be a Muslim').",
+   "original_proposal": "**M-0571** (I2400, application): The page has Abū Bakr call him 'enemy of God' who claims to be a Muslim (يزعم أنه مسلم).",
+   "evidence": [
+    {
+     "text": "إن عدو الله الفجاءة أتاني يزعم أنه مسلم، ويسألني أن أقويه على من ارتد عن الإسلام",
+     "url": "https://shamela.ws/book/9783/1538"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0572",
+   "approved_version": "M-0572",
+   "apply_text": "Sayf ibn ʿUmar's route is itself weak by the critics' standard; the note should say so for symmetry.",
+   "original_proposal": "**M-0572** (I2401, application): Sayf ibn ʿUmar's route is itself weak by the critics' standard; the note should say so for symmetry.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0573",
+   "approved_version": "M-0573",
+   "apply_text": "Ibn Ḥumayd al-Rāzī in the Ibn Isḥāq route is also a weak link.",
+   "original_proposal": "**M-0573** (I2402, application): Ibn Ḥumayd al-Rāzī in the Ibn Isḥāq route is also a weak link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0574",
+   "approved_version": "M-0574",
+   "apply_text": "'book/9783/1537-1538' is not a valid URL.",
+   "original_proposal": "**M-0574** (I2404, link): 'book/9783/1537-1538' is not a valid URL.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

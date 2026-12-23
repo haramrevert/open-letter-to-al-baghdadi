@@ -1,0 +1,36 @@
+{
+ "note": {
+  "id": "cmp-s11-mukadhdhib",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s11",
+  "title": "Mukadhdhib is \"one who denies\", not an agnostic",
+  "en": [
+   "as well as on unbelievers and agnostics"
+  ],
+  "ar": [
+   "أو جاحد أو مكذب"
+  ],
+  "body": "<p>Minor mistranslation in the <a class=\"bk\" href=\"https://shamela.ws/book/20855/3052\" target=\"_blank\" rel=\"noopener\">al-Qurtubi quotation</a>. <span lang=ar dir=rtl>مكذّب</span>, from <span lang=ar dir=rtl>كذّب</span>, is one who declares someone a liar or rejects a message as false (<a class=\"bk\" href=\"https://shamela.ws/book/1687/704\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 1/704-705</a>), an active denier. The letter's \"unbelievers\" for <span lang=ar dir=rtl>جاحد</span> is also loose: al-Jawharī, quoted in Lisān, defines <span lang=ar dir=rtl>الجحود</span> as <span lang=ar dir=rtl>الإنكار مع العلم</span> ('denial against knowledge', <a class=\"bk\" href=\"https://shamela.ws/book/1687/1548\" target=\"_blank\" rel=\"noopener\">Lisān 3/106</a>). \"Agnostic\" (one who does not claim to know) is a modern category with a different meaning. The quoted passage, <span lang=ar dir=rtl>تؤخذ الجزية من كل عابد وثن أو نار أو جاحد أو مكذب</span>, is about who pays jizya, so the change does not affect the letter's argument, but it shows the English adapting terms to a modern reader.</p>",
+  "sources": [
+   "Letter §11, quoting al-Qurṭubī, Tafsīr 8/110 (fn. 44); AR p. 19, page image checked",
+   "<a href=\"https://shamela.ws/book/20855/3052\">al-Qurṭubī, Tafsīr 8/110</a>",
+   "<a href=\"https://shamela.ws/book/1687/704\">Ibn Manẓūr, Lisān al-ʿArab 1/704-705 (k-dh-b)</a>",
+   "<a href=\"https://shamela.ws/book/1687/1548\">Ibn Manẓūr, Lisān al-ʿArab 3/106 (j-ḥ-d)</a>"
+  ],
+  "report": "Audit Part B, Part 1 (§11)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic quotation has أو جاحد أو مكذب; 'agnostics' is the English rendering.",
+  "verdict_line": "Wrong in the English only: «مكذب» is one who rejects the message as false",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "agnostics",
+    "fix": "those who reject it as false"
+   }
+  ]
+ }
+}

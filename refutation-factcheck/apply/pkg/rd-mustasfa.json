@@ -1,0 +1,71 @@
+{
+ "note": {
+  "id": "rd-mustasfa",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Ghazālī, al-Mustaṣfā p. 342: right page, in a chapter that lowers the bar",
+  "en": [
+   "Al-Ghazali has said similar things in Al-Mustasfa (Vol. 1, p.342)",
+   "without considering the entire Qur’an and Hadith"
+  ],
+  "ar": [
+   "وكذلك قال قريباً منه الإمام الغزالي في ”المستصفى“ (١/ ٣٤٢)"
+  ],
+  "body": "<p><b>Accurate citation, cited for the opposite of its point.</b> The page holds al-Ghazālī's conditions for the mujtahid, and 'similar things' is fair for his list of disciplines. One nuance cuts against the executive summary: al-Ghazālī explicitly lightens the demand.</p><p><span lang=ar dir=rtl>وَلْنُخَفِّفْ عَنْهُ أَمْرَيْنِ: أَحَدَهُمَا: أَنَّهُ لَا يُشْتَرَطُ مَعْرِفَةُ جَمِيعِ الْكِتَابِ بَلْ مَا تَتَعَلَّقُ بِهِ الْأَحْكَامُ مِنْهُ وَهُوَ مِقْدَارُ خَمْسِمِائَةِ آيَةٍ. الثَّانِيَ لَا يُشْتَرَطُ حِفْظُهَا</span> ('Let us lighten two things for him: first, knowledge of the whole Book is not required, only the part on which rulings depend, about five hundred verses; second, memorising them is not required').</p><p>The chapter is built on lightening. Two pages on: <span lang=ar dir=rtl>اجتماع هذه العلوم الثمانية إنما يشترط في حق المجتهد المطلق الذي يفتي في جميع الشرع، وليس الاجتهاد عندي منصبا لا يتجزأ</span> ('combining these eight sciences is required only of the absolute mujtahid who gives fatwas on the whole Law; ijtihād in my view is not a rank that cannot be divided'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/343\" target=\"_blank\" rel=\"noopener\">p. 345</a>. He also waives the grammarians' depth and the branches of fiqh (<a class=\"bk\" href=\"https://shamela.ws/book/5459/342\" target=\"_blank\" rel=\"noopener\">p. 344</a>).</p><p>The English summary asks for 'the entire Qur'an and Hadith'. The authority the letter cites asks for about five hundred verses.</p>",
+  "sources": [
+   "al-Ghazālī, al-Mustaṣfā p. 342 (shamela.ws/book/5459/340)",
+   "al-Ghazālī, al-Mustaṣfā pp. 344–345 (ed. ʿAbd al-Shāfī, Dār al-Kutub al-ʿIlmiyya 1993; OpenITI Shamela0005459)"
+  ],
+  "report": "Audit Part D, Finding 14; D §3",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Citation correct in both versions; the cited chapter argues for a lighter standard",
+  "basis": "Both versions cite al-Mustaṣfā 1/342 for the mufti's disciplines; the page matches.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-148",
+   "approved_version": "C-148",
+   "apply_text": "· severity 2 · verdict · note 7 (rd-mustasfa)  \n*Items: I1374, I1375, I1383*\n\n- **Problem:** The letter cites al-Mustaṣfā p. 342 in §2 only for the mufti's disciplines, which the note calls fair. The phrase set against it, 'the entire Qur'an and Hadith', is in executive summary point 1 (en_text.md l.8), whose preceding sentence says 'everything that the Qur'an and Hadith teach related to that matter', and the Arabic body §1 says «دون إحاطةٍ بكل ما جاء في الكتاب والسنة عن الموضوع» (ar/p01-11 l.34). Al-Ghazālī's 500 verses (p. 342, https://shamela.ws/book/5459/340) concern the mujtahid's general knowledge, and he still requires that he can find «الآية المحتاج إليها في وقت الحاجة» (p. 343, https://shamela.ws/book/5459/341). So 'cited for the opposite of its point' is overstated. Agent 3 calls the source line 'the English of §1'; it is the English executive summary.\n- **Now:** Accurate citation, cited for the opposite of its point.  ||  The English summary asks for 'the entire Qur'an and Hadith'. The authority the letter cites asks for about five hundred verses.\n- **Proposed:** Accurate citation; the chapter it cites sets a lighter bar than the letter's English summary suggests.  ||  The English summary asks for 'the entire Qur'an and Hadith' (the Arabic body, more exactly, for everything the Book and the Sunna say on the topic). The authority the letter cites asks for about five hundred verses of rulings, known well enough to find the one needed when it is needed.",
+   "original_proposal": "**C-148** · severity 2 · verdict · note 7 (rd-mustasfa)  \n*Items: I1374, I1375, I1383*\n\n- **Problem:** The letter cites al-Mustaṣfā p. 342 in §2 only for the mufti's disciplines, which the note calls fair. The phrase set against it, 'the entire Qur'an and Hadith', is in executive summary point 1 (en_text.md l.8), whose preceding sentence says 'everything that the Qur'an and Hadith teach related to that matter', and the Arabic body §1 says «دون إحاطةٍ بكل ما جاء في الكتاب والسنة عن الموضوع» (ar/p01-11 l.34). Al-Ghazālī's 500 verses (p. 342, https://shamela.ws/book/5459/340) concern the mujtahid's general knowledge, and he still requires that he can find «الآية المحتاج إليها في وقت الحاجة» (p. 343, https://shamela.ws/book/5459/341). So 'cited for the opposite of its point' is overstated. Agent 3 calls the source line 'the English of §1'; it is the English executive summary.\n- **Now:** Accurate citation, cited for the opposite of its point.  ||  The English summary asks for 'the entire Qur'an and Hadith'. The authority the letter cites asks for about five hundred verses.\n- **Proposed:** Accurate citation; the chapter it cites sets a lighter bar than the letter's English summary suggests.  ||  The English summary asks for 'the entire Qur'an and Hadith' (the Arabic body, more exactly, for everything the Book and the Sunna say on the topic). The authority the letter cites asks for about five hundred verses of rulings, known well enough to find the one needed when it is needed.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0301",
+   "approved_version": "M-0301",
+   "apply_text": "Quote verified verbatim on p. 342; no link in the body. The sentence goes on «عَنْ ظَهْرِ قَلْبِهِ بَلْ أَنْ يَكُونَ عَالِمًا بِمَوَاضِعِهَا بِحَيْثُ يَطْلُبُ فِيهَا الْآيَةَ الْمُحْتَاجَ إلَيْهَا وَقْتَ الْحَاجَةِ» (but he must know where they are, so as to look up the verse he needs when he needs it); the translation 'memorising them is not required' is accurate for the cut, but the condition after it belongs in the English to avoid overstating the lightening.",
+   "original_proposal": "**M-0301** (I1379, link): Quote verified verbatim on p. 342; no link in the body. The sentence goes on «عَنْ ظَهْرِ قَلْبِهِ بَلْ أَنْ يَكُونَ عَالِمًا بِمَوَاضِعِهَا بِحَيْثُ يَطْلُبُ فِيهَا الْآيَةَ الْمُحْتَاجَ إلَيْهَا وَقْتَ الْحَاجَةِ» (but he must know where they are, so as to look up the verse he needs when he needs it); the translation 'memorising them is not required' is accurate for the cut, but the condition after it belongs in the English to avoid overstating the lightening.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0302",
+   "approved_version": "M-0302",
+   "apply_text": "Quote starts at the foot of p. 344 and ends on p. 345 (https://shamela.ws/book/5459/342 and /343). Translation accurate; «منصبا لا يتجزأ» = 'a rank that cannot be divided' is good.",
+   "original_proposal": "**M-0302** (I1381, link): Quote starts at the foot of p. 344 and ends on p. 345 (https://shamela.ws/book/5459/342 and /343). Translation accurate; «منصبا لا يتجزأ» = 'a rank that cannot be divided' is good.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0303",
+   "approved_version": "M-0303",
+   "apply_text": "See I1383.",
+   "original_proposal": "**M-0303** (I1384, application): See I1383.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0304",
+   "approved_version": "M-0304",
+   "apply_text": "No link in the sources entry.",
+   "original_proposal": "**M-0304** (I1387, link): No link in the sources entry.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

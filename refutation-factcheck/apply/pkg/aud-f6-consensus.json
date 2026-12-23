@@ -1,0 +1,115 @@
+{
+ "note": {
+  "id": "aud-f6-consensus",
+  "cat": "false",
+  "severity": 3,
+  "section": "s22",
+  "title": "'Consensus from all Muslims' for a caliphate: no school sets it",
+  "en": [
+   "It is forbidden in Islam to declare a caliphate without consensus from all Muslims.",
+   "However, a new caliphate requires consensus from Muslims and not just from those in some small corner of the world"
+  ],
+  "ar": [
+   "إعلان الخلافة بدون إجماع الأمة الإسلامية",
+   "لكن الخلافة الجديدة تتطلب إجماعا من المسلمين"
+  ],
+  "body": "<p><b>No school makes the consensus of all Muslims a condition, and the Shāfiʿī and Ḥanbalī texts validate even a caliphate taken by force.</b></p><p>Shāfiʿī, al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/3975\" target=\"_blank\" rel=\"noopener\"><i>Rawḍat al-ṭālibīn</i> 10/46</a>: the third way is <span lang=ar dir=rtl>القهر والاستيلاء</span> ('subjugation and seizure'). Whoever subdues the people by his troops, <span lang=ar dir=rtl>انعقدت خلافته</span> ('his caliphate is contracted'). Even if he is a sinner or ignorant, the sounder view is that it is contracted, 'even though he sins by his act'.</p><p>Ḥanbalī, Aḥmad in the ʿAbdūs creed, quoted by al-Buhūtī, <a class=\"bk\" href=\"https://shamela.ws/book/622/6691\" target=\"_blank\" rel=\"noopener\"><i>Kashshāf al-qināʿ</i> 14/203</a>: <span lang=ar dir=rtl>فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا</span> ('it is not lawful for anyone who believes in God to pass a night without regarding him as imam, whether he is righteous or wicked').</p><p>Al-Juwaynī, whom the letter quotes in §1 for the mufti's qualifications, states the reverse of its rule: <span lang=ar dir=rtl>مما يقطع به أن الإجماع ليس شرطا في عقد الإمامة بالإجماع</span> ('it is certain, by consensus, that consensus is not a condition for contracting the imamate'), and gives Abū Bakr's example: he ruled and sent armies <span lang=ar dir=rtl>ولم ينتظر في تنفيذ الأمور انتشار الأخبار في أقطار خطة الإسلام</span> ('and did not wait, in carrying out affairs, for the news to spread through the lands of Islam'), <a class=\"bk\" href=\"https://shamela.ws/book/8323/64\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-umam</i> ¶82, p. 67</a>.</p><p>The point here is only that the letter's stated rule is not the classical rule. How these texts bear on al-Baghdadi's own claim is taken up in the note on 'who gave you authority' and in the appendix 'Al-Baghdadi by the same books'.</p><p>The modern fiqh encyclopedia states the classical rule: <span lang=ar dir=rtl>اخْتِيَارُ أَهْل الْحَل وَالْعَقْدِ لِلإِْمَامِ وَبَيْعَتُهُمْ لَهُ هِيَ الأَْصْل فِي انْعِقَادِ الإِْمَامَةِ</span> ('the choice of the imam by those who loose and bind, and their pledge to him, is the basis of contracting the imamate'), and goes on to contracting it by designation or by seizure (<i>taghallub</i>), <a class=\"bk\" href=\"https://shamela.ws/book/11430/5671\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 9/278</a>. The electors are a body of notables, not all Muslims.</p><p>The authority the letter quotes on the mufti says the opposite here. Al-Juwaynī, <a class=\"bk\" href=\"https://shamela.ws/book/8323/64\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-Umam</i> 1/52-53</a>: <span lang=ar dir=rtl>مما نقطع به أن الإجماع ليس شرطا في عقد الإمامة بالإجماع</span> ('one of the things we hold as certain is that, by consensus, consensus is not a condition for contracting the imamate'). Abū Bakr's pledge was valid and he governed without waiting for the news to reach the provinces: <span lang=ar dir=rtl>فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها</span> ('so it is clear, from the nature of the imamate, that making consensus a condition of its contract is impossible'). The letter cites al-Juwaynī for its standard on the mufti and then contradicts him on the caliphate.</p>",
+  "sources": [
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975)",
+   "al-Buhūtī, Kashshāf al-qināʿ 14/203, quoting Aḥmad (shamela.ws/book/622/6691)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 9/278 (shamela.ws/book/11430/5671)",
+   "al-Juwaynī, Ghiyāth al-Umam 1/52-53 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)",
+   "al-Juwaynī, Ghiyāth al-umam ¶82, p. 67 (ed. al-Dīb, 2nd ed. 1401) (shamela.ws/book/8323/64)"
+  ],
+  "report": "Audit A, Finding 6 (Arabic: Comparison T1 #35)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic sets the same condition: إعلان الخلافة بدون إجماع الأمة الإسلامية and الخلافة الجديدة تتطلب إجماعا من المسلمين.",
+  "verdict_line": "Wrong in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-130",
+   "approved_version": "C-130",
+   "apply_text": "· severity 2 · application · note 42 (aud-f6-consensus), Kashshāf quote  \n*Items: I1054*\n\n- **Problem:** Quote exact (Kashshāf 14/203, https://shamela.ws/book/622/6691, Aḥmad in the riwāya of ʿAbdūs) but cut from its condition «ومن غلب عليهم بالسيف حتى صار خليفة وسمي أمير المؤمنين»; the matn of al-Iqnāʿ adds «حتى أذعنوا له، ودعوه إماما». Without it the reader cannot see the rule covers only a ruler who has actually prevailed.\n- **Now:** «فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا» ('it is not lawful for anyone who believes in God to pass a night without regarding him as imam, whether he is righteous or wicked')\n- **Proposed:** «ومن غلب عليهم بالسيف حتى صار خليفة وسمي أمير المؤمنين، فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا» ('whoever overcomes them by the sword until he becomes caliph and is called Commander of the Faithful: no one who believes in God may pass a night without regarding him as imam, whether he is righteous or wicked'); al-Buhūtī's base text sets the condition «حتى أذعنوا له، ودعوه إماما» ('until they submit to him and call him imam')",
+   "original_proposal": "**C-130** · severity 2 · application · note 42 (aud-f6-consensus), Kashshāf quote  \n*Items: I1054*\n\n- **Problem:** Quote exact (Kashshāf 14/203, https://shamela.ws/book/622/6691, Aḥmad in the riwāya of ʿAbdūs) but cut from its condition «ومن غلب عليهم بالسيف حتى صار خليفة وسمي أمير المؤمنين»; the matn of al-Iqnāʿ adds «حتى أذعنوا له، ودعوه إماما». Without it the reader cannot see the rule covers only a ruler who has actually prevailed.\n- **Now:** «فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا» ('it is not lawful for anyone who believes in God to pass a night without regarding him as imam, whether he is righteous or wicked')\n- **Proposed:** «ومن غلب عليهم بالسيف حتى صار خليفة وسمي أمير المؤمنين، فلا يحل لأحد يؤمن بالله يبيت ولا يراه إماما، برا كان أو فاجرا» ('whoever overcomes them by the sword until he becomes caliph and is called Commander of the Faithful: no one who believes in God may pass a night without regarding him as imam, whether he is righteous or wicked'); al-Buhūtī's base text sets the condition «حتى أذعنوا له، ودعوه إماما» ('until they submit to him and call him imam')",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-131",
+   "approved_version": "C-131",
+   "apply_text": "· severity 2 · link · note 42 (aud-f6-consensus), last paragraph  \n*Items: I1064*\n\n- **Problem:** The al-Juwaynī passage is quoted twice. The second time it is cited as '1/52-53' of another edition not read on a page, with «نقطع» where the edition linked (al-Dīb, p. 67, https://shamela.ws/book/8323/64) reads «مما يقطع به». Its conclusion «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» is verified on p. 68 (https://shamela.ws/book/8323/65) and should be kept.\n- **Now:** The authority the letter quotes on the mufti says the opposite here. Al-Juwaynī, Ghiyāth al-Umam 1/52-53: «مما نقطع به أن الإجماع ليس شرطا في عقد الإمامة بالإجماع» ('one of the things we hold as certain is that, by consensus, consensus is not a condition for contracting the imamate'). Abū Bakr's pledge was valid and he governed without waiting for the news to reach the provinces: «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» ('so it is clear, from the nature of the imamate, that making consensus a condition of its contract is impossible'). The letter cites al-Juwaynī for its standard on the mufti and then contradicts him on the caliphate.  [also source line: 'al-Juwaynī, Ghiyāth al-Umam 1/52-53 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)']\n- **Proposed:** Delete this paragraph and the 1/52-53 source line. In the first al-Juwaynī paragraph, after 'Ghiyāth al-umam ¶82, p. 67' add: '. He concludes «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» ('so it is clear, from the nature of the imamate, that making consensus a condition of its contract is impossible'), p. 68 (https://shamela.ws/book/8323/65). The letter cites al-Juwaynī for its standard on the mufti and then contradicts him on the caliphate.'",
+   "original_proposal": "**C-131** · severity 2 · link · note 42 (aud-f6-consensus), last paragraph  \n*Items: I1064*\n\n- **Problem:** The al-Juwaynī passage is quoted twice. The second time it is cited as '1/52-53' of another edition not read on a page, with «نقطع» where the edition linked (al-Dīb, p. 67, https://shamela.ws/book/8323/64) reads «مما يقطع به». Its conclusion «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» is verified on p. 68 (https://shamela.ws/book/8323/65) and should be kept.\n- **Now:** The authority the letter quotes on the mufti says the opposite here. Al-Juwaynī, Ghiyāth al-Umam 1/52-53: «مما نقطع به أن الإجماع ليس شرطا في عقد الإمامة بالإجماع» ('one of the things we hold as certain is that, by consensus, consensus is not a condition for contracting the imamate'). Abū Bakr's pledge was valid and he governed without waiting for the news to reach the provinces: «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» ('so it is clear, from the nature of the imamate, that making consensus a condition of its contract is impossible'). The letter cites al-Juwaynī for its standard on the mufti and then contradicts him on the caliphate.  [also source line: 'al-Juwaynī, Ghiyāth al-Umam 1/52-53 (ed. Fuʾād ʿAbd al-Munʿim and Muṣṭafā Ḥilmī, Dār al-Daʿwa 1979; OpenITI ShamAY0034346)']\n- **Proposed:** Delete this paragraph and the 1/52-53 source line. In the first al-Juwaynī paragraph, after 'Ghiyāth al-umam ¶82, p. 67' add: '. He concludes «فاستبان من وضع الإمامة استحالة اشتراط الإجماع في عقدها» ('so it is clear, from the nature of the imamate, that making consensus a condition of its contract is impossible'), p. 68 (https://shamela.ws/book/8323/65). The letter cites al-Juwaynī for its standard on the mufti and then contradicts him on the caliphate.'",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0206",
+   "approved_version": "M-0206",
+   "apply_text": "Rawḍa 10/46 (https://shamela.ws/book/499/3975) states the condition: فإذا مات الإمام فتصدى للإمامة من جمع شرائطها من غير استخلاف ولا بيعة وقهر الناس بشوكته وجنوده, i.e. seizure after the imam's death, by one who 'subdues the people'. The purpose clause is لينتظم شمل المسلمين ('so that the Muslims' order holds together'). The note's summary omits 'after the imam has died'.",
+   "original_proposal": "**M-0206** (I1050, application): Rawḍa 10/46 (https://shamela.ws/book/499/3975) states the condition: فإذا مات الإمام فتصدى للإمامة من جمع شرائطها من غير استخلاف ولا بيعة وقهر الناس بشوكته وجنوده, i.e. seizure after the imam's death, by one who 'subdues the people'. The purpose clause is لينتظم شمل المسلمين ('so that the Muslims' order holds together'). The note's summary omits 'after the imam has died'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0207",
+   "approved_version": "M-0207",
+   "apply_text": "The note makes the Juwaynī point twice (paragraph 3 and the last paragraph), with two editions and two readings (يقطع on Shamela al-Dīb, نقطع in the unlinked 1/52-53 edition). The letter quotes al-Juwaynī's al-Burhān (2/870) in §1, not Ghiyāth; 'the authority the letter quotes' is right only at author level.",
+   "original_proposal": "**M-0207** (I1063, consistency): The note makes the Juwaynī point twice (paragraph 3 and the last paragraph), with two editions and two readings (يقطع on Shamela al-Dīb, نقطع in the unlinked 1/52-53 edition). The letter quotes al-Juwaynī's al-Burhān (2/870) in §1, not Ghiyāth; 'the authority the letter quotes' is right only at author level.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0208",
+   "approved_version": "M-0208",
+   "apply_text": "In the al-Dīb edition this sentence is on p. 68 (https://shamela.ws/book/8323/65), not p. 67; the speaker is al-Juwaynī.",
+   "original_proposal": "**M-0208** (I1065, link): In the al-Dīb edition this sentence is on p. 68 (https://shamela.ws/book/8323/65), not p. 67; the speaker is al-Juwaynī.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0209",
+   "approved_version": "M-0209",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0209** (I1067, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0210",
+   "approved_version": "M-0210",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0210** (I1068, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0211",
+   "approved_version": "M-0211",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0211** (I1069, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0212",
+   "approved_version": "M-0212",
+   "apply_text": "Duplicate edition with no page link; not read on a page.",
+   "original_proposal": "**M-0212** (I1070, link): Duplicate edition with no page link; not read on a page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0213",
+   "approved_version": "M-0213",
+   "apply_text": "no https://; passage runs to p. 68.",
+   "original_proposal": "**M-0213** (I1071, link): no https://; passage runs to p. 68.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

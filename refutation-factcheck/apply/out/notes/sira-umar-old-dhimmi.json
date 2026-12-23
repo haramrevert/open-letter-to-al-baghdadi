@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "sira-umar-old-dhimmi",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s10",
+  "title": "\"As Omar did\": the likely source is graded weak",
+  "en": [
+   "including needy Christian citizens as Omar did during his caliphate"
+  ],
+  "ar": [
+   "للنصارى المواطنين من بيت المال عند الحاجة"
+  ],
+  "body": "<p><b>The letter's fn. 42 gives no source for ʿUmar's aid to needy Christians.</b> Two reports are known. ʿUmar ordered a blind old Jewish beggar (<span lang=ar dir=rtl>من أي أهل الكتاب أنت؟ فقال: يهودي</span>, <a class=\"bk\" href=\"https://shamela.ws/book/12012/1015\" target=\"_blank\" rel=\"noopener\">2/1056</a>) supported from the treasury (Abū Yūsuf, <i>al-Kharāj</i>), graded weak by Āl ʿĪsā (modern), <a class=\"bk\" href=\"https://shamela.ws/book/12012/1016\" target=\"_blank\" rel=\"noopener\"><i>Dirāsa naqdiyya fī al-marwiyyāt al-wārida fī shakhṣiyyat ʿUmar</i> 2/1057</a>, on <span lang=ar dir=rtl>ما أنصفناه أن أكلنا شبيبته ثم نخذله عند الهرم</span>: <span lang=ar dir=rtl>رواه أبو يوسف / الخراج ص: ١٣٦ ... ومداره على عمر بن نافع الثقفي، كوفي ضعيف ... فالأثر ضعيف</span> ('it turns on ʿUmar ibn Nāfiʿ al-Thaqafī, a weak Kūfan ... so the report is weak'), citing Ibn Ḥajar's <i>Taqrīb</i>. Al-Balādhurī reports that at al-Jābiya ʿUmar ordered Christian lepers to be given from the ṣadaqāt (<span lang=ar dir=rtl>مر بقوم مجذمين من النصارى فأمر أن يعطوا من الصدقات وأن يجرى عليهم القوت</span>, 'he passed some Christian lepers and ordered that they be given from the alms and supplied with food', <a class=\"bk\" href=\"https://shamela.ws/book/12221/128\" target=\"_blank\" rel=\"noopener\">Futūḥ al-buldān p. 131</a>), on the word of unnamed elders (<span lang=ar dir=rtl>سمع المشايخ</span>). Neither has a sound chain.</p><p>Symmetry: by chain neither report is strong. The ʿUmar charity report turns on a weak narrator; the Pact of ʿUmar runs to unnamed informants, with one <i>mastūr</i> among the named narrators, though its editor notes other routes and supporting reports (<a class=\"bk\" href=\"https://shamela.ws/book/218/917\" target=\"_blank\" rel=\"noopener\">Aḥkām ahl al-dhimma 2/272</a>). Ibn al-Qayyim: <span lang=ar dir=rtl>وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول</span> ('the fame of these conditions makes their chain unnecessary: the imams accepted them', <a class=\"bk\" href=\"https://shamela.ws/book/218/922\" target=\"_blank\" rel=\"noopener\">2/277</a>). By the tradition's own standard of acceptance, the Pact, which the letter leaves out, binds the dhimmī more than any single report of ʿUmar's charity.</p>",
+  "sources": [
+   "ʿAbd al-Salām Āl ʿĪsā (modern), Dirāsa naqdiyya ... ʿUmar: <a href=\"https://shamela.ws/book/12012/1015\">2/1056</a>, <a href=\"https://shamela.ws/book/12012/1016\">2/1057</a>",
+   "<a href=\"https://shamela.ws/book/12221/128\">al-Balādhurī, Futūḥ al-buldān p. 131</a>",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma: <a href=\"https://shamela.ws/book/218/917\">2/272</a>, <a href=\"https://shamela.ws/book/218/922\">2/277</a>"
+  ],
+  "report": "Audit Part C, Finding 6(b); isnād symmetry table rows 4–5",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same uncited appeal to ʿUmar.",
+  "verdict_line": "Weak basis in both versions",
+  "redline": []
+ }
+}

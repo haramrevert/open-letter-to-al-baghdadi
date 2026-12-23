@@ -1,0 +1,4258 @@
+[
+ {
+  "id": "I4290",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Title says the homeland Mohammed loved 'was Medina', but the letter's other proof-text (fn 55, Tirmidhī 3926, 'how beloved you are to me') is about Mecca, and the body itself mentions 'Mecca beloved'. The title is stronger than the body. Ibn Ḥajar's sentence (Fatḥ 3/621, https://shamela.ws/book/1673/2288) is said of Medina.",
+    "proposed_change": "Replace title 'The 'homeland' Mohammed loved was Medina, the city he emigrated to' with: 'Ibn Ḥajar's 'love of the homeland' is said of Medina, the city Mohammed emigrated to'."
+   }
+  ]
+ },
+ {
+  "id": "I4291",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "Classical waṭan is the place where one lives, not one's native land or nation: Lisān al-ʿArab 13/451 «الوَطَنُ: المَنْزِلُ تُقِيمُ بِهِ، وَهُوَ مَوْطِنُ الإِنسان وَمَحَلُّهُ» (https://shamela.ws/book/1687/7012). That supports the note: Ibn Ḥajar's «حب الوطن» on Medina means love of the place one has settled in. The letter's reading of it as 'belonging to homelands' (point 23) uses the modern national sense; the note does not say so.",
+    "proposed_change": "Add after the Ibn Ḥajar quote: 'In classical Arabic waṭan is «الْمَنْزِلُ تُقِيمُ بِهِ» ('the dwelling where you reside'), Lisān al-ʿArab 13/451; it is not the modern nation-state homeland. Medina was Mohammed's waṭan in that sense.'"
+   }
+  ]
+ },
+ {
+  "id": "I4292",
+  "ok": true
+ },
+ {
+  "id": "I4293",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The ban on emigrants resettling in Mecca is the majority reading, not unanimous. Ibn Ḥajar on this hadith (Fatḥ 7/267, https://shamela.ws/book/1673/4095): «الإقامة بمكة كانت حراما على من هاجر منها قبل الفتح» and, citing ʿIyāḍ, «وحكى عياض أنه قول الجمهور، قال: وأجازه لهم جماعة، يعني بعد الفتح». The hadith alone does not state the ban (Agent 2); the Bughā editor's footnote says 'before its conquest'.",
+    "proposed_change": "Replace 'Left out: after the conquest, the Meccan emigrants were not allowed to resettle in their native city.' with: 'Left out: on the majority reading, those who had emigrated from Mecca were not allowed to resettle there even after the conquest (Ibn Ḥajar, Fatḥ al-bārī 7/267, citing al-Qāḍī ʿIyāḍ; al-Nawawī, Sharḥ Muslim 9/122); some allowed it after the conquest.'"
+   }
+  ]
+ },
+ {
+  "id": "I4294",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+    "proposed_change": "Add link 'Sulṭāniyya 5/68 (https://shamela.ws/book/1681/5927)' beside the Bughā links."
+   }
+  ]
+ },
+ {
+  "id": "I4295",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+    "proposed_change": "Add link 'Sulṭāniyya 5/68 (https://shamela.ws/book/1681/5927)' beside the Bughā links."
+   },
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "«ثلاثٌ» without tāʾ marbūṭa agrees with a feminine counted noun (layālin, 'nights'); the Bughā editor's footnote glosses «ثلاث ليال». 'three [days]' is the sense Ibn Ḥajar gives («ثلاثة أيام», Fatḥ 7/267), so the meaning is right, but the bracket supplies the wrong word for the Arabic.",
+    "proposed_change": "Replace \"'three [days] for the emigrant after leaving [Minā]'\" with \"'three [nights] for the emigrant after the return [from Minā]'\"."
+   }
+  ]
+ },
+ {
+  "id": "I4296",
+  "ok": true
+ },
+ {
+  "id": "I4297",
+  "ok": true
+ },
+ {
+  "id": "I4298",
+  "ok": true
+ },
+ {
+  "id": "I4299",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+    "proposed_change": "Add link 'Sulṭāniyya 5/68 (https://shamela.ws/book/1681/5927)' beside the Bughā links."
+   }
+  ]
+ },
+ {
+  "id": "I4300",
+  "ok": true
+ },
+ {
+  "id": "I4301",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+    "proposed_change": "Redline fix: 'Narrated by Al-Bukhari, no. 1886 (al-Bughā 1787) (Kitab Fada'il al-Madina)'. In the body add the Sulṭāniyya link."
+   }
+  ]
+ },
+ {
+  "id": "I4302",
+  "ok": true
+ },
+ {
+  "id": "I4303",
+  "ok": true
+ },
+ {
+  "id": "I4304",
+  "ok": true
+ },
+ {
+  "id": "I4305",
+  "ok": true
+ },
+ {
+  "id": "I4306",
+  "ok": true
+ },
+ {
+  "id": "I4307",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+    "proposed_change": "Redline fix: 'Narrated by Al-Bukhari, no. 1886 (al-Bughā 1787) (Kitab Fada'il al-Madina)'. In the body add the Sulṭāniyya link."
+   }
+  ]
+ },
+ {
+  "id": "I4308",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The redline and the link give only one numbering. 1886 is Bughā 1787; the linked page (735/3025) shows 1787, not 1886. Sulṭāniyya: https://shamela.ws/book/1681/3012.",
+    "proposed_change": "Redline fix: 'Narrated by Al-Bukhari, no. 1886 (al-Bughā 1787) (Kitab Fada'il al-Madina)'. In the body add the Sulṭāniyya link."
+   }
+  ]
+ },
+ {
+  "id": "I4309",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The letter's Arabic wording «أوضع ناقته … حركها من حبها» is not the wording of no. 1886 («أَوْضَعَ رَاحِلَتَهُ … حَرَّكَهَا، مِنْ حُبِّهَا», https://shamela.ws/book/1681/3012) but of no. 1802 / Aḥmad as given by Ibn Ḥajar (Fatḥ 3/621). The note quotes «حركها من حبها» as if from 1886; true, but the letter blends two versions under one number.",
+    "proposed_change": "Add: 'The letter's Arabic quotes «أوضع ناقته», the wording of no. 1802 and of Aḥmad, under the number of no. 1886, whose wording is «أوضع راحلته».'"
+   }
+  ]
+ },
+ {
+  "id": "I4310",
+  "ok": true
+ },
+ {
+  "id": "I4311",
+  "ok": true
+ },
+ {
+  "id": "I4312",
+  "ok": true
+ },
+ {
+  "id": "I4313",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Link 735/2891 is the Bughā page (no. 1708); give both numbers. Sulṭāniyya: https://shamela.ws/book/1681/2879. The addition «حركها من حبها» is al-Bukhārī's own remark after the hadith («قال أبو عبد الله: زاد الحارث بن عمير»).",
+    "proposed_change": "Replace '(al-Bukhari no. 1802)' with '(al-Bukhari no. 1802, al-Bughā 1708; al-Bukhārī's own note after it records al-Ḥārith's addition)'."
+   }
+  ]
+ },
+ {
+  "id": "I4314",
+  "ok": true
+ },
+ {
+  "id": "I4315",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources entry says 'hadith-api' with no page link.",
+    "proposed_change": "Replace with 'al-Bukhārī nos. 1886 (al-Bughā 1787; shamela.ws/book/1681/3012) and 1802 (al-Bughā 1708; shamela.ws/book/1681/2879)'."
+   }
+  ]
+ },
+ {
+  "id": "I4316",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources entry has no URL.",
+    "proposed_change": "Add 'shamela.ws/book/1673/2288'."
+   }
+  ]
+ },
+ {
+  "id": "I4317",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'read it as limited to Mecca' misstates Ibn Qudāma. He reads it as «لا هجرة بعد الفتح من بلد قد فتح … وهكذا كل بلد فتح لا يبقى منه هجرة» (al-Mughnī 9/294, https://shamela.ws/book/8463/4208): no emigration from Mecca or any land once conquered. And 'the generality' is his label for the view that the ruling of emigration remains, not for his reading of the hadith. His class with a duty is 'whoever is able to emigrate and cannot practise his religion openly' (able + unable to practise).",
+    "proposed_change": "Replace with: 'Al-Bukhārī 2783 is quoted correctly, but the letter omits that, per Ibn Qudāma, the generality of scholars hold the ruling of emigration to remain: the hadith means no emigration from Mecca, or any land once conquered, and emigration stays a duty for whoever can leave and cannot practise his religion openly. The Ḥanafīs read it as abrogating the duty. The English absolute is stronger than the Arabic 'not necessarily'.'"
+   }
+  ]
+ },
+ {
+  "id": "I4318",
+  "ok": true
+ },
+ {
+  "id": "I4319",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "With 6/306 correct, the count is at least 42 of 47, and the error list has five items, not six.",
+    "proposed_change": "Replace '41 are correct' with '42 are correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4320",
+  "ok": true
+ },
+ {
+  "id": "I4321",
+  "ok": true
+ },
+ {
+  "id": "I4322",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "With 6/306 correct, the count is at least 42 of 47, and the error list has five items, not six.",
+    "proposed_change": "Replace '41 are correct' with '42 are correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4323",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 3,
+    "finding": "The letter's 'Musnad 6/306' (EN fn 14, AR fn 10-14) is correct: it is the Risāla edition, vol. 6 p. 306, no. 3761 (the envoys of Musaylima), read on the page (https://shamela.ws/book/25794/2791, title «ج6 - ص306 - كتاب مسند أحمد ط الرسالة»). The note lists it as an error 'for 1/396' (Maymaniyya) and its own link opens Risāla 6/306. The refutation itself cites the Risāla edition elsewhere (note on 'Have mercy': Risāla 11/619), so counting the letter's Risāla citation as an error applies a double standard.",
+    "proposed_change": "Delete 'Aḥmad's Musnad 6/306 for 1/396 (envoys) and' from the list of errors; write instead '... al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's Musnad 2/160 for 2/165, ...' and add: 'The letter's Musnad 6/306 is the Risāla edition (= Maymaniyya 1/396), and is correct.' Check every other note that calls 6/306 an error."
+   }
+  ]
+ },
+ {
+  "id": "I4324",
+  "ok": true
+ },
+ {
+  "id": "I4325",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+    "proposed_change": "Replace 'Taʾrīkh Baghdād vol. 3 for vol. 13' with 'Taʾrīkh Baghdād vol. 3 for vol. 13 (13/523 in the Cairo edition = 15/685 in Bashshār's)'."
+   }
+  ]
+ },
+ {
+  "id": "I4326",
+  "ok": true
+ },
+ {
+  "id": "I4327",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 3,
+    "finding": "The letter's 'Musnad 6/306' (EN fn 14, AR fn 10-14) is correct: it is the Risāla edition, vol. 6 p. 306, no. 3761 (the envoys of Musaylima), read on the page (https://shamela.ws/book/25794/2791, title «ج6 - ص306 - كتاب مسند أحمد ط الرسالة»). The note lists it as an error 'for 1/396' (Maymaniyya) and its own link opens Risāla 6/306. The refutation itself cites the Risāla edition elsewhere (note on 'Have mercy': Risāla 11/619), so counting the letter's Risāla citation as an error applies a double standard.",
+    "proposed_change": "Delete 'Aḥmad's Musnad 6/306 for 1/396 (envoys) and' from the list of errors; write instead '... al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's Musnad 2/160 for 2/165, ...' and add: 'The letter's Musnad 6/306 is the Risāla edition (= Maymaniyya 1/396), and is correct.' Check every other note that calls 6/306 an error."
+   }
+  ]
+ },
+ {
+  "id": "I4328",
+  "ok": true
+ },
+ {
+  "id": "I4329",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'vol. 13' is right only for the old Cairo (Khānjī) edition, 13/523; the linked page is the Bashshār edition 15/685 (https://shamela.ws/book/736/8884). The letter's '3/523' is a dropped '1'.",
+    "proposed_change": "Replace 'Taʾrīkh Baghdād vol. 3 for vol. 13' with 'Taʾrīkh Baghdād vol. 3 for vol. 13 (13/523 in the Cairo edition = 15/685 in Bashshār's)'."
+   }
+  ]
+ },
+ {
+  "id": "I4330",
+  "ok": true
+ },
+ {
+  "id": "I4331",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+    "proposed_change": "Give both numbers and the Sulṭāniyya link for each (2783: 1681/4413; 6830: 1681/10202)."
+   }
+  ]
+ },
+ {
+  "id": "I4332",
+  "ok": true
+ },
+ {
+  "id": "I4333",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+    "proposed_change": "Give both numbers and the Sulṭāniyya link for each (2783: 1681/4413; 6830: 1681/10202)."
+   }
+  ]
+ },
+ {
+  "id": "I4334",
+  "ok": true
+ },
+ {
+  "id": "I4335",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+    "proposed_change": "Give both numbers and the Sulṭāniyya link for each (2783: 1681/4413; 6830: 1681/10202)."
+   }
+  ]
+ },
+ {
+  "id": "I4336",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Single numbering / Bughā link. 2783 = Bughā 2631 (https://shamela.ws/book/1681/4413); 6830 = Bughā 6442; the 6830 sources link opens Bughā (735/10283) showing 6442.",
+    "proposed_change": "Give both numbers and the Sulṭāniyya link for each (2783: 1681/4413; 6830: 1681/10202)."
+   }
+  ]
+ },
+ {
+  "id": "I4337",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The title says 'The schools keep one', but the note quotes no Mālikī or Shāfiʿī text; it rests on Ibn Qudāma's 'generality'. Mālikī: Ibn al-ʿArabī, emigration from dār al-ḥarb «باقية مفروضة إلى يوم القيامة» (al-Mawsūʿa 42/185, https://shamela.ws/book/11430/27789). Shāfiʿī/Ḥanbalī manuals listed in al-Mawsūʿa 42/184 fn 1 (al-Muhadhdhab 2/227, Rawḍa 10/282, Kashshāf 3/38). And the commentator on the letter's own hadith: Ibn Ḥajar, Fatḥ al-bārī 6/39 (https://shamela.ws/book/1673/3233): «وهذه الهجرة باقية الحكم في حق من أسلم في دار الكفر وقدر على الخروج منها», and he rejects al-Ṭībī's view that flight from unbelievers ended: «وليس الأمر في انقطاع الهجرة من الفرار من الكفار على ما قال».",
+    "proposed_change": "Add after the Ibn Qudāma paragraph: 'The commentator on the letter's own hadith says the same. Ibn Ḥajar, Fatḥ al-bārī 6/39: «وهذه الهجرة باقية الحكم في حق من أسلم في دار الكفر وقدر على الخروج منها» ('this emigration keeps its ruling for whoever becomes Muslim in the abode of unbelief and is able to leave it'). For the Mālikīs, Ibn al-ʿArabī: emigration from the abode of war «باقية مفروضة إلى يوم القيامة» ('remains obligatory until the Day of Resurrection'), al-Mawsūʿa al-fiqhiyya 42/185.'"
+   }
+  ]
+ },
+ {
+  "id": "I4338",
+  "ok": true
+ },
+ {
+  "id": "I4339",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Same as the s24 verdict: Ibn Qudāma does not limit the hadith to Mecca; he extends it to every conquered land (al-Mughnī 9/294, https://shamela.ws/book/8463/4208: «وهكذا كل بلد فتح لا يبقى منه هجرة، وإنما الهجرة إليه»).",
+    "proposed_change": "Replace 'the hadith that the generality of scholars read as limited to Mecca' with 'the hadith that the generality of scholars read as being about Mecca and any land once conquered'."
+   }
+  ]
+ },
+ {
+  "id": "I4340",
+  "ok": true
+ },
+ {
+  "id": "I4341",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Translation fine; for completeness the next words make the reading general: «وهكذا كل بلد فتح لا يبقى منه هجرة، وإنما الهجرة إليه».",
+    "proposed_change": "Add after the quote: 'and «وهكذا كل بلد فتح لا يبقى منه هجرة، وإنما الهجرة إليه» ('so with every land that is conquered: there is no emigration from it, only to it').'"
+   }
+  ]
+ },
+ {
+  "id": "I4342",
+  "ok": true
+ },
+ {
+  "id": "I4343",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 1,
+    "finding": "No number or link, and no grade, while the refutation grades the letter's reports. Abū Dāwūd no. 2479 (https://shamela.ws/book/117359/2025); al-Arnaʾūṭ: «حديث حسن، وهذا إسناد ضعيف لجهالة أبي هند … ولكنه متابع».",
+    "proposed_change": "Replace 'He also cites Abū Dāwūd:' with 'He also cites Abū Dāwūd (no. 2479; al-Arnaʾūṭ: sound by its supporting routes, its own chain weak):'."
+   }
+  ]
+ },
+ {
+  "id": "I4344",
+  "ok": true
+ },
+ {
+  "id": "I4345",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The Mawsūʿa (42/184, https://shamela.ws/book/11430/27787), one of the note's own sources, names the holders of the 'no duty' view: «للحنفية والخطابي والقاضي من الحنابلة … أن الهجرة بعد فتح مكة ليست واجبة، بل هي مندوبة مستحبة». So it is also held inside Ibn Qudāma's own school (al-Qāḍī Abū Yaʿlā), and it makes emigration recommended, not ended. The note omits both.",
+    "proposed_change": "Replace 'It is the Ḥanafī reading, shared by al-Khaṭṭābī:' with 'It is the Ḥanafī reading, shared by al-Khaṭṭābī and, among the Ḥanbalīs, by al-Qāḍī; on it emigration after the conquest is recommended, not obligatory (al-Mawsūʿa al-fiqhiyya 42/184):'."
+   }
+  ]
+ },
+ {
+  "id": "I4346",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Context: what al-Sarakhsī says was abrogated is the duty on every Muslim in his tribe to move to Medina (al-Mabsūṭ 10/6, https://shamela.ws/book/5423/2011: «كان يفترض على كل مسلم في قبيلته أن يهاجر إلى المدينة … ثم انتسخ ذلك بعد الفتح»). The quote is accurate; the note should say what 'that' is.",
+    "proposed_change": "Replace «ثم انتسخ ذلك بعد الفتح» ('then that was abrogated after the conquest') with «ثم انتسخ ذلك بعد الفتح» ('then that [the duty on every Muslim in his tribe to move to Medina] was abrogated after the conquest')."
+   }
+  ]
+ },
+ {
+  "id": "I4347",
+  "ok": true
+ },
+ {
+  "id": "I4348",
+  "ok": true
+ },
+ {
+  "id": "I4349",
+  "ok": true
+ },
+ {
+  "id": "I4350",
+  "ok": true
+ },
+ {
+  "id": "I4351",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'stricter than the four schools on staying among unbelievers' is not supported. The Mālikīs are at least as strict on residence: Mālik via Ibn al-Qāsim «لا يحل لأحد أن يقيم بأرض يسب فيها السلف», and Ibn al-ʿArabī: emigration from dār al-ḥarb «باقية مفروضة إلى يوم القيامة، فإن بقي في دار الحرب عصى» (al-Mawsūʿa 42/185, https://shamela.ws/book/11430/27789). Ibn Ḥazm goes further only in calling apostate one who joins dār al-ḥarb by choice and fights Muslims.",
+    "proposed_change": "Replace 'The Ẓāhirī Ibn Ḥazm is stricter than the four schools on staying among unbelievers' with 'The Ẓāhirī Ibn Ḥazm goes further than the manuals in one case, joining the abode of war to fight Muslims'."
+   }
+  ]
+ },
+ {
+  "id": "I4352",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The quoted hadith form blends Ibn Ḥazm's two forms: 12/125 «أنه بريء من كل مسلم يقيم بين أظهر المشركين» and 12/126 «أنا بريء من كل مسلم أقام بين أظهر المشركين» (https://shamela.ws/book/767/5037). No link on it.",
+    "proposed_change": "Replace «أنا بريء من كل مسلم يقيم بين أظهر المشركين» with «أَنَا بَرِيءٌ مِنْ كُلِّ مُسْلِمٍ أَقَامَ بَيْنَ أَظْهُرِ الْمُشْرِكِينَ» and add '(al-Muḥallā 12/126)'."
+   }
+  ]
+ },
+ {
+  "id": "I4353",
+  "ok": true
+ },
+ {
+  "id": "I4354",
+  "ok": true
+ },
+ {
+  "id": "I4355",
+  "ok": true
+ },
+ {
+  "id": "I4356",
+  "ok": true
+ },
+ {
+  "id": "I4357",
+  "ok": true
+ },
+ {
+  "id": "I4358",
+  "ok": true
+ },
+ {
+  "id": "I4359",
+  "ok": true
+ },
+ {
+  "id": "I4360",
+  "ok": true
+ },
+ {
+  "id": "I4361",
+  "ok": true
+ },
+ {
+  "id": "I4362",
+  "ok": true
+ },
+ {
+  "id": "I4363",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'One Ḥanafī lexicographer's statement' understates it. The note itself says the abrogation reading is the Ḥanafī reading, and the Mawsūʿa 42/184 lists the Ḥanafīs, al-Khaṭṭābī and al-Qāḍī of the Ḥanbalīs for 'no duty after the conquest'. Al-Kafawī states his school's position; what is distinctive is that he denies Q 4:97 proves a duty even where a man cannot practise his religion, which goes past the Miʿrāj al-dirāya exception.",
+    "proposed_change": "Replace 'It is one Ḥanafī lexicographer's statement, against the manuals of the other schools and the Ḥanafī exception for the convert.' with 'It states the Ḥanafī position at its widest, against the manuals of the other schools and against the Ḥanafī exception for the convert.'"
+   }
+  ]
+ },
+ {
+  "id": "I4364",
+  "ok": true
+ },
+ {
+  "id": "I4365",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Two sources entries for the same hadith; one without link or Bughā number; the other shows raw HTML.",
+    "proposed_change": "Merge into one entry: 'al-Bukhārī no. 2783 (al-Bughā 2631), Sulṭāniyya 4/15 (shamela.ws/book/1681/4413)'."
+   }
+  ]
+ },
+ {
+  "id": "I4366",
+  "ok": true
+ },
+ {
+  "id": "I4367",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The 'Ḥanafīs, al-Khaṭṭābī, al-Qāḍī' passage starts on 42/184 (11430/27787); 27788 is 42/185.",
+    "proposed_change": "Replace with 'al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 42/184-185 (shamela.ws/book/11430/27787, /27788)'."
+   }
+  ]
+ },
+ {
+  "id": "I4368",
+  "ok": true
+ },
+ {
+  "id": "I4369",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link and a duplicate raw-HTML entry.",
+    "proposed_change": "Replace both with 'Ibn Ḥazm, al-Muḥallā 12/125-126 (shamela.ws/book/767/5036, /5037)'."
+   }
+  ]
+ },
+ {
+  "id": "I4370",
+  "ok": true
+ },
+ {
+  "id": "I4371",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Two sources entries for the same hadith; one without link or Bughā number; the other shows raw HTML.",
+    "proposed_change": "Merge into one entry: 'al-Bukhārī no. 2783 (al-Bughā 2631), Sulṭāniyya 4/15 (shamela.ws/book/1681/4413)'."
+   }
+  ]
+ },
+ {
+  "id": "I4372",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link and a duplicate raw-HTML entry.",
+    "proposed_change": "Replace both with 'Ibn Ḥazm, al-Muḥallā 12/125-126 (shamela.ws/book/767/5036, /5037)'."
+   }
+  ]
+ },
+ {
+  "id": "I4373",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "'one of two reports from Ibn ʿAbbās': al-Ṭabarī gives two, al-Rāzī a third (Abū Ṣāliḥ). Otherwise follows from the evidence.",
+    "proposed_change": "Replace 'one of two reports' with 'one of the reports'."
+   }
+  ]
+ },
+ {
+  "id": "I4374",
+  "ok": true
+ },
+ {
+  "id": "I4375",
+  "ok": true
+ },
+ {
+  "id": "I4376",
+  "ok": true
+ },
+ {
+  "id": "I4377",
+  "ok": true
+ },
+ {
+  "id": "I4378",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+    "proposed_change": "Add '15/537' after these two quotes; merge sources[3] into sources[1]."
+   }
+  ]
+ },
+ {
+  "id": "I4379",
+  "ok": true
+ },
+ {
+  "id": "I4380",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+    "proposed_change": "Add '15/537' after these two quotes; merge sources[3] into sources[1]."
+   }
+  ]
+ },
+ {
+  "id": "I4381",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The English letter says 'closest noun', not 'nearest noun'; the note puts its own word in quotation marks.",
+    "proposed_change": "Replace '\"nearest noun\"' with '\"closest noun\"'."
+   }
+  ]
+ },
+ {
+  "id": "I4382",
+  "ok": true
+ },
+ {
+  "id": "I4383",
+  "ok": true
+ },
+ {
+  "id": "I4384",
+  "ok": true
+ },
+ {
+  "id": "I4385",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'labels its reading Muʿtazilī and rejects it' overstates al-Rāzī. He credits the mercy reading first to Ibn ʿAbbās and reports it as «اختيار جمهور المعتزلة»; he does not reject it outright but chooses a third reading that combines both («وهو المختار أنه خلق أهل الرحمة للرحمة وأهل الاختلاف للاختلاف»). On the same page he also answers, on the mercy reading's behalf, the objection that «ذلك» is masculine and «الرحمة» feminine (https://shamela.ws/book/23635/3137). 'Assigns to the Muʿtazila' is guilt by association that the note's own next paragraph (the reading is early, Mujāhid, Qatāda) undoes.",
+    "proposed_change": "Replace 'labels its reading Muʿtazilī and rejects it.' with 'credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most Muʿtazila, and prefers a third reading.' Replace 'The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.' with 'The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.'"
+   }
+  ]
+ },
+ {
+  "id": "I4386",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'labels its reading Muʿtazilī and rejects it' overstates al-Rāzī. He credits the mercy reading first to Ibn ʿAbbās and reports it as «اختيار جمهور المعتزلة»; he does not reject it outright but chooses a third reading that combines both («وهو المختار أنه خلق أهل الرحمة للرحمة وأهل الاختلاف للاختلاف»). On the same page he also answers, on the mercy reading's behalf, the objection that «ذلك» is masculine and «الرحمة» feminine (https://shamela.ws/book/23635/3137). 'Assigns to the Muʿtazila' is guilt by association that the note's own next paragraph (the reading is early, Mujāhid, Qatāda) undoes.",
+    "proposed_change": "Replace 'labels its reading Muʿtazilī and rejects it.' with 'credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most Muʿtazila, and prefers a third reading.' Replace 'The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.' with 'The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.'"
+   }
+  ]
+ },
+ {
+  "id": "I4387",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The quote starts mid-sentence; the omitted start is «خَلَقَ اللَّه أَهْلَ الرَّحْمَةِ لِئَلَّا يَخْتَلِفُوا،». It is the Abū Ṣāliḥ route from Ibn ʿAbbās; by the same grading standard the refutation applies to the letter, its route should be named. No English given.",
+    "proposed_change": "Replace the quote with «خَلَقَ اللَّه أَهْلَ الرَّحْمَةِ لِئَلَّا يَخْتَلِفُوا، وَأَهْلَ الْعَذَابِ لِأَنْ يَخْتَلِفُوا، وَخَلَقَ الْجَنَّةَ وَخَلَقَ لَهَا أَهْلًا، وَخَلَقَ النَّارَ وَخَلَقَ لَهَا أَهْلًا» ('God created the people of mercy so that they would not differ, and the people of punishment so that they would differ; he created Paradise and created people for it, and created the Fire and created people for it'), and say 'from Abū Ṣāliḥ from Ibn ʿAbbās'."
+   }
+  ]
+ },
+ {
+  "id": "I4388",
+  "ok": true
+ },
+ {
+  "id": "I4389",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'labels its reading Muʿtazilī and rejects it' overstates al-Rāzī. He credits the mercy reading first to Ibn ʿAbbās and reports it as «اختيار جمهور المعتزلة»; he does not reject it outright but chooses a third reading that combines both («وهو المختار أنه خلق أهل الرحمة للرحمة وأهل الاختلاف للاختلاف»). On the same page he also answers, on the mercy reading's behalf, the objection that «ذلك» is masculine and «الرحمة» feminine (https://shamela.ws/book/23635/3137). 'Assigns to the Muʿtazila' is guilt by association that the note's own next paragraph (the reading is early, Mujāhid, Qatāda) undoes.",
+    "proposed_change": "Replace 'labels its reading Muʿtazilī and rejects it.' with 'credits the mercy reading to Ibn ʿAbbās, reports it as the choice of most Muʿtazila, and prefers a third reading.' Replace 'The letter presents as plain grammar the reading its own source assigns to the Muʿtazila.' with 'The letter presents as plain grammar one of three readings in its own source, and not the one its source prefers.'"
+   }
+  ]
+ },
+ {
+  "id": "I4390",
+  "ok": true
+ },
+ {
+  "id": "I4391",
+  "ok": true
+ },
+ {
+  "id": "I4392",
+  "ok": true
+ },
+ {
+  "id": "I4393",
+  "ok": true
+ },
+ {
+  "id": "I4394",
+  "ok": true
+ },
+ {
+  "id": "I4395",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The ʿIkrima report (no. 18738) and al-Ṭabarī's verdict are on 15/537 (https://shamela.ws/book/43/8698), not 15/536.",
+    "proposed_change": "Add '15/537' after these two quotes; merge sources[3] into sources[1]."
+   }
+  ]
+ },
+ {
+  "id": "I4396",
+  "ok": true
+ },
+ {
+  "id": "I4397",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources entry links the Bughā page (735/9073), which shows 5651, not 5997.",
+    "proposed_change": "Replace with 'al-Bukhārī no. 5997 (al-Bughā 5651), shamela.ws/book/1681/8982'."
+   }
+  ]
+ },
+ {
+  "id": "I4398",
+  "ok": true
+ },
+ {
+  "id": "I4399",
+  "ok": true
+ },
+ {
+  "id": "I4400",
+  "ok": true
+ },
+ {
+  "id": "I4401",
+  "ok": true
+ },
+ {
+  "id": "I4402",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources entry links the Bughā page (735/9073), which shows 5651, not 5997.",
+    "proposed_change": "Replace with 'al-Bukhārī no. 5997 (al-Bughā 5651), shamela.ws/book/1681/8982'."
+   }
+  ]
+ },
+ {
+  "id": "I4403",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4404",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4405",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4406",
+  "ok": true
+ },
+ {
+  "id": "I4407",
+  "ok": true
+ },
+ {
+  "id": "I4408",
+  "ok": true
+ },
+ {
+  "id": "I4409",
+  "ok": true
+ },
+ {
+  "id": "I4410",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Links behind '2/165' and '2/219' open Risāla pages titled ج11 ص99 and ج11 ص619.",
+    "proposed_change": "Label them: '2/165 (= Risāla 11/99, no. 6541)', '2/219 (= Risāla 11/619, no. 7041)'."
+   }
+  ]
+ },
+ {
+  "id": "I4411",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4412",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4413",
+  "ok": true
+ },
+ {
+  "id": "I4414",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Per Agent 2 (OpenITI JK000145, Maymaniyya 2/160): the letter's page carries the same Companion's mercy hadith «الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء» (no. 6494). 'It is not on 2/160' is true only of the exact words; the letter may have looked up the neighbouring report. Not re-read on a page by Agent 3.",
+    "proposed_change": "Replace 'It is not on 2/160.' with 'The exact words are not on 2/160; that page has the same Companion's «ارحموا أهل الأرض يرحمكم أهل السماء».' Redline: '(Vol. 2, p. 165)' as proposed."
+   }
+  ]
+ },
+ {
+  "id": "I4415",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+    "proposed_change": "Replace 'al-Arnaʾūṭ grades it' with 'the modern editor al-Arnaʾūṭ grades it'."
+   }
+  ]
+ },
+ {
+  "id": "I4416",
+  "ok": true
+ },
+ {
+  "id": "I4417",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "'إسناده حسن' is the modern editor al-Arnaʾūṭ's grade (footnote), not Aḥmad's. The note says 'al-Arnaʾūṭ grades it', fine; 'By the letter's own standard' needs the editor named as modern.",
+    "proposed_change": "Replace 'al-Arnaʾūṭ grades it' with 'the modern editor al-Arnaʾūṭ grades it'."
+   }
+  ]
+ },
+ {
+  "id": "I4418",
+  "ok": true
+ },
+ {
+  "id": "I4419",
+  "ok": true
+ },
+ {
+  "id": "I4420",
+  "ok": true
+ },
+ {
+  "id": "I4421",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'(weak per al-Nasāʾī)' picks the weakest form of the evidence and credits it as if it were the whole; al-Dhahabī's own verdict (Siyar 9/27) is that no one may use Nuʿaym as proof, citing Kitāb al-Fitan. 'contradicts the letter's own rule in §2' is overstated (see I4438).",
+    "proposed_change": "Replace with: 'A saying of ʿAlī, not of Mohammed, transmitted by Nuʿaym ibn Ḥammād (whom al-Dhahabī says no one may use as proof, naming this very book) through a weak chain, and filed by Nuʿaym himself under the ʿAbbāsid revolt, is applied line by line to ISIS. That is the kind of re-application the letter forbids for verses in §2.'"
+   }
+  ]
+ },
+ {
+  "id": "I4422",
+  "ok": true
+ },
+ {
+  "id": "I4423",
+  "ok": true
+ },
+ {
+  "id": "I4424",
+  "ok": true
+ },
+ {
+  "id": "I4425",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'Weakly transmitted' rests in the note only on Nuʿaym, but the chain is weak at more points: Rishdīn b. Saʿd, Ibn Ḥajar «ضعيف» (https://shamela.ws/narrator/2001), though paired with al-Walīd; Ibn Lahīʿa, the common link, Ibn Ḥajar «صدوق، خلط بعد احتراق كتبه», al-Dhahabī «العمل على تضعيف حديثه» (https://shamela.ws/narrator/3868); Abū Rūmān (not identified in the sources opened).",
+    "proposed_change": "Add after the chain: 'Besides Nuʿaym, the chain runs through Ibn Lahīʿa, whose memory failed after his books burned (Ibn Ḥajar: «صدوق، خلط بعد احتراق كتبه»), and Rishdīn b. Saʿd, whom Ibn Ḥajar calls «ضعيف».'"
+   }
+  ]
+ },
+ {
+  "id": "I4426",
+  "ok": true
+ },
+ {
+  "id": "I4427",
+  "ok": true
+ },
+ {
+  "id": "I4428",
+  "ok": true
+ },
+ {
+  "id": "I4429",
+  "ok": true
+ },
+ {
+  "id": "I4430",
+  "ok": true
+ },
+ {
+  "id": "I4431",
+  "ok": true
+ },
+ {
+  "id": "I4432",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "Speaker: the words «نعيم ضعيف. قاله أحمد بن شعيب» are not al-Dhahabī's. On Siyar 9/26 (https://shamela.ws/book/22669/4867) al-Dhahabī quotes Ibn ʿAdī, who quotes al-Dawlābī ('Ibn Ḥammād') reporting al-Nasāʾī. Al-Dhahabī's own verdict is on the next page, 9/27 (https://shamela.ws/book/22669/4868), and is stronger and aimed at the very book: «قلت: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير».",
+    "proposed_change": "Replace 'Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.): «نعيم ضعيف. قاله أحمد بن شعيب» ('Nuʿaym is weak; al-Nasāʾī said so').' with 'Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.), reports through Ibn ʿAdī and al-Dawlābī: «نعيم ضعيف. قاله أحمد بن شعيب» ('Nuʿaym is weak; al-Nasāʾī said so'). His own verdict, 9/27: «لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير» ('no one may use him as proof; he compiled Kitāb al-Fitan and put oddities and disowned reports in it').'"
+   }
+  ]
+ },
+ {
+  "id": "I4433",
+  "ok": true
+ },
+ {
+  "id": "I4434",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "'Ibn Ḥajar's Tahdhīb gives both sides' presents only quoted critics. Ibn Ḥajar's own summary verdict (Taqrīb): «صدوق يخطئ كثيرا، فقيه عارف بالفرائض» (Shamela narrator index, Taqrīb 1/1006: https://shamela.ws/narrator/6581). And on Tahdhīb 10/462 (https://shamela.ws/book/3310/4752) Maslama b. Qāsim: «كان صدوقا وهو كثير الخطأ وله أحاديث منكرة في الملاحم انفرد بها», which is aimed at exactly this genre. Abū Dāwūd's line is on 10/461 (3310/4751), not the linked 4750.",
+    "proposed_change": "Add after the Tahdhīb sentence: 'Ibn Ḥajar's own verdict is «صدوق يخطئ كثيرا» ('truthful, makes many mistakes'), Taqrīb al-tahdhīb; and Maslama b. Qāsim, in the Tahdhīb 10/462, says he has «أحاديث منكرة في الملاحم انفرد بها» ('disowned reports on the end-time battles that he alone transmits').' Fix the link for Abū Dāwūd's line to 10/461 (shamela.ws/book/3310/4751); add Shamela links 3310/4748-4752 to sources[3]."
+   }
+  ]
+ },
+ {
+  "id": "I4435",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "'Ibn Ḥajar's Tahdhīb gives both sides' presents only quoted critics. Ibn Ḥajar's own summary verdict (Taqrīb): «صدوق يخطئ كثيرا، فقيه عارف بالفرائض» (Shamela narrator index, Taqrīb 1/1006: https://shamela.ws/narrator/6581). And on Tahdhīb 10/462 (https://shamela.ws/book/3310/4752) Maslama b. Qāsim: «كان صدوقا وهو كثير الخطأ وله أحاديث منكرة في الملاحم انفرد بها», which is aimed at exactly this genre. Abū Dāwūd's line is on 10/461 (3310/4751), not the linked 4750.",
+    "proposed_change": "Add after the Tahdhīb sentence: 'Ibn Ḥajar's own verdict is «صدوق يخطئ كثيرا» ('truthful, makes many mistakes'), Taqrīb al-tahdhīb; and Maslama b. Qāsim, in the Tahdhīb 10/462, says he has «أحاديث منكرة في الملاحم انفرد بها» ('disowned reports on the end-time battles that he alone transmits').' Fix the link for Abū Dāwūd's line to 10/461 (shamela.ws/book/3310/4751); add Shamela links 3310/4748-4752 to sources[3]."
+   }
+  ]
+ },
+ {
+  "id": "I4436",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "«روى عنه البخاري مقرونا» is al-Mizzī's line (Tahdhīb al-kamāl) abridged by Ibn Ḥajar; no English given.",
+    "proposed_change": "Add English: ('al-Bukhārī transmitted from him only paired with another narrator')."
+   }
+  ]
+ },
+ {
+  "id": "I4437",
+  "ok": true
+ },
+ {
+  "id": "I4438",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Logic: §2 forbids applying a verse revealed about a specific event to an event 1,400 years later. A predictive report about the future is by nature meant for a later time, so 'exactly that' is overstated. The stronger, sourced form of the point is the note's own fact: Nuʿaym already filed it under the ʿAbbāsid revolt, i.e. it had a past referent.",
+    "proposed_change": "Replace 'Here it does exactly that with a weak report, ending with itself as the 'truth' God brings forth.' with 'Here it takes a report that its own compiler read as fulfilled by the ʿAbbāsids and applies it to an event twelve centuries later, the move §2 forbids for verses, and ends with itself as the 'truth' God brings forth.'"
+   }
+  ]
+ },
+ {
+  "id": "I4439",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Logic: §2 forbids applying a verse revealed about a specific event to an event 1,400 years later. A predictive report about the future is by nature meant for a later time, so 'exactly that' is overstated. The stronger, sourced form of the point is the note's own fact: Nuʿaym already filed it under the ʿAbbāsid revolt, i.e. it had a past referent.",
+    "proposed_change": "Replace 'Here it does exactly that with a weak report, ending with itself as the 'truth' God brings forth.' with 'Here it takes a report that its own compiler read as fulfilled by the ʿAbbāsids and applies it to an event twelve centuries later, the move §2 forbids for verses, and ends with itself as the 'truth' God brings forth.'"
+   }
+  ]
+ },
+ {
+  "id": "I4440",
+  "ok": true
+ },
+ {
+  "id": "I4441",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "Speaker: the words «نعيم ضعيف. قاله أحمد بن شعيب» are not al-Dhahabī's. On Siyar 9/26 (https://shamela.ws/book/22669/4867) al-Dhahabī quotes Ibn ʿAdī, who quotes al-Dawlābī ('Ibn Ḥammād') reporting al-Nasāʾī. Al-Dhahabī's own verdict is on the next page, 9/27 (https://shamela.ws/book/22669/4868), and is stronger and aimed at the very book: «قلت: لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير».",
+    "proposed_change": "Replace 'Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.): «نعيم ضعيف. قاله أحمد بن شعيب» ('Nuʿaym is weak; al-Nasāʾī said so').' with 'Al-Dhahabī, Siyar 9/26 (Dār al-Ḥadīth ed.), reports through Ibn ʿAdī and al-Dawlābī: «نعيم ضعيف. قاله أحمد بن شعيب» ('Nuʿaym is weak; al-Nasāʾī said so'). His own verdict, 9/27: «لا يجوز لأحد أن يحتج به وقد صنف كتاب الفتن فأتى فيه بعجائب ومناكير» ('no one may use him as proof; he compiled Kitāb al-Fitan and put oddities and disowned reports in it').'"
+   }
+  ]
+ },
+ {
+  "id": "I4442",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "'Ibn Ḥajar's Tahdhīb gives both sides' presents only quoted critics. Ibn Ḥajar's own summary verdict (Taqrīb): «صدوق يخطئ كثيرا، فقيه عارف بالفرائض» (Shamela narrator index, Taqrīb 1/1006: https://shamela.ws/narrator/6581). And on Tahdhīb 10/462 (https://shamela.ws/book/3310/4752) Maslama b. Qāsim: «كان صدوقا وهو كثير الخطأ وله أحاديث منكرة في الملاحم انفرد بها», which is aimed at exactly this genre. Abū Dāwūd's line is on 10/461 (3310/4751), not the linked 4750.",
+    "proposed_change": "Add after the Tahdhīb sentence: 'Ibn Ḥajar's own verdict is «صدوق يخطئ كثيرا» ('truthful, makes many mistakes'), Taqrīb al-tahdhīb; and Maslama b. Qāsim, in the Tahdhīb 10/462, says he has «أحاديث منكرة في الملاحم انفرد بها» ('disowned reports on the end-time battles that he alone transmits').' Fix the link for Abū Dāwūd's line to 10/461 (shamela.ws/book/3310/4751); add Shamela links 3310/4748-4752 to sources[3]."
+   }
+  ]
+ },
+ {
+  "id": "I4443",
+  "ok": true
+ },
+ {
+  "id": "I4444",
+  "ok": true
+ },
+ {
+  "id": "I4445",
+  "ok": true
+ },
+ {
+  "id": "I4446",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Lisān 11/252 verified (https://shamela.ws/book/1687/5432). The quote drops «سَواء» and the variant views (al-dūla in wealth, al-dawla in war); the note's sense holds. Since Nuʿaym files the report under the ʿAbbāsids, 'their dynasty/turn of rule' is the period sense; 'state' is the modern sense.",
+    "proposed_change": "None needed; optionally render «هم أصحاب الدولة» as 'theirs will be the dawla (the turn of rule)'."
+   }
+  ]
+ },
+ {
+  "id": "I4447",
+  "ok": true
+ },
+ {
+  "id": "I4448",
+  "ok": true
+ },
+ {
+  "id": "I4449",
+  "ok": true
+ },
+ {
+  "id": "I4450",
+  "ok": true
+ },
+ {
+  "id": "I4451",
+  "ok": true
+ },
+ {
+  "id": "I4452",
+  "ok": true
+ },
+ {
+  "id": "I4453",
+  "ok": true
+ },
+ {
+  "id": "I4454",
+  "ok": true
+ },
+ {
+  "id": "I4455",
+  "ok": true
+ },
+ {
+  "id": "I4456",
+  "ok": true
+ },
+ {
+  "id": "I4457",
+  "ok": true
+ },
+ {
+  "id": "I4458",
+  "ok": true
+ },
+ {
+  "id": "I4459",
+  "ok": true
+ },
+ {
+  "id": "I4460",
+  "ok": true
+ },
+ {
+  "id": "I4461",
+  "ok": true
+ },
+ {
+  "id": "I4462",
+  "ok": true
+ },
+ {
+  "id": "I4463",
+  "ok": true
+ },
+ {
+  "id": "I4464",
+  "ok": true
+ },
+ {
+  "id": "I4465",
+  "ok": true
+ },
+ {
+  "id": "I4466",
+  "ok": true
+ },
+ {
+  "id": "I4467",
+  "ok": true
+ },
+ {
+  "id": "I4468",
+  "ok": true
+ },
+ {
+  "id": "I4469",
+  "ok": true
+ },
+ {
+  "id": "I4470",
+  "ok": true
+ },
+ {
+  "id": "I4471",
+  "ok": true
+ },
+ {
+  "id": "I4472",
+  "ok": true
+ },
+ {
+  "id": "I4473",
+  "ok": true
+ },
+ {
+  "id": "I4474",
+  "ok": true
+ },
+ {
+  "id": "I4475",
+  "ok": true
+ },
+ {
+  "id": "I4476",
+  "ok": true
+ },
+ {
+  "id": "I4477",
+  "ok": true
+ },
+ {
+  "id": "I4478",
+  "ok": true
+ },
+ {
+  "id": "I4479",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "VOA (12 Dec 2001) names the group's leader at the ban as Metin Kaplan (Cemaleddin's son and successor, 1995); the note's 'Cemaleddin Kaplan's group' is right for 1994 but the VOA link does not support the 1994 claim (KAS does).",
+    "proposed_change": "Add after 'Germany banned it on 12 December 2001': ', by then led by his son Metin Kaplan'."
+   }
+  ]
+ },
+ {
+  "id": "I4480",
+  "ok": true
+ },
+ {
+  "id": "I4481",
+  "ok": true
+ },
+ {
+  "id": "I4482",
+  "ok": true
+ },
+ {
+  "id": "I4483",
+  "ok": true
+ },
+ {
+  "id": "I4484",
+  "ok": true
+ },
+ {
+  "id": "I4485",
+  "ok": true
+ },
+ {
+  "id": "I4486",
+  "ok": true
+ },
+ {
+  "id": "I4487",
+  "ok": true
+ },
+ {
+  "id": "I4488",
+  "ok": true
+ },
+ {
+  "id": "I4489",
+  "ok": true
+ },
+ {
+  "id": "I4490",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "VOA (12 Dec 2001) names the group's leader at the ban as Metin Kaplan (Cemaleddin's son and successor, 1995); the note's 'Cemaleddin Kaplan's group' is right for 1994 but the VOA link does not support the 1994 claim (KAS does).",
+    "proposed_change": "Add after 'Germany banned it on 12 December 2001': ', by then led by his son Metin Kaplan'."
+   }
+  ]
+ },
+ {
+  "id": "I4491",
+  "ok": true
+ },
+ {
+  "id": "I4492",
+  "ok": true
+ },
+ {
+  "id": "I4493",
+  "ok": true
+ },
+ {
+  "id": "I4494",
+  "ok": true
+ },
+ {
+  "id": "I4495",
+  "ok": true
+ },
+ {
+  "id": "I4496",
+  "ok": true
+ },
+ {
+  "id": "I4497",
+  "ok": true
+ },
+ {
+  "id": "I4498",
+  "ok": true
+ },
+ {
+  "id": "I4499",
+  "ok": true
+ },
+ {
+  "id": "I4500",
+  "ok": true
+ },
+ {
+  "id": "I4501",
+  "ok": true
+ },
+ {
+  "id": "I4502",
+  "ok": true
+ },
+ {
+  "id": "I4503",
+  "ok": true
+ },
+ {
+  "id": "I4504",
+  "ok": true
+ },
+ {
+  "id": "I4505",
+  "ok": true
+ },
+ {
+  "id": "I4506",
+  "ok": true
+ },
+ {
+  "id": "I4507",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No source for the kidnapping facts (Foley, Nov 2012; Sotloff, Aug 2013).",
+    "proposed_change": "Add a source link for the abductions."
+   }
+  ]
+ },
+ {
+  "id": "I4508",
+  "ok": true
+ },
+ {
+  "id": "I4509",
+  "ok": true
+ },
+ {
+  "id": "I4510",
+  "ok": true
+ },
+ {
+  "id": "I4511",
+  "ok": true
+ },
+ {
+  "id": "I4512",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'§8d' label not checked against the page's section ids (Agent 2).",
+    "proposed_change": "Check the label; use '§8' if no '§8d' exists."
+   }
+  ]
+ },
+ {
+  "id": "I4513",
+  "ok": true
+ },
+ {
+  "id": "I4514",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Section verdict says 'Only 7 of the 113 identified' and '41 have little or no Islamic training'; note 225 and the appendix say 115 identified and 42 in the 0-2 band; the table has 7+26+40+42 = 115 scored. And one of the 115 (Bakkay Marzouq, rank 112) is 'Not identified; scored 0 on the letter's own description' (extras.json sig), so 114 are identified, 12 unidentified or only possibly identified.",
+    "proposed_change": "Replace with: 'By the letter's own Arabic bar, the conditions of ijtihad, no signatory is shown to qualify. Of the 114 identified, only 7 are senior traditionally trained jurists or national muftis, and 41 have little or no Islamic training.' (and move Marzouq to the unranked group, see I4754)."
+   }
+  ]
+ },
+ {
+  "id": "I4515",
+  "ok": true
+ },
+ {
+  "id": "I4516",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Context missing: classical doctrine already held that independent mujtahids had long ceased and that fatwa had passed to muftis affiliated to a school. Al-Nawawī, al-Majmūʿ 1/43 (https://shamela.ws/book/2186/42): «ومن دهر طويل عدم المفتي المستقل وصارت الفتوى إلى المنتسبين إلى أئمة المذاهب المتبوعة». So 'no signatory is shown to be a mujtahid' is what the tradition would expect of any 21st-century list; the force of the point is that the letter's literal bar would disqualify almost every mufti since al-Nawawī's time, including ISIS's.",
+    "proposed_change": "Add after 'no signatory is shown to qualify': 'This is unsurprising by the tradition's own account: al-Nawawī already wrote that the independent mufti «من دهر طويل عدم» ('has been lacking for a long time') and that fatwa had passed to muftis affiliated to the schools (al-Majmūʿ 1/43). Taken literally, the letter's bar disqualifies nearly every mufti since then, on both sides.'"
+   }
+  ]
+ },
+ {
+  "id": "I4517",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4518",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'115 could be identified' counts Bakkay Marzouq, whose row says 'Not identified; scored 0 on the letter's own description' (rank 112). Scoring an unidentified person 0 differs from the 11 other unidentified, who are left unranked.",
+    "proposed_change": "Replace '115 could be identified and scored from 0 to 10' with '114 could be identified and scored from 0 to 10'; '42 score 0-2' with '41 score 0-2'; '11 remain unidentified' with '12 remain unidentified'."
+   }
+  ]
+ },
+ {
+  "id": "I4519",
+  "ok": true
+ },
+ {
+  "id": "I4520",
+  "ok": true
+ },
+ {
+  "id": "I4521",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "'Among the 41' follows '42 score 0-2' in the same note.",
+    "proposed_change": "Replace 'Among the 41' with 'Among the 42' (or 41 if Marzouq is unranked, see I4754; then change '42 score 0-2' too)."
+   }
+  ]
+ },
+ {
+  "id": "I4522",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'115 could be identified' counts Bakkay Marzouq, whose row says 'Not identified; scored 0 on the letter's own description' (rank 112). Scoring an unidentified person 0 differs from the 11 other unidentified, who are left unranked.",
+    "proposed_change": "Replace '115 could be identified and scored from 0 to 10' with '114 could be identified and scored from 0 to 10'; '42 score 0-2' with '41 score 0-2'; '11 remain unidentified' with '12 remain unidentified'."
+   }
+  ]
+ },
+ {
+  "id": "I4523",
+  "ok": true
+ },
+ {
+  "id": "I4524",
+  "ok": true
+ },
+ {
+  "id": "I4525",
+  "ok": true
+ },
+ {
+  "id": "I4526",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+    "proposed_change": "Replace 'a courtesy form normally kept for religious scholars' with 'in modern usage a courtesy form kept for religious scholars (classically shaykh is an elder or a community head)'. Soften the Jammal sentence: 'The Arabic list also calls Oussama Jammal of USCMO الشيخ, which may be the community-head sense; no Islamic training of his was found.'"
+   }
+  ]
+ },
+ {
+  "id": "I4527",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+    "proposed_change": "Replace 'a courtesy form normally kept for religious scholars' with 'in modern usage a courtesy form kept for religious scholars (classically shaykh is an elder or a community head)'. Soften the Jammal sentence: 'The Arabic list also calls Oussama Jammal of USCMO الشيخ, which may be the community-head sense; no Islamic training of his was found.'"
+   }
+  ]
+ },
+ {
+  "id": "I4528",
+  "ok": true
+ },
+ {
+  "id": "I4529",
+  "ok": true
+ },
+ {
+  "id": "I4530",
+  "ok": true
+ },
+ {
+  "id": "I4531",
+  "ok": true
+ },
+ {
+  "id": "I4532",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+    "proposed_change": "Replace the LinkedIn source with https://nabic.org/?p=2338."
+   }
+  ]
+ },
+ {
+  "id": "I4533",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+    "proposed_change": "Replace 'a courtesy form normally kept for religious scholars' with 'in modern usage a courtesy form kept for religious scholars (classically shaykh is an elder or a community head)'. Soften the Jammal sentence: 'The Arabic list also calls Oussama Jammal of USCMO الشيخ, which may be the community-head sense; no Islamic training of his was found.'"
+   }
+  ]
+ },
+ {
+  "id": "I4534",
+  "ok": true
+ },
+ {
+  "id": "I4535",
+  "ok": true
+ },
+ {
+  "id": "I4536",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+    "proposed_change": "Replace the LinkedIn source with https://nabic.org/?p=2338."
+   }
+  ]
+ },
+ {
+  "id": "I4537",
+  "ok": true
+ },
+ {
+  "id": "I4538",
+  "ok": true
+ },
+ {
+  "id": "I4539",
+  "ok": true
+ },
+ {
+  "id": "I4540",
+  "ok": true
+ },
+ {
+  "id": "I4541",
+  "ok": true
+ },
+ {
+  "id": "I4542",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "azhar.eg not reachable from this environment (Agent 2); the faculty name in the note ('Islamic and Arabic Studies for Girls') differs from the letter's; not verified.",
+    "proposed_change": "Needs a check on a PC before publication; no wording change proposed until then."
+   }
+  ]
+ },
+ {
+  "id": "I4543",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "azhar.eg not reachable from this environment (Agent 2); the faculty name in the note ('Islamic and Arabic Studies for Girls') differs from the letter's; not verified.",
+    "proposed_change": "Needs a check on a PC before publication; no wording change proposed until then."
+   }
+  ]
+ },
+ {
+  "id": "I4544",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "azhar.eg not reachable from this environment (Agent 2); the faculty name in the note ('Islamic and Arabic Studies for Girls') differs from the letter's; not verified.",
+    "proposed_change": "Needs a check on a PC before publication; no wording change proposed until then."
+   }
+  ]
+ },
+ {
+  "id": "I4545",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "azhar.eg not reachable from this environment (Agent 2); the faculty name in the note ('Islamic and Arabic Studies for Girls') differs from the letter's; not verified.",
+    "proposed_change": "Needs a check on a PC before publication; no wording change proposed until then."
+   }
+  ]
+ },
+ {
+  "id": "I4546",
+  "ok": true
+ },
+ {
+  "id": "I4547",
+  "ok": true
+ },
+ {
+  "id": "I4548",
+  "ok": true
+ },
+ {
+  "id": "I4549",
+  "ok": true
+ },
+ {
+  "id": "I4550",
+  "ok": true
+ },
+ {
+  "id": "I4551",
+  "ok": true
+ },
+ {
+  "id": "I4552",
+  "ok": true
+ },
+ {
+  "id": "I4553",
+  "ok": true
+ },
+ {
+  "id": "I4554",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "«الأستاذ» in Egyptian and Maghribi usage is the courtesy title for a teacher or 'Mr.', not 'Professor' (al-ustādh is a Persian loan, not a rank title, in the classical lexica). Supports the note's point that 'Prof.'/'Dr.' are inflations.",
+    "proposed_change": "Add once: 'al-ustādh is the ordinary courtesy title (Mr., teacher), not an academic rank.'"
+   }
+  ]
+ },
+ {
+  "id": "I4555",
+  "ok": true
+ },
+ {
+  "id": "I4556",
+  "ok": true
+ },
+ {
+  "id": "I4557",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The page used to deny Tallabi a doctorate itself styles him «الدكتور» in its title and URL.",
+    "proposed_change": "Add: 'The profile itself styles him «الدكتور» in its title, but lists no doctorate.'"
+   }
+  ]
+ },
+ {
+  "id": "I4558",
+  "ok": true
+ },
+ {
+  "id": "I4559",
+  "ok": true
+ },
+ {
+  "id": "I4560",
+  "ok": true
+ },
+ {
+  "id": "I4561",
+  "ok": true
+ },
+ {
+  "id": "I4562",
+  "ok": true
+ },
+ {
+  "id": "I4563",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Blog also lists two non-sharīf associations (a local association in Tiznit, a Moroccan-Mauritanian friendship association).",
+    "proposed_change": "Replace 'lists only offices in sharif-descent associations, and no education' with 'lists offices in associations, most of them of sharīf descent, and no education'."
+   }
+  ]
+ },
+ {
+  "id": "I4564",
+  "ok": true
+ },
+ {
+  "id": "I4565",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'Four sources list no degree' but only one is cited.",
+    "proposed_change": "Name and link the other three sources, or write 'The source cited lists no degree'."
+   }
+  ]
+ },
+ {
+  "id": "I4566",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The page used to deny Tallabi a doctorate itself styles him «الدكتور» in its title and URL.",
+    "proposed_change": "Add: 'The profile itself styles him «الدكتور» in its title, but lists no doctorate.'"
+   }
+  ]
+ },
+ {
+  "id": "I4567",
+  "ok": true
+ },
+ {
+  "id": "I4568",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Blog also lists two non-sharīf associations (a local association in Tiznit, a Moroccan-Mauritanian friendship association).",
+    "proposed_change": "Replace 'lists only offices in sharif-descent associations, and no education' with 'lists offices in associations, most of them of sharīf descent, and no education'."
+   }
+  ]
+ },
+ {
+  "id": "I4569",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'Four sources list no degree' but only one is cited.",
+    "proposed_change": "Name and link the other three sources, or write 'The source cited lists no degree'."
+   }
+  ]
+ },
+ {
+  "id": "I4570",
+  "ok": true
+ },
+ {
+  "id": "I4571",
+  "ok": true
+ },
+ {
+  "id": "I4572",
+  "ok": true
+ },
+ {
+  "id": "I4573",
+  "ok": true
+ },
+ {
+  "id": "I4574",
+  "ok": true
+ },
+ {
+  "id": "I4575",
+  "ok": true
+ },
+ {
+  "id": "I4576",
+  "ok": true
+ },
+ {
+  "id": "I4577",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Absence of a doctorate is an argument from silence; the 2023 MDPI bio postdates the letter.",
+    "proposed_change": "Replace 'and no doctorate' with 'and lists no doctorate'."
+   }
+  ]
+ },
+ {
+  "id": "I4578",
+  "ok": true
+ },
+ {
+  "id": "I4579",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The CV's own file title reads «للأستاذ الدكتور»; he styles himself so.",
+    "proposed_change": "Add: 'though the CV's title itself styles him «الأستاذ الدكتور»'."
+   }
+  ]
+ },
+ {
+  "id": "I4580",
+  "ok": true
+ },
+ {
+  "id": "I4581",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Absence of a doctorate is an argument from silence; the 2023 MDPI bio postdates the letter.",
+    "proposed_change": "Replace 'and no doctorate' with 'and lists no doctorate'."
+   }
+  ]
+ },
+ {
+  "id": "I4582",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4583",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The CV's own file title reads «للأستاذ الدكتور»; he styles himself so.",
+    "proposed_change": "Add: 'though the CV's title itself styles him «الأستاذ الدكتور»'."
+   }
+  ]
+ },
+ {
+  "id": "I4584",
+  "ok": true
+ },
+ {
+  "id": "I4585",
+  "ok": true
+ },
+ {
+  "id": "I4586",
+  "ok": true
+ },
+ {
+  "id": "I4587",
+  "ok": true
+ },
+ {
+  "id": "I4588",
+  "ok": true
+ },
+ {
+  "id": "I4589",
+  "ok": true
+ },
+ {
+  "id": "I4590",
+  "ok": true
+ },
+ {
+  "id": "I4591",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The same Wikipedia page says he served as an imam.",
+    "proposed_change": "Add: 'He served as the association's imam.'"
+   }
+  ]
+ },
+ {
+  "id": "I4592",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The same Wikipedia page says he served as an imam.",
+    "proposed_change": "Add: 'He served as the association's imam.'"
+   }
+  ]
+ },
+ {
+  "id": "I4593",
+  "ok": true
+ },
+ {
+  "id": "I4594",
+  "ok": true
+ },
+ {
+  "id": "I4595",
+  "ok": true
+ },
+ {
+  "id": "I4596",
+  "ok": true
+ },
+ {
+  "id": "I4597",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Context missing: classical doctrine already held that independent mujtahids had long ceased and that fatwa had passed to muftis affiliated to a school. Al-Nawawī, al-Majmūʿ 1/43 (https://shamela.ws/book/2186/42): «ومن دهر طويل عدم المفتي المستقل وصارت الفتوى إلى المنتسبين إلى أئمة المذاهب المتبوعة». So 'no signatory is shown to be a mujtahid' is what the tradition would expect of any 21st-century list; the force of the point is that the letter's literal bar would disqualify almost every mufti since al-Nawawī's time, including ISIS's.",
+    "proposed_change": "Add after 'no signatory is shown to qualify': 'This is unsurprising by the tradition's own account: al-Nawawī already wrote that the independent mufti «من دهر طويل عدم» ('has been lacking for a long time') and that fatwa had passed to muftis affiliated to the schools (al-Majmūʿ 1/43). Taken literally, the letter's bar disqualifies nearly every mufti since then, on both sides.'"
+   }
+  ]
+ },
+ {
+  "id": "I4598",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4599",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'115 could be identified' counts Bakkay Marzouq, whose row says 'Not identified; scored 0 on the letter's own description' (rank 112). Scoring an unidentified person 0 differs from the 11 other unidentified, who are left unranked.",
+    "proposed_change": "Replace '115 could be identified and scored from 0 to 10' with '114 could be identified and scored from 0 to 10'; '42 score 0-2' with '41 score 0-2'; '11 remain unidentified' with '12 remain unidentified'."
+   }
+  ]
+ },
+ {
+  "id": "I4600",
+  "ok": true
+ },
+ {
+  "id": "I4601",
+  "ok": true
+ },
+ {
+  "id": "I4602",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'115 could be identified' counts Bakkay Marzouq, whose row says 'Not identified; scored 0 on the letter's own description' (rank 112). Scoring an unidentified person 0 differs from the 11 other unidentified, who are left unranked.",
+    "proposed_change": "Replace '115 could be identified and scored from 0 to 10' with '114 could be identified and scored from 0 to 10'; '42 score 0-2' with '41 score 0-2'; '11 remain unidentified' with '12 remain unidentified'."
+   }
+  ]
+ },
+ {
+  "id": "I4603",
+  "ok": true
+ },
+ {
+  "id": "I4604",
+  "ok": true
+ },
+ {
+  "id": "I4605",
+  "ok": true
+ },
+ {
+  "id": "I4606",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The page faults the letter for leaving out context, but leaves out Gomaa's own explanation: Al Jazeera (13 Oct 2013) reports he said he meant the armed groups attacking the army in Sinai (al-Raysūnī rejects this). https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+    "proposed_change": "Add after 'the Kharijites of this age' (2013): '(he later said he meant the armed groups fighting the army in Sinai; al-Raysūnī rejected that reading)'."
+   }
+  ]
+ },
+ {
+  "id": "I4607",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Quotation marks put the reporter's words in al-Hilālī's mouth. arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) give «صحيح فقهياً، ولا يتعارض مع كلام الله» as indirect speech; his quoted words are «مسألة حقوق، وليست واجبات مثل الصلاة والصوم». The page also has «يعارض» for «يتعارض». (https://arabi21.com/story/1140089)",
+    "proposed_change": "Replace 'called Tunisia's equal-inheritance law «صحيح فقهيا.. ولا يعارض كلام الله» ('juristically correct and not contrary to the word of God')' with 'was reported as calling Tunisia's equal-inheritance law juristically correct and not in conflict with the word of God (in his own words, «مسألة حقوق، وليست واجبات مثل الصلاة والصوم», 'a matter of rights, not duties like prayer and fasting')'. In the prose, drop the quotation marks around 'juristically correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4608",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The page faults the letter for leaving out context, but leaves out Gomaa's own explanation: Al Jazeera (13 Oct 2013) reports he said he meant the armed groups attacking the army in Sinai (al-Raysūnī rejects this). https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+    "proposed_change": "Add after 'the Kharijites of this age' (2013): '(he later said he meant the armed groups fighting the army in Sinai; al-Raysūnī rejected that reading)'."
+   },
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Quotation marks put the reporter's words in al-Hilālī's mouth. arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) give «صحيح فقهياً، ولا يتعارض مع كلام الله» as indirect speech; his quoted words are «مسألة حقوق، وليست واجبات مثل الصلاة والصوم». The page also has «يعارض» for «يتعارض». (https://arabi21.com/story/1140089)",
+    "proposed_change": "Replace 'called Tunisia's equal-inheritance law «صحيح فقهيا.. ولا يعارض كلام الله» ('juristically correct and not contrary to the word of God')' with 'was reported as calling Tunisia's equal-inheritance law juristically correct and not in conflict with the word of God (in his own words, «مسألة حقوق، وليست واجبات مثل الصلاة والصوم», 'a matter of rights, not duties like prayer and fasting')'. In the prose, drop the quotation marks around 'juristically correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4609",
+  "ok": true
+ },
+ {
+  "id": "I4610",
+  "ok": true
+ },
+ {
+  "id": "I4611",
+  "ok": true
+ },
+ {
+  "id": "I4612",
+  "ok": true
+ },
+ {
+  "id": "I4613",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; the thesis title and 'Saddam University' were not found in the McCants essay read by Agent 2 (transcend.org); may be in his book.",
+    "proposed_change": "Add the exact McCants reference (book, page) for the thesis title, the grade and the university."
+   }
+  ]
+ },
+ {
+  "id": "I4614",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; the thesis title and 'Saddam University' were not found in the McCants essay read by Agent 2 (transcend.org); may be in his book.",
+    "proposed_change": "Add the exact McCants reference (book, page) for the thesis title, the grade and the university."
+   }
+  ]
+ },
+ {
+  "id": "I4615",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; the thesis title and 'Saddam University' were not found in the McCants essay read by Agent 2 (transcend.org); may be in his book.",
+    "proposed_change": "Add the exact McCants reference (book, page) for the thesis title, the grade and the university."
+   }
+  ]
+ },
+ {
+  "id": "I4616",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; the thesis title and 'Saddam University' were not found in the McCants essay read by Agent 2 (transcend.org); may be in his book.",
+    "proposed_change": "Add the exact McCants reference (book, page) for the thesis title, the grade and the university."
+   }
+  ]
+ },
+ {
+  "id": "I4617",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Telegraph report and al-Binʿalī biography not linked.",
+    "proposed_change": "Add both sources with links."
+   }
+  ]
+ },
+ {
+  "id": "I4618",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Telegraph report and al-Binʿalī biography not linked.",
+    "proposed_change": "Add both sources with links."
+   }
+  ]
+ },
+ {
+  "id": "I4619",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4620",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4621",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page given.",
+    "proposed_change": "Add 'al-Māwardī, al-Aḥkām al-sulṭāniyya p. 19 (shamela.ws/book/22881/12)'."
+   }
+  ]
+ },
+ {
+  "id": "I4622",
+  "ok": true
+ },
+ {
+  "id": "I4623",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "The al-Dīb edition is one volume; the page is p. 84 (§113), not 1/65-66 (https://shamela.ws/book/8323/81).",
+    "proposed_change": "Replace 'Ghiyāth al-Umam 1/65-66' with 'Ghiyāth al-umam p. 84 (§113)'."
+   }
+  ]
+ },
+ {
+  "id": "I4624",
+  "ok": true
+ },
+ {
+  "id": "I4625",
+  "ok": true
+ },
+ {
+  "id": "I4626",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4627",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The same books drop these conditions' and 'that a faction holding part of Iraq and Syria cannot declare a caliphate ... is our own reasoning, not a rule stated in these texts' understate the texts. Al-Nawawī's conqueror is one who «قهر الناس بشوكته وجنوده» and his imamate is valid «لينتظم شمل المسلمين» (Rawḍa 10/46, https://shamela.ws/book/499/3975): validity is tied to actually subduing the people and unifying the Muslims. Abū Yaʿlā (al-Aḥkām al-sulṭāniyya p. 20, https://shamela.ws/book/22877/3) limits Aḥmad's ʿAbdūs report to the case where «النفوس قد سكنت إليهم وكلمتهم عليه أجمع، وفي العدول عنهم يكثر الهرج». Ibn al-Humām requires that removing him would cause «فتنة لا تطاق». So the texts do set a test: effective, settled, unifying rule. Territory is not named, but the test is in the texts, not only 'our own reasoning'.",
+    "proposed_change": "Replace 'None of these texts sets a threshold of territory. That a faction holding part of Iraq and Syria cannot declare a caliphate over all Muslims is our own reasoning, not a rule stated in these texts;' with 'None of these texts names a territory, but each ties the conqueror's imamate to effective, settled rule: al-Nawawī to one who «قهر الناس بشوكته وجنوده» so that «ينتظم شمل المسلمين» (Rawḍa 10/46), Abū Yaʿlā to rulers to whom «النفوس قد سكنت … وكلمتهم عليه أجمع» (al-Aḥkām al-sulṭāniyya p. 20). A faction holding part of Iraq and Syria, opposed by most Muslims, does not meet that test;'."
+   }
+  ]
+ },
+ {
+  "id": "I4628",
+  "ok": true
+ },
+ {
+  "id": "I4629",
+  "ok": true
+ },
+ {
+  "id": "I4630",
+  "ok": true
+ },
+ {
+  "id": "I4631",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Printed p. 310-311 (§440), not 1/229-230 (https://shamela.ws/book/8323/306).",
+    "proposed_change": "Replace '1/229-230' with 'pp. 310-311'."
+   }
+  ]
+ },
+ {
+  "id": "I4632",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Printed p. 315 (§449), not 1/239 (https://shamela.ws/book/8323/311).",
+    "proposed_change": "Replace '1/239' with 'p. 315'."
+   }
+  ]
+ },
+ {
+  "id": "I4633",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "Speaker chain and page: Ibn al-Humām says it «تبعا للغزالي»; Riḍā quotes it on al-Khilāfa p. 44 (https://shamela.ws/book/9682/38), not p. 45, in the chapter «إمامة الضرورة والتغلب بالقوة». Riḍā's own view differs: on p. 46 (https://shamela.ws/book/9682/40) he blames the ulama who required obedience to oppressive Ottoman rulers «عملا بالمعتمد عند الفقهاء بغير نظر ولا اجتهاد».",
+    "proposed_change": "Replace 'Ibn al-Humām (al-Musāyara, quoted by Rashīd Riḍā, al-Khilāfa)' with 'Ibn al-Humām, following al-Ghazālī (al-Musāyara, quoted by Rashīd Riḍā, al-Khilāfa p. 44, under 'the imamate of necessity')', and add: 'Riḍā himself faults the jurists who applied this relied-upon view «بغير نظر ولا اجتهاد» (p. 46).'"
+   }
+  ]
+ },
+ {
+  "id": "I4634",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Abū Yaʿlā, on the same page, records a contrary report from Aḥmad: «وقد روى عنه ما يعارض هذا؛ فقال في رواية حنبل …», and reconciles them by limiting the ʿAbdūs report (see I4627). The appendix gives only ʿAbdūs, with no page.",
+    "proposed_change": "Replace 'Aḥmad, in ʿAbdūs's report via Abū Yaʿlā, accepts whoever 'conquers by the sword until he becomes caliph', righteous or wicked.' with 'Aḥmad, in ʿAbdūs's report, accepts whoever 'conquers by the sword until he becomes caliph', righteous or wicked; Abū Yaʿlā notes a contrary report via Ḥanbal and limits the first to rulers already settled in power with the people united on them (al-Aḥkām al-sulṭāniyya p. 20).'"
+   }
+  ]
+ },
+ {
+  "id": "I4635",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Abū Yaʿlā, on the same page, records a contrary report from Aḥmad: «وقد روى عنه ما يعارض هذا؛ فقال في رواية حنبل …», and reconciles them by limiting the ʿAbdūs report (see I4627). The appendix gives only ʿAbdūs, with no page.",
+    "proposed_change": "Replace 'Aḥmad, in ʿAbdūs's report via Abū Yaʿlā, accepts whoever 'conquers by the sword until he becomes caliph', righteous or wicked.' with 'Aḥmad, in ʿAbdūs's report, accepts whoever 'conquers by the sword until he becomes caliph', righteous or wicked; Abū Yaʿlā notes a contrary report via Ḥanbal and limits the first to rulers already settled in power with the people united on them (al-Aḥkām al-sulṭāniyya p. 20).'"
+   }
+  ]
+ },
+ {
+  "id": "I4636",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The same books drop these conditions' and 'that a faction holding part of Iraq and Syria cannot declare a caliphate ... is our own reasoning, not a rule stated in these texts' understate the texts. Al-Nawawī's conqueror is one who «قهر الناس بشوكته وجنوده» and his imamate is valid «لينتظم شمل المسلمين» (Rawḍa 10/46, https://shamela.ws/book/499/3975): validity is tied to actually subduing the people and unifying the Muslims. Abū Yaʿlā (al-Aḥkām al-sulṭāniyya p. 20, https://shamela.ws/book/22877/3) limits Aḥmad's ʿAbdūs report to the case where «النفوس قد سكنت إليهم وكلمتهم عليه أجمع، وفي العدول عنهم يكثر الهرج». Ibn al-Humām requires that removing him would cause «فتنة لا تطاق». So the texts do set a test: effective, settled, unifying rule. Territory is not named, but the test is in the texts, not only 'our own reasoning'.",
+    "proposed_change": "Replace 'None of these texts sets a threshold of territory. That a faction holding part of Iraq and Syria cannot declare a caliphate over all Muslims is our own reasoning, not a rule stated in these texts;' with 'None of these texts names a territory, but each ties the conqueror's imamate to effective, settled rule: al-Nawawī to one who «قهر الناس بشوكته وجنوده» so that «ينتظم شمل المسلمين» (Rawḍa 10/46), Abū Yaʿlā to rulers to whom «النفوس قد سكنت … وكلمتهم عليه أجمع» (al-Aḥkām al-sulṭāniyya p. 20). A faction holding part of Iraq and Syria, opposed by most Muslims, does not meet that test;'."
+   }
+  ]
+ },
+ {
+  "id": "I4637",
+  "ok": true
+ },
+ {
+  "id": "I4638",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Printed p. 70 (§87), not 1/55-56 (https://shamela.ws/book/8323/67).",
+    "proposed_change": "Replace 'Ghiyāth 1/55-56' with 'Ghiyāth p. 70'."
+   }
+  ]
+ },
+ {
+  "id": "I4639",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The same books drop these conditions' and 'that a faction holding part of Iraq and Syria cannot declare a caliphate ... is our own reasoning, not a rule stated in these texts' understate the texts. Al-Nawawī's conqueror is one who «قهر الناس بشوكته وجنوده» and his imamate is valid «لينتظم شمل المسلمين» (Rawḍa 10/46, https://shamela.ws/book/499/3975): validity is tied to actually subduing the people and unifying the Muslims. Abū Yaʿlā (al-Aḥkām al-sulṭāniyya p. 20, https://shamela.ws/book/22877/3) limits Aḥmad's ʿAbdūs report to the case where «النفوس قد سكنت إليهم وكلمتهم عليه أجمع، وفي العدول عنهم يكثر الهرج». Ibn al-Humām requires that removing him would cause «فتنة لا تطاق». So the texts do set a test: effective, settled, unifying rule. Territory is not named, but the test is in the texts, not only 'our own reasoning'.",
+    "proposed_change": "Replace 'None of these texts sets a threshold of territory. That a faction holding part of Iraq and Syria cannot declare a caliphate over all Muslims is our own reasoning, not a rule stated in these texts;' with 'None of these texts names a territory, but each ties the conqueror's imamate to effective, settled rule: al-Nawawī to one who «قهر الناس بشوكته وجنوده» so that «ينتظم شمل المسلمين» (Rawḍa 10/46), Abū Yaʿlā to rulers to whom «النفوس قد سكنت … وكلمتهم عليه أجمع» (al-Aḥkām al-sulṭāniyya p. 20). A faction holding part of Iraq and Syria, opposed by most Muslims, does not meet that test;'."
+   }
+  ]
+ },
+ {
+  "id": "I4640",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The same books drop these conditions' and 'that a faction holding part of Iraq and Syria cannot declare a caliphate ... is our own reasoning, not a rule stated in these texts' understate the texts. Al-Nawawī's conqueror is one who «قهر الناس بشوكته وجنوده» and his imamate is valid «لينتظم شمل المسلمين» (Rawḍa 10/46, https://shamela.ws/book/499/3975): validity is tied to actually subduing the people and unifying the Muslims. Abū Yaʿlā (al-Aḥkām al-sulṭāniyya p. 20, https://shamela.ws/book/22877/3) limits Aḥmad's ʿAbdūs report to the case where «النفوس قد سكنت إليهم وكلمتهم عليه أجمع، وفي العدول عنهم يكثر الهرج». Ibn al-Humām requires that removing him would cause «فتنة لا تطاق». So the texts do set a test: effective, settled, unifying rule. Territory is not named, but the test is in the texts, not only 'our own reasoning'.",
+    "proposed_change": "Replace 'None of these texts sets a threshold of territory. That a faction holding part of Iraq and Syria cannot declare a caliphate over all Muslims is our own reasoning, not a rule stated in these texts;' with 'None of these texts names a territory, but each ties the conqueror's imamate to effective, settled rule: al-Nawawī to one who «قهر الناس بشوكته وجنوده» so that «ينتظم شمل المسلمين» (Rawḍa 10/46), Abū Yaʿlā to rulers to whom «النفوس قد سكنت … وكلمتهم عليه أجمع» (al-Aḥkām al-sulṭāniyya p. 20). A faction holding part of Iraq and Syria, opposed by most Muslims, does not meet that test;'."
+   }
+  ]
+ },
+ {
+  "id": "I4641",
+  "ok": true
+ },
+ {
+  "id": "I4642",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "'He had more formal religious schooling than most of the signatories' compares a PhD in Qurʾānic sciences with the rubric that scores Abu Sway (PhD on al-Ghazālī) 2 and Kamali (PhD in Islamic law) 4; the comparison depends on the rubric (see I4717).",
+    "proposed_change": "No change if the rubric issue (I4717) is fixed."
+   }
+  ]
+ },
+ {
+  "id": "I4643",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4644",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4645",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4646",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4647",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4648",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4649",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4650",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4651",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4652",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4653",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4654",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4655",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4656",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4657",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4658",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4659",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4660",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4661",
+  "ok": true
+ },
+ {
+  "id": "I4662",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4663",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4664",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4665",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4666",
+  "ok": true
+ },
+ {
+  "id": "I4667",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4668",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4669",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4670",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4671",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4672",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4673",
+  "ok": true
+ },
+ {
+  "id": "I4674",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4675",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "Na'im Ternava is ranked 33 (score 5) with 'education not found'; the Arabic appendix lists him among those with 'no education record found at all'. Scoring by office is allowed by the tier label ('mufti by office'), but then Zahid Bukhari (no record, score 1) and Marzouq (score 0) are scored by a different rule.",
+    "proposed_change": "Add to the method note: 'national muftis with no training on record are scored 5 by office'; or leave Ternava unranked."
+   }
+  ]
+ },
+ {
+  "id": "I4676",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4677",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4678",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4679",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4680",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4681",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4682",
+  "ok": true
+ },
+ {
+  "id": "I4683",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4684",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4685",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4686",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4687",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4688",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Rubric inconsistency: Mustafa Abu Sway (PhD Boston College on al-Ghazālī; row verdict 'academic in Islamic philosophy') scores 2 and Hatem Bazian (PhD in philosophy and Islamic studies, Berkeley) 1, both in '0-2: little or no Islamic training'; Kamali (PhD in Islamic law, London) scores 4; al-Baghdadi (PhD in Qurʾānic sciences) is called 'mid-level'. A doctorate in an Islamic subject at a secular university is scored differently case to case.",
+    "proposed_change": "Either score secular-university doctorates in Islamic subjects alike (Abu Sway and Bazian to 3-4, with Kamali), or state in the method note why Islamic philosophy and Islamic studies doctorates count as 'little or no Islamic training'."
+   }
+  ]
+ },
+ {
+  "id": "I4689",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4690",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4691",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4692",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4693",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4694",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4695",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4696",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4697",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4698",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4699",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4700",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4701",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4702",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4703",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4704",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4705",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4706",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4707",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4708",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4709",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4710",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4711",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4712",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4713",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4714",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4715",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4716",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4717",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Rubric inconsistency: Mustafa Abu Sway (PhD Boston College on al-Ghazālī; row verdict 'academic in Islamic philosophy') scores 2 and Hatem Bazian (PhD in philosophy and Islamic studies, Berkeley) 1, both in '0-2: little or no Islamic training'; Kamali (PhD in Islamic law, London) scores 4; al-Baghdadi (PhD in Qurʾānic sciences) is called 'mid-level'. A doctorate in an Islamic subject at a secular university is scored differently case to case.",
+    "proposed_change": "Either score secular-university doctorates in Islamic subjects alike (Abu Sway and Bazian to 3-4, with Kamali), or state in the method note why Islamic philosophy and Islamic studies doctorates count as 'little or no Islamic training'."
+   }
+  ]
+ },
+ {
+  "id": "I4718",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4719",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4720",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4721",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4722",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4723",
+  "ok": true
+ },
+ {
+  "id": "I4724",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4725",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4726",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4727",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4728",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "LinkedIn source not readable; NABIC profile supports the row.",
+    "proposed_change": "Replace source with https://nabic.org/?p=2338."
+   }
+  ]
+ },
+ {
+  "id": "I4729",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4730",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4731",
+  "ok": true
+ },
+ {
+  "id": "I4732",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "Rubric inconsistency: Mustafa Abu Sway (PhD Boston College on al-Ghazālī; row verdict 'academic in Islamic philosophy') scores 2 and Hatem Bazian (PhD in philosophy and Islamic studies, Berkeley) 1, both in '0-2: little or no Islamic training'; Kamali (PhD in Islamic law, London) scores 4; al-Baghdadi (PhD in Qurʾānic sciences) is called 'mid-level'. A doctorate in an Islamic subject at a secular university is scored differently case to case.",
+    "proposed_change": "Either score secular-university doctorates in Islamic subjects alike (Abu Sway and Bazian to 3-4, with Kamali), or state in the method note why Islamic philosophy and Islamic studies doctorates count as 'little or no Islamic training'."
+   }
+  ]
+ },
+ {
+  "id": "I4733",
+  "ok": true
+ },
+ {
+  "id": "I4734",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4735",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4736",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4737",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4738",
+  "ok": true
+ },
+ {
+  "id": "I4739",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4740",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4741",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4742",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4743",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4744",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4745",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4746",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4747",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4748",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4749",
+  "ok": true
+ },
+ {
+  "id": "I4750",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4751",
+  "ok": true
+ },
+ {
+  "id": "I4752",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4753",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4754",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Bakkay Marzouq: 'Not identified; scored 0 on the letter's own description'. The other 11 unidentified are left unranked; scoring him 0 puts an unidentified person into the 'little or no Islamic training' count and the 115/42 totals.",
+    "proposed_change": "Make him unranked like the others ('Not identified'), and update the counts to 114 identified, 41 in 0-2, 12 unidentified."
+   }
+  ]
+ },
+ {
+  "id": "I4755",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4756",
+  "ok": true
+ },
+ {
+  "id": "I4757",
+  "ok": true
+ },
+ {
+  "id": "I4758",
+  "ok": true
+ },
+ {
+  "id": "I4759",
+  "ok": true
+ },
+ {
+  "id": "I4760",
+  "ok": true
+ },
+ {
+  "id": "I4761",
+  "ok": true
+ },
+ {
+  "id": "I4762",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4763",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4764",
+  "ok": true
+ },
+ {
+  "id": "I4765",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4766",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4767",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4768",
+  "ok": true
+ },
+ {
+  "id": "I4769",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4770",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The page faults the letter for leaving out context, but leaves out Gomaa's own explanation: Al Jazeera (13 Oct 2013) reports he said he meant the armed groups attacking the army in Sinai (al-Raysūnī rejects this). https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+    "proposed_change": "Add after 'the Kharijites of this age' (2013): '(he later said he meant the armed groups fighting the army in Sinai; al-Raysūnī rejected that reading)'."
+   }
+  ]
+ },
+ {
+  "id": "I4771",
+  "ok": true
+ },
+ {
+  "id": "I4772",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The page faults the letter for leaving out context, but leaves out Gomaa's own explanation: Al Jazeera (13 Oct 2013) reports he said he meant the armed groups attacking the army in Sinai (al-Raysūnī rejects this). https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+    "proposed_change": "Add after 'the Kharijites of this age' (2013): '(he later said he meant the armed groups fighting the army in Sinai; al-Raysūnī rejected that reading)'."
+   }
+  ]
+ },
+ {
+  "id": "I4773",
+  "ok": true
+ },
+ {
+  "id": "I4774",
+  "ok": true
+ },
+ {
+  "id": "I4775",
+  "ok": true
+ },
+ {
+  "id": "I4776",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The page faults the letter for leaving out context, but leaves out Gomaa's own explanation: Al Jazeera (13 Oct 2013) reports he said he meant the armed groups attacking the army in Sinai (al-Raysūnī rejects this). https://www.aljazeera.net/news/2013/10/10/فتوى-جمعة-تغضب-المصريين",
+    "proposed_change": "Add after 'the Kharijites of this age' (2013): '(he later said he meant the armed groups fighting the army in Sinai; al-Raysūnī rejected that reading)'."
+   }
+  ]
+ },
+ {
+  "id": "I4777",
+  "ok": true
+ },
+ {
+  "id": "I4778",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4779",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Rests on Wikipedia citing a partisan e-book; Akhtar Raza Khan's own page does not mention it.",
+    "proposed_change": "Replace 'declared him a kafir in 2014' with 'is reported to have declared him a kafir in 2014'."
+   }
+  ]
+ },
+ {
+  "id": "I4780",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4781",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4782",
+  "ok": true
+ },
+ {
+  "id": "I4783",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4784",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4785",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4786",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4787",
+  "ok": true
+ },
+ {
+  "id": "I4788",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "For the FSA the declaration says 'materially or morally' ('materially and morally' is said of resistance in another item). Resignation from IUMS: Sep 2013 (Asharq al-Awsat) vs 2014 (Wikipedia/his site). 'urged urgent action' not read on a page.",
+    "proposed_change": "Replace 'materially and morally' with 'materially or morally'; write 'he resigned in September 2013 (some sources say 2014)'."
+   }
+  ]
+ },
+ {
+  "id": "I4789",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "For the FSA the declaration says 'materially or morally' ('materially and morally' is said of resistance in another item). Resignation from IUMS: Sep 2013 (Asharq al-Awsat) vs 2014 (Wikipedia/his site). 'urged urgent action' not read on a page.",
+    "proposed_change": "Replace 'materially and morally' with 'materially or morally'; write 'he resigned in September 2013 (some sources say 2014)'."
+   }
+  ]
+ },
+ {
+  "id": "I4790",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4791",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4792",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4793",
+  "ok": true
+ },
+ {
+  "id": "I4794",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4795",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The letter's bar is about issuing fatwas («لا يجوز … الإفتاء إلا بعد استكمال … شروط الاجتهاد»), not about 'speaking on the Sharia'.",
+    "proposed_change": "Replace 'confines speaking on the Sharia to' with 'confines issuing fatwas to'."
+   }
+  ]
+ },
+ {
+  "id": "I4796",
+  "ok": true
+ },
+ {
+  "id": "I4797",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4798",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Quotation marks put the reporter's words in al-Hilālī's mouth. arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) give «صحيح فقهياً، ولا يتعارض مع كلام الله» as indirect speech; his quoted words are «مسألة حقوق، وليست واجبات مثل الصلاة والصوم». The page also has «يعارض» for «يتعارض». (https://arabi21.com/story/1140089)",
+    "proposed_change": "Replace 'called Tunisia's equal-inheritance law «صحيح فقهيا.. ولا يعارض كلام الله» ('juristically correct and not contrary to the word of God')' with 'was reported as calling Tunisia's equal-inheritance law juristically correct and not in conflict with the word of God (in his own words, «مسألة حقوق، وليست واجبات مثل الصلاة والصوم», 'a matter of rights, not duties like prayer and fasting')'. In the prose, drop the quotation marks around 'juristically correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4799",
+  "ok": true
+ },
+ {
+  "id": "I4800",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Quotation marks put the reporter's words in al-Hilālī's mouth. arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) give «صحيح فقهياً، ولا يتعارض مع كلام الله» as indirect speech; his quoted words are «مسألة حقوق، وليست واجبات مثل الصلاة والصوم». The page also has «يعارض» for «يتعارض». (https://arabi21.com/story/1140089)",
+    "proposed_change": "Replace 'called Tunisia's equal-inheritance law «صحيح فقهيا.. ولا يعارض كلام الله» ('juristically correct and not contrary to the word of God')' with 'was reported as calling Tunisia's equal-inheritance law juristically correct and not in conflict with the word of God (in his own words, «مسألة حقوق، وليست واجبات مثل الصلاة والصوم», 'a matter of rights, not duties like prayer and fasting')'. In the prose, drop the quotation marks around 'juristically correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4801",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Quotation marks put the reporter's words in al-Hilālī's mouth. arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) give «صحيح فقهياً، ولا يتعارض مع كلام الله» as indirect speech; his quoted words are «مسألة حقوق، وليست واجبات مثل الصلاة والصوم». The page also has «يعارض» for «يتعارض». (https://arabi21.com/story/1140089)",
+    "proposed_change": "Replace 'called Tunisia's equal-inheritance law «صحيح فقهيا.. ولا يعارض كلام الله» ('juristically correct and not contrary to the word of God')' with 'was reported as calling Tunisia's equal-inheritance law juristically correct and not in conflict with the word of God (in his own words, «مسألة حقوق، وليست واجبات مثل الصلاة والصوم», 'a matter of rights, not duties like prayer and fasting')'. In the prose, drop the quotation marks around 'juristically correct'."
+   }
+  ]
+ },
+ {
+  "id": "I4802",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "«عبث بالشرع» was not found in the Council of Senior Scholars' statement of 26 Nov 2018; it reads «أية محاولة للمساس … بعقائد المسلمين وأحكام شريعتهم، أو العبث بها» and names no one (https://www.dar-alifta.org/ar/Articles/Details/6178/بيان-هيئة-كبار-العلماء).",
+    "proposed_change": "Replace «عبث بالشرع» ('tampering with the Sharia') with «العبث بها» ('tampering with [the rulings of the Sharia]'), and add 'without naming him'."
+   }
+  ]
+ },
+ {
+  "id": "I4803",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "«عبث بالشرع» was not found in the Council of Senior Scholars' statement of 26 Nov 2018; it reads «أية محاولة للمساس … بعقائد المسلمين وأحكام شريعتهم، أو العبث بها» and names no one (https://www.dar-alifta.org/ar/Articles/Details/6178/بيان-هيئة-كبار-العلماء).",
+    "proposed_change": "Replace «عبث بالشرع» ('tampering with the Sharia') with «العبث بها» ('tampering with [the rulings of the Sharia]'), and add 'without naming him'."
+   }
+  ]
+ },
+ {
+  "id": "I4804",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "«عبث بالشرع» was not found in the Council of Senior Scholars' statement of 26 Nov 2018; it reads «أية محاولة للمساس … بعقائد المسلمين وأحكام شريعتهم، أو العبث بها» and names no one (https://www.dar-alifta.org/ar/Articles/Details/6178/بيان-هيئة-كبار-العلماء).",
+    "proposed_change": "Replace «عبث بالشرع» ('tampering with the Sharia') with «العبث بها» ('tampering with [the rulings of the Sharia]'), and add 'without naming him'."
+   }
+  ]
+ },
+ {
+  "id": "I4805",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'Holds only secular degrees' is misleading: his London PhD is in Islamic law (the row itself says so).",
+    "proposed_change": "Replace 'Holds only secular degrees (Kabul, LSE, London).' with 'Holds degrees from secular universities (Kabul, LSE, London), the doctorate in Islamic law.'"
+   }
+  ]
+ },
+ {
+  "id": "I4806",
+  "ok": true
+ },
+ {
+  "id": "I4807",
+  "ok": true
+ },
+ {
+  "id": "I4808",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4809",
+  "ok": true
+ },
+ {
+  "id": "I4810",
+  "ok": true
+ },
+ {
+  "id": "I4811",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4812",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The marriage claim has never been read on its source (NYT blocked; cited only via Wikipedia). The appendix then builds a consensus charge on it.",
+    "proposed_change": "Hold I4812-I4813 until the NYT article is read on a PC; if unverified, delete both sentences."
+   }
+  ]
+ },
+ {
+  "id": "I4813",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The marriage claim has never been read on its source (NYT blocked; cited only via Wikipedia). The appendix then builds a consensus charge on it.",
+    "proposed_change": "Hold I4812-I4813 until the NYT article is read on a PC; if unverified, delete both sentences."
+   }
+  ]
+ },
+ {
+  "id": "I4814",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4815",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Middle East Eye reports the mufti's opinion via unnamed sources (sent to the court in secret); 'mass trials' is not on that page.",
+    "proposed_change": "Write 'is reported to have endorsed' and source 'mass trials' separately."
+   }
+  ]
+ },
+ {
+  "id": "I4816",
+  "ok": true
+ },
+ {
+  "id": "I4817",
+  "ok": true
+ },
+ {
+  "id": "I4818",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4819",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4820",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Fatwa 21517 not read on its page; only an English partisan site.",
+    "proposed_change": "Cite Fatāwā al-Lajna al-Dāʾima (second series) with page, or mark 'reported'."
+   }
+  ]
+ },
+ {
+  "id": "I4821",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4822",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Qaraḍāwī's criticism is sourced only to Wikipedia.",
+    "proposed_change": "Cite a primary source or drop 'Yusuf al-Qaradawi among others'."
+   }
+  ]
+ },
+ {
+  "id": "I4823",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4824",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The statement is confirmed but he publicly retracted and apologised the same month (almowaten, Aug 2014, https://www.almowaten.net/2014/08/الكبيسي-يتراجع-ويعتذر-أحترم-الشيخ-محم/). Leaving it out is the omission the refutation faults in the letter.",
+    "proposed_change": "Add: ', and retracted it publicly the same month'."
+   }
+  ]
+ },
+ {
+  "id": "I4825",
+  "ok": true
+ },
+ {
+  "id": "I4826",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The statement is confirmed but he publicly retracted and apologised the same month (almowaten, Aug 2014, https://www.almowaten.net/2014/08/الكبيسي-يتراجع-ويعتذر-أحترم-الشيخ-محم/). Leaving it out is the omission the refutation faults in the letter.",
+    "proposed_change": "Add: ', and retracted it publicly the same month'."
+   }
+  ]
+ },
+ {
+  "id": "I4827",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4828",
+  "ok": true
+ },
+ {
+  "id": "I4829",
+  "ok": true
+ },
+ {
+  "id": "I4830",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4831",
+  "ok": true
+ },
+ {
+  "id": "I4832",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Daily News Egypt: the pulpit ban was conditional ('unless he retracts'), and the lawsuits were filed by MPs and a private lawyer, not by the state.",
+    "proposed_change": "Replace 'punished by his own state for a classically orthodox statement' with 'threatened by his own ministry with a pulpit ban, and sued by MPs and a lawyer, for a classically orthodox statement'."
+   }
+  ]
+ },
+ {
+  "id": "I4833",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4834",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4835",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4836",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4837",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4838",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4839",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4840",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4841",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4842",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4843",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4844",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4845",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4846",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4847",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4848",
+  "ok": true
+ },
+ {
+  "id": "I4849",
+  "ok": true
+ },
+ {
+  "id": "I4850",
+  "ok": true
+ },
+ {
+  "id": "I4851",
+  "ok": true
+ },
+ {
+  "id": "I4852",
+  "ok": true
+ },
+ {
+  "id": "I4853",
+  "ok": true
+ },
+ {
+  "id": "I4854",
+  "ok": true
+ },
+ {
+  "id": "I4855",
+  "ok": true
+ },
+ {
+  "id": "I4856",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Checked against Lisān: «فهم: الفَهْمُ: مَعْرِفَتُكَ الشَّيْءَ بِالْقَلْبِ» (12/459, https://shamela.ws/book/1687/6372); «وأَتْقَنَ الشيءَ: أَحْكَمَه، وإتْقانُه إِحْكامُه» (13/73, https://shamela.ws/book/1687/6636). The appendix's distinction (understanding vs mastery) is correct classically; the body's فهم is the lower bar, so the appendix's later 'mastery of these disciplines' follows the English and the summary, not the Arabic body.",
+    "proposed_change": "Add after 'the English has 'mastery' in both places': '(Classically fahm is knowing a thing in the mind, Lisān 12/459; itqān is making it firm and exact, Lisān 13/73. The Arabic body's bar is the lower one.)'"
+   }
+  ]
+ },
+ {
+  "id": "I4857",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Checked against Lisān: «فهم: الفَهْمُ: مَعْرِفَتُكَ الشَّيْءَ بِالْقَلْبِ» (12/459, https://shamela.ws/book/1687/6372); «وأَتْقَنَ الشيءَ: أَحْكَمَه، وإتْقانُه إِحْكامُه» (13/73, https://shamela.ws/book/1687/6636). The appendix's distinction (understanding vs mastery) is correct classically; the body's فهم is the lower bar, so the appendix's later 'mastery of these disciplines' follows the English and the summary, not the Arabic body.",
+    "proposed_change": "Add after 'the English has 'mastery' in both places': '(Classically fahm is knowing a thing in the mind, Lisān 12/459; itqān is making it firm and exact, Lisān 13/73. The Arabic body's bar is the lower one.)'"
+   }
+  ]
+ },
+ {
+  "id": "I4858",
+  "ok": true
+ },
+ {
+  "id": "I4859",
+  "ok": true
+ },
+ {
+  "id": "I4860",
+  "ok": true
+ },
+ {
+  "id": "I4861",
+  "ok": true
+ },
+ {
+  "id": "I4862",
+  "ok": true
+ },
+ {
+  "id": "I4863",
+  "ok": true
+ },
+ {
+  "id": "I4864",
+  "ok": true
+ },
+ {
+  "id": "I4865",
+  "ok": true
+ },
+ {
+  "id": "I4866",
+  "ok": true
+ },
+ {
+  "id": "I4867",
+  "ok": true
+ },
+ {
+  "id": "I4868",
+  "ok": true
+ },
+ {
+  "id": "I4869",
+  "ok": true
+ },
+ {
+  "id": "I4870",
+  "ok": true
+ },
+ {
+  "id": "I4871",
+  "ok": true
+ },
+ {
+  "id": "I4872",
+  "ok": true
+ },
+ {
+  "id": "I4873",
+  "ok": true
+ },
+ {
+  "id": "I4874",
+  "ok": true
+ },
+ {
+  "id": "I4875",
+  "ok": true
+ },
+ {
+  "id": "I4876",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "Ternava listed here as 'training undocumented', but ranked 33 (score 5) in the table (see I4675).",
+    "proposed_change": "Align with the table (see I4675)."
+   }
+  ]
+ },
+ {
+  "id": "I4877",
+  "ok": true
+ },
+ {
+  "id": "I4878",
+  "ok": true
+ },
+ {
+  "id": "I4879",
+  "ok": true
+ },
+ {
+  "id": "I4880",
+  "ok": true
+ },
+ {
+  "id": "I4881",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Table 3 ('training wholly outside the Arabic and Sharia sciences') includes Mustafa Abu Sway (PhD on al-Ghazālī, holder of a Ghazālī chair), Hatem Bazian (PhD in philosophy and Islamic studies) and Amr Khaled (diploma from an Islamic-studies institute). For these three 'wholly outside' is too strong.",
+    "proposed_change": "Move these three to the second table ('Arabic or Islamic study recorded at a secular or state institution'), or replace 'wholly outside' with 'outside the traditional Arabic and Sharia sciences'."
+   }
+  ]
+ },
+ {
+  "id": "I4882",
+  "ok": true
+ },
+ {
+  "id": "I4883",
+  "ok": true
+ },
+ {
+  "id": "I4884",
+  "ok": true
+ },
+ {
+  "id": "I4885",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4886",
+  "ok": true
+ },
+ {
+  "id": "I4887",
+  "ok": true
+ },
+ {
+  "id": "I4888",
+  "ok": true
+ },
+ {
+  "id": "I4889",
+  "ok": true
+ },
+ {
+  "id": "I4890",
+  "ok": true
+ },
+ {
+  "id": "I4891",
+  "ok": true
+ },
+ {
+  "id": "I4892",
+  "ok": true
+ },
+ {
+  "id": "I4893",
+  "ok": true
+ },
+ {
+  "id": "I4894",
+  "ok": true
+ },
+ {
+  "id": "I4895",
+  "ok": true
+ },
+ {
+  "id": "I4896",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Table 3 ('training wholly outside the Arabic and Sharia sciences') includes Mustafa Abu Sway (PhD on al-Ghazālī, holder of a Ghazālī chair), Hatem Bazian (PhD in philosophy and Islamic studies) and Amr Khaled (diploma from an Islamic-studies institute). For these three 'wholly outside' is too strong.",
+    "proposed_change": "Move these three to the second table ('Arabic or Islamic study recorded at a secular or state institution'), or replace 'wholly outside' with 'outside the traditional Arabic and Sharia sciences'."
+   }
+  ]
+ },
+ {
+  "id": "I4897",
+  "ok": true
+ },
+ {
+  "id": "I4898",
+  "ok": true
+ },
+ {
+  "id": "I4899",
+  "ok": true
+ },
+ {
+  "id": "I4900",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "The dilemma says 'nearly a fifth of the list signed rulings the letter forbids them to issue', but the 'Standing' paragraph says the charge stands only against six (about 5%) and against the other eighteen only as 'not shown to meet point 2'. The conclusion is stronger than the appendix's own evidence.",
+    "proposed_change": "Replace 'Either point 2 binds, and nearly a fifth of the list signed rulings the letter forbids them to issue;' with 'Either point 2 binds, and at least six signatories, with eighteen more not shown to qualify, signed rulings the letter forbids them to issue;'."
+   }
+  ]
+ },
+ {
+  "id": "I4901",
+  "ok": true
+ },
+ {
+  "id": "I4902",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The reply is ours, not found in their texts' is not accurate: the tradition itself recognises the non-independent mufti who relays the school's rulings. Al-Nawawī, al-Majmūʿ 1/44 (https://shamela.ws/book/2186/43), fourth class of affiliated mufti: «أن يقوم بحفظ المذهب ونقله وفهمه … فهذا يعتمد نقله وفتواه به فيما يحكيه من مسطورات مذهبه». So endorsing or relaying the rulings of qualified scholars is a recognised classical category. The second horn ('signatures add no juristic weight') still holds for the six with no training at all, but not for school-trained relayers.",
+    "proposed_change": "Replace 'The reply is ours, not found in their texts:' with 'The reply has classical backing: al-Nawawī accepts a mufti who preserves and relays his school's rulings without independent ijtihad (al-Majmūʿ 1/44).' And limit 'Then their signatures add no juristic weight' to 'Then the signatures of those with no training in a school add no juristic weight'."
+   }
+  ]
+ },
+ {
+  "id": "I4903",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The reply is ours, not found in their texts' is not accurate: the tradition itself recognises the non-independent mufti who relays the school's rulings. Al-Nawawī, al-Majmūʿ 1/44 (https://shamela.ws/book/2186/43), fourth class of affiliated mufti: «أن يقوم بحفظ المذهب ونقله وفهمه … فهذا يعتمد نقله وفتواه به فيما يحكيه من مسطورات مذهبه». So endorsing or relaying the rulings of qualified scholars is a recognised classical category. The second horn ('signatures add no juristic weight') still holds for the six with no training at all, but not for school-trained relayers.",
+    "proposed_change": "Replace 'The reply is ours, not found in their texts:' with 'The reply has classical backing: al-Nawawī accepts a mufti who preserves and relays his school's rulings without independent ijtihad (al-Majmūʿ 1/44).' And limit 'Then their signatures add no juristic weight' to 'Then the signatures of those with no training in a school add no juristic weight'."
+   }
+  ]
+ },
+ {
+  "id": "I4904",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The reply is ours, not found in their texts' is not accurate: the tradition itself recognises the non-independent mufti who relays the school's rulings. Al-Nawawī, al-Majmūʿ 1/44 (https://shamela.ws/book/2186/43), fourth class of affiliated mufti: «أن يقوم بحفظ المذهب ونقله وفهمه … فهذا يعتمد نقله وفتواه به فيما يحكيه من مسطورات مذهبه». So endorsing or relaying the rulings of qualified scholars is a recognised classical category. The second horn ('signatures add no juristic weight') still holds for the six with no training at all, but not for school-trained relayers.",
+    "proposed_change": "Replace 'The reply is ours, not found in their texts:' with 'The reply has classical backing: al-Nawawī accepts a mufti who preserves and relays his school's rulings without independent ijtihad (al-Majmūʿ 1/44).' And limit 'Then their signatures add no juristic weight' to 'Then the signatures of those with no training in a school add no juristic weight'."
+   }
+  ]
+ },
+ {
+  "id": "I4905",
+  "ok": true
+ },
+ {
+  "id": "I4906",
+  "ok": true
+ },
+ {
+  "id": "I4907",
+  "ok": true
+ },
+ {
+  "id": "I4908",
+  "ok": true
+ },
+ {
+  "id": "I4909",
+  "ok": true
+ },
+ {
+  "id": "I4910",
+  "ok": true
+ },
+ {
+  "id": "I4911",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4912",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4913",
+  "ok": true
+ },
+ {
+  "id": "I4914",
+  "ok": true
+ },
+ {
+  "id": "I4915",
+  "ok": true
+ },
+ {
+  "id": "I4916",
+  "ok": true
+ },
+ {
+  "id": "I4917",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4918",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4919",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4920",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4921",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4922",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4923",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4924",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4925",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4926",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4927",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4928",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4929",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4930",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4931",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4932",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4933",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4934",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4935",
+  "ok": true
+ },
+ {
+  "id": "I4936",
+  "ok": true
+ },
+ {
+  "id": "I4937",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4938",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4939",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4940",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4941",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4942",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4943",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4944",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4945",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4946",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4947",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4948",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4949",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4950",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4951",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4952",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4953",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4954",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4955",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4956",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4957",
+  "ok": true
+ },
+ {
+  "id": "I4958",
+  "ok": true
+ },
+ {
+  "id": "I4959",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4960",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4961",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4962",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4963",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4964",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4965",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4966",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4967",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4968",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4969",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4970",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4971",
+  "ok": true
+ },
+ {
+  "id": "I4972",
+  "ok": true
+ },
+ {
+  "id": "I4973",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4974",
+  "ok": true,
+  "note": "Application/wording OK as far as checkable; the source itself was not re-read (Agent 2: needs-pc-check). Not verified."
+ },
+ {
+  "id": "I4975",
+  "ok": true
+ },
+ {
+  "id": "I4976",
+  "ok": true
+ }
+]

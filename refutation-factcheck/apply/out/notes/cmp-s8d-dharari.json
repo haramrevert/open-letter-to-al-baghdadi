@@ -1,0 +1,37 @@
+{
+ "note": {
+  "id": "cmp-s8d-dharari",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "Children (dharari) become \"bystanders\"",
+  "en": [
+   "asked about bystanders and women being killed with idolaters"
+  ],
+  "ar": [
+   "سئل عن الذراري من المشركين"
+  ],
+  "body": "<p>The English removes the children from the hadith. The Arabic of the letter keeps the word of the report: Mohammed was asked, in its paraphrase, about <span lang=ar dir=rtl>الذراري من المشركين يصابون هم والنساء</span>, \"the children of the polytheists who are struck along with their women\", and said <span lang=ar dir=rtl>هم منهم</span> (\"they are of them\"; Ibn Ḥajar and Muslim's editor gloss it «<span lang=ar dir=rtl>أي في الحكم تلك الحالة</span>», 'that is, in ruling, in that situation'). Muslim's own wording is «<span lang=ar dir=rtl>سئل ... عن الذراري من المشركين يبيتون فيصيبون من نسائهم وذراريهم</span>», and his editor, after al-Nawawī, explains <span lang=ar dir=rtl>الذراري</span> here as «<span lang=ar dir=rtl>النساء والصبيان</span>» ('women and children'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4489\" target=\"_blank\" rel=\"noopener\">Muslim no. 1745</a>. <a class=\"bk\" href=\"https://shamela.ws/book/1687/2264\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>وذرية الرجل: ولده، والجمع الذراري والذريات</span> (\"a man's dhurriyya is his children; plural dharari\"). Al-Qamus, under <span lang=ar dir=rtl>ذرأ</span>: <span lang=ar dir=rtl>الذرية … لنسل الثقلين</span> (\"the progeny of humans and jinn\"), <a class=\"bk\" href=\"https://shamela.ws/book/7283/16\" target=\"_blank\" rel=\"noopener\">p. 40</a>. \"Bystanders\" is not a sense of the word in any of the dictionaries.</p><p>A Ḥanafī legal glossary agrees. Al-Nasafī, on the verdict at Qurayẓa: <span lang=ar dir=rtl>وَسَبْيِ ذَرَارِيِّهِمْ جَمْعُ ذُرِّيَّةٍ وَهِيَ الْوِلْدَانُ وَقَدْ يَكُونُ لِلنِّسْوَانِ</span> ('and enslaving their <i>dharārī</i>, the plural of <i>dhurriyya</i>, which means the children and sometimes the women'), <a class=\"bk\" href=\"https://shamela.ws/book/6039/87\" target=\"_blank\" rel=\"noopener\"><i>Ṭilbat al-ṭalaba</i> p. 88</a>. Al-Qāḍī ʿIyāḍ held that most transmitters of Muslim read <span lang=ar dir=rtl>عَنْ أَهْلِ الدَّارِ</span> ('about the people of the dwelling'), as al-Bukhārī has it, and called the reading <span lang=ar dir=rtl>الذراري</span> a scribal error; al-Nawawī defends it; even on that reading those struck are the enemy's women and <i>dharārī</i>. Al-Nawawī files the hadith under <span lang=ar dir=rtl>بَاب جَوَازِ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ فِي الْبَيَاتِ مِنْ غَيْرِ تَعَمُّدٍ</span> ('chapter: it is permitted to kill women and children in a night raid without aiming at them') and glosses the answer <span lang=ar dir=rtl>هُمْ مِنْ آبَائِهِمْ أَيْ لَا بَأْسَ بِذَلِكَ</span> ('they are of their fathers, that is, there is no harm in it'), and adds the condition «<span lang=ar dir=rtl>والمراد إذا لم يتعمدوا من غير ضرورة</span>» ('what is meant is: when they do not aim at them without necessity'), which leaves aiming at them under necessity, <a class=\"bk\" href=\"https://shamela.ws/book/1711/2617\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/49</a>. 'Bystanders' hides that the hadith permits a night raid in which children will foreseeably be killed. Ibn Ḥajar says they are not to be aimed at, but allows killing them when the fathers can only be reached «<span lang=ar dir=rtl>بوطء الذرية</span>» ('by trampling the children'). The line 'then he forbade them on the day of Ḥunayn' is al-Zuhrī's own addition (Ibn Ḥajar: «<span lang=ar dir=rtl>وهي مدرجة</span>»); Mālik and al-Awzāʿī forbid it in every case, against the majority (<a class=\"bk\" href=\"https://shamela.ws/book/1673/3341\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/147</a>; see note 14).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/2264\">Ibn Manzur, Lisan al-'Arab 4/304 (dh-r-r)</a>",
+   "<a href=\"https://shamela.ws/book/7283/16\">al-Fayruzabadi, al-Qamus al-Muhit (Risāla, single volume) p. 40 (dh-r-ʾ)</a>",
+   "<a href=\"https://shamela.ws/book/1727/4489\">Muslim no. 1745 (letter fn. 29)</a>; al-Bukhārī parallel no. 3012, in <a href=\"https://shamela.ws/book/1673/3341\">Ibn Ḥajar, Fatḥ al-bārī 6/147</a>",
+   "<a href=\"https://shamela.ws/book/6039/87\">al-Nasafī, Ṭilbat al-ṭalaba p. 88</a>",
+   "<a href=\"https://shamela.ws/book/1711/2617\">al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/49</a>"
+  ],
+  "report": "Comparison T1 #14; Comparison T2 (الذراري)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic keeps سئل عن الذراري من المشركين ('the children of the polytheists').",
+  "verdict_line": "Wrong in the English only: the Arabic says «الذراري», children",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "bystanders",
+    "fix": "children"
+   }
+  ]
+ }
+}

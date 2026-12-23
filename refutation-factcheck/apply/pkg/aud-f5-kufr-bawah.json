@@ -1,0 +1,102 @@
+{
+ "note": {
+  "id": "aud-f5-kufr-bawah",
+  "cat": "false",
+  "severity": 2,
+  "section": "s21",
+  "title": "The ruler's own admission: a condition no source contains",
+  "en": [
+   "disbelief that he himself admits to openly"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة"
+  ],
+  "body": "<p><b>The letter adds a condition that no source read contains, the ruler's own admission, and hardens a second: Ibn Ḥajar's 'a text that admits no interpretation' becomes the consensus of all Muslims.</b> <a class=\"bk\" href=\"https://shamela.ws/book/735/10626\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 7056</a>: <span lang=ar dir=rtl>إلا أن تروا كفرا بواحا، عندكم من الله فيه برهان</span> ('unless you see blatant kufr for which you have a proof from God'). The condition in the text is a proof from God.</p><p>Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed. He adds: <span lang=ar dir=rtl>فلو طرأ عليه كفر وتغيير للشرع أو بدعة خرج عن حكم الولاية وسقطت طاعته ووجب على المسلمين القيام عليه وخلعه ونصب إمام عادل إن أمكنهم ذلك</span> ('if kufr together with alteration of the Sharia, or innovation, befalls him, he leaves the status of authority, obedience to him lapses, and it becomes obligatory on the Muslims to rise against him, depose him and appoint a just imam, if they are able'), in al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/2795\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/229</a>.</p><p>Neither the hadith nor ʿIyāḍ's report makes the ruler's own admission a condition. On the consensus clause, see the next highlight.</p>",
+  "sources": [
+   "al-Bukhārī no. 7056 (al-Bughā 6647) (shamela.ws/book/735/10626)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229, quoting al-Qāḍī ʿIyāḍ (shamela.ws/book/1711/2795)"
+  ],
+  "report": "Audit A, Finding 5 (see also Audit B #10; Comparison T1 #31)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic adds the same condition: أي بكفر اعترف هو به صراحة.",
+  "verdict_line": "Wrong in both versions: a condition not in the hadith",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-338",
+   "approved_version": "C-338",
+   "apply_text": "· severity 2 · lexicon · Note aud-f5-kufr-bawah (s21), 'The ruler's own admission: a condition no source contains'  \n*Items: I3906*\n\n- **Problem:** The note does not show the one lexical hook the letter could use. Lisān al-ʿArab 2/416 (https://shamela.ws/book/1687/1220): البوح: ظهور الشيء ... وباح بسره: أظهره ... ورجل بؤوح بما في صدره, so the root does mean 'to disclose'. But the same entry glosses this very hadith: وفي الحديث: إلا أن يكون كفرا بواحا أي جهارا ('i.e. openly'), and the hadith's subject is the observers (إلا أن تروا, 'unless you see'). So 'admits openly' stretches the root; the lexicon reads it as unbelief visible to others.\n- **Now:** Neither the hadith nor ʿIyāḍ's report makes the ruler's own admission a condition.\n- **Proposed:** Neither the hadith nor ʿIyāḍ's report makes the ruler's own admission a condition. The root does mean 'to disclose' (باح بسره: أظهره, 'he disclosed his secret', Lisān al-ʿArab 2/416, https://shamela.ws/book/1687/1220), which may be where the letter's 'admits' comes from. But the hadith says 'unless you see', and the same entry glosses the phrase in this hadith as أي جهارا ('i.e. openly'): the unbelief is visible to others, not confessed by the ruler.",
+   "original_proposal": "**C-338** · severity 2 · lexicon · Note aud-f5-kufr-bawah (s21), 'The ruler's own admission: a condition no source contains'  \n*Items: I3906*\n\n- **Problem:** The note does not show the one lexical hook the letter could use. Lisān al-ʿArab 2/416 (https://shamela.ws/book/1687/1220): البوح: ظهور الشيء ... وباح بسره: أظهره ... ورجل بؤوح بما في صدره, so the root does mean 'to disclose'. But the same entry glosses this very hadith: وفي الحديث: إلا أن يكون كفرا بواحا أي جهارا ('i.e. openly'), and the hadith's subject is the observers (إلا أن تروا, 'unless you see'). So 'admits openly' stretches the root; the lexicon reads it as unbelief visible to others.\n- **Now:** Neither the hadith nor ʿIyāḍ's report makes the ruler's own admission a condition.\n- **Proposed:** Neither the hadith nor ʿIyāḍ's report makes the ruler's own admission a condition. The root does mean 'to disclose' (باح بسره: أظهره, 'he disclosed his secret', Lisān al-ʿArab 2/416, https://shamela.ws/book/1687/1220), which may be where the letter's 'admits' comes from. But the hadith says 'unless you see', and the same entry glosses the phrase in this hadith as أي جهارا ('i.e. openly'): the unbelief is visible to others, not confessed by the ruler.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-339",
+   "approved_version": "C-339.r1",
+   "apply_text": "Note aud-f5-kufr-bawah: Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed, وكذا لو ترك إقامة الصلوات والدعاء إليها ('and likewise if he abandons establishing the prayers and calling to them'), which is close to the letter's prayer exception; he also names تغيير للشرع ('a change to the Sharia') beside unbelief as ending the ruler's authority (Sharḥ Muslim 12/229). Note rec-onrecord-rebellion, add after the first paragraph: 'The prayer test has a basis: it is the answer in Muslim no. 1855, لا، ما أقاموا فيكم الصلاة (\"no, as long as they establish the prayer among you\"), given to the question أفلا ننابذهم بالسيف؟ (\"shall we not fight them with the sword?\"). It answers armed revolt only. It does not cover removal: Muslim no. 1838 makes obedience conditional on a ruler يقودكم بكتاب الله (\"who leads you by the book of God\"), and ʿIyāḍ counts a change to the Sharia as grounds for removal (see the note on the ruler who sets the Sharia aside). The Saudi rulings read here do not use the prayer test.'",
+   "original_proposal": "**C-339** · severity 2 · symmetry · Note aud-f5-kufr-bawah (s21), ʿIyāḍ's report; and note rec-onrecord-rebellion (s21), 'no prayer test in the Saudi rulings'  \n*Items: I3912, I3918*\n\n- **Problem:** ʿIyāḍ's report on the page quoted (al-Nawawī, Sharḥ Muslim 12/229, https://shamela.ws/book/1711/2795) goes on: وكذا لو ترك إقامة الصلوات والدعاء إليها ('and likewise if he abandons establishing the prayers and calling to them'). That supports the letter's prayer exception, and the hadith itself gives the prayer test: أفلا ننابذهم بالسيف؟ فقال: لا، ما أقاموا فيكم الصلاة (Muslim no. 1855, https://shamela.ws/book/1727/4742). The notes quote ʿIyāḍ against the letter and leave out the part that agrees with it; the s21 verdict already says the letter's exceptions are close to ʿIyāḍ's.\n- **Now:** Note aud-f5-kufr-bawah: Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed. Note rec-onrecord-rebellion, first paragraph: Partly contradicted. The Saudi rulings agree that only clear unbelief permits rising, ...\n- **Proposed:** Note aud-f5-kufr-bawah: Al-Qāḍī ʿIyāḍ reports agreement that a ruler upon whom kufr befalls is removed, وكذا لو ترك إقامة الصلوات والدعاء إليها ('and likewise if he abandons establishing the prayers and calling to them'), which is close to the letter's prayer exception. Note rec-onrecord-rebellion, add after the first paragraph: 'The prayer test itself has a basis: it is the answer in Muslim no. 1855, لا، ما أقاموا فيكم الصلاة (\"no, as long as they establish the prayer among you\"), and al-Qāḍī ʿIyāḍ counts abandoning the prayer as grounds for removal. The Saudi rulings read here do not use it.'",
+   "evidence": [
+    {
+     "text": "Sharh Muslim 12/229 (ʿIyad): «وكذا لو ترك إقامة الصلوات والدعاء إليها ... فلو طرأ عليه كفر وتغيير للشرع أو بدعة خرج عن حكم الولاية وسقطت طاعته»",
+     "url": "https://shamela.ws/book/1711/2795"
+    },
+    {
+     "text": "Muslim 1855: «أفلا ننابذهم بالسيف؟ فقال: لا. ما أقاموا فيكم الصلاة»",
+     "url": "https://shamela.ws/book/1727/4742"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-340",
+   "approved_version": "C-340.r1",
+   "apply_text": "in al-Nawawī, Sharḥ Muslim 12/229. These are ʿIyāḍ's words. He goes on: فإن لم يقع ذلك إلا لطائفة وجب عليهم القيام بخلع الكافر ('if only a faction can do it, they must rise to depose the unbeliever'), and only for the innovator, ولا يجب في المبتدع إلا إذا ظنوا القدرة عليه فإن تحققوا العجز لم يجب القيام وليهاجر المسلم ('it is not obligatory against the innovator unless they think they are able; if they are certain they are unable, rising is not obligatory, and the Muslim should emigrate'). His closing report that a consensus against rising came later is hearsay (وقيل). Al-Nawawī's own reading on the same page is that 'kufr' in this hadith means sins (والمراد بالكفر هنا المعاصي) and that rising against unjust rulers is forbidden by consensus: his interpretation and his consensus claim, not a text.",
+   "original_proposal": "**C-340** · severity 2 · speaker · Note aud-f5-kufr-bawah (s21), quote of ʿIyāḍ in al-Nawawī, Sharḥ Muslim 12/229  \n*Items: I3913*\n\n- **Problem:** The words are ʿIyāḍ's (قال القاضي), credited correctly, but al-Nawawī's own view on the same page differs: والمراد بالكفر هنا المعاصي ... وأما الخروج عليهم وقتالهم فحرام بإجماع المسلمين وإن كانوا فسقة ظالمين (https://shamela.ws/book/1711/2795). ʿIyāḍ himself limits the duty (فإن تحققوا العجز لم يجب القيام وليهاجر المسلم عن أرضه) and closes with وقيل إن هذا الخلاف كان أولا ثم حصل الإجماع على منع الخروج عليهم. The note gives the reader only the strongest part.\n- **Now:** in al-Nawawī, Sharḥ Muslim 12/229.\n- **Proposed:** in al-Nawawī, Sharḥ Muslim 12/229. These are ʿIyāḍ's words. Al-Nawawī's own reading on the same page is that 'kufr' in this hadith means sins (والمراد بالكفر هنا المعاصي) and that rising against unjust rulers is forbidden by consensus. ʿIyāḍ also drops the duty when the Muslims are certain they are unable: then the Muslim should emigrate.",
+   "evidence": [
+    {
+     "text": "Sharh Muslim 12/229: «فإن لم يقع ذلك إلا لطائفة وجب عليهم القيام بخلع الكافر ولا يجب في المبتدع إلا إذا ظنوا القدرة عليه فإن تحققوا العجز لم يجب القيام ... وقيل إن هذا الخلاف كان أولا ثم حصل الإجماع»; «والمراد بالكفر هنا المعاصي»",
+     "url": "https://shamela.ws/book/1711/2795"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0951",
+   "approved_version": "M-0951.r1",
+   "apply_text": "... and recasts a second: Ibn Ḥajar's 'a text that admits no interpretation' (Fatḥ 13/8) becomes consensus. In the Arabic that is consensus that the act is kufr, a close test; in the English it is consensus that the person is a non-Muslim, a harder one (see the next note).",
+   "original_proposal": "**M-0951** (I3909, application): 'hardens a second' is fair, but note 192 itself concedes that 'admits no interpretation' is close to a consensus test. The two notes should use the same wording.",
+   "evidence": [
+    {
+     "text": "(عندكم من الله فيه برهان) ؛ أي نص آية أو خبر صحيح لا يحتمل التأويل",
+     "url": "https://shamela.ws/book/1673/7439"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0952",
+   "approved_version": "M-0952.r1",
+   "apply_text": "Add after the translation: '(The hadith opens «وأن لا ننازع الأمر أهله», \"and that we not contest authority with those who hold it\". Al-Nawawi's own interpretation reads kufr here as \"sins\" and limits the response to rebuke, and he claims a consensus against rising on unjust rulers, Sharh Muslim 12/229: an opinion, not a text. Ibn Hajar reports that reading and a second that keeps kufr for contesting the rule itself, Fath al-Bari 13/8.)'",
+   "original_proposal": "**M-0952** (I3910, translation): Translation is accurate. Context the note leaves out: the hadith opens وأن لا ننازع الأمر أهله ('and that we not contest authority with those who hold it'), so the exception governs contesting authority. al-Nawawī (Sharḥ Muslim 12/229, https://shamela.ws/book/1711/2795) takes كفر here to mean المعاصي ('sins') and the response to be verbal rebuke, and says rising against unjust rulers is forbidden by consensus. Ibn Ḥajar reports this reading and a second (kufr for contesting rule, sin for other matters), Fatḥ 13/8.",
+   "evidence": [
+    {
+     "text": "al-Nawawi, Sharh Muslim 12/229",
+     "url": "https://shamela.ws/book/1711/2795"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0953",
+   "approved_version": "M-0953",
+   "apply_text": "كفر وتغيير للشرع أو بدعة: 'kufr together with alteration of the Sharia' reads the و as requiring both. It can also be a list ('kufr, and alteration of the Sharia, or innovation'). Keep the ambiguity.",
+   "original_proposal": "**M-0953** (I3913, translation): كفر وتغيير للشرع أو بدعة: 'kufr together with alteration of the Sharia' reads the و as requiring both. It can also be a list ('kufr, and alteration of the Sharia, or innovation'). Keep the ambiguity.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "NEW-juwayni-mukhtar",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Juwaynī's mufti standard: his own list, with his lighter chosen view left out",
+  "en": [
+   "scholars have summarized all this by saying that a mufti is"
+  ],
+  "ar": [
+   "وعبروا عن جملة ذلك بأن المفتي"
+  ],
+  "body": "<p><b>The list of qualities the letter quotes is al-Juwaynī's own abridgement of al-Ustādh's (Abū Isḥāq al-Isfarāyīnī's) forty qualities; only its closing one-line summary is reported from others, and his chosen view right after it lightens two points, hadith and memory.</b> He introduces the list in his own voice: <span lang=ar dir=rtl>وقد عد الأستاذ فيه أربعين خصلة ونحن نذكر ذلك في عبارات وجيزة فنقول</span> ('the Ustādh listed forty qualities for it; we set them out briefly, as follows'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> 2/869</a>. The letter ends on the reported summary, <span lang=ar dir=rtl>وعبروا عن جملة ذلك بأن المفتي من يستقل بمعرفة أحكام الشريعة نصا واستنباطا</span> ('they expressed all of that by saying: the mufti is one who independently knows the rulings of the Sharia by text and by inference'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>. His own view follows: <span lang=ar dir=rtl>والمختار عندنا أن المفتي من يسهل عليه درك أحكام الشريعة ... وأما الحديث فيكتفي فيه بالتقليد ... ولكن لا يشترط أن تكون جميع الأحكام على ذهنه في حالة واحدة</span> ('the view we choose is that the mufti is one for whom grasping the rulings of the Sharia is easy ... as for hadith, following others suffices ... and it is not required that all the rulings be in his mind at once'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>-<a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n827/mode/1up\" target=\"_blank\" rel=\"noopener\">871</a>. The ellipsis after the hadith clause also passes over <span lang=ar dir=rtl>وتيسير الوصول إلى دركه بمراجعة الكتب المرتبة المهذبة</span> ('and the ease of reaching it by consulting well-ordered, edited books'), part of the same lightening. Language, exegesis, uṣūl, fiqh and <i>fiqh al-nafs</i> stay indispensable in it.</p><p>Inside its first ellipsis the letter also drops <span lang=ar dir=rtl>ثم لا يشترط أن يكون غواصا في بحور اللغة متعمقا فيها</span> ('nor, moreover, is it required that he plunge into the depths of the language and be steeped in it'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\" target=\"_blank\" rel=\"noopener\">2/869</a>. On exegesis al-Juwaynī is stricter than the letter's summary: the mufti <span lang=ar dir=rtl>ليس له أن يعتمد في نقله على الكتب والتصانيف</span> ('may not rely on books and compilations for what is transmitted'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>. The English renders the opening <span lang=ar dir=rtl>ينبغي</span> ('he should') as 'it is imperative'. Classically the word means 'it is fitting': <span lang=ar dir=rtl>يَنْبَغِي لَكَ أَن تَفْعَلَ كَذَا ... أَي صَلَحَ لَهُ أَن يَفْعَلَ كَذَا</span> (<a class=\"bk\" href=\"https://shamela.ws/book/1687/7201\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 14/76–77</a>), so 'imperative' is stronger than the word; for language, though, it matches al-Juwaynī's own chosen view, <span lang=ar dir=rtl>وهذا لا بد فيه من معرفة اللغة</span> ('for this, knowledge of the language is indispensable'), <a class=\"bk\" href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\" target=\"_blank\" rel=\"noopener\">2/870</a>.</p><p>The omissions lower the bar only a little, and the letter's point, that al-Baghdādī's men lack these qualifications, survives al-Juwaynī's lighter definition. It is still a selective quotation, the same fault §1 condemns when the text is a verse.</p>",
+  "sources": [
+   "al-Juwaynī, al-Burhān fī uṣūl al-fiqh, ed. ʿAbd al-ʿAẓīm al-Dīb: <a href=\"https://archive.org/details/Pdf0881/page/n825/mode/1up\">2/869</a>, <a href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\">2/870</a>, <a href=\"https://archive.org/details/Pdf0881/page/n827/mode/1up\">2/871</a> (archive.org page images; wording checked in the <a href=\"https://github.com/OpenITI/0500AH/tree/master/data/0478ImamHaramaynJuwayni/0478ImamHaramaynJuwayni.BurhanFiUsulFiqh\">OpenITI text with al-Dīb page markers</a>)",
+   "<a href=\"https://shamela.ws/book/1687/7201\">Ibn Manẓūr, Lisān al-ʿArab 14/76–77 (b-gh-y)</a>"
+  ],
+  "report": "new: verified by the reviewer in OpenITI, `q.py cut ... \"وعبروا عن جملة ذلك بأن المفتي\" \"وفقه النفس\"` and the following lines (2/870)"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic stops at the same point and has the same ellipses; only the English renders ينبغي as 'it is imperative'.",
+  "verdict_line": "Stripped of context in both versions",
+  "redline": []
+ }
+}

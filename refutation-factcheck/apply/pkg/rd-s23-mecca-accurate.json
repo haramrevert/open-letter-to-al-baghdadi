@@ -1,0 +1,53 @@
+{
+ "note": {
+  "id": "rd-s23-mecca-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s23",
+  "title": "Mohammed's words to Mecca (note 55): accurate reference",
+  "en": [
+   "How goodly a land you are, and how beloved you are to me"
+  ],
+  "ar": [
+   "ما أطيبك من بلد وأحبَّكِ إليّ"
+  ],
+  "body": "<p>Accurate. The report is <a class=\"bk\" href=\"https://shamela.ws/book/1435/6427\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 3926</a>, graded by al-Tirmidhī <span lang=ar dir=rtl>حسن غريب من هذا الوجه</span> ('ḥasan, gharīb by this route'), as recorded by Ibn al-Athīr in <a class=\"bk\" href=\"https://shamela.ws/book/25800/7128\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-uṣūl</i> 9/292</a>.</p><p>It shows attachment to his native city. It also says he would not have lived elsewhere had his people not driven him out, and after the conquest he did not move back (see the note on Medina below).</p>",
+  "sources": [
+   "Ibn al-Athīr, Jāmiʿ al-uṣūl 9/292, with the editor's note on al-Tirmidhī no. 3926 (shamela.ws/book/25800/7128)"
+  ],
+  "report": "Audit Part D2, §3 (verified accurate: fn 55)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Correct in both versions",
+  "basis": "Both versions cite al-Tirmidhī 3926 for the same wording.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-373",
+   "approved_version": "C-373",
+   "apply_text": "· severity 2 · speaker · Note rd-s23-mecca-accurate (s23), grading of al-Tirmidhī 3926  \n*Items: I4249*\n\n- **Problem:** al-Tirmidhī's grading in the Shākir edition reads هذا حديث حسن صحيح غريب من هذا الوجه (5/723, https://shamela.ws/book/1435/6427). In Jāmiʿ al-uṣūl 9/292 (https://shamela.ws/book/25800/7128) the words وقال الترمذي: هذا حديث حسن غريب من هذا الوجه are in the editor's takhrīj, not Ibn al-Athīr's text. So 'as recorded by Ibn al-Athīr' names the wrong speaker and gives a variant as the main reading.\n- **Now:** graded by al-Tirmidhī حسن غريب من هذا الوجه ('ḥasan, gharīb by this route'), as recorded by Ibn al-Athīr in Jāmiʿ al-uṣūl 9/292.\n- **Proposed:** graded by al-Tirmidhī حسن صحيح غريب من هذا الوجه ('ḥasan ṣaḥīḥ, gharīb by this route'), ed. Shākir 5/723 (https://shamela.ws/book/1435/6427). The editor of Ibn al-Athīr's Jāmiʿ al-uṣūl (9/292) quotes it as حسن غريب, a variant reading.",
+   "original_proposal": "**C-373** · severity 2 · speaker · Note rd-s23-mecca-accurate (s23), grading of al-Tirmidhī 3926  \n*Items: I4249*\n\n- **Problem:** al-Tirmidhī's grading in the Shākir edition reads هذا حديث حسن صحيح غريب من هذا الوجه (5/723, https://shamela.ws/book/1435/6427). In Jāmiʿ al-uṣūl 9/292 (https://shamela.ws/book/25800/7128) the words وقال الترمذي: هذا حديث حسن غريب من هذا الوجه are in the editor's takhrīj, not Ibn al-Athīr's text. So 'as recorded by Ibn al-Athīr' names the wrong speaker and gives a variant as the main reading.\n- **Now:** graded by al-Tirmidhī حسن غريب من هذا الوجه ('ḥasan, gharīb by this route'), as recorded by Ibn al-Athīr in Jāmiʿ al-uṣūl 9/292.\n- **Proposed:** graded by al-Tirmidhī حسن صحيح غريب من هذا الوجه ('ḥasan ṣaḥīḥ, gharīb by this route'), ed. Shākir 5/723 (https://shamela.ws/book/1435/6427). The editor of Ibn al-Athīr's Jāmiʿ al-uṣūl (9/292) quotes it as حسن غريب, a variant reading.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1027",
+   "approved_version": "M-1027",
+   "apply_text": "In the same bāb, Tirmidhī 3925 (shamela.ws/book/1435/6426, حسن صحيح غريب) says «والله إنك لخير أرض الله وأحب أرض الله إلى الله ... ولولا أني أخرجت منك ما خرجت». The sister report ties his love of Mecca to its rank with God, not only to its being his birthplace. This is a good point against the letter's patriotism reading, and the note does not use it.",
+   "original_proposal": "**M-1027** (I4250, application): In the same bāb, Tirmidhī 3925 (shamela.ws/book/1435/6426, حسن صحيح غريب) says «والله إنك لخير أرض الله وأحب أرض الله إلى الله ... ولولا أني أخرجت منك ما خرجت». The sister report ties his love of Mecca to its rank with God, not only to its being his birthplace. This is a good point against the letter's patriotism reading, and the note does not use it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1028",
+   "approved_version": "M-1028",
+   "apply_text": "The sources list has only the Jāmiʿ al-uṣūl link. The Sunan page and Ibn Ḥibbān no. 3709 (al-Iḥsān 9/23, which the letter's fn 55 also cites) are not linked. Both were read by Agent 2.",
+   "original_proposal": "**M-1028** (I4252, link): The sources list has only the Jāmiʿ al-uṣūl link. The Sunan page and Ibn Ḥibbān no. 3709 (al-Iḥsān 9/23, which the letter's fn 55 also cites) are not linked. Both were read by Agent 2.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

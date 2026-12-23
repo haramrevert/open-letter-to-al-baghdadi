@@ -1,0 +1,162 @@
+{
+ "note": {
+  "id": "rd-heads-displayed",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s18",
+  "title": "Heads carried as trophies: Abū Bakr forbade it, Ibn Isḥāq reports one at Badr",
+  "en": [
+   "whereas in reality Islam is completely innocent of these acts and prohibits them"
+  ],
+  "ar": [
+   "مع أن الإسلام بريء من هذه الأخلاق والأعمال ويحرمها"
+  ],
+  "body": "<p>Defensible, with one report against it left out. For the letter: Abū Bakr, on the head of a Byzantine patrician, <span lang=ar dir=rtl>فاستنان بفارس والروم؟! لا تحمل إلي رأس</span> ('following the custom of Persia and Byzantium?! Do not carry a head to me'); al-Zuhrī: <span lang=ar dir=rtl>لم يؤت النبي ﷺ برأس ولا يوم بدر</span> ('no head was brought to the Prophet, not even on the day of Badr'), Ibn al-Mundhir, <a class=\"bk\" href=\"https://shamela.ws/book/1568/2803\" target=\"_blank\" rel=\"noopener\"><i>al-Awsaṭ</i> 6/408</a>. The editor notes one version of the Abū Bakr report is mursal.</p><p>Against: Ibn Isḥāq, through unnamed men of Makhzūm, has Ibn Masʿūd say of Abū Jahl at Badr: <span lang=ar dir=rtl>ثمَّ احتززت رَأْسَهُ ثُمَّ جِئْتُ بِهِ رَسُولَ اللَّهِ ... ثُمَّ أَلْقَيْتُ رَأْسَهُ بَيْنَ يَدَيْ رَسُولِ اللَّهِ فَحَمِدَ اللَّهَ</span> ('then I cut off his head and brought it to the Messenger of God ... I threw it before him, and he praised God'), <a class=\"bk\" href=\"https://shamela.ws/book/23833/659\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 1/636</a>.</p><p>The chain has unnamed informants, but the letter itself relies on Ibn Isḥāq's unnamed informants elsewhere ('Go, you are free'). By its own practice this report is admissible.</p><p>Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1581/2211\" target=\"_blank\" rel=\"noopener\"><i>al-Talkhīṣ al-ḥabīr</i> 4/287</a>, quotes al-Zuhrī as well and sets against him al-Nasāʾī's report from Fayrūz al-Daylamī: <span lang=ar dir=rtl>أتيت النبي صلى الله عليه وسلم برأس الأسود العنسي</span> ('I brought the head of al-Aswad al-ʿAnsī to the Prophet'). Abū Aḥmad al-Ḥākim calls it an error, since al-Aswad was killed after Mohammed's death; Ibn al-Qaṭṭān answers that its men are reliable and that the head may have been brought for him and found him dead; Ibn Ḥajar rejects al-Ḥākim's ground. The reports conflict, and al-Zuhrī's is one side.</p>",
+  "sources": [
+   "Ibn al-Mundhir, al-Awsaṭ 6/408 (shamela.ws/book/1568/2803)",
+   "Ibn Hishām, al-Sīra 1/636 (shamela.ws/book/23833/659)",
+   "Ibn Ḥajar, al-Talkhīṣ al-ḥabīr 4/287 (shamela.ws/book/1581/2211)"
+  ],
+  "report": "Audit Part D2, Finding F10",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Defensible; a contrary sīra report is left out",
+  "basis": "Both versions say Islam forbids these acts (بريء ... ويحرمها) with no source.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-327",
+   "approved_version": "C-327.r1",
+   "apply_text": "Verdict line: Defensible in part; reports on both sides are left out, and the Companions' practice is missing.\n\nA. MOHAMMED (reports, by grade)\n1. Fayruz al-Daylami: «أتيت النبي برأس الأسود العنسي» ('I brought Mohammed the head of al-Aswad al-ʿAnsi'), al-Nasa'i, al-Kubra 8672. Ibn al-Qattan: its men are trustworthy. Abu Ahmad al-Hakim: al-Aswad was killed after Mohammed's death.\n2. Abu ʿAzza: «إن أول رأس علق في الإسلام رأس أبي عزة الجمحي، ضرب رسول الله عنقه، ثم حمل رأسه على رمح، ثم أرسل به إلى المدينة» ('the first head hung up in Islam was Abu ʿAzza al-Jumahi's: Mohammed struck off his head, it was carried on a spear and sent to Medina'), Ibn Shahin from Abu Saʿid, quoted with its chain in al-Talkhis 4/287 (grade not checked).\n3. Kaʿb b. al-Ashraf: «وزعم الواقدي أنهم جاؤوا برأس كعب بن الأشرف إلى رسول الله», al-Tabari via al-Bidaya 5/333; al-Maqrizi, Imtaʿ 10/7 ('it is said' the first head carried). Sira level; the sound Kaʿb reports do not mention the head.\n4. Abu Jahl at Badr: Ibn Ishaq on the word of unnamed 'men of Makhzum'; graded weak. Not used.\n5. 'Whoever brings a head': Abu Dawud, «في هذا أحاديث ولا يصح منها شيء». Not used.\n\nB. COMPANIONS WHO CARRIED OR RECEIVED HEADS\n1. ʿUqba b. ʿAmir: «جئت أبا بكر الصديق بأول فتح من الشام برؤوس» ('I came to Abu Bakr with heads from the first conquest in Syria'), Saʿid b. Mansur 2650.\n2. ʿAmr b. al-ʿAs and Shurahbil b. Hasana, commanders in Syria, sent the head of the patrician Yannaq to Abu Bakr with ʿUqba (al-Bayhaqi 9/132-133 via al-Talkhis 4/287; Saʿid b. Mansur 2649, 2653).\n3. Muʿawiya: «أول رأس أهدي في الإسلام رأس عمرو بن الحمق، أهدي إلى معاوية» ('the first head given as a gift in Islam was ʿAmr b. al-Hamiq's; it was given to Muʿawiya'), Ibn Abi Shayba 36019 from Hunayda b. Khalid al-Khuzaʿi; also ʿAmmar al-Duhni via Sufyan b. ʿUyayna (al-Mihan p. 146); al-Shaʿbi via al-Waqidi (Ibn Saʿd 6/283).\n4. ʿAbd Allah b. al-Zubayr: «وأول من حملت إليه الرؤوس عبد الله بن الزبير» ('the first to whom heads were carried was ʿAbd Allah b. al-Zubayr'), al-Zuhri, Saʿid b. Mansur 2651.\n5. Al-Aswad's killers in Yemen (Fayruz among them): «فاجتمع الناس إلينا فرمينا برأسه» ('the people gathered and we threw his head to them'), Tarikh al-Tabari 3/239.\n\nC. COMPANION REPORTS AGAINST\n1. Abu Bakr to ʿUqba: «فاستنان بفارس والروم؟ لا تحمل إلي رأس، فإنما يكفي الكتاب والخبر» ('following the custom of Persia and Rome? Do not bring me a head; a letter and the news are enough'), Saʿid b. Mansur 2649 (Ibn al-Mubarak, from Saʿid b. Yazid, from Yazid b. Abi Habib, from ʿAli b. Rabah, from ʿUqba). ʿUqba's reply was «فإنهم يفعلون ذلك بنا» ('they do that to us').\n2. Abu Bakr wrote to his governor in Syria not to send heads (al-Zuhri, mursal, Saʿid b. Mansur 2653); 'you have transgressed' (ʿAbd al-Karim al-Jazari, mursal, 2652).\nThese bind only as one Companion's practice against others'; Abu Bakr's own commanders were doing it.\n\nD. RULERS AFTER THE COMPANIONS\n1. Ibn Ziyad with al-Husayn's head in a basin, poking at it: al-Bukhari 3748 from Anas.\n2. Ibn Ziyad's men's heads «نضدت في المسجد في الرحبة» ('laid out in rows in the mosque courtyard'): al-Tirmidhi 3780.\n3. Al-Hajjaj: «بعث الحجاج برأس ابن الزبير ورأس عبد الله بن صفوان ورأس عمارة بن عمرو بن حزم إلى المدينة فنصبت بها» ('set up on display in Medina'), Tarikh al-Tabari 6/192 (via al-Waqidi).\n4. The Kufa palace, ʿAbd al-Malik b. ʿUmayr: al-Husayn's head before Ibn Ziyad, Ibn Ziyad's before al-Mukhtar, al-Mukhtar's before Musʿab, Musʿab's before ʿAbd al-Malik (Mir'at al-zaman 8/155; chain not checked).\n\nE. THE QUR'AN\n«وإن عاقبتم فعاقبوا بمثل ما عوقبتم به» (Q 16:126) and «فمن اعتدى عليكم فاعتدوا عليه بمثل ما اعتدى عليكم» (Q 2:194). ʿUqba's 'they do that to us' is this rule; Abu Bakr's refusal sets his preference against it (our argument).\n\nF. OPINIONS (not reports, non-binding)\n1. Al-Zuhri: «لم يحمل إلى النبي رأس قط، ولا يوم بدر»: a statement of a later Successor, and Maʿmar took it from «صاحب لي», an unnamed man (Saʿid b. Mansur 2651).\n2. Ibn Hajar on the Fayruz report: «فلا حجة فيه، إذ ليس فيه اطلاع النبي على ذلك وتقريره» (al-Talkhis 4/287); he also rejects al-Hakim's ground.\n3. Al-Bayhaqi: 'whoever brings a head' at most urges killing, not carrying heads.\n\nNet: with chains, Companions both carried heads (ʿUqba, ʿAmr b. al-ʿAs, Shurahbil, Muʿawiya, Ibn al-Zubayr) and refused them (Abu Bakr); the reports about Mohammed range from trustworthy-chained (Fayruz) to sira level (Kaʿb). The letter cites none of this.",
+   "original_proposal": "**C-327** · severity 3 · verdict · Note rd-heads-displayed (s18), 'Heads carried as trophies', verdict line and last paragraph  \n*Items: I3785, I3796, I3797, I3798*\n\n- **Problem:** The note's last paragraph ('The reports conflict, and al-Zuhrī's is one side') misstates Ibn Ḥajar. On the page the note cites (al-Talkhīṣ al-ḥabīr 4/287, https://shamela.ws/book/1581/2211) he concludes of the Fayrūz report: ومع ذلك فلا حجة فيه، إذ ليس فيه اطلاع النبي ﷺ على ذلك وتقريره؛ وقد ثبت عن أبي بكر إنكار ذلك. The same page also has Abū Dāwūd on the 'whoever brings a head' reports, في هذا أحاديث ولا يصح منها شيء, and, against the letter, Ibn Shāhīn's report from Abū Saʿīd that the first head hung up in Islam was Abū ʿAzza al-Jumaḥī's, which the note omits. Speaker problem: the note presents Ibn Ḥajar as setting the Fayrūz report against al-Zuhrī, while his own view is the opposite (same problem raised as I3796-I3798). Agent 3's verdict line 'two sīra reports left out' is wrong, since the note does give the Badr report.\n- **Now:** Verdict line: Defensible; a contrary sīra report is left out. Body: Ibn Ḥajar rejects al-Ḥākim's ground. The reports conflict, and al-Zuhrī's is one side.\n- **Proposed:** Verdict line: Defensible; contrary reports are left out. Body: Ibn Ḥajar rejects only al-Ḥākim's second ground (that al-Aswad had not yet risen in Mohammed's lifetime). He himself concludes that the Fayrūz report proves nothing: فلا حجة فيه، إذ ليس فيه اطلاع النبي ﷺ على ذلك وتقريره؛ وقد ثبت عن أبي بكر إنكار ذلك ('there is no proof in it, since it does not show that Mohammed knew of it and approved it; and Abū Bakr's disapproval is established'). Against that, the same page cites Ibn Shāhīn from Abū Saʿīd: إن أول رأس علق في الإسلام رأس أبي عزة الجمحي ضرب رسول الله عنقه، ثم حمل رأسه على رمح، ثم أرسل به إلى المدينة ('the first head hung up in Islam was that of Abū ʿAzza al-Jumaḥī: Mohammed struck off his head, then it was carried on a spear and sent to Medina'), 4/287.",
+   "evidence": [
+    {
+     "text": "Ibn Hajar, al-Talkhis al-habir 4/287: Abu Dawud, al-Zuhri, Fayruz, Ibn al-Qattan, Abu ʿAzza, Abu Bakr",
+     "url": "https://shamela.ws/book/1581/2211"
+    },
+    {
+     "text": "Saʿid b. Mansur 2649: ʿUqba, Yannaq's head, Abu Bakr «فاستنان بفارس والروم»",
+     "url": "https://shamela.ws/book/13122/2713"
+    },
+    {
+     "text": "Saʿid b. Mansur 2650: ʿUqba brings heads from the first conquest in Syria",
+     "url": "https://shamela.ws/book/13122/2714"
+    },
+    {
+     "text": "Saʿid b. Mansur 2651: al-Zuhri via an unnamed man; Ibn al-Zubayr first",
+     "url": "https://shamela.ws/book/13122/2715"
+    },
+    {
+     "text": "Saʿid b. Mansur 2652: Abu Bakr 'you have transgressed'",
+     "url": "https://shamela.ws/book/13122/2716"
+    },
+    {
+     "text": "Saʿid b. Mansur 2653: Abu Bakr writes to his Syria governor",
+     "url": "https://shamela.ws/book/13122/2717"
+    },
+    {
+     "text": "Ibn Abi Shayba 36019: ʿAmr b. al-Hamiq's head given to Muʿawiya",
+     "url": "https://shamela.ws/book/9944/40658"
+    },
+    {
+     "text": "al-Mihan p. 146: ʿAmmar al-Duhni, head carried to Muʿawiya",
+     "url": "https://shamela.ws/book/6706/92"
+    },
+    {
+     "text": "Ibn Saʿd 6/283: al-Shaʿbi",
+     "url": "https://shamela.ws/book/146/2461"
+    },
+    {
+     "text": "Tarikh al-Tabari 3/239: al-Aswad's head thrown to the crowd",
+     "url": "https://shamela.ws/book/9783/1513"
+    },
+    {
+     "text": "Ibn Kathir, al-Bidaya 5/333: Kaʿb's head (al-Waqidi)",
+     "url": "https://shamela.ws/book/4445/2628"
+    },
+    {
+     "text": "al-Maqrizi, Imtaʿ 10/7",
+     "url": "https://shamela.ws/book/1524/3624"
+    },
+    {
+     "text": "Sahih wa-daʿif Tarikh al-Tabari 2/108: Abu Jahl's head graded weak",
+     "url": "https://shamela.ws/book/145435/502"
+    },
+    {
+     "text": "al-Bukhari 3748 (al-Bugha 3538): al-Husayn's head",
+     "url": "https://shamela.ws/book/735/5743"
+    },
+    {
+     "text": "al-Tirmidhi 3780 via al-Tadhkira 3/1123: heads in the mosque",
+     "url": "https://shamela.ws/book/21536/1116"
+    },
+    {
+     "text": "Tarikh al-Tabari 6/192: al-Hajjaj",
+     "url": "https://shamela.ws/book/145435/4750"
+    },
+    {
+     "text": "Mir'at al-zaman 8/155: the Kufa palace",
+     "url": "https://shamela.ws/book/23644/3626"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-328",
+   "approved_version": "C-328.r1",
+   "apply_text": "The chain has unnamed informants, but the letter itself relies on a report with no chain at all elsewhere: its source for 'Go, for you are free!' is al-Bayhaqī, who gives those words only as something al-Shāfiʿī related from Abū Yūsuf (وفيما حكى الشافعي عن أبي يوسف, al-Sunan al-kubrā 9/199-200, ʿIlmiyya ed.), and Ibn Isḥāq introduces them with قال ابن إسحاق: فحدثني بعض أهل العلم ('Ibn Isḥāq said: some of the people of knowledge told me', Ibn Hishām 2/412). By its own practice this report is admissible.",
+   "original_proposal": "**C-328** · severity 2 · application · Note rd-heads-displayed (s18), sentence on Ibn Isḥāq's unnamed informants  \n*Items: I3793, I3794, I3795*\n\n- **Problem:** The letter's footnote for 'Go, for you are free!' cites al-Bayhaqī, al-Sunan al-kubrā 9/118, not Ibn Isḥāq. Read in the ʿIlmiyya edition (9/199-200, https://shamela.ws/book/7861/20789): the chained report (no. 18275, Abū Hurayra) has only 'لا تثريب عليكم اليوم'; 'اذهبوا فأنتم الطلقاء' comes only as وفيما حكى الشافعي عن أبي يوسف في هذه القصة, with no chain. Ibn Isḥāq has it from بعض أهل العلم (Ibn Hishām 2/412, https://shamela.ws/book/23833/1149). So the note's point holds (the letter uses an unchained sīra report), but its wording ('relies on Ibn Isḥāq') is not what the letter cites. Agent 3's suggested rewrite did not check al-Bayhaqī; it is checked here.\n- **Now:** The chain has unnamed informants, but the letter itself relies on Ibn Isḥāq's unnamed informants elsewhere ('Go, you are free'). By its own practice this report is admissible.\n- **Proposed:** The chain has unnamed informants, but the letter itself relies on a report with no chain at all elsewhere: its source for 'Go, for you are free!' is al-Bayhaqī, who gives those words only as something al-Shāfiʿī related from Abū Yūsuf (al-Sunan al-kubrā 9/199-200, ʿIlmiyya ed., https://shamela.ws/book/7861/20789), and Ibn Isḥāq has them from 'some of the people of knowledge' (Ibn Hishām 2/412). By its own practice this report is admissible.",
+   "evidence": [
+    {
+     "text": "al-Bayhaqi 9/199-200: «وفيما حكى الشافعي عن أبي يوسف في هذه القصة ... اذهبوا فأنتم الطلقاء»",
+     "url": "https://shamela.ws/book/7861/20789"
+    },
+    {
+     "text": "Ibn Hisham 2/412: «قال ابن إسحاق: فحدثني بعض أهل العلم أن رسول الله ... اذهبوا فأنتم الطلقاء»",
+     "url": "https://shamela.ws/book/23833/1149"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0923",
+   "approved_version": "M-0923",
+   "apply_text": "'with one report against it left out' while the note quotes two counter-reports (Ibn Masʿūd/Abū Jahl and Fayrūz) and leaves out a third (Abū ʿAzza, Talkhīṣ 4/287).",
+   "original_proposal": "**M-0923** (I3788, consistency): 'with one report against it left out' while the note quotes two counter-reports (Ibn Masʿūd/Abū Jahl and Fayrūz) and leaves out a third (Abū ʿAzza, Talkhīṣ 4/287).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0924",
+   "approved_version": "M-0924",
+   "apply_text": "The tail 'فإنما يكفي الكتاب والخبر' ('a letter and the report are enough') is cut; it gives Abū Bakr's reason (al-Awsaṭ 6/408, https://shamela.ws/book/1568/2803). 'فاستنان بفارس والروم' = 'Is it following the practice of Persia and Byzantium?' Translation fine.",
+   "original_proposal": "**M-0924** (I3789, translation): The tail 'فإنما يكفي الكتاب والخبر' ('a letter and the report are enough') is cut; it gives Abū Bakr's reason (al-Awsaṭ 6/408, https://shamela.ws/book/1568/2803). 'فاستنان بفارس والروم' = 'Is it following the practice of Persia and Byzantium?' Translation fine.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0925",
+   "approved_version": "M-0925",
+   "apply_text": "al-Zuhrī (d. 124) is a Successor speaking without a chain to the event (mursal); the note grades the Ibn Isḥāq counter-report's chain but not this one. The same Awsaṭ page has ʿAlī's report against carrying heads, which the editor grades 'إسناده ضعيف'.",
+   "original_proposal": "**M-0925** (I3790, symmetry): al-Zuhrī (d. 124) is a Successor speaking without a chain to the event (mursal); the note grades the Ibn Isḥāq counter-report's chain but not this one. The same Awsaṭ page has ʿAlī's report against carrying heads, which the editor grades 'إسناده ضعيف'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0926",
+   "approved_version": "M-0926.r1",
+   "apply_text": "'Against: Ibn Isḥāq: «وزعم رجال من بني مخزوم» ('men of Banū Makhzūm claimed', unnamed) that Ibn Masʿūd used to say of Abū Jahl at Badr: ...'",
+   "original_proposal": "**M-0926** (I3792, speaker): Ibn Isḥāq introduces it with 'زعم' (claimed) from unnamed men of Banū Makhzūm (Ibn Hishām 1/636, https://shamela.ws/book/23833/659): the narrator distances himself. The note says 'through unnamed men of Makhzūm', fine. Speaker is Ibn Masʿūd, not Abū Jahl.",
+   "evidence": [
+    {
+     "text": "قال ابن إسحاق: وزعم رجال من بني مخزوم، أن ابن مسعود كان يقول ... ثم احتززت رأسه",
+     "url": "https://shamela.ws/book/23833/659"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

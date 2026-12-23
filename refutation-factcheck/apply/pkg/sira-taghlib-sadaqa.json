@@ -1,0 +1,61 @@
+{
+ "note": {
+  "id": "sira-taghlib-sadaqa",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s10",
+  "title": "ʿUmar's \"charity\": double rate, no baptism",
+  "en": [
+   "Omar ibn Al-Khattab agreed to call it ‘charity’ (sadaqah)",
+   "which is higher in percentage than the jizyah"
+  ],
+  "ar": [
+   "وقد وافق عمر بن الخطاب بتسميتها صدقة",
+   "ونسبتها أقل من نسبة الزكاة"
+  ],
+  "body": "<p><b>The letter takes half a report: ʿUmar allowed the name <i>ṣadaqa</i> for Banū Taghlib, but doubled the rate and banned baptising their children.</b> Abū ʿUbayd, <a class=\"bk\" href=\"https://shamela.ws/book/12999/69\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> no. 71</a> (pp. 36–37): <span lang=ar dir=rtl>فَصَالَحَهُمْ عُمَرُ بْنُ الْخَطَّابِ، عَلَى أَنْ أَضْعَفَ عَلَيْهِمُ الصَّدَقَةَ، وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span> ('ʿUmar made terms with them on condition that he would double the ṣadaqa on them, and he stipulated that they not baptise their children as Christians'). The reason: when he meant to take jizya <span lang=ar dir=rtl>فَتَفَرَّقُوا فِي الْبِلَادِ</span> ('they scattered across the land').</p><p>Ibn al-Humām, <a class=\"bk\" href=\"https://shamela.ws/book/21744/721\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-qadīr</i> 2/201</a>, gives the other wording: <span lang=ar dir=rtl>هِيَ جِزْيَةٌ سَمُّوهَا مَا شِئْتُمْ</span> ('it is jizya; call it whatever you like').</p><p>So the name changed, not the substance; the amount was double what Muslims pay, which contradicts the letter's own claim in this sentence that zakat is higher than jizya; and it was a concession to one tribe threatening to leave. The same report carries both halves, so no chain argument can keep one and drop the other.</p>",
+  "sources": [
+   "Abū ʿUbayd, al-Amwāl pp. 36–37, no. 71 (shamela.ws/book/12999/69)",
+   "Ibn al-Humām, Fatḥ al-qadīr 2/201 (shamela.ws/book/21744/721)"
+  ],
+  "report": "Audit Part C, Finding 6(a); isnād symmetry table row 6",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same half-report and the same comparison (ونسبتها أقل من نسبة الزكاة).",
+  "verdict_line": "Half a report in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-278",
+   "approved_version": "C-278",
+   "apply_text": "· severity 2 · symmetry · note 148 (sira-taghlib-sadaqa), first paragraph  \n*Items: I3158*\n\n- **Problem:** Al-Amwāl no. 70 (p. 36, https://shamela.ws/book/12999/68): Dāwūd ibn Kurdūs made terms with ʿUmar for Taghlib «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم، وعلى أن عليهم العشر مضاعفا»; Dāwūd added «ليس لبني تغلب ذمة، قد صبغوا». The note argues that 'no chain argument can keep one half and drop the other', but itself leaves out the protection clause. No. 71 (https://shamela.ws/book/12999/69) says ʿUmar doubled «الصدقة»; it does not say he agreed to the name.\n- **Now:** The reason: when he meant to take jizya فَتَفَرَّقُوا فِي الْبِلَادِ ('they scattered across the land').\n- **Proposed:** The reason: when he meant to take jizya فَتَفَرَّقُوا فِي الْبِلَادِ ('they scattered across the land'). The parallel report (no. 70, https://shamela.ws/book/12999/68) has the same terms, double the tithe and no baptism of their children, and adds that they were not to be forced into another religion (ولا يكرهوا على دين غير دينهم); its narrator adds that Taghlib later lost their protection because they baptised (ليس لبني تغلب ذمة، قد صبغوا).",
+   "original_proposal": "**C-278** · severity 2 · symmetry · note 148 (sira-taghlib-sadaqa), first paragraph  \n*Items: I3158*\n\n- **Problem:** Al-Amwāl no. 70 (p. 36, https://shamela.ws/book/12999/68): Dāwūd ibn Kurdūs made terms with ʿUmar for Taghlib «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم، وعلى أن عليهم العشر مضاعفا»; Dāwūd added «ليس لبني تغلب ذمة، قد صبغوا». The note argues that 'no chain argument can keep one half and drop the other', but itself leaves out the protection clause. No. 71 (https://shamela.ws/book/12999/69) says ʿUmar doubled «الصدقة»; it does not say he agreed to the name.\n- **Now:** The reason: when he meant to take jizya فَتَفَرَّقُوا فِي الْبِلَادِ ('they scattered across the land').\n- **Proposed:** The reason: when he meant to take jizya فَتَفَرَّقُوا فِي الْبِلَادِ ('they scattered across the land'). The parallel report (no. 70, https://shamela.ws/book/12999/68) has the same terms, double the tithe and no baptism of their children, and adds that they were not to be forced into another religion (ولا يكرهوا على دين غير دينهم); its narrator adds that Taghlib later lost their protection because they baptised (ليس لبني تغلب ذمة، قد صبغوا).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-279",
+   "approved_version": "C-279.r1",
+   "apply_text": "In some routes ʿUmar himself says هي جزية سموها ما شئتم ('it is jizya; call it what you like'; chain not given there), and Abū Ḥanīfa in one report and Zufar exempt women for that reason. The main Ḥanafī view reasons that the doubled levy replaced the jizya by agreement, so women pay it too (Fatḥ al-qadīr 2/201). Either way",
+   "original_proposal": "**C-279** · severity 2 · speaker · note 148 (sira-taghlib-sadaqa), last paragraph  \n*Items: I3161*\n\n- **Problem:** Fatḥ al-qadīr 2/201 (https://shamela.ws/book/21744/721): «هي جزية سموها ما شئتم» is given «في بعض طرقه» and used for the report from Abū Ḥanīfa and Zufar (no levy on women). The main (ẓāhir) view goes the other way: «وجه الظاهر أن اللازم في الأصل كان الجزية، فلما وقع التراضي بإسقاطها بما يؤخذ من المسلم مضاعفا صار اللازم عين ما صير إليه فوجب شموله النساء». So 'the name changed, not the substance' is one Ḥanafī reading, not the school's.\n- **Now:** So the name changed, not the substance;\n- **Proposed:** In one route ʿUmar calls it jizya under another name, though the main Ḥanafī view treats it as ṣadaqa in substance, so that women pay it too (Fatḥ al-qadīr 2/201); either way",
+   "evidence": [
+    {
+     "text": "Fatḥ al-qadīr 2/201: «وفي بعض طرقه: هي جزية سموها ما شئتم ... وروي عن أبي حنيفة أنه لا يؤخذ من المرأة شيء وهو قول زفر ... وجه الظاهر أن اللازم في الأصل كان الجزية، فلما وقع التراضي بإسقاطها ...»",
+     "url": "https://shamela.ws/book/21744/721"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0746",
+   "approved_version": "M-0746",
+   "apply_text": "The letter's 'zakat is higher than jizya' is a general claim about ordinary jizya; the Taghlib double ṣadaqa contradicts it only for the case the letter itself cites. The note's wording is acceptable but should say 'in the very case the letter cites'.",
+   "original_proposal": "**M-0746** (I3162, consistency): The letter's 'zakat is higher than jizya' is a general claim about ordinary jizya; the Taghlib double ṣadaqa contradicts it only for the case the letter itself cites. The note's wording is acceptable but should say 'in the very case the letter cites'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

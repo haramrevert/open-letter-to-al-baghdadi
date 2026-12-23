@@ -1,0 +1,38 @@
+{
+ "note": {
+  "id": "sira-umar-old-dhimmi",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s10",
+  "title": "\"As Omar did\": the likely source is graded weak",
+  "en": [
+   "including needy Christian citizens as Omar did during his caliphate"
+  ],
+  "ar": [
+   "للنصارى المواطنين من بيت المال عند الحاجة"
+  ],
+  "body": "<p><b>The letter cites nothing here, and the well-known report of ʿUmar's help to an old dhimmī is graded weak.</b> Āl ʿĪsā, <a class=\"bk\" href=\"https://shamela.ws/book/12012/1016\" target=\"_blank\" rel=\"noopener\"><i>Dirāsa naqdiyya fī al-marwiyyāt al-wārida fī shakhṣiyyat ʿUmar</i> 2/1057</a>, on <span lang=ar dir=rtl>ما أنصفناه أن أكلنا شبيبته ثم نخذله عند الهرم</span>: <span lang=ar dir=rtl>رواه أبو يوسف / الخراج ص: ١٣٦ ... ومداره على عمر بن نافع الثقفي، كوفي ضعيف ... فالأثر ضعيف</span> ('it turns on ʿUmar ibn Nāfiʿ al-Thaqafī, a weak Kūfan ... so the report is weak'), citing Ibn Ḥajar's <i>Taqrīb</i>.</p><p>Symmetry: the Pact of ʿUmar, which the letter leaves out, is received by the jurists <span lang=ar dir=rtl>بالقبول</span> (<a class=\"bk\" href=\"https://shamela.ws/book/218/922\" target=\"_blank\" rel=\"noopener\">Ibn al-Qayyim</a>) and so stands higher by the tradition's own standard.</p>",
+  "sources": [
+   "ʿAbd al-Salām Āl ʿĪsā, Dirāsa naqdiyya ... ʿUmar 2/1057 (shamela.ws/book/12012/1016)",
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma 2/277 (shamela.ws/book/218/922)"
+  ],
+  "report": "Audit Part C, Finding 6(b); isnād symmetry table rows 4–5",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same uncited appeal to ʿUmar.",
+  "verdict_line": "Weak basis in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-280",
+   "approved_version": "C-280",
+   "apply_text": "· severity 2 · application · note 149 (sira-umar-old-dhimmi), first sentence  \n*Items: I3167*\n\n- **Problem:** (1) The report Āl ʿĪsā grades is about a blind old JEWISH beggar: «من أي أهل الكتاب أنت؟ فقال: يهودي» (2/1056, https://shamela.ws/book/12012/1015); the letter speaks of needy Christians. (2) A closer report: al-Balādhurī, Futūḥ al-buldān p. 131 (https://shamela.ws/book/12221/128): «وحدثني هشام بن عمار. أنه سمع المشايخ يذكرون أن عمر بن الخطاب عند مقدمه الجابية ... مر بقوم مجذمين من النصارى فأمر أن يعطوا من الصدقات وأن يجرى عليهم القوت», resting on unnamed elders. (3) 'The letter cites nothing here': fn. 42 is attached to this sentence, though it concerns lifting jizya and gives no source.\n- **Now:** The letter cites nothing here, and the well-known report of ʿUmar's help to an old dhimmī is graded weak.\n- **Proposed:** The letter's fn. 42 gives no source for ʿUmar's aid to needy Christians. Two reports are known. ʿUmar ordered a blind old Jewish beggar supported from the treasury (Abū Yūsuf, al-Kharāj), graded weak by Āl ʿĪsā. Al-Balādhurī reports that at al-Jābiya ʿUmar ordered Christian lepers to be given from the ṣadaqāt (Futūḥ al-buldān p. 131, https://shamela.ws/book/12221/128), on the word of unnamed elders (سمع المشايخ). Neither has a sound chain.",
+   "original_proposal": "**C-280** · severity 2 · application · note 149 (sira-umar-old-dhimmi), first sentence  \n*Items: I3167*\n\n- **Problem:** (1) The report Āl ʿĪsā grades is about a blind old JEWISH beggar: «من أي أهل الكتاب أنت؟ فقال: يهودي» (2/1056, https://shamela.ws/book/12012/1015); the letter speaks of needy Christians. (2) A closer report: al-Balādhurī, Futūḥ al-buldān p. 131 (https://shamela.ws/book/12221/128): «وحدثني هشام بن عمار. أنه سمع المشايخ يذكرون أن عمر بن الخطاب عند مقدمه الجابية ... مر بقوم مجذمين من النصارى فأمر أن يعطوا من الصدقات وأن يجرى عليهم القوت», resting on unnamed elders. (3) 'The letter cites nothing here': fn. 42 is attached to this sentence, though it concerns lifting jizya and gives no source.\n- **Now:** The letter cites nothing here, and the well-known report of ʿUmar's help to an old dhimmī is graded weak.\n- **Proposed:** The letter's fn. 42 gives no source for ʿUmar's aid to needy Christians. Two reports are known. ʿUmar ordered a blind old Jewish beggar supported from the treasury (Abū Yūsuf, al-Kharāj), graded weak by Āl ʿĪsā. Al-Balādhurī reports that at al-Jābiya ʿUmar ordered Christian lepers to be given from the ṣadaqāt (Futūḥ al-buldān p. 131, https://shamela.ws/book/12221/128), on the word of unnamed elders (سمع المشايخ). Neither has a sound chain.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

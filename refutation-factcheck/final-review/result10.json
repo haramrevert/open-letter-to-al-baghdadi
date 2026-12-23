@@ -1,0 +1,315 @@
+{
+ "slice": 10,
+ "notes_checked": 17,
+ "quotes_checked": 205,
+ "links_checked": 149,
+ "findings": [
+  {
+   "note": "es-21-rebellion",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "The harmonising reading (kufr for disputes over the rule itself, sin for other disputes) is Ibn Hajar's own preferred view, introduced by والذي يظهر after he reports 'another' (وقال غيره); the note presents it as a reading he merely reports.",
+   "evidence": [
+    {
+     "text": "وقال غيره: المراد بالإثم هنا المعصية والكفر، فلا يعترض على السلطان إلا إذا وقع في الكفر الظاهر، والذي يظهر حمل رواية الكفر على ما إذا كانت المنازعة في الولاية فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر",
+     "url": "https://shamela.ws/book/1673/7439"
+    }
+   ],
+   "old": "and the other reading Ibn Ḥajar reports, which keeps kufr for disputes over the rule itself:",
+   "new": "and Ibn Ḥajar's own preferred reading (<span lang=ar dir=rtl>والذي يظهر</span>, 'what seems right'), which keeps kufr for disputes over the rule itself:"
+  },
+  {
+   "note": "es-21-rebellion",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The 13/123 quote stops before Ibn Hajar's own condition of ability: whoever is able is rewarded, whoever compromises sins, whoever is unable must emigrate. 'Every Muslim must rise' reads stronger without it.",
+   "evidence": [
+    {
+     "text": "وملخصه أنه ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك، فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض",
+     "url": "https://shamela.ws/book/1673/7554"
+    }
+   ],
+   "old": "13/123</a>. The letter leaves this out.",
+   "new": "13/123</a>, and he goes on: whoever is able has the reward, whoever compromises bears the sin, and <span lang=ar dir=rtl>ومن عجز وجبت عليه الهجرة من تلك الأرض</span> ('whoever is unable must emigrate from that land'). The letter leaves this out."
+  },
+  {
+   "note": "es-21-rebellion",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The link for Muslim no. 1854 goes to 1727/4740, which holds only the second route (من أنكر فقد برئ) without the quoted لا ما صلوا; the quoted wording is on the preceding page 1727/4739.",
+   "evidence": [
+    {
+     "text": "(١٨٥٤) ... (إنه يستعمل عليكم أمراء. فتعرفون وتنكرون. فمن كره فقد برئ. ومن أنكر فقد سلم. ولكن من رضي وتابع) قالوا: يا رسول الله! ألا نقاتلهم؟ قال (لا. ما صلوا)",
+     "url": "https://shamela.ws/book/1727/4739"
+    }
+   ],
+   "old": "href=\"https://shamela.ws/book/1727/4740\"",
+   "new": "href=\"https://shamela.ws/book/1727/4739\""
+  },
+  {
+   "note": "es-22-caliphate",
+   "type": "consistency",
+   "severity": "overclaim",
+   "problem": "'The classical tests would still not validate al-Baghdadi's claim' is stated flat, with no reason given, and is stronger than the texts the note itself quotes (Rawda 10/46 validates a seizer in a vacancy) and than the owner's ruling (a qualified conquest imam with shawka is owed bay'a by all; a council's pledge to a qualified man binds). It also clashes with mp-s22-dilemma, which says the pledge bound every Muslim on the conquest route. The point that holds is that his qualification, Qurashi descent above all, is unproven.",
+   "evidence": [
+    {
+     "text": "فإذا مات الإمام، فتصدى للإمامة من جمع شرائطها من غير استخلاف ولا بيعة، وقهر الناس بشوكته وجنوده، انعقدت خلافته",
+     "url": "https://shamela.ws/book/499/3975"
+    }
+   ],
+   "old": "The classical tests would still not validate al-Baghdadi's claim.",
+   "new": "Whether the classical tests validate al-Baghdadi's claim turns on whether he met their conditions, Qurashī descent among them, and his descent is unproven."
+  },
+  {
+   "note": "es-22-caliphate",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "In Lisan 5/13 the words الملإ من أشراف الناس are al-Azhari's; Ibn al-Athir (an abridgement of al-Azhari, as the page says) speaks of المشورة والاتفاق.",
+   "evidence": [
+    {
+     "text": "ومعنى الحديث: أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق ... هذا قول ابن الأثير، وهو مختصر قول الأزهري، فإنه يقول: لا يبايع الرجل إلا بعد مشاورة الملإ من أشراف الناس واتفاقهم",
+     "url": "https://shamela.ws/book/1687/2597"
+    }
+   ],
+   "old": "and, citing Ibn al-Athīr, explains the pledge as consultation and agreement of",
+   "new": "and, citing Ibn al-Athīr's abridgement of al-Azharī, explains the pledge as coming from consultation and agreement; al-Azharī's own words are consultation and agreement of"
+  },
+  {
+   "note": "mp-s22-dilemma",
+   "type": "consistency",
+   "severity": "overclaim",
+   "problem": "'On this route the pledge to him bound every Muslim' is unconditional. The owner's ruling binds all Muslims to a conquest imam who meets the classical conditions, and the note's own last paragraph says his Qurashi descent is unproven; as written the sentence affirms the bay'a outright and contradicts es-22's verdict.",
+   "evidence": [
+    {
+     "text": "فإذا مات الإمام، فتصدى للإمامة من جمع شرائطها ... وقهر الناس بشوكته وجنوده، انعقدت خلافته",
+     "url": "https://shamela.ws/book/499/3975"
+    }
+   ],
+   "old": "On this route the pledge to him bound every Muslim, not only those inside his territory, for as long as he held that power;",
+   "new": "On this route, if he met the classical conditions (his Qurashī descent is unproven; see below), the pledge to him bound every Muslim, not only those inside his territory, for as long as he held that power;"
+  },
+  {
+   "note": "mp-s22-dilemma",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "On p. 29 the duty of 'the whole umma in all regions' to hand the contract to the people of the capital is the view of one group (فقالت طائفة). Al-Mawardi's own sound view is that the imamate goes to whichever was pledged first and the later one must hand over and enter his pledge.",
+   "evidence": [
+    {
+     "text": "فقالت طائفة: هو الذي عقدت له الإمامة في البلد الذي مات فيه من تقدمه ... وعلى كافة الأمة في الأمصار كلها أن يفوضوا عقدها إليهم ... والصحيح في ذلك وما عليه الفقهاء المحققون أن الإمامة لأسبقهما بيعة وعقدا ... وعلى المسبوق تسليم الأمر إليه والدخول في بيعته",
+     "url": "https://shamela.ws/book/22881/22"
+    }
+   ],
+   "old": "al-Māwardī requires the people of every region to hand the matter to the one validly contracted",
+   "new": "al-Māwardī gives the imamate to whichever of two rivals was pledged first and requires the other to hand the matter over and enter his pledge (<span lang=ar dir=rtl>وعلى المسبوق تسليم الأمر إليه والدخول في بيعته</span>)"
+  },
+  {
+   "note": "mp-s22-dilemma",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The link labelled al-Bukhārī 1400 is the al-Bughā edition page, where the number is 1335.",
+   "evidence": [
+    {
+     "text": "١٣٣٥ - ... والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله ﷺ لقاتلتهم على منعها",
+     "url": "https://shamela.ws/book/735/2269"
+    }
+   ],
+   "old": "al-Bukhārī 1400</a> (see",
+   "new": "al-Bukhārī 1400</a> (al-Bughā no. 1335; see"
+  },
+  {
+   "note": "mp-s9-zakat-war",
+   "type": "quote",
+   "severity": "error",
+   "problem": "Ibn Rajab does not call Ibn Mas'ud's the only early report: in the same sentence he adds a report from 'Umar that those able to make the pilgrimage who did not are not Muslims. His point concerns denying the name of Islam to one who commits grave sins.",
+   "evidence": [
+    {
+     "text": "ولا أعلم أن أحدا منهم أجاز إطلاق نفي اسم الإسلام عنه، إلا أنه روي عن ابن مسعود أنه قال: ما تارك الزكاة بمسلم. ويحتمل أنه كان يراه كافرا بذلك، خارجا من الإسلام. وكذلك روي عن عمر فيمن تمكن من الحج، ولم يحج أنهم ليسوا بمسلمين",
+     "url": "https://shamela.ws/book/4268/105"
+    }
+   ],
+   "old": "Ibn Rajab: this is the only early report that denies the name of Islam to one who leaves a duty,",
+   "new": "Ibn Rajab knows of no scholar who allowed denying the name of Islam to one who commits grave sins, except this report from Ibn Masʿūd and one from ʿUmar on those able to make the pilgrimage who did not:"
+  },
+  {
+   "note": "mp-s9-zakat-war",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Fath 12/277 does not split the word between idol-worshippers/false-prophet followers and withholders. The sentence is Ibn Hajar's own (after قلت, not 'after Iyad'), and its two kinds are those who separated prayer from zakat: literal kufr for those who denied the duty, figurative for those who withheld it while acknowledging it.",
+   "evidence": [
+    {
+     "text": "والمراد بالفرق من أقر بالصلاة وأنكر الزكاة جاحدا أو مانعا مع الاعتراف، وإنما أطلق في أول القصة الكفر ليشمل الصنفين، فهو في حق من جحد حقيقة وفي حق الآخرين مجاز تغليبا",
+     "url": "https://shamela.ws/book/1673/7264"
+    }
+   ],
+   "old": "Ibn Ḥajar, after ʿIyāḍ, takes the word as literal for the idol-worshippers and the followers of the false prophets and as figurative for the withholders:",
+   "new": "Ibn Ḥajar takes the word as covering both kinds who separated prayer from zakat: literal for those who denied the duty, figurative for those who withheld it while acknowledging it:"
+  },
+  {
+   "note": "mp-s9-zakat-war",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The link labelled al-Bukhārī 1400 is the al-Bughā page (no. 1335).",
+   "evidence": [
+    {
+     "text": "١٣٣٥ -",
+     "url": "https://shamela.ws/book/735/2269"
+    }
+   ],
+   "old": "al-Bukhārī 1400</a>. This settles",
+   "new": "al-Bukhārī 1400</a> (al-Bughā no. 1335). This settles"
+  },
+  {
+   "note": "es-16-hudud",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "'he claims' is inserted inside the translation of an Arabic sentence that has no such word, and وجوب ('obligatory') is dropped; the label belongs outside the quotation, as in the 9/3 quote it is not used at all.",
+   "evidence": [
+    {
+     "text": "وأجمع المسلمون على وجوب قطع السارق في الجملة",
+     "url": "https://shamela.ws/book/8463/4017"
+    }
+   ],
+   "old": "'the Muslims agree, he claims, that the thief's hand is cut in general'",
+   "new": "'the Muslims agree that cutting the thief's hand is obligatory in general', his claim"
+  },
+  {
+   "note": "es-16-hudud",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "In Abu Dawud 4419 one man, 'Abd Allah ibn Unays, killed Ma'iz with a camel's leg-bone; 'men killed him' is loose.",
+   "evidence": [
+    {
+     "text": "فلقيه عبد الله بن أنيس، وقد عجز أصحابه، فنزع له بوظيف بعير فرماه به، فقتله",
+     "url": "https://shamela.ws/book/117359/3710"
+    }
+   ],
+   "old": "when men killed him as he fled",
+   "new": "when ʿAbd Allāh ibn Unays killed him with a camel's leg-bone as he fled"
+  },
+  {
+   "note": "es-17-torture",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The link labelled al-Bukhārī 3016 goes to the al-Bughā edition (no. 2853) without saying so; 'Ali's burning is named without a link (al-Bukhārī 3017).",
+   "evidence": [
+    {
+     "text": "٢٨٥٣ - ... وإن النار لا يعذب بها إلا الله",
+     "url": "https://shamela.ws/book/735/4842"
+    },
+    {
+     "text": "٣٠١٧ - ... أن عليا رضي الله عنه حرق قوما فبلغ ابن عباس فقال: لو كنت أنا لم أحرقهم",
+     "url": "https://shamela.ws/book/1681/4781"
+    }
+   ],
+   "old": "and leaves out ʿAlī's burning and the Khaybar torture",
+   "new": "and leaves out ʿAlī's burning (<a class=\"bk\" href=\"https://shamela.ws/book/1681/4781\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3017</a>) and the Khaybar torture"
+  },
+  {
+   "note": "es-17-torture",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Same as above: add the al-Bughā number for the 3016 link.",
+   "evidence": [
+    {
+     "text": "٢٨٥٣ -",
+     "url": "https://shamela.ws/book/735/4842"
+    }
+   ],
+   "old": "al-Bukhārī 3016</a> against burning",
+   "new": "al-Bukhārī 3016</a> (al-Bughā no. 2853) against burning"
+  },
+  {
+   "note": "es-18-mutilation",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The vow quote runs across two pages: ولئن أظهرني الله على قريش ends 2/95, and في موطن من المواطن لأمثلن بثلاثين رجلا منهم opens 2/96; the citation gives 2/95 only. Ibn Ishaq's report of Abu Jahl's head at Badr is named without a source.",
+   "evidence": [
+    {
+     "text": "ولئن أظهرني الله على قريش",
+     "url": "https://shamela.ws/book/23833/832"
+    },
+    {
+     "text": "في موطن من المواطن لأمثلن بثلاثين رجلا منهم",
+     "url": "https://shamela.ws/book/23833/833"
+    }
+   ],
+   "old": "<i>al-Sīra</i> 2/95</a>;",
+   "new": "<i>al-Sīra</i> 2/95</a>-<a class=\"bk\" href=\"https://shamela.ws/book/23833/833\" target=\"_blank\" rel=\"noopener\">96</a>;"
+  },
+  {
+   "note": "es-19-evil-acts",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Arabic of al-Bukhārī no. 3043 is quoted without a link.",
+   "evidence": [
+    {
+     "text": "٣٠٤٣ - ... قال: لقد حكمت فيهم بحكم الملك",
+     "url": "https://shamela.ws/book/1681/4821"
+    }
+   ],
+   "old": "the same story is al-Bukhārī no. 3043, with",
+   "new": "the same story is <a class=\"bk\" href=\"https://shamela.ws/book/1681/4821\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3043</a>, with"
+  },
+  {
+   "note": "es-24-emigration",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Al-Khattabi's فيه مقال is quoted from 'Awn al-ma'bud 7/113 without a link; also 'Both versions ... move ... and relies' should be 'rely'.",
+   "evidence": [
+    {
+     "text": "وقال الخطابي إسناده حديث معاوية فيه مقال",
+     "url": "https://shamela.ws/book/5760/2233"
+    }
+   ],
+   "old": "<i>ʿAwn al-maʿbūd</i> 7/113)",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/5760/2233\" target=\"_blank\" rel=\"noopener\"><i>ʿAwn al-maʿbūd</i> 7/113</a>)"
+  },
+  {
+   "note": "es-24-emigration",
+   "type": "voice",
+   "severity": "minor",
+   "problem": "Subject-verb agreement.",
+   "evidence": [],
+   "old": "and relies on a hadith whose last clause",
+   "new": "and rely on a hadith whose last clause"
+  },
+  {
+   "note": "mp-s21-takfir-rule",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The sources line gives §9c as 'AR p. 15'; the quoted sentences (لا يجوز التكفير بأي مسألة ... and التكفير بالجملة ...) are on AR p. 17 (§9 runs pp. 15-17), and صرح بالكفر is from the summary list (point 9), not §9. The sources line is outside the body, so no replacement is given.",
+   "evidence": [],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "mp-s21-takfir-rule",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "The bullet list is offered as proof that each school 'counts a deed'; the Hanafi quotes concern a spoken word of kufr without belief, not a deed.",
+   "evidence": [
+    {
+     "text": "من تكلم بكلمة الكفر هازلا أو لاعبا كفر عند الكل ولا اعتبار باعتقاده",
+     "url": "https://shamela.ws/book/21644/687"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "mp-s22-99-percent",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The sources line gives §9c as 'AR p. 15'; the quoted sentence is on AR p. 17. The sources line is outside the body, so no replacement is given.",
+   "evidence": [],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "es-23-homeland: quran.com/4/66 link not fetched (verse checked on al-Ṭabarī 8/525 instead)",
+  "mp-s22-99-percent: al-ʿAdnānī's caliphate declaration not checked (the note itself says so)",
+  "mp-s9-zakat-war: modern works of Safar al-Ḥawālī and Madḥat Āl Farrāj named without quotation; not checked",
+  "es-18-mutilation: Ibn Isḥāq's report of Abū Jahl's head at Badr is unsourced in the note; not located"
+ ]
+}

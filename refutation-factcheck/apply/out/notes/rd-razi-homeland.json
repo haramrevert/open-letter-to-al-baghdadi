@@ -1,0 +1,40 @@
+{
+ "note": {
+  "id": "rd-razi-homeland",
+  "cat": "context",
+  "severity": 2,
+  "section": "s23",
+  "title": "Al-Rāzī's 'leaving one's land' is said in praise of the emigrants",
+  "en": [
+   "Fakhr Al-Din Al-Razi commented: ‘Leaving one’s land is equal to slaying oneself",
+   "Al-Anfal, 8:75"
+  ],
+  "ar": [
+   "جعل مفارقة الأوطان مُعَادِلَة لقتل النفس",
+   "عند تفسير الآية 75 من سورة الأنفال"
+  ],
+  "body": "<p><b>The words are exact; their context is left out.</b> Al-Rāzī writes them in praise of those who <b>left</b> their homeland to emigrate, <a class=\"bk\" href=\"https://shamela.ws/book/23635/2712\" target=\"_blank\" rel=\"noopener\"><i>Mafātīḥ al-ghayb</i> 15/515</a> on Q 8:72: <span lang=ar dir=rtl>وَهاجَرُوا يَعْنِي: فَارَقُوا الْأَوْطَانَ، وَتَرَكُوا الْأَقَارِبَ وَالْجِيرَانَ فِي طَلَبِ مَرْضَاةِ اللَّه</span> ('{and emigrated}, meaning: they left their homelands and abandoned relatives and neighbours seeking God's pleasure'). He then cites Q 4:66, <span lang=ar dir=rtl>جَعَلَ مُفَارَقَةَ الْأَوْطَانِ مُعَادِلَةً لِقَتْلِ النَّفْسِ</span>, and concludes: <span lang=ar dir=rtl>فَهَؤُلَاءِ ... تَرَكُوا الْأَقَارِبَ وَالْخِلَّانَ وَالْأَوْطَانَ وَالْجِيرَانَ لِمَرْضَاةِ اللَّه تَعَالَى</span> ('these people ... left relatives, friends, homelands and neighbours for God's pleasure').</p><p>The passage ranks emigration high because leaving home is as hard as dying. The letter gives the sentence right after 'Patriotism and love for one's country have many proofs from the Qur'an and Sunnah' (§23), as one of those proofs. Said in praise of those who left their homelands for God, it cannot carry that, and it sits badly beside the letter's case against ISIS's call to emigrate (§24). Both footnotes give the verse as 8:75. That is imprecise rather than wrong: al-Rāzī treats 8:72–75 as one section, on the same page, and the gloss itself is on 8:72.</p><p>Elsewhere al-Rāzī treats attachment to the homeland as the obstacle to emigration. On 4:97–99 he explains why pardon is hedged for those who failed to emigrate: <span lang=ar dir=rtl>وهو أن الإنسان لشدة نفرته عن مفارقة الوطن ربما ظن نفسه عاجزا عنها مع أنه لا يكون كذلك في الحقيقة</span> ('because of his strong aversion to leaving the homeland, a man may think himself unable to, when in truth he is not'), <a class=\"bk\" href=\"https://shamela.ws/book/23635/1862\" target=\"_blank\" rel=\"noopener\">11/197</a>.</p><p>Best defence: the sentence does show that al-Rāzī took attachment to the homeland as natural and strong, which supports 'instinctual'.</p>",
+  "sources": [
+   "al-Rāzī, Mafātīḥ al-ghayb <a href=\"https://shamela.ws/book/23635/2712\">15/515</a>, <a href=\"https://shamela.ws/book/23635/1862\">11/197</a>"
+  ],
+  "report": "Audit Part D2, Finding F2; D2 §3 (fn 56 sentence and page verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Context omitted in both versions; both cite 8:75 for a gloss on 8:72, within the same section",
+  "basis": "The Arabic quotes the same sentence and its fn. 56 also says الآية 75 من سورة الأنفال; the English fn. 56 says 8:75.",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "Al-Anfal, 8:75",
+    "fix": "Al-Anfal, 8:72"
+   },
+   {
+    "lang": "ar",
+    "strike": "الآية 75",
+    "fix": "الآية 72"
+   }
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "K-02",
+  "file": "ann/sections_final.json",
+  "where": "summary",
+  "change": "'no duty to emigrate (24)' -> 'no duty to emigrate (24, in the English)' (K-02, if not already so)"
+ },
+ {
+  "id": "K-03",
+  "file": "ann/extras.json",
+  "where": "late.origins_table_add, row on 2:256 after the Conquest",
+  "change": "'A weak minority report tying the verse to jizya-payers' -> 'Weakly transmitted reports tying the verse to jizya-payers (the restriction itself, without the date, is al-Ṭabarī's preferred reading, 5/415: https://shamela.ws/book/43/2722)'; 'dropped the jizya frame and the minority status' -> 'dropped the jizya frame and the weakness of the dating' (K-03.r1: origins row as proposed)"
+ },
+ {
+  "id": "K-03",
+  "file": "ann/sections_final.json",
+  "where": "s13",
+  "change": "'the one late dating of 2:256 found is a 20th-century inference' -> 'the only explicit \"after the Conquest\" found is a 20th-century inference (Ibn ʿĀshūr); two weak classical reports place the verse late without naming the Conquest' (K-03.r1: s13 as proposed; coordinate with C-303)"
+ },
+ {
+  "id": "K-04",
+  "file": "ann/cmp_glossary.json",
+  "where": "ṭulaqāʾ entry",
+  "change": "Add: 'al-Bayhaqī holds that they were released under the earlier conditional guarantee of safety.' (K-04.r1: glossary as proposed, with 'conditional' before 'guarantee of safety')"
+ },
+ {
+  "id": "K-07",
+  "file": "ann/cmp_glossary.json",
+  "where": "كراهة (karaha) def",
+  "change": "-> 'In the later schools, a ruling short of prohibition. In the usage of the early generations the word could also mean prohibition: Ibn al-Qayyim warns that later followers wrongly read their imams' \"I dislike it\" as \"permitted\" (Iʿlām 1/32-34, https://shamela.ws/book/11496/30 and /32). So the reports that ʿAṭāʾ and al-Ḥasan \"disliked\" killing prisoners do not settle whether they forbade it; al-Ṭabarī lists ʿAṭāʾ among those who held it not permitted (21/186).'"
+ },
+ {
+  "id": "K-07",
+  "file": "ann/extras.json",
+  "where": "ef.origins_table, row on killing prisoners (earliest_source)",
+  "change": "'ʿAṭāʾ (d. 114) disliked it, al-Ḥasan (d. 110) allowed it in war' -> 'ʿAṭāʾ (d. 114) \"disliked\" it (filed by al-Ṭabarī under those who forbade it); al-Ḥasan (d. 110) is reported both disliking it and allowing it in war (al-Ṭabarī 21/186; al-Qurṭubī 16/227)'"
+ },
+ {
+  "id": "K-08",
+  "file": "ann/ref_table.json",
+  "where": "row s3 fn7 (al-Tirmidhī 2950)",
+  "change": "grading text -> 'al-Tirmidhī: «حسن»; weak per al-Albānī and others' (https://shamela.ws/book/1435/5031)"
+ },
+ {
+  "id": "K-08",
+  "file": "ann/ref_table.json",
+  "where": "row s4 fn9 (Abū Dāwūd 4904)",
+  "change": "grading text -> 'ḥasan li-ghayrihi per al-Arnaʾūṭ; weak per al-Albānī'; link -> https://shamela.ws/book/117359/4153"
+ },
+ {
+  "id": "K-08",
+  "file": "ann/ref_table.json",
+  "where": "row s14 fn47 (Ibn Mājah 224)",
+  "change": "add: al-ʿIrāqī «قد صحح بعض الأئمة بعض طرقه» and Ibn Ḥajar «وهو حسن» for Ibn Mājah's wording (Kashf al-khafāʾ 2/49, https://shamela.ws/book/9576/598)"
+ },
+ {
+  "id": "K-08",
+  "file": "ann/sections_final.json",
+  "where": "ali",
+  "change": "'(weak per al-Nasāʾī)' -> '(al-Nasāʾī's \"weak\" comes through al-Dawlābī, whom Ibn ʿAdī called suspect in what he says of Nuʿaym; the chain is weak on firmer grounds: Rishdīn, Ibn Lahīʿa)' (Siyar 9/26, https://shamela.ws/book/22669/4867)"
+ },
+ {
+  "id": "K-10",
+  "file": "ann/extras.json",
+  "where": "sig.signatories, row Bakkay Marzouq (rank 112)",
+  "change": "tier -> 'Unranked: not identified' and remove the rank/score so the row counts as unranked (K-10.r1)"
+ },
+ {
+  "id": "K-10",
+  "file": "ann/extras.json",
+  "where": "sig.summary_html",
+  "change": "'115 could be identified' -> '114 could be identified'; '42 score 0-2' -> '41 score 0-2'; '11 remain unidentified' -> '12 remain unidentified' (K-10.r1)"
+ },
+ {
+  "id": "K-10",
+  "file": "ann/sections_final.json",
+  "where": "signatories",
+  "change": "'Only 7 of the 113 identified' -> 'Only 7 of the 114 identified' (41 stays) (K-10.r1)"
+ },
+ {
+  "id": "K-11",
+  "file": "ann/sections_final.json",
+  "where": "s8",
+  "change": "'the letter's list of names comes from a 1949 printing of an abridgement attributed to Ibn Taymiyya' -> 'the letter's list of names is Ibn Taymiyya's (Majmūʿ al-fatāwā 20/101-102, repeated in a Qāʿida attributed to him, which Ibn Bāz (modern) calls a treatise forged in his name, Majmūʿ 3/196), where it concerns whom one may kill, not whether one may attack' (K-11.r1)"
+ },
+ {
+  "id": "K-11",
+  "file": "ann/extras.json",
+  "where": "rec3.summary_html",
+  "change": "'Ibn Bāz knew of no early scholar who held jihad to be defensive only' -> 'Ibn Bāz (modern) knew of no early scholar who held that, after the verse of the sword, jihad was for defence only; he cites Sulaymān b. Ḥamdān that the view is transmitted from some Kufans (Majmūʿ 3/196, https://shamela.ws/book/21537/1158)' (K-11.r1)"
+ },
+ {
+  "id": "K-14",
+  "file": "ann/cmp_glossary.json",
+  "where": "إجبار (ijbār) def",
+  "change": "-> 'The guardian's right to marry off a virgin daughter, even an adult one, without her consent: in the relied-upon view of the Mālikī, Shāfiʿī and Ḥanbalī schools (al-Inṣāf 8/55: «على الصحيح من المذهب مطلقا ... وعليه جماهير الأصحاب»); for the Shāfiʿīs the grandfather too when there is no father (Minhāj p. 206); the Ḥanafīs give it over minors only.' (K-14.r1)"
+ },
+ {
+  "id": "K-14",
+  "file": "ann/cmp_glossary.json",
+  "where": "تغلب (taghallub) def",
+  "change": "-> 'One of the recognised ways an imamate is contracted, explicit in the Shāfiʿī and Ḥanbalī texts, held by Ibn al-Humām for the Ḥanafīs, and recorded by al-Zuḥaylī (modern) for all four schools (8/6166).' (K-14.r1)"
+ },
+ {
+  "id": "K-14",
+  "file": "ann/cmp_glossary.json",
+  "where": "حديث موضوع (mawdu') def",
+  "change": "-> 'A hadith judged forged by the critics. Al-Ṣaghānī (d. 650) listed \"love of the homeland is part of faith\" as fabricated; al-Sakhāwī (d. 902) found no source but judged its meaning sound (his opinion).' (K-14.r1)"
+ },
+ {
+  "id": "K-14",
+  "file": "ann/cmp_glossary.json",
+  "where": "فتنة (fitna) def",
+  "change": "add: 'Ibn ʿUmar read it as persecution (al-Bukhārī 4514), a sense Lisān also gives (\"torment, as the unbelievers tormented the weak believers\", 13/319).' (K-14: as proposed)"
+ },
+ {
+  "id": "K-14",
+  "file": "ann/cmp_glossary.json",
+  "where": "مثلة (muthla) def",
+  "change": "-> 'Mutilating the living or the dead. The Ḥanafī Hidāya says Muslims \"should not\" mutilate and treats the ʿUranī case as abrogated; al-Nawawī lists it as disapproved (karāha) beside things forbidden; al-Qāḍī ʿIyāḍ reports that only \"some\" read the ban as mere dislike. Mohammed had the ʿUranī raiders' hands and feet cut off and their eyes put out (al-Bukhārī 6804), which the Hidāya calls abrogated, and Mālik and al-Shāfiʿī allow retaliation in kind (al-Mughnī 8/304).' (K-14.r1)"
+ },
+ {
+  "id": "K-17",
+  "file": "ann/app_ibnashur.html",
+  "where": "rendering of «أبطل الله القتال على الدين وأبقى القتال على توسيع سلطانه»",
+  "change": "-> 'God abolished fighting [people] over religion and kept fighting to extend its dominion [Islam's]' (same form as note late-origin-2-256, K-17)"
+ },
+ {
+  "id": "K-19",
+  "file": "ann/sections_final.json",
+  "where": "s4",
+  "change": "'a recorded minority uṣūl view (al-Rāzī)' -> 'a minority uṣūl view, reported by al-Rāzī from \"some\" and allowed by the Ḥanafī Ibn al-Humām' (K-19)"
+ },
+ {
+  "id": "K-22",
+  "file": "ann/sections_final.json",
+  "where": "s2",
+  "change": "'Its rule against applying a verse to an event 1,400 years later is broken by its own appendix' -> 'Its rule against applying a verse to an event 1,400 years later is broken, by its own logic, in its appendix' (K-22)"
+ },
+ {
+  "id": "K-21",
+  "file": "ann/sections_final.json",
+  "where": "s5",
+  "change": "'the absolute ban on killing innocents two pages later' -> 'the ban on killing \"any soul\" in the next section' (K-21)"
+ }
+]

@@ -1,0 +1,313 @@
+{
+ "slice": 9,
+ "notes_checked": 19,
+ "quotes_checked": 200,
+ "links_checked": 159,
+ "findings": [
+  {
+   "note": "rec-holds-caliphate",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "The duty of 'the people of every region' to hand the matter over is not al-Māwardī's view: on p. 29 it is the reasoning of one faction (فقالت طائفة) for the imam pledged in the late imam's city. Al-Māwardī's own view (الصحيح) is that the imamate goes to whichever was pledged first, and the later one must hand it over.",
+   "evidence": [
+    {
+     "text": "فقالت طائفة: هو الذي عقدت له الإمامة في البلد الذي مات فيه من تقدمه ... وعلى كافة الأمة في الأمصار كلها أن يفوضوا عقدها إليهم ... والصحيح في ذلك وما عليه الفقهاء المحققون أن الإمامة لأسبقهما بيعة وعقدا ... وعلى المسبوق تسليم الأمر إليه والدخول في بيعته",
+     "url": "https://shamela.ws/book/22881/22"
+    }
+   ],
+   "old": "and the people of every region must hand the matter to the one validly contracted, ",
+   "new": "and, on the view he calls correct, the imamate belongs to whichever of two was pledged first, and the one pledged later must hand it over and enter his pledge (<span lang=ar dir=rtl>وعلى المسبوق تسليم الأمر إليه والدخول في بيعته</span>), "
+  },
+  {
+   "note": "es-06-innocent",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "The quote of al-Nawawī stops after the schools' names and leaves out his condition a few lines earlier on the same page: the hadith applies when the women and children are not aimed at without necessity, and the prohibition applies when they can be told apart. Muslim's chapter heading also says 'without deliberate intent' (من غير تعمد). Without this the note makes al-Nawawī back its claim that the hadith allows foreseen killing, when he limits it.",
+   "evidence": [
+    {
+     "text": "والمراد إذا لم يتعمدوا من غير ضرورة وأما الحديث السابق في النهي عن قتل النساء والصبيان فالمراد به إذا تميزوا وهذا الحديث الذي ذكرناه من جواز بياتهم وقتل النساء والصبيان في البيات هو مذهبنا ومذهب مالك وأبي",
+     "url": "https://shamela.ws/book/1711/2617"
+    },
+    {
+     "text": "باب جواز قتل النساء والصبيان في البيات من غير تعمد",
+     "url": "https://shamela.ws/book/1727/4490"
+    }
+   ],
+   "old": "Al-Nawawī states that killing women and children in night raids is ",
+   "new": "Al-Nawawī, under a chapter heading that says 'without deliberate intent' (<span lang=ar dir=rtl>من غير تعمد</span>), first limits the hadith to the case <span lang=ar dir=rtl>إذا لم يتعمدوا من غير ضرورة</span> ('when they are not aimed at without necessity'), then states that killing women and children in night raids is "
+  },
+  {
+   "note": "es-06-innocent",
+   "type": "quran",
+   "severity": "minor",
+   "problem": "Neither verse ends with إلا بالحق: 17:33 goes on (ومن قتل مظلوما ...) and 6:151 ends ذلكم وصاكم به لعلكم تعقلون. The exception closes the prohibition clause in each.",
+   "evidence": [
+    {
+     "text": "وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللهُ إِلَّا بِالْحَقِّ ذَٰلِكُمْ وَصَّاكُم بِهِ",
+     "url": "https://shamela.ws/book/117359/2192"
+    }
+   ],
+   "old": "both end <span lang=ar dir=rtl>إِلَّا بِالْحَقِّ</span>",
+   "new": "both make the prohibition subject to <span lang=ar dir=rtl>إِلَّا بِالْحَقِّ</span>"
+  },
+  {
+   "note": "es-06-innocent",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "The body says al-Sindī glosses 'no. 16422'; the sources list says 'no. 16424 (al-Sindī's gloss)'. On the linked page 26/355 the gloss is printed after the heading of no. 16424 but explains the words of no. 16422 (لا حمى، يبيتون، هم منهم). The two places should agree.",
+   "evidence": [
+    {
+     "text": "١٦٤٢٤ - حدثنا عبد الرزاق ... قوله: \"لا حمى\" ... قوله: يبيتون ... قيل: هذا مخصوص بالضرورة كالليل",
+     "url": "https://shamela.ws/book/25794/12897"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "es-06-innocent",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Abū Dāwūd no. 2669 begins on 4/303, but the quoted words ما كانت هذه لتقاتل, al-Arnaʾūṭ's إسناده صحيح for it, and al-Khaṭṭābī's comment are on 4/304 (the إسناده صحيح on 4/303 belongs to no. 2668).",
+   "evidence": [
+    {
+     "text": "فقال: \" ما كانت هذه لتقاتل \" ... (١) إسناده صحيح ... قال الخطابي: فيه دليل على أن المرأة إذا قاتلت قتلت",
+     "url": "https://shamela.ws/book/117359/2193"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/2192\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2669</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/2193\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2669</a>"
+  },
+  {
+   "note": "es-06-innocent",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "Mālik is placed on both sides without comment: al-Nawawī lists night raids as مذهب مالك, while Ibn Ḥajar reports Mālik and al-Awzāʿī forbidding the killing of women and children بحال. The note should say the reports of Mālik's view differ.",
+   "evidence": [
+    {
+     "text": "هو مذهبنا ومذهب مالك وأبي حنيفة والجمهور",
+     "url": "https://shamela.ws/book/1711/2618"
+    },
+    {
+     "text": "وقال مالك، والأوزاعي: لا يجوز قتل النساء والصبيان بحال",
+     "url": "https://shamela.ws/book/1673/3341"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "es-05-reality",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "Iʿlām 4/157 is not only about petitioners who deceive: the mufti must know people's cunning AND their customs and usages (عوائدهم وعرفياتهم), and the sentence on change of fatwa names time, place, customs and circumstances and refers back (كما تقدم بيانه). The narrowing overstates the case against the letter; the Ighātha limit is the real answer.",
+   "evidence": [
+    {
+     "text": "بل ينبغي له أن يكون فقيها في معرفة مكر الناس وخداعهم واحتيالهم وعوائدهم وعرفياتهم، فإن الفتوى تتغير بتغير الزمان والمكان والعوائد والأحوال، وذلك كله من دين الله كما تقدم بيانه",
+     "url": "https://shamela.ws/book/11496/1064"
+    }
+   ],
+   "old": "is about petitioners who deceive the mufti,",
+   "new": "sits in a passage on knowing people, their tricks, customs and usages,"
+  },
+  {
+   "note": "es-05-reality",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The linked page reads ضرورة قطعية كلية, not ضرورية.",
+   "evidence": [
+    {
+     "text": "وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية",
+     "url": "https://shamela.ws/book/5459/174"
+    }
+   ],
+   "old": "ضرورية قطعية كلية",
+   "new": "ضرورة قطعية كلية"
+  },
+  {
+   "note": "es-05-reality",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "In Ighātha 1/330 the two-kinds rule is put in the mouth of the party that excuses ʿUmar (وطائفة اعتذرت عن عمر ... فقالوا: الأحكام نوعان), which Ibn al-Qayyim then develops at length (1/331-334). 'His own rule' should say how he gives it.",
+   "evidence": [
+    {
+     "text": "وطائفة اعتذرت عن عمر رضى الله عنه ولم ترد الأحاديث. فقالوا: الأحكام نوعان: نوع لا يتغير عن حالة واحدة هو عليها",
+     "url": "https://shamela.ws/book/11688/334"
+    }
+   ],
+   "old": "his own rule elsewhere keeps",
+   "new": "elsewhere he gives, as the answer of those who excuse ʿUmar and then develops at length, the rule that keeps"
+  },
+  {
+   "note": "es-10-christians",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Abū Dāwūd's remark إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا follows no. 3041 (the Najrān report) on 4/649, before the chapter heading of no. 3042 (the Magians). It is not no. 3042.",
+   "evidence": [
+    {
+     "text": "قال أبو داود: إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا (١) . [٣١ - باب في أحد الجزية من المجوس] ٣٠٤٢",
+     "url": "https://shamela.ws/book/117359/2536"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/2536\" target=\"_blank\" rel=\"noopener\">no. 3042</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/2536\" target=\"_blank\" rel=\"noopener\">4/649</a>, after the same report"
+  },
+  {
+   "note": "r4-sum2-arabic-mastery",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The letter's English list has seven items and includes 'syntax' (grammar, syntax, morphology, rhetoric, poetry, etymology and Qur'anic exegesis); the note drops 'syntax'. The Arabic has seven only if علوم اللغة is read as the heading.",
+   "evidence": [
+    {
+     "text": "This means mastering Arabic grammar, syntax, morphology, rhetoric, poetry, etymology and Qur'anic exegesis.",
+     "url": "/mnt/project-files/annotated-letter/source/en_text.md (p7)"
+    },
+    {
+     "text": "فهم علوم اللغة والقواعد والنحو والصرف والبلاغة والشعر وأصل الكلمات والتفسير",
+     "url": "/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+    }
+   ],
+   "old": "The English lists grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis;",
+   "new": "The English lists grammar, syntax, morphology, rhetoric, poetry, etymology and Qur'anic exegesis;"
+  },
+  {
+   "note": "cq-D5b-kashf-page",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Entry no. 1665 begins on 2/48 (Hindāwī ed.), and al-Mizzī's grading appears a third time on 2/50, from al-Suyūṭī's al-Durar (ونقل في الدرر عن المزي ...). So 2/48-50, and three times, not twice.",
+   "evidence": [
+    {
+     "text": "١٦٦٥- \"طلب العلم فريضة على كل مسلم\" (ج2 - ص48)",
+     "url": "https://shamela.ws/book/9576/597"
+    },
+    {
+     "text": "ونقل في الدرر عن المزي أنه قال: هذا الحديث روي من طرق تبلغ رتبة الحسن (ج2 - ص50)",
+     "url": "https://shamela.ws/book/9576/599"
+    }
+   ],
+   "old": "no. 1665, at 2/49–50.",
+   "new": "no. 1665, at 2/48–50."
+  },
+  {
+   "note": "es-08-defensive-jihad",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "Ibn Ḥajar reports Ibn Isḥāq's siege as بضع عشرة ليلة (ten-odd nights, i.e. thirteen to nineteen) 'or, it is said, longer'; 'some ten nights or more' understates it.",
+   "evidence": [
+    {
+     "text": "فقد ذكر ابن إسحاق أن النبي ﷺ أقام على محاصرتهم بضع عشرة ليلة، وقيل أكثر من ذلك",
+     "url": "https://shamela.ws/book/1673/4297"
+    }
+   ],
+   "old": "some ten nights or more",
+   "new": "ten-odd nights (or, by another report, longer)"
+  },
+  {
+   "note": "es-08-defensive-jihad",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Lisān definition of أسلوب has no link; it is at Lisān 1/473 (s.v. سلب).",
+   "evidence": [
+    {
+     "text": "وكل طريق ممتد، فهو أسلوب. قال: والأسلوب الطريق، والوجه، والمذهب",
+     "url": "https://shamela.ws/book/1687/473"
+    }
+   ],
+   "old": "(Lisān s.v. <span lang=ar dir=rtl>سلب</span>:",
+   "new": "(<a class=\"bk\" href=\"https://shamela.ws/book/1687/473\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 1/473</a>, s.v. <span lang=ar dir=rtl>سلب</span>:"
+  },
+  {
+   "note": "es-08-defensive-jihad",
+   "type": "school",
+   "severity": "minor",
+   "problem": "'The imam may kill adult male captives, free them, ransom them or enslave them' is al-Mughnī's matn, but Ibn Qudāma's own breakdown on 9/221 bars enslaving idolaters on the school's main report (enslavement only for People of the Book and Magians; a report from Aḥmad allows it). Report only; the point about killing stands.",
+   "evidence": [
+    {
+     "text": "الثالث، الرجال من عبدة الأوثان وغيرهم ممن لا يقر بالجزية، فيتخير، الإمام فيهم بين ثلاثة أشياء؛ القتل، أو المن، والمفاداة، ولا يجوز استرقاقهم. وعن أحمد جواز استرقاقهم",
+     "url": "https://shamela.ws/book/8463/4135"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "es-08-defensive-jihad",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "'he claims' is inserted inside the translation of قوتل باتفاق المسلمين. Keep the attribution outside the quotation marks.",
+   "evidence": [
+    {
+     "text": "فمن امتنع من هذا قوتل باتفاق المسلمين",
+     "url": "https://shamela.ws/book/7289/13945"
+    }
+   ],
+   "old": "('is fought, he claims, by agreement of the Muslims')",
+   "new": "('is fought by agreement of the Muslims', his claim)"
+  },
+  {
+   "note": "es-11-yazidis",
+   "type": "ijma",
+   "severity": "overclaim",
+   "problem": "The title says only Abū Thawr read the hadith otherwise, and the body cites al-Tamhīd 2/119 only in the sources. That page also reports from al-Shāfiʿī that the Magians had a book which they altered, and Ibn ʿAbd al-Barr calls the ʿAlī report weak (it turns on Abū Saʿd al-Baqqāl), against Ibn Ḥajar's 'good'. The dissent and the split grading should be shown.",
+   "evidence": [
+    {
+     "text": "في قول رسول الله صلى الله عليه وسلم في المجوس سنوا بهم سنة أهل الكتاب يعيني في الجزية دليل على أنهم ليسوا أهل كتاب وعلى ذلك جمهور الفقهاء وقد روي عن الشافعي أنهم كانوا أهل كتاب فبدلوه وأظنه ذهب في ذلك إلى شيء روي عن علي بن أبي طالب من وجه فيه ضعف يدور على أبي سعد البقال",
+     "url": "https://shamela.ws/book/1719/517"
+    }
+   ],
+   "old": "<p>The other side exists. ",
+   "new": "<p>The other side exists. Ibn ʿAbd al-Barr, who reads the hadith as Ibn Qudāma does and gives that as the majority's view, also reports from al-Shāfiʿī that the Magians <span lang=ar dir=rtl>كانوا أهل كتاب فبدلوه</span> ('were People of a Book, and altered it'), and calls the ʿAlī report behind it weak, <span lang=ar dir=rtl>من وجه فيه ضعف</span> ('by a route with weakness in it'), <a class=\"bk\" href=\"https://shamela.ws/book/1719/517\" target=\"_blank\" rel=\"noopener\"><i>al-Tamhīd</i> 2/119</a>. "
+  },
+  {
+   "note": "cq-A4-suyuti-itqan",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "al-Suyūṭī says the way to acquire ʿilm al-mawhiba is to take up its causes, deeds and renunciation (ارتكاب الأسباب الموجبة له من العمل والزهد); he does not say 'not by study'.",
+   "evidence": [
+    {
+     "text": "وليس كما ظننت من الإشكال والطريق في تحصيله ارتكاب الأسباب الموجبة له من العمل والزهد",
+     "url": "https://shamela.ws/book/11728/1374"
+    }
+   ],
+   "old": "which al-Suyūṭī says is gained not by study but by practice and renunciation.",
+   "new": "which al-Suyūṭī says is gained by taking up its causes, practice and renunciation."
+  },
+  {
+   "note": "es-07-envoys-journalists",
+   "type": "voice",
+   "severity": "minor",
+   "problem": "'the same man' refers to Musaylima's envoy before that envoy has been introduced (the Abū Dāwūd no. 2761 report comes later in the note), and a capital follows the colon.",
+   "evidence": [
+    {
+     "text": "لولا أنك رسول لضربت عنقك فأنت اليوم لست برسول",
+     "url": "https://shamela.ws/book/117359/2279"
+    }
+   ],
+   "old": "The immunity belongs to the mission: Years later Ibn Masʿūd had the same man, Ibn al-Nawwāḥa,",
+   "new": "The immunity belongs to the mission: years later Ibn Masʿūd had Ibn al-Nawwāḥa, once Musaylima's envoy to Mohammed,"
+  },
+  {
+   "note": "cq-D5b-kashf-page",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Companion to the page-range fix: al-Mizzī's grading appears three times in entry 1665, the third on 2/50 from al-Durar. The sources line also says 2/49–50 and should read 2/48–50.",
+   "evidence": [
+    {
+     "text": "ونقل في الدرر عن المزي أنه قال: هذا الحديث روي من طرق تبلغ رتبة الحسن",
+     "url": "https://shamela.ws/book/9576/599"
+    }
+   ],
+   "old": "has al-Mizzī's words there twice.",
+   "new": "has al-Mizzī's words there three times, the third from al-Suyūṭī's <i>al-Durar</i> on <a class=\"bk\" href=\"https://shamela.ws/book/9576/599\" target=\"_blank\" rel=\"noopener\">2/50</a>."
+  }
+ ],
+ "unchecked": [
+  "r4-sum2-arabic-mastery: Wikipedia, NABIC, Parliament of Religions, Berkley Center and La Nación are blocked to curl; read via WebFetch stored copies only (they confirm the note). The claims about fifteen native Arabic speakers, CAIR's director (civil engineering), the Fiqh Academy member with a computer-science doctorate and al-Sadiq al-Mahdi (Oxford PPE) have no link and were not checked.",
+  "rec-holds-caliphate: the equivalence 'p. 70 (ed. al-Dīb) = 1/55-56 in the Dār al-Daʿwa ed.' of Ghiyāth al-umam not checked (no copy of that edition reached).",
+  "es-02-arabic-mastery / es-01: al-Burhān '2/869' printed page: the archive.org copy (Pdf0881) shows ¶1484 on its leaf 825 but no printed volume/page; 2/869 not verified. ¶1491-1492 are on leaves 826-827, not on the linked leaf 825.",
+  "es-10-christians: 'weak per al-Albānī' for Abū Dāwūd no. 3041 has no link; not checked.",
+  "es-03-oversimplify: 'reported by al-Rāzī from some and defended by Ibn al-Humām' has no link; not checked.",
+  "Sulṭāniyya numbers given beside al-Bughā links (al-Bukhārī 2541, 610, 4200, 3012, 3015, 3017, 3157, 4234, 4138, 6923) were not opened in the Sulṭāniyya edition; the al-Bughā numbers and texts were confirmed. Nos. 946, 1586, 2739, 4339, 6878 were confirmed in the Sulṭāniyya.",
+  "es-05-reality: that Ibn Isḥāq names no informant for the Thaqīf/al-Lāt passage (al-Sīra 2/540) was checked only on that page, not the start of the section."
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "M-0989.r1",
+  "status": "applied",
+  "detail": "Death date changed to 201/816–17; Siyar 9/402 added to sources."
+ },
+ {
+  "id": "M-0990",
+  "status": "applied",
+  "detail": "al-Māwardī's reason quoted in full: chosen by those present, no waiting for absentees."
+ },
+ {
+  "id": "M-0992",
+  "status": "applied",
+  "detail": "Aḥmad's ʿAbdūs-creed sentence quoted with its first half (the consented caliph) beside the conqueror."
+ },
+ {
+  "id": "M-0993.r1",
+  "status": "applied",
+  "detail": "Letter's point 22 wording 'consensus from all Muslims' used in the sentence and the title (grep-checked in en_text.md)."
+ },
+ {
+  "id": "M-0994.r1",
+  "status": "conflict",
+  "detail": "Sentence replaced with the revision (al-Zuḥaylī's own opinion, 8/6172, no unanimity), but its wording 'consensus of all Muslims' conflicts with M-0993.r1's 'consensus from all Muslims' (point 22) for the same sentence; used the letter's own wording."
+ },
+ {
+  "id": "M-0995",
+  "status": "applied",
+  "detail": "al-Khallāl, al-Sunna 1/80-81 no. 10 named in the text as the earliest source, with its word order يجمع المسلمون عليه."
+ }
+]

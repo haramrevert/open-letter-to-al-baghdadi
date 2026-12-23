@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "aud-mufti-standard",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "By its own mufti standard, many signatories do not qualify",
+  "en": [
+   "a mufti is ‘someone who independently knows all the texts and arguments for legal rulings’"
+  ],
+  "ar": [
+   "وعبروا عن جملة ذلك بأن المفتي من يستقل بمعرفة أحكام الشريعة نصاً واستنباطاً"
+  ],
+  "body": "<p><b>The standard the letter quotes describes a mujtahid, and no source shows that any signatory meets it.</b> The letter never says a Muslim must follow one of the four schools (<i>iltizām madhhab muʿayyan</i>). Its demand is narrower: no fatwa without the classical method and the classical qualifications. So the right test is whether the letter keeps to the method and to the schools' relied-upon positions. On that test it fails repeatedly (see §§8 to 24).</p><p>The signatories include about a dozen current or former muftis (among them Shawqi Allam and Ali Gomaa) and senior scholars such as Bin Bayyah. They also include heads of advocacy organisations (CAIR, ISNA, ICNA), two princes (no. 10, Bola Ajibola; no. 32, Ghazi bin Muhammad), administrators and preachers.</p><p>The test binds the letter, not al-Juwaynī. The closing formula it quotes is one he reports from others (<span lang=ar dir=rtl>وعبروا عن جملة ذلك</span>, 'they summarised all this'); the list before it is his own abridgement of the Ustādh's forty qualities, and his chosen view on the same page lightens only hadith and memory (see the note on al-Juwaynī's chosen view).</p><p>The same al-Juwaynī, <a class=\"bk\" href=\"https://shamela.ws/book/7439/482\" target=\"_blank\" rel=\"noopener\"><i>al-Burhān</i> (ʿIlmiyya ed.) 2/177, no. 1173</a>, also quoted in al-Abyārī's commentary (<a class=\"bk\" href=\"https://shamela.ws/book/13791/2608\" target=\"_blank\" rel=\"noopener\">4/217</a>), holds that non-mujtahids follow the schools' imams, not individual Companions: <span lang=ar dir=rtl>أجمع المحققون على أن العوام ليس لهم أن يتعلقوا بمذاهب أعيان الصحابة، بل عليهم أن يتبعوا مذاهب الأئمة ...</span> ('the verifying scholars agree that laypeople may not attach themselves to the doctrines of individual Companions; they must follow the doctrines of the imams'). Al-Abyārī rejects this: <span lang=ar dir=rtl>هذا الذي ذكره الإمام ممنوع من حيث الجملة والتفصيل</span> ('what the Imam has said is to be rejected, in general and in detail'), so the rule is disputed. The letter makes al-Juwaynī its authority, yet argues its contested points from individual Companions and a modern author; al-Juwaynī's rule, however, is about laypeople following a Companion as their school, not about scholars citing Companions as evidence. It also tells the reader to choose 'the more merciful, i.e. the best, opinion' across schools. Best defence: the signatories write as scholars, and the rule concerns laypeople.</p><p>The sources checked for the signatories (see the note on the list of signatories) call none of the 126 a mujtahid of any grade; admirers of Bin Bayyah do use the word.</p><p>Al-Juwaynī himself ties the layman to a mujtahid. In <a class=\"bk\" href=\"https://shamela.ws/book/8323/63\" target=\"_blank\" rel=\"noopener\"><i>Ghiyāth al-umam</i> p. 66, §78</a>, in his chapter on the electors of the imam, he writes: <span lang=ar dir=rtl>على المستفتي أن لا يعول فيما يبغيه من الأحكام إلا على من يراه مجتهدا، وليس له أن يحل مسائله بكل من يتلقب باسم عالم</span> ('the one asking for a fatwa may rely, for the rulings he seeks, only on someone he considers a mujtahid; he may not put his questions to everyone who bears the title of scholar').</p>",
+  "sources": [
+   "Letter, §1 and signatory list",
+   "<a href=\"https://archive.org/details/Pdf0881/page/n826/mode/1up\">al-Juwaynī, al-Burhān 2/870 (al-Dīb ed.)</a>",
+   "<a href=\"https://shamela.ws/book/13791/2608\">al-Abyārī, al-Taḥqīq wa-l-bayān fī sharḥ al-Burhān 4/217</a>",
+   "<a href=\"https://shamela.ws/book/8323/63\">al-Juwaynī, Ghiyāth al-umam p. 66, §78 (ed. ʿAbd al-ʿAẓīm al-Dīb, 2nd ed. 1401)</a>",
+   "The note on the list of signatories",
+   "<a href=\"https://shamela.ws/book/7439/482\">al-Juwaynī, al-Burhān (Dār al-Kutub al-ʿIlmiyya) 2/177, no. 1173</a>"
+  ],
+  "report": "Audit A, §2.1; new: Burhān passage read in OpenITI",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

@@ -1,0 +1,638 @@
+[
+ {
+  "id": "K-02",
+  "target": "aud-f3-emigration",
+  "status": "applied",
+  "detail": "verdict_line -> Incomplete in both versions; severity 3 -> 2; last paragraph now credits the position to the English summary"
+ },
+ {
+  "id": "K-02",
+  "target": "aud-majority-claim",
+  "status": "already",
+  "detail": "'Emigration (no obligation, in the English)' already in place"
+ },
+ {
+  "id": "K-03",
+  "target": "late-origin-2-256",
+  "status": "applied",
+  "detail": "Title and lead rewritten as K-03.r1; al-Ṭabarī's sentence is on 5/415 (book/43/2722), not 5/414 as K-03.r1 says, so cited there; 'minority status of the reports' -> 'weakness of the dating reports'; verdict_line and severity 2 already as M-0842.r1"
+ },
+ {
+  "id": "K-03",
+  "target": "aud-f7-dating",
+  "status": "applied",
+  "detail": "'two weak reports' -> 'a minority of the reports and rest on weak chains'; added al-Ṭabarī's acceptance of the Anṣār report (5/415); the 5/414 preferred-reading sentence was already there; severity already 2, verdict line left parallel ('Disputed dating stated as fact in both versions')"
+ },
+ {
+  "id": "K-04",
+  "target": "cmp-s8d-tulaqa",
+  "status": "applied",
+  "detail": "Sentence replaced with K-04.r1 wording; cross-reference to note 115 rendered by id"
+ },
+ {
+  "id": "K-04",
+  "target": "aud-f2-amnesty",
+  "status": "applied",
+  "detail": "Added the Abū Dāwūd / ṭulaqāʾ sentence after al-Bayhaqī's «وإنما أطلقهم بالأمان الأول»; dropped the surviving 'conquest settlement on terms, not a ruling on prisoners of war' sentence as K-04.r1 directs"
+ },
+ {
+  "id": "K-04",
+  "target": "sira-mecca-amnesty",
+  "status": "applied",
+  "detail": "Added al-Bayhaqī's conditional guarantee of safety after the Abū Dāwūd heading, with a cross-reference to note 115"
+ },
+ {
+  "id": "K-05",
+  "target": "rd-ibn-qayyim-change",
+  "status": "applied",
+  "detail": "Title as K-05.r1; Iʿlām paragraph rewritten with 3/13, 3/14 (delay for an outweighing interest), 3/17 (Aḥmad «إي لعمري») and 3/18 («شبهة قوية تدرأ القطع عن المحتاج»), all read on the pages; closing sentence as K-05.r1; verdict_line kept"
+ },
+ {
+  "id": "K-05",
+  "target": "aud-p17-umar-famine",
+  "status": "applied",
+  "detail": "Added Ibn al-Qayyim's chained route (al-Jūzajānī) and Aḥmad's acceptance (Iʿlām 3/17); 'the chain is broken' qualified to 'that route is broken' (Agent 4's correction of I3726)"
+ },
+ {
+  "id": "K-06",
+  "target": "es-09-takfir",
+  "status": "applied",
+  "detail": "Added the 5/135 fatwa-rule sentence after the Ibn Nujaym 5/134 quotation; source entry now lists 5/135"
+ },
+ {
+  "id": "K-06",
+  "target": "ef-origin-intention",
+  "status": "applied",
+  "detail": "Added the 5/135 fatwa-rule sentence at the end of the Ibn Nujaym paragraph (5/135 already in its sources)"
+ },
+ {
+  "id": "K-06",
+  "target": "aud-f4-intention",
+  "status": "already",
+  "detail": "K-06.r1: no change beyond C-069.r1, which phase 1 applied"
+ },
+ {
+  "id": "K-07",
+  "target": "aud-f2-prisoners-forbidden",
+  "status": "applied",
+  "detail": "'disliked killing prisoners (9/221)' -> 'disliked (yakrah) killing prisoners (9/221), a word that in early usage can mean forbidden', with Ibn al-Qayyim's Iʿlām 1/32 link (read)"
+ },
+ {
+  "id": "K-08",
+  "target": "rd-sword-expired",
+  "status": "applied",
+  "detail": "Added Muslim no. 1922 as the sound text (read on the page). The al-Haythamī sentence is moot: the note no longer quotes «والجهاد ماض إلى يوم القيامة», and 'works against its claim' is no longer there"
+ },
+ {
+  "id": "K-08",
+  "target": "NEW-unflagged-weak-reports",
+  "status": "already",
+  "detail": "Title already 'Disputed reports cited without comment'; al-Haythamī's and al-Būṣīrī's favourable gradings already given"
+ },
+ {
+  "id": "K-08",
+  "target": "rd-knowledge-grading",
+  "status": "already",
+  "detail": "al-ʿIrāqī «قد صحح بعض الأئمة بعض طرقه» and Ibn Ḥajar «وهو حسن» (Kashf 2/49) already in the note"
+ },
+ {
+  "id": "K-08",
+  "target": "rd-hudud-doubts",
+  "status": "already",
+  "detail": "al-Ḥākim's 'sound in its chain' already in the note, with al-Dhahabī's answer"
+ },
+ {
+  "id": "K-08",
+  "target": "aud-f13c-1400-rule",
+  "status": "already",
+  "detail": "Nuʿaym already given as disputed (al-Nasāʾī's 'weak' via al-Dawlābī, Ibn ʿAdī's charge), and the chain's Ibn Lahīʿa named"
+ },
+ {
+  "id": "K-09",
+  "target": "aud-p22-refs",
+  "status": "applied",
+  "detail": "K-09's substance was already in place (151-reference count, full list of wrong references, Musnad 6/306 right); counts updated to the approved recount (M-1209/M-1222/M-1224): 137/9/5, Qurʾān 87/2 (adds Q 8:75 in fn 56), hadith and book 50/7/5; to be re-checked against the final ref_table"
+ },
+ {
+  "id": "K-10",
+  "target": "sig-ranking-overview",
+  "status": "applied",
+  "detail": "115 -> 114 identified, 42 -> 41 score 0-2, 11 -> 12 unidentified; 'Among the 41' kept (Bakkay Marzouq unranked, K-10.r1)"
+ },
+ {
+  "id": "K-11",
+  "target": "aud-f1-ibn-taymiyya",
+  "status": "applied",
+  "detail": "'attributed to him' and '(attrib.)' in Sources were already there; added Ibn Bāz (modern): a treatise forged in his name, Majmūʿ 3/196 (read)"
+ },
+ {
+  "id": "K-11",
+  "target": "rec-onrecord-jihad",
+  "status": "already",
+  "detail": "Already quotes Ibn Bāz 3/196 for 'after the verse of the sword, defence only' and Sulaymān b. Ḥamdān's report that the view comes from some Kufans"
+ },
+ {
+  "id": "K-12",
+  "target": "aud-f5-quietism-accurate",
+  "status": "already",
+  "detail": "The Mawsūʿa 31/227 majority sentence and al-Qurṭubī 1/271 are already quoted before the exception; C-122.r1 heading kept"
+ },
+ {
+  "id": "K-13",
+  "target": "sira-freed-all-slaves",
+  "status": "applied",
+  "detail": "Title as K-13.r1; Rayḥāna sentence as K-13.r1 with Ibn Isḥāq's words (read on al-Bidāya 5/305); al-Saʿāda edition already the only one used here"
+ },
+ {
+  "id": "K-13",
+  "target": "cmp-s12-freed-all",
+  "status": "applied",
+  "detail": "One edition of al-Bidāya (al-Saʿāda/Dār al-Fikr, the letter's) in notes 157 and 160: 8/184 -> 5/284, 8/185 -> 5/285, Rayḥāna 6/96-97 and 8/234 -> 5/305 (all read); A3 I3396 partitive wording already in place"
+ },
+ {
+  "id": "K-14",
+  "target": "cmp_glossary.json",
+  "status": "handoff",
+  "detail": "Glossary-only item (five entries); written to handoff-B.json for the phase-2A worker"
+ },
+ {
+  "id": "K-15",
+  "target": "es-18-mutilation",
+  "status": "applied",
+  "detail": "verdict_line, title and lead as K-15.r1; lead's 'Accurate' -> 'Defensible' and basis reworded to match the new verdict"
+ },
+ {
+  "id": "K-16",
+  "target": "aud-f2-single-soldier",
+  "status": "applied",
+  "detail": "Added the chain parenthesis after 'killed Abū ʿAzza at Uḥud', citing Abū Dāwūd no. 2686 with al-Arnaʾūṭ's «إسناده صحيح»"
+ },
+ {
+  "id": "K-16",
+  "target": "rd-heads-displayed",
+  "status": "already",
+  "detail": "C-327.r1 applied in phase 1 (al-Zuhrī listed under F, opinions, as a Successor's statement)"
+ },
+ {
+  "id": "K-16",
+  "target": "aud-f2-amnesty",
+  "status": "already",
+  "detail": "No change, as K-16.r1 says"
+ },
+ {
+  "id": "K-17",
+  "target": "es-09-takfir",
+  "status": "applied",
+  "detail": "Muslim no. 96 rendered 'why did you not cut open his heart, so as to know whether it said it or not?' (link 1727/238 already there)"
+ },
+ {
+  "id": "K-17",
+  "target": "cmp-accurate-renderings",
+  "status": "applied",
+  "detail": "'never' remark on «فمضت السنة» was already there; Muslim no. 96 rendering aligned with es-09-takfir ('why did you not cut open his heart')"
+ },
+ {
+  "id": "K-17",
+  "target": "late-origin-2-256",
+  "status": "applied",
+  "detail": "Ibn ʿĀshūr 3/26 rendered in the one form K-17 gives"
+ },
+ {
+  "id": "K-17",
+  "target": "cmp-s23-watan",
+  "status": "applied",
+  "detail": "Speaker: the 'the homeland is Paradise' reading now cited to al-Qārī, al-Asrār al-marfūʿa p. 181 (read), quoted by al-ʿAjlūnī, Kashf no. 1102"
+ },
+ {
+  "id": "K-18",
+  "target": "asb-2-190-omits",
+  "status": "applied",
+  "detail": "Mujāhid's «لا تقاتلوا إلا من قاتلكم» rendered in the one form 'do not fight anyone except those who fight you' ; the 'none of them makes it a ban' sentence was already replaced by C-183 in phase 1"
+ },
+ {
+  "id": "K-18",
+  "target": "cmp-s8-fitna",
+  "status": "applied",
+  "detail": "Mujāhid's «لا تقاتلوا إلا من قاتلكم» rendered in the one form 'do not fight anyone except those who fight you'"
+ },
+ {
+  "id": "K-18",
+  "target": "asb-2-193-desist",
+  "status": "applied",
+  "detail": "Mujāhid's «لا تقاتلوا إلا من قاتلكم» rendered in the one form 'do not fight anyone except those who fight you'"
+ },
+ {
+  "id": "C-183",
+  "target": "cmp-s8-fitna",
+  "status": "applied",
+  "detail": "Added after 'al-Ṭabarī 3/574': on 2:190 itself Mujāhid reads a general order to fight the unbelievers (3/562, read), with link; 3/562 added to Sources"
+ },
+ {
+  "id": "K-19",
+  "target": "es-03-oversimplify",
+  "status": "applied",
+  "detail": "'with one Ḥanafī advocate, Ibn al-Humām' -> 'reported by al-Rāzī from \"some\" and defended by the Ḥanafī Ibn al-Humām'"
+ },
+ {
+  "id": "K-20",
+  "target": "rec-onrecord-rebellion",
+  "status": "conflict",
+  "detail": "K-20.r1 and C-339.r1 both add a paragraph after the first one; merged into one: K-20.r1's text (Muslim 1855 for armed revolt only; Muslim 1838 «يقودكم بكتاب الله», see note 39) plus C-339.r1's ʿIyāḍ clause (a change to the Sharia ends the ruler's authority, see note on aud-f5-kufr-bawah). Pages read"
+ },
+ {
+  "id": "C-339",
+  "target": "rec-onrecord-rebellion",
+  "status": "applied",
+  "detail": "Leftover half applied, merged with K-20.r1 (see K-20 entry); the aud-f5-kufr-bawah half was already in place"
+ },
+ {
+  "id": "K-21",
+  "target": "cmp-s5-ghazali-cut",
+  "status": "applied",
+  "detail": "'two pages later' and 'without exception' were already gone; added 'on the same page', 'any soul' and the verses' 'except by right' as K-21 proposes"
+ },
+ {
+  "id": "K-22",
+  "target": "aud-f13c-black-banners",
+  "status": "applied",
+  "detail": "'Here it does exactly that with a weak report' -> 'Here it does the same, a fortiori, with a weak report'"
+ },
+ {
+  "id": "K-23",
+  "target": "cmp-s22-size",
+  "status": "applied",
+  "detail": "verdict_line -> 'The two versions contradict each other; which figure is right was not established'; wrong_in stays none"
+ },
+ {
+  "id": "K-24",
+  "target": "rd-q4-66-hypocrites",
+  "status": "applied",
+  "detail": "Added al-Albānī's (modern) use of Q 4:66 for love of the land as instinctive, not faith (4/17-18, read on book/36190/1582), as a new paragraph after al-Qārī's readings"
+ },
+ {
+  "id": "R1",
+  "target": "cmp-s10-saghirun",
+  "status": "already",
+  "detail": "Redline already 'from the hand [in submission], while humiliated', occurrence all (R1.r1 / M-0740.r1)"
+ },
+ {
+  "id": "R2",
+  "target": "cmp-intro-fabrication",
+  "status": "applied",
+  "detail": "Redline fix -> 'God willing, none of this falsely attributes anything to you through fabrication or misunderstanding.'"
+ },
+ {
+  "id": "R3",
+  "target": "cmp-s8-fitna",
+  "status": "conflict",
+  "detail": "R3 proposes 'fitna (unbelief or persecution; the exegetes differ)'; the approved revision C-196.r1 already set 'fitna (unbelief; Ibn ʿUmar: persecution for religion)', which gives both readings. Revision wins; kept"
+ },
+ {
+  "id": "R4",
+  "target": "cmp-s9c-deeds",
+  "status": "already",
+  "detail": "Redline fix already 'when' (M-0689)"
+ },
+ {
+  "id": "R5",
+  "target": "cmp-s13-jabr",
+  "status": "applied",
+  "detail": "Redline fix 'compelled them' -> 'compelled people, against their will,' (adds رغما عنهم)"
+ },
+ {
+  "id": "R6",
+  "target": "cmp-s11-mukadhdhib",
+  "status": "conflict",
+  "detail": "R6 proposes 'deniers and those who give the lie [to the message]'; phase 1 applied M-0754 (also approved), fix 'those who reject it as false', which meets R6's point (the two words are no longer both 'deniers') and matches the note's new Lisān glosses. Kept M-0754's fix"
+ },
+ {
+  "id": "B-5",
+  "target": "final.json (cross-references)",
+  "status": "applied",
+  "detail": "Page-note cross-references written as 'note N' (notes 14, 16, 22, 36, 49, 70) now use {{note:<id>}}, which build.py resolves to the current number, so they stay right when notes are added or moved"
+ },
+ {
+  "id": "C-066",
+  "target": "es-09-takfir",
+  "status": "applied",
+  "detail": "The 'records and rejects' wording was already gone (the minority report is now 'recorded', with the opposite view preferred by the quoted author); added the Radd al-muḥtār 4/224 reference (read) that C-066 cites"
+ },
+ {
+  "id": "C-228",
+  "target": "ef-origin-prisoners",
+  "status": "applied",
+  "detail": "Replaced 'Even the letter's one named modern authority keeps the option' with C-228's paragraph (Āthār al-ḥarb, «في رأيي», «وهذا كله بحسب الضرورة» read on Fiqh 8/5915); cited Āthār al-ḥarb by the same scan pages phase 1 used in note 107 (printed page numbers not confirmed, so not printed); added the basis sentence"
+ },
+ {
+  "id": "C-272",
+  "target": "late-origin-9-13",
+  "status": "applied",
+  "detail": "Lead: 'Joining 9:13 to 9:29 appears first in the letter' -> Riḍā's 10/151 and 10/255, and 'applying 9:13 to the People of the Book was not found before the letter'"
+ },
+ {
+  "id": "C-138",
+  "target": "es-24-emigration",
+  "status": "applied",
+  "detail": "verdict_line -> 'Wrong in the English; the Arabic summary can be read as hedged' (rec-onrecord-hijra's half was already in place)"
+ },
+ {
+  "id": "C-112",
+  "target": "es-19-evil-acts",
+  "status": "already",
+  "detail": "Already gives al-Nawawī's five readings, the first and best attested «لا يتقرب به إليك», al-Muzanī's as the second"
+ },
+ {
+  "id": "M-1004",
+  "target": "aud-f6-consensus, ef-origin-consensus, rec-onrecord-caliphate",
+  "status": "applied",
+  "detail": "Added al-Juwaynī's «فانتفى الإجماع بالإجماع» (Ghiyāth p. 70, read) with M-1004.r1's speaker note and both editions named, as in rec-holds-caliphate; in aud-f6-consensus as a follow-on to its p. 67-68 al-Juwaynī quotes"
+ },
+ {
+  "id": "C-137",
+  "target": "ef-origin-hijra",
+  "status": "applied",
+  "detail": "verdict_line as C-137.r1; basis adjusted: the Arabic summary also dates the end 'after the Prophet' (cmp-sum24-hijra half already in place)"
+ },
+ {
+  "id": "C-199",
+  "target": "ef-f-cause-harb",
+  "status": "applied",
+  "detail": "«واجب وإن لم يبدءونا» credited to al-Marghīnānī's al-Hidāya with Ibn al-Humām's explanation (Fatḥ 5/441), body and Sources"
+ },
+ {
+  "id": "M-0272",
+  "target": "aud-f5-quietism-accurate",
+  "status": "applied",
+  "detail": "Reverse cross-reference added at the end of the first paragraph: Ibn al-Athīr's naṣīḥa gloss (Lisān 2/616), with a link to note cmp-intro-nasiha"
+ },
+ {
+  "id": "C-270",
+  "target": "sira-umar-old-dhimmi",
+  "status": "already",
+  "detail": "The C-270.r1 'Symmetry' paragraph is in place (both chains weak; Ibn al-Qayyim's acceptance standard, 2/272 and 2/277)"
+ },
+ {
+  "id": "phase1-issues: M-0222",
+  "target": "es-22-caliphate",
+  "status": "applied",
+  "detail": "al-Bughā number for al-Bukhārī 7218 found and read: no. 6792 (book/735/10849, bāb al-istikhlāf); added beside 7218 in body and Sources"
+ },
+ {
+  "id": "phase1-issues: C-183",
+  "target": "cmp-s8-fitna",
+  "status": "applied",
+  "detail": "Fixed: see C-183 entry"
+ },
+ {
+  "id": "phase1-issues: M-0036",
+  "target": "aud-f1-defensive-schools",
+  "status": "already",
+  "detail": "The duplicate 9/297 quote is already resolved: the second mention reads '(9/297, quoted below)'"
+ },
+ {
+  "id": "phase1-issues: M-0994.r1",
+  "target": "ef-origin-consensus",
+  "status": "already",
+  "detail": "The letter's phrase is quoted as 'consensus from all Muslims' (point 22), matching M-0993.r1; 'consensus of all Muslims' only names the concept"
+ },
+ {
+  "id": "phase1-issues: C-374.r4",
+  "target": "rd-q4-66-hypocrites",
+  "status": "already",
+  "detail": "List F exists now and holds r4's al-Fahd, al-ʿUqla and al-Ẓawāhirī entries and the retraction paragraph"
+ },
+ {
+  "id": "phase1-issues: C-303",
+  "target": "sections_final s13",
+  "status": "skipped",
+  "detail": "Not in my files: phase 2A owns C-303 (s13); K-03 s13 wording also handed off"
+ },
+ {
+  "id": "phase1-issues: M-0663",
+  "target": "aud-p18-qiblah",
+  "status": "skipped",
+  "detail": "No Shamela page found for the Qudsī pagination; not fixable here"
+ },
+ {
+  "id": "phase1-issues: M-0583",
+  "target": "rec-onrecord-captives",
+  "status": "skipped",
+  "detail": "No fix specified; al-Manīʿ's membership still unverified on a page"
+ },
+ {
+  "id": "C-329/M-0160 (owner 21 Dec)",
+  "target": "es-19-evil-acts",
+  "status": "applied",
+  "detail": "Verdict 'Partly misapplied' in the verdict line and the lead ('Misrepresents its proof' -> 'Partly misapplied'); al-Ṭabarī's causation-and-command sentence (M-0160.r1) already in the body"
+ },
+ {
+  "id": "C-266.r1 (owner 21 Dec)",
+  "target": "rd-shirk-moot",
+  "status": "applied",
+  "detail": "verdict_line 'One-sided in both versions' -> 'Partly one-sided in both versions'; no other 'one-sided' in the note"
+ },
+ {
+  "id": "C-140/C-142 (owner 21 Dec, option a)",
+  "target": "aud-majority-claim",
+  "status": "applied",
+  "detail": "Kept 'On its central legal questions' and listed them, as in the intro section verdict; 'Emigration (no obligation, in the English)' already in place. The footnote-3 grading correction is in the intro section verdict (sections_final, already there); this note has no footnote-3 sentence"
+ },
+ {
+  "id": "C-291.r1 (owner 21 Dec)",
+  "target": "cmp-s12-sabaya",
+  "status": "already",
+  "detail": "'The English narrows the Arabic', the Lisān 14/367 sentence and severity 2 already in place; 'Wrong in the English only' kept"
+ },
+ {
+  "id": "C-072.r1 (owner 21 Dec)",
+  "target": "es-09-takfir",
+  "status": "already",
+  "detail": "Lead already says the four schools' manuals make takfīr by deliberate words and acts without proof of belief and that words in jest count, with Ibn al-ʿArabī's claim of no disagreement"
+ },
+ {
+  "id": "es-23-homeland notice (owner 21 Dec)",
+  "target": "es-23-homeland",
+  "status": "already",
+  "detail": "Dated '(corrected 19 Dec 2026)' notice kept: its verdict changed"
+ },
+ {
+  "id": "K-01.r2",
+  "target": "final.json rec-holds-caliphate",
+  "status": "applied",
+  "detail": "Replaced the 'our own reasoning' sentence: A Muslim 1853 (/1727/4737); D al-Māwardī p.29 (/22881/22), Aḥmad ʿAbdūs via Abū Yaʿlā p.23 (/22877/6), Rawḍa 10/46, Minhāj 1/530; F al-Shawkānī al-Sayl p.941 and Durar 9/5 as opinions (shādhdh per al-Māwardī); application: 2014 vacancy, conquest route binding on every Muslim while he held power, lapsed 2017-19 (Ibn al-Humām via Riḍā p.45), election route disputed (Qurashī descent a claim; falta). All quotes re-read on Shamela 21 Dec. Kaḥḥāla 4/23 not cited: no page link available."
+ },
+ {
+  "id": "MP-10",
+  "target": "final.json rec-holds-caliphate",
+  "status": "applied",
+  "detail": "al-Shawkānī al-Sayl p.941 (/7342/1027, verified) as opinion, both halves (several regional rulers; contester killed), under K-01.r2 list F after Muslim 1853."
+ },
+ {
+  "id": "MP-01",
+  "target": "final.json rd-s21-refs-accurate",
+  "status": "applied",
+  "detail": "Ibn Ḥajar Fatḥ 13/122 (/1673/7553, «قلت», own words; 13/122 not 13/121), Ibn Baṭṭāl 13/7 (/7438) and Durar 9/5 (/3055/3728) as consensus claims; tied §21 to §22; tokens to rec-holds-caliphate and aud-f6-consensus. Per the owner, the 'lawful only over the land he holds' limit was not stated. All verified on Shamela."
+ },
+ {
+  "id": "MP-02",
+  "target": "final.json rd-caliphate-obligatory",
+  "status": "applied",
+  "detail": "al-Nawawī Sharḥ Muslim 12/200 (/1711/2766, verified) given as al-Nawawī's claim of consensus; Ottoman non-Qurashī descent labelled general history without a page. Placed in the note that highlights the 1924 sentence (not aud-f6-consensus)."
+ },
+ {
+  "id": "MP-03",
+  "target": "final.json new note mp-s21-takfir-rule",
+  "status": "applied",
+  "detail": "New note, s21, context, severity 2; highlights the second half of the §21 ranking (the first half is already highlighted by aud-f5-quietism-accurate, the ranking by rd-ibn-abbas-levels). wrong_in both."
+ },
+ {
+  "id": "MP-04",
+  "target": "final.json new note mp-s22-dilemma",
+  "status": "applied",
+  "detail": "New note, s22, false, severity 2; al-Māwardī p.39 (/22881/34, both quotes verified). wrong_in both."
+ },
+ {
+  "id": "MP-05",
+  "target": "final.json new note mp-s9-zakat-war",
+  "status": "applied",
+  "detail": "New note, s9, omitted, severity 2, on the fn 31 hadith. al-Bukhārī al-Bughā 2/507 (/735/2269) verified; al-Khaṭṭābī's «أهل بغي» is on Sharḥ Muslim 1/202 (/1711/202), not 1/203. Abū Bakr's line was already quoted in aud-f4-intention; the new note adds ʿUmar's objection with the letter's own hadith. wrong_in both."
+ },
+ {
+  "id": "MP-06",
+  "target": "final.json es-13-compulsion",
+  "status": "applied",
+  "detail": "al-Khaṭṭābī via ʿAwn al-maʿbūd: the whole quote is on 7/247 (/5760/2367), not 7/246-247; verified. Placed in es-13 after its Abū Dāwūd 2682 sentence (the occasion report), labelled opinion."
+ },
+ {
+  "id": "MP-07",
+  "target": "final.json new note mp-s22-99-percent",
+  "status": "applied",
+  "detail": "New note, s22, context, severity 1, worded as an ilzām under §9c's first sentence, with both limits (the letter's conditional «ففي هذه الحالة»; if al-ʿAdnānī's declaration said non-pledgers are outside Islam, the reading is ISIS's own, still unverified). wrong_in both."
+ },
+ {
+  "id": "MP-08",
+  "target": "final.json new note mp-intro-other-media",
+  "status": "applied",
+  "detail": "New note, intro, context, severity 1. BBC footnotes and the unsourced §8 figures checked in en_text.md and ar/p23-33.txt. wrong_in both."
+ },
+ {
+  "id": "MP-09",
+  "target": "final.json es-12-slavery",
+  "status": "applied",
+  "detail": "Muslim 1668 (/1727/4274, verified), matn only (the editor's footnote not used). Placed in the §12 summary note."
+ },
+ {
+  "id": "MP-11",
+  "target": "final.json aud-f6-consensus",
+  "status": "applied",
+  "detail": "Muslim 1851 (/1727/4731) matn plus editor's identification labelled; Aḥmad's gloss via al-Khallāl 1/80-81 no. 10 (/1077/12) given as the letter's best reply. Both verified."
+ },
+ {
+  "id": "MP-12",
+  "target": "final.json cmp-s5-ghazali-cut",
+  "status": "applied",
+  "detail": "Ibn Taymiyya Majmūʿ 28/537 (/7289/14128, verified), with the following \"one of two views\" clause stated for balance. Placed with the existing human-shield note (al-Ghazālī), not es-06."
+ },
+ {
+  "id": "MP-13",
+  "target": "final.json es-07-envoys-journalists",
+  "status": "applied",
+  "detail": "Ibn Qudāma al-Mughnī 13/236 (/6910/6924, verified; the \"likewise\" follows the trader without goods, who is not believed)."
+ },
+ {
+  "id": "MP-14",
+  "target": "final.json cmp-s7-ittifaq",
+  "status": "already",
+  "detail": "Ibn Ḥazm Marātib p.114 «واختلفوا في قتلهم وفدائهم واطلاقهم» (/12446/109) is already in cmp-s7-ittifaq."
+ },
+ {
+  "id": "MP-15",
+  "target": "final.json es-06-innocent",
+  "status": "already",
+  "detail": "Ibn Ḥibbān's «أنقتلهم معهم؟ قال: نعم» and both sides (al-Zuhrī's later prohibition, Fatḥ 6/147 /1673/3341) are already in es-06-innocent (C-041.r1). Note: «مدرجة» is Ibn Ḥajar's word for Ibn Ḥibbān's added clause, not al-Zuhrī's."
+ },
+ {
+  "id": "MP-17",
+  "target": "final.json rd-s23-mecca-accurate",
+  "status": "already",
+  "detail": "al-Tirmidhī 3925 with «حسن صحيح غريب» (/1435/6426) is already in rd-s23-mecca-accurate."
+ },
+ {
+  "id": "MP-16",
+  "target": "final.json sira-mecca-amnesty",
+  "status": "applied",
+  "detail": "The reasons and the C-236.r1 labelling (Ibn Isḥāq without a chain; only Ibn Abī Sarḥ's apostasy chained, Abū Dāwūd 4358) were already there; added the two quotes «فارتد مشركا» (2/409, /23833/1146) and «ثم ارتد مشركا» (2/410, /1147), verified."
+ },
+ {
+  "id": "MP-18",
+  "target": "final.json rd-women-rib",
+  "status": "applied",
+  "detail": "al-Nawawī Sharḥ Muslim 10/57 (/1711/2170, verified), his own words."
+ },
+ {
+  "id": "K-09",
+  "target": "ref_table recheck",
+  "status": "already",
+  "detail": "Re-counted ref_table.json on the mount after phase 2A: 151 rows, 137 ok / 9 wrong / 5 unchecked; Qurʾān 89 (87 ok, 2 wrong: Anbiyāʾ 22:107 and Q 8:75 fn 56); hadith and book 62 (50/7/5). aud-p22-refs counts match."
+ },
+ {
+  "id": "K-01.r2",
+  "target": "Death of Jahiliyya assessment point 5",
+  "status": "skipped",
+  "detail": "That assessment is not in source/ (not in extras.json or any file of either worker); outside this package. Appendix and rec3 were done by phase 2A (its log)."
+ },
+ {
+  "id": "BUILD",
+  "target": "build.py",
+  "status": "applied",
+  "detail": "python3 build.py on the mount: 235 notes, 0 unmatched spans, 0 unknown note references, 0 escaped <a> in Sources, note numbers in page order (0 breaks)."
+ },
+ {
+  "id": "B-1",
+  "target": "build.py",
+  "status": "applied",
+  "detail": "New render_src(): Sources entries render <a href> as <a class=\"bk\" target=\"_blank\" rel=\"noopener\">, escape all other text and link bare URLs; render_note uses it instead of html.escape. 0 escaped links in the built page."
+ },
+ {
+  "id": "B-5",
+  "target": "build.py (note order)",
+  "status": "applied",
+  "detail": "Each note is shown in the section of the hit that fixes its number (n[\"home\"]); numbers now run in page order (breaks at notes 7, 40 and 205 before; 0 after)."
+ },
+ {
+  "id": "B-2",
+  "target": "final.json",
+  "status": "already",
+  "detail": "No \"corrected 20 Dec\" notices remain in notes."
+ },
+ {
+  "id": "B-3",
+  "target": "final.json",
+  "status": "already",
+  "detail": "No unrendered {AR( placeholders remain."
+ },
+ {
+  "id": "B-4",
+  "target": "final.json",
+  "status": "already",
+  "detail": "No Shamela home-page or page-range links in notes."
+ },
+ {
+  "id": "B-6",
+  "target": "final.json",
+  "status": "already",
+  "detail": "No Shamela home-page or range links in any of my files."
+ },
+ {
+  "id": "phase1-issues: M-0419",
+  "target": "final.json",
+  "status": "skipped",
+  "detail": "News host needed for the fix is blocked by the proxy (403); no Shamela page; not fixable here."
+ },
+ {
+  "id": "phase1-issues: M-0030",
+  "target": "final.json",
+  "status": "skipped",
+  "detail": "News host needed for the fix is blocked by the proxy (403); no Shamela page; not fixable here."
+ }
+]

@@ -1,0 +1,103 @@
+{
+ "note": {
+  "id": "cmp-s5-ghazali-cut",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s5",
+  "title": "Al-Ghazali cut before his human-shield example",
+  "en": [
+   "even if there is no specific origin for them",
+   "Al-Ghazali, Al-Mustasfa fi Usul Al-Fiqh, (Vol. 1, p. 420)."
+  ],
+  "ar": [
+   "وإن لم يشهد له أصل معين"
+  ],
+  "body": "<p><b>The letter stops one clause before al-Ghazālī's example, which is a licence to kill innocent Muslims.</b> The passage continues: <span lang=ar dir=rtl>ومثاله إن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا</span> ('its example: if the unbelievers shield themselves with a group of Muslim captives, and if we hold back they will overrun us, conquer the abode of Islam and kill all the Muslims; and if we shoot the shield we kill an inviolable Muslim who has committed no sin'). He concludes that 'preserving all the Muslims is closer to the law's purpose', then restricts the licence to a necessity that is <span lang=ar dir=rtl>ضرورة قطعية كلية</span> (certain and affecting all Muslims), and refuses it for a single fortress.</p><p>The letter uses the principle for 'practical jurisprudence', and two pages later (§6) declares the killing of innocents forbidden without exception. It forbids quoting 'part of a verse ... without looking at everything' (§1), then quotes one line of al-Ghazālī, the line that opens the classical case for killing innocent Muslims in war, without the example or the conditions.</p><p>Two things go in the letter's favour. The sentence just before its quotation lets a need-level interest reach ijtihād too, when it <span lang=ar dir=rtl>يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد</span> ('is treated like a case of necessity, so it is not far-fetched that a mujtahid's ijtihād should lead to it'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\">1/420</a>. And the letter's use, postponing obligations until they can be met, rests on capacity, which the texts themselves make a condition of obligation. Al-Ghazālī also records the shield case itself as disputed: <span lang=ar dir=rtl>وهل يرجح الكلي على الجزئي في مسألة الترس؟ فيه خلاف</span> ('is the universal preferred over the particular in the question of the shield? There is disagreement on it'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/177\" target=\"_blank\" rel=\"noopener\">1/430</a>.</p>",
+  "sources": [
+   "al-Ghazālī, al-Mustaṣfā, al-aṣl al-rābiʿ (al-istiṣlāḥ), p. 175, single-volume ed. (shamela.ws/book/5459/173, /174); 1/420 in the edition the letter cites (OpenITI 0505Ghazali.Mustasfa.ShamAY0034180)"
+  ],
+  "report": "Comparison §5.1; Audit A, Finding 12",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic stops at the same point (وإن لم يشهد له أصل معين).",
+  "verdict_line": "Cut in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-169",
+   "approved_version": "C-169.r1",
+   "apply_text": "Change only the sentence: 'The letter stops one clause before al-Ghazali's example, which allows killing innocent Muslim captives used as a shield when otherwise the whole Muslim community is certain to be destroyed (a necessity that is «ضرورية قطعية كلية»; he refuses it for a single fortress).' Keep the category and the severity.",
+   "original_proposal": "**C-169** · severity 2 · application · note 78 (cmp-s5-ghazali-cut), first sentence and category  \n*Items: I1722, I1724*\n\n- **Problem:** The cut is real: «ومثاله» follows the quoted clause directly (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173). But al-Ghazālī voices the conclusion as «فيجوز أن يقول قائل» ('a speaker may say'), accepts it only for a necessity that is «ضرورة قطعية كلية», refuses it for a single fortress (p. 176, https://shamela.ws/book/5459/174), and records the case as disputed. 'A licence to kill innocent Muslims', said before the conditions, overstates. The quoted words are accurate, so the fault is omission, not misquotation.\n- **Now:** The letter stops one clause before al-Ghazālī's example, which is a licence to kill innocent Muslims.\n- **Proposed:** The letter stops one clause before al-Ghazālī's example, which allows killing innocent Muslim captives used as a shield when otherwise the whole Muslim community is certain to be destroyed. Change category 'misquote' to 'omitted', severity 3 to 2.",
+   "evidence": [
+    {
+     "text": "al-Mustasfa p. 175: «وإن لم يشهد له أصل معين، ومثاله: أن الكفار إذا تترسوا بجماعة من أسارى المسلمين»",
+     "url": "https://shamela.ws/book/5459/173"
+    },
+    {
+     "text": "p. 176: «فيجوز أن يقول قائل ... وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية، وليس في معناها ما لو تترس الكفار في قلعة»",
+     "url": "https://shamela.ws/book/5459/174"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-170",
+   "approved_version": "C-170",
+   "apply_text": "· severity 2 · consistency · note 78 (cmp-s5-ghazali-cut), second paragraph  \n*Items: I1729*\n\n- **Problem:** §6 follows §5 directly on the same page (EN p10; AR p01-11 lines 58-60), not 'two pages later'. The letter does not say 'without exception': §6 quotes Q 17:33 'except with due cause' and Q 6:151 'except rightfully'; its summary says 'It is forbidden in Islam to kill the innocent'. The tension with al-Ghazālī's shield case is real, but it must be stated against the letter's actual words.\n- **Now:** and two pages later (§6) declares the killing of innocents forbidden without exception.\n- **Proposed:** and in the very next section (§6) and its summary declares that killing the innocent is forbidden.",
+   "original_proposal": "**C-170** · severity 2 · consistency · note 78 (cmp-s5-ghazali-cut), second paragraph  \n*Items: I1729*\n\n- **Problem:** §6 follows §5 directly on the same page (EN p10; AR p01-11 lines 58-60), not 'two pages later'. The letter does not say 'without exception': §6 quotes Q 17:33 'except with due cause' and Q 6:151 'except rightfully'; its summary says 'It is forbidden in Islam to kill the innocent'. The tension with al-Ghazālī's shield case is real, but it must be stated against the letter's actual words.\n- **Now:** and two pages later (§6) declares the killing of innocents forbidden without exception.\n- **Proposed:** and in the very next section (§6) and its summary declares that killing the innocent is forbidden.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-171",
+   "approved_version": "C-171",
+   "apply_text": "· severity 2 · application · note 78 (cmp-s5-ghazali-cut), third paragraph  \n*Items: I1733*\n\n- **Problem:** The sentence's main clause is restrictive: «الواقع في الرتبتين الأخيرتين لا يجوز الحكم بمجرده إن لم يعتضد بشهادة أصل إلا أنه يجري مجرى وضع الضرورات» ('what falls in the last two ranks may not ground a ruling by itself without a supporting principle, unless it functions like a necessity'), al-Mustaṣfā p. 175 (https://shamela.ws/book/5459/173). It covers both lower ranks (needs and embellishments), not 'a need-level interest', and the note quotes only the exception as a permission. The citation mixes '1/420' with a link to p. 175 of the single-volume edition.\n- **Now:** The sentence just before its quotation lets a need-level interest reach ijtihād too, when it يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد ('is treated like a case of necessity, so it is not far-fetched that a mujtahid's ijtihād should lead to it'), 1/420.\n- **Proposed:** The sentence just before its quotation forbids ruling on an interest of the two lower ranks alone, without a supporting principle, unless it يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد ('functions like a case of necessity, in which case it is not far-fetched that a mujtahid's ijtihād should lead to it'), p. 175 (single-volume ed.; 1/420 in the letter's edition).",
+   "original_proposal": "**C-171** · severity 2 · application · note 78 (cmp-s5-ghazali-cut), third paragraph  \n*Items: I1733*\n\n- **Problem:** The sentence's main clause is restrictive: «الواقع في الرتبتين الأخيرتين لا يجوز الحكم بمجرده إن لم يعتضد بشهادة أصل إلا أنه يجري مجرى وضع الضرورات» ('what falls in the last two ranks may not ground a ruling by itself without a supporting principle, unless it functions like a necessity'), al-Mustaṣfā p. 175 (https://shamela.ws/book/5459/173). It covers both lower ranks (needs and embellishments), not 'a need-level interest', and the note quotes only the exception as a permission. The citation mixes '1/420' with a link to p. 175 of the single-volume edition.\n- **Now:** The sentence just before its quotation lets a need-level interest reach ijtihād too, when it يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد ('is treated like a case of necessity, so it is not far-fetched that a mujtahid's ijtihād should lead to it'), 1/420.\n- **Proposed:** The sentence just before its quotation forbids ruling on an interest of the two lower ranks alone, without a supporting principle, unless it يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد ('functions like a case of necessity, in which case it is not far-fetched that a mujtahid's ijtihād should lead to it'), p. 175 (single-volume ed.; 1/420 in the letter's edition).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0400",
+   "approved_version": "M-0400",
+   "apply_text": "Verified (page reads «أَنَّ» for «إن»); no link at the quote.",
+   "original_proposal": "**M-0400** (I1725, link): Verified (page reads «أَنَّ» for «إن»); no link at the quote.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0401",
+   "approved_version": "M-0401",
+   "apply_text": "Voiced as «فَيَجُوزُ أَنْ يَقُولَ قَائِلٌ» and then adopted under conditions (p. 176, https://shamela.ws/book/5459/174).",
+   "original_proposal": "**M-0401** (I1727, speaker): Voiced as «فَيَجُوزُ أَنْ يَقُولَ قَائِلٌ» and then adopted under conditions (p. 176, https://shamela.ws/book/5459/174).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0402",
+   "approved_version": "M-0402.r1",
+   "apply_text": "'... the line that opens al-Ghazālī's case for shooting through Muslim captives used as a shield, a case he himself records as disputed ...'",
+   "original_proposal": "**M-0402** (I1731, application): 'The line that opens the classical case for killing innocent Muslims in war': the shield case is one disputed case (p. 179 «فيه خلاف»), not 'the classical case'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0403",
+   "approved_version": "M-0403",
+   "apply_text": "On p. 179 of the single-volume ed. (https://shamela.ws/book/5459/177); '1/430' is the letter's edition, not checked.",
+   "original_proposal": "**M-0403** (I1735, link): On p. 179 of the single-volume ed. (https://shamela.ws/book/5459/177); '1/430' is the letter's edition, not checked.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0404",
+   "approved_version": "M-0404",
+   "apply_text": "Add p. 179 used in the body.",
+   "original_proposal": "**M-0404** (I1736, link): Add p. 179 used in the body.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "aud-f9c-maliki-only",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s11",
+  "title": "A split jizya rule offered as the Sharia",
+  "en": [
+   "Even if you doubt that they are People of the Scripture",
+   "This is also the Maliki position, for Imam Malik’s opinion was that jizyah is levied on all idol worshippers and unbelievers"
+  ],
+  "ar": [
+   "فإنه رأى أن الجزية تؤخذ من جميع أجناس الشرك والجحد",
+   "إلا المرتد"
+  ],
+  "body": "<p><b>The fallback is the view of two schools, the Mālikī named and the Ḥanafī. The letter omits that the Shāfiʿī school and the main Ḥanbalī position accept only Islam from idol-worshippers.</b> Ibn Qudāma: <span lang=ar dir=rtl>فلا تقبل منهم الجزية، ولا يقبل منهم سوى الإسلام. هذا ظاهر المذهب وهو مذهب الشافعي</span> ('jizya is not accepted from them, and nothing but Islam is accepted from them. This is the apparent position of the [Ḥanbalī] school, and it is the school of al-Shāfiʿī'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4126\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/212</a>.</p><p>The same page records that a report from Aḥmad, and Abū Ḥanīfa's school, accept jizya from all unbelievers except Arab idol-worshippers. It also records that Mālik accepts it from all except the unbelievers of Quraysh. That is the Mālikī relied-upon view, not only Ibn Qudāma's report of it: Khalīl's <i>Mukhtaṣar</i>, with al-Dardīr's gloss 'even a Qurashī' (which al-Dasūqī calls the preferred view, against Ibn Rushd's route), gives jizya to <span lang=ar dir=rtl>(إذن الإمام لكافر) ، ولو قرشيا (صح سباؤه)</span> ('any unbeliever, even a Qurashī, whose capture is valid'), <a class=\"bk\" href=\"https://shamela.ws/book/21604/751\" target=\"_blank\" rel=\"noopener\">al-Dasūqī 2/201</a>. The Ḥanafī al-Sarakhsī accepts it from <span lang=ar dir=rtl>عبدة الأوثان من العجم</span> ('non-Arab idol-worshippers'), <a class=\"bk\" href=\"https://shamela.ws/book/5423/2012\" target=\"_blank\" rel=\"noopener\"><i>al-Mabsūṭ</i> 10/7</a>. So two schools accept jizya from non-Arab non-scriptuaries such as the Kurdish Yazidis, and two refuse: <span lang=ar dir=rtl>فلا يقرون بالجزية، سواء فيهم العربي والعجمي</span> ('they are not allowed to remain [in their religion] by paying jizya, whether Arab or non-Arab'), al-Shirbīnī, <a class=\"bk\" href=\"https://shamela.ws/book/11444/2791\" target=\"_blank\" rel=\"noopener\"><i>Mughnī al-muḥtāj</i> 6/63</a>. So the picture is split, not settled. The letter's own al-Qurṭubī quotation ends 'except for apostates', an exception it never discusses.</p><p><b>The quotation itself is accurate</b> (<a class=\"bk\" href=\"https://shamela.ws/book/20855/3052\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 8/110</a>). The same passage continues where the letter stops: <span lang=ar dir=rtl>وأما عبدة الأوثان من العرب فلم يستن الله فيهم جزية، ولا يبقى على الأرض منهم أحد، وإنما لهم القتال أو الإسلام</span> (\"as for the idol-worshippers of the Arabs, God laid down no jizya for them, none of them is to remain on earth, and for them there is only fighting or Islam\"), from Ibn al-Qāsim, Ashhab and Saḥnūn. The next sentence reads «<span lang=ar dir=rtl>ويوجد لابن القاسم: أن الجزية تؤخذ منهم، كما يقول مالك</span>» ('and it is found from Ibn al-Qāsim that jizya is taken from them, as Mālik says'), so Ibn al-Qāsim is also reported with Mālik's wider view. Just before it al-Qurṭubī gives al-Shāfiʿī's view that jizya is accepted only from the People of the Book, and from the Majūs by Sunna, and he ascribes that narrow view to «<span lang=ar dir=rtl>أبي حنيفة وأصحابه</span>» ('Abū Ḥanīfa and his companions'), a report that conflicts with al-Sarakhsī's Ḥanafī position cited above.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/8463/4126\">Ibn Qudāma, al-Mughnī 9/212</a>",
+   "<a href=\"https://shamela.ws/book/20855/3052\">al-Qurṭubī, al-Jāmiʿ 8/110 (quoted in letter fn. 44)</a>",
+   "<a href=\"https://shamela.ws/book/21604/751\">al-Dardīr/al-Dasūqī, al-Sharḥ al-kabīr with Ḥāshiya 2/201</a>",
+   "<a href=\"https://shamela.ws/book/5423/2012\">al-Sarakhsī, al-Mabsūṭ 10/7</a>",
+   "<a href=\"https://shamela.ws/book/11444/2791\">al-Shirbīnī, Mughnī al-muḥtāj 6/63</a>"
+  ],
+  "report": "Audit A, Finding 9(c)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same Mālikī fallback and the same unexplained إلا المرتد.",
+  "verdict_line": "A disputed rule offered as the Sharia in both versions",
+  "redline": []
+ }
+}

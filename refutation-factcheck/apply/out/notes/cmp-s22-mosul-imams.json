@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "cmp-s22-mosul-imams",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s22",
+  "title": "English adds that ISIS killed the imams of Mosul",
+  "en": [
+   "when the Sunni imams of Mosul did not pledge allegiance to you and you killed them"
+  ],
+  "ar": [
+   "وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم"
+  ],
+  "body": "<p>The English makes a charge the Arabic does not. The Arabic sentence, checked on the page image, ends with the imams' refusal: <span lang=ar dir=rtl>وظهرت بداية هذه الفتنة لأئمة الموصل السنيين الذين لم يبايعوكم</span> (\"the beginning of this discord showed itself in the case of the Sunni imams of Mosul who did not pledge allegiance to you\"). The English adds \"and you killed them\". The Arabic implies that something befell them, but it does not say they were killed.</p>",
+  "sources": [
+   "Letter §22 (AR p. 25, page image checked)"
+  ],
+  "report": "Audit Part B, Part 1 (§22)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The Arabic ends with the imams' refusal (الذين لم يبايعوكم); the English adds 'and you killed them'. The added charge is not shown false (killings of Mosul clerics were reported in 2014), so neither text is marked wrong.",
+  "verdict_line": "English adds a charge the Arabic does not make",
+  "redline": []
+ }
+}

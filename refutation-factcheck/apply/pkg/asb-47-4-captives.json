@@ -1,0 +1,109 @@
+{
+ "note": {
+  "id": "asb-47-4-captives",
+  "cat": "asbab",
+  "severity": 3,
+  "section": "s8",
+  "title": "47:4 as 'the Divine Decree': abrogation dispute and 8:67 omitted",
+  "en": [
+   "The Divine Decree regarding captives and prisoners of war is in God’s ﷻ words"
+  ],
+  "ar": [
+   "والحكم الإلهي فيهم هو قوله تعالى"
+  ],
+  "body": "<p><b>The tafsīr of 47:4 does not make \"grace or ransom\" the whole rule, and the occasion of 8:67 rebukes Mohammed for ransoming the Badr captives instead of killing them.</b></p><p><b>Abrogation.</b> Ibn Jurayj and al-Suddī: <span lang=ar dir=rtl>نسخها (فاقتلوا المشركين حيث وجدتموهم</span> (\"9:5 abrogated it\"); Qatāda: by 8:57; Ibn ʿAbbās (ʿAwfī chain) and al-Ḍaḥḥāk likewise (<a class=\"bk\" href=\"https://shamela.ws/book/43/12789\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 22/154</a>). al-Ṭabarī keeps the verse in force but adds killing to the ruler's options, citing precedent: <span lang=ar dir=rtl>وقتل بني قريظة، وقد نزلوا على حكم سعد، وصاروا في يده سلما، وهو على فدائهم، والمن عليهم قادر</span> (\"and he killed Banū Qurayẓa, who had surrendered to Saʿd's judgment and come into his hand in peace, while he was able to ransom them or free them by grace\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/12791\" target=\"_blank\" rel=\"noopener\">22/156</a>.</p><p><b>8:67, occasion.</b> Mohammed ransomed the Badr captives against ʿUmar's advice to kill them, and the verse came down (<a class=\"bk\" href=\"https://shamela.ws/book/11314/236\" target=\"_blank\" rel=\"noopener\">al-Wāḥidī 1/239</a>). al-Ṭabarī: God told him <span lang=ar dir=rtl>أن قتل المشركين الذين أسرهم صلى الله عليه وسلم يوم بدر ثم فادى بهم، كان أولى بالصواب من أخذ الفدية منهم وإطلاقهم</span> (\"that killing the polytheists he captured at Badr and then ransomed would have been more right than taking ransom and setting them free\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/7629\" target=\"_blank\" rel=\"noopener\">14/58-59</a>.</p><p><b>In fairness:</b> Ibn ʿUmar (<span lang=ar dir=rtl>ليس بهذا أمرنا</span>, \"this is not what we were commanded\"), ʿAṭāʾ and al-Ḥasan opposed killing captives (<a class=\"bk\" href=\"https://shamela.ws/book/43/12790\" target=\"_blank\" rel=\"noopener\">22/155-156</a>). The letter presents that minority view as the only rule.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 22/154-156 (on 47:4), 14/58-59 (on 8:67) (shamela.ws/book/43)",
+   "al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/239 (shamela.ws/book/11314)",
+   "(<a href=\"https://shamela.ws/book/43/12789\">al-Ṭabarī 22/154 | 14/58</a>, <a href=\"https://shamela.ws/book/43/7629\">p. 2</a>)",
+   "(<a href=\"https://shamela.ws/book/11314/236\">al-Wāḥidī, Asbāb p. 239</a>)"
+  ],
+  "report": "Asbab findings, strongest finding 5; asbab-warfare §8",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Same one-sided reading of 47:4 in both versions",
+  "basis": "The Arabic calls 47:4 the decree in the same words (والحكم الإلهي فيهم هو قوله تعالى) and omits the same dispute.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-235",
+   "approved_version": "C-235.r1",
+   "apply_text": "The same page of al-Ṭabarī also reports Ibn ʿAbbās: 8:67 was for Badr, when the Muslims were few; 47:4 came later and gave the choice (14/59). So 8:67 alone does not show the rule; the precedents do. In fairness: Ibn ʿUmar refused to kill a captive (ليس بهذا أمرنا, \"this is not what we were commanded\"), ʿAṭāʾ disliked it, and al-Ḥasan allowed it only in war to frighten the enemy (22/155-156). The letter states \"killing prisoners is forbidden in Islamic Law\" with an exception only for \"war criminals\". Ibn Qudāma leaves killing among the ruler's options for the Ḥanbalīs, with al-Shāfiʿī, al-Awzāʿī, Abū Thawr and Mālik, and reports only a dislike of it from al-Ḥasan, ʿAṭāʾ and Saʿīd ibn Jubayr (كراهة قتل الأسرى, al-Mughnī 9/221); the Ḥanafī manual allows killing or enslaving (al-Qudūrī p. 232). Add sources: al-Ṭabarī 14/59 (shamela.ws/book/43/7630); al-Mughnī 9/221 (shamela.ws/book/8463/4135).",
+   "original_proposal": "**C-235** · severity 2 · application · note 114 (asb-47-4-captives)  \n*Items: I2575, I2580, I2587, I2588*\n\n- **Problem:** The note uses 8:67 against 47:4, but the next page of al-Ṭabarī reports Ibn ʿAbbās: 8:67 was for Badr «والمسلمون يومئذ قليل، فلما كثروا واشتد سلطانهم، أنزل الله ... بعد هذا في الأسارى: فإما منا بعد وإما فداء، فجعل الله النبي والمؤمنين في أمر الأسارى بالخيار» (14/59, https://shamela.ws/book/43/7630). The note also flattens the early view: ʿAṭāʾ 'disliked' it («كان يكره قتل المشرك صبرا») and al-Ḥasan allowed it in war (22/156, https://shamela.ws/book/43/12791). 'Minority' is not on al-Ṭabarī's page; it is supported by al-Mughnī 9/221 (https://shamela.ws/book/8463/4135): «وحكي عن الحسن وعطاء وسعيد بن جبير كراهة قتل الأسرى». And the letter does not hold the absolute ban: it allows executing 'war criminals'. Severity 3 lowered to 2 for the overstatement; the core point (killing is among the classical options) stands.\n- **Now:** In fairness: Ibn ʿUmar (ليس بهذا أمرنا, \"this is not what we were commanded\"), ʿAṭāʾ and al-Ḥasan opposed killing captives (22/155-156). The letter presents that minority view as the only rule.\n- **Proposed:** The same page of al-Ṭabarī also reports Ibn ʿAbbās: 8:67 was for Badr, when the Muslims were few; 47:4 came later and gave the choice (14/59). So 8:67 alone does not show the rule; the precedents do. In fairness: Ibn ʿUmar opposed killing captives (ليس بهذا أمرنا, \"this is not what we were commanded\"), ʿAṭāʾ disliked it, and al-Ḥasan allowed it only in war to frighten the enemy (22/155-156). The letter states \"killing prisoners is forbidden in Islamic Law\" with an exception only for \"war criminals\"; the four schools leave killing among the ruler's options (al-Mughnī 9/221), and the ban is reported only as the dislike of al-Ḥasan, ʿAṭāʾ and Saʿīd ibn Jubayr (كراهة قتل الأسرى, 9/221). Add sources: al-Ṭabarī 14/59 (shamela.ws/book/43/7630); al-Mughnī 9/221 (shamela.ws/book/8463/4135).",
+   "evidence": [
+    {
+     "text": "al-Ṭabarī 14/59: «وذلك يوم بدر والمسلمون يومئذ قليل، فلما كثروا ... فجعل الله النبي والمؤمنين في أمر الأسارى بالخيار»",
+     "url": "https://shamela.ws/book/43/7630"
+    },
+    {
+     "text": "al-Ṭabarī 22/156: «عن عطاء أنه كان يكره قتل المشرك صبرا ... عن الحسن، قال: لا تقتل الأسارى إلا في الحرب يهيب بهم العدو»",
+     "url": "https://shamela.ws/book/43/12791"
+    },
+    {
+     "text": "al-Mughnī 9/221: «فيتخير الإمام فيهم بين أربعة أشياء؛ القتل ... وبما ذكرنا في أهل الكتاب قال الأوزاعي، والشافعي، وأبو ثور. وعن مالك كمذهبنا ... وحكي عن الحسن، وعطاء، وسعيد بن جبير، كراهة قتل الأسرى»",
+     "url": "https://shamela.ws/book/8463/4135"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0611",
+   "approved_version": "M-0611",
+   "apply_text": "Ibn ʿAbbās (ʿAwfī chain) and al-Ḍaḥḥāk are on 22/155 (https://shamela.ws/book/43/12790), not 22/154; their abrogating verse is 9:5 (فإذا انسلخ الأشهر الحرم), not 8:57 as 'likewise' after Qatāda implies. Printed Arabic opens a parenthesis it never closes.",
+   "original_proposal": "**M-0611** (I2582, link): Ibn ʿAbbās (ʿAwfī chain) and al-Ḍaḥḥāk are on 22/155 (https://shamela.ws/book/43/12790), not 22/154; their abrogating verse is 9:5 (فإذا انسلخ الأشهر الحرم), not 8:57 as 'likewise' after Qatāda implies. Printed Arabic opens a parenthesis it never closes.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0612",
+   "approved_version": "M-0612",
+   "apply_text": "وصاروا في يده سلما: سَلَم/سِلْم here is 'having surrendered' (taken without fighting), not 'in peace'. Speaker correct: al-Ṭabarī's own tarjīḥ (22/156 https://shamela.ws/book/43/12791). Note could also say al-Ṭabarī explicitly rejects abrogation (والصواب من القول عندنا في ذلك أن هذه الآية محكمة غير منسوخة), which it implies with 'keeps the verse in force'.",
+   "original_proposal": "**M-0612** (I2583, translation): وصاروا في يده سلما: سَلَم/سِلْم here is 'having surrendered' (taken without fighting), not 'in peace'. Speaker correct: al-Ṭabarī's own tarjīḥ (22/156 https://shamela.ws/book/43/12791). Note could also say al-Ṭabarī explicitly rejects abrogation (والصواب من القول عندنا في ذلك أن هذه الآية محكمة غير منسوخة), which it implies with 'keeps the verse in force'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0613",
+   "approved_version": "M-0613",
+   "apply_text": "Quote is al-Ṭabarī's own words on 14/58 only (https://shamela.ws/book/43/7629); '14/58-59' should be 14/58. Translation accurate.",
+   "original_proposal": "**M-0613** (I2586, link): Quote is al-Ṭabarī's own words on 14/58 only (https://shamela.ws/book/43/7629); '14/58-59' should be 14/58. Translation accurate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0614",
+   "approved_version": "M-0614",
+   "apply_text": "Book-home link; '14/58-59' should be 14/58.",
+   "original_proposal": "**M-0614** (I2589, link): Book-home link; '14/58-59' should be 14/58.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0615",
+   "approved_version": "M-0615",
+   "apply_text": "Book-home link; page is https://shamela.ws/book/11314/236 (p. 239, single-volume edition, so '1/239' should be 'p. 239').",
+   "original_proposal": "**M-0615** (I2590, link): Book-home link; page is https://shamela.ws/book/11314/236 (p. 239, single-volume edition, so '1/239' should be 'p. 239').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0616",
+   "approved_version": "M-0616.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 43/7629 as '14/58' (not 'p. 2'); 43/12789 is 22/154.",
+   "original_proposal": "**M-0616** (I2591, other): Raw HTML shows as literal text in the Sources list; label 'p. 2' meaningless.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0617",
+   "approved_version": "M-0617.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Clean entry 'al-Wāḥidī, Asbāb nuzūl al-Qurʾān 1/239' gets shamela.ws/book/11314/236.",
+   "original_proposal": "**M-0617** (I2592, other): Raw HTML shown as text; duplicate of sources[2].",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

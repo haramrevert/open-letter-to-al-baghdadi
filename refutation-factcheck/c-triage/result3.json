@@ -1,0 +1,875 @@
+[
+ {
+  "id": "C-146",
+  "v": "ok",
+  "why": "Both Risala editor gradings read on the page; naming the side that agrees with the letter is fair and keeps the note's charge (favourable gradings left out).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Musnad (Risala) 9/123 no. 5114: «إسناده ضعيف على نكارة في بعض ألفاظه»",
+    "url": "https://shamela.ws/book/25794/4002"
+   },
+   {
+    "text": "9/126 no. 5115: «إسناده ضعيف، عبد الرحمن بن ثابت بن ثوبان قد سلف»",
+    "url": "https://shamela.ws/book/25794/4005"
+   }
+  ]
+ },
+ {
+  "id": "C-147",
+  "v": "ok",
+  "why": "Mechanical cross-reference to notes that grade the two reports; agrees with C-236.r1 ('you are free' is weak) and the 1400-year note (al-Fitan 573 is a saying of ʿAli).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Fitan no. 573: «حدثنا الوليد، ورشدين، عن ابن لهيعة ... عن علي»",
+    "url": "https://shamela.ws/book/13047/575"
+   }
+  ]
+ },
+ {
+  "id": "C-148",
+  "v": "ok",
+  "why": "The note's own title already says 'the cited chapter argues for a lighter standard'; the body line 'cited for the opposite of its point' overstates it. Al-Ghazali's 500 verses plus 'find the verse when needed' are on the pages.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mustasfa p. 342: «لا يشترط معرفة جميع الكتاب بل ما تتعلق به الأحكام منه وهو مقدار خمسمائة آية»",
+    "url": "https://shamela.ws/book/5459/340"
+   },
+   {
+    "text": "p. 343: «يطلب فيها الآية المحتاج إليها في وقت الحاجة»",
+    "url": "https://shamela.ws/book/5459/341"
+   }
+  ]
+ },
+ {
+  "id": "C-149",
+  "v": "ok",
+  "why": "Fair symmetry fix: 2:85 and 5:13 are also about the People of the Book; the remaining point (extension by analogy) is stated, not dropped.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-150",
+  "v": "ok",
+  "why": "Lisan 13/516 checked: «كذبا وسحرا...» belongs to the ʿidwa derivation; al-Farra' gives ʿiduna = sorcery under the ʿidha derivation.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 13/516: «من عضيت الشيء إذا فرقته ... فجعلوه كذبا وسحرا وشعرا وكهانة ... وقال الفراء: العضون في كلام العرب السحر»",
+    "url": "https://shamela.ws/book/1687/7077"
+   }
+  ]
+ },
+ {
+  "id": "C-151",
+  "v": "ok",
+  "why": "Al-Burhan 2/177 no. 1173 checked: the rule is about «العوام», and the quote is cut before «الذين سبروا ونظروا» without an ellipsis.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Burhan 2/177: «أجمع المحققون على أن العوام ليس لهم أن يتعلقوا بمذاهب أعيان الصحابة ... مذاهب الأئمة الذين سبروا ونظروا»",
+    "url": "https://shamela.ws/book/7439/482"
+   }
+  ]
+ },
+ {
+  "id": "C-152",
+  "v": "ok",
+  "why": "Ghiyath p. 66 §78 checked: «أن» present, «من» not «ما», «يتلقب» not «يتقلب»; the chapter is on the electors of the imam.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ghiyath al-umam p. 66: «على المستفتي أن لا يعول ... إلا على من يراه مجتهدا ... بكل من يتلقب باسم عالم»",
+    "url": "https://shamela.ws/book/8323/63"
+   }
+  ]
+ },
+ {
+  "id": "C-153",
+  "v": "ok",
+  "why": "al-Itqan 4/213-216 checked: the list is from «بعضهم», but al-Suyuti answers in his own voice («قلت») and says the gift-knowledge is reached by «العمل والزهد». The fifteenth science is on 4/215.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "4/216: «قلت: ولعلك تستشكل علم الموهبة ... والطريق في تحصيله ارتكاب الأسباب الموجبة له من العمل والزهد»",
+    "url": "https://shamela.ws/book/11728/1374"
+   },
+   {
+    "text": "4/215: «الخامس عشر: علم الموهبة»",
+    "url": "https://shamela.ws/book/11728/1373"
+   }
+  ]
+ },
+ {
+  "id": "C-154",
+  "v": "ok",
+  "why": "Siyar 9/26 checked: al-Nasa'i's 'weak' comes through al-Dawlabi, and Ibn ʿAdi calls al-Dawlabi suspect. Al-Fitan 573 runs through Ibn Lahiʿa and is ʿAli's saying. The fix grounds the weakness more firmly and does not soften it.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Siyar 9/26: «نعيم ضعيف. قاله أحمد بن شعيب ... ثم قال ابن عدي: ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي»",
+    "url": "https://shamela.ws/book/22669/4867"
+   },
+   {
+    "text": "al-Fitan 573",
+    "url": "https://shamela.ws/book/13047/575"
+   }
+  ]
+ },
+ {
+  "id": "C-155",
+  "v": "ok",
+  "why": "The Arabic letter has «بشكل خاص» qualifying the applying; Ibn Kathir carries the promise to later rulers and the Mahdi. 'Only partly borne out' is the accurate verdict.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn Kathir 6/72: «ثم كانت بعدهم فترة، ثم وجد منهم من شاء الله ... ومنهم المهدي»",
+    "url": "https://shamela.ws/book/23604/2520"
+   }
+  ]
+ },
+ {
+  "id": "C-156",
+  "v": "ok",
+  "why": "Ibn Kathir 6/72 checked: he counts unnamed later rulers among the twelve and names only the four and the Mahdi.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn Kathir 6/72",
+    "url": "https://shamela.ws/book/23604/2520"
+   }
+  ]
+ },
+ {
+  "id": "C-157",
+  "v": "ok",
+  "why": "Majmuʿ 35/43-44 checked: «ومنه» files 24:55 after 6:165 and the 'khala'if' verse under the general sense of succession, not directly with Abu Bakr.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "35/43: «والمراد بالخليفة أنه خلف من كان قبله من الخلق ... كما كان أبو بكر»",
+    "url": "https://shamela.ws/book/7289/16486"
+   },
+   {
+    "text": "35/44: «ثم جعلناكم خلائف في الأرض} ومنه قوله تعالى {وعد الله الذين آمنوا منكم»",
+    "url": "https://shamela.ws/book/7289/16487"
+   }
+  ]
+ },
+ {
+  "id": "C-158",
+  "v": "ok",
+  "why": "Lisan 9/83 checked: istikhlaf = putting someone in another's place; khilafa = imara is one sense of the noun. The new title matches what the lexicon and the exegesis each show.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 9/83: «واستخلف فلانا من فلان: جعله مكانه ... والخلافة: الإمارة»",
+    "url": "https://shamela.ws/book/1687/4390"
+   }
+  ]
+ },
+ {
+  "id": "C-159",
+  "v": "ok",
+  "why": "Minhaj al-sunna 5/525 checked: the sentence opens «فغالب هذه المواضع»; dropping it turns 'most' into 'all'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Minhaj 5/525: «فغالب هذه المواضع ليكون الثاني خليفة عن الأول، وإن كان الأول لم يستخلفه»",
+    "url": "https://shamela.ws/book/927/2833"
+   }
+  ]
+ },
+ {
+  "id": "C-160",
+  "v": "ok",
+  "why": "Rules 5 and 6: hakimiyya in the political sense is a modern (Mawdudi, Qutb) coinage; the letter's contrast is rule versus dwelling, which 'rulership' renders. The fix keeps the echo and marks it modern.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-161",
+  "v": "ok",
+  "why": "Checked the Arabic on the page: «العاملون بالمساعدات الخيرية» is in AR §7, and YouTube and BBC appear in AR footnotes. Only the position of the summary and the full addresses are English-only.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-162",
+  "v": "ok",
+  "why": "The phrase is al-Baghdadi's own wording quoted by the letter (AR §23 «قلتم في خطبتكم»), and Lisan 10/247 has al-Jawhari: al-ʿIraq is masculine and feminine.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 10/247: «الجوهري: العراق بلاد تذكر وتؤنث»",
+    "url": "https://shamela.ws/book/1687/4916"
+   }
+  ]
+ },
+ {
+  "id": "C-163",
+  "v": "revise",
+  "why": "Tirmidhi (Shakir) 5/199 has «هذا حديث حسن», verified. The proposal's other two claims were not verified on a page: al-Suyuti's «ت صحيح» (Jamʿ al-jawamiʿ 9/702) and al-Albani's Daʿif al-Jamiʿ no. 5737. The al-Albani grading is shown on the Tirmidhi page itself.",
+  "fix": "is graded hasan by al-Tirmidhi himself in the Shakir edition (5/199; some copies read hasan sahih) and daʿif by al-Albani (his grading as printed with the Shamela text). | Sources: al-Tirmidhi no. 2950, Shakir ed. 5/199, «هذا حديث حسن», with al-Albani's «ضعيف» (shamela.ws/book/1435/5031)",
+  "evidence": [
+   {
+    "text": "Tirmidhi 5/199 no. 2950: «هذا حديث حسن» [حكم الألباني]: ضعيف",
+    "url": "https://shamela.ws/book/1435/5031"
+   }
+  ]
+ },
+ {
+  "id": "C-164",
+  "v": "ok",
+  "why": "Abu Dawud 7/265 checked: al-Arna'ut grades it «حديث حسن لغيره», and the same footnote reports al-Haythami («وهو ثقة») and al-Busiri («وصحح إسناده»). 'Disputed' is the honest label (rule 9).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Abu Dawud (al-Arna'ut) 7/265: «حديث حسن لغيره ... وقال الهيثمي ... وهو ثقة. وصحح إسناده البوصيري»",
+    "url": "https://shamela.ws/book/117359/4154"
+   }
+  ]
+ },
+ {
+  "id": "C-165",
+  "v": "revise",
+  "why": "Checked: al-Razi writes «واعلم أن هذا المذهب يرجع حاصله إلى أن الأصل في الملاذ الإباحة وفي الآلام الحرمة وقد تقدم الكلام فيه» (6/159-160), and holds that rule himself at 6/97. But he rejects two things, the argument 'lighter = smaller amount' and the opposite rule 'take the heavier', not only the latter. Fix the wording.",
+  "fix": "The letter presents a disputed usul view as settled method, without saying that it is disputed. (After 'al-Mahsul 6/159.' add:) Al-Razi does not reject the view itself: he traces it to the rule that pleasures are by default permitted and pains forbidden («يرجع حاصله إلى أن الأصل في الملاذ الإباحة وفي الآلام الحرمة», 6/159-160), a rule he argues for himself (6/97). He rejects only one of its arguments, that the lighter is the smaller amount, and the opposite rule of taking the heavier view. Add sources: al-Razi, al-Mahsul 6/97, 6/159-160 (shamela.ws/book/2022/2090, /2152, /2153).",
+  "evidence": [
+   {
+    "text": "al-Mahsul 6/159: «واعلم أن هذا المذهب يرجع حاصله إلى أن الأصل في الملاذ»",
+    "url": "https://shamela.ws/book/2022/2152"
+   },
+   {
+    "text": "6/160: «الإباحة وفي الآلام الحرمة ... فأما قوله الأخذ بالأخف أخذ بالأقل قلنا هذا ضعيف ... وهذه الدلالة ضعيفة»",
+    "url": "https://shamela.ws/book/2022/2153"
+   },
+   {
+    "text": "6/97: «ونريد الآن أن نبين أن الأصل في المنافع الإذن وفي المضار المنع»",
+    "url": "https://shamela.ws/book/2022/2090"
+   }
+  ]
+ },
+ {
+  "id": "C-166",
+  "v": "ok",
+  "why": "al-Taqrir 3/351 checked: the words are in the parenthesised matn and are Ibn al-Humam's. The note drops the condition «إذا كان له إليه سبيل بأن لم يكن عمل بآخر فيه».",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "3/351: «(ولا يمنع منه مانع شرعي إذ للإنسان أن يسلك الأخف عليه إذا كان له إليه سبيل بأن لم يكن عمل بآخر فيه)»",
+    "url": "https://shamela.ws/book/21605/1000"
+   }
+  ]
+ },
+ {
+  "id": "C-167",
+  "v": "ok",
+  "why": "Lisan checked: «والعفو المعروف، والعفو الفضل» glosses ʿafahu on 15/74; the gloss for 'khudh al-ʿafw' is on 15/75, given as one view («قيل»), with Ibn al-Zubayr. That is rule 6.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 15/74",
+    "url": "https://shamela.ws/book/1687/7686"
+   },
+   {
+    "text": "Lisan 15/75: «خذ العفو ؛ قيل: العفو الفضل الذي يجيء بغير كلفة ... أمر الله نبيه أن يأخذ العفو من أخلاق الناس»",
+    "url": "https://shamela.ws/book/1687/7687"
+   }
+  ]
+ },
+ {
+  "id": "C-168",
+  "v": "revise",
+  "why": "al-Amwal no. 70 checked: the clause is there. But the same report ends with the negotiator himself saying Taghlib had lost its protection for baptising their children: «فكان داود يقول: ليس لبني تغلب ذمة، قد صبغوا في دينهم». The proposal adds the clause that helps the letter, leaves out the sentence that shows the sanction, and retitles the note 'true of ʿUmar's terms'. That would only move the one-sidedness to the other side (rule 9). Add both, and keep the verdict and title.",
+  "fix": "(After the al-Amwal no. 71 sentence add:) The same settlement, as reported by Dawud b. Kurdus, who negotiated it, reads «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم» ('that they not baptise their children, and that they not be forced into a religion other than their own'), and Dawud himself concludes «ليس لبني تغلب ذمة، قد صبغوا في دينهم» ('Banu Taghlib have no protection [dhimma]: they baptised [their children] in their religion'), al-Amwal no. 70. So the terms bar forcing the adults while making the children's Christianity cost the whole tribe its protection. (Keep: 'These are pressures, not forced conversion. They sit uneasily with ...'; keep the title.) Add source: Abu ʿUbayd, al-Amwal no. 70 (shamela.ws/book/12999/68).",
+  "evidence": [
+   {
+    "text": "al-Amwal no. 70: «على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم ... فكان داود يقول: ليس لبني تغلب ذمة، قد صبغوا في دينهم»",
+    "url": "https://shamela.ws/book/12999/68"
+   },
+   {
+    "text": "al-Amwal no. 71: «واشترط عليهم أن لا ينصروا أولادهم»",
+    "url": "https://shamela.ws/book/12999/69"
+   }
+  ]
+ },
+ {
+  "id": "C-169",
+  "v": "revise",
+  "why": "The wording fix is right. al-Ghazali accepts the shield case («وانقدح اعتبارها باعتبار ثلاثة أوصاف: أنها ضرورة قطعية كلية») and refuses it for a fortress. So 'a licence' stated before its conditions overstates. But the quotation is still cut mid-paragraph, immediately before «ومثاله», on a matter the letter rules on two sections later. 'Cut' is the page's category for exactly this, so lowering the category and the severity is not warranted.",
+  "fix": "Change only the sentence: 'The letter stops one clause before al-Ghazali's example, which allows killing innocent Muslim captives used as a shield when otherwise the whole Muslim community is certain to be destroyed (a necessity that is «ضرورية قطعية كلية»; he refuses it for a single fortress).' Keep the category and the severity.",
+  "evidence": [
+   {
+    "text": "al-Mustasfa p. 175: «وإن لم يشهد له أصل معين، ومثاله: أن الكفار إذا تترسوا بجماعة من أسارى المسلمين»",
+    "url": "https://shamela.ws/book/5459/173"
+   },
+   {
+    "text": "p. 176: «فيجوز أن يقول قائل ... وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية، وليس في معناها ما لو تترس الكفار في قلعة»",
+    "url": "https://shamela.ws/book/5459/174"
+   }
+  ]
+ },
+ {
+  "id": "C-170",
+  "v": "ok",
+  "why": "§6 quotes 17:33 'except with due cause' and 6:151 'except rightfully'. 'Without exception' is not the letter's wording, and §6 follows §5 directly.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-171",
+  "v": "ok",
+  "why": "al-Mustasfa p. 175 checked: the main clause is restrictive («لا يجوز الحكم بمجرده إن لم يعتضد بشهادة أصل») and covers both lower ranks. The edition fix is mechanical.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "p. 175: «الواقع في الرتبتين الأخيرتين لا يجوز الحكم بمجرده إن لم يعتضد بشهادة أصل إلا أنه يجري مجرى وضع الضرورات»",
+    "url": "https://shamela.ws/book/5459/173"
+   }
+  ]
+ },
+ {
+  "id": "C-172",
+  "v": "revise",
+  "why": "Checked: in the Iʿlam chapter on the change of fatwa, Ibn al-Qayyim himself gives as examples the ban on amputation on campaign (Abu Dawud) and ʿUmar's dropping of amputation in the famine year. These are athar, so the title 'excludes the hudud' is wrong. They match the letter's §16 cases. But the letter generalises the famine case to all hudud (note 177: the Arabic says «رفع الحدود»), and it leaves out his rule that the hadd itself is fixed. 'One-sided' should stay; the proposed 'Defensible: the letter's use fits' goes too far.",
+  "fix": "Title: ''Fatwas change': Ibn al-Qayyim keeps the hudud fixed, but lets their application wait on circumstances'. After the Ighatha quotation add: 'In the Iʿlam chapter on the change of fatwa he gives two hudud cases as examples: Mohammed's ban on amputation during campaigns («فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو», 'this is one of God's hudud, and he forbade carrying it out on campaign', 3/13, citing Abu Dawud) and ʿUmar's dropping of amputation in the famine year (3/17). The hadd itself does not change; what changes is when it is carried out.' Replace 'Defensible, but one-sided.' with 'Defensible for the two cases he names, which match the letter's §16 examples; one-sided in leaving out his rule that the hadd itself is fixed, and the letter widens the famine case to all hudud (note 177).' Add sources: Iʿlam (ʿIlmiyya) 3/13, 3/17 (shamela.ws/book/11496/609, /613).",
+  "evidence": [
+   {
+    "text": "Iʿlam 3/13: «المثال الثاني: أن النبي نهى أن تقطع الأيدي في الغزو رواه أبو داود، فهذا حد من حدود الله تعالى، وقد نهى عن إقامته في الغزو»",
+    "url": "https://shamela.ws/book/11496/609"
+   },
+   {
+    "text": "Iʿlam 3/17: «المثال الثالث: أن عمر بن الخطاب أسقط القطع عن السارق في عام المجاعة»",
+    "url": "https://shamela.ws/book/11496/613"
+   }
+  ]
+ },
+ {
+  "id": "C-173",
+  "v": "revise",
+  "why": "Sharh Muslim 16/139 checked. al-Nawawi's added reason is his own explanation (rule 1: opinion), not the hadith's. On the same page al-Qadi ʿIyad reports that scholars disputed whether leaving the hypocrites alone was abrogated by 9:73, «جاهد الكفار والمنافقين», and gives a third view that the pardon held only while they hid their hypocrisy: «فاذا أظهروه قتلوا». Adding only the reason that helps the letter would be one-sided, and ʿIyad's report bears on 'apparent kufr is kufr'.",
+  "fix": "The reason the hadith gives is how the killing would look. Al-Nawawi adds his own legal reason: «ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر» ('he did not kill the hypocrites for this reason, and because they professed Islam; he was commanded to judge by the outward'). On the same page al-Qadi ʿIyad reports that the scholars disagreed whether this forbearance was abrogated when Islam grew strong and «جاهد الكفار والمنافقين» (9:73) came down, and a third view that the pardon lasted only while they hid their hypocrisy: «فاذا أظهروه قتلوا» ('once they showed it, they were killed'), Sharh Sahih Muslim 16/139. Add source: al-Nawawi, Sharh Sahih Muslim 16/139 (shamela.ws/book/1711/3630).",
+  "evidence": [
+   {
+    "text": "Sharh Muslim 16/139: «ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام ... قال القاضي واختلف العلماء ... أو نسخ ذلك عند ظهور الإسلام ونزول قوله تعالى جاهد الكفار والمنافقين ... فاذا أظهروه قتلوا»",
+    "url": "https://shamela.ws/book/1711/3630"
+   }
+  ]
+ },
+ {
+  "id": "C-174",
+  "v": "ok",
+  "why": "Abu Dawud 2762 (al-Arna'ut 4/390) checked: «فإذا هم يؤمنون بمسيلمة ... فاستتابهم، غير ابن النواحة ... لولا أنك رسول لضربت عنقك، فأنت اليوم لست برسول». The restored sentence links the immunity to the execution.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Abu Dawud 2762",
+    "url": "https://shamela.ws/book/117359/2279"
+   }
+  ]
+ },
+ {
+  "id": "C-175",
+  "v": "ok",
+  "why": "al-Jamiʿ li-ʿulum al-imam Ahmad 15/116 checked: Ahmad answers «كذا الحديث». Leaving his answer out raised a doubt he did not hold.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "15/116 no. 581: «قيل له: هو في الحديث عن عبد الله بن مسعود أو من كلام أبي وائل؟ قال الإمام أحمد: كذا الحديث»",
+    "url": "https://shamela.ws/book/20868/590"
+   }
+  ]
+ },
+ {
+  "id": "C-176",
+  "v": "ok",
+  "why": "In fiqh usage «حرام بالاتفاق» claims scholarly agreement, and the sister note renders it that way. The gloss 'by agreement' next to 'contract' misleads.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-177",
+  "v": "ok",
+  "why": "Both pages checked: al-Kafawi gives the lexical sense of ijmaʿ as ittifaq, and Ibn Hazm writes «واتفقوا فيما نعلم ... ولا نقطع على انه إجماع». 'Read either way, the claim is unsupported' keeps the charge.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Kulliyyat p. 42: «الاتفاق يقال: أجمع القوم على كذا: إذا اتفقوا ... والإجماع: اتفاق جميع العلماء، والاتفاق: اتفاق معظمهم»",
+    "url": "https://shamela.ws/book/7037/28"
+   },
+   {
+    "text": "Maratib al-ijmaʿ p. 114: «واتفقوا فيما نعلم ... ولا نقطع على انه إجماع»",
+    "url": "https://shamela.ws/book/12446/109"
+   }
+  ]
+ },
+ {
+  "id": "C-178",
+  "v": "ok",
+  "why": "Mawsuʿa 37/179 checked: «إلا أن المعتمد عند الشافعية الأول». Stating that the school rejects al-Ruyani is accurate.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Mawsuʿa 37/179",
+    "url": "https://shamela.ws/book/11430/23896"
+   }
+  ]
+ },
+ {
+  "id": "C-179",
+  "v": "ok",
+  "why": "Both checked: the Mawsuʿa treats an envoy without protection 'like a captive' (kill, enslave, free or ransom), and Ibn Hazm lists the killing of Kitabi captives as disputed. This adds counter-evidence against the letter, accurately scoped to Kitabi captives.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Mawsuʿa 37/179: «ويتخير الإمام فيه بين الخصال الأربع كأسير، أي القتل، أو الاسترقاق»",
+    "url": "https://shamela.ws/book/11430/23896"
+   },
+   {
+    "text": "Maratib p. 114: «واتفقوا أن للامام أن يقسم الكتابيين من الاسرى ويخمسهم واختلفوا في قتلهم وفدائهم واطلاقهم»",
+    "url": "https://shamela.ws/book/12446/109"
+   }
+  ]
+ },
+ {
+  "id": "C-180",
+  "v": "ok",
+  "why": "The section verdict should match note 97, which sources the names to Majmuʿ 20/101-102 (checked), with the Qaʿida as a second place. It keeps 'false against their schools' manuals' and adds that the classical statement is about whom to fight. That fits the thesis that jihad al-talab is the schools' rule.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmuʿ 20/101: «فأبو حنيفة رأى أن الكفر مطلقا إنما يقاتل صاحبه لمحاربته ... وقد وافقه على ذلك مالك وأحمد في أحد قوليه ومع هذا يجوز القتل تعزيرا وسياسة»",
+    "url": "https://shamela.ws/book/7289/9925"
+   }
+  ]
+ },
+ {
+  "id": "C-181",
+  "v": "ok",
+  "why": "al-Tabari 3/561-562 checked: the first camp's reading («بقتال من قاتلهم ... والكف عمن كف عنهم، ثم نسخت ب\"براءة\"»; al-Rabiʿ: «يكف عمن كف عنه، حتى نزلت براءة») is the letter's rule as an abrogated stage. The fix removes a self-contradiction and keeps 'neither makes it a standing rule'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 3/561",
+    "url": "https://shamela.ws/book/43/1696"
+   },
+   {
+    "text": "3/562",
+    "url": "https://shamela.ws/book/43/1697"
+   }
+  ]
+ },
+ {
+  "id": "C-182",
+  "v": "revise",
+  "why": "Checked. 'Women, children and monks' is inside ʿUmar b. ʿAbd al-ʿAziz's report no. 3095, and no. 3091 adds «ومن لم ينصب لك الحرب منهم». But al-Tabari's own gloss gives his reason for sparing them, and the proposal leaves it out: «دون من لم يكن منه قتال من نسائهم وذراريهم، فإنهم أموال وخول لهم إذا غلب المقاتلون منهم فقهروا» (they become property once the fighters are beaten). That reason belongs in the note (rule 9).",
+  "fix": "al-Tabari prefers the view of ʿUmar b. ʿAbd al-ʿAziz, لا تقاتل من لا يقاتلك ('do not fight whoever does not fight you'), which ʿUmar's report explains as women, children and monks; in another report ʿUmar adds ومن لم ينصب لك الحرب منهم ('and those of them who have not set up war against you'). Al-Tabari's own gloss is their women and children, and he gives the reason: «فإنهم أموال وخول لهم إذا غلب المقاتلون منهم فقهروا» ('for they are property and chattels for [the Muslims] once their fighters are beaten and subdued'), 3/562-563.",
+  "evidence": [
+   {
+    "text": "al-Tabari 3/562 no. 3091: «إن ذلك في النساء والذرية ومن لم ينصب لك الحرب منهم»",
+    "url": "https://shamela.ws/book/43/1697"
+   },
+   {
+    "text": "3/563: «من نسائهم وذراريهم، فإنهم أموال وخول لهم إذا غلب المقاتلون منهم فقهروا ... يعني: النساء والصبيان والرهبان»",
+    "url": "https://shamela.ws/book/43/1698"
+   }
+  ]
+ },
+ {
+  "id": "C-183",
+  "v": "ok",
+  "why": "Checked: Mujahid on 2:193, «لا تقاتلوا إلا من قاتلكم» (3/574), and on 2:190, «أمروا بقتال الكفار» (3/562 no. 3092). The fix removes the inconsistency and shows that his gloss does not make a standing ban.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 3/574 no. 3127",
+    "url": "https://shamela.ws/book/43/1710"
+   },
+   {
+    "text": "3/562 no. 3092",
+    "url": "https://shamela.ws/book/43/1697"
+   }
+  ]
+ },
+ {
+  "id": "C-184",
+  "v": "revise",
+  "why": "al-Nasikh p. 107 checked: «ولا من ألقى إليكم السلم وكف يده» is in the Ibn ʿAbbas report, and the page and link fix is right. Rule 1 asks to weigh an athar by its chain. Al-Nahhas gives it «روى عنه ابن أبي طلحة», a route not heard from Ibn ʿAbbas directly, so say whose report it is. Clause-level wording: it protects the man who surrenders and holds back, not a people at peace.",
+  "fix": "al-Nahhas agrees (p. 107); the Ibn ʿAbbas report he cites (through ʿAli b. Abi Talha) also protects «ولا من ألقى إليكم السلم وكف يده» ('nor whoever offers you surrender and holds back his hand'), the nearest the tafsir comes to the letter, though it concerns the one who submits, not an enemy who has not attacked. | Sources: al-Nahhas, al-Nasikh wa-l-mansukh p. 107 (shamela.ws/book/13073/62)",
+  "evidence": [
+   {
+    "text": "al-Nasikh p. 107: «روى عنه ابن أبي طلحة ... لا تقتلوا النساء والصبيان ولا الشيخ الكبير ولا من ألقى إليكم السلم وكف يده»",
+    "url": "https://shamela.ws/book/13073/62"
+   }
+  ]
+ },
+ {
+  "id": "C-185",
+  "v": "ok",
+  "why": "Mukhtasar al-Quduri p. 231 checked. «وقتال الكفار واجب وإن لم يبدؤونا» follows directly and answers the letter's §8b; it fits the thesis that jihad al-talab is fard kifaya.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Quduri p. 231: «الجهاد فرض على الكفاية ... وقتال الكفار واجب وإن لم يبدؤونا»",
+    "url": "https://shamela.ws/book/124336/221"
+   }
+  ]
+ },
+ {
+  "id": "C-186",
+  "v": "ok",
+  "why": "Mechanical: Mukhtasar Khalil 1/405 checked; add the citation.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Khalil 1/405: «الجهاد في أهم جهة كل سنة، وإن خاف محاربا»",
+    "url": "https://shamela.ws/book/14605/296"
+   }
+  ]
+ },
+ {
+  "id": "C-187",
+  "v": "revise",
+  "why": "al-Mughni 9/198 checked: the exceptions are there. As worded, though, 'may be left for ... a truce' gives the permission without the limits approved in C-051.r1. Every exception on the page is framed as the Muslims' interest («مما يرى المصلحة معه»), and the same page says need can make it more than yearly. A truce is allowed only for the Muslims' interest and for a fixed term (al-Mughni 9/297: «لا تجوز المهادنة مطلقا من غير تقدير مدة؛ لأنه يفضي إلى ترك الجهاد بالكلية»).",
+  "fix": "(after '(9/198)' add:) , which may be put off only for a reason of the Muslims' interest («إلا من عذر ... ونحو ذلك مما يرى المصلحة معه في ترك القتال»): weakness in numbers or arms, waiting for reinforcements, an impassable road, or the hope that the enemy will accept Islam if fighting is delayed; it may be left by a truce («فيجوز تركه بهدنة»), but Ibn Qudama allows a truce only for the Muslims' interest and for a fixed term, never open-ended, 'because it leads to abandoning jihad altogether' (9/297; see note 16). And «وإن دعت الحاجة إلى القتال في عام أكثر من مرة وجب ذلك» ('if need calls for fighting more than once a year, that is obligatory').",
+  "evidence": [
+   {
+    "text": "al-Mughni 9/198: «إلا من عذر، مثل أن يكون بالمسلمين ضعف ... ونحو ذلك مما يرى المصلحة معه في ترك القتال، فيجوز تركه بهدنة ... وإن دعت الحاجة إلى القتال في عام أكثر من مرة وجب ذلك»",
+    "url": "https://shamela.ws/book/8463/4112"
+   }
+  ]
+ },
+ {
+  "id": "C-188",
+  "v": "ok",
+  "why": "Radd al-muhtar 4/122 checked: the words are al-Durr al-muntaqa's («قال في الدر المنتقى ... قهستاني عن الزاهدي. اه»), with «هو الصحيح» and the match condition. The same passage puts the duty on the imam («فيجب على الإمام أن يبعث سرية إلى دار الحرب كل سنة ... فإن لم يبعث كان كل الإثم عليه»), which fits the thesis that the duty binds the ruler.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Radd al-muhtar 4/122",
+    "url": "https://shamela.ws/book/21613/2253"
+   }
+  ]
+ },
+ {
+  "id": "C-189",
+  "v": "ok",
+  "why": "Mughni al-muhtaj 6/8 checked. Under rule 1 the fix correctly words it as a consensus that al-Qadi ʿAbd al-Wahhab claims, not as a fact.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Mughni al-muhtaj 6/8: «(ففرض كفاية) كما دل عليه سير الخلفاء الراشدين، وحكى القاضي عبد الوهاب فيه الإجماع»",
+    "url": "https://shamela.ws/book/11444/2736"
+   }
+  ]
+ },
+ {
+  "id": "C-190",
+  "v": "revise",
+  "why": "Both pages checked. Ibn Hajar's sentence is attributional: the questioner called fighting rebels jihad «بحسب اعتقاده وإن كان الصواب عند غيره خلافه» ('by his own belief, though the correct view according to others is otherwise'), and he adds that fighting rebels is lawful but less rewarded. 'Records that the correct view is otherwise' turns Ibn Hajar's (and others') opinion into a finding (rule 1). Ibn Taymiyya's «اتفق علماء المسلمين» is likewise his consensus claim.",
+  "fix": "so this is a habit of classification, not a 'firmly established principle'. Ibn Taymiyya extends 'jihad' to a group that refuses manifest laws while professing Islam (الطائفة الممتنعة), claiming the scholars' agreement that it must be fought (28/545). Ibn Hajar notes the same wider usage in the man who questioned Ibn ʿUmar, 'by his own belief, though the correct view according to others is otherwise' (وإن كان الصواب عند غيره خلافه), and gives his own view that the merit of jihad خاص بقتال الكفار، بخلاف قتال البغاة ('is specific to fighting unbelievers, unlike fighting rebels'), which is lawful but less rewarded, Fath al-Bari 8/184. Add sources: Majmuʿ 28/545 (shamela.ws/book/7289/14136); Fath al-Bari 8/184 (shamela.ws/book/1673/4531).",
+  "evidence": [
+   {
+    "text": "Majmuʿ 28/545: «وقد اتفق علماء المسلمين على أن الطائفة الممتنعة إذا امتنعت عن بعض واجبات الإسلام الظاهرة المتواترة فإنه يجب قتالها»",
+    "url": "https://shamela.ws/book/7289/14136"
+   },
+   {
+    "text": "Fath 8/184: «أطلق على قتال من يخرج عن طاعة الإمام جهادا ... بحسب اعتقاده وإن كان الصواب عند غيره خلافه ... فإنه وإن كان مشروعا لكنه لا يصل الثواب فيه»",
+    "url": "https://shamela.ws/book/1673/4531"
+   }
+  ]
+ },
+ {
+  "id": "C-191",
+  "v": "ok",
+  "why": "Majmuʿ 28/413 checked: «جهادهم» refers to the apostates who followed Musaylima and Tulayha. The stronger sentence on the Tatars who professed Islam is on the same page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "28/413: «فإنه يجاهد المنقلبين على أعقابهم ... الذين خرجوا على أهل الإسلام وتكلم بعضهم بالشهادتين وتسمى بالإسلام من غير التزام شريعته»",
+    "url": "https://shamela.ws/book/7289/14004"
+   }
+  ]
+ },
+ {
+  "id": "C-192",
+  "v": "ok",
+  "why": "Removes a contradiction with note 85 (defence is communal for those outside the attacked land), and the charge of overgeneralisation stays.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-193",
+  "v": "ok",
+  "why": "al-Mughni 9/208 checked: the rule is al-Khiraqi's matn in parentheses (no. 7431), and «روي نحو هذا عن عمر، وعثمان. وبه قال مالك...» is Ibn Qudama's comment. Rule 9 attribution; the link fix is mechanical.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mughni 9/208",
+    "url": "https://shamela.ws/book/8463/4122"
+   }
+  ]
+ },
+ {
+  "id": "C-194",
+  "v": "ok",
+  "why": "Majmuʿ 11/197 checked: Ibn Taymiyya quotes «والمجاهد من جاهد نفسه في ذات الله» before calling the Tabuk report baseless, and goes on «وجهاد الكفار من أعظم الأعمال». The added sentence is fair.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmuʿ 11/197",
+    "url": "https://shamela.ws/book/7289/5542"
+   }
+  ]
+ },
+ {
+  "id": "C-195",
+  "v": "ok",
+  "why": "Mechanical: the link opens ed. Bashshar ʿAwwad 15/685, where the report is; give both references.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ta'rikh Baghdad (Bashshar) 15/685: «قدمتم من الجهاد الأصغر إلى الجهاد الأكبر»",
+    "url": "https://shamela.ws/book/736/8884"
+   }
+  ]
+ },
+ {
+  "id": "C-196",
+  "v": "revise",
+  "why": "Lisan 13/319 checked: the lexicon gives 'unbelief' for this very verse, and 'persecution' («تعذيب الكفار ضعفى المؤمنين») only as a general sense. Ibn Ishaq's gloss is on 2:217, not 2:193. For 2:193 the persecution reading comes from Ibn ʿUmar, a Companion athar the note already cites, while al-Tabari's tafsir (Ibn ʿAbbas, Qatada, Mujahid, al-Suddi) reads shirk. Under rule 6 the redline should give the main reading and attribute the other, not put the two on a level.",
+  "fix": "till there is no fitna (unbelief; Ibn ʿUmar: persecution for religion)",
+  "evidence": [
+   {
+    "text": "Lisan 13/319: «قال ابن سيده: والفتنة الكفر. وفي التنزيل العزيز: وقاتلوهم حتى لا تكون فتنة ... والفتنة: العذاب نحو تعذيب الكفار ضعفى المؤمنين»",
+    "url": "https://shamela.ws/book/1687/6880"
+   },
+   {
+    "text": "Ibn Hisham 1/604 (on 2:217): «قد كانوا يفتنون المسلم في دينه، حتى يردوه إلى الكفر»",
+    "url": "https://shamela.ws/book/23833/627"
+   }
+  ]
+ },
+ {
+  "id": "C-197",
+  "v": "ok",
+  "why": "Accurate: on the shirk reading the war is a means to ending shirk, not to peace. The fix keeps the point and removes the overstatement.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-198",
+  "v": "ok",
+  "why": "Mechanical: no al-Zuhayli page with this gloss is cited or found; credit the gloss to Ibn al-Humam, whose page is checked.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath al-qadir 5/437: «أي لا تكون منهم فتنة للمسلمين عن دينهم بالإكراه بالضرب والقتل»",
+    "url": "https://shamela.ws/book/21744/2497"
+   }
+  ]
+ },
+ {
+  "id": "C-199",
+  "v": "ok",
+  "why": "Fath al-qadir 5/441 checked: «(واجب وإن لم يبدءونا)» is the Hidaya matn in parentheses, and «لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم» is Ibn al-Humam agreeing (rule 9).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath al-qadir 5/441",
+    "url": "https://shamela.ws/book/21744/2501"
+   }
+  ]
+ },
+ {
+  "id": "C-200",
+  "v": "ok",
+  "why": "Checked ʿAbd al-Baqi: Abu al-Darda's words are Kitab al-Qur'an no. 24, 1/211, and no. 21 (1/209) is Abu Hurayra's «سبحان الله وبحمده». The 'wrong book' charge rests on an untraced edition, so 'not traced' is the honest wording.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muwatta' 1/211 no. 24 (Abu al-Darda')",
+    "url": "https://shamela.ws/book/1699/645"
+   },
+   {
+    "text": "1/209 no. 21 (Abu Hurayra, «سبحان الله وبحمده»)",
+    "url": "https://shamela.ws/book/1699/642"
+   }
+  ]
+ },
+ {
+  "id": "C-201",
+  "v": "revise",
+  "why": "al-Mughni 8/524 checked. The proposal reports only one side. On the Khawarij, Ibn Qudama gives three views: the later Hanbalis, Abu Hanifa, al-Shafiʿi, 'the majority of jurists' and many hadith scholars hold they are rebels; Malik has them asked to repent and killed 'for their corruption, not their unbelief'; and «طائفة من أهل الحديث» hold them «كفار مرتدون», who become ahl al-harb if they hold territory with strength. 'The majority' is Ibn Qudama's report (rule 1). The ahl al-hadith view, which bears on a group like ISIS, must stay in.",
+  "fix": "To call the fighting hiraba is, in fiqh terms, to class the fighters as muharibun, who are liable to those penalties. | use the jurists' word for the crime whose Qur'anic penalties include crucifixion. | If the Arabic means the fiqh term, it is a contested classification. Ibn Qudama classes those who rise without a ta'wil, or a small band without strength, as brigands; on the Khawarij he reports three views: rebels (bughat), as the later Hanbalis, Abu Hanifa, al-Shafiʿi and, he says, 'the majority of jurists' hold; Malik's, that they are asked to repent and otherwise killed for their corruption, not their unbelief; and a group of the hadith scholars who hold them «كفار مرتدون» ('apostate unbelievers'), who become people of war if they hold territory with strength (al-Mughni 8/524). The letter itself grants ISIS 'the intent of jihad'. | Either way the English loses a legal category the Arabic names. Add source: Ibn Qudama, al-Mughni 8/524 (shamela.ws/book/8463/3900).",
+  "evidence": [
+   {
+    "text": "al-Mughni 8/524: «قوم امتنعوا من طاعته، وخرجوا عن قبضته بغير تأويل، فهؤلاء قطاع طريق ... أنهم بغاة ... وهذا قول أبي حنيفة، والشافعي، وجمهور الفقهاء ... ومالك يرى استتابتهم ... وذهبت طائفة من أهل الحديث إلى أنهم كفار مرتدون»",
+    "url": "https://shamela.ws/book/8463/3900"
+   }
+  ]
+ },
+ {
+  "id": "C-202",
+  "v": "ok",
+  "why": "Lisan 1/303 checked; the lexicon directly supports ḥarb as a status. Rule 6.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 1/303: «وفلان حرب لي أي عدو محارب، وإن لم يكن محاربا ... ودار الحرب: بلاد المشركين الذين لا صلح بينهم وبين المسلمين»",
+    "url": "https://shamela.ws/book/1687/303"
+   }
+  ]
+ },
+ {
+  "id": "C-203",
+  "v": "ok",
+  "why": "al-Bahr al-ra'iq 5/76 checked: the sentence closes «كذا في النهاية». Mechanical attribution.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bahr 5/76: «وسبب الجهاد عندنا كونهم حربا علينا وعند الشافعي هو كفرهم كذا في النهاية»",
+    "url": "https://shamela.ws/book/12227/1648"
+   }
+  ]
+ },
+ {
+  "id": "C-204",
+  "v": "ok",
+  "why": "al-Fiqh al-islami 8/6425 checked: «إذ القتال لمن قاتلنا», with n. 1 citing «رسالة القتال لابن تيمية» and Zad al-maʿad, not al-Siyasa. 'Matches' is the accurate wording.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Fiqh al-islami 8/6425 n. 1: «رسالة القتال لابن تيمية: ١ ص ١١٨، زاد المعاد لابن قيم: ٢/ ٥٨»",
+    "url": "https://shamela.ws/book/384/6236"
+   }
+  ]
+ },
+ {
+  "id": "C-205",
+  "v": "ok",
+  "why": "Ahkam ahl al-dhimma 1/26 checked: «قالوا: ولأن القتل إنما وجب في مقابلة الحراب لا في مقابلة الكفر، ولذلك لا يقتل النساء ولا الصبيان ولا الزمنى والعميان ولا الرهبان الذين لا يقاتلون، بل نقاتل من حاربنا». The fix states the best reply at full strength and keeps the answer from the same page (until Islam, truce or jizya under subjugation).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ahkam ahl al-dhimma 1/26",
+    "url": "https://shamela.ws/book/218/87"
+   }
+  ]
+ },
+ {
+  "id": "C-206",
+  "v": "ok",
+  "why": "Ibn Hisham 1/602-604 checked: the order to watch («فترصد بها قريشا وتعلم لنا من أخبارهم»), the rebuke («ما أمرتكم بقتال في الشهر الحرام»), the booty held, then «قبض رسول الله العير والأسيرين» and the ransom after 2:217. The fix gives Ibn Ishaq's own wording and keeps 'a raid they started'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn Hisham 1/602",
+    "url": "https://shamela.ws/book/23833/625"
+   },
+   {
+    "text": "1/603",
+    "url": "https://shamela.ws/book/23833/626"
+   },
+   {
+    "text": "1/604: «قبض رسول الله صلى الله عليه وسلم العير والأسيرين، وبعثت إليه قريش في فداء»",
+    "url": "https://shamela.ws/book/23833/627"
+   }
+  ]
+ },
+ {
+  "id": "C-207",
+  "v": "revise",
+  "why": "Fath 7/286 checked: «أي ولم يرد القتال» and «على غير ميعاد أي ولا إرادة قتال» are Ibn Hajar's glosses, opinion under rule 1. The hadith's own words say the aim was Quraysh's caravan. Adding only the gloss would make Badr read as not a Muslim move. Approved rulings: an attack the Muslims began is Muslim-initiated (C-041.r1).",
+  "fix": "('the messenger of God only went out intending the Quraysh caravan'; Ibn Hajar glosses: أي ولم يرد القتال, 'that is, he did not intend battle', Fath al-Bari 7/286; the aim was still to seize Quraysh's caravan, a move the Muslims began).",
+  "evidence": [
+   {
+    "text": "Fath 7/286: «إنما خرج النبي يريد عير قريش أي ولم يرد القتال ... على غير ميعاد أي ولا إرادة قتال»",
+    "url": "https://shamela.ws/book/1673/4114"
+   }
+  ]
+ },
+ {
+  "id": "C-208",
+  "v": "revise",
+  "why": "Both pages checked. Adding Ibn Ishaq's 'gathering against him' without the approved answer contradicts C-041.r1. That report is from three Successors (ʿAsim b. ʿUmar b. Qatada, ʿAbd Allah b. Abi Bakr, Muhammad b. Yahya b. Habban), so mursal. In the same passage the two sides advance and fight («فتزاحف الناس واقتتلوا»), against the sound report's «وهم غارون». At most it is a claimed threat, and a raid launched on a claimed threat is still an attack the Muslims began (owner thesis).",
+  "fix": "And al-Bukhari no. 2541 (al-Bugha 2403), Ibn ʿUmar's report via Nafiʿ, who was in the army: he أغار على بني المصطلق وهم غارون، وأنعامهم تسقى على الماء ('raided Banu al-Mustaliq while they were unaware, and their herds were being watered'). | Best defence: Quraysh had expelled the Muslims, so this continued an existing war; and for Banu al-Mustaliq, Ibn Ishaq's report that «بلغ رسول الله صلى الله عليه وسلم أن بني المصطلق يجمعون له» ('Mohammed heard that Banu al-Mustaliq were gathering against him', Ibn Hisham 2/290). Answer: that report is a mursal from three Successors (ʿAsim b. ʿUmar b. Qatada, ʿAbd Allah b. Abi Bakr, Muhammad b. Yahya b. Habban); it has the two sides advancing on each other (فتزاحف الناس), which contradicts the sound report's وهم غارون; and at most it is a claimed threat: a raid launched on a claimed threat is still an attack the Muslims began (see note 14). Add source: Ibn Hisham 2/290 (shamela.ws/book/23833/1027).",
+  "evidence": [
+   {
+    "text": "al-Bukhari (al-Bugha) 2403: «إن النبي أغار على بني المصطلق وهم غارون، وأنعامهم تسقى على الماء ... حدثني به عبد الله بن عمر، وكان في ذلك الجيش»",
+    "url": "https://shamela.ws/book/735/4088"
+   },
+   {
+    "text": "Ibn Hisham 2/290: «فحدثني عاصم بن عمر بن قتادة وعبد الله بن أبي بكر، ومحمد بن يحيى بن حبان ... قالوا: بلغ رسول الله أن بني المصطلق يجمعون له ... فتزاحف الناس»",
+    "url": "https://shamela.ws/book/23833/1027"
+   }
+  ]
+ },
+ {
+  "id": "C-209",
+  "v": "ok",
+  "why": "Ibn Saʿd 3/176 checked: «أخبرنا جرير بن عبد الحميد عن منصور عن مجاهد». It has a chain, a mursal from Mujahid.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabaqat 3/176",
+    "url": "https://shamela.ws/book/1686/854"
+   }
+  ]
+ },
+ {
+  "id": "C-210",
+  "v": "ok",
+  "why": "Majmuʿ 28/354 checked: those without «أهل الممانعة والمقاتلة» are «كالنساء والصبيان والراهب والشيخ الكبير والأعمى والزمن», and the same passage opens «فمن امتنع من هذا قوتل باتفاق المسلمين». This strengthens the note's reading.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmuʿ 28/354",
+    "url": "https://shamela.ws/book/7289/13945"
+   }
+  ]
+ },
+ {
+  "id": "C-211",
+  "v": "ok",
+  "why": "Ahkam al-Qur'an 4/312 checked: «وقال آخرون على الإمام والمسلمين أن يغزوهم أبدا حتى يسلموا أو يؤدوا الجزية وهو مذهب أصحابنا». It fits the thesis that jihad al-talab binds the ruler.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Jassas 4/312",
+    "url": "https://shamela.ws/book/23579/1458"
+   }
+  ]
+ },
+ {
+  "id": "C-212",
+  "v": "revise",
+  "why": "p. 187 checked: the full sentence is «الجهاد واجب على المسلمين، إلا أنهم في سعة من ذلك حتى يحتاج إليهم», so restoring it is right (rule 9). But the Problem's 'closer to the letter' misses al-Sarakhsi's own explanation on the next page: the command 'settled' as general, and the latitude is that of a communal duty («إلا أن فريضة القتال لمقصود إعزاز الدين وقهر المشركين، فإذا حصل المقصود بالبعض سقط عن الباقين»). On p. 187 he also sets it against al-Thawri's 'not obligatory unless they start'. Add the explanation so the clause is not read as defensive-only.",
+  "fix": "Abu Hanifa: الجهاد واجب على المسلمين، إلا أنهم في سعة من ذلك حتى يحتاج إليهم ('jihad is obligatory on the Muslims, but they have latitude in it until they are needed'). Al-Sarakhsi explains the latitude as that of a communal duty: the command 'settled' as general, «إلا أن فريضة القتال لمقصود إعزاز الدين وقهر المشركين، فإذا حصل المقصود بالبعض سقط عن الباقين» ('but the duty of fighting is for the purpose of making the religion mighty and subduing the polytheists; when some achieve the purpose, it falls from the rest'), Sharh al-Siyar al-kabir pp. 187-188 (shamela.ws/book/5434/187, /188).",
+  "evidence": [
+   {
+    "text": "Sharh al-Siyar p. 187: «قال أبو حنيفة: الجهاد واجب على المسلمين، إلا أنهم في سعة من ذلك حتى يحتاج إليهم. فكان الثوري يقول...»",
+    "url": "https://shamela.ws/book/5434/187"
+   },
+   {
+    "text": "p. 188: «ثم أمروا بالقتال مطلقا ... فاستقر الأمر على هذا ... فإذا حصل المقصود بالبعض سقط عن الباقين»",
+    "url": "https://shamela.ws/book/5434/188"
+   }
+  ]
+ },
+ {
+  "id": "C-213",
+  "v": "ok",
+  "why": "Mechanical: Shamela book 769 is al-Rumayhi's al-Ara' al-fiqhiyya al-muʿasira al-mahkum ʿalayha bi-l-shudhudh (page title at 2/1303 checked).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Rumayhi 2/1303 page title",
+    "url": "https://shamela.ws/book/769/1305"
+   }
+  ]
+ }
+]

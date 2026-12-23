@@ -1,0 +1,133 @@
+{
+ "note": {
+  "id": "aud-f13a-sword-grading",
+  "cat": "grading",
+  "severity": 2,
+  "section": "intro",
+  "title": "'Sent with the sword' called weak; three critics graded it acceptable",
+  "en": [
+   "However, the Hadith has a weak chain of narrators."
+  ],
+  "ar": [
+   "وإسناده ضعيف"
+  ],
+  "body": "<p><b>The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote.</b> As collected in al-Baṣṣāra, <a class=\"bk\" href=\"https://shamela.ws/book/14317/4969\" target=\"_blank\" rel=\"noopener\"><i>Anīs al-sārī</i> 7/4978</a>:</p><ul><li>al-Dhahabī: <span lang=ar dir=rtl>إسناده صالح</span> ('its chain is sound enough');</li><li>Ibn Taymiyya, <a class=\"bk\" href=\"https://shamela.ws/book/11620/258\" target=\"_blank\" rel=\"noopener\"><i>Iqtiḍāʾ al-ṣirāṭ al-mustaqīm</i> 1/269–270</a> (ed. al-ʿAql): <span lang=ar dir=rtl>هذا إسناد جيد</span> ('this is a good chain');</li><li>al-ʿIrāqī: <span lang=ar dir=rtl>سنده صحيح</span> ('its chain is sound').</li></ul><p>Against them, Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/98</a>: ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability, and Abū Munīb's name is not known'. Al-Bukhārī cites part of the report without a chain, with the weakening formula <i>yudhkaru</i>.</p><p>So the grading is disputed, not settled. The letter states only the weak side, while it relies on weaker reports elsewhere ('Go, you are free'; the black-banners report).</p><p>Ibn Ḥajar, who weakens the main chain, also gives the other half in <a class=\"bk\" href=\"https://shamela.ws/book/1673/3292\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 6/98</a>: <span lang=ar dir=rtl>وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادٍ حَسَنٍ أَخْرَجَهُ ابْنُ أَبِي شَيْبَةَ مِنْ طَرِيقِ الْأَوْزَاعِيِّ، عَنْ سَعِيدِ بْنِ جَبَلَةَ</span> ('it has a mursal corroborating report with a good chain, transmitted by Ibn Abī Shayba via al-Awzāʿī from Saʿīd ibn Jabala'). The letter's own citation in the footnote (<a class=\"bk\" href=\"https://shamela.ws/book/7289/13861\" target=\"_blank\" rel=\"noopener\">Majmūʿ 28/270</a>; <a class=\"bk\" href=\"https://shamela.ws/book/25794/4005\" target=\"_blank\" rel=\"noopener\">Musnad 2/50</a>) is accurate.</p><p>Ibn Taymiyya's grading is of the very chain Ibn Ḥajar faults (Abū al-Naḍr, Ibn Thawbān, Ḥassān ibn ʿAṭiyya, Abū Munīb, Ibn ʿUmar), in Abū Dāwūd's short version: <span lang=ar dir=rtl>وهذا إسناد جيد</span> ('this is a good chain'), <a class=\"bk\" href=\"https://shamela.ws/book/11620/258\" target=\"_blank\" rel=\"noopener\"><i>Iqtiḍāʾ</i> 1/268–269</a> (ed. al-ʿAql). He defends the two men Ibn Ḥajar names: Ibn Thawbān 'no harm in him' for Ibn Maʿīn and Abū Zurʿa, Abū Munīb reliable for al-ʿIjlī, 'and I know no one who spoke ill of him'. The letter quotes him for the report and leaves out his grading of it.</p>",
+  "sources": [
+   "al-Baṣṣāra, Anīs al-sārī 7/4978 (shamela.ws/book/14317/4969)",
+   "al-Bukhārī, Kitāb al-Jihād, bāb mā qīla fī al-rimāḥ (shamela.ws/book/735/4685)",
+   "Ibn Ḥajar, Fatḥ al-bārī (Salafiyya) 6/98 (shamela.ws/book/1673/3292)",
+   "Ibn Taymiyya, Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/268–269 (ed. Nāṣir al-ʿAql, Dār ʿĀlam al-Kutub; OpenITI Shamela0011620)"
+  ],
+  "report": "Audit A, Finding 13(a)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic footnote also says only وإسناده ضعيف.",
+  "verdict_line": "One-sided grading in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-145",
+   "approved_version": "C-145",
+   "apply_text": "· severity 2 · verdict · note 59 (aud-f13a-sword-grading)  \n*Items: I1348, I1356*\n\n- **Problem:** The note sets Ibn Ḥajar 'against' the favourable graders, but Fatḥ 6/98 (https://shamela.ws/book/1673/3292) says only «وأبو منيب لا يعرف اسمه» (his name is not known, which is not a charge of being an unknown narrator) and that Ibn Thawbān is «مختلف في توثيقه», and in the same sentence grades a mursal corroboration «بإسناد حسن». Al-Baṣṣāra, Anīs al-sārī 7/4978 (https://shamela.ws/book/14317/4969), quotes Ibn Ḥajar elsewhere on Abū Dāwūd's version from this chain: «أخرجه أبو داود بسند حسن» (that Fatḥ page not read here). The weak grading the letter gives matches the Risāla Musnad editors (see next record). The note also cites Iqtiḍāʾ both as 1/269–270 and 1/268–269 for the same grading.\n- **Now:** Against them, Ibn Ḥajar, Fatḥ al-bārī 6/98: ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability, and Abū Munīb's name is not known'.  ||  Ibn Ḥajar, who weakens the main chain, also gives  ||  Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/269–270\n- **Proposed:** Ibn Ḥajar, Fatḥ al-bārī 6/98, notes that ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability' and that 'Abū Munīb's name is not known', and elsewhere, as al-Baṣṣāra quotes him, calls Abū Dāwūd's version from this chain «بسند حسن» ('with a good chain'). The weak grading the letter gives is that of the modern editors of the Musnad.  ||  Ibn Ḥajar also gives  ||  Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/268–269 (use one page reference throughout, matching the source line)",
+   "original_proposal": "**C-145** · severity 2 · verdict · note 59 (aud-f13a-sword-grading)  \n*Items: I1348, I1356*\n\n- **Problem:** The note sets Ibn Ḥajar 'against' the favourable graders, but Fatḥ 6/98 (https://shamela.ws/book/1673/3292) says only «وأبو منيب لا يعرف اسمه» (his name is not known, which is not a charge of being an unknown narrator) and that Ibn Thawbān is «مختلف في توثيقه», and in the same sentence grades a mursal corroboration «بإسناد حسن». Al-Baṣṣāra, Anīs al-sārī 7/4978 (https://shamela.ws/book/14317/4969), quotes Ibn Ḥajar elsewhere on Abū Dāwūd's version from this chain: «أخرجه أبو داود بسند حسن» (that Fatḥ page not read here). The weak grading the letter gives matches the Risāla Musnad editors (see next record). The note also cites Iqtiḍāʾ both as 1/269–270 and 1/268–269 for the same grading.\n- **Now:** Against them, Ibn Ḥajar, Fatḥ al-bārī 6/98: ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability, and Abū Munīb's name is not known'.  ||  Ibn Ḥajar, who weakens the main chain, also gives  ||  Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/269–270\n- **Proposed:** Ibn Ḥajar, Fatḥ al-bārī 6/98, notes that ʿAbd al-Raḥmān ibn Thābit 'is disputed as to his reliability' and that 'Abū Munīb's name is not known', and elsewhere, as al-Baṣṣāra quotes him, calls Abū Dāwūd's version from this chain «بسند حسن» ('with a good chain'). The weak grading the letter gives is that of the modern editors of the Musnad.  ||  Ibn Ḥajar also gives  ||  Iqtiḍāʾ al-ṣirāṭ al-mustaqīm 1/268–269 (use one page reference throughout, matching the source line)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-146",
+   "approved_version": "C-146",
+   "apply_text": "· severity 2 · symmetry · note 59 (aud-f13a-sword-grading), first sentence  \n*Items: I1350*\n\n- **Problem:** The letter's «وإسناده ضعيف» is the verdict of the Risāla Musnad editors, the edition behind the letter's '2/50': no. 5114 «إسناده ضعيف على نكارة في بعض ألفاظه» (9/123, https://shamela.ws/book/25794/4002) and no. 5115 «إسناده ضعيف، عبد الرحمن بن ثابت بن ثوبان قد سلف الكلام عليه» (9/126, https://shamela.ws/book/25794/4005). Faulting the letter for one-sidedness while not naming the critic on its side is itself one-sided.\n- **Now:** The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote.\n- **Proposed:** The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote. Its «وإسناده ضعيف» does match the modern editors of the Musnad it cites (Risāla ed. 9/123 and 9/126, nos. 5114 and 5115).",
+   "original_proposal": "**C-146** · severity 2 · symmetry · note 59 (aud-f13a-sword-grading), first sentence  \n*Items: I1350*\n\n- **Problem:** The letter's «وإسناده ضعيف» is the verdict of the Risāla Musnad editors, the edition behind the letter's '2/50': no. 5114 «إسناده ضعيف على نكارة في بعض ألفاظه» (9/123, https://shamela.ws/book/25794/4002) and no. 5115 «إسناده ضعيف، عبد الرحمن بن ثابت بن ثوبان قد سلف الكلام عليه» (9/126, https://shamela.ws/book/25794/4005). Faulting the letter for one-sidedness while not naming the critic on its side is itself one-sided.\n- **Now:** The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote.\n- **Proposed:** The letter calls the report weak and leaves out the favourable gradings, including that of Ibn Taymiyya, whom it quotes in the same footnote. Its «وإسناده ضعيف» does match the modern editors of the Musnad it cites (Risāla ed. 9/123 and 9/126, nos. 5114 and 5115).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-147",
+   "approved_version": "C-147",
+   "apply_text": "· severity 2 · application · note 59 (aud-f13a-sword-grading)  \n*Items: I1360*\n\n- **Problem:** 'Relies on weaker reports elsewhere' is asserted with no grading here. The gradings are in other notes: 'Go, you are free' in aud-f2-amnesty (''Pardon and amnesty' rests on a report graded weak') and rd-heads-displayed; the black-banners report in aud-f13c-1400-rule and rd-hudud-doubts (Nuʿaym, al-Fitan no. 573, a saying of ʿAlī through Ibn Lahīʿa and Rishdīn). A cross-reference is enough; Agent 3's direct gradings were not re-read by me.\n- **Now:** ('Go, you are free'; the black-banners report)\n- **Proposed:** ('Go, you are free', graded in the note on pardon and amnesty; the black-banners report, a saying of ʿAlī graded in the note on the 1400-year rule)",
+   "original_proposal": "**C-147** · severity 2 · application · note 59 (aud-f13a-sword-grading)  \n*Items: I1360*\n\n- **Problem:** 'Relies on weaker reports elsewhere' is asserted with no grading here. The gradings are in other notes: 'Go, you are free' in aud-f2-amnesty (''Pardon and amnesty' rests on a report graded weak') and rd-heads-displayed; the black-banners report in aud-f13c-1400-rule and rd-hudud-doubts (Nuʿaym, al-Fitan no. 573, a saying of ʿAlī through Ibn Lahīʿa and Rishdīn). A cross-reference is enough; Agent 3's direct gradings were not re-read by me.\n- **Now:** ('Go, you are free'; the black-banners report)\n- **Proposed:** ('Go, you are free', graded in the note on pardon and amnesty; the black-banners report, a saying of ʿAlī graded in the note on the 1400-year rule)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0290",
+   "approved_version": "M-0290",
+   "apply_text": "Al-Dhahabī's «إسناده صالح» is taken second-hand from al-Baṣṣāra (modern compiler); he gives no reference for it on the page except that al-Dhahabī transmits the report in Siyar aʿlām al-nubalāʾ 15/509. The original page was not read. 'Ṣāliḥ' is the lower acceptable grade; 'sound enough' is a fair rendering.",
+   "original_proposal": "**M-0290** (I1352, speaker): Al-Dhahabī's «إسناده صالح» is taken second-hand from al-Baṣṣāra (modern compiler); he gives no reference for it on the page except that al-Dhahabī transmits the report in Siyar aʿlām al-nubalāʾ 15/509. The original page was not read. 'Ṣāliḥ' is the lower acceptable grade; 'sound enough' is a fair rendering.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0291",
+   "approved_version": "M-0291",
+   "apply_text": "Same passage cited three ways in one note: 1/269–270 (para 1), 1/268–269 (para 4 and sources). The grading «وهذا إسناد جيد» is on 1/269 (https://shamela.ws/book/11620/258); the chain starts 1/268, Abū Munīb is on 1/270 (https://shamela.ws/book/11620/259).",
+   "original_proposal": "**M-0291** (I1353, link): Same passage cited three ways in one note: 1/269–270 (para 1), 1/268–269 (para 4 and sources). The grading «وهذا إسناد جيد» is on 1/269 (https://shamela.ws/book/11620/258); the chain starts 1/268, Abū Munīb is on 1/270 (https://shamela.ws/book/11620/259).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0292",
+   "approved_version": "M-0292",
+   "apply_text": "Al-ʿIrāqī's «سنده صحيح» is taken from al-Baṣṣāra, who cites al-Ḥaddād's compilation of al-ʿIrāqī's takhrīj of the Iḥyāʾ (2/676). Not read at source; and the Iḥyāʾ cites the hadith for «من تشبه بقوم» or the sword wording is not shown.",
+   "original_proposal": "**M-0292** (I1354, speaker): Al-ʿIrāqī's «سنده صحيح» is taken from al-Baṣṣāra, who cites al-Ḥaddād's compilation of al-ʿIrāqī's takhrīj of the Iḥyāʾ (2/676). Not read at source; and the Iḥyāʾ cites the hadith for «من تشبه بقوم» or the sword wording is not shown.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0293",
+   "approved_version": "M-0293",
+   "apply_text": "Correct that al-Bukhārī suspends it with «وَيُذْكَرُ» (https://shamela.ws/book/735/4685). But in the method Ibn Ḥajar himself describes, ṣīghat al-tamrīḍ means al-Bukhārī does not vouch for it by his own standard, not that he judges it weak. 'Weakening formula' is the usual label; 'the passive formula yudhkaru, by which he does not vouch for it' is more exact.",
+   "original_proposal": "**M-0293** (I1357, application): Correct that al-Bukhārī suspends it with «وَيُذْكَرُ» (https://shamela.ws/book/735/4685). But in the method Ibn Ḥajar himself describes, ṣīghat al-tamrīḍ means al-Bukhārī does not vouch for it by his own standard, not that he judges it weak. 'Weakening formula' is the usual label; 'the passive formula yudhkaru, by which he does not vouch for it' is more exact.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0294",
+   "approved_version": "M-0294",
+   "apply_text": "The letter reads 'Go, for you are free!' (en_text.md). The note drops 'for' inside quotation marks.",
+   "original_proposal": "**M-0294** (I1359, other): The letter reads 'Go, for you are free!' (en_text.md). The note drops 'for' inside quotation marks.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0295",
+   "approved_version": "M-0295.r1",
+   "apply_text": "Ibn Ḥajar, who notes a disputed narrator in the main chain, also gives the other half in Fatḥ al-bārī 6/98: «وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادِ حَسَنٍ أَخْرَجَهُ ابْنُ أَبِي شَيْبَةَ مِنْ طَرِيقِ الْأَوْزَاعِيِّ، عَنْ سَعِيدِ بْنِ جَبَلَةَ» (...).",
+   "original_proposal": "**M-0295** (I1361, other): Quote verified on page. The page vocalises بِإِسْنَادِ حَسَنٍ; the note writes بِإِسْنَادٍ حَسَنٍ (vocalisation only, Arabic quotation should follow the page). Also the sentence starts 'Ibn Ḥajar, who weakens the main chain': overstated (see I1348).",
+   "evidence": [
+    {
+     "text": "وَفِي الْإِسْنَادِ عَبْدُ الرَّحْمَنِ بْنُ ثَابِتِ بْنِ ثَوْبَانَ مُخْتَلَفٌ فِي تَوْثِيقِهِ، وَلَهُ شَاهِدٌ مُرْسَلٌ بِإِسْنَادِ حَسَنٍ",
+     "url": "https://shamela.ws/book/1673/3292"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0296",
+   "approved_version": "M-0296",
+   "apply_text": "'Musnad 2/50' is the Maymaniyya page; the link opens the Risāla edition 9/126 no. 5115, whose editors grade the chain weak.",
+   "original_proposal": "**M-0296** (I1363, link): 'Musnad 2/50' is the Maymaniyya page; the link opens the Risāla edition 9/126 no. 5115, whose editors grade the chain weak.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0297",
+   "approved_version": "M-0297",
+   "apply_text": "Ibn Taymiyya cites Ibn Maʿīn, Abū Zurʿa and Aḥmad ibn ʿAbd Allāh (al-ʿIjlī) for 'no harm in him', and adds Duḥaym (thiqa) and Abū Ḥātim (mustaqīm al-ḥadīth), Iqtiḍāʾ 1/269 (https://shamela.ws/book/11620/258).",
+   "original_proposal": "**M-0297** (I1365, other): Ibn Taymiyya cites Ibn Maʿīn, Abū Zurʿa and Aḥmad ibn ʿAbd Allāh (al-ʿIjlī) for 'no harm in him', and adds Duḥaym (thiqa) and Abū Ḥātim (mustaqīm al-ḥadīth), Iqtiḍāʾ 1/269 (https://shamela.ws/book/11620/258).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0298",
+   "approved_version": "M-0298",
+   "apply_text": "See I1353: page span inconsistent and no link.",
+   "original_proposal": "**M-0298** (I1372, link): See I1353: page span inconsistent and no link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

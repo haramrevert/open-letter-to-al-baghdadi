@@ -1,0 +1,339 @@
+[
+ {
+  "item_ids": [
+   "I3423",
+   "I3424"
+  ],
+  "collection": "Ṣaḥīḥ Muslim (flag by Agent 1 only)",
+  "numbers": "n/a",
+  "page_link": "https://shamela.ws/book/43/14293",
+  "bab": "n/a",
+  "collector_remark": "n/a",
+  "commentary": [],
+  "note": "Agent 1 flagged these as a Ṣaḥīḥ Muslim hadith; the quoted words are Ibn Zayd's tafsīr reported by al-Ṭabarī (24/390), not a hadith. The Jābir hadith 'أمرت أن أقاتل الناس حتى يقولوا لا إله إلا الله ... ثم قرأ إنما أنت مذكر لست عليهم بمسيطر' stands on the same page (Muslim no. 21) but is not quoted in the note."
+ },
+ {
+  "item_ids": [
+   "I3474",
+   "I3477",
+   "I3534"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2682 (ed. Muḥyī al-Dīn 3/58-59; Arnaʾūṭ 4/317)",
+  "page_link": "https://shamela.ws/book/1726/3669 ; https://shamela.ws/book/117359/2206",
+  "bab": "باب في الأسير يكره على الإسلام (Abū Dāwūd's own heading; Arnaʾūṭ numbers it bāb 124)",
+  "collector_remark": "«قال أبو داود: المقلات: التي لا يعيش لها ولد» ('the miqlāt is a woman whose children do not survive'); no grading. Al-Albānī: ṣaḥīḥ; Arnaʾūṭ: isnāduhu ṣaḥīḥ (per Agent 2).",
+  "commentary": [
+   {
+    "work": "al-Ṭabarī, Jāmiʿ al-bayān 5/415 (as tafsīr commentary on the report)",
+    "link": "https://shamela.ws/book/43/2722",
+    "meaning": "Accepts the report as sound but says the verse, revealed about these Anṣār sons, applies to all who may pay jizya; idolaters and apostates are compelled.",
+    "supports_page_use": "Supports the early dating the page draws from it; undercuts any reading of the verse as a general ban on compulsion (the page notes the jizya frame)."
+   },
+   {
+    "work": "al-Naḥḥās, al-Nāsikh wa-l-mansūkh p. 259",
+    "link": "https://shamela.ws/book/13073/221",
+    "meaning": "Ibn ʿAbbās's account is the preferable view 'لصحة إسناده'; the verse is specific (مخصوصة) to such cases, People of the Book ruled the same.",
+    "supports_page_use": "Supports."
+   }
+  ],
+  "note": "Also al-Ṭabarī no. 5812 (5/408, https://shamela.ws/book/43/2715). ʿAwn al-maʿbūd page for no. 2682 not located in this pass (gap)."
+ },
+ {
+  "item_ids": [
+   "I3642",
+   "I3644",
+   "I3645"
+  ],
+  "collection": "Sunan Ibn Mājah",
+  "numbers": "224 (ed. ʿAbd al-Bāqī 1/81)",
+  "page_link": "https://shamela.ws/book/1198/267",
+  "bab": "باب فضل العلماء والحث على طلب العلم (in the Muqaddima; heading as in ʿAbd al-Bāqī's edition)",
+  "collector_remark": "none (gradings on the page are editor's: al-Būṣīrī via ʿAbd al-Bāqī 'إسناده ضعيف لضعف حفص بن سليمان'; al-Albānī: ṣaḥīḥ 'دون قوله وواضع العلم الخ فإنه ضعيف جدا')",
+  "commentary": [
+   {
+    "work": "al-ʿAjlūnī, Kashf al-khafāʾ no. 1665, 2/48-50 (gathering al-Sakhāwī's material)",
+    "link": "https://shamela.ws/book/9576/598",
+    "meaning": "Critics (Aḥmad, Ibn ʿAbd al-Barr, al-Bayhaqī) call every chain weak; al-ʿIrāqī, al-Mizzī and Ibn Ḥajar raise it to ḥasan by its many routes; meaning restricted to the religious knowledge a person needs (Ibn al-Mubārak, 2/50).",
+    "supports_page_use": "Supports the page (a disputed grading, defensible meaning)."
+   },
+   {
+    "work": "al-Nawawī, Fatāwā p. 249",
+    "link": "https://shamela.ws/book/497/247",
+    "meaning": "'ضعيف وإن كان معناه صحيحا'.",
+    "supports_page_use": "Supports."
+   }
+  ],
+  "note": "al-Sindī's Ḥāshiya on Ibn Mājah not checked (gap)."
+ },
+ {
+  "item_ids": [
+   "I3657",
+   "I3659"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4922 (Fatḥ al-Bārī / ʿAbd al-Bāqī / Sulṭāniyya numbering) = 4638 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/735/7393 (al-Bughā ed. 4/1874)",
+  "bab": "Kitāb al-Tafsīr, سورة المدثر, [١ - باب] (al-Bukhārī's; Bughā shows 'باب تفسير سورة المدثر')",
+  "collector_remark": "none (al-Bughā cross-reference [ر: ٤] to the version in Badʾ al-waḥy)",
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 8/678",
+    "link": "https://shamela.ws/book/1673/5025",
+    "meaning": "Jābir's 'first' is first after the lapse of revelation, or first with the command to warn, not first absolutely; quotes al-Kirmānī: Jābir derived it by his own inference, ʿĀʾisha's 'Iqraʾ' report is correct.",
+    "supports_page_use": "Undercuts the page's 'a Companion disagrees'; the tradition treats 'Iqraʾ' as first and reconciles Jābir."
+   }
+  ],
+  "note": ""
+ },
+ {
+  "item_ids": [
+   "I3663",
+   "I3668"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "5186 (Fatḥ/ʿAbd al-Bāqī/Sulṭāniyya) = 4890 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/735/7837",
+  "bab": "Kitāb al-Nikāḥ, باب الوصاة بالنساء (al-Bukhārī's own heading; preceded by 'باب المداراة مع النساء وقول النبي ﷺ إنما المرأة كالضلع', no. 5184)",
+  "collector_remark": "none after the hadith; al-Bukhārī's headings frame it as forbearance (المداراة) and charge (الوصاة)",
+  "commentary": [
+   {
+    "work": "Ibn Ḥajar, Fatḥ al-Bārī 9/253",
+    "link": "https://shamela.ws/book/1673/5342",
+    "meaning": "Points to Eve's creation from Adam's rib; women are 'crooked like it, since her origin is from it', and created from the most crooked part 'to stress this quality'; the command is to treat them with forbearance.",
+    "supports_page_use": "Supports the page (the clause states inherent crookedness and is the reason for forbearance)."
+   }
+  ],
+  "note": ""
+ },
+ {
+  "item_ids": [
+   "I3664",
+   "I3665",
+   "I3669",
+   "I3670"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1468 (ʿAbd al-Bāqī), versions 59 and 60 (2/1091)",
+  "page_link": "https://shamela.ws/book/1727/3573 (v. 59) ; https://shamela.ws/book/1727/3574 (v. 60)",
+  "bab": "Kitāb al-Raḍāʿ, باب الوصية بالنساء (editorial heading, not Muslim's)",
+  "collector_remark": "none by Muslim; ʿAbd al-Bāqī's gloss: «يعني أنها خلقت من أعوج أجزاء الضلع، فلا يتهيأ الانتفاع بها إلا بالصبر على تعوجها»",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim, on 1468",
+    "link": "not located in this pass (gap)",
+    "meaning": "not checked",
+    "supports_page_use": "not checked"
+   }
+  ],
+  "note": "Letter cites 'Muslim, Kitāb al-Riḍāʿ, no. 1468'; numbers correct."
+ },
+ {
+  "item_ids": [
+   "I3736",
+   "I3737",
+   "I3738"
+  ],
+  "collection": "Jāmiʿ al-Tirmidhī (maxim 'ادرءوا الحدود')",
+  "numbers": "1424 (Shākir)",
+  "page_link": "https://shamela.ws/book/1435/2464",
+  "bab": "باب ما جاء في درء الحدود (al-Tirmidhī's own heading)",
+  "collector_remark": "«حديث عائشة لا نعرفه مرفوعا إلا من حديث محمد بن ربيعة عن يزيد بن زياد الدمشقي عن الزهري ... ورواه وكيع عن يزيد بن زياد نحوه ولم يرفعه، ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث، ويزيد بن أبي زياد الكوفي أثبت من هذا وأقدم» = 'We know ʿĀʾisha's hadith as the Prophet's words only via Muḥammad b. Rabīʿa from Yazīd b. Ziyād al-Dimashqī ...; Wakīʿ transmitted it from Yazīd without raising it to the Prophet, and Wakīʿ's version is more correct ...; Yazīd b. Ziyād al-Dimashqī is weak; Yazīd b. Abī Ziyād al-Kūfī is firmer and earlier' (per Agent 2's reading of the page).",
+  "commentary": [
+   {
+    "work": "al-Shawkānī, Nayl al-awṭār 13/269-270 (on al-Muntaqā)",
+    "link": "https://shamela.ws/book/1218/6413 ; https://shamela.ws/book/1218/6414",
+    "meaning": "All prophetic forms weak; soundest is Ibn Masʿūd's saying (al-Bukhārī); al-Ḥākim graded one route sound (editor's note); maxim accepted in substance.",
+    "supports_page_use": "Supports the page (weak as a prophetic hadith, sound as a Companion's saying), but al-Shawkānī misnames the narrator (Yazīd b. Abī Ziyād for Yazīd b. Ziyād)."
+   },
+   {
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī on no. 1424",
+    "link": "not located in this pass (gap)",
+    "meaning": "not checked",
+    "supports_page_use": "not checked"
+   }
+  ],
+  "note": "Also al-Ḥākim, al-Mustadrak 4/384-385 'صحيح الإسناد ولم يخرجاه' (from Ḥallāq's footnote, not read on al-Ḥākim's page)."
+ },
+ {
+  "item_ids": [
+   "I3726"
+  ],
+  "collection": "Muṣannaf ʿAbd al-Razzāq / Muṣannaf Ibn Abī Shayba (via al-Suyūṭī, Jamʿ al-jawāmiʿ 15/157 no. 2/910)",
+  "numbers": "ʿAbd al-Razzāq 18990; Ibn Abī Shayba 8635 (numbers per the editor of Jamʿ al-jawāmiʿ, not read on those pages)",
+  "page_link": "https://shamela.ws/book/127677/11203",
+  "bab": "n/a (al-Suyūṭī's musnad of ʿUmar)",
+  "collector_remark": "none on Jamʿ al-jawāmiʿ page; editor: both via 'يحيى بن أبي كثير قال: قال عمر' (broken chain)",
+  "commentary": [
+   {
+    "work": "editor of Jamʿ al-jawāmiʿ, citing Ibn al-Athīr, al-Nihāya",
+    "link": "https://shamela.ws/book/127677/11203",
+    "meaning": "عذق hanging on the tree is not in a secured place (ḥirz), hence no amputation.",
+    "supports_page_use": "Supports the page (report concerns theft-amputation only)."
+   }
+  ],
+  "note": "Mawqūf report of ʿUmar, munqaṭiʿ."
+ },
+ {
+  "item_ids": [
+   "I3751",
+   "I3752",
+   "I3753"
+  ],
+  "collection": "Sunan (Abū Dāwūd, al-Nasāʾī) via Ibn Qudāma, al-Mughnī 9/119",
+  "numbers": "ʿAbd Allāh b. ʿAmr: Abū Dāwūd 1710/4390, al-Nasāʾī 4958 (numbers from memory, not verified on page); Rāfiʿ b. Khadīj 'لا قطع في ثمر ولا كثر': Abū Dāwūd 4388, Ibn Mājah 2593 (not verified on page)",
+  "page_link": "https://shamela.ws/book/8463/4033 (al-Mughnī, where both are quoted)",
+  "bab": "not checked in the collections",
+  "collector_remark": "not checked",
+  "commentary": [
+   {
+    "work": "Ibn Qudāma, al-Mughnī 9/119",
+    "link": "https://shamela.ws/book/8463/4033",
+    "meaning": "Fruit on the tree is outside custody (ḥirz); after the drying-floor, amputation; the needy eating on the spot owe nothing; Ibn al-Mundhir doubts Rāfiʿ's report.",
+    "supports_page_use": "Supports the page's main point; the 'need' clause partly supports the letter."
+   }
+  ],
+  "note": "Collection numbers to be verified on the collection pages (gap)."
+ },
+ {
+  "item_ids": [
+   "I3764",
+   "I3768"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1955 (ʿAbd al-Bāqī; sub-no. 57), 3/1548",
+  "page_link": "https://shamela.ws/book/1727/4989",
+  "bab": "Kitāb al-Ṣayd wa-l-dhabāʾiḥ, باب الأمر بإحسان الذبح والقتل وتحديد الشفرة (editorial heading, not Muslim's)",
+  "collector_remark": "none by Muslim; ʿAbd al-Bāqī glosses القتلة: «الهيئة والحالة»",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 13/107",
+    "link": "https://shamela.ws/book/1711/2917",
+    "meaning": "'فأحسنوا القتلة عام في كل قتيل من الذبائح والقتل قصاصا وفي حد ونحو ذلك' (applies to every killing, animals, retaliation and ḥadd); sharpening the blade and sparing the animal belong to slaughter.",
+    "supports_page_use": "Supports the page's use against slow killing, but only through the killing clause; the blade clause is about animals."
+   }
+  ],
+  "note": "Narrated by Shaddād b. Aws."
+ },
+ {
+  "item_ids": [
+   "I3765",
+   "I3769"
+  ],
+  "collection": "Musnad Aḥmad (Risāla ed.)",
+  "numbers": "Musnad ʿAbd Allāh b. ʿAmr, 11/610-611 (hadith number not recorded by Agent 2; probably 7036)",
+  "page_link": "https://shamela.ws/book/25794/5501 ; https://shamela.ws/book/25794/5502",
+  "bab": "n/a (musnad arrangement)",
+  "collector_remark": "none by Aḥmad; editors (al-Arnaʾūṭ et al.): isnāduhu ḥasan (per Agent 2)",
+  "commentary": [],
+  "note": "Context: said to Quraysh mocking Mohammed at the Kaʿba. Commentary gap."
+ },
+ {
+  "item_ids": [
+   "I3832",
+   "I3836",
+   "I3840"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "976 (ʿAbd al-Bāqī; internal 105 and 108), 2/671",
+  "page_link": "https://shamela.ws/book/1727/2190 ; https://shamela.ws/book/1727/2191",
+  "bab": "Kitāb al-Janāʾiz, باب استئذان النبي ﷺ ربه عز وجل في زيارة قبر أمه (editorial heading, not Muslim's)",
+  "collector_remark": "none (only «واللفظ ليحيى» on version 105)",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim on 976",
+    "link": "not located in this pass (gap; Shamela 1711, vol. 7)",
+    "meaning": "not checked",
+    "supports_page_use": "not checked"
+   }
+  ],
+  "note": "Version 108: he wept at the grave and ended «فزوروا القبور فإنها تذكر الموت»."
+ },
+ {
+  "item_ids": [
+   "I3835",
+   "I3839"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "977 (internal 106 and following), 2/672",
+  "page_link": "https://shamela.ws/book/1727/2192 ; https://shamela.ws/book/1727/2193",
+  "bab": "same editorial heading as 976",
+  "collector_remark": "«كلهم بمعنى حديث أبي سنان» on the further chains (including Sufyān < ʿAlqama b. Marthad < Sulaymān b. Burayda); «قال ابن نمير في روايته: عن عبد الله بن بريدة، عن أبيه»; no grading",
+  "commentary": [],
+  "note": "No mother clause in Muslim's text of 977."
+ },
+ {
+  "item_ids": [
+   "I3833",
+   "I3841"
+  ],
+  "collection": "Sunan al-Tirmidhī",
+  "numbers": "1054 (Shākir 3/361)",
+  "page_link": "https://shamela.ws/book/1435/1830",
+  "bab": "باب ما جاء في الرخصة في زيارة القبور (al-Tirmidhī's own heading)",
+  "collector_remark": "«وفي الباب عن أبي سعيد، وابن مسعود، وأنس، وأبي هريرة، وأم سلمة. حديث بريدة حديث حسن صحيح، والعمل على هذا عند أهل العلم: لا يرون بزيارة القبور بأسا، وهو قول ابن المبارك، والشافعي، وأحمد، وإسحاق» = 'On the topic there are reports from Abū Saʿīd, Ibn Masʿūd, Anas, Abū Hurayra and Umm Salama. Burayda's hadith is ḥasan ṣaḥīḥ; the scholars act on it: they see no harm in visiting graves; this is the view of Ibn al-Mubārak, al-Shāfiʿī, Aḥmad and Isḥāq.'",
+  "commentary": [
+   {
+    "work": "al-Mubārakfūrī, Tuḥfat al-aḥwadhī on 1054",
+    "link": "not located in this pass (gap)",
+    "meaning": "not checked",
+    "supports_page_use": "not checked"
+   }
+  ],
+  "note": "The letter's wording matches al-Tirmidhī exactly."
+ },
+ {
+  "item_ids": [
+   "I3847",
+   "I3848",
+   "I3862"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "968 (internal 92), 2/666",
+  "page_link": "https://shamela.ws/book/1727/2174",
+  "bab": "Kitāb al-Janāʾiz, باب الأمر بتسوية القبر (editorial heading, not Muslim's)",
+  "collector_remark": "none beyond chain notes",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 7/36",
+    "link": "https://shamela.ws/book/1711/1447",
+    "meaning": "The Sunna is that a grave is not raised much: about a span and flat-topped (Shāfiʿī); most scholars (Mālik) prefer a humped grave (from al-Qāḍī ʿIyāḍ).",
+    "supports_page_use": "Supports 'no exemption'; but 'levelling' means a low flat grave, not erasing the grave."
+   }
+  ],
+  "note": "Narrated by Thumāma b. Shufayy about Faḍāla b. ʿUbayd at Rhodes."
+ },
+ {
+  "item_ids": [
+   "I3850",
+   "I3864"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "970 (internal 94), 2/667",
+  "page_link": "https://shamela.ws/book/1727/2177",
+  "bab": "باب النهي عن تجصيص القبر والبناء عليه (editorial heading)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "work": "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 7/36-37 (same section)",
+    "link": "https://shamela.ws/book/1711/1447",
+    "meaning": "Plastering disliked, building forbidden or disliked per context (not read in full in this pass).",
+    "supports_page_use": "Supports (no exemption named)."
+   }
+  ],
+  "note": "Jābir, via Abū al-Zubayr; ellipsis in the page covers «وأن يقعد عليه»."
+ },
+ {
+  "item_ids": [
+   "I3522",
+   "I3532"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī (cited by Agent 3 as evidence, not by the page)",
+  "numbers": "4544 (Fatḥ/ʿAbd al-Bāqī/Sulṭāniyya numbering; al-Bughā number not checked)",
+  "page_link": "https://shamela.ws/book/1681/6636 (Sulṭāniyya 6/33)",
+  "bab": "Kitāb al-Tafsīr, باب ﴿واتقوا يوما ترجعون فيه إلى الله﴾ (al-Bukhārī's own heading)",
+  "collector_remark": "none",
+  "commentary": [],
+  "note": "Ibn ʿAbbās: «آخر آية نزلت على النبي ﷺ آية الربا». Shows al-Baqara received verses at the very end, relevant to Ibn ʿĀshūr's claim that a sūra can stay open for years. Fatḥ al-Bārī page not checked (gap)."
+ }
+]

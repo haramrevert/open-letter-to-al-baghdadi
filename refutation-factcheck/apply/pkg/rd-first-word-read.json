@@ -1,0 +1,45 @@
+{
+ "note": {
+  "id": "rd-first-word-read",
+  "cat": "asbab",
+  "severity": 1,
+  "section": "s14",
+  "title": "'The first word revealed was Read': a Companion in al-Bukhārī disagrees",
+  "en": [
+   "the first word revealed of the Qur’an was: ‘Read’"
+  ],
+  "ar": [
+   "أول كلمة أنزلت في كتاب الله تعالى هي: (اقرأ)"
+  ],
+  "body": "<p>The majority view, stated as fact. <a class=\"bk\" href=\"https://shamela.ws/book/735/7393\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 4922</a> records Jābir ibn ʿAbd Allāh giving a different first revelation: <span lang=ar dir=rtl>سَأَلْتُ أَبَا سَلَمَةَ ... عَنْ أَوَّلِ مَا نَزَلَ مِنَ الْقُرْآنِ، قَالَ: ﴿يا أيها الْمُدَّثِّرُ﴾. قُلْتُ: يَقُولُونَ: ﴿اقْرَأْ ...﴾. فَقَالَ أَبُو سَلَمَةَ: سَأَلْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ ... فَقَالَ جَابِرٌ: لَا أُحَدِّثُكَ إِلَّا مَا حَدَّثَنَا رَسُولُ اللَّهِ</span> ('I asked Abū Salama about the first of the Qurʾān revealed; he said: {O you wrapped in a cloak}. I said: they say {Read}. Abū Salama said: I asked Jābir ... Jābir said: I tell you only what the Messenger of God told us').</p><p>A minor point: 'Read' is the more widely held view, but the letter states it without the dissent recorded in its own most trusted collection.</p>",
+  "sources": [
+   "al-Bukhārī no. 4922 (al-Bughā 4638) (shamela.ws/book/735/7393)"
+  ],
+  "report": "Audit Part D2, Finding F13",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Defensible in both versions; the dissent goes unmentioned",
+  "basis": "Both versions state 'Read' as the first revelation as a fact.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-317",
+   "approved_version": "C-317",
+   "apply_text": "· severity 2 · verdict · Note rd-first-word-read (s14), title and last sentence  \n*Items: I3655, I3658*\n\n- **Problem:** Jābir in al-Bukhārī 4922 (https://shamela.ws/book/735/7393) relays Mohammed's account of being called after a retreat at Ḥirāʾ; the claim that al-Muddaththir was first is Abū Salama's and Jābir's inference. Jābir's fuller version has فإذا الملك الذي جاءني بحراء ('the angel who had come to me at Ḥirāʾ', al-Bukhārī 4925 and no. 4), i.e. an earlier revelation. Ibn Ḥajar, Fatḥ al-Bārī 8/678 (https://shamela.ws/book/1673/5025): first 'after the lapse of revelation' or first with the command to warn, لا أن المراد أنها أولية مطلقة, and he quotes al-Kirmānī: استخرج جابر أول ما نزل يا أيها المدثر باجتهاد وليس هو من روايته، والصحيح ما وقع في حديث عائشة. al-Bukhārī opens his book with ʿĀʾisha's 'Read' account (no. 3).\n- **Now:** Title: 'The first word revealed was Read': a Companion in al-Bukhārī disagrees. Body: A minor point: 'Read' is the more widely held view, but the letter states it without the dissent recorded in its own most trusted collection.\n- **Proposed:** Title: 'The first word revealed was Read': the standard view, with a minority report in al-Bukhārī. Body: A minor point: 'Read' is the more widely held view, and al-Bukhārī opens his collection with it (no. 3). The letter omits the minority report (Abū Salama from Jābir), which the commentators reconcile with it: Jābir's own fuller version has فإذا الملك الذي جاءني بحراء ('the angel who had come to me at Ḥirāʾ'), so al-Muddaththir is first after the pause in revelation, لا أن المراد أنها أولية مطلقة ('not first absolutely'); al-Kirmānī calls Jābir's claim his own inference and ʿĀʾisha's report the correct one (Ibn Ḥajar, Fatḥ al-Bārī 8/678, https://shamela.ws/book/1673/5025).",
+   "original_proposal": "**C-317** · severity 2 · verdict · Note rd-first-word-read (s14), title and last sentence  \n*Items: I3655, I3658*\n\n- **Problem:** Jābir in al-Bukhārī 4922 (https://shamela.ws/book/735/7393) relays Mohammed's account of being called after a retreat at Ḥirāʾ; the claim that al-Muddaththir was first is Abū Salama's and Jābir's inference. Jābir's fuller version has فإذا الملك الذي جاءني بحراء ('the angel who had come to me at Ḥirāʾ', al-Bukhārī 4925 and no. 4), i.e. an earlier revelation. Ibn Ḥajar, Fatḥ al-Bārī 8/678 (https://shamela.ws/book/1673/5025): first 'after the lapse of revelation' or first with the command to warn, لا أن المراد أنها أولية مطلقة, and he quotes al-Kirmānī: استخرج جابر أول ما نزل يا أيها المدثر باجتهاد وليس هو من روايته، والصحيح ما وقع في حديث عائشة. al-Bukhārī opens his book with ʿĀʾisha's 'Read' account (no. 3).\n- **Now:** Title: 'The first word revealed was Read': a Companion in al-Bukhārī disagrees. Body: A minor point: 'Read' is the more widely held view, but the letter states it without the dissent recorded in its own most trusted collection.\n- **Proposed:** Title: 'The first word revealed was Read': the standard view, with a minority report in al-Bukhārī. Body: A minor point: 'Read' is the more widely held view, and al-Bukhārī opens his collection with it (no. 3). The letter omits the minority report (Abū Salama from Jābir), which the commentators reconcile with it: Jābir's own fuller version has فإذا الملك الذي جاءني بحراء ('the angel who had come to me at Ḥirāʾ'), so al-Muddaththir is first after the pause in revelation, لا أن المراد أنها أولية مطلقة ('not first absolutely'); al-Kirmānī calls Jābir's claim his own inference and ʿĀʾisha's report the correct one (Ibn Ḥajar, Fatḥ al-Bārī 8/678, https://shamela.ws/book/1673/5025).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0887",
+   "approved_version": "M-0887",
+   "apply_text": "Translation accurate. The quote stops before the hadith's content, which shows a prior event at Ḥirāʾ ('جاورت بحراء ...'); see I3655.",
+   "original_proposal": "**M-0887** (I3657, translation): Translation accurate. The quote stops before the hadith's content, which shows a prior event at Ḥirāʾ ('جاورت بحراء ...'); see I3655.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

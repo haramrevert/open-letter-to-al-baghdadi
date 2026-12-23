@@ -1,0 +1,62 @@
+{
+ "note": {
+  "id": "rd-risala-praiseworthy",
+  "cat": "misquote",
+  "severity": 1,
+  "section": "s4",
+  "title": "Al-Shāfiʿī calls the second kind 'not forbidden', not 'praiseworthy'",
+  "en": [
+   "This is the opinion expressed by Al-Imam Al-Shafi’i in Al-Risalah, the other three imams and all the scholars for over a thousand years."
+  ],
+  "ar": [
+   "وهذا رأي الإمام الشافعي في كتابه ”الرسالة“ وبقية الأئمة الأربعة وجميع العلماء منذ أكثر من ألف سنة"
+  ],
+  "body": "<p>Overstated. In <a class=\"bk\" href=\"https://shamela.ws/book/8180/645\" target=\"_blank\" rel=\"noopener\"><i>al-Risāla</i> p. 560</a>, chapter on difference, al-Shāfiʿī writes: <span lang=ar dir=rtl>الاختلاف من وجهين أحدهما محرم ولا أقول ذلك في الآخر</span> ('Difference is of two kinds: one is forbidden, and I do not say that of the other'). Where the proof is clear in the Qurʾān or Mohammed's words, <span lang=ar dir=rtl>لم يحل الاختلاف فيه لمن علمه</span> ('difference about it is not permitted to whoever knows it'); where a text admits interpretation or analogy, <span lang=ar dir=rtl>لم أقل أنه يضيق</span> ('I do not say it is restricted').</p><p>So al-Shāfiʿī classes the second kind as not forbidden. He does not call it praiseworthy, and the letter's proof-text for praiseworthy difference, Q 2:213, does not appear in the passage. 'The other three imams and all the scholars for over a thousand years' comes without a source.</p><p>Al-Shāfiʿī also says how such disputes are settled: by proof. <span lang=ar dir=rtl>قل ما اختلفوا فيه إلا وجدنا فيه عندنا دلالة من كتاب الله أو سنة رسوله، أو قياسا عليهما، أو على واحد منهما</span> ('they seldom differed over anything without our finding evidence for it in the Book of God, the sunna of his Messenger, or an analogy from them'), pp. 561–562; and on the Companions' divergent sayings, <span lang=ar dir=rtl>نصير منها إلى ما وافق الكتاب، أو السنة، أو الإجماع، أو كان أصح في القياس</span> ('we go to whichever agrees with the Book, the sunna or consensus, or is sounder by analogy'), pp. 596–597. The letter's next sentence, 'the more merciful ... opinion should be chosen', opens a new paragraph in both versions and is not put under his name; but it replaces his criterion, proof, with another.</p>",
+  "sources": [
+   "al-Shāfiʿī, al-Risāla p. 560 (shamela.ws/book/8180/645)",
+   "al-Shāfiʿī, al-Risāla (ed. Shākir) pp. 561–562, 596–597 (OpenITI Shamela0008180)"
+  ],
+  "report": "Audit Part D, Finding 15",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions",
+  "basis": "The Arabic makes the same attribution to al-Risāla and to 'all the scholars for more than a thousand years'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0372",
+   "approved_version": "M-0372",
+   "apply_text": "Page (§1675): «... لم أقل أنه يضيق [عليه] ضيقَ الخلاف في المنصوص» (Shamela text garbled as «يضيق الخلاق في المنصوص»). Al-Shāfiʿī says it is not as narrow as difference over explicit texts; the cut quote reads as unqualified permission.",
+   "original_proposal": "**M-0372** (I1641, translation): Page (§1675): «... لم أقل أنه يضيق [عليه] ضيقَ الخلاف في المنصوص» (Shamela text garbled as «يضيق الخلاق في المنصوص»). Al-Shāfiʿī says it is not as narrow as difference over explicit texts; the cut quote reads as unqualified permission.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0373",
+   "approved_version": "M-0373",
+   "apply_text": "On p. 562 (§1682), not 561–562; no link. 'Seldom' for «قلّ ما» is right.",
+   "original_proposal": "**M-0373** (I1648, link): On p. 562 (§1682), not 561–562; no link. 'Seldom' for «قلّ ما» is right.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0374",
+   "approved_version": "M-0374",
+   "apply_text": "Answer on p. 597 (§1806); no link.",
+   "original_proposal": "**M-0374** (I1649, link): Answer on p. 597 (§1806); no link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0375",
+   "approved_version": "M-0375",
+   "apply_text": "'561–562' should be '562'; no links.",
+   "original_proposal": "**M-0375** (I1653, link): '561–562' should be '562'; no links.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

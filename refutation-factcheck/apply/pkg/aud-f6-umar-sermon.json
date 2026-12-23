@@ -1,0 +1,80 @@
+{
+ "note": {
+  "id": "aud-f6-umar-sermon",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s22",
+  "title": "ʿUmar's rule is real; the same sermon calls Abū Bakr's pledge hurried",
+  "en": [
+   "Whosoever pledges allegiance to a man without due consultation with Muslims"
+  ],
+  "ar": [
+   "فمن بايع رجلا على غير مشورة من المسلمين"
+  ],
+  "body": "<p><b>ʿUmar does state this rule, but the same sermon undercuts the letter's demand for the consensus of all Muslims.</b> <a class=\"bk\" href=\"https://shamela.ws/book/735/10283\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 6830</a>: <span lang=ar dir=rtl>إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك</span> ('the pledge to Abū Bakr was nothing but a <i>falta</i>, and it went through. It was indeed that'). <a class=\"bk\" href=\"https://shamela.ws/book/1687/871\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab</a>, citing this very report: <span lang=ar dir=rtl>الفلتة كل شيء فعل من غير روية</span> ('anything done without reflection'). ʿUmar adds: <span lang=ar dir=rtl>وخالف عنا علي والزبير ومن معهما</span> ('and ʿAlī and al-Zubayr and those with them stayed away from us'), and says the Anṣār opposed them.</p><p>ʿUmar treats Abū Bakr's case as an exception: 'there is none among you to whom necks stretch as to Abū Bakr'. But by the letter's own source the first caliph was appointed in a hurried meeting while ʿAlī, al-Zubayr and the Anṣār were absent or opposed. Consultation in ʿUmar's sense was never the consent of all Muslims. The letter quotes the rule and leaves out the account around it, the selective quotation its §1 forbids.</p>",
+  "sources": [
+   "al-Bukhārī no. 6830 (al-Bughā 6442) (shamela.ws/book/735/10283)",
+   "Ibn Manẓūr, Lisān al-ʿArab 2/67 (f-l-t)"
+  ],
+  "report": "Audit A, Finding 6; Comparison §5.3; Comparison T2 (فلتة)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic quotes the same rule (فمن بايع رجلا على غير مشورة من المسلمين) and omits the same account of Abū Bakr's pledge.",
+  "verdict_line": "Selective quotation in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-359",
+   "approved_version": "C-359",
+   "apply_text": "· severity 2 · symmetry · Note aud-f6-umar-sermon (s22), before the last sentence  \n*Items: I4085*\n\n- **Problem:** Best defence missing. Ibn al-Athīr, quoted in Lisān al-ʿArab 5/13 (https://shamela.ws/book/1687/2597), explains ʿUmar's rule: ومعنى الحديث: أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق, the fault being two men acting دون الجماعة. The letter could cite this. Against it, Ibn Ḥajar reports al-Khaṭṭābī: no one may hope for what happened to Abū Bakr, المبايعة له أولا في الملأ اليسير, and Ibn Ḥibbān: its start was عن غير ملأ كثير (Fatḥ al-Bārī 12/150, https://shamela.ws/book/1673/7137). So the agreement asked for is of those present, not of all Muslims.\n- **Now:** Consultation in ʿUmar's sense was never the consent of all Muslims.\n- **Proposed:** Best defence: Ibn al-Athīr glosses the rule as أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق ('a pledge ought to come from consultation and agreement'), Lisān al-ʿArab 5/13. But the fault he names is two men acting دون الجماعة ('apart from the community'), and the commentators on al-Bukhārī note that Abū Bakr was first pledged في الملأ اليسير ('in a small gathering'), Fatḥ al-Bārī 12/150. Consultation in ʿUmar's sense was never the consent of all Muslims.",
+   "original_proposal": "**C-359** · severity 2 · symmetry · Note aud-f6-umar-sermon (s22), before the last sentence  \n*Items: I4085*\n\n- **Problem:** Best defence missing. Ibn al-Athīr, quoted in Lisān al-ʿArab 5/13 (https://shamela.ws/book/1687/2597), explains ʿUmar's rule: ومعنى الحديث: أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق, the fault being two men acting دون الجماعة. The letter could cite this. Against it, Ibn Ḥajar reports al-Khaṭṭābī: no one may hope for what happened to Abū Bakr, المبايعة له أولا في الملأ اليسير, and Ibn Ḥibbān: its start was عن غير ملأ كثير (Fatḥ al-Bārī 12/150, https://shamela.ws/book/1673/7137). So the agreement asked for is of those present, not of all Muslims.\n- **Now:** Consultation in ʿUmar's sense was never the consent of all Muslims.\n- **Proposed:** Best defence: Ibn al-Athīr glosses the rule as أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق ('a pledge ought to come from consultation and agreement'), Lisān al-ʿArab 5/13. But the fault he names is two men acting دون الجماعة ('apart from the community'), and the commentators on al-Bukhārī note that Abū Bakr was first pledged في الملأ اليسير ('in a small gathering'), Fatḥ al-Bārī 12/150. Consultation in ʿUmar's sense was never the consent of all Muslims.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-360",
+   "approved_version": "C-360.r1",
+   "apply_text": "Ibn al-Athīr, quoted in Lisān al-ʿArab 2/67 on this very report: أراد بالفلتة الفجأة، ومثل هذه البيعة جديرة بأن تكون مهيجة للشر والفتنة، فعصم الله تعالى من ذلك ووقى ... والفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر ('by falta he meant something sudden; such a pledge is apt to stir up evil and strife, and God protected from that ... a falta is anything done without reflection; it was hastened only for fear the matter would spread'). Abū ʿUbayd, on the same page, says it was sudden لأنها لم ينتظر بها العوام ('because they did not wait for the common people').",
+   "original_proposal": "**C-360** · severity 2 · speaker · Note aud-f6-umar-sermon (s22), Lisān al-ʿArab definition of falta  \n*Items: I4089*\n\n- **Problem:** The definition is Ibn al-Athīr's, quoted by Ibn Manẓūr: وقال ابن الأثير في تفسير حديث عمر ... والفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر (Lisān 2/67, https://shamela.ws/book/1687/871). The note cuts the half that gives the reason for the haste. The same entry quotes Abū ʿUbayd: it was sudden لأنها لم ينتظر بها العوام, the leading Muhājirūn وعامة الأنصار hurried to it, ثم أصفق الكل له.\n- **Now:** Lisān al-ʿArab, citing this very report: الفلتة كل شيء فعل من غير روية ('anything done without reflection').\n- **Proposed:** Ibn al-Athīr, quoted in Lisān al-ʿArab 2/67 on this very report: الفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر ('a falta is anything done without reflection; it was hastened only for fear the matter would spread'). Abū ʿUbayd, on the same page, says it was sudden لأنها لم ينتظر بها العوام ('because they did not wait for the common people').",
+   "evidence": [
+    {
+     "text": "Lisan 2/67, Ibn al-Athir and Abu 'Ubayd on falta",
+     "url": "https://shamela.ws/book/1687/871"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-361",
+   "approved_version": "C-361.r1",
+   "apply_text": "the first caliph was appointed in a hurried meeting: the Anṣār first opposed them (الأنصار خالفونا) and proposed a leader of their own, the pledge was taken amid shouting with Saʿd b. ʿUbāda trampled, and ʿAlī and al-Zubayr stayed away (وخالف عنا علي والزبير); the Anṣār pledged only at the end (al-Bukhārī 6830).",
+   "original_proposal": "**C-361** · severity 2 · application · Note aud-f6-umar-sermon (s22), second paragraph  \n*Items: I4093*\n\n- **Problem:** Overstated. ʿUmar says the Anṣār first opposed them (الأنصار خالفونا، واجتمعوا بأسرهم في سقيفة بني ساعدة), but the same report ends: فبايعته، وبايعه المهاجرون ثم بايعته الأنصار; only Saʿd b. ʿUbāda is shown resisting (al-Bukhārī 6830, https://shamela.ws/book/735/10283, al-Bughā 6/2507). ʿAlī and al-Zubayr were absent (وخالف عنا علي والزبير).\n- **Now:** the first caliph was appointed in a hurried meeting while ʿAlī, al-Zubayr and the Anṣār were absent or opposed.\n- **Proposed:** the first caliph was appointed in a hurried meeting, after the Anṣār had first proposed a leader of their own, while ʿAlī and al-Zubayr were absent.",
+   "evidence": [
+    {
+     "text": "al-Bukhari 6830, al-Bugha 6/2503-2507",
+     "url": "https://shamela.ws/book/735/10283"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0996",
+   "approved_version": "M-0996",
+   "apply_text": "'stayed away from us' fits: Ibn Ḥajar gives the parallel wording تخلفوا في بيت فاطمة ('they stayed behind in Fāṭima's house'), Fatḥ 12/150, https://shamela.ws/book/1673/7137. But the Anṣār's خالفونا is glossed by Ibn Ḥajar as أي لم يجتمعوا معنا في منزل رسول الله ('i.e. they did not gather with us in the Messenger's house'), not 'opposed'. Agent 1 linked the quote to Lisān; it is from al-Bukhārī 6830.",
+   "original_proposal": "**M-0996** (I4090, translation): 'stayed away from us' fits: Ibn Ḥajar gives the parallel wording تخلفوا في بيت فاطمة ('they stayed behind in Fāṭima's house'), Fatḥ 12/150, https://shamela.ws/book/1673/7137. But the Anṣār's خالفونا is glossed by Ibn Ḥajar as أي لم يجتمعوا معنا في منزل رسول الله ('i.e. they did not gather with us in the Messenger's house'), not 'opposed'. Agent 1 linked the quote to Lisān; it is from al-Bukhārī 6830.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0997",
+   "approved_version": "M-0997",
+   "apply_text": "No link. Lisān 2/67 = https://shamela.ws/book/1687/871 (page title checked). Speaker should be marked as Ibn al-Athīr.",
+   "original_proposal": "**M-0997** (I4097, link): No link. Lisān 2/67 = https://shamela.ws/book/1687/871 (page title checked). Speaker should be marked as Ibn al-Athīr.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

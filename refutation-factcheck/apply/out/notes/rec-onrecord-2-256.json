@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "rec-onrecord-2-256",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "s13",
+  "title": "\"No one can claim it was abrogated\": the Saudi Grand Mufti gives abrogation as the first of two scholarly views",
+  "en": [
+   "It is known that the verse: ‘There is no compulsion in religion’ was revealed after the Conquest of Mecca, hence, no one can claim that it was abrogated."
+  ],
+  "ar": [
+   "فلا يستطيع أحد أن يقول بأنها منسوخة"
+  ],
+  "body": "<p><b>The Grand Mufti of Saudi Arabia, in a fatwa printed under the heading <span lang=ar dir=rtl>آية منسوخة</span> ('an abrogated verse'), gave abrogation by the verse of the sword as the first of the scholars' two readings of the verse and did not reject it; the second restricts it to jizya-payers, and he adds the Burayda hadith (Muslim 1731) in its support. Neither reading is the letter's general 'no compulsion' (<i>Majmūʿ fatāwā</i> 5/408-409). Ibn ʿUthaymīn, while denying that Islam compels anyone, said that it would have the right to.</b></p><p><b>ʿAbd al-ʿAzīz Ibn Bāz (d. 1999), Grand Mufti of Saudi Arabia 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee</b>, <a class=\"bk\" href=\"https://shamela.ws/book/21537/2457\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ fatāwā</i> 5/408</a> to 409, asked whether Q 2:256 is general: <span lang=ar dir=rtl>للعلماء في الآية الكريمة قولان</span> (\"the scholars have two views on the verse\"). First, <span lang=ar dir=rtl>أنها وأمثالها منسوخات بآية السيف</span> (\"that it and verses like it are abrogated by the Verse of the Sword\"); second, <span lang=ar dir=rtl>أنها في أهل الكتاب ومن في حكمهم كالمجوس إذا سلموا الجزية</span> (\"that it concerns the People of the Book and those treated like them, such as the Magians, once they pay the jizya\"), <a class=\"bk\" href=\"https://shamela.ws/book/21537/2458\" target=\"_blank\" rel=\"noopener\">5/409</a>. On either view, he concludes, the verse is no proof against the duty of jihad.</p><p><b>Muḥammad ibn Ṣāliḥ al-ʿUthaymīn (d. 2001), member of the Council of Senior Scholars</b>, <a class=\"bk\" href=\"https://shamela.ws/book/10649/3126\" target=\"_blank\" rel=\"noopener\"><i>al-Sharḥ al-mumtiʿ</i> 8/60</a>, answering, in his oral commentary, the claim «<span lang=ar dir=rtl>ما يدعيه اليهود والنصارى اليوم ... أن الإسلام دين جبروت</span>» ('what the Jews and Christians claim today ... that Islam is a religion of tyranny'): <span lang=ar dir=rtl>فالإسلام لا يرغم أحدا، ثم لو فرض أنه أرغم فله الحق؛ لأن الإسلام دين الله عز وجل فرضه على عباده</span> (\"Islam forces no one; and even supposing it compelled, it would have the right, because Islam is God's religion, which he imposed on his servants\"). Just before, he rules that if they offer the jizya <span lang=ar dir=rtl>فلا يجوز قتالهم</span> (\"it is not permitted to fight them\"), and he calls accepting the jizya in place of fighting <span lang=ar dir=rtl>من تخفيف الله</span> (\"a lightening from God\"). The right to compel is a supposition, not a ruling, and he does not call the verse abrogated.</p><p>The classical exegetes who record the abrogation view (al-Ṭabarī from Ibn Zayd, al-Qurṭubī, Ibn al-Jawzī) are quoted in the note on the dating of this verse. The late-dating reports in al-Ṭabarī (nos. 5829, 5832) carry Ibn Bāz's second reading: where the verse is dated late, it protects jizya-payers.</p>",
+  "sources": [
+   "Ibn Bāz, Majmūʿ fatāwā, \"Āya mansūkha\", <a href=\"https://shamela.ws/book/21537/2457\">5/408</a>, <a href=\"https://shamela.ws/book/21537/2458\">5/409</a>",
+   "<a href=\"https://shamela.ws/book/10649/3126\">Ibn ʿUthaymīn, al-Sharḥ al-mumtiʿ 8/60</a>"
+  ],
+  "report": "Refusals report §4a no. 2 (point 13, full) and no. 3 (point 13, partial); §4b no. 12 already covered by aud-f7-dating; quotes re-read on the pages Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic says the same (فلا يستطيع أحد أن يقول بأنها منسوخة) after the same dating, as the English does."
+ }
+}

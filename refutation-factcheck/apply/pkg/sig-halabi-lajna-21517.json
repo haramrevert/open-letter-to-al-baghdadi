@@ -1,0 +1,78 @@
+{
+ "note": {
+  "id": "sig-halabi-lajna-21517",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s21",
+  "title": "Saudi Permanent Committee banned a signatory's books on this point",
+  "en": [
+   "Ibn Abbas said that ruling by other than God’s commandments is ‘disbelief short of disbelief.’"
+  ],
+  "ar": [
+   "قال ابن عباس رضي الله عنهما بأن الحكم بغير ما أنزل الله تعالى هو"
+  ],
+  "body": "<p><b>The letter presents its reading of 'disbelief short of disbelief' as settled. Saudi Arabia's highest fatwa body censured one of its own signatories, Ali al-Halabi, for his position on this question.</b></p><p>Fatwa no. 21517 of the Permanent Committee for Scholarly Research and Ifta (<i>Fatāwā al-Lajna al-Dāʾima</i>, second series, vol. 2, ʿaqīda) was signed by ʿAbd al-ʿAzīz Āl al-Shaykh, the Grand Mufti, with ʿAbdullāh al-Ghudayyān, Ṣāliḥ al-Fawzān and Bakr Abū Zayd. It rules on al-Halabi's <i>al-Taḥdhīr min Fitnat al-Takfīr</i> and <i>Ṣayḥat Nadhīr</i>. It says the first rests on the Murjiʾa doctrine of limiting kufr to denial or deliberate istiḥlāl. It also charges him with misquoting Ibn Kathīr, and with falsely attributing to Ibn Taymiyya the view that ruling by other than God's law is not kufr without istiḥlāl. Neither book may be printed, published or distributed.</p><p>The letter goes further than al-Halabi in one respect: it calls a ruler who blocks the Sharia entirely a disbeliever. Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is still the side of the dispute that the Committee condemned. The letter does not mention the other side.</p>",
+  "sources": [
+   "Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, 2nd series, vol. 2 (English translation: https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html)"
+  ],
+  "report": "Signatories report §4, no. 49 Ali al-Halabi, item 6 (translation page fetched; paraphrased, not quoted)",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Same claim in both versions; the opposing fatwa goes unmentioned",
+  "basis": "EN and AR §21 both give Ibn Abbas's 'kufr duna kufr' («كفر دون كفر») with no mention of the opposing view; no wording error.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-354",
+   "approved_version": "C-354",
+   "apply_text": "· severity 2 · translation · Note sig-halabi-lajna-21517 (s21), 'Saudi Permanent Committee banned a signatory's books on this point'  \n*Items: I4046*\n\n- **Problem:** The fatwa says the Murjiʾa يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي ('limit kufr to the kufr of denial, belying, and inward istiḥlāl'), Fatāwā al-Lajna, second collection 2/137 (https://shamela.ws/book/21772/930). The note's 'denial or deliberate istiḥlāl' drops 'belying' and turns 'of the heart' into 'deliberate', which changes the doctrine described.\n- **Now:** limiting kufr to denial or deliberate istiḥlāl.\n- **Proposed:** limiting kufr to denial, belying and inward istiḥlāl (holding the forbidden lawful in the heart).",
+   "original_proposal": "**C-354** · severity 2 · translation · Note sig-halabi-lajna-21517 (s21), 'Saudi Permanent Committee banned a signatory's books on this point'  \n*Items: I4046*\n\n- **Problem:** The fatwa says the Murjiʾa يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي ('limit kufr to the kufr of denial, belying, and inward istiḥlāl'), Fatāwā al-Lajna, second collection 2/137 (https://shamela.ws/book/21772/930). The note's 'denial or deliberate istiḥlāl' drops 'belying' and turns 'of the heart' into 'deliberate', which changes the doctrine described.\n- **Now:** limiting kufr to denial or deliberate istiḥlāl.\n- **Proposed:** limiting kufr to denial, belying and inward istiḥlāl (holding the forbidden lawful in the heart).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-355",
+   "approved_version": "C-355",
+   "apply_text": "· severity 2 · consistency · Note sig-halabi-lajna-21517 (s21), last paragraph  \n*Items: I4051*\n\n- **Problem:** The Committee condemned limiting kufr to belief (denial, belying, inward istiḥlāl). The letter counts blocking the Sharia entirely as kufr, which is kufr by act, so it is not the doctrine named. Where the letter does meet the Committee's side is partial non-implementation: it calls a ruler who 'does not implement part of it' only an evildoer (letter §21), while the same Committee's fatwa 10684 calls whoever prefers man-made law an unbeliever even if he prays (Fatāwā al-Lajna I 2/70, https://shamela.ws/book/8381/1145). Agent 3's 'leans toward' is vague; the point should be stated exactly. Also note rd-ibn-abbas-levels uses the denial line for Ibn ʿAbbās (see I3975).\n- **Now:** Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is still the side of the dispute that the Committee condemned.\n- **Proposed:** Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is not the doctrine the Committee named, since the letter counts blocking the Sharia entirely as kufr by act. But on a ruler who replaces part of the Sharia it sides with al-Halabi against the Committee, whose fatwa 10684 calls whoever prefers man-made law an unbeliever even if he prays and fasts (Fatāwā al-Lajna I 2/70).",
+   "original_proposal": "**C-355** · severity 2 · consistency · Note sig-halabi-lajna-21517 (s21), last paragraph  \n*Items: I4051*\n\n- **Problem:** The Committee condemned limiting kufr to belief (denial, belying, inward istiḥlāl). The letter counts blocking the Sharia entirely as kufr, which is kufr by act, so it is not the doctrine named. Where the letter does meet the Committee's side is partial non-implementation: it calls a ruler who 'does not implement part of it' only an evildoer (letter §21), while the same Committee's fatwa 10684 calls whoever prefers man-made law an unbeliever even if he prays (Fatāwā al-Lajna I 2/70, https://shamela.ws/book/8381/1145). Agent 3's 'leans toward' is vague; the point should be stated exactly. Also note rd-ibn-abbas-levels uses the denial line for Ibn ʿAbbās (see I3975).\n- **Now:** Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is still the side of the dispute that the Committee condemned.\n- **Proposed:** Its summary of Ibn ʿAbbās, that whoever does not implement the Sharia 'is not a disbeliever', is not the doctrine the Committee named, since the letter counts blocking the Sharia entirely as kufr by act. But on a ruler who replaces part of the Sharia it sides with al-Halabi against the Committee, whose fatwa 10684 calls whoever prefers man-made law an unbeliever even if he prays and fasts (Fatāwā al-Lajna I 2/70).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-356",
+   "approved_version": "C-356",
+   "apply_text": "· severity 2 · link · Note sig-halabi-lajna-21517 (s21), sources list  \n*Items: I4053*\n\n- **Problem:** Only an English translation on a partisan site is given. The Arabic original is on Shamela: Fatāwā al-Lajna al-Dāʾima, second collection 2/137-139, fatwa 21517 (https://shamela.ws/book/21772/930; read on /930 by me, /931-/932 per Agent 2).\n- **Now:** Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, 2nd series, vol. 2 (English translation: https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html)\n- **Proposed:** Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, second collection 2/137-139 (https://shamela.ws/book/21772/930, /931, /932); English translation: https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html",
+   "original_proposal": "**C-356** · severity 2 · link · Note sig-halabi-lajna-21517 (s21), sources list  \n*Items: I4053*\n\n- **Problem:** Only an English translation on a partisan site is given. The Arabic original is on Shamela: Fatāwā al-Lajna al-Dāʾima, second collection 2/137-139, fatwa 21517 (https://shamela.ws/book/21772/930; read on /930 by me, /931-/932 per Agent 2).\n- **Now:** Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, 2nd series, vol. 2 (English translation: https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html)\n- **Proposed:** Permanent Committee, fatwa no. 21517, Fatāwā al-Lajna al-Dāʾima, second collection 2/137-139 (https://shamela.ws/book/21772/930, /931, /932); English translation: https://www.salafi-dawah.com/a-warning-against-the-two-books-entitled-al-tahdhir-min-fitnat-al-takfir-and-sayhat-nadhir-compiled-by-ali-hasan-al-halabi.html",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0985",
+   "approved_version": "M-0985.r1",
+   "apply_text": "'Saudi Arabia's highest fatwa body censured Ali al-Halabi, himself a signatory of the letter (EN no. 49, AR no. 65), for his position on this question.' Change 'limiting kufr to denial or deliberate istiḥlāl' to 'limiting kufr to denial, belying and istiḥlāl of the heart (يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي)'. Add to Sources: 'Fatāwā al-Lajna al-Dāʾima, second collection 2/137–139 (shamela.ws/book/21772/930, /931, /932)', keeping the English translation as secondary.",
+   "original_proposal": "**M-0985** (I4041, other): 'one of its own signatories' reads as the Committee's signatories; al-Halabi is signatory no. 49 of the letter (en_sign.json). Primary text is on Shamela: Fatāwā al-Lajna al-Dāʾima, second collection, 2/137-139, https://shamela.ws/book/21772/930 (Agent 2).",
+   "evidence": [
+    {
+     "text": "الفتوى رقم (٢١٥١٧) ... علي حسن الحلبي ... بناه مؤلفه على مذهب المرجئة البدعي الباطل الذين يحصرون الكفر بكفر الجحود والتكذيب والاستحلال القلبي",
+     "url": "https://shamela.ws/book/21772/930"
+    },
+    {
+     "text": "لا يجوز طبعهما ولا نشرهما ولا تداولهما ... عبد العزيز بن عبد الله آل الشيخ",
+     "url": "https://shamela.ws/book/21772/932"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0986",
+   "approved_version": "M-0986",
+   "apply_text": "No page link. Fatwa 21517 is at https://shamela.ws/book/21772/930 (2/137), continuing /931, /932.",
+   "original_proposal": "**M-0986** (I4042, link): No page link. Fatwa 21517 is at https://shamela.ws/book/21772/930 (2/137), continuing /931, /932.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

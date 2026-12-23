@@ -1,0 +1,75 @@
+{
+ "note": {
+  "id": "sig-ar-honorific-lay-heads",
+  "cat": "diff",
+  "severity": 1,
+  "section": "signatories",
+  "title": "Arabic gives lay leaders the scholar's honorific",
+  "en": [
+   "19. Azhar Aziz",
+   "22. Nihad Awad",
+   "26. Naeem Baig"
+  ],
+  "ar": [
+   "فضيلة الشيخ أزهر عزيز",
+   "فضيلة الشيخ نهاد عوض",
+   "فضيلة الشيخ نعيم بيغ"
+  ],
+  "body": "<p><b>The Arabic list styles the lay heads of ISNA, CAIR and ICNA <span lang=ar dir=rtl>فضيلة الشيخ</span>, a courtesy form normally kept for religious scholars. The English gives them no title.</b></p><p>Nihad Awad (CAIR) holds a BS in civil engineering from the University of Minnesota, and no religious training is recorded. Naeem Baig (ICNA)'s official speaker biography names no degree; it says he is 'a student of Islam' and lists three units of clinical pastoral education. Azhar Aziz (ISNA)'s training is in finance and business, and no Islamic training was found. The Arabic list also calls Oussama Jammal of USCMO <span lang=ar dir=rtl>الشيخ</span>; no Islamic training of his was found.</p>",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nihad_Awad",
+   "https://parliamentofreligions.org/speakers/naeem-baig/",
+   "https://www.linkedin.com/in/azhar-azeez-a60baa38a/"
+  ],
+  "report": "Signatories report §7.1 A; §6 nos. 19, 22, 26, 66",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Arabic inflates lay leaders to religious scholars",
+  "basis": "EN lists the three with no title; AR prefixes «فضيلة الشيخ» to each; the sources show no religious training.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-1093",
+   "approved_version": "M-1093",
+   "apply_text": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "original_proposal": "**M-1093** (I4526, lexicon): Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1094",
+   "approved_version": "M-1094",
+   "apply_text": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "original_proposal": "**M-1094** (I4527, lexicon): Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1095",
+   "approved_version": "M-1095",
+   "apply_text": "LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+   "original_proposal": "**M-1095** (I4532, link): LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1096",
+   "approved_version": "M-1096",
+   "apply_text": "Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "original_proposal": "**M-1096** (I4533, lexicon): Classically al-shaykh is an elder (Lisān 3/31: «الشيخ: الذي استبانت فيه السن وظهر عليه الشيب», https://shamela.ws/book/1687/1473) and a tribal or community head; the scholar's sense is a later, modern-use extension. «فضيلة الشيخ» as a religious-scholar honorific is modern usage (label it so). The 'الشيخ' for Oussama Jammal can be the community-leader sense and is weaker evidence of inflation than «فضيلة».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1097",
+   "approved_version": "M-1097",
+   "apply_text": "LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+   "original_proposal": "**M-1097** (I4536, link): LinkedIn refuses automated access; NABIC profile supports the claim ('a bachelor's degree in Finance and an MBA').",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

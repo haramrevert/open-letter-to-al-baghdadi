@@ -1,0 +1,865 @@
+[
+ {
+  "id": "C-001",
+  "v": "ok",
+  "why": "An absence in our sources should be stated as our finding, not as fact; the wording does that without weakening the point.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-002",
+  "v": "ok",
+  "why": "The note gives only Shafi'i and Hanafi pages; limiting the claim to them is accurate.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Rawda 10/46 (conquest route)",
+    "url": "https://shamela.ws/book/499/3975"
+   },
+   {
+    "text": "Rida, al-Khilafa p. 44",
+    "url": "https://shamela.ws/book/9682/38"
+   }
+  ]
+ },
+ {
+  "id": "C-003",
+  "v": "ok",
+  "why": "Read on the page: the case is a vacancy («فإذا مات الإمام») and the sentence ends «وإن كان عاصيا بفعله». Adding it keeps the source whole and shows the conqueror sins.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Rawda 10/46: «فوجهان، أصحهما: انعقادها لما ذكرناه، وإن كان عاصيا بفعله»",
+    "url": "https://shamela.ws/book/499/3975"
+   }
+  ]
+ },
+ {
+  "id": "C-004",
+  "v": "ok",
+  "why": "Read on p. 44: 'the mu'tamad of the Hanafis' is Rida's own sentence; Ibn al-Humam (after al-Ghazali) is narrower: only if knowledge and probity cannot be found and removing him would stir unbearable strife. Correct speaker split.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«والمعتمد عند الحنفية أن إمامتهم صحيحة مطلقا ... قال الكمال بن الهمام ... لو تعذر وجود العلم والعدالة ... وكان في صرفه إثارة فتنة لا تطاق»",
+    "url": "https://shamela.ws/book/9682/38"
+   }
+  ]
+ },
+ {
+  "id": "C-005",
+  "v": "ok",
+  "why": "Read on p. 45. Rida compares rule by conquest to carrion and pork in necessity and says it must always be removed when possible; this agrees with the approved line that a ruler's standing is open to removal (C-122.r1, C-351.r1).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«سلطة التغلب كأكل الميتة ولحم الخنزير عند الضرورة ... يجب السعي دائما لإزالتها عند الإمكان»",
+    "url": "https://shamela.ws/book/9682/39"
+   }
+  ]
+ },
+ {
+  "id": "C-006",
+  "v": "ok",
+  "why": "The letter's English does carry 'Even then fatwas must follow Islamic legal theory as defined in the Classical texts' (checked on the page); noting that it moves the usul books from the mufti's qualification to the fatwa's method is accurate.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-007",
+  "v": "ok",
+  "why": "Read on Fath al-qadir 7/256: the Hidaya text makes ijtihad a condition of preference, not validity, for the judge. It is the same page the note cites; quoting it keeps the source whole.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«فالصحيح أنها ليست شرطا للولاية بل للأولوية ... فأما تقليد الجاهل فصحيح عندنا»",
+    "url": "https://shamela.ws/book/21744/3352"
+   }
+  ]
+ },
+ {
+  "id": "C-008",
+  "v": "ok",
+  "why": "Read on the page: the Mawsu'a's next words allow following such a fatwa now because mujtahids are few or none.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«وتسمى فتيا مجازا للشبه، ويجوز الأخذ بها في هذه الأزمان لقلة المجتهدين أو انعدامهم»",
+    "url": "https://shamela.ws/book/11430/20140"
+   }
+  ]
+ },
+ {
+  "id": "C-009",
+  "v": "ok",
+  "why": "Read 5/104-105: al-Shatibi rejects 'take the lighter view' but never calls it a minority view; his editor names al-Razi as the defender and reports it from the Zahiris.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "5/104 n.: «حكاه أبو منصور عن أهل الظاهر»",
+    "url": "https://shamela.ws/book/11435/2395"
+   },
+   {
+    "text": "5/105 n.: «المصنف ينقل عن المحصول ٦/١٥٩-١٦٠ ... ومراده ... الرازي»",
+    "url": "https://shamela.ws/book/11435/2396"
+   }
+  ]
+ },
+ {
+  "id": "C-010",
+  "v": "revise",
+  "why": "Dropping 'minority' is right (unsourced head-count, rule 1). But the proposal also deletes Ibn al-Humam, and he really is an advocate: Fath al-qadir 7/258 says he knows nothing in text or reason that bars the layman from taking, in each question, the mujtahid whose view is lighter for him. Keep him, with the page, and add al-Razi and the Zahiris.",
+  "fix": "It is defended by named scholars: the Hanafi Ibn al-Humam, «وأنا لا أدري ما يمنع هذا من النقل أو العقل وكون الإنسان يتبع ما هو أخف على نفسه من قول مجتهد مسوغ له الاجتهاد ما علمت من الشرع ذمه عليه» ('I do not know what in text or reason bars this; I know nothing in the Sharia that blames a man for following the view lighter on himself from a mujtahid entitled to ijtihad'), Fath al-qadir 7/258 (https://shamela.ws/book/21744/3354); Fakhr al-Din al-Razi, whom al-Shatibi answers (al-Mahsul 6/159-160, as al-Shatibi's editor identifies him, al-Muwafaqat 5/105 n. 3); and the Zahiris, as Abu Mansur reports (5/104 n. 2). Al-Shatibi rejects it.",
+  "evidence": [
+   {
+    "text": "Fath al-qadir 7/258: «وإلا أخذ العامي في كل مسألة بقول مجتهد قوله أخف عليه. وأنا لا أدري ما يمنع هذا من النقل أو العقل»",
+    "url": "https://shamela.ws/book/21744/3354"
+   },
+   {
+    "text": "al-Muwafaqat 5/105 n. 3 (al-Razi)",
+    "url": "https://shamela.ws/book/11435/2396"
+   },
+   {
+    "text": "5/104 n. 2 (Zahiris)",
+    "url": "https://shamela.ws/book/11435/2395"
+   }
+  ]
+ },
+ {
+  "id": "C-011",
+  "v": "ok",
+  "why": "Read al-Mughni 6/275: the 2:1 rule applied as settled law, citing Q 4:11. Replaces an unsourced usul claim with a page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«أربعة من الذكور يعصبون أخواتهم ... ويقتسمون ما ورثوا للذكر مثل حظ الأنثيين»",
+    "url": "https://shamela.ws/book/8463/2597"
+   }
+  ]
+ },
+ {
+  "id": "C-012",
+  "v": "ok",
+  "why": "Accurate: the letter's rule as written is about verses; partial quoting of jurists is the same fault, and §24 breaks it with scripture itself.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-013",
+  "v": "ok",
+  "why": "Read al-Majmu' 1/44: the fourth grade must know, transmit and understand the school; 'only transmits' understated it.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«أن يقوم بحفظ المذهب ونقله وفهمه في الواضحات والمشكلات ولكن عنده ضعف في تقرير أدلته»",
+    "url": "https://shamela.ws/book/2186/43"
+   }
+  ]
+ },
+ {
+  "id": "C-014",
+  "v": "ok",
+  "why": "Read on the page: al-Arna'ut says Ibn Hibban, Ibn Khuzayma and al-Hakim graded the al-Walid b. 'Ubayd Allah route sound. Symmetry rule: give both gradings.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«حديث حسن، وهذا إسناد منقطع» ... «وقد صحح حديثه هذا ابن حبان وابن خزيمة والحاكم»",
+    "url": "https://shamela.ws/book/117359/383"
+   }
+  ]
+ },
+ {
+  "id": "C-015",
+  "v": "ok",
+  "why": "Read both pages. The chain is weak (al-Tirmidhi: not connected; al-Arna'ut: weak), and al-Arna'ut lists scholars who accepted it. The fix keeps the chain verdict first and the acceptance as their view, as rule 1 asks.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«إسناده ضعيف ... لكن مال إلى القول بصحته غير واحد من المحققين ... والجويني ... والخطيب ... وابن تيمية ... وابن كثير ... وابن القيم»",
+    "url": "https://shamela.ws/book/117359/3026"
+   },
+   {
+    "text": "al-Tirmidhi 1328: «ليس إسناده عندي بمتصل»",
+    "url": "https://shamela.ws/book/1435/2299"
+   }
+  ]
+ },
+ {
+  "id": "C-016",
+  "v": "ok",
+  "why": "Mechanical: page links replace OpenITI ids (rule 7). Both pages open and match.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fath al-qadir 7/256",
+    "url": "https://shamela.ws/book/21744/3352"
+   },
+   {
+    "text": "al-Majmu' 1/44",
+    "url": "https://shamela.ws/book/2186/43"
+   }
+  ]
+ },
+ {
+  "id": "C-017",
+  "v": "ok",
+  "why": "The claim must not go past the sources: two of the six biographies give no subjects or no education. 'At least four, probably six' states what we have. (External pages not reopened here; the fact-checker's reading is specific.)",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-018",
+  "v": "revise",
+  "why": "The al-Shatibi point is on 5/52 as quoted. But 'the strictest classical voice on this' is an unsourced superlative; call him the strict voice the refutation itself cites.",
+  "fix": "Point 2 in the body defines the mastery it means: grammar, morphology, rhetoric, poetry, etymology and Qur'anic exegesis. Even al-Shatibi, the strict voice this refutation cites, leaves out of the mujtahid's required Arabic rare vocabulary, applied morphology and «ما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية» ('what concerns poetry as poetry, such as prosody and rhyme'), al-Muwafaqat 5/52 (https://shamela.ws/book/11435/2343).",
+  "evidence": [
+   {
+    "text": "«ما عدا الغريب، والتصريف المسمى بالفعل، وما يتعلق بالشعر من حيث هو الشعر كالعروض والقافية، فإن هذا غير مفتقر إليه هنا»",
+    "url": "https://shamela.ws/book/11435/2343"
+   }
+  ]
+ },
+ {
+  "id": "C-019",
+  "v": "ok",
+  "why": "Citation fix: the 'غواصا' sentence is ¶1484 (2/869), as note 6 and the Juwayni note already give; the archive link is the one the page already uses.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Burhan 2/869 scan",
+    "url": "https://archive.org/details/Pdf0881/page/n825/mode/1up"
+   }
+  ]
+ },
+ {
+  "id": "C-020",
+  "v": "ok",
+  "why": "Checked: the letter's own Arabic text carries «فإما نادر وإما معدوم» (it appears twice on the page, once in the letter's footnote). The note should not imply it was hidden.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmu' 13/341: «وأما في ألفاظ القرآن فإما نادر وإما معدوم»",
+    "url": "https://shamela.ws/book/7289/6980"
+   }
+  ]
+ },
+ {
+  "id": "C-021",
+  "v": "ok",
+  "why": "Names the reading and points to the note that sources it; no new claim.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-022",
+  "v": "ok",
+  "why": "Mechanical link fix; page 5/53 opens.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Muwafaqat 5/53",
+    "url": "https://shamela.ws/book/11435/2344"
+   }
+  ]
+ },
+ {
+  "id": "C-023",
+  "v": "revise",
+  "why": "Page checked. Under rule 1 a claim of consensus is presented as the author's claim, not as a ground; 'grounds it in the Companions' consensus' should read 'claims the Companions' consensus'.",
+  "fix": "That the layman asks the learned and follows them is the position of the four schools. Al-Ghazali claims the Companions' consensus for it: «فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد» ('they gave fatwas to the common people and did not order them to reach the rank of ijtihad'), al-Mustasfa p. 372 (https://shamela.ws/book/5459/370).",
+  "evidence": [
+   {
+    "text": "«أحدهما: إجماع الصحابة فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد»",
+    "url": "https://shamela.ws/book/5459/370"
+   }
+  ]
+ },
+ {
+  "id": "C-024",
+  "v": "ok",
+  "why": "Checked on the page: the letter's §3 credits the words to Abu al-Bara' al-Hindi («افتحوا المصحف ... اتركوا الجميع واقرأوا القرآن»). Attributing the quote to its real speaker is rule 9.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-025",
+  "v": "ok",
+  "why": "Read: al-Tirmidhi 2950 says «هذا حديث حسن», and Da'if al-Jami' 5737 has only «(ت) عن ابن عباس» with al-Albani's 'weak'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 2950: «هذا حديث حسن»",
+    "url": "https://shamela.ws/book/1435/5031"
+   },
+   {
+    "text": "Da'if al-Jami' 5737",
+    "url": "https://shamela.ws/book/1663/5683"
+   }
+  ]
+ },
+ {
+  "id": "C-026",
+  "v": "ok",
+  "why": "Mechanical link fix.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Muhalla 1/85",
+    "url": "https://shamela.ws/book/767/65"
+   }
+  ]
+ },
+ {
+  "id": "C-027",
+  "v": "ok",
+  "why": "Read 1/75 in the linked edition: the passage is there, said of the Surayjiyya question, with al-Qarafi's approval. Page number now matches the link.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«هذه المسألة لا يصح التقليد فيها والتقليد فيها فسوق ... وهذا بيان حسن ظاهر»",
+    "url": "https://shamela.ws/book/2215/74"
+   }
+  ]
+ },
+ {
+  "id": "C-028",
+  "v": "ok",
+  "why": "Accurate and consistent with M-0785.r1: point 12's 'consensus' is itself a claim, and the §12 notes show the manuals against it.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-029",
+  "v": "ok",
+  "why": "Checked the letter's Arabic: «الجهاد في الإسلام دفاعي», «يجب اعتبار اليزيديين من أهل الكتاب», «لا يجوز الرق في الإسلام». The fault is stating one side as 'Islam' without saying the schools differ; the fix states it exactly.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-030",
+  "v": "ok",
+  "why": "Read Fath 7/409 and both numberings (946 / al-Bugha 904). Ibn Hajar reports the majority view as his report, which the fix attributes to him.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«وأما ما لا قطع فيه فقال الجمهور أيضا: المصيب واحد»",
+    "url": "https://shamela.ws/book/1673/4237"
+   },
+   {
+    "text": "al-Bugha no. 904",
+    "url": "https://shamela.ws/book/735/1537"
+   }
+  ]
+ },
+ {
+  "id": "C-031",
+  "v": "ok",
+  "why": "Mechanical link fix; quote read on 2/23.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«ثم العلماء إنما ينكرون ما أجمع عليه أما المختلف فيه فلا إنكار فيه»",
+    "url": "https://shamela.ws/book/1711/267"
+   }
+  ]
+ },
+ {
+  "id": "C-032",
+  "v": "ok",
+  "why": "Read I'lam 1/69, Ibn Hibban 5199 and Abu Dawud 3006. Ibn Hibban has the handing over to al-Zubayr «فمسه بعذاب» and the man is Huyayy's uncle; Abu Dawud's sound report has no torture. Keeps the athar, graded by chain, without softening.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "I'lam 1/69: «لما ظهر له كذبه في دعوى ذهابه بالإنفاق بقوله: المال كثير والعهد أقرب من ذلك»",
+    "url": "https://shamela.ws/book/11496/67"
+   },
+   {
+    "text": "Ibn Hibban 5199: «لعم حيي ... فدفعه رسول الله إلى الزبير بن العوام، فمسه بعذاب»",
+    "url": "https://shamela.ws/book/1729/7733"
+   },
+   {
+    "text": "Abu Dawud 3006 (إسناده صحيح)",
+    "url": "https://shamela.ws/book/117359/2508"
+   }
+  ]
+ },
+ {
+  "id": "C-033",
+  "v": "revise",
+  "why": "The passage was found and read: Ighathat al-lahfan (al-Fiqi) 1/330, the edition the page already cites elsewhere. Add the link and quote instead of leaving 'to be added'.",
+  "fix": "and his own rule elsewhere keeps obligations, prohibitions and the fixed hudud out of change: «الأحكام نوعان: نوع لا يتغير عن حالة واحدة هو عليها، لا بحسب الأزمنة ولا الأمكنة، ولا اجتهاد الأئمة، كوجوب الواجبات، وتحريم المحرمات، والحدود» ('rulings are of two kinds: one does not change from its state by time, place or the imams' ijtihad, such as the obligation of duties, the prohibition of forbidden things, and the hudud'), Ighathat al-lahfan 1/330 (https://shamela.ws/book/11688/334).",
+  "evidence": [
+   {
+    "text": "Ighathat 1/330: «الأحكام نوعان: نوع لا يتغير ... كوجوب الواجبات، وتحريم المحرمات، والحدود»",
+    "url": "https://shamela.ws/book/11688/334"
+   }
+  ]
+ },
+ {
+  "id": "C-034",
+  "v": "ok",
+  "why": "Mechanical link fix.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "I'lam 1/69",
+    "url": "https://shamela.ws/book/11496/67"
+   },
+   {
+    "text": "I'lam 4/157",
+    "url": "https://shamela.ws/book/11496/1064"
+   }
+  ]
+ },
+ {
+  "id": "C-035",
+  "v": "ok",
+  "why": "Words not in the source should not be put in its mouth; 'Brotherhood protesters' is what the article reports. (Al Jazeera not reopened here.)",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-036",
+  "v": "ok",
+  "why": "Read Muslim 1064: the hadith Gomaa echoes carries the ruling of blood. Scripture-level source for the note's claim.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«يقرأون القرآن لا يجاوز حناجرهم ... لئن أدركتهم لأقتلنهم قتل عاد»",
+    "url": "https://shamela.ws/book/1727/2383"
+   }
+  ]
+ },
+ {
+  "id": "C-037",
+  "v": "ok",
+  "why": "Read 7/109: the sentence explains why there is no retaliation or blood-money. Adding the context keeps the quote whole; the status statement stays.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«بسبب وجود الشبهة في إباحة دم الحربي، ولكونه مباح الدم في الأصل»",
+    "url": "https://shamela.ws/book/11430/4152"
+   }
+  ]
+ },
+ {
+  "id": "C-038",
+  "v": "ok",
+  "why": "Read Sharh Muslim 12/48: women and children are spared, and Malik and Abu Hanifa spare old men and monks (al-Shafi'i's soundest view kills them). 'Of fighting age' is the claim that holds in all four schools.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«وأما شيوخ الكفار ... ففيهم وفي الرهبان خلاف قال مالك وأبو حنيفة لا يقتلون والأصح في مذهب الشافعي قتلهم»",
+    "url": "https://shamela.ws/book/1711/2616"
+   }
+  ]
+ },
+ {
+  "id": "C-039",
+  "v": "ok",
+  "why": "Checked the letter: §6 says 'killed many innocents ... just because they disagree with your opinions'; the named victims elsewhere are mostly not Muslims. The fix ties the claim to §6.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-040",
+  "v": "ok",
+  "why": "Both numberings (rule 7 practice); al-Bugha 2852 confirmed on the linked page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bugha no. 2852",
+    "url": "https://shamela.ws/book/735/4840"
+   }
+  ]
+ },
+ {
+  "id": "C-042",
+  "v": "ok",
+  "why": "Mechanical link fixes; pages open.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Sharh Muslim 12/48",
+    "url": "https://shamela.ws/book/1711/2616"
+   },
+   {
+    "text": "al-Bukhari 6878",
+    "url": "https://shamela.ws/book/1681/10267"
+   }
+  ]
+ },
+ {
+  "id": "C-043",
+  "v": "ok",
+  "why": "Read Abu Dawud 2762: Ibn Mas'ud asked the Musaylima followers to repent «غير ابن النواحة» and had him beheaded. The fix states the report as it is.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«فاستتابهم، غير ابن النواحة ... فأنت اليوم لست برسول، فأمر قرظة بن كعب فضرب عنقه في السوق»",
+    "url": "https://shamela.ws/book/117359/2279"
+   }
+  ]
+ },
+ {
+  "id": "C-044",
+  "v": "revise",
+  "why": "Right that no. 2758 was said to Abu Rafi', Quraysh's envoy. But he had not yet become Muslim: Islam 'was cast into his heart', he was sent back, and he became Muslim only on returning.",
+  "fix": "Abu Dawud no. 2761; and to Abu Rafi', the envoy of Quraysh, who was drawn to Islam on seeing him and did not want to go back (he was sent back, and returned and became Muslim later),",
+  "evidence": [
+   {
+    "text": "«بعثتني قريش ... ألقي في قلبي الإسلام ... إني لا أخيس بالعهد ولا أحبس البرد، ولكن ارجع ... ثم أتيت النبي فأسلمت»",
+    "url": "https://shamela.ws/book/117359/2276"
+   }
+  ]
+ },
+ {
+  "id": "C-045",
+  "v": "revise",
+  "why": "Right to say what the words were, but it must follow the approved M-0597.r1: the harm named in the reports is verbal, and it includes Ibn Hajar's love verses about Muslim women, not only satire and incitement. 'To fight him' goes beyond «يحرض عليه».",
+  "fix": "Of Ka'b ibn al-Ashraf, a poet whose offence in the reports was verbal: he «كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش» ('was a poet; he satirised the messenger of God and stirred up the unbelievers of Quraysh against him', Abu Dawud and al-Tirmidhi from al-Zuhri), and, Ibn Hajar adds, «تشبب بنساء المسلمين حتى آذاهم» ('wrote love verses about the Muslims' women until he harmed them'), Fath al-Bari 7/337 (https://shamela.ws/book/1673/4165),",
+  "evidence": [
+   {
+    "text": "Fath 7/337: «وتشبب بنساء المسلمين حتى آذاهم ... كان شاعرا، وكان يهجو رسول الله ويحرض عليه كفار قريش»",
+    "url": "https://shamela.ws/book/1673/4165"
+   },
+   {
+    "text": "Approved M-0597.r1 (approved-before.md): harm verbal: satire, love verses, inciting Quraysh",
+    "url": "https://shamela.ws/book/1673/4165"
+   }
+  ]
+ },
+ {
+  "id": "C-046",
+  "v": "ok",
+  "why": "Both numberings; al-Bugha 3811 confirmed on the linked page; Muslim 1801 is the Ka'b report.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bugha no. 3811, bab qatl Ka'b",
+    "url": "https://shamela.ws/book/735/6089"
+   }
+  ]
+ },
+ {
+  "id": "C-047",
+  "v": "ok",
+  "why": "Mechanical link fixes; both quotes read on the pages.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Rawda 10/244: «لا يجوز قتل رسول الكفار»",
+    "url": "https://shamela.ws/book/499/4173"
+   },
+   {
+    "text": "al-Mughni 9/244: «لقتلوا رسلنا»",
+    "url": "https://shamela.ws/book/8463/4158"
+   }
+  ]
+ },
+ {
+  "id": "C-048",
+  "v": "ok",
+  "why": "Read 9/212: it is a «مسألة», al-Khiraqi's matn, which Ibn Qudama explains. Correct speaker (rule 9); the substance stays.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«مسألة ويقاتل أهل الكتاب والمجوس حتى يسلموا أو يعطوا الجزية ... ويقاتل من سواهم من الكفار حتى يسلموا»",
+    "url": "https://shamela.ws/book/8463/4126"
+   }
+  ]
+ },
+ {
+  "id": "C-049",
+  "v": "revise",
+  "why": "Both pages read and the addition supports the jihad al-talab thesis. Two wording fixes: Ibn Taymiyya's 'this' is that all religion be God's and His word highest, not 'the spread of the religion'; and his «باتفاق المسلمين» is his claim of agreement (rule 1).",
+  "fix": "many jurists, Hanafis included, give hostility (hiraba) rather than unbelief as the cause of fighting. Answer: that debate is about who may be killed (women and monks), not about whether Muslims may start a war. Ibn Taymiyya, who holds the hostility view, says that since the aim of lawful fighting is «أن يكون الدين كله لله وأن تكون كلمة الله هي العليا» ('that all religion be God's and God's word be highest'), whoever refuses this «قوتل باتفاق المسلمين» ('is fought, by agreement of the Muslims', as he claims), and spares only those who are not «من أهل الممانعة والمقاتلة» (Majmu' al-fatawa 28/354, https://shamela.ws/book/7289/13945). The one early dissent on starting war was only over whether it is obligatory: «وإنما الخلاف في جواز ترك قتالهم لا في حظره» ('the disagreement is over whether one may leave off fighting them, not over forbidding it'), al-Jassas, Ahkam al-Qur'an 2/278 (https://shamela.ws/book/7370/1402).",
+  "evidence": [
+   {
+    "text": "«ومقصوده هو أن يكون الدين كله لله وأن تكون كلمة الله هي العليا فمن امتنع من هذا قوتل باتفاق المسلمين»",
+    "url": "https://shamela.ws/book/7289/13945"
+   },
+   {
+    "text": "«ولا نعلم أحدا من الفقهاء يحظر قتال من اعتزل قتالنا ... وإنما الخلاف في جواز ترك قتالهم لا في حظره»",
+    "url": "https://shamela.ws/book/7370/1402"
+   }
+  ]
+ },
+ {
+  "id": "C-050",
+  "v": "ok",
+  "why": "Read al-Jassas 2/278: Ibn Shubruma is named with al-Thawri.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«وممن حكي عنه أن فرض الجهاد غير ثابت ابن شبرمة وسفيان الثوري»",
+    "url": "https://shamela.ws/book/7370/1402"
+   }
+  ]
+ },
+ {
+  "id": "C-052",
+  "v": "ok",
+  "why": "Mechanical link fixes; pages open at the stated volumes (Zad 3/64, 5/83; Bidaya 2/144).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Zad 5/83",
+    "url": "https://shamela.ws/book/21713/1971"
+   },
+   {
+    "text": "Zad 3/64",
+    "url": "https://shamela.ws/book/21713/970"
+   },
+   {
+    "text": "Bidaya 2/144",
+    "url": "https://shamela.ws/book/21739/390"
+   }
+  ]
+ },
+ {
+  "id": "C-053",
+  "v": "ok",
+  "why": "An encyclopedia reports the schools; it does not hold a view. The verdict stays.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-054",
+  "v": "ok",
+  "why": "Replaces an unsourced attribution with what the cited page says (pre-emptive jihad when Muslims' freedom and honour are threatened). The SeekersGuidance host is blocked here, so not reopened; Usmani is already marked modern.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-055",
+  "v": "revise",
+  "why": "Rule 8 requires al-Fawzan quotes from archive copies, and these are archive copies; they are unverified, not shown wrong. The captures exist (Wayback API: node/2322 at 20221110183518, node/2352 at 20250822212818) but web.archive.org is blocked here. The owner's PC check list already holds them (contradictors_review.md F7-F8), and his printed works confirm the substance per that report. Deleting the paragraph would drop evidence for the jihad al-talab thesis; correct it only if the capture reads differently.",
+  "fix": "No text change now. Mark the quote as pending the PC check of the Wayback captures (https://web.archive.org/web/20221110183518/https://www.alfawzan.af.org.sa/ar/node/2322 and https://web.archive.org/web/20250822212818/https://alfawzan.af.org.sa/ar/node/2352, contradictors_review F7-F8). If the capture shows other words, correct the quote to the capture; do not delete it for being unreached.",
+  "evidence": [
+   {
+    "text": "Wayback availability for node/2322",
+    "url": "https://archive.org/wayback/available?url=alfawzan.af.org.sa/ar/node/2322"
+   },
+   {
+    "text": "Wayback availability for node/2352",
+    "url": "https://archive.org/wayback/available?url=alfawzan.af.org.sa/ar/node/2352"
+   }
+  ]
+ },
+ {
+  "id": "C-056",
+  "v": "ok",
+  "why": "Marks the note's own rendering as such and keeps the classical sense of غلّ (embezzle from spoils); the letter's English is 'Wage war but do not be severe' (checked on the page).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Muslim 1731",
+    "url": "https://shamela.ws/book/1727/4462"
+   }
+  ]
+ },
+ {
+  "id": "C-057",
+  "v": "ok",
+  "why": "Read 28/354: the full clause is «لأن القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله», preceded by «فمن امتنع من هذا قوتل باتفاق المسلمين». The fix quotes it whole and frames it as limiting who is killed, as on the page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmu' 28/354",
+    "url": "https://shamela.ws/book/7289/13945"
+   }
+  ]
+ },
+ {
+  "id": "C-058",
+  "v": "ok",
+  "why": "Read p. 2/1302: al-Rumayhi quotes al-Qaradawi, Fiqh al-jihad 1/405-406, who names «قاعدة في قتال الكفار». Correct speaker and title. (The book's index elsewhere discusses the abridged risala, but not on this page.)",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«(٦) المرجع السابق، ويقصد بمصنفه قاعدة في قتال الكفار»",
+    "url": "https://shamela.ws/book/769/1304"
+   }
+  ]
+ },
+ {
+  "id": "C-059",
+  "v": "ok",
+  "why": "Read Sharh Muslim 12/37: children only «إذا لم يقاتلوا», mutilation «كراهة». Removes a contradiction with the page's own notes.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة»",
+    "url": "https://shamela.ws/book/1711/2605"
+   }
+  ]
+ },
+ {
+  "id": "C-060",
+  "v": "revise",
+  "why": "Right to source it, but the passage runs over two pages: the imam's options are on 9/220, and al-Shafi'i and «وعن مالك كمذهبنا» are on 9/221. Cite both.",
+  "fix": "is a modern framing, stricter than all four schools: in al-Mughni the imam may kill adult male captives, free them, ransom them or enslave them, «أي ذلك رأى فيه نكاية للعدو وحظا للمسلمين فعل» ('whichever he sees harms the enemy and benefits the Muslims'), with al-Shafi'i and, in one report, Malik holding the same (9/220-221, https://shamela.ws/book/8463/4134 and /4135).",
+  "evidence": [
+   {
+    "text": "9/220: «وإذا سبى الإمام فهو مخير، إن رأى قتلهم ... وإن رأى استرقهم»",
+    "url": "https://shamela.ws/book/8463/4134"
+   },
+   {
+    "text": "9/221: «وعن مالك كمذهبنا»",
+    "url": "https://shamela.ws/book/8463/4135"
+   }
+  ]
+ },
+ {
+  "id": "C-061",
+  "v": "revise",
+  "why": "Contradicts the approved C-041.r1 and the owner's thesis that a raid launched on a claimed threat counts as Muslim-initiated. The proposal treats Ibn Ishaq's report as fact ('pre-emption'). On the page it is a report from three Successors (mursal), and it contradicts the sound «وهم غارون».",
+  "fix": "Sound reports show him raiding people at dawn without warning who were not attacking him: Nafi' reports that he «أغار على بني المصطلق وهم غارون» ('raided the Banu al-Mustaliq while they were unaware'), al-Bukhari no. 2541, Muslim no. 1730. The only reason given is Ibn Ishaq's, from three Successors (mursal), that Mohammed heard «أن بني المصطلق يجمعون له» ('that the Banu al-Mustaliq were gathering against him', Ibn Hisham 2/290, https://shamela.ws/book/23833/1027). That report contradicts the sound «وهم غارون», and at most it is a claimed threat. A raid launched on a claimed threat is still an attack the Muslims began (see note 14).",
+  "evidence": [
+   {
+    "text": "Ibn Hisham 2/290: «فحدثني عاصم بن عمر بن قتادة وعبد الله بن أبي بكر، ومحمد بن يحيى بن حبان ... قالوا: بلغ رسول الله أن بني المصطلق يجمعون له»",
+    "url": "https://shamela.ws/book/23833/1027"
+   },
+   {
+    "text": "al-Bukhari (al-Bugha 2403): «أغار على بني المصطلق وهم غارون، وأنعامهم تسقى»",
+    "url": "https://shamela.ws/book/735/4088"
+   }
+  ]
+ },
+ {
+  "id": "C-062",
+  "v": "ok",
+  "why": "Numberings confirmed on the linked al-Bugha pages (2403, 585, 3964).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bugha 2403",
+    "url": "https://shamela.ws/book/735/4088"
+   },
+   {
+    "text": "al-Bugha 585",
+    "url": "https://shamela.ws/book/735/1009"
+   },
+   {
+    "text": "al-Bugha 3964",
+    "url": "https://shamela.ws/book/735/6266"
+   }
+  ]
+ },
+ {
+  "id": "C-063",
+  "v": "revise",
+  "why": "Read 12/36: right to add the view al-Nawawi holds correct. But under rule 1 its 'correct' and 'majority' are his grading and his head-count, so word it as his.",
+  "fix": "Al-Nawawi, relaying al-Maziri and 'Iyad, records three views on warning before such a raid: always required (Malik), which he calls weak; never required, which he calls weaker or void; and required only where the call to Islam has not reached the enemy, which he calls correct and credits to the majority (Sharh Muslim 12/36, https://shamela.ws/book/1711/2604). The dispute is over warning, not over defence.",
+  "evidence": [
+   {
+    "text": "«أحدها يجب الإنذار مطلقا قال مالك وغيره وهذا ضعيف والثاني لا يجب مطلقا وهذا أضعف منه أو باطل والثالث يجب إن لم تبلغهم الدعوة ... وهذا هو الصحيح ... والجمهور»",
+    "url": "https://shamela.ws/book/1711/2604"
+   }
+  ]
+ },
+ {
+  "id": "C-064",
+  "v": "ok",
+  "why": "Checked the letter: «وليس مجرّد قول سهو أو عمل غافل». Saying what the letter sets its rule against is fair, and the fix keeps the verdict that its rule, as worded, requires intent to disbelieve, which the manuals do not.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-067",
+  "v": "ok",
+  "why": "Read 35/373-374: the apostate sentence and the 'beaten and imprisoned' line are on 373, «كان مستحقا للعذاب» on 374. The link split is accurate and supports the outward-act thesis.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "35/373: «كان مرتدا كافرا ... ولو ضرب وحبس وأوذي ... كان مستحقا لعذاب الله»",
+    "url": "https://shamela.ws/book/7289/16816"
+   },
+   {
+    "text": "35/374",
+    "url": "https://shamela.ws/book/7289/16817"
+   }
+  ]
+ },
+ {
+  "id": "C-068",
+  "v": "ok",
+  "why": "Symmetry: al-Tabari 17/304 has the 'how do you find your heart?' report. The fix gives the letter's best reading and answers it: the heart test is for a man who was compelled. This matches the approved C-069.r1 line (worldly ruling follows the act).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«كيف تجد قلبك؟ ... فإن عادوا فعد»",
+    "url": "https://shamela.ws/book/43/9668"
+   }
+  ]
+ },
+ {
+  "id": "C-070",
+  "v": "ok",
+  "why": "Mechanical link fixes; all four pages open at the stated places.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 17/304",
+    "url": "https://shamela.ws/book/43/9668"
+   },
+   {
+    "text": "al-Tabari 14/333 no. 16912",
+    "url": "https://shamela.ws/book/43/7902"
+   },
+   {
+    "text": "al-Tabari 23/390",
+    "url": "https://shamela.ws/book/43/13627"
+   },
+   {
+    "text": "al-Qurtubi 8/197",
+    "url": "https://shamela.ws/book/20855/3139"
+   }
+  ]
+ },
+ {
+  "id": "C-071",
+  "v": "ok",
+  "why": "Read Lisan 2/511: صرّح covers both 'outright, not by hint' and 'openly' («جاء بالكفر صراحا خالصا أي جهارا»). The verdict 'Wrong in both versions' stays; only the translation complaint is dropped.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "«والتصريح: خلاف التعريض ... جاء بالكفر صراحا خالصا أي جهارا»",
+    "url": "https://shamela.ws/book/1687/1315"
+   }
+  ]
+ },
+ {
+  "id": "C-072",
+  "v": "raise",
+  "why": "The page facts check out: Khalil's definition is on al-Sharh al-kabir 4/301, and the commentary makes wearing the zunnar unbelief only 'out of love for it and leaning to its people', and only forbidden if worn in play. But the proposal also drops 'even in jest' for the Malikis, and that goes too far: al-Qurtubi 8/197 quotes the Maliki Ibn al-'Arabi saying that jesting unbelief is unbelief, with no disagreement in the umma. It touches the thesis that apparent kufr is kufr. My recommended fix keeps jest for all four schools and gives the zunnar motive test as the commentators' opinion on a sign-act.",
+  "fix": "The manuals of all four schools make takfir by deliberate words and acts without proof of belief, and words in jest count: the Maliki Ibn al-'Arabi, quoted by al-Qurtubi: «لا يخلو أن يكون ما قالوه من ذلك جدا أو هزلا، وهو كيفما كان كفر، فإن الهزل بالكفر كفر لا خلاف فيه بين الأمة» ('whether in earnest or in jest, it is unbelief either way; jesting with unbelief is unbelief, without disagreement in the community', his claim), al-Jami' 8/197 (https://shamela.ws/book/20855/3139). || Maliki: Khalil's matn, «الردة كفر المسلم بصريح أو لفظ يقتضيه أو فعل يتضمنه» ('apostasy is a Muslim's unbelief by an explicit word, a word that entails it, or an act that implies it'), al-Sharh al-kabir 4/301 (https://shamela.ws/book/21604/1933). For acts that are signs, such as wearing the zunnar, al-Dardir and al-Dasuqi (commentators' opinion) make it unbelief «إذا فعله حبا فيه وميلا لأهله» ('if done out of love for it and leaning to its people') and only forbidden if worn in play. On insulting Mohammed, al-Qadi 'Iyad excuses no one for ignorance or a slip of the tongue (al-Shifa 2/509).",
+  "evidence": [
+   {
+    "text": "al-Sharh al-kabir 4/301: «إذا فعله حبا فيه وميلا لأهله ... وأما إن لبسه لعبا فحرام ... فالمدار في الردة على فعله حبا فيه»",
+    "url": "https://shamela.ws/book/21604/1933"
+   },
+   {
+    "text": "al-Qurtubi 8/197 (Ibn al-'Arabi): «فإن الهزل بالكفر كفر لا خلاف فيه بين الأمة»",
+    "url": "https://shamela.ws/book/20855/3139"
+   },
+   {
+    "text": "al-Shifa 2/509",
+    "url": "https://shamela.ws/book/23645/1237"
+   }
+  ]
+ },
+ {
+  "id": "C-073",
+  "v": "ok",
+  "why": "Read Rawda 10/64: «والأفعال الموجبة للكفر هي التي تصدر عن تعمد واستهزاء بالدين صريح، كالسجود للصنم». The note should quote the condition with the example (rule 9). The same page has al-Juwayni calling 'an act alone is not unbelief' «زلل عظيم», so the point against the letter stands.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Rawda 10/64",
+    "url": "https://shamela.ws/book/499/3993"
+   }
+  ]
+ }
+]

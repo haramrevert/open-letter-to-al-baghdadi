@@ -1,0 +1,35 @@
+{
+ "note": {
+  "id": "cmp-s9c-deeds",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s9",
+  "title": "Rule for disputed deeds made a rule for all deeds",
+  "en": [
+   "only the person himself or herself may interpret their own deeds",
+   "particularly when there is a difference of opinion among Muslims regarding that particular deed"
+  ],
+  "ar": [
+   "إذا كان عملاً عليه اختلاف بين المسلمين"
+  ],
+  "body": "<p>Here the English is the more extreme version. The Arabic reads <span lang=ar dir=rtl>ولا يجوز أن يُفسَّر مقتضى عمل بتفسير غير صاحب هذا العمل إذا كان عملاً عليه اختلاف بين المسلمين</span>: no one but the doer may say what a deed implies <i>when</i> the deed is disputed among Muslims. For deeds agreed to be kufr, judgement by others stands. So limited, the Arabic rule has classical support: the Ḥanafī manuals let the doer's intent decide acts that can be read two ways, such as prostrating to a ruler, which is kufr if meant as worship and not if meant as greeting, on the view of most (<a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\">al-Baḥr al-rāʾiq 5/134</a>). The English makes the ban general and turns the condition into \"particularly when\".</p><p>Taken at its word, the English would abolish judging apostasy by acts altogether, which no school holds. The Hanafi <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\">Ibn Nujaym</a>, for one, records that words of kufr said knowingly make one a kafir <span lang=ar dir=rtl>عند الكل</span> (\"according to all\").</p>",
+  "sources": [
+   "Letter §9c (AR p. 17, page image checked)",
+   "<a href=\"https://shamela.ws/book/12227/1706\">Ibn Nujaym, al-Baḥr al-rāʾiq 5/134</a>"
+  ],
+  "report": "Comparison T1 #17; Audit Part B, Part 1 (§9); Audit A, Finding 4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic limits the rule: إذا كان عملاً عليه اختلاف بين المسلمين; the English generalises it with 'particularly when'.",
+  "verdict_line": "Wrong in the English only: the Arabic says «إذا», when the deed is disputed",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "particularly when",
+    "fix": "when"
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "note": {
+  "id": "rd-hudud-doubts",
+  "cat": "grading",
+  "severity": 1,
+  "section": "s16",
+  "title": "'Doubts avert the ḥudūd': a maxim whose soundest form is Ibn Masʿūd's",
+  "en": [
+   "suspicions or doubts avert hudud; i.e. if there is any doubt whatsoever, the hudud punishment cannot be implemented"
+  ],
+  "ar": [
+   "والحدود تُدْرَأ بالشبهات، أي إذا وجد أي شك فلا يطبق الحد"
+  ],
+  "body": "<p>The maxim is accepted across the schools, but its form as a saying of Mohammed is weak, and 'any doubt whatsoever' is the letter's own gloss on a technical notion. Al-Shawkānī, <a class=\"bk\" href=\"https://shamela.ws/book/1218/6413\" target=\"_blank\" rel=\"noopener\"><i>Nayl al-awṭār</i> 13/269–270</a>, collects the gradings: al-Tirmidhī <span lang=ar dir=rtl>ذَكَرَ أنَّهُ قَدْ رُوِيَ مَوْقوفًا، وأنْ الْوَقْفَ أصَحُّ</span> ('mentioned that it is transmitted as a Companion's saying, and that this is more correct'); of Yazīd ibn Abī Ziyād, al-Bukhārī says <span lang=ar dir=rtl>إنه منكر الحديث</span> ('his hadith are rejected'); and al-Bukhārī: <span lang=ar dir=rtl>وأصحُّ ما فيه حديث سفيان الثوريِّ عن عاصم، عن أبي وائل، عن عبد الله بن مسعود</span> ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd').</p><p>One route listed there runs through Rishdīn, <span lang=ar dir=rtl>ورشدين ضعيف</span>, the same Rishdīn who is in the chain of the black-banners report in the letter's appendix.</p><p>In the dictionaries a <i>shubha</i> is a defined thing, not any doubt: <span lang=ar dir=rtl>وَالشُّبْهَةُ مَا يُشْبِهُ الثَّابِتَ وَلَيْسَ بِثَابِتٍ</span> ('a <i>shubha</i> is what resembles the established but is not established'), found in the doer, in the object, or in the legal basis, as when an act is forbidden by some scholars and allowed by others, <a class=\"bk\" href=\"https://shamela.ws/book/11430/10250\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 17/134</a>. Qalʿajī lists its named kinds. On the letter's 'any doubt' no ḥadd could ever be carried out, which is more than the jurists claim.</p>",
+  "sources": [
+   "al-Shawkānī, Nayl al-awṭār (Ḥallāq ed.) 13/269–270 (shamela.ws/book/1218/6413, /6414)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 17/134 (shamela.ws/book/11430/10250)"
+  ],
+  "report": "Audit Part D2, Finding F8 (Evidence 1)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Real maxim; its prophetic form is weak",
+  "basis": "Both versions state the maxim with the same gloss (أي إذا وجد أي شك); neither calls it a hadith.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-321",
+   "approved_version": "C-321",
+   "apply_text": "· severity 2 · speaker · Note rd-hudud-doubts (s16), ''Doubts avert the ḥudūd'', first grading quoted  \n*Items: I3736*\n\n- **Problem:** The words ذكر أنه قد روي موقوفا، وأن الوقف أصح are not al-Tirmidhī's and not al-Shawkānī's: they are the Muntaqā author's (Majd al-Dīn Ibn Taymiyya) summary in the base text that al-Shawkānī comments on (Nayl al-awṭār 13/269, no. 3115, https://shamela.ws/book/1218/6413). al-Tirmidhī's own words (no. 1424, https://shamela.ws/book/1435/2464): ورواه وكيع، عن يزيد بن زياد نحوه، ولم يرفعه ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث.\n- **Now:** Al-Shawkānī, Nayl al-awṭār 13/269–270, collects the gradings: al-Tirmidhī ذَكَرَ أنَّهُ قَدْ رُوِيَ مَوْقوفًا، وأنْ الْوَقْفَ أصَحُّ ('mentioned that it is transmitted as a Companion's saying, and that this is more correct');\n- **Proposed:** Al-Tirmidhī (no. 1424) gives the version traced to Mohammed and then Wakīʿ's version, which stops short of him, and says: ورواية وكيع أصح ('Wakīʿ's version is more correct') and ويزيد بن زياد الدمشقي ضعيف في الحديث ('Yazīd b. Ziyād al-Dimashqī is weak in hadith'), https://shamela.ws/book/1435/2464. Al-Shawkānī, Nayl al-awṭār 13/269–270, collects further gradings:",
+   "original_proposal": "**C-321** · severity 2 · speaker · Note rd-hudud-doubts (s16), ''Doubts avert the ḥudūd'', first grading quoted  \n*Items: I3736*\n\n- **Problem:** The words ذكر أنه قد روي موقوفا، وأن الوقف أصح are not al-Tirmidhī's and not al-Shawkānī's: they are the Muntaqā author's (Majd al-Dīn Ibn Taymiyya) summary in the base text that al-Shawkānī comments on (Nayl al-awṭār 13/269, no. 3115, https://shamela.ws/book/1218/6413). al-Tirmidhī's own words (no. 1424, https://shamela.ws/book/1435/2464): ورواه وكيع، عن يزيد بن زياد نحوه، ولم يرفعه ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث.\n- **Now:** Al-Shawkānī, Nayl al-awṭār 13/269–270, collects the gradings: al-Tirmidhī ذَكَرَ أنَّهُ قَدْ رُوِيَ مَوْقوفًا، وأنْ الْوَقْفَ أصَحُّ ('mentioned that it is transmitted as a Companion's saying, and that this is more correct');\n- **Proposed:** Al-Tirmidhī (no. 1424) gives the version traced to Mohammed and then Wakīʿ's version, which stops short of him, and says: ورواية وكيع أصح ('Wakīʿ's version is more correct') and ويزيد بن زياد الدمشقي ضعيف في الحديث ('Yazīd b. Ziyād al-Dimashqī is weak in hadith'), https://shamela.ws/book/1435/2464. Al-Shawkānī, Nayl al-awṭār 13/269–270, collects further gradings:",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-322",
+   "approved_version": "C-322",
+   "apply_text": "· severity 1 · symmetry · Note rd-hudud-doubts (s16), gradings paragraph  \n*Items: I3736*\n\n- **Problem:** The note gives only the weak gradings. On the same page the editor of Nayl (13/270 fn 2, https://shamela.ws/book/1218/6414; speaker: the editor Ḥallāq) records that al-Ḥākim (al-Mustadrak 4/384-385) called the ʿĀʾisha version صحيح الإسناد، ولم يخرجاه, and that al-Dhahabī answered with al-Nasāʾī: يزيد بن زياد شامي متروك. Agent 3's 'al-Ḥākim alone' is not shown on the page and leaves out al-Dhahabī's answer. The note's conclusion (weak as Mohammed's saying) still holds, so severity 1.\n- **Now:** ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd').\n- **Proposed:** ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd'). Al-Ḥākim did call the ʿĀʾisha version sound in its chain (al-Mustadrak 4/384-385), and al-Dhahabī answered with al-Nasāʾī's verdict on its narrator, شامي متروك ('a Syrian, abandoned'), both per the editor of Nayl 13/270.",
+   "original_proposal": "**C-322** · severity 1 · symmetry · Note rd-hudud-doubts (s16), gradings paragraph  \n*Items: I3736*\n\n- **Problem:** The note gives only the weak gradings. On the same page the editor of Nayl (13/270 fn 2, https://shamela.ws/book/1218/6414; speaker: the editor Ḥallāq) records that al-Ḥākim (al-Mustadrak 4/384-385) called the ʿĀʾisha version صحيح الإسناد، ولم يخرجاه, and that al-Dhahabī answered with al-Nasāʾī: يزيد بن زياد شامي متروك. Agent 3's 'al-Ḥākim alone' is not shown on the page and leaves out al-Dhahabī's answer. The note's conclusion (weak as Mohammed's saying) still holds, so severity 1.\n- **Now:** ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd').\n- **Proposed:** ('the soundest thing on it is the report from ʿAbd Allāh ibn Masʿūd'). Al-Ḥākim did call the ʿĀʾisha version sound in its chain (al-Mustadrak 4/384-385), and al-Dhahabī answered with al-Nasāʾī's verdict on its narrator, شامي متروك ('a Syrian, abandoned'), both per the editor of Nayl 13/270.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-323",
+   "approved_version": "C-323",
+   "apply_text": "· severity 2 · speaker · Note rd-hudud-doubts (s16), al-Bukhārī's grading of the narrator  \n*Items: I3737*\n\n- **Problem:** The note copies a misnaming from Nayl 13/270 (https://shamela.ws/book/1218/6414): في إسناده يزيد بن أبي زياد ... وقال البخاري فيه: إنه منكر الحديث. The narrator of the ʿĀʾisha version is Yazīd b. Ziyād al-Dimashqī; al-Tirmidhī says the other man is a different and stronger narrator: ويزيد بن أبي زياد الكوفي أثبت من هذا وأقدم (no. 1424, https://shamela.ws/book/1435/2464). The editor's footnote in Nayl then identifies him as the Kūfī, compounding the error.\n- **Now:** of Yazīd ibn Abī Ziyād, al-Bukhārī says إنه منكر الحديث ('his hadith are rejected');\n- **Proposed:** of its narrator Yazīd b. Ziyād al-Dimashqī (al-Shawkānī misnames him Ibn Abī Ziyād, a different and stronger narrator according to al-Tirmidhī), al-Bukhārī says إنه منكر الحديث ('his hadith are rejected');",
+   "original_proposal": "**C-323** · severity 2 · speaker · Note rd-hudud-doubts (s16), al-Bukhārī's grading of the narrator  \n*Items: I3737*\n\n- **Problem:** The note copies a misnaming from Nayl 13/270 (https://shamela.ws/book/1218/6414): في إسناده يزيد بن أبي زياد ... وقال البخاري فيه: إنه منكر الحديث. The narrator of the ʿĀʾisha version is Yazīd b. Ziyād al-Dimashqī; al-Tirmidhī says the other man is a different and stronger narrator: ويزيد بن أبي زياد الكوفي أثبت من هذا وأقدم (no. 1424, https://shamela.ws/book/1435/2464). The editor's footnote in Nayl then identifies him as the Kūfī, compounding the error.\n- **Now:** of Yazīd ibn Abī Ziyād, al-Bukhārī says إنه منكر الحديث ('his hadith are rejected');\n- **Proposed:** of its narrator Yazīd b. Ziyād al-Dimashqī (al-Shawkānī misnames him Ibn Abī Ziyād, a different and stronger narrator according to al-Tirmidhī), al-Bukhārī says إنه منكر الحديث ('his hadith are rejected');",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-324",
+   "approved_version": "C-324",
+   "apply_text": "· severity 2 · lexicon · Note rd-hudud-doubts (s16), definition of shubha  \n*Items: I3740*\n\n- **Problem:** 'In the dictionaries' cites al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 17/134 (https://shamela.ws/book/11430/10250), a modern fiqh encyclopedia, not a dictionary. The classical lexicon gives the broad sense: والشبهة: الالتباس ('shubha: confusion, ambiguity'), Lisān al-ʿArab 13/504 (https://shamela.ws/book/1687/7065). So the letter's 'doubt' is close to the lexical sense; the narrow sense is the jurists' technical term. The note's point (the legal term is narrower) is right, but the label is wrong.\n- **Now:** In the dictionaries a shubha is a defined thing, not any doubt:\n- **Proposed:** In the lexicon shubha is simply 'confusion, ambiguity' (والشبهة: الالتباس, Lisān al-ʿArab 13/504, https://shamela.ws/book/1687/7065), but as a legal term it is defined narrowly, not as any doubt:  ... and after 'al-Mawsūʿa al-fiqhiyya 17/134' add '(a modern fiqh encyclopedia)'.",
+   "original_proposal": "**C-324** · severity 2 · lexicon · Note rd-hudud-doubts (s16), definition of shubha  \n*Items: I3740*\n\n- **Problem:** 'In the dictionaries' cites al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 17/134 (https://shamela.ws/book/11430/10250), a modern fiqh encyclopedia, not a dictionary. The classical lexicon gives the broad sense: والشبهة: الالتباس ('shubha: confusion, ambiguity'), Lisān al-ʿArab 13/504 (https://shamela.ws/book/1687/7065). So the letter's 'doubt' is close to the lexical sense; the narrow sense is the jurists' technical term. The note's point (the legal term is narrower) is right, but the label is wrong.\n- **Now:** In the dictionaries a shubha is a defined thing, not any doubt:\n- **Proposed:** In the lexicon shubha is simply 'confusion, ambiguity' (والشبهة: الالتباس, Lisān al-ʿArab 13/504, https://shamela.ws/book/1687/7065), but as a legal term it is defined narrowly, not as any doubt:  ... and after 'al-Mawsūʿa al-fiqhiyya 17/134' add '(a modern fiqh encyclopedia)'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0910",
+   "approved_version": "M-0910",
+   "apply_text": "The quote ends before the report's text; the soundest form is Ibn Masʿūd's 'ادرءوا الحدود بالشبهات، ادفعوا القتل عن المسلمين ما استطعتم' (Nayl 13/270, https://shamela.ws/book/1218/6414). On the same page al-Bukhārī's 'منكر الحديث' is said of al-Mukhtār b. Nāfiʿ (ʿAlī's route). Translation of the quoted part correct.",
+   "original_proposal": "**M-0910** (I3738, translation): The quote ends before the report's text; the soundest form is Ibn Masʿūd's 'ادرءوا الحدود بالشبهات، ادفعوا القتل عن المسلمين ما استطعتم' (Nayl 13/270, https://shamela.ws/book/1218/6414). On the same page al-Bukhārī's 'منكر الحديث' is said of al-Mukhtār b. Nāfiʿ (ʿAlī's route). Translation of the quoted part correct.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0911",
+   "approved_version": "M-0911.r1",
+   "apply_text": "'One route listed there runs through Rishdīn ibn Saʿd (so identified by the editor), of whom al-Bayhaqī, as al-Shawkānī reports him, says «ورشدين ضعيف»; the same Rishdīn is in the chain of ʿAlī's black-banners saying in Nuʿaym's al-Fitan no. 573 (see the appendix note).'",
+   "original_proposal": "**M-0911** (I3739, other): 'the same Rishdīn who is in the chain of the black-banners report in the letter's appendix' is a cross-reference not checked here (belongs to another sub-chunk).",
+   "evidence": [
+    {
+     "text": "قال البيهقي: رواية وكيع أقرب إلى الصواب. قال: ورواه رشدين عن عقيل عن الزهري ورشدين ضعيف ... (٧) رشدين بن سعد، مصري، أبو الحجاج المهري",
+     "url": "https://shamela.ws/book/1218/6413"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0912",
+   "approved_version": "M-0912.r1",
+   "apply_text": "Either drop 'Qalʿajī lists its named kinds.' or write 'The modern Muʿjam lughat al-fuqahāʾ of Qalʿajī (1985) lists its named kinds' with a page link. Change 'In the dictionaries a shubha is' to 'In the modern Kuwaiti fiqh encyclopedia a shubha is'.",
+   "original_proposal": "**M-0912** (I3741, other): 'Qalʿajī lists its named kinds' has no citation; Muʿjam lughat al-fuqahāʾ is a modern dictionary.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

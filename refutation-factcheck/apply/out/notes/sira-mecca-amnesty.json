@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "sira-mecca-amnesty",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Conquest of Mecca: amnesty with a kill list",
+  "en": [
+   "as was demonstrated during the Conquest of Mecca"
+  ],
+  "ar": [
+   "هي سنة فتح مكة وهي العفو"
+  ],
+  "body": "<p><b>The amnesty at Mecca had named exceptions marked for death, and some of them were killed; the letter gives the rule without the exceptions.</b> Ibn Isḥāq, three pages before his \"go, you are free\" (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1146\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/409</a>): «<span lang=ar dir=rtl>إلَّا أَنَّهُ قَدْ عَهِدَ فِي نَفَرٍ سَمَّاهُمْ أَمَرَ بِقَتْلِهِمْ وَإِنْ وُجِدُوا تَحْتَ أَسْتَارِ الْكَعْبَةِ</span>» (\"except that he had named a group whom he ordered to be killed even if they were found beneath the curtains of the Kaʿba\").</p>\n<p>The list includes Ibn Khaṭal's two singing girls, of whom Ibn Isḥāq says «<span lang=ar dir=rtl>وَكَانَتَا تُغَنِّيَانِ بِهِجَاءِ رَسُولِ اللَّهِ</span>» (\"they used to sing satire against the Messenger of God\"), and al-Ḥuwayrith, «<span lang=ar dir=rtl>وَكَانَ مِمَّنْ يُؤْذِيهِ بِمَكَّةَ</span>» (\"he was one of those who used to harm him in Mecca\"; Ibn Isḥāq does not say how), <a class=\"bk\" href=\"https://shamela.ws/book/23833/1147\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/410</a>. Ibn Hishām adds, without a chain: «<span lang=ar dir=rtl>كان العباس بن عبد المطلب حمل فاطمة وأم كلثوم ... فنخس بهما الحويرث بن نقيذ فرمى بهما إلى الأرض</span>» (\"al-ʿAbbās was carrying Fāṭima and Umm Kulthūm ... al-Ḥuwayrith goaded [their camel] and it threw them to the ground\"), same page. So the one physical act rests on an unchained remark; the singing girls on the same list were condemned for verbal harm only.</p><p>Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed. For balance, the same pages record that Ibn Abī Sarḥ, ʿIkrima, Sāra and the second singer were given safety (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1148\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/410-411</a>). Ibn Isḥāq gives reasons, without chains: Ibn Abī Sarḥ, Ibn Khaṭal and Miqyas had been Muslims and apostatised, the last two after killing a Muslim (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1146\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/409</a>-<a class=\"bk\" href=\"https://shamela.ws/book/23833/1147\" target=\"_blank\" rel=\"noopener\">410</a>). Only Ibn Abī Sarḥ's apostasy has a chain (<a class=\"bk\" href=\"https://shamela.ws/book/117359/3652\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 4358</a>). The singing girls were listed for singing satire of Mohammed: words, not war crimes. Al-Ḥuwayrith and Sāra were listed as 'among those who harmed him in Mecca', without saying how; the one physical act told of al-Ḥuwayrith is Ibn Hishām's unchained addition.</p>\n<p>With a better chain, <a class=\"bk\" href=\"https://shamela.ws/book/117359/2207\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 2683</a>, under the heading «<span lang=ar dir=rtl>بَابُ قَتْلِ الْأَسِيرِ وَلَا يُعْرَضُ عَلَيْهِ الْإِسْلَامُ</span>» (\"killing the captive without offering him Islam\"): «<span lang=ar dir=rtl>أمَّنَ رسولُ الله ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>» (\"he gave safety to the people except four men and two women\"). Al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده حسن</span>» (<a class=\"bk\" href=\"https://shamela.ws/book/117359/2208\" target=\"_blank\" rel=\"noopener\">4/318–319</a>).</p>\n<p>Best defence: amnesty was the rule, the killings the exception. True, but the letter presents Mecca as pure amnesty, and the exceptions there (apostates, and singers of satire) fall outside its own \"war criminals\" exception.</p>",
+  "sources": [
+   "Ibn Hishām, al-Sīra al-nabawiyya: <a href=\"https://shamela.ws/book/23833/1146\">2/409</a>, <a href=\"https://shamela.ws/book/23833/1147\">2/410</a>, <a href=\"https://shamela.ws/book/23833/1148\">2/410-411</a>",
+   "Abū Dāwūd no. 2683, Arnaʾūṭ ed.: <a href=\"https://shamela.ws/book/117359/2207\">4/318</a>, <a href=\"https://shamela.ws/book/117359/2208\">4/319</a>",
+   "<a href=\"https://shamela.ws/book/117359/3652\">Abū Dāwūd no. 4358</a>"
+  ],
+  "report": "Audit Part C, Finding 2 and Finding 1(b)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same rule without exceptions: هي سنة فتح مكة وهي العفو.",
+  "verdict_line": "Exceptions left out in both versions",
+  "redline": []
+ }
+}

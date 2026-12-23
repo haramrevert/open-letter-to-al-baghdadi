@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "late-hypocrites-accurate",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s6",
+  "title": "Hypocrites not killed: accurate, with ʿUmar's request left out",
+  "en": [
+   "The Prophet ﷺ did not kill the hypocrites who disagreed with him, nor did he permit that they be killed."
+  ],
+  "ar": [
+   "والنبي ﷺ لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم"
+  ],
+  "body": "<p><b>The report is quoted accurately, and the reference is right. The reason the hadith gives is how the killing would look.</b> Al-Nawawī adds his own legal reason: «<span lang=ar dir=rtl>ولم يقتل المنافقين لهذا المعنى ولإظهارهم الإسلام وقد أمر بالحكم بالظاهر</span>» ('he did not kill the hypocrites for this reason, and because they professed Islam; he was commanded to judge by the outward'). On the same page al-Qāḍī ʿIyāḍ reports that the scholars disagreed whether this forbearance was abrogated when Islam grew strong and «<span lang=ar dir=rtl>جاهد الكفار والمنافقين</span>» (9:73) came down, and a third view that the pardon lasted only while they hid their hypocrisy: «<span lang=ar dir=rtl>فاذا أظهروه قتلوا</span>» ('once they showed it, they were killed'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/3630\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Ṣaḥīḥ Muslim</i> 16/139</a>.</p><p>Ibn Kathīr, on 63:8, citing the report of al-Bukhārī and Muslim: <span lang=ar dir=rtl>فقال عمر: دعني أضرب عنق هذا المنافق، فقال النبي صلى الله عليه وسلم: «دعه لا يتحدث الناس أن محمدا يقتل أصحابه»</span> ('ʿUmar said: let me strike the neck of this hypocrite. The Prophet said: leave him, lest people say that Muhammad kills his companions'), <a class=\"bk\" href=\"https://shamela.ws/book/8473/4175\" target=\"_blank\" rel=\"noopener\"><i>Tafsīr</i>, ed. Salāma, 8/129</a>. Ibn Ḥajar glosses <span lang=ar dir=rtl>أصحابه</span> as <span lang=ar dir=rtl>أي أتباعه</span> ('that is, his followers'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4997\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-Bārī</i> 8/650</a>.</p><p>The letter's 'nor did he permit that they be killed' holds for this episode. ʿUmar's request, which shows that ʿUmar thought killing the man permissible (Mohammed refused), is not mentioned.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1681/7270\">al-Bukhārī no. 4907 (Sulṭāniyya 6/154; Fatḥ/ʿAbd al-Bāqī numbering, the same story also at no. 4905)</a>; <a href=\"https://shamela.ws/book/1727/6518\">Muslim no. 2584 (4/1998-1999)</a> (the letter's fn. 13)",
+   "<a href=\"https://shamela.ws/book/8473/4175\">Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 8/129 (on 63:8)</a>",
+   "<a href=\"https://shamela.ws/book/1711/3630\">al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 16/139</a>",
+   "<a href=\"https://shamela.ws/book/1673/4997\">Ibn Ḥajar, Fatḥ al-Bārī 8/650</a>"
+  ],
+  "report": "Where the claims come from §12; trace-misc.md §6b",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions; ʿUmar's request left out",
+  "basis": "Both versions say Mohammed did not kill or permit killing the hypocrites (AR «لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم»), with the same fn. 13.",
+  "redline": []
+ }
+}

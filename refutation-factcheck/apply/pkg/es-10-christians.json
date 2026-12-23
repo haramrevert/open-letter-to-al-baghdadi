@@ -1,0 +1,110 @@
+{
+ "note": {
+  "id": "es-10-christians",
+  "cat": "false",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 10: 'in any way' is false against every manual read",
+  "en": [
+   "to harm or mistreat"
+  ],
+  "ar": [
+   "لا يجوز الإساءة للنصارى بأي طريقة ما"
+  ],
+  "body": "<p><b>Overstated, and contradicted by the letter's own body. Dhimmis under covenant may not be attacked or forced, but 'in any way' is false against every manual read.</b></p><p>The core is right. Ibn Qudāma reports agreement that the dhimmi who keeps his covenant <span lang=ar dir=rtl>لا يجوز نقض عهده، ولا إكراهه على ما لم يلتزمه</span> ('may not have his covenant broken, nor be compelled to what he did not undertake'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/3937\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/23</a>. The same manuals impose the dhimma terms. Al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/499/4255\" target=\"_blank\" rel=\"noopener\"><i>Rawḍa</i> 10/326</a>: <span lang=ar dir=rtl>يؤخذ أهل الذمة في دار الإسلام بالتميز في اللباس، بأن يلبسوا الغيار</span> ('the dhimmis in the abode of Islam are made to dress distinctly, wearing the ghiyār'). The Ḥanafī <a class=\"bk\" href=\"https://shamela.ws/book/11820/543\" target=\"_blank\" rel=\"noopener\"><i>Hidāya</i> 2/404</a>: <span lang=ar dir=rtl>ولا يجوز إحداث بيعة ولا كنيسة في دار الإسلام</span> ('no new synagogue or church may be built in the abode of Islam'), and it gives the purpose: <span lang=ar dir=rtl>لأن المسلم يكرم والذمي يهان</span> ('because the Muslim is honoured and the dhimmi humiliated').</p><p>The body speaks of Arab Christians under ancient covenants; the summary covers 'any People of the Scripture'. The body itself affirms a jizya paid <span lang=ar dir=rtl>عن يد وهم صاغرون</span> and quotes Abū Bakr's order on the deacons, <span lang=ar dir=rtl>فاضربوا تلك الأعناق</span> ('strike those necks'). The Arabic <span lang=ar dir=rtl>الإساءة</span> ('doing ill') is wider than 'harm or mistreat'. See also the notes on §10.</p><p><b>Mohammed's own record.</b> Split. For the letter: the Najrān treaty guarantees <span lang=ar dir=rtl>على أن لا تُهْدَمَ لهم بِيعَةُ، ولا يُخْرَج لهم قَسٌ، ولا يُفتَنوا عن دينهم</span> ('that no church of theirs be pulled down, no priest of theirs driven out, and that they not be pressed to leave their religion'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2535\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 3041</a>, chain ḥasan per al-Arnaʾūṭ, weak per al-Albānī. Against 'in any way': the Christian king of Dūma was seized by Khālid's men, and Mohammed <span lang=ar dir=rtl>فحقَنَ له دَمه، وصالَحه على الجِزية</span> ('spared his life and made terms with him on jizya'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2532\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 3037</a>, ḥasan per al-Arnaʾūṭ; and ʿUmar heard Mohammed say <span lang=ar dir=rtl>لَأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ. حَتَّى لَا أَدَعَ إلا مسلما</span> ('I will drive the Jews and Christians out of the Arabian Peninsula, until I leave none there but Muslims'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/4534\" target=\"_blank\" rel=\"noopener\">Muslim no. 1767</a>, sound by its compiler's grading. The three choices of <a class=\"bk\" href=\"https://shamela.ws/book/1727/4462\" target=\"_blank\" rel=\"noopener\">Muslim no. 1731</a> are the ones the letter condemns ISIS for offering.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/23 (shamela.ws/book/8463/3937)",
+   "al-Nawawī, Rawḍat al-ṭālibīn 10/326 (OpenITI Shamela0000499)",
+   "al-Marghīnānī, al-Hidāya 2/404 (OpenITI Shamela0011820)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 10",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions; the Arabic «الإساءة» is wider still",
+  "basis": "The Arabic forbids «الإساءة للنصارى بأي طريقة ما», wider than the English 'harm or mistreat'.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-075",
+   "approved_version": "C-075",
+   "apply_text": "· severity 2 · lexicon · Point 10: 'in any way' is false against every manual read (es-10-christians, note 21), body, verdict line and basis (wrong_in.json)  \n*Items: I0511, I0526*\n\n- **Problem:** Lisān al-ʿArab 1/97 (https://shamela.ws/book/1687/97): «وأساء الرجل إساءة: خلاف أحسن. وأساء إليه: نقيض أحسن إليه». 'Mistreat' renders «الإساءة» fairly; it is not wider. The overstatement both versions share is «بأي طريقة ما» / 'in any way'.\n- **Now:** The Arabic الإساءة ('doing ill') is wider than 'harm or mistreat'. || verdict_line: Wrong in both versions; the Arabic «الإساءة» is wider still || basis: The Arabic forbids «الإساءة للنصارى بأي طريقة ما», wider than the English 'harm or mistreat'.\n- **Proposed:** The Arabic الإساءة ('doing ill', the opposite of doing good: Lisān al-ʿArab 1/97, https://shamela.ws/book/1687/97) matches 'mistreat'; the overstatement is 'in any way', in both versions. || verdict_line: Wrong in both versions || basis: The Arabic forbids «الإساءة للنصارى بأي طريقة ما», the same rule as the English.",
+   "original_proposal": "**C-075** · severity 2 · lexicon · Point 10: 'in any way' is false against every manual read (es-10-christians, note 21), body, verdict line and basis (wrong_in.json)  \n*Items: I0511, I0526*\n\n- **Problem:** Lisān al-ʿArab 1/97 (https://shamela.ws/book/1687/97): «وأساء الرجل إساءة: خلاف أحسن. وأساء إليه: نقيض أحسن إليه». 'Mistreat' renders «الإساءة» fairly; it is not wider. The overstatement both versions share is «بأي طريقة ما» / 'in any way'.\n- **Now:** The Arabic الإساءة ('doing ill') is wider than 'harm or mistreat'. || verdict_line: Wrong in both versions; the Arabic «الإساءة» is wider still || basis: The Arabic forbids «الإساءة للنصارى بأي طريقة ما», wider than the English 'harm or mistreat'.\n- **Proposed:** The Arabic الإساءة ('doing ill', the opposite of doing good: Lisān al-ʿArab 1/97, https://shamela.ws/book/1687/97) matches 'mistreat'; the overstatement is 'in any way', in both versions. || verdict_line: Wrong in both versions || basis: The Arabic forbids «الإساءة للنصارى بأي طريقة ما», the same rule as the English.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-076",
+   "approved_version": "C-076.r1",
+   "apply_text": "and, on the same page, makes dhimmis wear distinguishing dress «إظهارا للصغار عليهم» ('to display their humiliation'), giving the reason لأن المسلم يكرم والذمي يهان ('because the Muslim is honoured and the dhimmi humiliated').",
+   "original_proposal": "**C-076** · severity 2 · application · es-10-christians (note 21), Hidāya quote  \n*Items: I0521*\n\n- **Problem:** On al-Hidāya 2/404 (https://shamela.ws/book/11820/543) «إظهارا للصغار عليهم وصيانة لضعفة المسلمين ولأن المسلم يكرم والذمي يهان» is the reason given for making dhimmis wear distinguishing dress and marks, not for the ban on new churches. The note ties it to the wrong rule.\n- **Now:** and it gives the purpose: لأن المسلم يكرم والذمي يهان ('because the Muslim is honoured and the dhimmi humiliated').\n- **Proposed:** and, on the same page, makes dhimmis wear distinguishing dress «إظهارا للصغار عليهم» ('to display their abasement'), giving the reason لأن المسلم يكرم والذمي يهان ('because the Muslim is honoured and the dhimmi humiliated').",
+   "evidence": [
+    {
+     "text": "وإنما يؤخذون بذلك إظهارا للصغار عليهم وصيانة لضعفة المسلمين ولأن المسلم يكرم والذمي يهان",
+     "url": "https://shamela.ws/book/11820/543"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-077",
+   "approved_version": "C-077",
+   "apply_text": "· severity 2 · symmetry · es-10-christians (note 21)  \n*Items: I0524*\n\n- **Problem:** The letter limits the jizya «عن يد وهم صاغرون» to «من حارب الإسلام» (AR, ar/p12-22.txt l. 54) and glosses the deacons as «القسيسون المسلحون المحاربون» (fn. 25); Abū Bakr's order is in §8d, rules of jihad. The note quotes both without the letter's own limits.\n- **Now:** The body itself affirms a jizya paid عن يد وهم صاغرون and quotes Abū Bakr's order on the deacons, فاضربوا تلك الأعناق ('strike those necks').\n- **Proposed:** The body itself affirms a jizya paid عن يد وهم صاغرون, though only for «من حارب الإسلام» ('those who fought Islam'), and quotes Abū Bakr's order on the deacons, فاضربوا تلك الأعناق ('strike those necks'), which it glosses as armed fighting priests.",
+   "original_proposal": "**C-077** · severity 2 · symmetry · es-10-christians (note 21)  \n*Items: I0524*\n\n- **Problem:** The letter limits the jizya «عن يد وهم صاغرون» to «من حارب الإسلام» (AR, ar/p12-22.txt l. 54) and glosses the deacons as «القسيسون المسلحون المحاربون» (fn. 25); Abū Bakr's order is in §8d, rules of jihad. The note quotes both without the letter's own limits.\n- **Now:** The body itself affirms a jizya paid عن يد وهم صاغرون and quotes Abū Bakr's order on the deacons, فاضربوا تلك الأعناق ('strike those necks').\n- **Proposed:** The body itself affirms a jizya paid عن يد وهم صاغرون, though only for «من حارب الإسلام» ('those who fought Islam'), and quotes Abū Bakr's order on the deacons, فاضربوا تلك الأعناق ('strike those necks'), which it glosses as armed fighting priests.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-078",
+   "approved_version": "C-078",
+   "apply_text": "· severity 2 · application · es-10-christians (note 21), 'Mohammed's own record', Najrān treaty  \n*Items: I0531*\n\n- **Problem:** Abū Dāwūd no. 3041 (https://shamela.ws/book/117359/2535) continues «ما لم يحدثوا حدثا أو يأكلوا الربا، قال إسماعيل: فقد أكلوا الربا», and Abū Dāwūd adds «إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا» (https://shamela.ws/book/117359/2536). The guarantee is conditional; the note quotes it as unconditional, the cutting it faults in the letter. Vocalisation «بِيعَةُ» should be «بِيعَةٌ».\n- **Now:** ولا يُفتَنوا عن دينهم ('that no church of theirs be pulled down, no priest of theirs driven out, and that they not be pressed to leave their religion'), Abū Dāwūd no. 3041,\n- **Proposed:** ولا يُفتَنوا عن دينهم ما لم يحدثوا حدثا أو يأكلوا الربا ('that no church of theirs be pulled down, no priest of theirs driven out, and that they not be pressed to leave their religion, as long as they commit no breach and take no usury'), Abū Dāwūd no. 3041; the narrator Ismāʿīl adds «فقد أكلوا الربا» ('and they did take usury'), and Abū Dāwūd: «إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا» ('if they break any of the terms laid on them, they have committed a breach'). [Also correct «بِيعَةُ» to «بِيعَةٌ».]",
+   "original_proposal": "**C-078** · severity 2 · application · es-10-christians (note 21), 'Mohammed's own record', Najrān treaty  \n*Items: I0531*\n\n- **Problem:** Abū Dāwūd no. 3041 (https://shamela.ws/book/117359/2535) continues «ما لم يحدثوا حدثا أو يأكلوا الربا، قال إسماعيل: فقد أكلوا الربا», and Abū Dāwūd adds «إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا» (https://shamela.ws/book/117359/2536). The guarantee is conditional; the note quotes it as unconditional, the cutting it faults in the letter. Vocalisation «بِيعَةُ» should be «بِيعَةٌ».\n- **Now:** ولا يُفتَنوا عن دينهم ('that no church of theirs be pulled down, no priest of theirs driven out, and that they not be pressed to leave their religion'), Abū Dāwūd no. 3041,\n- **Proposed:** ولا يُفتَنوا عن دينهم ما لم يحدثوا حدثا أو يأكلوا الربا ('that no church of theirs be pulled down, no priest of theirs driven out, and that they not be pressed to leave their religion, as long as they commit no breach and take no usury'), Abū Dāwūd no. 3041; the narrator Ismāʿīl adds «فقد أكلوا الربا» ('and they did take usury'), and Abū Dāwūd: «إذا نقضوا بعض ما اشترط عليهم فقد أحدثوا» ('if they break any of the terms laid on them, they have committed a breach'). [Also correct «بِيعَةُ» to «بِيعَةٌ».]",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0068",
+   "approved_version": "M-0068.r1",
+   "apply_text": "Keep 'the Christian king of Duma' and cite Ibn Ishaq for it: 'Ibn Ishaq (no informant named): أكيدر بن عبد الملك، رجل من كندة كان ملكا عليها، وكان نصرانيا ('a man of Kinda who was its king, and he was a Christian'), Ibn Hisham 2/526.' Abu Dawud 3037 itself does not say so.",
+   "original_proposal": "**M-0068** (I0532, other): Abū Dāwūd's text does not say Ukaydir was Christian; ʿAwn al-maʿbūd 8/199 (https://shamela.ws/book/5760/2679) does: «وكان نصرانيا».",
+   "evidence": [
+    {
+     "text": "فبعثه إلى أكيدر دومة، وهو أكيدر بن عبد الملك، رجل من كندة كان ملكا عليها، وكان نصرانيا",
+     "url": "https://shamela.ws/book/23833/1263"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0069",
+   "approved_version": "M-0069.r1",
+   "apply_text": "After 'The three choices of Muslim no. 1731 are the ones the letter condemns ISIS for offering' add: ', though the hadith gives them to commanders facing «عدوك من المشركين» (\"your enemy among the polytheists\"). The letter assumes that these Christians already held a covenant; in the manuals the dhimma contract is made only by the imam or his deputy («ولا يعقدها إلا إمام، أو نائبه», Zad al-Mustaqni' p. 163), so whether they held one is the point in dispute.'",
+   "original_proposal": "**M-0069** (I0535, application): Muslim 1731 (https://shamela.ws/book/1727/4462) addresses commanders facing «عدوك من المشركين», enemies at war, not people already under covenant.",
+   "evidence": [
+    {
+     "text": "بَابُ عَقْدِ الذِّمَّةِ وَأَحْكَامِهَا ... وَلَا يَعْقِدُهَا إِلَّا إِمَامٌ، أَوْ نَائِبُهُ",
+     "url": "https://shamela.ws/book/1090/156"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0070",
+   "approved_version": "M-0070",
+   "apply_text": "Sources list lacks page link.",
+   "original_proposal": "**M-0070** (I0537, link): Sources list lacks page link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0071",
+   "approved_version": "M-0071",
+   "apply_text": "Sources list lacks page link.",
+   "original_proposal": "**M-0071** (I0538, link): Sources list lacks page link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

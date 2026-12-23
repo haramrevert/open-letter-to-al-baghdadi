@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "rd-first-word-read",
+  "cat": "asbab",
+  "severity": 1,
+  "section": "s14",
+  "title": "'The first word revealed was Read': the standard view, with a minority report in al-Bukhārī",
+  "en": [
+   "the first word revealed of the Qur’an was: ‘Read’"
+  ],
+  "ar": [
+   "أول كلمة أنزلت في كتاب الله تعالى هي: (اقرأ)"
+  ],
+  "body": "<p>The standard view, stated as fact. <a class=\"bk\" href=\"https://shamela.ws/book/735/7393\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 4922</a> records Abū Salama, from Jābir ibn ʿAbd Allāh, giving a different first revelation: <span lang=ar dir=rtl>سَأَلْتُ أَبَا سَلَمَةَ ... عَنْ أَوَّلِ مَا نَزَلَ مِنَ الْقُرْآنِ، قَالَ: ﴿يا أيها الْمُدَّثِّرُ﴾. قُلْتُ: يَقُولُونَ: ﴿اقْرَأْ ...﴾. فَقَالَ أَبُو سَلَمَةَ: سَأَلْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ ... فَقَالَ جَابِرٌ: لَا أُحَدِّثُكَ إِلَّا مَا حَدَّثَنَا رَسُولُ اللَّهِ</span> ('I asked Abū Salama about the first of the Qurʾān revealed; he said: {O you wrapped in a cloak}. I said: they say {Read}. Abū Salama said: I asked Jābir ... Jābir said: I tell you only what the Messenger of God told us'). The quote stops before what Mohammed told: <span lang=ar dir=rtl>جاورت بحراء</span> ('I was staying in retreat at Ḥirāʾ ...'), an event before the call.</p><p>A minor point: 'Read' is the more widely held view, and al-Bukhārī opens his collection with it (no. 3). The letter omits the minority report (Abū Salama from Jābir), which the commentators reconcile with it: Jābir's own fuller version has <span lang=ar dir=rtl>فإذا الملك الذي جاءني بحراء</span> ('the angel who had come to me at Ḥirāʾ'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/7307\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4925</a>, so al-Muddaththir is first after the pause in revelation, <span lang=ar dir=rtl>لا أن المراد أنها أولية مطلقة</span> ('not first absolutely'); al-Kirmānī calls Jābir's claim his own inference and ʿĀʾisha's report the correct one (Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1673/5025\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 8/678</a>).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/735/7393\">al-Bukhārī no. 4922 (al-Bughā 4638)</a>",
+   "<a href=\"https://shamela.ws/book/1681/7307\">al-Bukhārī no. 4925</a>",
+   "<a href=\"https://shamela.ws/book/1673/5025\">Ibn Ḥajar, Fatḥ al-bārī 8/678</a>"
+  ],
+  "report": "Audit Part D2, Finding F13",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Defensible in both versions; the dissent goes unmentioned",
+  "basis": "Both versions state 'Read' as the first revelation as a fact.",
+  "redline": []
+ }
+}

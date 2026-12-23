@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "cmp-s4-afw",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s4",
+  "title": "Q 7:199 'afw: the softest sense chosen",
+  "en": [
+   "Indulge [people] with forgiveness, and enjoin kindness"
+  ],
+  "ar": [
+   "خذ العفو"
+  ],
+  "body": "<p>\"Forgiveness\" is one sense of <span lang=ar dir=rtl>العفو</span>. For this verse Lisān al-ʿArab gives, as one view, <span lang=ar dir=rtl>العفو الفضل الذي يجيء بغير كلفة، والمعنى اقبل الميسور من أخلاق الناس ولا تستقص عليهم</span> (\"al-ʿafw is what comes without effort; the meaning is: accept what people's characters readily give, and do not exact everything from them\"), and Ibn al-Zubayr: <span lang=ar dir=rtl>أمر الله نبيه أن يأخذ العفو من أخلاق الناس</span> (\"God commanded his prophet to take al-ʿafw from people's characters\"), <a class=\"bk\" href=\"https://shamela.ws/book/1687/7687\" target=\"_blank\" rel=\"noopener\">15/75</a>. The letter reads <span lang=ar dir=rtl>العفو</span> as clemency (the English: \"forgiveness\") to turn the verse into a rule of method ('the more merciful, i.e. the best, opinion should be chosen'). Even with that rendering, a command to Mohammed about how to treat people is not a rule of legal method for choosing between jurists' opinions.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/7687\">Ibn Manẓūr, Lisān al-ʿArab 15/75 (ʿ-f-w)</a>"
+  ],
+  "report": "Comparison T2 (العفو)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic uses خذ العفو as a proof for فينبغي الأخذ بالأرحم, the same misuse; the rendering 'forgiveness' is English-only.",
+  "verdict_line": "Misused in both versions; the English adds the softest sense",
+  "redline": []
+ }
+}

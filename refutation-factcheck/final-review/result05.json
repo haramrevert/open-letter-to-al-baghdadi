@@ -1,0 +1,182 @@
+{
+ "slice": 5,
+ "notes_checked": 32,
+ "quotes_checked": 203,
+ "links_checked": 158,
+ "findings": [
+  {
+   "note": "rd-mecca-retreating",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "The closing claim that the letter took the Mecca formula from al-Zuḥaylī is not supported. The letter's wording (لا يُقتل مدبر ولا يُجهز على جريح ومن أغلق بابه فهو آمن) and its citation (Ibn Abī Shayba 6/498, fn. 24) match Ibn Abī Shayba's text exactly, not al-Zuḥaylī's longer version, which adds the captive clause and has a different word order. Its fn. 20, the one that names al-Zuḥaylī, sits on another sentence.",
+   "evidence": [
+    {
+     "text": "٣٣٢٧٦ - حدثنا هشيم، عن حصين قال: قال رسول الله صلى الله عليه وسلم: يوم فتح مكة «ألا لا يقتل مدبر، ولا يجهز على جريح، ومن أغلق بابه فهو آمن»",
+     "url": "https://shamela.ws/book/9944/37759"
+    },
+    {
+     "text": "al-Zuḥaylī: «ألا لا يجهزن على جريح، ولا يتبعن مدبر، ولا يقتلن أسير، ومن أغلق عليه بابه فهو آمن»",
+     "url": "https://archive.org/details/20260622_20260622_0929"
+    },
+    {
+     "text": "Letter AR p.13: «لا يُقتل مدبر ولا يُجهز على جريح ومن أغلق بابه فهو آمن»[^13-24]; [^13-24]: رواه ابن أبي شيبة (٦/ ٤٩٨) في المصنف.",
+     "url": "/mnt/project-files/annotated-letter/source/ar/p12-22.txt"
+    }
+   ],
+   "old": "Al-Zuḥaylī turns a conditional into its opposite. The letter took the formula from there.",
+   "new": "Al-Zuḥaylī turns a conditional into its opposite. The letter's own wording and page follow Ibn Abī Shayba (6/498), not al-Zuḥaylī's longer text, but it makes the same move: a mursal formula for rebels presented as Mohammed's rule in war on unbelievers."
+  },
+  {
+   "note": "rd-mecca-retreating",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "Goes with the finding above: the paragraph opener presents al-Zuḥaylī as the letter's source for this sentence, which the texts do not show.",
+   "evidence": [
+    {
+     "text": "[^12-20]: انظر كتاب الدكتور وهبة الزحيلي: أحكام الحرب في الإسلام. (attached to an earlier sentence, not to the Mecca formula)",
+     "url": "/mnt/project-files/annotated-letter/source/ar/p12-22.txt"
+    }
+   ],
+   "old": "Where the letter found it. Al-Zuḥaylī",
+   "new": "The modern book behind the letter's fn. 20. Al-Zuḥaylī"
+  },
+  {
+   "note": "sira-freed-all-slaves",
+   "type": "voice",
+   "severity": "minor",
+   "problem": "Typo: 'also has and Midʿam'.",
+   "evidence": [
+    {
+     "text": "ومنهم مدعم، وكان أسود من مولدي حسمى أهداه رفاعة بن زيد الجذامي، قتل في حياة النبي ﷺ",
+     "url": "https://shamela.ws/book/23708/1732"
+    }
+   ],
+   "old": "<i>Al-Bidāya</i> also has and Midʿam",
+   "new": "<i>Al-Bidāya</i> also has Midʿam"
+  },
+  {
+   "note": "sira-freed-all-slaves",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "خاله means his maternal uncle. Ḥazn ibn Abī Wahb was a Makhzūmī, not a paternal uncle, so plain 'uncle' is loose.",
+   "evidence": [
+    {
+     "text": "فوهبها رسول الله لخاله حزن بن أبى وهب",
+     "url": "https://shamela.ws/book/23708/1631"
+    }
+   ],
+   "old": "to his uncle Ḥazn instead",
+   "new": "to his maternal uncle (<i>khāl</i>) Ḥazn instead"
+  },
+  {
+   "note": "sira-thirteen-years",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The chains are not the same. Ibn Saʿd has Jarīr ← Manṣūr ← Mujāhid; Ibn Abī Shayba has Wakīʿ ← Sufyān ← Manṣūr ← Mujāhid. What they share is Manṣūr ← Mujāhid, and the mursal ends with Mujāhid in both.",
+   "evidence": [
+    {
+     "text": "أخبرنا جرير بن عبد الحميد عن منصور عن مجاهد",
+     "url": "https://shamela.ws/book/1686/854"
+    },
+    {
+     "text": "٣٨٥١٥ - (حدثنا) وكيع حدثنا سفيان عن منصور عن مجاهد ... مرسل؛ مجاهد تابعي",
+     "url": "https://shamela.ws/book/333/43949"
+    }
+   ],
+   "old": "Ibn Abī Shayba no. 38515</a> (same chain)",
+   "new": "Ibn Abī Shayba no. 38515</a> (also Manṣūr ← Mujāhid; the editor: <span lang=ar dir=rtl>مرسل؛ مجاهد تابعي</span>)"
+  },
+  {
+   "note": "NEW-juwayni-mukhtar",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The غواصا clause is dropped inside the letter's second ellipsis (after فإن الشريعة عربية), not its first. The first ellipsis, after استجماعه لها, drops the Ustādh sentence and the puberty condition.",
+   "evidence": [
+    {
+     "text": "Letter: ”فصل في صفات المفتي والأوصاف التي يُشترط استجماعه لها ... ينبغي أن يكون المفتي عالماً باللغة فإن الشريعة عربية ... ويشترط أن يكون عالماً بالنحو“",
+     "url": "/mnt/project-files/annotated-letter/source/ar/p01-11.txt"
+    },
+    {
+     "text": "وينبغي ان يكون المفتي عالما باللغة فان الشريعة عربية ... ثم لا يشترط ان يكون غواصا في بحور اللغة متعمقا فيها",
+     "url": "https://archive.org/details/Pdf0881/page/n825/mode/1up"
+    }
+   ],
+   "old": "Inside its first ellipsis the letter also drops",
+   "new": "Inside its second ellipsis the letter also drops"
+  },
+  {
+   "note": "NEW-juwayni-mukhtar",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The archive.org item Pdf0881 is a reset al-mostafa.com text PDF, not page images of al-Dīb's edition. The leaves linked (n825-n827) are its own pages 826-828 and carry no volume 2 pagination, so the labels 2/869-871 cannot be checked from the links. The wording is all there (§§1483-1492), and the leaf-to-text mapping is right. The al-Dīb page numbers rest on the OpenITI markers, which could not be reached.",
+   "evidence": [
+    {
+     "text": "Item title: كتاب اقرا اونلاين Pdf 0881 البرهان في أصول الفقه الجويني; page footer: «البرهان في أصول الفقه-عبد الملك بن عبد الله بن يوسف الجويني أبو المعالي 826»",
+     "url": "https://archive.org/details/Pdf0881/page/n825/mode/1up"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "rd-mustasfa",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The quote drops في before وقت الحاجة.",
+   "evidence": [
+    {
+     "text": "بحيث يطلب فيها الآية المحتاج إليها في وقت الحاجة",
+     "url": "https://shamela.ws/book/5459/341"
+    }
+   ],
+   "old": "الْآيَةَ الْمُحْتَاجَ إلَيْهَا وَقْتَ الْحَاجَةِ",
+   "new": "الْآيَةَ الْمُحْتَاجَ إلَيْهَا فِي وَقْتِ الْحَاجَةِ"
+  },
+  {
+   "note": "rd-risala-praiseworthy",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The linked page lacks ضيقَ as well as عليه: it reads only لم أقل أنه يضيق الخلاق في المنصوص, and Shākir's note (6) says MS ب has الاختلاف. Only عليه is bracketed, so the reader cannot tell that ضيق is also supplied.",
+   "evidence": [
+    {
+     "text": "لم أقل أنه يضيق الخلاق (٦) في المنصوص ... (٦) في ب «الاختلاف» وهو مخالف للأصل.",
+     "url": "https://shamela.ws/book/8180/645"
+    }
+   ],
+   "old": "لم أقل أنه يضيق [عليه] ضيقَ الخلاف في المنصوص",
+   "new": "لم أقل أنه يضيق [عليه ضيقَ] الخلاف في المنصوص"
+  },
+  {
+   "note": "rd-jihad-against-muslims",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "At 28/545 Ibn Taymiyya says the refusing group must be fought (قتالها), not that jihad is waged on it. The note itself is careful on this point for 28/544, so this sentence overstates the wording of 545. The word jihād is applied at 28/544 and 28/413.",
+   "evidence": [
+    {
+     "text": "وقد اتفق علماء المسلمين على أن الطائفة الممتنعة إذا امتنعت عن بعض واجبات الإسلام الظاهرة المتواترة فإنه يجب قتالها",
+     "url": "https://shamela.ws/book/7289/14136"
+    }
+   ],
+   "old": "Ibn Taymiyya extends 'jihad' to a group that refuses manifest laws while professing Islam",
+   "new": "Ibn Taymiyya makes fighting (<i>qitāl</i>) obligatory against a group that refuses manifest laws while professing Islam"
+  },
+  {
+   "note": "rd-q22-17-magians",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The gradings هذا باطل (Aḥmad) and لا يصح البتة (Ibn al-Qayyim) are quoted with no page link here. The note relies on the cross-reference to aud-f9b-magians. A Shamela search of Aḥkām ahl al-dhimma did not locate them for this review.",
+   "evidence": [],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "ref-ahmad-6-306-emissaries, ref-ahmad-2-160-mercy: the OpenITI Musnad (github) could not be reached; the Maymaniyya pages were confirmed another way: 1/396 by the footnote in al-Jāmiʿ li-ʿulūm Aḥmad 15/116 (shamela 20868/590), and 2/160, 2/165, 2/219 by Ibn Ḥajar's Iṭrāf al-musnad (shamela 12220/6777, 12220/7179). The Risāla no. 6494 for الراحمون was not checked.",
+  "NEW-juwayni-mukhtar: OpenITI Burhān (github) could not be reached, so the al-Dīb page numbers 2/869-871 are unverified (see finding).",
+  "ref-anbiya-22-107, ref-an-am-6-12-dropped, ref-nahl-16-43-dropped: the github quranjson and quran-api datasets could not be reached; the verse texts were checked on Shamela tafsīr pages instead (al-Ṭabarī 18/550, Ibn Kathīr 4/573 and the 6:12 page). The Pickthall, Yusuf Ali and Hilali-Khan wordings were not checked.",
+  "ref-muwatta-abu-darda: the running numbers 492 and 493 (sunnah.com) were not checked.",
+  "sira-abubakr-chain: the Hyderabad 9/90 pagination was not checked directly (Ḥallāq gives Hyderabad 9/89 for the Mālik route, which is consistent).",
+  "NEW-unflagged-weak-reports: al-Albānī's ḍaʿīf for Abū Dāwūd 4904 and the hadith-api attributions to ʿAbd al-Ḥamīd and Zubayr ʿAlī Zaʾī were not checked.",
+  "rd-q22-17-magians: Aḥmad's هذا باطل and Ibn al-Qayyim's لا يصح البتة were not located."
+ ]
+}

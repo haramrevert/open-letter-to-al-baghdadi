@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "cmp-s1-idin",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s1",
+  "title": "Q 15:91: a verse about rejecters of the Qur'an, used by analogy",
+  "en": [
+   "those who have reduced the Recitation, to parts"
+  ],
+  "ar": [
+   "عضين"
+  ],
+  "body": "<p>The rendering is supported; the use is an extension. <span lang=ar dir=rtl>عضين</span> is glossed in Lisan al-'Arab as dividing the Qur'an into parts: <span lang=ar dir=rtl>جزؤوه أجزاء</span> (\"they split it into parts\") is in Ibn 'Abbas's hadith, and <span lang=ar dir=rtl>آمنوا ببعضه وكفروا ببعضه</span> (\"they believed in some and disbelieved in some\") is al-Layth's gloss (<a class=\"bk\" href=\"https://shamela.ws/book/1687/7680\" target=\"_blank\" rel=\"noopener\">15/68</a>). The whole statement is Ibn 'Abbas's in al-Bukhari no. 4705 (al-Bugha 4428), Kitab al-Tafsir: «<span lang=ar dir=rtl>هم أهل الكتاب، جزءوه أجزاء، فآمنوا ببعضه وكفروا ببعضه</span>» (\"they are the People of the Book; they split it into parts, believed in some and disbelieved in some\"), <a class=\"bk\" href=\"https://shamela.ws/book/1673/4729\" target=\"_blank\" rel=\"noopener\"><i>Fath al-bari</i> 8/382</a>. But Lisan names the people: <span lang=ar dir=rtl>قال ابن عباس: هم اليهود والنصارى الذين جعلوا القرآن عضين</span> (\"Ibn 'Abbas said: they are the Jews and Christians who made the Qur'an into parts\", <a class=\"bk\" href=\"https://shamela.ws/book/1687/6394\" target=\"_blank\" rel=\"noopener\">12/481</a>). Lisan <a class=\"bk\" href=\"https://shamela.ws/book/1687/7077\" target=\"_blank\" rel=\"noopener\">13/516</a> gives two derivations: from ʿiḍwa ('a part'), applied to those who split up their sayings about the Qur'an and called it <span lang=ar dir=rtl>كذبا وسحرا وشعرا وكهانة</span> (\"lies, sorcery, poetry and soothsaying\"), and from ʿiḍha, which al-Farrāʾ reads as sorcery: «<span lang=ar dir=rtl>العضون في كلام العرب السحر</span>» (\"ʿiḍūn in the speech of the Arabs is sorcery\").</p><p>On either derivation the verse concerns non-Muslims who rejected the Qur'an. The letter uses it, with 2:85 and 5:13, which also speak of the People of the Book, as a rule of method for Muslim jurists. That is a common way to apply such verses, but it is an extension by analogy, not what the verse says.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab (Dar Sadir) <a href=\"https://shamela.ws/book/1687/7680\">15/68</a>, <a href=\"https://shamela.ws/book/1687/6394\">12/481</a>, <a href=\"https://shamela.ws/book/1687/7077\">13/516</a>",
+   "<a href=\"https://shamela.ws/book/1673/4729\">al-Bukhari no. 4705, in Ibn Hajar, Fath al-bari 8/382</a>"
+  ],
+  "report": "Comparison T2 (عضين)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic applies Q 15:91 (عضين) to Muslim jurists in the same way; the English rendering itself is supported.",
+  "verdict_line": "Extended by analogy in both versions; the rendering is fine",
+  "redline": []
+ }
+}

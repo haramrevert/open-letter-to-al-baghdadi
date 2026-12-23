@@ -1,0 +1,38 @@
+{
+ "note": {
+  "id": "aud-p17-umar-famine",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s16",
+  "title": "ʿUmar's famine report concerns amputation for theft only",
+  "en": [
+   "Omar ibn Al-Khattab suspended the hudud during a famine"
+  ],
+  "ar": [
+   "رفع الحدود في عام المجاعة"
+  ],
+  "body": "<p><b>Overgeneralised: the report concerns amputation for theft, not the hudud as a whole.</b> The report: <span lang=ar dir=rtl>لا تقطع في عذق، ولا في عام السنة</span> (\"there is no amputation for a date-cluster, nor in the year of famine\"). A date-cluster still hanging on the palm is not in a secured place (<span lang=ar dir=rtl>حرز</span>), as the editor glosses from <i>al-Nihāya</i>. Al-Suyūṭī attributes it to ʿAbd al-Razzāq and Ibn Abī Shayba (<a class=\"bk\" href=\"https://shamela.ws/book/127677/11203\" target=\"_blank\" rel=\"noopener\"><i>Jamʿ al-jawāmiʿ</i> 15/157</a>). Both give it from Yaḥyā b. Abī Kathīr, «<span lang=ar dir=rtl>قال: قال عمر</span>» (ʿAbd al-Razzāq no. 18990; Ibn Abī Shayba no. 8635, per the editor's footnote on the same page); Yaḥyā did not meet ʿUmar, so the chain is broken. The letter calls it 'widely known' without saying so.</p><p>Nothing in it touches the other hudud (fornication, slander, wine, brigandage). The Arabic has «رفع» (\"lifted\"); bound by «في عام المجاعة» (\"in the year of famine\") it describes a lifting for that year, which \"suspended\" renders fairly.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/127677/11203\">al-Suyūṭī, Jamʿ al-jawāmiʿ 15/157, with the editor's footnote</a>"
+  ],
+  "report": "Audit A, §4 #17; Comparison T1 #28",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same generalisation: عمر ابن الخطاب رفع الحدود في عام المجاعة ('lifted the hudud' in the famine year).",
+  "verdict_line": "Overgeneralised in both versions: the report concerns amputation for theft",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "suspended the hudud",
+    "fix": "suspended amputation for theft"
+   },
+   {
+    "lang": "ar",
+    "strike": "رفع الحدود",
+    "fix": "رفع حد السرقة"
+   }
+  ]
+ }
+}

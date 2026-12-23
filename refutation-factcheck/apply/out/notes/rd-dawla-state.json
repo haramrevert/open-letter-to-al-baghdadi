@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "rd-dawla-state",
+  "cat": "translation",
+  "severity": 1,
+  "section": "ali",
+  "title": "'They will have the state': dawla meant a turn of fortune",
+  "en": [
+   "They will have the state."
+  ],
+  "ar": [
+   "هم أصحاب الدولة"
+  ],
+  "body": "<p>An anachronism in the English. In the Arabic of Nuʿaym's time, <i>dawla</i> is the upper hand that passes from one party to another. <a class=\"bk\" href=\"https://shamela.ws/book/1687/5432\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 11/252</a>: <span lang=ar dir=rtl>الدَّوْلةُ والدُّولةُ: العُقْبة فِي الْمَالِ والحَرْب سَواء، وَقِيلَ: الدُّولة، بِالضَّمِّ، فِي الْمَالِ، والدَّوْلة، بِالْفَتْحِ، فِي الْحَرْبِ ... الْجَوْهَرِيُّ: الدَّوْلة، بِالْفَتْحِ، فِي الْحَرْبِ أَن تُدال إِحدى الْفِئَتَيْنِ عَلَى الأُخرى</span> ('dawla and dūla: the turn [of success] in wealth and war alike; and it is said: dūla, with u, is in wealth and dawla, with a, in war ... al-Jawharī: dawla in war is that one of the two parties gets the upper hand over the other').</p><p>So <span lang=ar dir=rtl>هم أصحاب الدولة</span> means 'theirs will be the upper hand' or 'it will be their turn'. Nuʿaym files the report under the rise of the ʿAbbāsids, whose new rule was itself called <i>al-dawla</i>, a dynasty's turn in power; so 'their dynasty' or 'their turn of rule' is the sense of the period, and 'the state' is the modern sense. Rendering it 'the state' fits the report to a group that calls itself <i>al-Dawla al-Islāmiyya</i>, which is the reading the letter then builds on. The Arabic letter keeps the original word, with its double sense, untranslated.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/5432\">Ibn Manẓūr, Lisān al-ʿArab 11/252</a>"
+  ],
+  "report": "Audit Part D2, Finding F14",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "English only: 'the state' reads a modern sense into dawla",
+  "basis": "The Arabic keeps the report's word هم أصحاب الدولة; only the English renders it 'the state'.",
+  "redline": []
+ }
+}

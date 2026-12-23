@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "cmp-s8d-tulaqa",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "Tulaqa': spared captives, not simply \"free\"",
+  "en": [
+   "Go, for you are free!"
+  ],
+  "ar": [
+   "اذهبوا فأنتم الطلقاء"
+  ],
+  "body": "<p>\"Free\" hides a legal status. <a class=\"bk\" href=\"https://shamela.ws/book/1687/4896\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>والطلقاء: الأسراء العتقاء … هم الذين خلى عنهم يوم فتح مكة وأطلقهم فلم يسترقهم</span> (\"captives set free... those he released at the conquest of Mecca and did not enslave\"). Lisān adds that ṭulaqāʾ was the kinder of two labels (<span lang=ar dir=rtl>أحسن من العتقاء</span>, 'better than \"the freed\"'). The word treats the Meccans as captives who could have been enslaved and were spared as a favour. Al-Bayhaqī reads the release instead as the earlier guarantee of safety (see the note on 'pardon and amnesty'); on either reading \"free\" hides the status.</p><p><a class=\"bk\" href=\"https://shamela.ws/book/1687/4896\" target=\"_blank\" rel=\"noopener\">Lisan</a> adds a second gloss: <span lang=ar dir=rtl>والطلقاء: الذين أدخلوا في الإسلام كرها؛ حكاه ثعلب</span> (\"those brought into Islam by force, as Thaʿlab reports\"); Ibn Manẓūr is unsure only whether this sense comes from 'released captive' or from another root sense (<span lang=ar dir=rtl>فإما أن يكون من هذا، وإما أن يكون من غيره</span>), not whether the word was used so. That cuts against the letter's &sect;13 on compulsion. The conquest itself is also not simply \"pardon and amnesty\": Mohammed excluded a named list from the pardon (see the note \"Conquest of Mecca: amnesty with a kill list\").</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/4896\">Ibn Manẓūr, Lisān al-ʿArab 10/227 (ṭ-l-q)</a>"
+  ],
+  "report": "Comparison T2 (الطلقاء)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic keeps the status word: اذهبوا فأنتم الطلقاء.",
+  "verdict_line": "Wrong in the English only: «الطلقاء» are released captives",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "you are free",
+    "fix": "you are the ṭulaqāʾ (released captives)"
+   }
+  ]
+ }
+}

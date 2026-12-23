@@ -1,0 +1,91 @@
+{
+ "note": {
+  "id": "es-05-reality",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 5: a classical idea under a modern name, argued from cut sources",
+  "en": [
+   "ignore the reality of contemporary times"
+  ],
+  "ar": [
+   "عدم اعتبار فقه الواقع"
+  ],
+  "body": "<p><b>Misrepresents its proofs. The idea is classical under a modern name, but the body supports it with a cut sentence of al-Ghazālī and a line of Ibn al-Qayyim, and drops the limit that fixed rulings do not change.</b></p><p><span lang=ar dir=rtl>فقه الواقع</span> is a modern term. The classical idea is Ibn al-Qayyim's, <a class=\"bk\" href=\"https://shamela.ws/book/11496/67\" target=\"_blank\" rel=\"noopener\"><i>Iʿlām al-muwaqqiʿīn</i> 1/69</a>: the mufti and the judge need <span lang=ar dir=rtl>فهم الواقع والفقه فيه</span> ('understanding of what has happened and insight into it'), and then the ruling of God on it. Among his examples is <span lang=ar dir=rtl>وكما توصل الزبير بن العوام بتعذيب أحد ابني أبي الحقيق بأمر رسول الله صلى الله عليه وسلم حتى دلهم على كنز جبى</span> ('as al-Zubayr ibn al-ʿAwwām, by tormenting one of the two sons of Abū al-Ḥuqayq on the order of the Messenger of God, made him lead them to the treasure'), which bears on point 17.</p><p>The proofs: in al-Ghazālī's sentence <span lang=ar dir=rtl>الواقع</span> means 'what falls within' the rank of necessities, not 'reality', and the letter stops before his human-shield example and his three conditions. Ibn al-Qayyim's 'fatwas change with time and place' (<a class=\"bk\" href=\"https://shamela.ws/book/11496/1064\" target=\"_blank\" rel=\"noopener\">4/157</a>) is about petitioners who deceive the mufti, and his own rule keeps obligations, prohibitions and the fixed ḥudūd out of change. The English adds 'contemporary'. See also the notes on §5.</p><p><b>Mohammed's own record.</b> Mostly for the letter. To ʿĀʾisha he said that <span lang=ar dir=rtl>لَوْلَا أَنَّ قَوْمَكِ حَدِيثُ عَهْدٍ بِجَاهِلِيَّةٍ</span> ('were your people not so newly out of the Jāhiliyya') he would have pulled down the Kaʿba and rebuilt it on Abraham's foundations, <a class=\"bk\" href=\"https://shamela.ws/book/1681/2548\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 1586</a>, sound by its compiler's grading. He left a thing as it was out of regard for what people could bear. The limit is in Ibn Isḥāq, with no informant named: when Thaqīf asked him to spare their goddess al-Lāt for three years, then for less, down to a single month, out of fear of their own people, he refused and sent Abū Sufyān and al-Mughīra to demolish it, <a class=\"bk\" href=\"https://shamela.ws/book/23833/1277\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 2/540</a>.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 1/69, 4/157 (OpenITI Shamela0011496)",
+   "al-Ghazālī, al-Mustaṣfā p. 175 (shamela.ws/book/5459/173)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 5",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Proofs misused in both versions; the rule itself is classical in substance",
+  "basis": "The Arabic «لا يجوز في الإسلام عدم اعتبار فقه الواقع» states the same rule, and both bodies cite the same cut al-Ghazālī and Ibn al-Qayyim passages.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-032",
+   "approved_version": "C-032",
+   "apply_text": "· severity 2 · application · Point 5: a classical idea under a modern name (es-05-reality, note 12), Ibn al-Qayyim quote  \n*Items: I0233*\n\n- **Problem:** Iʿlām 1/69 (https://shamela.ws/book/11496/67) goes on: «لما ظهر له كذبه في دعوى ذهابه بالإنفاق بقوله: المال كثير والعهد أقرب من ذلك». Ibn al-Qayyim's point is pressure used once a lie is evident; the note cuts the reason. The report with the torture is Ibn Ḥibbān no. 5199 (11/607-608, https://shamela.ws/book/1729/7733): «فدفعه رسول الله ... إلى الزبير بن العوام، فمسه بعذاب», and there the man is Ḥuyayy's uncle. Abū Dāwūd no. 3006 (al-Arnaʾūṭ: إسناده صحيح, https://shamela.ws/book/117359/2508) tells the story without the torture, so its grading does not cover that detail. Note sira-regular-soldier already cites both.\n- **Now:** made him lead them to the treasure'), which bears on point 17.\n- **Proposed:** made him lead them to the treasure'), «لما ظهر له كذبه» ('when his lie had become plain to him', since the wealth was large and the time short), which bears on point 17. The torture is in Ibn Ḥibbān no. 5199 (https://shamela.ws/book/1729/7733), where the man is Ḥuyayy's uncle; Abū Dāwūd no. 3006, which al-Arnaʾūṭ grades sound, tells the story without it.",
+   "original_proposal": "**C-032** · severity 2 · application · Point 5: a classical idea under a modern name (es-05-reality, note 12), Ibn al-Qayyim quote  \n*Items: I0233*\n\n- **Problem:** Iʿlām 1/69 (https://shamela.ws/book/11496/67) goes on: «لما ظهر له كذبه في دعوى ذهابه بالإنفاق بقوله: المال كثير والعهد أقرب من ذلك». Ibn al-Qayyim's point is pressure used once a lie is evident; the note cuts the reason. The report with the torture is Ibn Ḥibbān no. 5199 (11/607-608, https://shamela.ws/book/1729/7733): «فدفعه رسول الله ... إلى الزبير بن العوام، فمسه بعذاب», and there the man is Ḥuyayy's uncle. Abū Dāwūd no. 3006 (al-Arnaʾūṭ: إسناده صحيح, https://shamela.ws/book/117359/2508) tells the story without the torture, so its grading does not cover that detail. Note sira-regular-soldier already cites both.\n- **Now:** made him lead them to the treasure'), which bears on point 17.\n- **Proposed:** made him lead them to the treasure'), «لما ظهر له كذبه» ('when his lie had become plain to him', since the wealth was large and the time short), which bears on point 17. The torture is in Ibn Ḥibbān no. 5199 (https://shamela.ws/book/1729/7733), where the man is Ḥuyayy's uncle; Abū Dāwūd no. 3006, which al-Arnaʾūṭ grades sound, tells the story without it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-033",
+   "approved_version": "C-033.r1",
+   "apply_text": "and his own rule elsewhere keeps obligations, prohibitions and the fixed hudud out of change: «الأحكام نوعان: نوع لا يتغير عن حالة واحدة هو عليها، لا بحسب الأزمنة ولا الأمكنة، ولا اجتهاد الأئمة، كوجوب الواجبات، وتحريم المحرمات، والحدود» ('rulings are of two kinds: one does not change from its state by time, place or the imams' ijtihad, such as the obligation of duties, the prohibition of forbidden things, and the hudud'), Ighathat al-lahfan 1/330 (https://shamela.ws/book/11688/334).",
+   "original_proposal": "**C-033** · severity 2 · application · es-05-reality (note 12)  \n*Items: I0237*\n\n- **Problem:** 'his own rule keeps obligations, prohibitions and the fixed ḥudūd out of change' is not on Iʿlām 4/157 (https://shamela.ws/book/11496/1064) or 1/69. It is Ibn al-Qayyim's «الأحكام نوعان» passage in Ighāthat al-lahfān, which the note does not cite. We did not read it on a page.\n- **Now:** and his own rule keeps obligations, prohibitions and the fixed ḥudūd out of change.\n- **Proposed:** and his own rule elsewhere keeps obligations, prohibitions and the fixed ḥudūd out of change (Ighāthat al-lahfān, «الأحكام نوعان»; page link to be added once read). If no page is read, delete the clause.",
+   "evidence": [
+    {
+     "text": "Ighathat 1/330: «الأحكام نوعان: نوع لا يتغير ... كوجوب الواجبات، وتحريم المحرمات، والحدود»",
+     "url": "https://shamela.ws/book/11688/334"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-034",
+   "approved_version": "C-034",
+   "apply_text": "· severity 2 · link · es-05-reality (note 12), sources[0]  \n*Items: I0245*\n\n- **Problem:** OpenITI id only. Pages read: 1/69 = https://shamela.ws/book/11496/67; 4/157 = https://shamela.ws/book/11496/1064.\n- **Now:** Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 1/69, 4/157 (OpenITI Shamela0011496)\n- **Proposed:** Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 1/69 (https://shamela.ws/book/11496/67), 4/157 (https://shamela.ws/book/11496/1064)",
+   "original_proposal": "**C-034** · severity 2 · link · es-05-reality (note 12), sources[0]  \n*Items: I0245*\n\n- **Problem:** OpenITI id only. Pages read: 1/69 = https://shamela.ws/book/11496/67; 4/157 = https://shamela.ws/book/11496/1064.\n- **Now:** Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 1/69, 4/157 (OpenITI Shamela0011496)\n- **Proposed:** Ibn al-Qayyim, Iʿlām al-muwaqqiʿīn 1/69 (https://shamela.ws/book/11496/67), 4/157 (https://shamela.ws/book/11496/1064)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0026",
+   "approved_version": "M-0026",
+   "apply_text": "Correct: فقه الواقع is a modern coinage. Classically الواقع is the active participle of وقع ('what occurs/falls'); al-Ghazālī's own parallel «الواقع في الرتبتين الأخيرتين» (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173) confirms 'what falls within' a rank. The note's lexical point stands; Lisān s.v. وقع: «وَقَعَ الشيءُ ... سَقَطَ» could be added.",
+   "original_proposal": "**M-0026** (I0231, lexicon): Correct: فقه الواقع is a modern coinage. Classically الواقع is the active participle of وقع ('what occurs/falls'); al-Ghazālī's own parallel «الواقع في الرتبتين الأخيرتين» (al-Mustaṣfā p. 175, https://shamela.ws/book/5459/173) confirms 'what falls within' a rank. The note's lexical point stands; Lisān s.v. وقع: «وَقَعَ الشيءُ ... سَقَطَ» could be added.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0027",
+   "approved_version": "M-0027",
+   "apply_text": "Verified. The letter also drops 'مجتهد' from «اجتهاد مجتهد»; minor. The three conditions (ضرورية قطعية كلية) are on p. 176.",
+   "original_proposal": "**M-0027** (I0235, other): Verified. The letter also drops 'مجتهد' from «اجتهاد مجتهد»; minor. The three conditions (ضرورية قطعية كلية) are on p. 176.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0028",
+   "approved_version": "M-0028",
+   "apply_text": "al-Bukhārī 1586 = al-Bughā 1509. 'sound by its compiler's grading' as in I0221.",
+   "original_proposal": "**M-0028** (I0242, other): al-Bukhārī 1586 = al-Bughā 1509. 'sound by its compiler's grading' as in I0221.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0029",
+   "approved_version": "M-0029",
+   "apply_text": "Ibn Hishām 2/540 (https://shamela.ws/book/23833/1277): «إنما يريدون بذلك فيما يظهرون أن يتسلموا بتركها من سفهائهم ونسائهم وذراريهم ويكرهون أن يروعوا قومهم بهدمها حتى يدخلهم الإسلام». 'out of fear of their own people' compresses 'as they professed, to be safe from their fools, women and children, and unwilling to alarm their people by demolishing it'. Note the narrator's hedge 'فيما يظهرون' (as they professed).",
+   "original_proposal": "**M-0029** (I0244, translation): Ibn Hishām 2/540 (https://shamela.ws/book/23833/1277): «إنما يريدون بذلك فيما يظهرون أن يتسلموا بتركها من سفهائهم ونسائهم وذراريهم ويكرهون أن يروعوا قومهم بهدمها حتى يدخلهم الإسلام». 'out of fear of their own people' compresses 'as they professed, to be safe from their fools, women and children, and unwilling to alarm their people by demolishing it'. Note the narrator's hedge 'فيما يظهرون' (as they professed).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

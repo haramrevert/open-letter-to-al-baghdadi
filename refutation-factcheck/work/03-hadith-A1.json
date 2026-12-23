@@ -1,0 +1,424 @@
+[
+ {
+  "item_ids": [
+   "I0117"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "336",
+  "page_link": "https://shamela.ws/book/117359/382",
+  "bab": "باب في المجروح يتيمم (Abū Dāwūd's own heading; al-Arnaʾūṭ ed. prints باب المجدور يتيمم)",
+  "collector_remark": "none (Abū Dāwūd silent). Editor al-Arnaʾūṭ: «إسناده ضعيف، الزُّبير بن خريق لين الحديث ... والمحفوظ حديث عطاء عن ابن عباس» (its chain is weak; al-Zubayr b. Khurayq is soft; the preserved version is ʿAṭāʾ from Ibn ʿAbbās)",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/358",
+    "ref": "ʿAwn al-maʿbūd 1/366-367",
+    "meaning": "«قتلهم الله» is said as a rebuke (زجرا); العي = الجهل (ignorance), whose cure is asking the one who knows.",
+    "use": "supports: the blame falls on those who gave a fatwa without knowledge. Note that this route is graded weak by the editor."
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0118"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "337",
+  "page_link": "https://shamela.ws/book/117359/383",
+  "bab": "same bāb as 336 (Abū Dāwūd's heading)",
+  "collector_remark": "none by Abū Dāwūd. al-Arnaʾūṭ: «حديث حسن، وهذا إسناد منقطع بين الأوزاعي ... وبين عطاء» (a good hadith; this chain is broken between al-Awzāʿī and ʿAṭāʾ)",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/359",
+    "ref": "ʿAwn al-maʿbūd 1/367",
+    "meaning": "same explanation (asking cures ignorance).",
+    "use": "supports"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0119",
+   "I0120"
+  ],
+  "collection": "Sunan Abī Dāwūd; Sunan al-Tirmidhī",
+  "numbers": "AD 3592 (and 3593); Tirmidhī 1327, 1328 (Shākir)",
+  "page_link": "https://shamela.ws/book/117359/3026 ; https://shamela.ws/book/1435/2299",
+  "bab": "AD: باب اجتهاد الرأي في القضاء; Tirmidhī: باب ما جاء في القاضي كيف يقضي (both the collectors' own headings)",
+  "collector_remark": "Abū Dāwūd: none. al-Tirmidhī: «هذا حديث لا نعرفه إلا من هذا الوجه وليس إسناده عندي بمتصل» (We know it only by this route, and its chain is not connected in my view). al-Arnaʾūṭ: «إسناده ضعيف ... لكن مال إلى القول بصحته غير واحد من المحققين».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/3209",
+    "ref": "ʿAwn al-maʿbūd 9/368-369",
+    "meaning": "cites al-Tirmidhī (not connected) and al-Bukhārī (لا يصح), then al-Bayhaqī and others who strengthen it by acceptance.",
+    "use": "mixed: the note should state the weakness the collector himself gives, not only the later strengthening."
+   },
+   {
+    "link": "",
+    "ref": "Tuḥfat al-aḥwadhī on Tirmidhī 1327",
+    "meaning": "not located",
+    "use": "not located"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0190",
+   "I0191"
+  ],
+  "collection": "Sunan al-Tirmidhī",
+  "numbers": "2950 (Shākir)",
+  "page_link": "https://shamela.ws/book/1435/5031",
+  "bab": "باب ما جاء في الذي يفسر القرآن برأيه (al-Tirmidhī's own heading)",
+  "collector_remark": "«هَذَا حَدِيثٌ حَسَنٌ» (This is a ḥasan hadith), not ṣaḥīḥ. al-Albānī: ضعيف (Ḍaʿīf al-Jāmiʿ 5737, https://shamela.ws/book/1663/5683).",
+  "commentary": [
+   {
+    "link": "",
+    "ref": "Tuḥfat al-aḥwadhī on 2950",
+    "meaning": "not located",
+    "use": "not located"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0221"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "946 (Fatḥ/ʿAbd al-Bāqī/Sulṭāniyya) = 904 (al-Bughā); also 4119 (Maghāzī)",
+  "page_link": "https://shamela.ws/book/1681/1543",
+  "bab": "كتاب صلاة الخوف، باب صلاة الطالب والمطلوب راكبا وإيماء (al-Bukhārī's own)",
+  "collector_remark": "In the tarjama al-Bukhārī cites al-Walīd's use of this hadith for praying on mount when the time may be lost. No remark after the hadith.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/1515",
+    "ref": "Fatḥ al-bārī 2/436-437",
+    "meaning": "discusses the two groups' reasoning (literal vs. intent).",
+    "use": "supports as evidence of tolerated disagreement"
+   },
+   {
+    "link": "https://shamela.ws/book/1673/4237",
+    "ref": "Fatḥ al-bārī 7/409-410 (on 4119)",
+    "meaning": "majority use it only for the non-sinfulness of a mujtahid who errs; Ibn Ḥajar: inferring 'every mujtahid is right' from it «ليس بواضح» (not clear).",
+    "use": "undercuts any use of it to prove both sides are correct; supports 'no blame' only"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0214"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "49 (ʿAbd al-Bāqī)",
+  "page_link": "https://shamela.ws/book/1711/267",
+  "bab": "باب بيان كون النهي عن المنكر من الإيمان (bāb title added by later editors (Muslim wrote no chapter headings; this edition prints al-Nawawī's heading))",
+  "collector_remark": "none (Muslim adds no remark). The quoted text «لم يكن للعوام مدخل فيه ... كل مجتهد مصيب» is al-Nawawī's commentary, not the hadith.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/267",
+    "ref": "Nawawī, Sharḥ Muslim 2/23",
+    "meaning": "only scholars condemn, and only what is agreed on; on one view every mujtahid is right, which Nawawī calls the view of many or most verifiers.",
+    "use": "supports, but the speaker is Nawawī; he also says on the other view the right one is one, and the error is not sinful"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0242"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "1586 (Fatḥ/ʿAbd al-Bāqī/Sulṭāniyya) = 1509 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/1681/2548",
+  "bab": "كتاب الحج، باب فضل مكة وبنيانها (al-Bukhārī's own)",
+  "collector_remark": "none; the narrator Yazīd adds he saw Ibn al-Zubayr rebuild it on Abraham's foundation.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/2112",
+    "ref": "Fatḥ al-bārī 3/445-448",
+    "meaning": "leaving the better course for fear people will not understand; repelling harm comes before gaining benefit.",
+    "use": "supports the note's use (weighing harm)"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0265"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1744 (ʿAbd al-Bāqī)",
+  "page_link": "https://shamela.ws/book/1711/2616",
+  "bab": "باب تحريم قتل النساء والصبيان في الحرب (bāb title added by later editors (Muslim wrote no chapter headings; this edition prints al-Nawawī's heading))",
+  "collector_remark": "none by Muslim",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/2616",
+    "ref": "Nawawī, Sharḥ Muslim 12/48",
+    "meaning": "consensus that killing women and children is forbidden «إذا لم يقاتلوا»; if they fight, most scholars say they are killed; old men and monks disputed.",
+    "use": "supports with a condition the note should keep (only if they do not fight)"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0268"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim",
+  "numbers": "Bukhārī 6878 (Fatḥ/Sulṭāniyya) = 6484 (al-Bughā, not checked on page); Muslim 1676",
+  "page_link": "https://shamela.ws/book/1681/10267",
+  "bab": "Bukhārī: كتاب الديات، باب قول الله تعالى ﴿أن النفس بالنفس﴾ (his own); Muslim: bāb title added by later editors (Muslim wrote no chapter headings; this edition prints al-Nawawī's heading)",
+  "collector_remark": "none after the hadith",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/7188",
+    "ref": "Fatḥ al-bārī 12/201",
+    "meaning": "explains the three cases; «التارك للجماعة» refers to the apostate.",
+    "use": "supports"
+   },
+   {
+    "link": "https://shamela.ws/book/1711/2507",
+    "ref": "Nawawī, Sharḥ Muslim 11/164",
+    "meaning": "same; the third is general for every apostate.",
+    "use": "supports"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0282"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "3015 (Fatḥ/ʿAbd al-Bāqī/Sulṭāniyya) = 2852 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/735/4840",
+  "bab": "كتاب الجهاد والسير، باب قتل النساء في الحرب (al-Bukhārī's own)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/3342",
+    "ref": "Fatḥ al-bārī 6/148",
+    "meaning": "the prohibition applies to deliberate killing of non-combatant women and children.",
+    "use": "supports"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0283"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2669",
+  "page_link": "https://shamela.ws/book/117359/2193",
+  "bab": "باب في قتل النساء (Abū Dāwūd's own)",
+  "collector_remark": "none by Abū Dāwūd. al-Arnaʾūṭ: «إسناده صحيح».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/2356",
+    "ref": "ʿAwn al-maʿbūd 7/236",
+    "meaning": "al-Khaṭṭābī: the cause (ʿilla) is that she does not fight, so if she fights she may be killed; Mālik and al-Awzāʿī: never.",
+    "use": "supports, with the combat condition"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0284",
+   "I0285"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Sunan Abī Dāwūd",
+  "numbers": "Bukhārī 3012 (Fatḥ) = 2850 (al-Bughā); Abū Dāwūd 4361",
+  "page_link": "https://shamela.ws/book/735/4836 ; https://shamela.ws/book/117359/3655",
+  "bab": "Bukhārī: باب أهل الدار يبيتون فيصاب الولدان والذراري (his own); AD: كتاب الحدود، باب الحكم فيمن سب النبي ﷺ (his own)",
+  "collector_remark": "Bukhārī: none. Abū Dāwūd: none; al-Arnaʾūṭ «إسناده قوي».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/3341",
+    "ref": "Fatḥ al-bārī 6/147",
+    "meaning": "«هم منهم» means they take their fathers' ruling when killed without being targeted (in a night raid); not permission to target them deliberately.",
+    "use": "supports the note against deliberate targeting; undercuts any reading as general permission"
+   },
+   {
+    "link": "https://shamela.ws/book/5760/3927",
+    "ref": "ʿAwn al-maʿbūd 12/10-11 (on AD 4361)",
+    "meaning": "a dhimmī who reviles the Prophet loses his protection; khilāf among al-Shāfiʿī, Abū Ḥanīfa and Mālik on the details.",
+    "use": "mixed: the note should state the disagreement"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0299"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2762",
+  "page_link": "https://shamela.ws/book/117359/2279",
+  "bab": "باب في الرسل (Abū Dāwūd's own)",
+  "collector_remark": "none by Abū Dāwūd; al-Arnaʾūṭ «إسناده صحيح».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/2434",
+    "ref": "ʿAwn al-maʿbūd 7/314",
+    "meaning": "killing envoys is forbidden even if they speak unbelief; Ibn al-Nawwāḥa was later executed as an apostate follower of Musaylima without being asked to repent.",
+    "use": "mixed: supports envoy immunity, but the execution is an apostasy case the note should name"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0310"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2761",
+  "page_link": "https://shamela.ws/book/117359/2278",
+  "bab": "باب في الرسل (Abū Dāwūd's own)",
+  "collector_remark": "none by Abū Dāwūd; al-Arnaʾūṭ «حديث صحيح بطرقه وشاهده، وهذا إسناد حسن من أجل محمد بن إسحاق».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/2434",
+    "ref": "ʿAwn al-maʿbūd 7/314",
+    "meaning": "proof that killing envoys is forbidden.",
+    "use": "supports"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0311"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2758",
+  "page_link": "https://shamela.ws/book/117359/2276",
+  "bab": "باب يستجن بالإمام في العهود (Abū Dāwūd's own)",
+  "collector_remark": "«هذا كان في ذلك الزمان، فأما اليومَ فلا يصلُح» (This was in that time; today it is not proper). al-Arnaʾūṭ «إسناده صحيح».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/2431",
+    "ref": "ʿAwn al-maʿbūd 7/311",
+    "meaning": "لا أخيس بالعهد = I do not break a covenant; Abū Dāwūd's remark refers to returning a Muslim under the Ḥudaybiya term, while the rule on envoys stays general.",
+    "use": "supports, but the words were said to Abū Rāfiʿ, Quraysh's envoy, not Musaylima's; the note should say so"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0314"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim",
+  "numbers": "Bukhārī 4037 (Fatḥ) = 3811 (al-Bughā); Muslim 1801",
+  "page_link": "https://shamela.ws/book/735/6089",
+  "bab": "كتاب المغازي، باب قتل كعب بن الأشرف (al-Bukhārī's own)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4165",
+    "ref": "Fatḥ al-bārī 7/337",
+    "meaning": "Kaʿb satirised the Prophet, incited Quraysh after Badr and allied with them at the Kaʿba.",
+    "use": "undercuts a 'words only' reading; the commentary gives incitement and alliance with the enemy"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0409",
+   "I0410",
+   "I0411",
+   "I0415",
+   "I0432"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1731 (ʿAbd al-Bāqī)",
+  "page_link": "https://shamela.ws/book/1727/4462",
+  "bab": "باب تأمير الإمام الأمراء على البعوث، ووصية إياهم بآداب الغزو وغيرها (bāb title added by later editors (Muslim wrote no chapter headings; this edition prints al-Nawawī's heading))",
+  "collector_remark": "none; after it Muslim gives the Shuʿba chain «وساق الحديث بمعنى حديث سفيان».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1711/2605",
+    "ref": "Nawawī, Sharḥ Muslim 12/37-39",
+    "meaning": "«تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة»: treachery and stealing from spoils forbidden, children forbidden only if not fighting, mutilation only disliked; jizya: Mālik/al-Awzāʿī from all unbelievers, Abū Ḥanīfa all but Arab polytheists, al-Shāfiʿī only People of the Book and Magians.",
+    "use": "mixed: supports rules of conduct but with conditions the note drops (mutilation makrūh, children if not fighting); the three-options sequence is followed by fighting"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0426"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim",
+  "numbers": "Bukhārī 2541 (Fatḥ) = 2403 (al-Bughā); Muslim 1730",
+  "page_link": "https://shamela.ws/book/735/4088",
+  "bab": "Bukhārī: كتاب العتق، باب من ملك من العرب رقيقا ... وسبى الذرية (his own); Muslim: باب جواز الإغارة على الكفار الذين بلغتهم دعوة الإسلام ... (bāb title added by later editors (Muslim wrote no chapter headings; this edition prints al-Nawawī's heading))",
+  "collector_remark": "Bukhārī: none. Muslim: none; Nāfiʿ in the matn: the call before fighting «إنما كان في أول الإسلام».",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/2952",
+    "ref": "Fatḥ al-bārī 5/170",
+    "meaning": "raiding those already reached by the call without warning is allowed.",
+    "use": "supports the note's point that the raid was without warning"
+   },
+   {
+    "link": "https://shamela.ws/book/1711/2604",
+    "ref": "Nawawī, Sharḥ Muslim 12/36",
+    "meaning": "three views (relayed from al-Māzirī and al-Qāḍī ʿIyāḍ); Nawawī: warning required only if the call has not reached them, otherwise recommended.",
+    "use": "supports; the gradings are Nawawī's, the three views relayed"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0427",
+   "I0428"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "610 (Fatḥ) = 585 (al-Bughā); 4200 (Fatḥ) = 3964 (al-Bughā)",
+  "page_link": "https://shamela.ws/book/735/1009 ; https://shamela.ws/book/735/6266",
+  "bab": "610: كتاب الأذان، باب ما يحقن بالأذان من الدماء; 4200: كتاب المغازي، باب غزوة خيبر (al-Bukhārī's own)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/1168",
+    "ref": "Fatḥ al-bārī 2/89",
+    "meaning": "the adhān is taken as a sign of Islam that protects blood.",
+    "use": "supports"
+   },
+   {
+    "link": "https://shamela.ws/book/1673/4295",
+    "ref": "Fatḥ al-bārī 7/467",
+    "meaning": "Khaybar raid at dawn, combatants killed and offspring taken captive.",
+    "use": "supports the note's description"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0233"
+  ],
+  "collection": "Sunan Abī Dāwūd; Ṣaḥīḥ Ibn Ḥibbān",
+  "numbers": "AD 3006; Ibn Ḥibbān 5199 (11/607-609)",
+  "page_link": "https://shamela.ws/book/117359/2508 ; https://shamela.ws/book/1729/7732",
+  "bab": "not checked on a page by this agent",
+  "collector_remark": "Abū Dāwūd: none; al-Arnaʾūṭ «إسناده صحيح». Ibn Ḥibbān gives the reason «للنكث الذي نكثوه» (because of the covenant they broke) and names the man Ḥuyayy's uncle.",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/5760/2646",
+    "ref": "ʿAwn al-maʿbūd 8/166",
+    "meaning": "not read",
+    "use": "not checked"
+   }
+  ]
+ },
+ {
+  "item_ids": [
+   "I0250"
+  ],
+  "collection": "Kharijite hadith (dogs of Hell / they pass through religion)",
+  "numbers": "number not checked on a page",
+  "page_link": "",
+  "bab": "not checked",
+  "collector_remark": "not checked",
+  "commentary": [
+   {
+    "link": "",
+    "ref": "",
+    "meaning": "not checked",
+    "use": "not checked"
+   }
+  ]
+ }
+]

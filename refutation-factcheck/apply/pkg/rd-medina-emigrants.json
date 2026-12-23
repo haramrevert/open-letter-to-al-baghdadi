@@ -1,0 +1,91 @@
+{
+ "note": {
+  "id": "rd-medina-emigrants",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s23",
+  "title": "The 'homeland' Mohammed loved was Medina, the city he emigrated to",
+  "en": [
+   "and of the legal validity of loving one’s country and longing for it"
+  ],
+  "ar": [
+   "وعلى مشروعية حب الوطن، والحنين إليه"
+  ],
+  "body": "<p>Ibn Ḥajar's sentence is quoted exactly (<a class=\"bk\" href=\"https://shamela.ws/book/1673/2288\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 3/621</a>): <span lang=ar dir=rtl>وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ</span>. But the homeland in that hadith is Medina, the city of emigration, not Mohammed's native Mecca.</p><p>Left out: after the conquest, the Meccan emigrants were not allowed to resettle in their native city. Al-Bukhārī has the chapter <span lang=ar dir=rtl>بَاب: إِقَامَةِ الْمُهَاجِرِ بِمَكَّةَ بَعْدَ قَضَاءِ نُسُكِهِ</span> with <span lang=ar dir=rtl>ثَلَاثٌ لِلْمُهَاجِرِ بَعْدَ الصَّدَرِ</span> ('three [days] for the emigrant after leaving [Minā]'), <a class=\"bk\" href=\"https://shamela.ws/book/735/5978\" target=\"_blank\" rel=\"noopener\">no. 3933 (al-Bughā 3718)</a>.</p><p>The letter's own proof-texts (Mecca beloved, the walls of Medina) come from a man who did not move back to his homeland after conquering it, and whose companions were forbidden to stay there. In a section arguing against emigration, that context matters.</p>",
+  "sources": [
+   "Ibn Ḥajar, Fatḥ al-bārī 3/621 (shamela.ws/book/1673/2288)",
+   "al-Bukhārī no. 3933 (al-Bughā 3718) (shamela.ws/book/735/5977, /5978)"
+  ],
+  "report": "Audit Part D2, Finding F3 ('Omitted on the same subject'); D2 §3 (fn 57–58 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Quote accurate in both versions; the context is left out",
+  "basis": "Both versions quote Ibn Ḥajar exactly and present Medina as proof of love for one's own country.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-375",
+   "approved_version": "C-375",
+   "apply_text": "· severity 2 · lexicon · Note rd-medina-emigrants (s23), Ibn Ḥajar, Fatḥ al-Bārī 3/621  \n*Items: I4291*\n\n- **Problem:** Ibn Ḥajar's حب الوطن (Fatḥ 3/621, https://shamela.ws/book/1673/2288) is said of Medina, the place Mohammed had settled in. Classical waṭan: الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله (Lisān al-ʿArab 13/451, https://shamela.ws/book/1687/7012). The letter reads it as 'belonging to homelands' in the modern national sense; the note does not make the lexical point.\n- **Now:** Ibn Ḥajar's sentence is quoted exactly (Fatḥ al-bārī 3/621): وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ.\n- **Proposed:** Ibn Ḥajar's sentence is quoted exactly (Fatḥ al-bārī 3/621): وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ. In classical Arabic waṭan is المنزل تقيم به ('the dwelling where you reside'), Lisān al-ʿArab 13/451, not a modern national homeland; Medina was Mohammed's waṭan in that sense.",
+   "original_proposal": "**C-375** · severity 2 · lexicon · Note rd-medina-emigrants (s23), Ibn Ḥajar, Fatḥ al-Bārī 3/621  \n*Items: I4291*\n\n- **Problem:** Ibn Ḥajar's حب الوطن (Fatḥ 3/621, https://shamela.ws/book/1673/2288) is said of Medina, the place Mohammed had settled in. Classical waṭan: الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله (Lisān al-ʿArab 13/451, https://shamela.ws/book/1687/7012). The letter reads it as 'belonging to homelands' in the modern national sense; the note does not make the lexical point.\n- **Now:** Ibn Ḥajar's sentence is quoted exactly (Fatḥ al-bārī 3/621): وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ.\n- **Proposed:** Ibn Ḥajar's sentence is quoted exactly (Fatḥ al-bārī 3/621): وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ. In classical Arabic waṭan is المنزل تقيم به ('the dwelling where you reside'), Lisān al-ʿArab 13/451, not a modern national homeland; Medina was Mohammed's waṭan in that sense.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1041",
+   "approved_version": "M-1041",
+   "apply_text": "Title says the homeland Mohammed loved 'was Medina', but the letter's other proof-text (fn 55, Tirmidhī 3926, 'how beloved you are to me') is about Mecca, and the body itself mentions 'Mecca beloved'. The title is stronger than the body. Ibn Ḥajar's sentence (Fatḥ 3/621, https://shamela.ws/book/1673/2288) is said of Medina.",
+   "original_proposal": "**M-1041** (I4290, verdict): Title says the homeland Mohammed loved 'was Medina', but the letter's other proof-text (fn 55, Tirmidhī 3926, 'how beloved you are to me') is about Mecca, and the body itself mentions 'Mecca beloved'. The title is stronger than the body. Ibn Ḥajar's sentence (Fatḥ 3/621, https://shamela.ws/book/1673/2288) is said of Medina.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1042",
+   "approved_version": "M-1042.r1",
+   "apply_text": "Replace 'after the conquest, the Meccan emigrants were not allowed to resettle in their native city' with 'the emigrants were allowed only three days in Mecca after the pilgrimage, and most jurists read this as a ban on their resettling in their native city (ʿIyāḍ, quoted by Ibn Ḥajar, Fatḥ al-bārī 7/267, https://shamela.ws/book/1673/4095); a group allowed it after the conquest'. Likewise 'whose companions were forbidden to stay there' becomes 'whose emigrant companions, on most jurists' reading, were forbidden to settle there'.",
+   "original_proposal": "**M-1042** (I4293, application): The ban on emigrants resettling in Mecca is the majority reading, not unanimous. Ibn Ḥajar on this hadith (Fatḥ 7/267, https://shamela.ws/book/1673/4095): «الإقامة بمكة كانت حراما على من هاجر منها قبل الفتح» and, citing ʿIyāḍ, «وحكى عياض أنه قول الجمهور، قال: وأجازه لهم جماعة، يعني بعد الفتح». The hadith alone does not state the ban (Agent 2); the Bughā editor's footnote says 'before its conquest'.",
+   "evidence": [
+    {
+     "text": "وفقه هذا الحديث أن الإقامة بمكة كانت حراما على من هاجر منها قبل الفتح ... وحكى عياض أنه قول الجمهور، قال: وأجازه لهم جماعة، يعني بعد الفتح",
+     "url": "https://shamela.ws/book/1673/4095"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-1043",
+   "approved_version": "M-1043",
+   "apply_text": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "original_proposal": "**M-1043** (I4294, link): Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1044",
+   "approved_version": "M-1044",
+   "apply_text": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "original_proposal": "**M-1044** (I4295, link): Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1045",
+   "approved_version": "M-1045",
+   "apply_text": "«ثلاثٌ» without tāʾ marbūṭa agrees with a feminine counted noun (layālin, 'nights'); the Bughā editor's footnote glosses «ثلاث ليال». 'three [days]' is the sense Ibn Ḥajar gives («ثلاثة أيام», Fatḥ 7/267), so the meaning is right, but the bracket supplies the wrong word for the Arabic.",
+   "original_proposal": "**M-1045** (I4295, translation): «ثلاثٌ» without tāʾ marbūṭa agrees with a feminine counted noun (layālin, 'nights'); the Bughā editor's footnote glosses «ثلاث ليال». 'three [days]' is the sense Ibn Ḥajar gives («ثلاثة أيام», Fatḥ 7/267), so the meaning is right, but the bracket supplies the wrong word for the Arabic.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-1046",
+   "approved_version": "M-1046",
+   "apply_text": "Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "original_proposal": "**M-1046** (I4299, link): Both numberings are printed (3933 / Bughā 3718), but the links open only the Bughā pages, which show 3718, not 3933. Sulṭāniyya page: https://shamela.ws/book/1681/5927.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

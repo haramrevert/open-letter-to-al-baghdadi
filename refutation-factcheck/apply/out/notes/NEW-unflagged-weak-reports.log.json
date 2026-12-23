@@ -1,0 +1,32 @@
+[
+ {
+  "id": "C-163",
+  "status": "applied",
+  "detail": "Applied C-163.r1: al-Tirmidhī's grading given as ḥasan (Shākir ed.; some copies ḥasan ṣaḥīḥ); Aḥmad Shākir's unverified ḍaʿīf removed; source rewritten with link."
+ },
+ {
+  "id": "C-164",
+  "status": "applied",
+  "detail": "Dataset-only graders marked as such; al-Haythamī and al-Būṣīrī's favourable gradings added (\"The grading is disputed\"); title changed to \"Disputed reports cited without comment\"; sources linked to 7/264-265."
+ },
+ {
+  "id": "M-0368",
+  "status": "applied",
+  "detail": "First link for Abū Dāwūd 4904 now points to 7/264 where the hadith starts."
+ },
+ {
+  "id": "M-0369",
+  "status": "applied",
+  "detail": "\"three critics grade good or sound\" replaced: Ibn Taymiyya's \"good\" (Iqtiḍāʾ, short version) and the letter's \"weak\" matching the Risāla editors."
+ },
+ {
+  "id": "M-0370",
+  "status": "applied",
+  "detail": "Explanation credited to the editors (قلنا), not Ibn Ḥajar; «إلا» without و as on the page."
+ },
+ {
+  "id": "M-0371",
+  "status": "applied",
+  "detail": "The note's own selective grading is corrected by C-164 (favourable gradings now given)."
+ }
+]

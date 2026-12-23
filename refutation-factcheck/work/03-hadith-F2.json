@@ -1,0 +1,328 @@
+[
+ {
+  "item_ids": [
+   "I5095",
+   "I5096"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "3900 (Fatḥ/Sulṭāniyya numbering); al-Bughā 3687 (per Agent B1, not opened)",
+  "link": "https://shamela.ws/book/1681/5894 (Sulṭāniyya 5/57)",
+  "bab": "باب هجرة النبي صلى الله عليه وسلم وأصحابه إلى المدينة (al-Bukhārī's own tarjama)",
+  "collector_remark": "none; the report is ʿĀʾisha's own words (mawqūf), not a saying of Mohammed",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4057",
+    "where": "Fatḥ al-Bārī 7/229",
+    "says": "«لا هجرة اليوم» = after the conquest; ʿĀʾisha ties emigration to fear for one's religion: «فمقتضاه أن من قدر على عبادة الله في أي موضع اتفق لم تجب عليه الهجرة منه وإلا وجبت» (whoever can worship God where he is need not emigrate; otherwise it is obligatory), then al-Māwardī."
+   }
+  ],
+  "supports_page_use": "Supports the origins table (obligation to Medina ended; a duty remains for one who cannot practise). Undercuts the letter's English 'Islam requires no one to emigrate'. The table should cite this page rather than al-Mabsūṭ for the continuing duty."
+ },
+ {
+  "item_ids": [
+   "I5184",
+   "I5185",
+   "I5187"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4907 (Fatḥ/ʿAbd al-Bāqī); same story also 4905",
+  "link": "https://shamela.ws/book/1681/7270 (Sulṭāniyya 6/154)",
+  "bab": "باب قوله: يقولون لئن رجعنا إلى المدينة ليخرجن الأعز منها الأذل (al-Bukhārī's own tarjama, Kitāb al-Tafsīr, sūrat al-Munāfiqūn)",
+  "collector_remark": "none beyond the tarjama",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4999",
+    "where": "Fatḥ al-Bārī 8/652 (located by Agent B2; not re-read in F2)",
+    "says": "Not read in this pass. The hadith itself gives the reason: «لا يتحدث الناس أن محمدا يقتل أصحابه»."
+   }
+  ],
+  "supports_page_use": "The reason in the hadith (public perception) supports the table's 'reason is public perception'; ʿUmar's request to kill is in the same hadith, which the table notes the letter omits."
+ },
+ {
+  "item_ids": [
+   "I5184",
+   "I5186"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "2584 (63) (ʿAbd al-Bāqī)",
+  "link": "https://shamela.ws/book/1727/6518 (4/1998-1999)",
+  "bab": "باب نصر الأخ ظالما أو مظلوما: chapter heading added by later editors, not by Muslim",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "not located",
+    "where": "al-Nawawī, Sharḥ Muslim (book 1711), Kitāb al-Birr",
+    "says": "Not read in this pass."
+   }
+  ],
+  "supports_page_use": "As al-Bukhārī 4907."
+ },
+ {
+  "item_ids": [
+   "I5121",
+   "I5125"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "2682",
+  "link": "https://shamela.ws/book/117359/2206 (al-Arnaʾūṭ ed.)",
+  "bab": "باب في الأسير يكره على الإسلام (Abū Dāwūd's own heading)",
+  "collector_remark": "none by Abū Dāwūd on this page; editor al-Arnaʾūṭ: «إسناده صحيح»; al-Albānī: ṣaḥīḥ (https://shamela.ws/book/1726/3669, per Agents A2/E1)",
+  "commentary": [
+   {
+    "link": "not located",
+    "where": "ʿAwn al-maʿbūd, Kitāb al-Jihād",
+    "says": "Not read in this pass."
+   }
+  ],
+  "supports_page_use": "Occasion report (Anṣār who had made their children Jews; al-Naḍīr): supports the table's point that the occasion reports date 2:256 to al-Naḍīr, not after the Conquest. al-Ṭabarī (5/415, https://shamela.ws/book/43/2722) accepts this occasion as sound but makes the verse general for jizya-payers."
+ },
+ {
+  "item_ids": [
+   "I5121",
+   "I5122",
+   "I5223",
+   "I5224",
+   "I5080"
+  ],
+  "collection": "al-Ṭabarī, Jāmiʿ al-bayān (exegetical reports, not a hadith collection)",
+  "numbers": "5829 (al-Ḍaḥḥāk via Juwaybir), 5832 (Ibn ʿAbbās via al-ʿAwfī chain); 5812-5820 (occasion reports)",
+  "link": "https://shamela.ws/book/43/2720 ; https://shamela.ws/book/43/2721 ; https://shamela.ws/book/43/2714",
+  "bab": "n/a",
+  "collector_remark": "al-Ṭabarī's own verdict, 5/414: «وأولى هذه الأقوال بالصواب قول من قال: نزلت هذه الآية في خاص من الناس ... أهل الكتابين والمجوس وكل من ... أخذ الجزية منه»; 5/415: «ولا معنى لقول من زعم أن الآية منسوخة الحكم»",
+  "commentary": [],
+  "supports_page_use": "Undercuts 'weak minority report': the jizya-payers reading is al-Ṭabarī's preferred one, only the chains are weak; he gives no date."
+ },
+ {
+  "item_ids": [
+   "I5247",
+   "I5272"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "6830 (Fatḥ/Sulṭāniyya); 6442 (al-Bughā)",
+  "link": "https://shamela.ws/book/1681/10202 (Sulṭāniyya 8/168); https://shamela.ws/book/735/10283 (al-Bughā 6/2503)",
+  "bab": "not re-read in F2 (Kitāb al-Ḥudūd; al-Bukhārī's own tarjama)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/7134",
+    "where": "Fatḥ al-Bārī 12/147",
+    "says": "«فلتة ... أي فجأة»; Ashhab read fulta and rejected the reading falta since the pledge was not regretted; Ibn Ḥajar answers that the falta reading is established and sudden need not mean regretted by all."
+   },
+   {
+    "link": "https://shamela.ws/book/1673/7136",
+    "where": "Fatḥ al-Bārī 12/149",
+    "says": "Reports Thaʿlab/Ibn al-Aʿrābī: falta = the doubtful last night of a sacred month."
+   }
+  ],
+  "supports_page_use": "Supports 'falta' = sudden act; the commentators (and Lisān) frame suddenness as justified, not as a fault. The glossary's 'without reflection' is one voice (Ibn al-Athīr) and should be credited as such."
+ },
+ {
+  "item_ids": [
+   "I5273"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim",
+  "numbers": "al-Bukhārī 7055-7056 (Fatḥ/Sulṭāniyya), al-Bughā 6647; Muslim 1709",
+  "link": "https://shamela.ws/book/1681/10541 (Sulṭāniyya 9/47); https://shamela.ws/book/1711/2795 (al-Nawawī, Muslim 1709, per Agent E2)",
+  "bab": "al-Bukhārī: Kitāb al-Fitan (own tarjama, not re-read); Muslim: heading by later editors",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/7439",
+    "where": "Fatḥ al-Bārī 13/8",
+    "says": "«قال الخطابي: معنى قوله بواحا؛ يريد ظاهرا باديا»; variant براحا; «عندكم من الله فيه برهان» explained as a text that admits no interpretation."
+   }
+  ],
+  "supports_page_use": "Supports the glossary gloss (manifest, plus a proof from God); nothing about the ruler's own admission."
+ },
+ {
+  "item_ids": [
+   "I5251"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "4513-4514 (Fatḥ numbering; Ibn ʿUmar, two chains); the long version also at 4650-4651 (sūrat al-Anfāl), not opened",
+  "link": "https://shamela.ws/book/1673/4531 (text inside Fatḥ 8/184)",
+  "bab": "باب قوله: وقاتلوهم حتى لا تكون فتنة ويكون الدين لله ... (al-Bukhārī's own tarjama)",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/4531",
+    "where": "Fatḥ al-Bārī 8/184",
+    "says": "Ibn Ḥajar names the two questioners and defers the explanation to Tafsīr sūrat al-Anfāl (not read in this pass)."
+   }
+  ],
+  "supports_page_use": "Ibn ʿUmar: «فكان الرجل يفتن في دينه: إما قتلوه، وإما يعذبونه، حتى كثر الإسلام فلم تكن فتنة»: fitna in 2:193 as persecution of believers. Supports adding this sense to the glossary; the page's origins row 19 already credits Ibn ʿUmar."
+ },
+ {
+  "item_ids": [
+   "I5275",
+   "I5238"
+  ],
+  "collection": "Muwaṭṭaʾ Mālik (Jaʿfar b. Muḥammad from his father, that ʿUmar ... ʿAbd al-Raḥmān b. ʿAwf: «سنوا بهم سنة أهل الكتاب»); al-Bukhārī 3156-3157",
+  "link": "Muwaṭṭaʾ page not opened in F2; al-Bukhārī: https://shamela.ws/book/1681/4981",
+  "bab": "al-Bukhārī: باب الجزية والموادعة مع أهل الحرب (own tarjama)",
+  "collector_remark": "al-Bukhārī's 3157 has only ʿAbd al-Raḥmān's testimony that Mohammed took jizya from the Magians of Hajar, without the wording «سنوا بهم»",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/1673/3455",
+    "where": "Fatḥ al-Bārī 6/261 (per Agent A2)",
+    "says": "On the Muwaṭṭaʾ wording: «وهذا منقطع مع ثقة رجاله»."
+   }
+  ],
+  "supports_page_use": "The glossary's 'a hadith says' should carry this grading (symmetry with how the page grades the letter's hadiths)."
+ },
+ {
+  "item_ids": [
+   "I5245"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī; Ṣaḥīḥ Muslim",
+  "numbers": "al-Bukhārī 3012 (Fatḥ) / 2850 (al-Bughā); Muslim 1745",
+  "link": "https://shamela.ws/book/735/4836 (al-Bughā, per Agent A1); https://shamela.ws/book/1727/4489 (Muslim, per Agent D1)",
+  "bab": "Muslim heading editor-added",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "not read in F2",
+    "where": "Fatḥ 6/146-147; al-Nawawī on Muslim 1745",
+    "says": "Not read in this pass (covered by chunks A1/D1)."
+   }
+  ],
+  "supports_page_use": "Glossary uses it only to show ذراري = children; the letter EN renders it 'bystanders' (verified)."
+ },
+ {
+  "item_ids": [
+   "I5253",
+   "I5281"
+  ],
+  "collection": "Ṣaḥīḥ Muslim",
+  "numbers": "1731 (Burayda: «اغزوا ... ولا تغلوا ولا تغدروا ولا تمثلوا»)",
+  "link": "https://shamela.ws/book/1727/4462 (per Agent A1)",
+  "bab": "heading editor-added",
+  "collector_remark": "none",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/11820/510",
+    "where": "al-Marghīnānī, al-Hidāya (fiqh, not a sharḥ)",
+    "says": "«والغلول السرقة من المغنم ... والمثلة المروية في قصة العرنيين منسوخة بالنهي المتأخر»."
+   }
+  ],
+  "supports_page_use": "Supports the glossary on ghulūl and muthla."
+ },
+ {
+  "item_ids": [
+   "I5180",
+   "I5181",
+   "I5298",
+   "I5269"
+  ],
+  "collection": "al-Bayhaqī, al-Zuhd al-kabīr",
+  "numbers": "373",
+  "link": "https://shamela.ws/book/13025/387",
+  "bab": "n/a",
+  "collector_remark": "«هذا إسناد ضعيف» (al-Bayhaqī's own grading)",
+  "commentary": [
+   {
+    "link": "https://shamela.ws/book/9576/503",
+    "where": "al-ʿAjlūnī, Kashf al-khafāʾ no. 1362",
+    "says": "Ibn Ḥajar: words of Ibrāhīm b. Abī ʿAbla (printed «ابن عيلة»)."
+   }
+  ],
+  "supports_page_use": "Supports the table and the glossary jihād entry."
+ },
+ {
+  "item_ids": [
+   "I5395"
+  ],
+  "collection": "Jāmiʿ al-Tirmidhī",
+  "numbers": "2950 (Shākir)",
+  "link": "https://shamela.ws/book/1435/5031",
+  "bab": "باب ما جاء في الذي يفسر القرآن برأيه",
+  "collector_remark": "«هذا حديث حسن» (al-Tirmidhī); later: al-Albānī ḍaʿīf",
+  "commentary": [
+   {
+    "link": "not read",
+    "where": "Tuḥfat al-aḥwadhī",
+    "says": "Not read in this pass."
+   }
+  ],
+  "supports_page_use": "Table omits the collector's own ḥasan: one-sided."
+ },
+ {
+  "item_ids": [
+   "I5397"
+  ],
+  "collection": "Sunan Abī Dāwūd",
+  "numbers": "4904",
+  "link": "https://shamela.ws/book/117359/4153",
+  "bab": "Kitāb al-Adab, باب في الحسد",
+  "collector_remark": "none by Abū Dāwūd; al-Arnaʾūṭ: «حديث حسن لغيره»; al-Albānī: ḍaʿīf",
+  "commentary": [
+   {
+    "link": "not read",
+    "where": "ʿAwn al-maʿbūd",
+    "says": "Not read in this pass."
+   }
+  ],
+  "supports_page_use": "Table gives only al-Albānī: one-sided."
+ },
+ {
+  "item_ids": [
+   "I5413"
+  ],
+  "collection": "Sunan Ibn Mājah",
+  "numbers": "224",
+  "link": "https://shamela.ws/book/1198/267",
+  "bab": "باب فضل العلماء والحث على طلب العلم",
+  "collector_remark": "none by Ibn Mājah; al-Būṣīrī: weak chain; al-Albānī: «صحيح دون قوله وواضع العلم الخ فإنه ضعيف جدا»",
+  "commentary": [],
+  "supports_page_use": "Table's 'very weak' misstates al-Albānī for the part the letter quotes."
+ },
+ {
+  "item_ids": [
+   "I5299"
+  ],
+  "collection": "Jāmiʿ al-Tirmidhī; Sunan Ibn Mājah; al-Mustadrak",
+  "numbers": "Tirmidhī 3377; Ibn Mājah 3790; al-Ḥākim 1825 (1/673)",
+  "link": "https://shamela.ws/book/1435/5573 ; https://shamela.ws/book/2266/1859",
+  "bab": "Tirmidhī: باب منه (Daʿawāt); Ibn Mājah: باب فضل الذكر",
+  "collector_remark": "al-Tirmidhī: no grade, «وروى بعضهم عنه فأرسله»; al-Ḥākim: «صحيح الإسناد ولم يخرجاه»",
+  "commentary": [],
+  "supports_page_use": "Table should carry the collectors' remarks (per Agent 2)."
+ },
+ {
+  "item_ids": [
+   "I5300"
+  ],
+  "collection": "Ṣaḥīḥ Muslim; Ṣaḥīḥ al-Bukhārī",
+  "numbers": "Muslim 96; al-Bukhārī 4269 (Fatḥ) / 4021 (al-Bughā)",
+  "link": "https://shamela.ws/book/1727/238 ; https://shamela.ws/book/1681/6288 (Sulṭāniyya 5/144)",
+  "bab": "Muslim heading editor-added",
+  "collector_remark": "none",
+  "commentary": [],
+  "supports_page_use": "Table correction (Usāma report is al-Bukhārī 4269) confirmed by Agents D1/F1."
+ },
+ {
+  "item_ids": [
+   "I5301"
+  ],
+  "collection": "Ṣaḥīḥ al-Bukhārī",
+  "numbers": "1886 (Fatḥ/Sulṭāniyya) = 1787 (al-Bughā)",
+  "link": "https://shamela.ws/book/1681/3012 (Sulṭāniyya 3/23)",
+  "bab": "Kitāb Faḍāʾil al-Madīna (own tarjama)",
+  "collector_remark": "none",
+  "commentary": [],
+  "supports_page_use": "Confirms the table (Arabic fn correct)."
+ },
+ {
+  "item_ids": [
+   "I5423",
+   "I5422"
+  ],
+  "collection": "Musnad Aḥmad",
+  "numbers": "Maymaniyya 2/50 (also 2/92), sword hadith «بعثت بالسيف»",
+  "link": "not opened (needs PC check)",
+  "bab": "n/a",
+  "collector_remark": "n/a",
+  "commentary": [],
+  "supports_page_use": "Not checked in this pass."
+ }
+]

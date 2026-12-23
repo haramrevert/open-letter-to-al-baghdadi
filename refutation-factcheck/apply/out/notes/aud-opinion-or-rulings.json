@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "aud-opinion-or-rulings",
+  "cat": "context",
+  "severity": 1,
+  "section": "intro",
+  "title": "'A scholarly opinion' that issues 24 rulings",
+  "en": [
+   "In what follows is a scholarly opinion via the media"
+  ],
+  "ar": [
+   "رأي علمي عبر الوسائل الإعلامية"
+  ],
+  "body": "<p><b>The letter calls itself an opinion, but it reads as a list of rulings.</b> It describes itself as \"a scholarly opinion\" (English p. 5; Arabic p. 3), yet its executive summary is 24 numbered rulings, most of them in the form \"It is forbidden in Islam to...\".</p><p>For its key rulings it also leans on modern, non-classical authorities. Wahba al-Zuḥaylī supports the defensive-jihad thesis (fn. 20). International anti-slavery conventions and \"a century of Muslim consensus\" support the slavery ruling (§12). The Nuremberg trials serve as an analogy for executing prisoners (§8). None of these is a classical text, although the letter binds fatwa to \"Islamic legal theory as defined in the Classical texts\".</p><p>In the modern Kuwaiti fiqh encyclopedia's contrast with a judge's ruling, a fatwa does not bind by itself: <span lang=ar dir=rtl>أَنَّ الْفَتْوَى لاَ إِلْزَامَ فِيهَا لِلْمُسْتَفْتِي أَوْ غَيْرِهِ</span> ('a fatwa places no obligation on the one who asked or on anyone else'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/20125\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 32/21</a>, though the same work lists cases where the asker is bound, for example when he can find only one mufti (<a class=\"bk\" href=\"https://shamela.ws/book/11430/20182\" target=\"_blank\" rel=\"noopener\">32/49</a>). That holds for ISIS's fatwas and for this letter alike. The English 'religious edicts' in §3 suggests a binding force the term does not have.</p>",
+  "sources": [
+   "Letter, English p. 5 (Arabic p. 3), executive summary, fn. 20, §3, §8, §12",
+   "<a href=\"https://shamela.ws/book/11430/20125\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 32/21</a> (modern), and <a href=\"https://shamela.ws/book/11430/20182\">32/49</a>"
+  ],
+  "report": "Audit A, §2.1",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

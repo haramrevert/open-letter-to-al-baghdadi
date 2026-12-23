@@ -1,0 +1,39 @@
+{
+ "note": {
+  "id": "cmp-s16-qaswa",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s16",
+  "title": "Hudud not applied \"in harsh circumstances\" vs \"in a cruel manner\"",
+  "en": [
+   "they are not to be applied in a cruel manner"
+  ],
+  "ar": [
+   "فلا تطبق في ظروف القسوة"
+  ],
+  "body": "<p>The English turns a rule about <i>when</i> hudud apply into a rule about <i>how</i>. The Arabic reads <span lang=ar dir=rtl>واستيفاء شروط الوجوب، فلا تطبق في ظروف القسوة</span>, 'once the conditions that make them due are met; they are not applied in <i>circumstances</i> of harshness'. The next sentence cites ʿUmar's famine year, which fits the reading 'circumstances' (famine, destitution). 'Not in a cruel manner' is a rule about the way the penalty is carried out, and says nothing about suspending it. <span lang=ar dir=rtl>القسوة</span> is classically hardness, harshness (<span lang=ar dir=rtl>والقسوة: الصلابة في كل شيء</span>, 'qaswa is hardness in anything', <a class=\"bk\" href=\"https://shamela.ws/book/1687/7791\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab, q-s-w</a>), not 'hardship', and <span lang=ar dir=rtl>ظروف</span> in the sense 'circumstances' is modern usage; the letter is modern Arabic, so 'in harsh circumstances' is the right reading. The same English sentence renders <span lang=ar dir=rtl>واستيفاء شروط الوجوب</span> ('fulfilment of the conditions that make them due') as 'meeting the burden of proof', which narrows a set of legal conditions to evidence.</p>",
+  "sources": [
+   "Letter §16 (AR p. 22; EN p. 17)",
+   "<a href=\"https://shamela.ws/book/1687/7791\">Ibn Manẓūr, Lisān al-ʿArab, q-s-w</a>"
+  ],
+  "report": "Comparison T1 #27; Audit Part B, Part 1 (§16)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic reads فلا تطبق في ظروف القسوة ('in circumstances of harshness').",
+  "verdict_line": "Wrong in the English only: the Arabic says «في ظروف القسوة»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "in a cruel manner",
+    "fix": "in harsh circumstances"
+   },
+   {
+    "lang": "en",
+    "strike": "meeting the burden of proof",
+    "fix": "meeting the conditions that make them due"
+   }
+  ]
+ }
+}

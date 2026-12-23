@@ -1,0 +1,37 @@
+[
+ {
+  "id": "C-222.r1",
+  "status": "applied",
+  "detail": "al-Manār 2/170 'ويجوز أن يكون المعنى' quoted, linked 12304/571, source added"
+ },
+ {
+  "id": "M-0542",
+  "status": "applied",
+  "detail": "quote extended with وجهادهم"
+ },
+ {
+  "id": "M-0543",
+  "status": "applied",
+  "detail": "Qatāda and ʿIkrima linked to 3/573-574 (43/1709)"
+ },
+ {
+  "id": "M-0544.r1",
+  "status": "applied",
+  "detail": "truce sentence replaced with Ibn Qudāma al-Mughnī 9/198 and 9/297 (both verified, linked)"
+ },
+ {
+  "id": "M-0545.r1",
+  "status": "conflict",
+  "detail": "same sentence rewritten by C-222.r1; merged: C-222.r1 text ending with M-0545.r1's 'enter your religion' (دخلوا في ملتكم)"
+ },
+ {
+  "id": "M-0546",
+  "status": "applied",
+  "detail": "sources given page links"
+ },
+ {
+  "id": "M-0547",
+  "status": "applied",
+  "detail": "raw source merged; labels by volume/page"
+ }
+]

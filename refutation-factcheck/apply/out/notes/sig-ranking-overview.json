@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "sig-ranking-overview",
+  "cat": "context",
+  "severity": 2,
+  "section": "signatories",
+  "title": "Who signed: 7 senior jurists, none shown to be a mujtahid",
+  "en": [
+   "List of Signatories"
+  ],
+  "ar": [
+   "الموقعون (حسب الأحرف الأبجدية) على الرسالة المفتوحة"
+  ],
+  "body": "<p><b>By the letter's own Arabic bar, the conditions of ijtihad, no signatory is shown to qualify.</b> The tradition itself expected this. Al-Nawawī already wrote «<span lang=ar dir=rtl>ومن دهر طويل عدم المفتي المستقل وصارت الفتوى إلى المنتسبين إلى أئمة المذاهب المتبوعة</span>» ('for a long time the independent mufti has been absent, and fatwa has passed to those affiliated to the followed schools'), <a class=\"bk\" href=\"https://shamela.ws/book/2186/42\" target=\"_blank\" rel=\"noopener\"><i>al-Majmūʿ</i> 1/43</a>. The point is not that the signatories fall short of an ideal no one meets, but that the letter sets that bar for ISIS while its own signers do not show even the lower, affiliated grade. All 126 names were searched in Arabic, English and their native languages, and no source calls any of them a mujtahid of any grade.</p><p>115 could be identified and scored from 0 to 10. Only 7 score 7 or above: Abdallah bin Bayyah, Ali Gomaa, Shawqi Allam, Mohammad al-Hifnawi, Ahmad al-Haddad, Ibrahim Saleh al-Husseini and Muhammad Sadiq Muhammad Yusuf. 26 score 5-6, 40 score 3-4, and 42 score 0-2, with little or no Islamic training. Among the 41 are the heads of CAIR (a civil engineer), ISNA and ICNA, the Sultan of Sokoto (a retired general), an Oxford PPE graduate, a sociologist and a computer scientist. 11 names remain unidentified or only possibly identified.</p><p>The full ranking, with each person's training and sources, is in the signatories table at the end of this page.</p>",
+  "sources": [
+   "Signatories report §1 and §3 (ranking table)",
+   "<a href=\"https://shamela.ws/book/2186/42\">al-Nawawī, al-Majmūʿ 1/43</a>"
+  ],
+  "report": "Signatories report §1, §3",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Background: counts against the letter's own standard",
+  "basis": "The list is the same person-for-person in both versions (alphabetised differently); the note adds counts, not a correction.",
+  "redline": []
+ }
+}

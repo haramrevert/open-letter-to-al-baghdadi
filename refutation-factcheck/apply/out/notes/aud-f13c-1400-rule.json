@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "aud-f13c-1400-rule",
+  "cat": "context",
+  "severity": 2,
+  "section": "s2",
+  "title": "A rule the letter breaks in its own appendix",
+  "en": [
+   "But it is not permissible to invoke a specific verse from the Qur’an as applying to an event that has occurred 1400 years after the verse was revealed."
+  ],
+  "ar": [
+   "لكن لا يجوز أن تحمل آية من آيات القرآن الكريم بشكل خاص"
+  ],
+  "body": "<p><b>The letter sets this rule against ISIS's use of Q 24:55, then breaks it in its appendix on the \"black flags\" (<span lang=ar dir=rtl>الرايات السود</span>).</b> There it takes a saying of ʿAlī, transmitted by Nuʿaym ibn Ḥammād, and frames its reading as a question, \"Is it possible to understand the narration as follows?\" («<span lang=ar dir=rtl>يتساءل البعض: هل هذا القول ... ينطبق على أصحاب الدولة الإسلامية؟</span>»), but then glosses every clause as ISIS. Its chain passes through Ibn Lahīʿa (<a class=\"bk\" href=\"https://shamela.ws/book/13047/575\" target=\"_blank\" rel=\"noopener\"><i>al-Fitan</i> no. 573</a>), and it is a saying of ʿAlī, not of Mohammed; Nuʿaym himself is disputed: al-Dhahabī reports al-Nasāʾī's 'weak' through al-Dawlābī, and then Ibn ʿAdī's charge that al-Dawlābī is suspect in what he says of Nuʿaym (<a class=\"bk\" href=\"https://shamela.ws/book/22669/4867\" target=\"_blank\" rel=\"noopener\"><i>Siyar</i> 9/26</a>). Nuʿaym himself files the saying under the emergence of the ʿAbbāsids (<a class=\"bk\" href=\"https://shamela.ws/book/13047/575\" target=\"_blank\" rel=\"noopener\"><i>al-Fitan</i> no. 573</a>). The appendix ends by casting the letter itself as the truth that God brings forth.</p><p>A rule that forbids applying a verse of the Qurʾān to an event 1,400 years later cannot allow applying a non-prophetic report with a weak chain to the same kind of event. On the letter's own standard, the appendix fails.</p><p><b>No earlier source stating this rule was found in our search, and the letter's own authority applies 24:55 to later generations.</b> Ibn Taymiyya: <span lang=ar dir=rtl>فهذا الوعد مناسب لكل من اتصف بهذا الوصف. فلما اتصف به الأولون استخلفهم الله كما وعد. وقد اتصف بعدهم به قوم بحسب إيمانهم وعملهم الصالح</span> ('this promise fits everyone who has this description. When the first generations had it, God made them successors as he promised. After them, some people have had it, in the measure of their faith and righteous deeds'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/9438\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 18/302</a>. That supports the letter's softer point ('this is <i>of</i> God's promise'), not its ban.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/13047/575\">Nuʿaym ibn Ḥammād, al-Fitan no. 573</a>",
+   "<a href=\"https://shamela.ws/book/22669/4867\">al-Dhahabī, Siyar 9/26</a>",
+   "<a href=\"https://shamela.ws/book/7289/9438\">Ibn Taymiyya, Majmūʿ al-fatāwā 18/302</a>"
+  ],
+  "report": "Audit A, Finding 13(c) ('The contradiction')",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Background note; it marks no error in either text.",
+  "verdict_line": "Background: no error marked",
+  "redline": []
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "cmp-s9a-tabayyanu",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s9",
+  "title": "Q 4:94 \"verify\" glossed as \"just ask them\"",
+  "en": [
+   "The meaning of ‘be discriminating’ in the above verse is to ask them: ‘Are you Muslims?’"
+  ],
+  "ar": [
+   "أي اسألوهم هل هم مسلمون"
+  ],
+  "body": "<p>The rendering is fair; the gloss narrows the word, in both versions. <a class=\"bk\" href=\"https://shamela.ws/book/1687/6631\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 13/68</a>, quoting al-Kisāʾī and others through Abū ʿUbayd: <span lang=ar dir=rtl>التبيين التثبت في الأمر والتأني فيه</span> ('tabyīn is verifying a matter and taking one's time over it'), noting the variant reading <span lang=ar dir=rtl>فتثبتوا</span> ('make sure'); Lisān adds that the two readings are close in meaning (<span lang=ar dir=rtl>والمعنيان متقاربان</span>). <a class=\"bk\" href=\"https://shamela.ws/book/43/4745\" target=\"_blank\" rel=\"noopener\">Al-Ṭabarī</a>: <span lang=ar dir=rtl>فتأنوا في قتل من أشكل عليكم أمره</span> ('take your time over killing anyone whose status is unclear to you'). Asking is one possible way of verifying, not the meaning of the verb.</p><p>The rule that a profession of Islam is taken at face value comes from the next clause, <span lang=ar dir=rtl>ولا تقولوا لمن ألقى إليكم السلام لست مؤمنا</span>, and al-Ṭabarī supports it, though he reads <span lang=ar dir=rtl>السَّلَم</span> ('surrender') where the letter's text (Ḥafṣ) has <span lang=ar dir=rtl>السلام</span>, and glosses it as whoever surrendered to you and did not fight, showing you he is of your religion (<a class=\"bk\" href=\"https://shamela.ws/book/43/4745\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 9/70</a>). What the letter leaves out is his frame: a rule for men <span lang=ar dir=rtl>إذا سرتم مسيرا لله في جهاد أعدائكم</span> ('setting out for God's sake in jihad against your enemies'), which permits killing <span lang=ar dir=rtl>من علمتموه يقينا حربا لكم</span> ('one you know for certain to be at war with you'), <a class=\"bk\" href=\"https://shamela.ws/book/43/4745\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 9/70</a>.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1687/6631\">Ibn Manẓūr, Lisān al-ʿArab 13/68</a>",
+   "<a href=\"https://shamela.ws/book/43/4745\">al-Ṭabarī, Jāmiʿ al-bayān 9/70</a>"
+  ],
+  "report": "Comparison T2 (فتبيّنوا, السلام); Audit Part B, Part 2 #4",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same narrowing gloss: أي اسألوهم هل هم مسلمون.",
+  "verdict_line": "Narrowed in both versions",
+  "redline": []
+ }
+}

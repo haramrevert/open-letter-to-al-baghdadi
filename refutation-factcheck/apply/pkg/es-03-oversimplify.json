@@ -1,0 +1,86 @@
+{
+ "note": {
+  "id": "es-03-oversimplify",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "summary",
+  "title": "Point 3: the letter's own method is the shortcut it condemns",
+  "en": [
+   "to oversimplify"
+  ],
+  "ar": [
+   "الاستسهال في الأمور الشرعية"
+  ],
+  "body": "<p><b>Accurate but incomplete. No school allows ignoring the Sharia sciences, but the letter's own method in §4 is the kind of shortcut this point condemns.</b></p><p>That the layman defers to the learned is the position of the four schools. Even the Ẓāhirī Ibn Ḥazm, who forbids following anyone's opinion, requires the layman to ask the most learned person what God and the Messenger said (<a class=\"bk\" href=\"https://shamela.ws/book/767/65\" target=\"_blank\" rel=\"noopener\"><i>al-Muḥallā</i> 1/85</a>). No school endorses ISIS's 'open the Qur'an and forget everyone'.</p><p>The letter's §4 rule, that 'the more merciful, i.e. the best, opinion should be chosen', is taking the lighter of two views. The Mālikī <a class=\"bk\" href=\"https://shamela.ws/book/11435/2396\" target=\"_blank\" rel=\"noopener\">al-Shāṭibī</a> calls that following desire and says it leads <span lang=ar dir=rtl>إِلَى إِيجَابِ إِسْقَاطِ التَّكْلِيفِ جُمْلَةً</span> ('to requiring that legal obligation be dropped altogether'). It is a minority method, with one Ḥanafī advocate, Ibn al-Humām. Footnote 7 cites 'whoever speaks about the Qur'an without knowledge' without saying that al-Albānī grades it weak (<a class=\"bk\" href=\"https://shamela.ws/book/1663/5683\" target=\"_blank\" rel=\"noopener\"><i>Ḍaʿīf al-Jāmiʿ</i> 5737</a>), while al-Suyūṭī records al-Tirmidhī's <span lang=ar dir=rtl>صحيح</span>. The Arabic <span lang=ar dir=rtl>الاستسهال</span> and the English 'oversimplify' match. See also the notes on §3 and §4.</p>",
+  "sources": [
+   "Ibn Ḥazm, al-Muḥallā 1/85 (shamela.ws/book/767)",
+   "al-Shāṭibī, al-Muwāfaqāt (shamela.ws/book/11435/2396)",
+   "al-Albānī, Ḍaʿīf al-Jāmiʿ no. 5737",
+   "(<a href=\"https://shamela.ws/book/767/65\">al-Muḥallā 1/85</a>)",
+   "(<a href=\"https://shamela.ws/book/1663/5683\">Ḍaʿīf al-Jāmiʿ 5737</a>)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 3",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, but incomplete",
+  "basis": "The Arabic «الاستسهال في الأمور الشرعية بعدم اعتبار العلوم الشرعية» and the English state the same rule; the note concerns the letter's own §4 method.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-023",
+   "approved_version": "C-023.r1",
+   "apply_text": "That the layman asks the learned and follows them is the position of the four schools. Al-Ghazali claims the Companions' consensus for it: «فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد» ('they gave fatwas to the common people and did not order them to reach the rank of ijtihad'), al-Mustasfa p. 372 (https://shamela.ws/book/5459/370).",
+   "original_proposal": "**C-023** · severity 2 · application · Point 3: the letter's own method is the shortcut it condemns (es-03-oversimplify, note 10)  \n*Items: I0182*\n\n- **Problem:** No source is given for the four schools. The only page cited, al-Muḥallā 1/85 (https://shamela.ws/book/767/65), is Ibn Ḥazm's ban on taqlīd («ومن ادعى وجوب تقليد العامي للمفتي فقد ادعى الباطل»); the note's sentence on him is accurate, but it cannot stand for the majority. A majority source: al-Ghazālī, al-Mustaṣfā p. 372 (https://shamela.ws/book/5459/370).\n- **Now:** That the layman defers to the learned is the position of the four schools.\n- **Proposed:** That the layman asks the learned and follows them is the position of the four schools. Al-Ghazālī grounds it in the Companions' consensus: «فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد» ('they gave fatwas to the common people and did not order them to reach the rank of ijtihad'), al-Mustaṣfā p. 372 (https://shamela.ws/book/5459/370).",
+   "evidence": [
+    {
+     "text": "«أحدهما: إجماع الصحابة فإنهم كانوا يفتون العوام ولا يأمرونهم بنيل درجة الاجتهاد»",
+     "url": "https://shamela.ws/book/5459/370"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-024",
+   "approved_version": "C-024",
+   "apply_text": "· severity 2 · other · es-03-oversimplify (note 10)  \n*Items: I0184*\n\n- **Problem:** The words in quotation marks join two separate phrases of Abū al-Barāʾ al-Hindī as the letter quotes him in §3 (EN: 'Open the Qur'an and read the verses on jihad ... forget everyone and read the Qur'an'; AR: «افتحوا المصحف واقرأوا آيات الجهاد ... اتركوا الجميع واقرأوا القرآن»). The quotation is not on record in that form and is credited to 'ISIS' as a whole.\n- **Now:** No school endorses ISIS's 'open the Qur'an and forget everyone'.\n- **Proposed:** No school endorses Abū al-Barāʾ al-Hindī's 'Open the Qur'an and read the verses on jihad ... forget everyone and read the Qur'an', as the letter quotes him in §3.",
+   "original_proposal": "**C-024** · severity 2 · other · es-03-oversimplify (note 10)  \n*Items: I0184*\n\n- **Problem:** The words in quotation marks join two separate phrases of Abū al-Barāʾ al-Hindī as the letter quotes him in §3 (EN: 'Open the Qur'an and read the verses on jihad ... forget everyone and read the Qur'an'; AR: «افتحوا المصحف واقرأوا آيات الجهاد ... اتركوا الجميع واقرأوا القرآن»). The quotation is not on record in that form and is credited to 'ISIS' as a whole.\n- **Now:** No school endorses ISIS's 'open the Qur'an and forget everyone'.\n- **Proposed:** No school endorses Abū al-Barāʾ al-Hindī's 'Open the Qur'an and read the verses on jihad ... forget everyone and read the Qur'an', as the letter quotes him in §3.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-025",
+   "approved_version": "C-025",
+   "apply_text": "· severity 2 · application · es-03-oversimplify (note 10), grading of 'whoever speaks about the Qur'an without knowledge'  \n*Items: I0190*\n\n- **Problem:** al-Tirmidhī's own grading is «هذا حديث حسن» (no. 2950, Shākir ed., https://shamela.ws/book/1435/5031), not صحيح. Ḍaʿīf al-Jāmiʿ 5737 (https://shamela.ws/book/1663/5683) has only «(ت) عن ابن عباس» and al-Albānī's weak grading; no صحيح from al-Tirmidhī appears there.\n- **Now:** while al-Suyūṭī records al-Tirmidhī's «صحيح».\n- **Proposed:** while al-Tirmidhī himself calls it «حسن» (no. 2950, https://shamela.ws/book/1435/5031).",
+   "original_proposal": "**C-025** · severity 2 · application · es-03-oversimplify (note 10), grading of 'whoever speaks about the Qur'an without knowledge'  \n*Items: I0190*\n\n- **Problem:** al-Tirmidhī's own grading is «هذا حديث حسن» (no. 2950, Shākir ed., https://shamela.ws/book/1435/5031), not صحيح. Ḍaʿīf al-Jāmiʿ 5737 (https://shamela.ws/book/1663/5683) has only «(ت) عن ابن عباس» and al-Albānī's weak grading; no صحيح from al-Tirmidhī appears there.\n- **Now:** while al-Suyūṭī records al-Tirmidhī's «صحيح».\n- **Proposed:** while al-Tirmidhī himself calls it «حسن» (no. 2950, https://shamela.ws/book/1435/5031).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-026",
+   "approved_version": "C-026",
+   "apply_text": "· severity 1 · link · es-03-oversimplify (note 10), sources[0]  \n*Items: I0194*\n\n- **Problem:** Source entry links the book home. The page is al-Muḥallā 1/85, https://shamela.ws/book/767/65 (the body already links it; the list also repeats it as a separate entry).\n- **Now:** Ibn Ḥazm, al-Muḥallā 1/85 (shamela.ws/book/767)\n- **Proposed:** Ibn Ḥazm, al-Muḥallā 1/85, https://shamela.ws/book/767/65",
+   "original_proposal": "**C-026** · severity 1 · link · es-03-oversimplify (note 10), sources[0]  \n*Items: I0194*\n\n- **Problem:** Source entry links the book home. The page is al-Muḥallā 1/85, https://shamela.ws/book/767/65 (the body already links it; the list also repeats it as a separate entry).\n- **Now:** Ibn Ḥazm, al-Muḥallā 1/85 (shamela.ws/book/767)\n- **Proposed:** Ibn Ḥazm, al-Muḥallā 1/85, https://shamela.ws/book/767/65",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0022",
+   "approved_version": "M-0022",
+   "apply_text": "al-Shāṭibī's own words (5/105, https://shamela.ws/book/11435/2396), rebutting al-Rāzī. The 'following desire' wording is from his Kitāb al-adilla as the editor cites it, not on this page.",
+   "original_proposal": "**M-0022** (I0188, speaker): al-Shāṭibī's own words (5/105, https://shamela.ws/book/11435/2396), rebutting al-Rāzī. The 'following desire' wording is from his Kitāb al-adilla as the editor cites it, not on this page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0023",
+   "approved_version": "M-0023",
+   "apply_text": "No vol/page in list.",
+   "original_proposal": "**M-0023** (I0195, link): No vol/page in list.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

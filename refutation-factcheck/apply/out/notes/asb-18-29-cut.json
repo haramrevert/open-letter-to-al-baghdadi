@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "asb-18-29-cut",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s13",
+  "title": "18:29 quoted without its threat clause",
+  "en": [
+   "And say, “The truth [that comes] from your Lord"
+  ],
+  "ar": [
+   "وقل الحق من ربكم"
+  ],
+  "body": "<p><b>The letter stops 18:29 at \"let him disbelieve\"; the verse goes on to the fire prepared for the wrongdoers, and the tafsīr reads the whole as a threat, not a permission.</b> <a class=\"bk\" href=\"https://shamela.ws/book/43/10008\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī, 18/10</a>: <span lang=ar dir=rtl>وليس هذا بإطلاق من الله الكفر لمن شاء، والإيمان لمن أراد، وإنما هو تهديد ووعيد</span> (\"this is not God granting free choice of unbelief to whoever wishes and of belief to whoever wants; it is only a threat and a warning\"). The sentence follows directly on Ibn ʿAbbās's report «<span lang=ar dir=rtl>من شاء الله له الإيمان آمن ومن شاء الله له الكفر كفر</span>» (\"whoever God wills to believe believes, and whoever God wills to disbelieve disbelieves\"), and may be al-Ṭabarī's comment or the end of that report. al-Ṭabarī then names the next words, <span lang=ar dir=rtl>إنا أعتدنا للظالمين نارا</span> (\"We have prepared for the wrongdoers a fire\"), as the proof, and cites Mujāhid, «<span lang=ar dir=rtl>وعيد من الله</span>» (\"a threat from God\"), and Ibn Zayd, <span lang=ar dir=rtl>هذا كله وعيد ليس مصانعة ولا مراشاة ولا تفويضا</span> (\"all of this is a threat; not flattery, nor coaxing, nor handing the matter over to them\"), each with a chain. Ibn al-Jawzī answers al-Suddī's claim that the verse was abrogated, and adopts the explanation he credits to al-Zajjāj and others: <span lang=ar dir=rtl>وإنما هو وعيد وتهديد، وليس بأمر</span> (\"it is a warning and a threat, not a command\"), «<span lang=ar dir=rtl>ولا وجه للنسخ</span>» (\"and there is no ground for abrogation\"), <a class=\"bk\" href=\"https://shamela.ws/book/2176/469\" target=\"_blank\" rel=\"noopener\"><i>Nawāsikh</i> 2/505</a>.</p><p>In fairness: the letter does not claim the verse permits unbelief, and al-Ṭabarī's paraphrase puts the sanction with God in the hereafter, which fits a use against human coercion. What the cut hides is the clause the tafsīr treats as the key to the verse.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/43/10008\">al-Ṭabarī, Jāmiʿ al-bayān 18/10 (on 18:29)</a>",
+   "<a href=\"https://shamela.ws/book/2176/469\">Ibn al-Jawzī, Nawāsikh al-Qurʾān 2/505</a>"
+  ],
+  "report": "Asbab findings, table row 18:29; asbab-compulsion §2 and Corrections #5",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Verse cut before its threat clause in both versions",
+  "basis": "The Arabic quotes the same portion and ends it with an ellipsis: فمن شاء فليؤمن ومن شاء فليكفر...",
+  "redline": []
+ }
+}

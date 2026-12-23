@@ -1,0 +1,140 @@
+{
+ "slice": 12,
+ "notes_checked": 3,
+ "quotes_checked": 58,
+ "links_checked": 141,
+ "findings": [
+  {
+   "note": "app-ranking",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Al-Māwardī does not say this himself. On p. 29 he gives three views on which of two rival imams is valid. The one about all regions comes from 'a group' (فقالت طائفة), and it is about the imam contracted in the town where the previous imam died, not 'the one validly contracted'.",
+   "evidence": [
+    {
+     "text": "واختلف الفقهاء في الإمام منهما؛ فقالت طائفة: هو الذي عقدت له الإمامة في البلد الذي مات فيه من تقدمه ... وعلى كافة الأمة في الأمصار كلها أن يفوضوا عقدها إليهم، ويسلموها لمن بايعوه ... وقال آخرون: بل على كل واحد منهما أن يدفع الإمامة عن نفسه ... وقال آخرون: بل يقرع بينهما",
+     "url": "https://shamela.ws/book/22881/22"
+    }
+   ],
+   "old": "and the people of every region must hand the matter to the one validly contracted",
+   "new": "and one of the views he reports (فقالت طائفة) has the people of every region hand the matter to the imam contracted in the town where his predecessor died"
+  },
+  {
+   "note": "app-ranking",
+   "type": "link",
+   "severity": "minor",
+   "problem": "A local working path (/tmp/w/ar-36.png) has leaked into the published text.",
+   "evidence": [
+    {
+     "text": "٧٣. الأستاذ فراز رباني | داعية إسلامي – كندا (letter source ar/p34-44.txt)",
+     "url": ""
+    }
+   ],
+   "old": "(no. 73, letter&#x27;s Arabic signatory list (local scan /tmp/w/ar-36.png, printed p. 34))",
+   "new": "(no. 73 on the letter&#x27;s Arabic signatory list, printed p. 34)"
+  },
+  {
+   "note": "app-ranking",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "Ghiyāth §440 is about the people appointing (نصب) a competent non-mujtahid when no mujtahid can be found. It is not about conquest, yet the paragraph introduces it under 'On the route he actually used, conquest'. It is accurate as a fact, but it is filed under the wrong route.",
+   "evidence": [
+    {
+     "text": "فلو لم نجد من يتصدى للإمامة في الدين، ولكن صادفنا شهما ذا نجدة وكفاية ... فيتعين نصبه في أمور الدين والدنيا",
+     "url": "https://shamela.ws/book/8323/306"
+    }
+   ],
+   "old": "Al-Juwaynī, in the same <i>Ghiyāth</i> (",
+   "new": "Al-Juwaynī, in the same <i>Ghiyāth</i>, for appointment rather than conquest ("
+  },
+  {
+   "note": "app-ranking",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The arabi21 and Dar al-Ifta URLs are printed as bare text, not as links in the page's style. Also, arabi21 says only that al-Hilali saw no conflict with God's word. It does not say 'juristically correct' (arabicpost, 26 Nov 2018, reports «صحيح فقهياً»), and neither cited page carries the al-Azhar University spokesman's remark (not checked).",
+   "evidence": [
+    {
+     "text": "وأوضح الهلالي ... أن القرار لا يتعارض مع كلام الله، وأن القضية \"مسألة حقوق، وليست واجبات مثل الصلاة والصوم\"",
+     "url": "https://arabi21.com/story/1140089"
+    },
+    {
+     "text": "بعقائد المسلمين وأحكام شريعتهم، أو العبث بها",
+     "url": "https://www.dar-alifta.org/ar/Articles/Details/6178"
+    }
+   ],
+   "old": "(arabi21, 25 Nov 2018, https://arabi21.com/story/1140089)",
+   "new": "(<a class=\"bk\" href=\"https://arabi21.com/story/1140089\" target=\"_blank\" rel=\"noopener\">arabi21, 25 Nov 2018</a>)"
+  },
+  {
+   "note": "app-ranking",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The second bare URL in the same paragraph.",
+   "evidence": [],
+   "old": "(Council of Senior Scholars statement, 26 Nov 2018, https://www.dar-alifta.org/ar/Articles/Details/6178)",
+   "new": "(<a class=\"bk\" href=\"https://www.dar-alifta.org/ar/Articles/Details/6178\" target=\"_blank\" rel=\"noopener\">Council of Senior Scholars statement, 26 Nov 2018</a>)"
+  },
+  {
+   "note": "app-critics",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "Owner's rule: al-Fawzān is cited only from archive copies. Here his Muhimmāt ḥawla al-jihād is linked to Shamela. The page does say what is claimed: on pp. 18-19 he quotes al-Shāfiʿī, Ibn Ḥajar and Ibn ʿAbd al-Wahhāb with approval on the conqueror's caliphate. An archive.org copy is needed, or the rule must be waived.",
+   "evidence": [
+    {
+     "text": "كل من غلب على الخلافة بالسيف حتى يسمى خليفة ويجمع الناس عليه فهو خليفة ... وقد أجمع الفقهاء على وجوب طاعة السلطان المتغلب والجهاد معه",
+     "url": "https://shamela.ws/book/31295/11"
+    }
+   ],
+   "old": "Muhimmāt ḥawla al-jihād pp. 18-19</a>",
+   "new": ""
+  },
+  {
+   "note": "app-critics",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The MuslimMatters piece is not unsigned. Its byline is 'Abu Reem' (user amadshk).",
+   "evidence": [
+    {
+     "text": "Byline: Abu Reem (amadshk), October 1, 2014",
+     "url": "https://muslimmatters.org/2014/10/01/muslim-scholars-letter-to-al-baghdadi-of-isis-or-isil-a-missed-opportunity/"
+    }
+   ],
+   "old": "MuslimMatters (unsigned; attributed to Amad Shaikh)",
+   "new": "MuslimMatters (signed &#x27;Abu Reem&#x27;; attributed to Amad Shaikh)"
+  },
+  {
+   "note": "app-critics",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Asharq al-Awsat's report is dated 12 Dec 2014 and says al-Azhar issued the statement 'yesterday' (أمس), so the statement is from 11 Dec. The 12th is the date of the report.",
+   "evidence": [
+    {
+     "text": "الأزهر يرفض تكفير (داعش).. لأنه «لا تكفير لمؤمن مهما بلغت ذنوبه» (article of 12 Dec 2014; statement issued أمس)",
+     "url": "https://aawsat.com/node/241576"
+    }
+   ],
+   "old": "in an institutional statement (12 Dec 2014)",
+   "new": "in an institutional statement (reported 12 Dec 2014)"
+  },
+  {
+   "note": "app-origins",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Futūḥ al-buldān is a single volume on the linked edition. There is no volume 1, and the al-Rūr treaty is on p. 423.",
+   "evidence": [
+    {
+     "text": "ففتحها صلحا على أن لا يقتلهم ولا يعرض لبدهم ... ووضع عليهم الخراج بالرور (ص423)",
+     "url": "https://shamela.ws/book/12221/420"
+    }
+   ],
+   "old": ">Futūḥ al-buldān 1/422-423</a>",
+   "new": ">Futūḥ al-buldān pp. 422-423</a>"
+  }
+ ],
+ "unchecked": [
+  "app-ranking: about 33 en.wikipedia ranking sources. curl is blocked; spot-checked with WebFetch: Sultan of Sokoto, Ed Husain, Sadiq al-Mahdi (all confirmed). The rest were not opened.",
+  "app-ranking: about 60 other web bio sources (dar-alifta staff pages, youm7, masrawy, manhom, areq, midad and others). Spot-checked and confirmed: Bin Bayyah (ajnet), Ali Gomaa (dar-alifta), Shawqi Allam (marefa), al-Hilali (mawdoo3), Bechari (IIFA), M. A. Hussein (IIFA), Wan Zahidi (IIFA), Ra'ed Budair (MDPI), al-Samaluti (CiNii, a sociology book). Could not be fetched: manhom (EN 103), youm7 (EN 97), ar.wikipedia (EN 23). Ternava's wikiwand page has no education, which agrees with 'not found'. The rest were not opened.",
+  "app-ranking 'Do the leading signatories': Al Jazeera 10/13 Oct 2013 on Gomaa and al-Raysuni, Middle East Eye on Allam and Morsi, Permanent Committee fatwa 21517 on al-Halabi, almowaten on al-Kubaisi, HuffPost on al-Obeidi, Daily News Egypt on Abdul-Jalil, McCants on al-Baghdadi's thesis: no links given, not checked. Checked: the 107-scholar Syria declaration (Feb 2012; Bin Bayyah signed; both quoted phrases present, islamqa.org copy) and the UAE Fatwa Council (June 2018).",
+  "app-critics: al-Fawzān's site (web.archive.org copy of alfawzan.af.org.sa/ar/node/2322) blocked; kulalsalafiyeen forum thread 403; Hazim Fouad page has no date.",
+  "app-critics prose: Ibn ʿUthaymīn and al-Shinqīṭī on slavery, al-Rāfiʿī on caliphate, the 'New Signatories' page and the Wayback captures carry no links and were not checked."
+ ]
+}

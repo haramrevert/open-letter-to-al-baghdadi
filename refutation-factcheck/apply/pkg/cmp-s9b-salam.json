@@ -1,0 +1,53 @@
+{
+ "note": {
+  "id": "cmp-s9b-salam",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s9",
+  "title": "Q 4:90 is about enemies who surrender, not converts",
+  "en": [
+   "God ﷻ has warned, in the strongest terms, against killing anyone who verbally declares his Islam"
+  ],
+  "ar": [
+   "وألقوا إليكم السلم"
+  ],
+  "body": "<p>Misapplied in both versions. <a class=\"bk\" href=\"https://shamela.ws/book/1687/6206\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>والسلم: الاستسلام … كقوله تعالى: وألقوا إليكم السلم، أي الانقياد</span> (\"salam is surrender... as in 'and they offer you salam', i.e. submission\"). The verse concerns enemies who withdraw, stop fighting and surrender. It says nothing about people who declare Islam. \"Offer you peace\" is an acceptable rendering; using the verse as a warning against killing anyone who professes Islam is not.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 12/293 (s-l-m)"
+  ],
+  "report": "Comparison T2 (السَّلَم Q 4:90)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic applies وألقوا إليكم السلم to professing Islam in the same way.",
+  "verdict_line": "Misapplied in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-255",
+   "approved_version": "C-255",
+   "apply_text": "· severity 2 · application · note 126 (cmp-s9b-salam)  \n*Items: I2783, I2787*\n\n- **Problem:** Letter EN: 'God has warned ... against killing anyone who verbally declares his Islam' with Q 4:90. The note cites no tafsīr. Al-Ṭabarī on 4:90 (8/23, https://shamela.ws/book/43/4698): the people are «هؤلاء الذين أمرتكم بالكف عن قتالهم من المنافقين», hypocrites who had professed Islam and whom 4:89 orders to be seized and killed unless they join a people in treaty or withdraw; «وألقوا إليكم السلم» «يقول: وصالحوكم ... و\"السلم\"، هو الاستسلام». So the note's 'enemies' is inexact and its 'says nothing about people who declare Islam' is wrong in letter but right in substance: their profession of Islam did not protect them; the truce did. Al-Ṭabarī then says in his own voice that the ruling was abrogated (8/24-25, https://shamela.ws/book/43/4699, /4700): «ثم نسخ الله جميع حكم هذه الآية والتي بعدها بقوله ...» (9:1-5), with Qatāda: «نسختها: فاقتلوا المشركين حيث وجدتموهم». Agent 3's direction is right; wording tightened and the abrogation added.\n- **Now:** The verse concerns enemies who withdraw, stop fighting and surrender. It says nothing about people who declare Islam.\n- **Proposed:** Al-Ṭabarī reads the verse as about hypocrites who had professed Islam, whom 4:89 orders to be seized and killed, unless they join a people in treaty with the Muslims or withdraw and stop fighting. Of «وألقوا إليكم السلم» he says: يقول: وصالحوكم ... و\"السلم\"، هو الاستسلام ('that is, they made peace with you ... salam is surrender'), Jāmiʿ al-bayān 8/23 (https://shamela.ws/book/43/4698). What protects them is the truce, not their profession of Islam. Al-Ṭabarī adds that the whole ruling of this verse was later abrogated by 9:1-5: ثم نسخ الله جميع حكم هذه الآية والتي بعدها ('then God abrogated the whole ruling of this verse and the one after it'), 8/24-25 (https://shamela.ws/book/43/4699).",
+   "original_proposal": "**C-255** · severity 2 · application · note 126 (cmp-s9b-salam)  \n*Items: I2783, I2787*\n\n- **Problem:** Letter EN: 'God has warned ... against killing anyone who verbally declares his Islam' with Q 4:90. The note cites no tafsīr. Al-Ṭabarī on 4:90 (8/23, https://shamela.ws/book/43/4698): the people are «هؤلاء الذين أمرتكم بالكف عن قتالهم من المنافقين», hypocrites who had professed Islam and whom 4:89 orders to be seized and killed unless they join a people in treaty or withdraw; «وألقوا إليكم السلم» «يقول: وصالحوكم ... و\"السلم\"، هو الاستسلام». So the note's 'enemies' is inexact and its 'says nothing about people who declare Islam' is wrong in letter but right in substance: their profession of Islam did not protect them; the truce did. Al-Ṭabarī then says in his own voice that the ruling was abrogated (8/24-25, https://shamela.ws/book/43/4699, /4700): «ثم نسخ الله جميع حكم هذه الآية والتي بعدها بقوله ...» (9:1-5), with Qatāda: «نسختها: فاقتلوا المشركين حيث وجدتموهم». Agent 3's direction is right; wording tightened and the abrogation added.\n- **Now:** The verse concerns enemies who withdraw, stop fighting and surrender. It says nothing about people who declare Islam.\n- **Proposed:** Al-Ṭabarī reads the verse as about hypocrites who had professed Islam, whom 4:89 orders to be seized and killed, unless they join a people in treaty with the Muslims or withdraw and stop fighting. Of «وألقوا إليكم السلم» he says: يقول: وصالحوكم ... و\"السلم\"، هو الاستسلام ('that is, they made peace with you ... salam is surrender'), Jāmiʿ al-bayān 8/23 (https://shamela.ws/book/43/4698). What protects them is the truce, not their profession of Islam. Al-Ṭabarī adds that the whole ruling of this verse was later abrogated by 9:1-5: ثم نسخ الله جميع حكم هذه الآية والتي بعدها ('then God abrogated the whole ruling of this verse and the one after it'), 8/24-25 (https://shamela.ws/book/43/4699).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-256",
+   "approved_version": "C-256",
+   "apply_text": "· severity 2 · speaker · note 126 (cmp-s9b-salam), Lisān quote  \n*Items: I2786*\n\n- **Problem:** Lisān 12/293 (https://shamela.ws/book/1687/6206): the ellipsis joins two speakers. «والسلم: الاستسلام» is Ibn Manẓūr; «كقوله تعالى: وألقوا إليكم السلم، أي الانقياد» is al-Khaṭṭābī, quoted by Ibn al-Athīr, on a Ḥudaybiya hadith. On the same lines Ibn al-Athīr records the other reading, سلم as صلح ('peace-settlement'), and al-Khaṭṭābī grants «وللأول وجه». The 'surrender' sense is supported; the speakers must be named.\n- **Now:** Lisan al-'Arab: والسلم: الاستسلام … كقوله تعالى: وألقوا إليكم السلم، أي الانقياد (\"salam is surrender... as in 'and they offer you salam', i.e. submission\").\n- **Proposed:** Lisān al-ʿArab: والسلم: الاستسلام (\"salam is surrender\"), and al-Khaṭṭābī, quoted there by way of Ibn al-Athīr: كقوله تعالى: وألقوا إليكم السلم، أي الانقياد (\"as in 'and they offer you salam', i.e. submission\").",
+   "original_proposal": "**C-256** · severity 2 · speaker · note 126 (cmp-s9b-salam), Lisān quote  \n*Items: I2786*\n\n- **Problem:** Lisān 12/293 (https://shamela.ws/book/1687/6206): the ellipsis joins two speakers. «والسلم: الاستسلام» is Ibn Manẓūr; «كقوله تعالى: وألقوا إليكم السلم، أي الانقياد» is al-Khaṭṭābī, quoted by Ibn al-Athīr, on a Ḥudaybiya hadith. On the same lines Ibn al-Athīr records the other reading, سلم as صلح ('peace-settlement'), and al-Khaṭṭābī grants «وللأول وجه». The 'surrender' sense is supported; the speakers must be named.\n- **Now:** Lisan al-'Arab: والسلم: الاستسلام … كقوله تعالى: وألقوا إليكم السلم، أي الانقياد (\"salam is surrender... as in 'and they offer you salam', i.e. submission\").\n- **Proposed:** Lisān al-ʿArab: والسلم: الاستسلام (\"salam is surrender\"), and al-Khaṭṭābī, quoted there by way of Ibn al-Athīr: كقوله تعالى: وألقوا إليكم السلم، أي الانقياد (\"as in 'and they offer you salam', i.e. submission\").",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0664",
+   "approved_version": "M-0664",
+   "apply_text": "No link; note 124's sources give the same root as 12/295, inconsistent; the gloss is on 12/293.",
+   "original_proposal": "**M-0664** (I2791, link): No link; note 124's sources give the same root as 12/295, inconsistent; the gloss is on 12/293.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

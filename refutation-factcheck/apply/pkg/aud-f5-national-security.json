@@ -1,0 +1,67 @@
+{
+ "note": {
+  "id": "aud-f5-national-security",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s21",
+  "title": "'National security' restriction of the Sharia: no source given",
+  "en": [
+   "In some countries, the implementation of Shari’ah is restricted due to matters of sovereignty on which national security depends, and this is permissible."
+  ],
+  "ar": [
+   "أحكام سلطانية مبنية على تحقيق أمن البلد وهذا جائز"
+  ],
+  "body": "<p><b>The letter declares a restriction of the Sharia 'permissible' and cites no source, classical or modern.</b> In a letter that binds every fatwa to 'Islamic legal theory as defined in the Classical texts', this ruling has no text behind it.</p><p>The Arabic frames it in classical vocabulary: <span lang=ar dir=rtl>أحكام سلطانية</span> (<i>al-aḥkām al-sulṭāniyya</i>, 'governmental ordinances', the genre best known from al-Māwardī's book of that title). That places the restriction inside classical authority. The English 'matters of sovereignty on which national security depends' is the language of the modern state and makes no such claim. Either way, nothing is cited.</p><p>In the same section the letter calls a ruler who 'prevents the Shari'ah from being practiced at all' a disbeliever. Against the clause stands al-Qāḍī ʿIyāḍ's report that kufr joined with 'alteration of the Sharia' removes a ruler and obliges the Muslims to depose him if they are able (al-Nawawī, <a class=\"bk\" href=\"https://shamela.ws/book/1711/2795\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/229</a>).</p>",
+  "sources": [
+   "Letter §21 (no source given)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/229 (shamela.ws/book/1711/2795)"
+  ],
+  "report": "Audit A, Finding 5; Comparison T1 #32",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic also declares the restriction جائز with no source; it only frames it as أحكام سلطانية where the English speaks of 'sovereignty' and 'national security'.",
+  "verdict_line": "Unsourced in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-353",
+   "approved_version": "C-353",
+   "apply_text": "· severity 2 · lexicon · Note aud-f5-national-security (s21), second paragraph  \n*Items: I4024, I4027*\n\n- **Problem:** The letter writes بسبب أحكام سلطانية مبنية على تحقيق أمن البلد ('because of governmental rulings based on securing the country's safety'), an indefinite plural meaning decrees of the state, with 'the country's security' as their ground. In the classical genre (al-Māwardī's al-Aḥkām al-sulṭāniyya) the phrase names the law of the office of rule (imamate, appointments, ḥisba), the ruler's duties under the Sharia, not decrees that limit it (see the chapter on ḥisba, https://shamela.ws/book/22881/351). The phrase echoes the genre title, but its sense here is the modern one, so 'places the restriction inside classical authority' is stronger than the wording supports.\n- **Now:** The Arabic frames it in classical vocabulary: أحكام سلطانية (al-aḥkām al-sulṭāniyya, 'governmental ordinances', the genre best known from al-Māwardī's book of that title). That places the restriction inside classical authority.\n- **Proposed:** The Arabic uses a phrase that echoes a classical genre title: أحكام سلطانية ('rulings of the authority'; al-aḥkām al-sulṭāniyya is the title of al-Māwardī's book on the law of the office of rule). In the letter it means state decrees 'based on securing the country's safety', a modern sense; the classical works under that title set out the ruler's duties under the Sharia, not decrees that limit it.",
+   "original_proposal": "**C-353** · severity 2 · lexicon · Note aud-f5-national-security (s21), second paragraph  \n*Items: I4024, I4027*\n\n- **Problem:** The letter writes بسبب أحكام سلطانية مبنية على تحقيق أمن البلد ('because of governmental rulings based on securing the country's safety'), an indefinite plural meaning decrees of the state, with 'the country's security' as their ground. In the classical genre (al-Māwardī's al-Aḥkām al-sulṭāniyya) the phrase names the law of the office of rule (imamate, appointments, ḥisba), the ruler's duties under the Sharia, not decrees that limit it (see the chapter on ḥisba, https://shamela.ws/book/22881/351). The phrase echoes the genre title, but its sense here is the modern one, so 'places the restriction inside classical authority' is stronger than the wording supports.\n- **Now:** The Arabic frames it in classical vocabulary: أحكام سلطانية (al-aḥkām al-sulṭāniyya, 'governmental ordinances', the genre best known from al-Māwardī's book of that title). That places the restriction inside classical authority.\n- **Proposed:** The Arabic uses a phrase that echoes a classical genre title: أحكام سلطانية ('rulings of the authority'; al-aḥkām al-sulṭāniyya is the title of al-Māwardī's book on the law of the office of rule). In the letter it means state decrees 'based on securing the country's safety', a modern sense; the classical works under that title set out the ruler's duties under the Sharia, not decrees that limit it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0982",
+   "approved_version": "M-0982.r1",
+   "apply_text": "In a letter that binds every fatwa to 'Islamic legal theory as defined in the Classical texts', this ruling cites no text.",
+   "original_proposal": "**M-0982** (I4023, application): 'this ruling has no text behind it' is stronger than 'cites no source'; see I4018 for the nearest text.",
+   "evidence": [
+    {
+     "text": "Note 195 verdict line: 'no source given'",
+     "url": "https://shamela.ws/book/1711/2795"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0983",
+   "approved_version": "M-0983",
+   "apply_text": "'governmental ordinances' is the note's gloss, not a quote; acceptable but 'rulings of the authority' is closer for the indefinite plural in the letter.",
+   "original_proposal": "**M-0983** (I4025, translation): 'governmental ordinances' is the note's gloss, not a quote; acceptable but 'rulings of the authority' is closer for the indefinite plural in the letter.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0984",
+   "approved_version": "M-0984",
+   "apply_text": "'kufr joined with alteration of the Sharia' reads the و as requiring both; it may be a list (see I3913). Keep consistent with note 190.",
+   "original_proposal": "**M-0984** (I4034, translation): 'kufr joined with alteration of the Sharia' reads the و as requiring both; it may be a list (see I3913). Keep consistent with note 190.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

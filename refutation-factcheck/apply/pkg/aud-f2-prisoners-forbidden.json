@@ -1,0 +1,100 @@
+{
+ "note": {
+  "id": "aud-f2-prisoners-forbidden",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Killing prisoners is forbidden': the manuals give the imam that option",
+  "en": [
+   "As for killing prisoners, it is forbidden in Islamic Law."
+  ],
+  "ar": [
+   "أما بالنسبة لقتل الأسرى فهو حرام"
+  ],
+  "body": "<p><b>False as the rule of the Ḥanafī, Shāfiʿī and Ḥanbalī manuals, and of Mālik as Ibn Qudāma reports him.</b></p><ul><li>Ḥanafī, al-Qudūrī: <span lang=ar dir=rtl>وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم</span> ('with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them'), <a class=\"bk\" href=\"https://shamela.ws/book/124336/222\" target=\"_blank\" rel=\"noopener\">p. 232</a>.</li><li>Shāfiʿī, al-Nawawī, <i>Minhāj</i>: for free adult men the imam does what is most advantageous, 'killing, release, ransom ... or enslavement' (<a class=\"bk\" href=\"https://shamela.ws/book/11444/2766\" target=\"_blank\" rel=\"noopener\"><i>Mughnī al-muḥtāj</i> 6/38</a>).</li><li>Ḥanbalī, Ibn Qudāma: the imam chooses among 'killing, release without payment, ransom, and enslavement'; 'Mālik is reported to hold as we do' (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4135\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/221</a>).</li></ul><p>The claim has an early minority basis that the letter never cites. Ibn Qudāma reports that al-Ḥasan, ʿAṭāʾ and Saʿīd ibn Jubayr disliked killing prisoners (<a class=\"bk\" href=\"https://shamela.ws/book/8463/4135\" target=\"_blank\" rel=\"noopener\">9/221</a>). Al-Ṭabarī records the stronger form: <span lang=ar dir=rtl>وقالوا: لا يجوز قتل الأسير، وإنما يجوز المن عليه والفداء</span> ('they said: killing the captive is not permitted; only release or ransom is'), with al-Ḥasan's report that Ibn ʿUmar, handed a captive to kill by al-Ḥajjāj, answered <span lang=ar dir=rtl>ليس بهذا أمرنا</span> ('this is not what we were commanded'), <a class=\"bk\" href=\"https://shamela.ws/book/7798/14244\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 21/185</a>. Al-Ṭabarī rejects the view and leaves killing among the ruler's options (<a class=\"bk\" href=\"https://shamela.ws/book/7798/14246\" target=\"_blank\" rel=\"noopener\">21/187</a>). So the letter did not invent the prohibition. Its own rule is not that minority view either: in the next paragraph it allows 'the execution of war criminals ... if the ruler orders it' (<span lang=ar dir=rtl>وقتل مجرم الحرب جائز بأمر الحاكم</span>), citing Saladin and the Nuremberg trials. That is a modern rule in the language of international law, stricter than all four schools; its nearest classical relative is the early view that allows no killing of a captive at all.</p><p>The Ḥanafī al-Jaṣṣāṣ (d. 370/981) goes further and reports agreement: <span lang=ar dir=rtl>اتفق فقهاء الأمصار على جواز قتل الأسير لا نعلم بينهم خلافا فيه</span> (\"the jurists of the great cities agree that killing a captive is permitted; we know of no disagreement among them on it\"), <a class=\"bk\" href=\"https://shamela.ws/book/23579/1815\" target=\"_blank\" rel=\"noopener\"><i>Aḥkām al-Qurʾān</i> 5/269</a>, on Q 47:4.</p><p>The minority has a textual footing the letter could have cited. The fiqh encyclopedia gives its reason: <span lang=ar dir=rtl>لأَِنَّ ظَاهِرَ قَوْل اللَّهِ تَعَالَى: {فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ} أَنَّهُ لَيْسَ لِلإِْمَامِ بَعْدَ الأَْسْرِ إِلاَّ الْمَنُّ أَوِ الْفِدَاءُ</span> ('because the apparent sense of Q 47:4 is that after capture the imam has only release or ransom'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/2397\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 4/201</a>. The four schools reach the option to kill from Mohammed's practice, against that apparent sense.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar p. 232 (shamela.ws/book/124336/222)",
+   "al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/38 (shamela.ws/book/11444/2766)",
+   "Ibn Qudāma, al-Mughnī 9/221 (shamela.ws/book/8463/4135)",
+   "al-Jaṣṣāṣ, Aḥkām al-Qurʾān, on Q 47:4, ed. al-Qamḥāwī, Dār Iḥyāʾ al-Turāth al-ʿArabī (https://quranpedia.net/surah/9/47/book/314)",
+   "al-Ṭabarī, Jāmiʿ al-bayān (Turkī ed.) 21/185, 21/187 (shamela.ws/book/7798/14244, /14246)",
+   "al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya 4/201 (shamela.ws/book/11430/2397)"
+  ],
+  "report": "Audit A, Finding 2; §5 (charge limited)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a ban the four schools' manuals do not hold, stated as the law",
+  "basis": "The Arabic states the same rule: أما بالنسبة لقتل الأسرى فهو حرام, with the same exception (وقتل مجرم الحرب جائز بأمر الحاكم).",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-227",
+   "approved_version": "C-227",
+   "apply_text": "· severity 2 · application · note 107 (aud-f2-prisoners-forbidden), Ḥanafī line  \n*Items: I2409*\n\n- **Problem:** The quote stops after two of three options without an ellipsis: the matn continues «وإن شاء تركهم أحرارا ذمة للمسلمين». The same page (al-Qudūrī p. 232, https://shamela.ws/book/124336/222) says «ولا يفدون بالأسارى عند أبي حنيفة وقال أبو يوسف ومحمد: يفادى بهم أسارى المسلمين ولا يجوز المن عليهم». So the Ḥanafī matn rejects release without payment, and Abū Ḥanīfa rejects ransom, while his two companions allow exchange for Muslim captives. Agent 3's 'no ransom' drops the two companions.\n- **Now:** Ḥanafī, al-Qudūrī: وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم ('with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them'), p. 232.\n- **Proposed:** Ḥanafī, al-Qudūrī: وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم ('with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them'), or leaves them free as dhimmīs, p. 232. The same page rejects release without payment, ولا يجوز المن عليهم, and Abū Ḥanīfa rejects ransom, which his two companions allow only in exchange for Muslim captives: the two options the letter takes from 47:4 as the rule.",
+   "original_proposal": "**C-227** · severity 2 · application · note 107 (aud-f2-prisoners-forbidden), Ḥanafī line  \n*Items: I2409*\n\n- **Problem:** The quote stops after two of three options without an ellipsis: the matn continues «وإن شاء تركهم أحرارا ذمة للمسلمين». The same page (al-Qudūrī p. 232, https://shamela.ws/book/124336/222) says «ولا يفدون بالأسارى عند أبي حنيفة وقال أبو يوسف ومحمد: يفادى بهم أسارى المسلمين ولا يجوز المن عليهم». So the Ḥanafī matn rejects release without payment, and Abū Ḥanīfa rejects ransom, while his two companions allow exchange for Muslim captives. Agent 3's 'no ransom' drops the two companions.\n- **Now:** Ḥanafī, al-Qudūrī: وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم ('with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them'), p. 232.\n- **Proposed:** Ḥanafī, al-Qudūrī: وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم ('with prisoners he has the choice: if he wishes he kills them, if he wishes he enslaves them'), or leaves them free as dhimmīs, p. 232. The same page rejects release without payment, ولا يجوز المن عليهم, and Abū Ḥanīfa rejects ransom, which his two companions allow only in exchange for Muslim captives: the two options the letter takes from 47:4 as the rule.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-228",
+   "approved_version": "C-228",
+   "apply_text": "· severity 3 · application · note 107 (aud-f2-prisoners-forbidden), note 108 (ef-origin-prisoners) and its verdict  \n*Items: I2422, I2433, I2446*\n\n- **Problem:** The letter's rule (killing captives forbidden, war criminals tried) is al-Zuḥaylī's in Āthār al-ḥarb, the book the refutation identifies as the letter's fn 20: «فقتل الأسرى في الإسلام أقرب إلى التحريم منه إلى الإباحة، وإن أبيح فهو دواء ناجع في حالات فردية خاصة وللضرورة القصوى», «فلا يجوز قتل الأسير في رأيي إلا لضرورة», «لكن يحاكم مجرمو الحرب لعقابهم بما يستحقون» (archive.org OCR, read in /home/user/w3-C2/dl/athar.txt; page not legible in the OCR). In al-Fiqh al-islāmī 8/5915 (https://shamela.ws/book/384/5730) «استدل الفقهاء» is him reporting the jurists; he adds «وهذا كله بحسب الضرورة» and refers to «آثار الحرب، الطبعة الثالثة: ص ٤٣٢». So ef-origin-prisoners' 'Even the letter's one named modern authority keeps the option' misreports him, and al-Fiqh al-islāmī is not the book the letter names.\n- **Now:** aud-f2-prisoners-forbidden: 'That is a modern rule in the language of international law, stricter than all four schools; its nearest classical relative is the early view that allows no killing of a captive at all.' | ef-origin-prisoners: 'Even the letter's one named modern authority keeps the option: استدل الفقهاء على جواز قتل الأسرى ('the jurists adduced evidence for the permissibility of killing prisoners'), al-Zuḥaylī, al-Fiqh al-islāmī 8/5915.'\n- **Proposed:** aud-f2-prisoners-forbidden: 'That is the rule of al-Zuḥaylī's Āthār al-ḥarb, the modern work behind the letter's fn. 20: فقتل الأسرى في الإسلام أقرب إلى التحريم منه إلى الإباحة، وإن أبيح فهو دواء ناجع في حالات فردية خاصة وللضرورة القصوى ('killing captives in Islam is closer to forbidden than to permitted; if allowed, it is a remedy for particular individual cases and extreme necessity'), and لكن يحاكم مجرمو الحرب ('but war criminals are tried'). Al-Zuḥaylī gives it as his own view (في رأيي, \"in my view\"), against the four schools; the letter states it as the law. Its nearest classical relative is the early view that allows no killing of a captive at all.' | ef-origin-prisoners: 'The modern work behind the letter's fn. 20 holds nearly its view: al-Zuḥaylī calls killing captives أقرب إلى التحريم منه إلى الإباحة ('closer to forbidden than to permitted') and writes فلا يجوز قتل الأسير في رأيي إلا لضرورة ('in my view the captive may not be killed except out of necessity'), Āthār al-ḥarb (3rd printing, from p. 432). In his later handbook he reports that the jurists allow it, وهذا كله بحسب الضرورة ('all of this according to necessity'), al-Fiqh al-islāmī 8/5915. The letter drops \"in my view\" and \"necessity\" and calls the result Islamic Law.' Add to the ef-origin-prisoners verdict basis: 'The letter's direct source is al-Zuḥaylī's Āthār al-ḥarb.' Page numbers of Āthār al-ḥarb to be confirmed on the scan.",
+   "original_proposal": "**C-228** · severity 3 · application · note 107 (aud-f2-prisoners-forbidden), note 108 (ef-origin-prisoners) and its verdict  \n*Items: I2422, I2433, I2446*\n\n- **Problem:** The letter's rule (killing captives forbidden, war criminals tried) is al-Zuḥaylī's in Āthār al-ḥarb, the book the refutation identifies as the letter's fn 20: «فقتل الأسرى في الإسلام أقرب إلى التحريم منه إلى الإباحة، وإن أبيح فهو دواء ناجع في حالات فردية خاصة وللضرورة القصوى», «فلا يجوز قتل الأسير في رأيي إلا لضرورة», «لكن يحاكم مجرمو الحرب لعقابهم بما يستحقون» (archive.org OCR, read in /home/user/w3-C2/dl/athar.txt; page not legible in the OCR). In al-Fiqh al-islāmī 8/5915 (https://shamela.ws/book/384/5730) «استدل الفقهاء» is him reporting the jurists; he adds «وهذا كله بحسب الضرورة» and refers to «آثار الحرب، الطبعة الثالثة: ص ٤٣٢». So ef-origin-prisoners' 'Even the letter's one named modern authority keeps the option' misreports him, and al-Fiqh al-islāmī is not the book the letter names.\n- **Now:** aud-f2-prisoners-forbidden: 'That is a modern rule in the language of international law, stricter than all four schools; its nearest classical relative is the early view that allows no killing of a captive at all.' | ef-origin-prisoners: 'Even the letter's one named modern authority keeps the option: استدل الفقهاء على جواز قتل الأسرى ('the jurists adduced evidence for the permissibility of killing prisoners'), al-Zuḥaylī, al-Fiqh al-islāmī 8/5915.'\n- **Proposed:** aud-f2-prisoners-forbidden: 'That is the rule of al-Zuḥaylī's Āthār al-ḥarb, the modern work behind the letter's fn. 20: فقتل الأسرى في الإسلام أقرب إلى التحريم منه إلى الإباحة، وإن أبيح فهو دواء ناجع في حالات فردية خاصة وللضرورة القصوى ('killing captives in Islam is closer to forbidden than to permitted; if allowed, it is a remedy for particular individual cases and extreme necessity'), and لكن يحاكم مجرمو الحرب ('but war criminals are tried'). Al-Zuḥaylī gives it as his own view (في رأيي, \"in my view\"), against the four schools; the letter states it as the law. Its nearest classical relative is the early view that allows no killing of a captive at all.' | ef-origin-prisoners: 'The modern work behind the letter's fn. 20 holds nearly its view: al-Zuḥaylī calls killing captives أقرب إلى التحريم منه إلى الإباحة ('closer to forbidden than to permitted') and writes فلا يجوز قتل الأسير في رأيي إلا لضرورة ('in my view the captive may not be killed except out of necessity'), Āthār al-ḥarb (3rd printing, from p. 432). In his later handbook he reports that the jurists allow it, وهذا كله بحسب الضرورة ('all of this according to necessity'), al-Fiqh al-islāmī 8/5915. The letter drops \"in my view\" and \"necessity\" and calls the result Islamic Law.' Add to the ef-origin-prisoners verdict basis: 'The letter's direct source is al-Zuḥaylī's Āthār al-ḥarb.' Page numbers of Āthār al-ḥarb to be confirmed on the scan.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-229",
+   "approved_version": "C-229",
+   "apply_text": "· severity 2 · consistency · note 107 (aud-f2-prisoners-forbidden), al-Jaṣṣāṣ paragraph and sources  \n*Items: I2423*\n\n- **Problem:** Right before his claim of agreement, al-Jaṣṣāṣ reports ʿAṭāʾ («من عليه أو فاده»), al-Ḥasan, Ibn ʿUmar's refusal, and «عن مجاهد ومحمد بن سيرين كراهة قتل الأسير» (Aḥkām al-Qurʾān 5/269, https://shamela.ws/book/23579/1815). His agreement is that of the 'jurists of the great cities', the later schools. The sources entry links quranpedia.net instead of this Shamela page.\n- **Now:** Aḥkām al-Qurʾān 5/269, on Q 47:4. | Sources: al-Jaṣṣāṣ, Aḥkām al-Qurʾān, on Q 47:4, ed. al-Qamḥāwī, Dār Iḥyāʾ al-Turāth al-ʿArabī (https://quranpedia.net/surah/9/47/book/314)\n- **Proposed:** Aḥkām al-Qurʾān 5/269, on Q 47:4. He says this right after reporting that ʿAṭāʾ, al-Ḥasan, Ibn ʿUmar, Mujāhid and Ibn Sīrīn rejected or disliked it, so his agreement is that of the later schools. | Sources: al-Jaṣṣāṣ, Aḥkām al-Qurʾān (ed. al-Qamḥāwī) 5/269 (shamela.ws/book/23579/1815)",
+   "original_proposal": "**C-229** · severity 2 · consistency · note 107 (aud-f2-prisoners-forbidden), al-Jaṣṣāṣ paragraph and sources  \n*Items: I2423*\n\n- **Problem:** Right before his claim of agreement, al-Jaṣṣāṣ reports ʿAṭāʾ («من عليه أو فاده»), al-Ḥasan, Ibn ʿUmar's refusal, and «عن مجاهد ومحمد بن سيرين كراهة قتل الأسير» (Aḥkām al-Qurʾān 5/269, https://shamela.ws/book/23579/1815). His agreement is that of the 'jurists of the great cities', the later schools. The sources entry links quranpedia.net instead of this Shamela page.\n- **Now:** Aḥkām al-Qurʾān 5/269, on Q 47:4. | Sources: al-Jaṣṣāṣ, Aḥkām al-Qurʾān, on Q 47:4, ed. al-Qamḥāwī, Dār Iḥyāʾ al-Turāth al-ʿArabī (https://quranpedia.net/surah/9/47/book/314)\n- **Proposed:** Aḥkām al-Qurʾān 5/269, on Q 47:4. He says this right after reporting that ʿAṭāʾ, al-Ḥasan, Ibn ʿUmar, Mujāhid and Ibn Sīrīn rejected or disliked it, so his agreement is that of the later schools. | Sources: al-Jaṣṣāṣ, Aḥkām al-Qurʾān (ed. al-Qamḥāwī) 5/269 (shamela.ws/book/23579/1815)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0575",
+   "approved_version": "M-0575",
+   "apply_text": "Ibn Qudāma's four options are for men of the People of the Book and Magians; for idolaters three (no enslavement) (9/221, https://shamela.ws/book/8463/4135).",
+   "original_proposal": "**M-0575** (I2413, application): Ibn Qudāma's four options are for men of the People of the Book and Magians; for idolaters three (no enslavement) (9/221, https://shamela.ws/book/8463/4135).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0576",
+   "approved_version": "M-0576.r1",
+   "apply_text": "Ibn Qudāma reports, in the passive ('it is related', حُكي), that al-Ḥasan, ʿAṭāʾ and Saʿīd ibn Jubayr disliked killing prisoners (9/221).",
+   "original_proposal": "**M-0576** (I2416, application): Ibn Qudāma reports the dislike with حُكي, a weak form of report.",
+   "evidence": [
+    {
+     "text": "وحكي عن الحسن، وعطاء، وسعيد بن جبير، كراهة قتل الأسرى",
+     "url": "https://shamela.ws/book/8463/4135"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0577",
+   "approved_version": "M-0577.r1",
+   "apply_text": "Add after the Mawsūʿa quote: The same paragraph gives the counter-text: {ما كان لنبي أن يكون له أسرى حتى يثخن في الأرض} (Q 8:67), whose occasion, it says, يدل على أن القتل أفضل من الاستبقاء ('shows that killing was better than keeping them alive'). It also reports that al-Ḥasan ibn Muḥammad al-Tamīmī claimed the no-killing view was إجماع الصحابة ('the Companions' consensus'), 4/201. Change the next sentence to: 'The four schools reach the option to kill from Mohammed's practice and from 8:67, against the apparent sense of 47:4.'",
+   "original_proposal": "**M-0577** (I2425, application): The Mawsūʿa's paragraph (4/201) is two-sided: it also gives the counter-text Q 8:67, which it says shows killing was better than keeping captives at first, and reports al-Ḥasan b. Muḥammad al-Tamīmī's claim that the no-killing view was the Companions' consensus (https://shamela.ws/book/11430/2397).",
+   "evidence": [
+    {
+     "text": "وقال قوم: لا يجوز قتل الأسير، وحكى الحسن بن محمد التميمي أنه إجماع الصحابة ... وقوله تعالى {ما كان لنبي أن يكون له أسرى حتى يثخن في الأرض} والسبب الذي نزلت فيه يدل على أن القتل أفضل من الاستبقاء",
+     "url": "https://shamela.ws/book/11430/2397"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0578",
+   "approved_version": "M-0578",
+   "apply_text": "quranpedia link not checkable here; Shamela page verified.",
+   "original_proposal": "**M-0578** (I2430, link): quranpedia link not checkable here; Shamela page verified.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

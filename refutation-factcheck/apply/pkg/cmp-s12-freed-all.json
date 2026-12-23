@@ -1,0 +1,89 @@
+{
+ "note": {
+  "id": "cmp-s12-freed-all",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s12",
+  "title": "\"Freed all\" in the body; \"some\" in Ibn Kathir",
+  "en": [
+   "The Prophet ﷺ freed male and female slaves ... and after the Prophet ﷺ died, there were absolutely no slaves of his to be inherited."
+  ],
+  "ar": [
+   "من إمائه وعبيده"
+  ],
+  "body": "<p>The body overstates its own footnote, and only the Arabic shows it. The body says Mohammed <span lang=ar dir=rtl>أعتق كل عبد وأمّة</span>, freed 'every male and female slave'. Footnote 45 quotes Ibn Kathīr: <span lang=ar dir=rtl>وأعتق ﷺ من إمائه وعبيده … إلا أنه لم يخلف من ذلك شيئاً يورث عنه قطعاً</span>. The <span lang=ar dir=rtl>مِن</span> is partitive: 'he freed <i>some</i> of his slave women and slaves ... but he certainly left none of them to be inherited'. The English footnote, 'freed male and female slaves', drops the partitive and so matches the body.</p><p>The footnote's closing clause, 'no slaves of his to be inherited', is supported: two pages earlier Ibn Kathīr's chapter heading reads <span lang=ar dir=rtl>باب بيان أن النبي صلى الله عليه وسلم لم يترك دينارا ولا درهما ولا عبدا ولا أمة ولا شاة ولا بعيرا ولا شيئا يورث عنه</span> ('chapter: Mohammed left no dinar, no dirham, no slave, no slave woman, no sheep, no camel, nothing to be inherited from him'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1695\" target=\"_blank\" rel=\"noopener\"><i>al-Bidāya</i> 5/282</a> (Dār al-Fikr). The fault is the body's 'freed all'.</p><p>Leaving no slave at death, which <a class=\"bk\" href=\"https://shamela.ws/book/1681/4335\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2739</a> does report, is a different claim from freeing all. <a class=\"bk\" href=\"https://shamela.ws/book/1727/4047\" target=\"_blank\" rel=\"noopener\">Muslim no. 1602</a> reports that Mohammed bought a slave who had pledged to emigrate <span lang=ar dir=rtl>فاشتراه بعبدين أسودين</span> ('for two black slaves'): he gave slaves in exchange.</p><p><b>The full sentence in Ibn Kathīr is a guess, and partitive.</b> <span lang=ar dir=rtl>فلعله عليه الصلاة والسلام تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده</span> ('it is likely, then, that he gave much of it away in charity during his lifetime, and freed some of his slave-women and slaves'), <a class=\"bk\" href=\"https://shamela.ws/book/4445/4361\" target=\"_blank\" rel=\"noopener\"><i>al-Bidāya</i> 8/184</a> (Dār Hajar; 5/306 in the Shīrī ed.). The same sentence lists slave-women and slaves among his possessions. The letter's Arabic footnote drops <span lang=ar dir=rtl>فلعله</span> ('it is likely, then, that') and turns <span lang=ar dir=rtl>أعتق من أعتق</span> ('freed some') into freeing all. 'Left nothing to be inherited' is explained in the next chapter by the report that a prophet's estate is charity (<a class=\"bk\" href=\"https://shamela.ws/book/4445/4362\" target=\"_blank\" rel=\"noopener\">8/185</a>).</p><p>The same book, quoting Ibn Isḥāq, says Rayḥāna of Qurayẓa stayed <span lang=ar dir=rtl>حتى توفي عنها وهي في ملكه</span> ('until he died, while she was in his ownership'), <a class=\"bk\" href=\"https://shamela.ws/book/4445/2973\" target=\"_blank\" rel=\"noopener\">6/96-97</a>. Al-Wāqidī reports from al-Zuhrī that he freed and married her, and calls that the firmer report (<a class=\"bk\" href=\"https://shamela.ws/book/4445/4411\" target=\"_blank\" rel=\"noopener\">8/234</a>).</p>",
+  "sources": [
+   "Letter §12 and fn. 45, citing Ibn Kathir, al-Bidaya wa-l-nihaya 5/284 (AR p. 20)",
+   "al-Bukhari no. 2739 (shamela.ws/book/735/4393)",
+   "Muslim no. 1602 (shamela.ws/book/1727/4047)",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (Dār Hajar) 6/96-97, 8/184-185, 8/234 (shamela.ws/book/4445)",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (Dār al-Fikr 1986) 5/282 (OpenITI Shamela0023708)",
+   "(<a href=\"https://shamela.ws/book/4445/2973\">al-Bidāya (Turkī) 6/97 | 8/184 | 8/234</a>, <a href=\"https://shamela.ws/book/4445/4361\">p. 2</a>, <a href=\"https://shamela.ws/book/4445/4411\">p. 3</a>)",
+   "(<a href=\"https://shamela.ws/book/23708/1695\">al-Bidāya (Saʿāda/Fikr) 5/282</a>)"
+  ],
+  "report": "Comparison T1 #24; Audit A, Finding 10 and §4 #19",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both bodies say he freed every slave (Arabic أعتق كل عبد وأمّة); the Arabic fn. 45 keeps Ibn Kathīr's partitive من إمائه وعبيده, which the English footnote drops.",
+  "verdict_line": "Overstated in both; the English footnote also drops 'some of'",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "The Prophet ﷺ freed male and female slaves",
+    "fix": "The Prophet ﷺ freed some of his male and female slaves"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-294",
+   "approved_version": "C-294",
+   "apply_text": "· severity 2 · consistency · note 160 (cmp-s12-freed-all), fourth paragraph  \n*Items: I3394, I3396*\n\n- **Problem:** (1) The passage is on al-Bidāya (al-Saʿāda/Dār al-Fikr) 5/284 (https://shamela.ws/book/23708/1697): «فلعله ﵇ تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده», exactly the page the letter's fn. 45 cites; '5/306 in the Shīrī ed.' was not checked. (2) The note contradicts itself: it first says the Arabic fn. 45 keeps the partitive («وأعتق ﷺ من إمائه وعبيده»), then says the footnote 'turns أعتق من أعتق into freeing all'. The footnote drops «فلعله» and «من أعتق» but keeps the partitive «من إمائه»; it is the body that says 'every slave'.\n- **Now:** (Dār Hajar; 5/306 in the Shīrī ed.) | The letter's Arabic footnote drops فلعله ('it is likely, then, that') and turns أعتق من أعتق ('freed some') into freeing all.\n- **Proposed:** (Dār Hajar; 5/284 in the al-Saʿāda/Dār al-Fikr edition the letter cites, which is the correct page) | The letter's Arabic footnote drops فلعله ('it is likely, then, that') and shortens أعتق من أعتق من إمائه to أعتق من إمائه, which is still partitive; the body then turns it into 'every slave'.",
+   "original_proposal": "**C-294** · severity 2 · consistency · note 160 (cmp-s12-freed-all), fourth paragraph  \n*Items: I3394, I3396*\n\n- **Problem:** (1) The passage is on al-Bidāya (al-Saʿāda/Dār al-Fikr) 5/284 (https://shamela.ws/book/23708/1697): «فلعله ﵇ تصدق بكثير منها في حياته منجزا، وأعتق من أعتق من إمائه وعبيده», exactly the page the letter's fn. 45 cites; '5/306 in the Shīrī ed.' was not checked. (2) The note contradicts itself: it first says the Arabic fn. 45 keeps the partitive («وأعتق ﷺ من إمائه وعبيده»), then says the footnote 'turns أعتق من أعتق into freeing all'. The footnote drops «فلعله» and «من أعتق» but keeps the partitive «من إمائه»; it is the body that says 'every slave'.\n- **Now:** (Dār Hajar; 5/306 in the Shīrī ed.) | The letter's Arabic footnote drops فلعله ('it is likely, then, that') and turns أعتق من أعتق ('freed some') into freeing all.\n- **Proposed:** (Dār Hajar; 5/284 in the al-Saʿāda/Dār al-Fikr edition the letter cites, which is the correct page) | The letter's Arabic footnote drops فلعله ('it is likely, then, that') and shortens أعتق من أعتق من إمائه to أعتق من إمائه, which is still partitive; the body then turns it into 'every slave'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0786",
+   "approved_version": "M-0786",
+   "apply_text": "The link 735/4393 is al-Bughā's edition, where the hadith is no. 2588.",
+   "original_proposal": "**M-0786** (I3403, link): The link 735/4393 is al-Bughā's edition, where the hadith is no. 2588.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0787",
+   "approved_version": "M-0787",
+   "apply_text": "Book home link; the Ibn Isḥāq phrase is on 6/97.",
+   "original_proposal": "**M-0787** (I3405, link): Book home link; the Ibn Isḥāq phrase is on 6/97.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0788",
+   "approved_version": "M-0788",
+   "apply_text": "OpenITI id.",
+   "original_proposal": "**M-0788** (I3406, link): OpenITI id.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0789",
+   "approved_version": "M-0789.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 4445/4361 as '8/184' and 4445/4411 as '8/234' (not 'p. 2', 'p. 3'); 4445/2973 is 6/97.",
+   "original_proposal": "**M-0789** (I3407, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0790",
+   "approved_version": "M-0790.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Bidāya (Dār al-Fikr 1986) 5/282' gets shamela.ws/book/23708/1695.",
+   "original_proposal": "**M-0790** (I3408, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

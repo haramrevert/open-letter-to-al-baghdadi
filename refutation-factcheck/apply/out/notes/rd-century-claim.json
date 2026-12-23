@@ -1,0 +1,31 @@
+{
+ "note": {
+  "id": "rd-century-claim",
+  "cat": "false",
+  "severity": 1,
+  "section": "ali",
+  "title": "'No one has claimed a caliphate for almost a century': Kaplan did",
+  "en": [
+   "For almost a century, no one has claimed to be an Islamic Caliphate other than the current ‘Islamic State’"
+  ],
+  "ar": [
+   "ومنذ مائة عام تقريباً لم يدع أحد أنه دولة الإسلام"
+  ],
+  "body": "<p>False in the English wording. In 1994 Cemaleddin Kaplan's group in Cologne declared a 'Caliphate State' (<i>Kalifatsstaat</i>) with Kaplan as caliph (<a href=\"https://www.kas.de/en/web/extremismus/islamismus/der-kalifatsstaat\">Konrad-Adenauer-Stiftung, 'Der Kalifatsstaat'</a>); Germany banned it on 12 December 2001, by then led by his son Metin Kaplan (<a href=\"https://www.voanews.com/a/a-13-a-2001-12-12-27-germany/397435.html\">VOA, 12 Dec 2001</a>). Earlier, Sharīf Ḥusayn of Mecca was proclaimed caliph in March 1924 (<a href=\"https://en.wikipedia.org/wiki/Sharifian_Caliphate\">Wikipedia, 'Sharifian Caliphate'</a>), days after the Ottoman abolition, which sits at the edge of 'almost a century' (90 years before 2014).</p><p>Best defence: Kaplan's claim was marginal and had no territory. The Arabic makes a narrower claim: no one has claimed to be <span lang=ar dir=rtl>دولة الإسلام</span> ('the State of Islam'), not a caliphate. These are modern events, checked against secondary sources.</p>",
+  "sources": [
+   "<a href=\"https://www.kas.de/en/web/extremismus/islamismus/der-kalifatsstaat\">Konrad-Adenauer-Stiftung, 'Der Kalifatsstaat'</a> (homage as caliph in 1994; Cemaleddin Kaplan succeeded by his son in the caliph's office in 1995)",
+   "<a href=\"https://www.voanews.com/a/a-13-a-2001-12-12-27-germany/397435.html\">VOA, 12 Dec 2001</a> (the German ban of the Caliphate State, announced by Otto Schily)",
+   "<a href=\"https://www.im.nrw/sites/default/files/documents/2017-11/jb2014_nrw_kalifatsstaat.pdf\">Verfassungsschutzbericht NRW 2014, 'Kalifatsstaat', pp. 158-159</a> (Kaplan, Cologne, the 2001 ban)",
+   "<a href=\"https://www.dawn.com/news/10389\">Dawn, 'Germany bans Islamic caliphate'</a>",
+   "<a href=\"https://en.wikipedia.org/wiki/Sharifian_Caliphate\">Wikipedia, 'Sharifian Caliphate'</a>"
+  ],
+  "report": "Audit Part D2, Finding F15; new: re-checked by web search (KAS, Dawn, NRW report)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English; the Arabic makes a narrower claim",
+  "basis": "The English says no one claimed 'an Islamic Caliphate'; the Arabic says no one claimed to be دولة الإسلام.",
+  "redline": []
+ }
+}

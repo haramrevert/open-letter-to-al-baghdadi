@@ -1,0 +1,34 @@
+{
+ "note": {
+  "id": "aud-p22-refs",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s24",
+  "title": "The letter's references: nearly all correct",
+  "en": [
+   "Narrated by Al-Bukhari in Kitab al-Jihad, no. 2783.",
+   "Narrated by Al-Bukhari in Kitab al-Hudud, no. 6830."
+  ],
+  "ar": [
+   "رواه البخاري (٦٨٣٠) في كتاب الحدود",
+   "(٢٧٨٣) كتاب الجهاد والسير"
+  ],
+  "body": "<p><b>The letter's references are, with few exceptions, accurate.</b> The citation table checks 151 references: 133 are correct, 8 are wrong and 10 could not be reached. Of the 89 Qurʾān references, 88 are correct; the one slip is 'Al-Anbiya', 22: 107' in the English, for 21:107. Of the 62 hadith and book references, 45 are correct, 7 are wrong and 10 could not be reached. The wrong ones are noted beside them: al-Bukhārī 4369 for 4269 (Usāma), Aḥmad's <i>Musnad</i> 2/160 for <a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">2/165</a>, <i>Taʾrīkh Baghdād</i> vol. 3 for vol. 13 (13/523 in the old Cairo edition, a dropped '1'; <a class=\"bk\" href=\"https://shamela.ws/book/736/8884\" target=\"_blank\" rel=\"noopener\">15/685</a> in Bashshār's edition), the <i>Muwaṭṭaʾ</i> citation, the English footnote 57, the English footnote 27 (<a class=\"bk\" href=\"https://shamela.ws/book/12288/812\" target=\"_blank\" rel=\"noopener\"><i>al-Istīʿāb</i> 2/812</a>, which holds a different report, not Qatāda's words) and the Arabic footnote 47 (<i>Kashf al-khafāʾ</i> 2/654, a page that does not exist in vol. 2; the entry is no. 1665, <a class=\"bk\" href=\"https://shamela.ws/book/9576/598\" target=\"_blank\" rel=\"noopener\">2/49-50</a>). Aḥmad's <i>Musnad</i> 6/306 is right in the Risāla edition (<a class=\"bk\" href=\"https://shamela.ws/book/25794/2791\" target=\"_blank\" rel=\"noopener\">6/306, no. 3761</a>).</p><p>The two references here are among the correct ones. 'There is no emigration after the Conquest' is <a class=\"bk\" href=\"https://shamela.ws/book/1681/4413\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2783</a> (al-Bughā 2631). ʿUmar's sermon on pledging allegiance without consultation is <a class=\"bk\" href=\"https://shamela.ws/book/1681/10202\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 6830</a> (al-Bughā 6442). The problem with both is what the letter leaves out around them: the duty to emigrate that the generality of scholars keep (§24), and the same sermon's account of Abū Bakr's hurried pledge (§22).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1681/4413\">al-Bukhārī no. 2783 (al-Bughā 2631)</a>",
+   "<a href=\"https://shamela.ws/book/735/10283\">al-Bukhārī no. 6830 (al-Bughā 6442)</a>",
+   "Aḥmad, Musnad (Risāla ed.) <a href=\"https://shamela.ws/book/25794/2791\">6/306</a>, <a href=\"https://shamela.ws/book/25794/4990\">2/165</a>",
+   "<a href=\"https://shamela.ws/book/736/8884\">al-Khaṭīb, Taʾrīkh Baghdād (Bashshār ed.) 15/685</a>",
+   "<a href=\"https://shamela.ws/book/12288/812\">Ibn ʿAbd al-Barr, al-Istīʿāb 2/812</a>",
+   "<a href=\"https://shamela.ws/book/9576/598\">al-ʿAjlūnī, Kashf al-khafāʾ no. 1665, 2/49-50</a>"
+  ],
+  "report": "Audit A, §4 #22; ref_table.json (new: references checked against Qurʾān text, hadith-api and OpenITI)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "Both references here (al-Bukhārī 2783 and 6830) are correct in both versions; the errors elsewhere are classified in their own notes.",
+  "verdict_line": "Accurate in both versions",
+  "redline": []
+ }
+}

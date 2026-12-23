@@ -1,0 +1,36 @@
+{
+ "note": {
+  "id": "cmp-s13-private",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s13",
+  "title": "Objection to coercion in private devotion made general",
+  "en": [
+   "You also coerce everyone living under your control in every matter, great or small, even in matters which are between the individual and God"
+  ],
+  "ar": [
+   "على كل صغيرة وكبيرة هي بين العبد وربه"
+  ],
+  "body": "<p>The English widens the objection. The Arabic objects to coercing people <span lang=ar dir=rtl>على كل صغيرة وكبيرة هي بين العبد وربه</span>, \"in every matter, small or large, <i>that lies between the servant and his Lord</i>\". On its face it condemns coercion in private devotion and does not name the classical hisba over public acts (enforcing public prayer, public fasting and market morals), which the jurists assign to the ruler and his muḥtasib. Al-Māwardī: the muḥtasib, of a community that neglects the Friday prayer, <span lang=ar dir=rtl>فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها</span> ('must make them hold it, order them to perform it, and discipline them for neglecting it'), <a class=\"bk\" href=\"https://shamela.ws/book/22881/351\" target=\"_blank\" rel=\"noopener\">al-Aḥkām al-sulṭāniyya p. 354</a>; he disciplines open eating in Ramaḍān (<a class=\"bk\" href=\"https://shamela.ws/book/22881/358\" target=\"_blank\" rel=\"noopener\">p. 361</a>), but does not act on mere suspicion that a man skips prayer or fasting (<a class=\"bk\" href=\"https://shamela.ws/book/22881/357\" target=\"_blank\" rel=\"noopener\">p. 360</a>). But the next sentences of the letter attack ISIS's armed 'ḥisba' patrols as a whole, so the letter does not in fact leave public enforcement aside. The English adds \"even in\", which turns it into an objection to coercion in every matter, private devotion included as the extreme case.</p>",
+  "sources": [
+   "Letter §13 (AR pp. 20-21)",
+   "<a href=\"https://shamela.ws/book/22881/351\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 354</a>",
+   "<a href=\"https://shamela.ws/book/22881/357\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 360</a>",
+   "<a href=\"https://shamela.ws/book/22881/358\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 361</a>"
+  ],
+  "report": "Comparison T1 #25",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic objects only to coercion على كل صغيرة وكبيرة هي بين العبد وربه; the English 'even in' widens it.",
+  "verdict_line": "Wrong in the English only: the Arabic limits it to private devotion",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "great or small, even in matters which are",
+    "fix": "great or small, in matters which are"
+   }
+  ]
+ }
+}

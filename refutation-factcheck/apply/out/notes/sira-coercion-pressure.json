@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "sira-coercion-pressure",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s4",
+  "title": "\"Not through coercion\": the letter's own ʿUmar sources",
+  "en": [
+   "and not through severity and coercion"
+  ],
+  "ar": [
+   "وليس بالشدة والإكراه"
+  ],
+  "body": "<p><b>Terms the Christians of al-Jazīra offered and ʿUmar approved (<span lang=ar dir=rtl>أن أمض لهم ما سألوا</span>), adding two clauses of his own, and his terms with Banū Taghlib, in the sources the letter appeals to in §10, put legal pressure toward conversion on Christians.</b></p><ul><li>The Pact of ʿUmar binds Christians <span lang=ar dir=rtl>ولا نرغِّب في دينِنا ولا ندعو إليه أحدًا ... وأن لا نمنع أحدًا من أقربائنا أرادوا الدخول في الإسلام</span> ('nor make our religion attractive or call anyone to it ... nor prevent any of our relatives who wish to enter Islam') (Ibn al-Qayyim, <a class=\"bk\" href=\"https://shamela.ws/book/218/918\" target=\"_blank\" rel=\"noopener\"><i>Aḥkām ahl al-dhimma</i> 2/272–274</a>). Chain: Ismāʿīl b. ʿAyyāsh from unnamed <span lang=ar dir=rtl>غير واحد من أهل العلم</span> ('more than one of the people of knowledge'), and ʿĪsā b. Khālid al-Ḥimṣī, whom the editors call <span lang=ar dir=rtl>مستور لم أجد من وثقه</span> ('of unknown standing; I found no one who declared him reliable'); they cite other routes in support (<a class=\"bk\" href=\"https://shamela.ws/book/218/917\" target=\"_blank\" rel=\"noopener\">2/272 note 1</a>). Ibn al-Qayyim: <span lang=ar dir=rtl>وشهرة هذه الشروط تغني عن إسنادها، فإن الأئمة تلقوها بالقبول وذكروها في كتبهم واحتجوا بها ... وقد أنفذها بعده الخلفاء وعملوا بموجبها</span> ('the fame of these conditions makes a chain unnecessary: the imams received them with acceptance, cited them in their books and argued from them ... and the caliphs after him enforced them and acted on them'), <a class=\"bk\" href=\"https://shamela.ws/book/218/922\" target=\"_blank\" rel=\"noopener\">2/277</a>.</li><li>ʿUmar's terms with Banū Taghlib: <span lang=ar dir=rtl>وَاشْتَرَطَ عَلَيْهِمْ أَنْ لَا يُنَصِّرُوا أَوْلَادَهُمْ</span> ('he stipulated that they not baptise their children as Christians') (Abū ʿUbayd, <a class=\"bk\" href=\"https://shamela.ws/book/12999/69\" target=\"_blank\" rel=\"noopener\"><i>al-Amwāl</i> no. 71</a>). The same settlement, as reported by Dāwūd b. Kurdūs, who negotiated it, reads <span lang=ar dir=rtl>على أن لا يصبغوا صبيانهم، ولا يكرهوا على دين غير دينهم</span> ('that they not baptise their children, and that they not be forced into a religion other than their own'), and Dāwūd himself concludes <span lang=ar dir=rtl>ليس لبني تغلب ذمة، قد صبغوا في دينهم</span> ('Banū Taghlib have no protection [dhimma]: they baptised [their children] in their religion'), <a class=\"bk\" href=\"https://shamela.ws/book/12999/68\" target=\"_blank\" rel=\"noopener\">al-Amwāl no. 70</a>. So the terms bar forcing the adults while making the children's Christianity cost the whole tribe its protection.</li></ul><p>These are pressures, not forced conversion. They sit uneasily with 'not through severity and coercion'.</p>",
+  "sources": [
+   "Ibn al-Qayyim, Aḥkām ahl al-dhimma: <a href=\"https://shamela.ws/book/218/917\">2/272</a>, <a href=\"https://shamela.ws/book/218/918\">2/273</a>, <a href=\"https://shamela.ws/book/218/919\">2/274</a>, <a href=\"https://shamela.ws/book/218/922\">2/277</a>",
+   "Abū ʿUbayd, al-Amwāl: <a href=\"https://shamela.ws/book/12999/68\">no. 70</a>, <a href=\"https://shamela.ws/book/12999/69\">no. 71</a>"
+  ],
+  "report": "Audit Part C, Finding 8 (side note only; main claim out of scope)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic says the same: وليس بالشدة والإكراه.",
+  "verdict_line": "One-sided in both versions",
+  "redline": []
+ }
+}

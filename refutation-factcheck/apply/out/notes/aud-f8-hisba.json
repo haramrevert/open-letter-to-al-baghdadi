@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "aud-f8-hisba",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s13",
+  "title": "'Not a single Companion' patrolled: one graded report says otherwise",
+  "en": [
+   "Yet, not a single one of the Companions did this."
+  ],
+  "ar": [
+   "ولا يعهد عن أي من الصحابة فعل ذلك"
+  ],
+  "body": "<p><b>The absolute claim meets one report graded good. The charge stands, but it is weak.</b> Al-Ṭabarānī, <a class=\"bk\" href=\"https://shamela.ws/book/1733/25657\" target=\"_blank\" rel=\"noopener\"><i>al-Muʿjam al-kabīr</i> 24/311</a> no. 785, describes Samrāʾ bint Nahīk, who had lived in Mohammed's time (al-Albānī counts her a Companion, citing al-Dhahabī's <i>Tajrīd</i>), in the words of the eyewitness Abū Balj Yaḥyā ibn Abī Sulaym: <span lang=ar dir=rtl>بيدها سوط تؤدب الناس، وتأمر بالمعروف، وتنهى عن المنكر</span> ('with a whip in her hand, disciplining people, commanding the right and forbidding the wrong').</p><p>The modern al-Albānī grades its chain <span lang=ar dir=rtl>إسناده جيد</span> ('its chain is good', between ṣaḥīḥ and ḥasan), and notes that al-Haythamī calls its men trustworthy, <a class=\"bk\" href=\"https://shamela.ws/book/314/212\" target=\"_blank\" rel=\"noopener\"><i>al-Radd al-mufḥim</i> p. 155</a>.</p><p>The report concerns one woman, not an armed group, so it does not show organised patrols. It answers 'not a single one' only if 'this' is read loosely as any one person disciplining people in public; the letter's 'this' is armed men patrolling and taking people to account. The Arabic says <span lang=ar dir=rtl>ولا يعهد</span> ('it is not known'; <span lang=ar dir=rtl>عهد الشيء: عرفه</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1687/1755\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 3/313</a>), a claim about the record, which the report also meets only on the loose reading.</p><p>The office the manuals describe does not help ISIS either. Al-Māwardī separates the appointed <i>muḥtasib</i> from the volunteer: <span lang=ar dir=rtl>وليس للمتطوع أن يندب لذلك أعوانًا</span> ('the volunteer may not appoint aides for it') and <span lang=ar dir=rtl>وليس للمتطوع أن يعزر على منكر</span> ('the volunteer may not impose a discretionary punishment, <i>taʿzīr</i>, for a wrong'), <a class=\"bk\" href=\"https://shamela.ws/book/22881/347\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 350</a>. The <i>muḥtasib</i> of the manuals is an appointee (<span lang=ar dir=rtl>هو له منصوب وإليه مندوب</span>, 'he is appointed and delegated to it'), so the office says nothing against the letter's claim about the Companions. And if the caliphate that sends out ISIS's patrols is invalid, as the letter argues, the patrols are volunteers by al-Māwardī's own terms.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1733/25657\">al-Ṭabarānī, al-Muʿjam al-kabīr 24/311 no. 785</a>",
+   "<a href=\"https://shamela.ws/book/314/212\">al-Albānī (modern), al-Radd al-mufḥim p. 155</a>",
+   "<a href=\"https://shamela.ws/book/22881/347\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 350</a>",
+   "<a href=\"https://shamela.ws/book/1687/1755\">Ibn Manẓūr, Lisān al-ʿArab 3/313</a>"
+  ],
+  "report": "Audit A, Finding 8",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same claim: ولا يعهد عن أي من الصحابة فعل ذلك.",
+  "verdict_line": "Overstated in both versions",
+  "redline": []
+ }
+}

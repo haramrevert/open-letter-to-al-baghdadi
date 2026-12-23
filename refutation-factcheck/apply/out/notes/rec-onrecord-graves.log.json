@@ -1,0 +1,27 @@
+[
+ {
+  "id": "C-117",
+  "status": "applied",
+  "detail": "Revision r1: speaker made explicit (\"al-Fawzān says that Mohammed ...\") and the quote marked \"archive copy not yet re-read\". The PC check of web.archive.org node 14129 is still open (not reachable from here)."
+ },
+ {
+  "id": "M-0172",
+  "status": "applied",
+  "detail": "Opening reworded: removal by the state attributed to Ibn Bāz; the Committee's fatwa 8263 given with its sadd al-dharāʾiʿ ground at 9/83."
+ },
+ {
+  "id": "M-0173",
+  "status": "applied",
+  "detail": "Fatwa 17513 marked as binbaz.org.sa only, given its own link; its context (dome built by later Turkish rulers, left خشية الفتنة) added as reported by the source check (binbaz.org.sa not re-read from here)."
+ },
+ {
+  "id": "M-0174",
+  "status": "applied",
+  "detail": "Ibn al-Qayyim named as the wording's source; al-Haytamī's own milder frame («ففيه بعد», تبركا وإعظاما) added (checked on 21629/242)."
+ },
+ {
+  "id": "M-0175",
+  "status": "applied",
+  "detail": "Archive link marked \"not yet re-read\" in body and sources (same as C-117); check from a normal connection still needed."
+ }
+]

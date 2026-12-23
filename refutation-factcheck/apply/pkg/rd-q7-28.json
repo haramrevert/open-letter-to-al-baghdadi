@@ -1,0 +1,55 @@
+{
+ "note": {
+  "id": "rd-q7-28",
+  "cat": "asbab",
+  "severity": 2,
+  "section": "s19",
+  "title": "Q 7:28 is about naked circumambulation, not ascribing victory to God",
+  "en": [
+   "And when they commit any indecency they say, “We found our fathers practising it, and God has enjoined it on us”"
+  ],
+  "ar": [
+   "وَإِذَا فَعَلُوا فَاحِشَةً قَالُوا وَجَدْنَا عَلَيْهَا آبَاءَنَا وَاللهُ أَمَرَنَا بِهَا"
+  ],
+  "body": "<p>Misapplied. The verse answers people who claimed God <i>commanded</i> an indecency. Mujāhid, in <a class=\"bk\" href=\"https://shamela.ws/book/43/6810\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 12/377–378</a>: <span lang=ar dir=rtl>كانوا يطوفون بالبيت عراة، يقولون: \"نطوف كما ولدتنا أمهاتنا\"</span> ('they used to circumambulate the House naked, saying: we circle as our mothers bore us').</p><p>The ISIS words the letter quotes claim that God <i>granted</i> a victory and disclaim their own power. For that the Qurʾān says of Badr (8:17), and al-Ṭabarī explains: <span lang=ar dir=rtl>فلم تقتلوا المشركين، أيها المؤمنون، أنتم، ولكن الله قتلهم ... ففي ذلك أدلُّ الدليل على فساد قول المنكرين أن يكون لله في أفعال خلقه صُنْعٌ</span> ('you did not kill the polytheists, believers, but God killed them ... this is the clearest proof against those who deny that God has any hand in the acts of his creatures'), <a class=\"bk\" href=\"https://shamela.ws/book/43/7436\" target=\"_blank\" rel=\"noopener\">13/441</a>.</p><p>Ascribing a killing to God's decree is standard Sunni, anti-Muʿtazilī theology. The charge holds only if the killing was a crime, which is the point at issue. Best defence: the letter's point is moral: a forbidden act may not be dressed up as God's favour.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 12/377–378 (shamela.ws/book/43/6810)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 13/441 (shamela.ws/book/43/7436)"
+  ],
+  "report": "Audit Part D2, Finding F11",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites the same verse (Q 7:28) against the same ISIS video statement.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-329",
+   "approved_version": "C-329.r1",
+   "apply_text": "Minimum: restore the cut clause in the 13/441 quote (as proposed) and add 'In al-Ṭabarī's reasoning the ascription rests on God causing the act and commanding the fight; whether ISIS can claim a command is the point at issue.' Verdict change left to the owner.",
+   "original_proposal": "**C-329** · severity 2 · verdict · Note rd-q7-28 (s19), 'Q 7:28 is about naked circumambulation, not ascribing victory to God', title, verdict and body  \n*Items: I3802, I3803, I3807*\n\n- **Problem:** The title ties the verse to its occasion (Mujāhid, introduced by al-Ṭabarī with ذكر أن معنى الفاحشة في هذا الموضع, 12/377, https://shamela.ws/book/43/6810), but the wording is general: قل إن الله لا يأمر بالفحشاء. The letter (§19) uses it against ascribing a 'heinous crime' to God. The ellipsis in the al-Ṭabarī 8:17 quote cuts his ground for ascribing the Badr killing to God: إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم (13/441, https://shamela.ws/book/43/7436). On al-Ṭabarī's own terms, ascribing a killing to God rests on God having commanded the fight, which is exactly what 7:28 denies for a foul act. So 7:28 applies by analogy if the killing was a crime; 'Misapplied' is too strong. The quote also stops at صنع before به وصلوا إليها.\n- **Now:** Title: Q 7:28 is about naked circumambulation, not ascribing victory to God. Verdict line: Misapplied in both versions. Body: Misapplied. ... فلم تقتلوا المشركين، أيها المؤمنون، أنتم، ولكن الله قتلهم ... ففي ذلك أدلُّ الدليل على فساد قول المنكرين أن يكون لله في أفعال خلقه صُنْعٌ\n- **Proposed:** Title: Q 7:28 condemns claiming God's command for an indecency; ISIS claimed God's favour for a killing. Verdict line: Applied by analogy in both versions; it holds only if the killing was a crime. Body: replace 'Misapplied.' with 'Applied by analogy.' and give the al-Ṭabarī quote with the cut clause: فلم تقتلوا المشركين، أيها المؤمنون، أنتم، ولكن الله قتلهم. وأضاف جل ثناؤه قتلهم إلى نفسه ... إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم. ففي ذلك أدل الدليل على فساد قول المنكرين أن يكون لله في أفعال خلقه صنع به وصلوا إليها ('you did not kill the polytheists, believers, but God killed them. He ascribed their killing to himself ... since he caused their killing, and the believers fought them at his command. This is the clearest proof against those who deny that God has a hand in the acts of his creatures by which they reach them'), 13/441. Then add: 'In al-Ṭabarī's own reasoning the ascription rests on a command; whether ISIS can claim one is the point at issue.' Severity of the note: 1.",
+   "evidence": [
+    {
+     "text": "al-Tabari 13/441 on 8:17 (cut clause): «إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم»",
+     "url": "https://shamela.ws/book/43/7436"
+    },
+    {
+     "text": "al-Tabari 12/377 on 7:28 (Mujahid, naked circumambulation)",
+     "url": "https://shamela.ws/book/43/6810"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0927",
+   "approved_version": "M-0927",
+   "apply_text": "Mujāhid's gloss, reported by al-Ṭabarī with chain (no. 14462); al-Ṭabarī presents it as a report ('ذُكر'). Translation correct.",
+   "original_proposal": "**M-0927** (I3805, speaker): Mujāhid's gloss, reported by al-Ṭabarī with chain (no. 14462); al-Ṭabarī presents it as a report ('ذُكر'). Translation correct.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

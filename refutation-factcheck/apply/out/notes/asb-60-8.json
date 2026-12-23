@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "asb-60-8",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s10",
+  "title": "60:8 kindness to non-combatants: the leading reading",
+  "en": [
+   "God does not forbid you in regard to those who did not wage war against you on account of religion"
+  ],
+  "ar": [
+   "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين"
+  ],
+  "body": "<p><b>The letter's use of 60:8 matches al-Ṭabarī's preferred reading and what al-Qurṭubī calls the view of most exegetes.</b> <a class=\"bk\" href=\"https://shamela.ws/book/43/13562\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī, 23/323</a>: the verse covers <span lang=ar dir=rtl>من جميع أصناف الملل والأديان</span> (\"all kinds of religions and creeds\"), and <span lang=ar dir=rtl>ولا معنى لقول من قال: ذلك منسوخ</span> (\"there is no sense in the view that it is abrogated\"). al-Qurṭubī: <span lang=ar dir=rtl>وقال أكثر أهل التأويل: هي محكمة</span> (\"most exegetes said: it is in force\"), <a class=\"bk\" href=\"https://shamela.ws/book/20855/6635\" target=\"_blank\" rel=\"noopener\">18/59</a>.</p><p><b>What it leaves out.</b> al-Qurṭubī introduces the occasion with «<span lang=ar dir=rtl>وقيل</span>» (\"it is said\"): the visit of Asmāʾ's mother <span lang=ar dir=rtl>في المدة التي كانت فيها المهادنة</span> (\"during the period of the truce\") with Quraysh (<a class=\"bk\" href=\"https://shamela.ws/book/20855/6635\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 18/59</a>). The occasion and the truce context are stronger in al-Bukhārī. In no. 5978 (al-Bughā 5633) the narrator Ibn ʿUyayna, not Asmāʾ, says «<span lang=ar dir=rtl>فأنزل الله تعالى فيها لا ينهاكم الله</span>» (\"so God revealed about her: God does not forbid you\"); in no. 5979 (al-Bughā 5634) Asmāʾ says her mother came «<span lang=ar dir=rtl>وهي مشركة في عهد قريش ومدتهم</span>» (\"a polytheist, in the time of Quraysh's treaty and its term\"), <a class=\"bk\" href=\"https://shamela.ws/book/1673/6174\" target=\"_blank\" rel=\"noopener\">Fatḥ al-Bārī 10/413</a>. The abrogation view is old: al-Ṭabarī reports that God «<span lang=ar dir=rtl>نسخ الله ذلك بعد بالأمر بقتالهم</span>» (\"later abrogated that by the command to fight them\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/13561\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 23/322</a>. Qatāda names 9:5 as the abrogating verse: «<span lang=ar dir=rtl>نسختها (فاقتلوا المشركين حيث وجدتموهم)</span>». Ibn Zayd says fighting abrogated it and refers to the four-month term, without naming 9:5: <span lang=ar dir=rtl>نسخه، القتال ... وضرب الله لهم أجل أربعة أشهر، إما المذابحة، وإما الإسلام</span> (\"fighting abrogated it ... and God set them a term of four months: either slaughter, or Islam\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/13562\" target=\"_blank\" rel=\"noopener\">23/323</a>. The verse concerns kindness and <span lang=ar dir=rtl>وتقسطوا إليهم</span>, which al-Ṭabarī reads as fairness; al-Qurṭubī, from Ibn al-ʿArabī, reads it as giving them a share (qisṭ) of one's wealth, not justice, «<span lang=ar dir=rtl>فإن العدل واجب فيمن قاتل وفيمن لم يقاتل</span>» (\"for justice is owed to those who fought and those who did not\"), 18/59. Both readings are classical. In al-Ṭabarī the verse extends even to people of the land of war, so it does not by itself settle whether jizya may be imposed.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān (on 60:8) <a href=\"https://shamela.ws/book/43/13561\">23/322</a>, <a href=\"https://shamela.ws/book/43/13562\">23/323</a>",
+   "<a href=\"https://shamela.ws/book/20855/6635\">al-Qurṭubī, al-Jāmiʿ li-aḥkām al-Qurʾān 18/59</a>",
+   "<a href=\"https://shamela.ws/book/1673/6174\">Ibn Ḥajar, Fatḥ al-Bārī 10/413 (al-Bukhārī nos. 5978-5979)</a>"
+  ],
+  "report": "Asbab findings, table row 60:8; asbab-compulsion §3",
+  "src": "r2-asbab"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions, with the abrogation view omitted",
+  "basis": "Both versions cite 60:8 for the same point about non-combatant Christians; the reading matches al-Ṭabarī's preferred view.",
+  "redline": []
+ }
+}

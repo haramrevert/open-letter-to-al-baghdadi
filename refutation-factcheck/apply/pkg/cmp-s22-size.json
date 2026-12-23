@@ -1,0 +1,37 @@
+{
+ "note": {
+  "id": "cmp-s22-size",
+  "cat": "diff",
+  "severity": 1,
+  "section": "s22",
+  "title": "ISIS: \"tens of thousands\" in Arabic, \"several thousand\" in English",
+  "en": [
+   "a group of no more than several thousand"
+  ],
+  "ar": [
+   "جماعة لا يزيد عددها على عشرات الآلاف"
+  ],
+  "body": "<p>The two versions give different sizes for ISIS, by an order of magnitude, and they cannot both be right. The Arabic: <span lang=ar dir=rtl>جماعة لا يزيد عددها على عشرات الآلاف</span>, \"a group numbering no more than a few tens of thousands\". The English: \"no more than several thousand\". The English figure sharpens the contrast with \"over a billion and a half Muslims\".</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)"
+  ],
+  "report": "Comparison T1 #33; Audit Part B, Part 1 (§22)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "basis": "The two versions contradict each other.",
+  "verdict_line": "The two versions contradict each other; at least one is wrong",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-1010",
+   "approved_version": "M-1010",
+   "apply_text": "عشرات الآلاف = 'tens of thousands'; 'a few' is not in the Arabic.",
+   "original_proposal": "**M-1010** (I4144, translation): عشرات الآلاف = 'tens of thousands'; 'a few' is not in the Arabic.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

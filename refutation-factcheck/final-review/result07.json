@@ -1,0 +1,183 @@
+{
+ "slice": 7,
+ "notes_checked": 24,
+ "quotes_checked": 220,
+ "links_checked": 159,
+ "findings": [
+  {
+   "note": "ef-origin-hijra",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "The bold lead says the earliest form of the 'emigration ended with the conquest' reading is ʿĀʾisha's. It is Mohammed's own reported words on the day of the conquest (Ibn ʿAbbās, al-Bukhārī 2825), and al-Sarakhsī, quoted in this note, names that hadith on the same page as the abrogating text. The note's ellipsis in the al-Sarakhsī quote cuts out that hadith.",
+   "evidence": [
+    {
+     "text": "«أن النبي ﷺ قال يوم الفتح: لا هجرة بعد الفتح ولكن جهاد ونية وإذا استنفرتم فانفروا.» (al-Bukhārī no. 2825)",
+     "url": "https://shamela.ws/book/1681/4477"
+    },
+    {
+     "text": "ثم انتسخ ذلك بعد الفتح بقوله - صلى الله عليه وسلم - «لا هجرة بعد الفتح وإنما هو جهاد ونية»",
+     "url": "https://shamela.ws/book/5423/2011"
+    }
+   ],
+   "old": "and its earliest form is ʿĀʾisha's.",
+   "new": "and it rests on Mohammed's own words on the day of the conquest, <span lang=ar dir=rtl>لا هجرة بعد الفتح ولكن جهاد ونية</span> ('no emigration after the conquest, but jihad and intention', <a class=\"bk\" href=\"https://shamela.ws/book/1681/4477\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2825</a>), the text al-Sarakhsī names as the abrogating one; ʿĀʾisha's statement is the Companion's form of it."
+  },
+  {
+   "note": "ef-origin-hijra",
+   "type": "school",
+   "severity": "overclaim",
+   "problem": "The lead presents the only limits as the commentators' 'recommended' and one Ḥanafī work. The Mawsūʿa the note cites gives, as its first view, the Shāfiʿī and Ḥanbalī rule that emigration stays obligatory for whoever cannot practise his religion openly in a land of unbelief, and reports Ibn Qudāma calling the ruling permanent in the view of the generality of scholars. Ibn Ḥajar (6/39, cited in the note) says the same. The lead is softer on the letter than the texts are.",
+   "evidence": [
+    {
+     "text": "هذا وقد صرح ابن قدامة بأن حكم الهجرة باق لا ينقطع إلى يوم القيامة في قول عامة أهل العلم ... القول الأول: ذهب الشافعية والحنابلة إلى التفصيل ...",
+     "url": "https://shamela.ws/book/11430/27784"
+    },
+    {
+     "text": "[وأما إذا كان المسلم عاجزا عن إظهار دينه] في دار الكفر، فيحرم عليه الإقامة فيها، وتجب عليه الهجرة إلى دار الإسلام إن استطاعها",
+     "url": "https://shamela.ws/book/11430/27786"
+    },
+    {
+     "text": "وهذه الهجرة باقية الحكم في حق من أسلم في دار الكفر وقدر على الخروج منها (Ibn Ḥajar)",
+     "url": "https://shamela.ws/book/1673/3233"
+    }
+   ],
+   "old": "one Ḥanafī work keeps a duty for some cases.",
+   "new": "one Ḥanafī work keeps a duty for some cases. The Shāfiʿīs and Ḥanbalīs go further: whoever cannot practise his religion openly in a land of unbelief <span lang=ar dir=rtl>يحرم عليه الإقامة فيها، وتجب عليه الهجرة</span> ('may not stay there and must emigrate'), and the <i>Mawsūʿa</i> reports Ibn Qudāma calling the duty permanent <span lang=ar dir=rtl>في قول عامة أهل العلم</span> ('in the view of the generality of scholars'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/27784\" target=\"_blank\" rel=\"noopener\">42/183</a>–<a class=\"bk\" href=\"https://shamela.ws/book/11430/27786\" target=\"_blank\" rel=\"noopener\">184</a>."
+  },
+  {
+   "note": "ef-origin-defensive",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The words quoted as Mujāhid's are al-Ṭabarī's heading summarising the view (وقال آخرون: ... فلا تقاتل إلا من قاتل); Mujāhid's own words in the report are لا تقاتلوا إلا من قاتلكم, which is how note asb-2-190-omits quotes him.",
+   "evidence": [
+    {
+     "text": "وقال آخرون: معنى قوله: \"فلا عدوان إلا على الظالمين\" فلا تقاتل إلا من قاتل. * ذكر من قال ذلك: ... عن مجاهد: ... يقول: لا تقاتلوا إلا من قاتلكم.",
+     "url": "https://shamela.ws/book/43/1710"
+    }
+   ],
+   "old": "<span lang=ar dir=rtl>فلا تقاتل إلا من قاتل</span> ('do not fight except those who fight')",
+   "new": "<span lang=ar dir=rtl>لا تقاتلوا إلا من قاتلكم</span> ('do not fight anyone except those who fight you')"
+  },
+  {
+   "note": "ef-origin-defensive",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "'He says jurist deliberately' reads intent into al-Jaṣṣāṣ. On the same page he only notes that some hold these verses unabrogated and that leaving such enemies alone is allowed; he does not mention the exegetes or Mujāhid.",
+   "evidence": [
+    {
+     "text": "ومن الناس من يقول إن هذه الآيات غير منسوخة وجائز للمسلمين ترك قتال من لا يقاتلهم من الكفار ... ولا نعلم أحدا من الفقهاء يحظر قتال من اعتزل قتالنا",
+     "url": "https://shamela.ws/book/7370/1402"
+    }
+   ],
+   "old": "He says 'jurist' deliberately:",
+   "new": "His word is 'jurist':"
+  },
+  {
+   "note": "ef-origin-defensive",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Qāʿida quote runs across pp. 87 and 88 (الأول on p. 87, الثاني: قول الشافعي on p. 88), but the body links only p. 87.",
+   "evidence": [
+    {
+     "text": "الثاني: قول الشافعي (١)، وربما علل به بعض أصحاب أحمد",
+     "url": "https://shamela.ws/book/147669/81"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/147669/80\" target=\"_blank\" rel=\"noopener\">pp. 87–88</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/147669/80\" target=\"_blank\" rel=\"noopener\">pp. 87</a>–<a class=\"bk\" href=\"https://shamela.ws/book/147669/81\" target=\"_blank\" rel=\"noopener\">88</a>"
+  },
+  {
+   "note": "ef-origin-consensus",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "In al-Ashʿarī al-Aṣamm's denial is conditional: people could do without an imam if they stopped wronging each other. 'Needed at all' overstates it slightly.",
+   "evidence": [
+    {
+     "text": "فقال الناس كلهم إلا الأصم: لا بد من إمام. وقال الأصم: لو تكاف الناس عن التظالم لاستغنوا عن الإمام.",
+     "url": "https://shamela.ws/book/37614/460"
+    }
+   ],
+   "old": "is the one man who denies that an imam is needed at all.",
+   "new": "is the one man who denies that an imam is necessary: people could do without one, he says, if they stopped wronging each other."
+  },
+  {
+   "note": "asb-arabia-only",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "The note says the 'already fulfilled' reading starts with al-Shāfiʿī, but it has just cited al-Qurṭubī's first reading, from Ibn ʿAbbās and others, which also treats the promise as fulfilled (وقد أظهره). What starts with al-Shāfiʿī is the fulfilled-through-war reading.",
+   "evidence": [
+    {
+     "text": "أي بالحجة والبراهين. وقد أظهره على شرائع الدين حتى لا يخفى عليه شي منها، عن ابن عباس وغيره.",
+     "url": "https://shamela.ws/book/20855/3063"
+    }
+   ],
+   "old": "The 'already fulfilled' reading starts with al-Shāfiʿī, who says it was fulfilled through war",
+   "new": "The reading that it was already fulfilled through war starts with al-Shāfiʿī"
+  },
+  {
+   "note": "asb-arabia-only",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "Same point in the closing sentence: Ibn ʿAbbās (via al-Qurṭubī) is earlier than al-Shāfiʿī in calling the promise fulfilled; al-Shāfiʿī is the earliest found to call it fulfilled by conquest.",
+   "evidence": [
+    {
+     "text": "فقد أظهر الله عز وجل دينه ... على الأديان بأن أبان لكل من سمعه أنه الحق ... فقهر رسول الله ...",
+     "url": "https://shamela.ws/book/1655/1036"
+    }
+   ],
+   "old": "The earliest author to call the promise fulfilled, al-Shāfiʿī, means",
+   "new": "Al-Shāfiʿī, the earliest author found to call it fulfilled by conquest, means"
+  },
+  {
+   "note": "asb-60-8",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The quoted words ونسخ الله ذلك بعد بالأمر بقتالهم are on 23/323 (the sentence begins on 23/322); the link goes only to 23/322. The page also reads ونسخ, with the conjunction.",
+   "evidence": [
+    {
+     "text": "يخرجوهم من ديارهم؛ قال: ونسخ الله ذلك بعد بالأمر بقتالهم.",
+     "url": "https://shamela.ws/book/43/13562"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/43/13561\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 23/322</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/43/13561\" target=\"_blank\" rel=\"noopener\">al-Ṭabarī 23/322</a>–<a class=\"bk\" href=\"https://shamela.ws/book/43/13562\" target=\"_blank\" rel=\"noopener\">323</a>"
+  },
+  {
+   "note": "ef-origin-slavery",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Not quite word for word: the eulogy after رسول الله is dropped without an ellipsis (the page has خير رسول الله صلى الله عليه وسلم في الأسرى ...). The same silent omission occurs in ef-f-muthla (إنما سمل النبي ﷺ أعين أولئك, Muslim 1671) and asb-2-193-desist (فإن النبي - صلى الله عليه وسلم - قد صالح قريشا, al-Mughnī 9/198). Report only: fix by house rule.",
+   "evidence": [
+    {
+     "text": "قال ابن عباس رضي الله عنهما: «خير رسول الله صلى الله عليه وسلم في الأسرى بين الفداء والمن والقتل والاستعباد، يفعل ما شاء»",
+     "url": "https://shamela.ws/book/21713/1949"
+    },
+    {
+     "text": "إنما سمل النبي صلى الله عليه وسلم أعين أولئك، لأنهم سملوا أعين الرعاء.",
+     "url": "https://shamela.ws/book/1727/4300"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "asb-47-4-captives",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "al-Qudūrī's list goes on to a third option the quote stops before: وإن شاء تركهم أحرارا ذمة للمسلمين. The note's point (killing is allowed) still stands, and the same page bars ransom, which strengthens it.",
+   "evidence": [
+    {
+     "text": "وهو في الأسارى بالخيار: إن شاء قتلهم وإن شاء استرقهم وإن شاء تركهم أحرارا ذمة للمسلمين",
+     "url": "https://shamela.ws/book/124336/222"
+    }
+   ],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "sig-gomaa-kharijites-2013: both Al Jazeera pages were read, and all Arabic quotes and the Sinai rebuttal were confirmed. Not confirmed: the date of the recorded addresses, which the 'less than a year before he signed' claim needs. If they were given in August 2013, the gap to September 2014 is just over a year.",
+  "sig-hilali-inheritance-2018: the dar-alifta statement was confirmed (Council of Senior Scholars, 26 Nov 2018; 'العبث' appears twice and 'بخيالاتٍ جامحةٍ' once), but the fetch tool paraphrased the sentences, so the exact form «العبث بها» could not be confirmed word for word. arabi21 27 Nov 2018 has 'عبث بالشرع' and the Zari' and Hashim Islam quotes verbatim.",
+  "ef-origin-slavery: the archive.org link is to the item, not a page (text-only OpenITI item); the quote and the 1891/1892 dates were confirmed in its source.mARkdown."
+ ]
+}

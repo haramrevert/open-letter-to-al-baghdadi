@@ -1,0 +1,206 @@
+{
+ "slice": 2,
+ "notes_checked": 17,
+ "quotes_checked": 198,
+ "links_checked": 113,
+ "findings": [
+  {
+   "note": "aud-f9c-maliki-only",
+   "type": "school",
+   "severity": "error",
+   "problem": "The note says the Quraysh exception reported by Ibn Qudāma 'is the Mālikī relied-upon view', then cites al-Dardīr/al-Dasūqī, whose preferred (rājiḥ) view takes jizya even from a Qurashī; the Quraysh exclusion is Ibn Rushd's route, which al-Dasūqī sets against the rājiḥ. Al-Qurṭubī's report of Mālik (the letter's own source) also says 'تغلبيا أو قرشيا'.",
+   "evidence": [
+    {
+     "text": "قوله ولو قرشيا أي فتؤخذ الجزية منهم على الراجح قال المازري إنه ظاهر المذهب ... ولابن رشد طريقة أخرى لا تؤخذ منهم إجماعا",
+     "url": "https://shamela.ws/book/21604/751"
+    },
+    {
+     "text": "وكذلك مذهب مالك، فإنه رأى أن الجزية تؤخذ من جميع أجناس الشرك والجحد، عربيا أو عجميا، تغلبيا أو قرشيا، كائنا من كان، إلا المرتد",
+     "url": "https://shamela.ws/book/20855/3052"
+    }
+   ],
+   "old": "It also records that Mālik accepts it from all except the unbelievers of Quraysh. That is the Mālikī relied-upon view, not only Ibn Qudāma's report of it: Khalīl's <i>Mukhtaṣar</i>, with al-Dardīr's gloss 'even a Qurashī' (which al-Dasūqī calls the preferred view, against Ibn Rushd's route), gives jizya to",
+   "new": "It also records that Mālik is reported to accept it from all except the unbelievers of Quraysh. The Mālikī relied-upon view is wider than that report: Khalīl's <i>Mukhtaṣar</i>, with al-Dardīr's gloss 'even a Qurashī' (which al-Dasūqī calls the preferred view, <span lang=ar dir=rtl>على الراجح</span>, against Ibn Rushd's route that excludes Quraysh), gives jizya to"
+  },
+  {
+   "note": "aud-f9b-magians",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "Ibn Ḥajar does not answer Ibn ʿAbd al-Barr's 'general wording meant specifically: jizya only'; he backs it at once with Mālik's own words in Abū ʿAlī al-Ḥanafī's version ('قال مالك: في الجزية'). His 'لكن روى الشافعي' answers a different inference, that the hadith shows the Magians are not a People of a Book.",
+   "evidence": [
+    {
+     "text": "قال أبو عمر: هذا من الكلام العام الذي أريد به الخاص، لأن المراد سنة أهل الكتاب في أخذ الجزية فقط. قلت: وقع في آخر رواية أبي علي الحنفي قال مالك في الجزية: واستدل بقوله سنة أهل الكتاب على أنهم ليسوا أهل كتاب لكن روى الشافعي، وعبد الرزاق وغيرهما بإسناد حسن عن علي كان المجوس أهل كتاب يقرءونه",
+     "url": "https://shamela.ws/book/1673/3455"
+    }
+   ],
+   "old": "Ibn Ḥajar himself does not hold this; he answers it at once («<span lang=ar dir=rtl>لكن روى الشافعي ...</span>»).",
+   "new": "Ibn Ḥajar backs that restriction at once with Mālik's own words in Abū ʿAlī al-Ḥanafī's version, «<span lang=ar dir=rtl>قال مالك في الجزية</span>» ('Mālik said: in the jizya'); what he answers («<span lang=ar dir=rtl>لكن روى الشافعي ...</span>») is the further inference that the hadith proves the Magians were never a People of a Book."
+  },
+  {
+   "note": "aud-f9b-magians",
+   "type": "ijma",
+   "severity": "minor",
+   "problem": "Ibn Qudāma's 'قول عامة العلماء' on the Magians' meat and women is followed on the same page by 'إلا أبا ثور'; Ibn Kathīr 3/36 also records 'خلافا لأبي ثور', and Ibn Ḥajar (Fatḥ 6/262) quotes Ibn al-Mundhir that the ban is not agreed. The named dissent is dropped.",
+   "evidence": [
+    {
+     "text": "وهو قول عامة العلماء، إلا أبا ثور، فإنه أباح ذلك",
+     "url": "https://shamela.ws/book/8463/2941"
+    },
+    {
+     "text": "وقال ابن المنذر: ليس تحريم نسائهم وذبائحهم متفقا عليه، ولكن الأكثر من أهل العلم عليه",
+     "url": "https://shamela.ws/book/1673/3456"
+    }
+   ],
+   "old": "('the view of nearly all the scholars'), ",
+   "new": "('the view of nearly all the scholars'), «<span lang=ar dir=rtl>إلا أبا ثور</span>» ('except Abū Thawr'), "
+  },
+  {
+   "note": "aud-f5-quietism-accurate",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "The note says the lexicon 'states the same position' as Ibn al-Athīr's gloss on naṣīḥa, but Lisān goes on at once to object to that gloss: restricting obedience to 'what is right' while forbidding rising against unjust rulers without restriction would oblige obedience in what is not right. The quote stops before the lexicon's own dissent.",
+   "evidence": [
+    {
+     "text": "وفي شرح هذا الحديث نظر وذلك في قوله نصيحة الأئمة أن يطيعهم في الحق ولا يرى الخروج عليهم إذا جاروا، فأي فائدة في تقييد لفظه بقوله يطيعهم في الحق مع إطلاق قوله ولا يرى الخروج عليهم إذا جاروا؟ وإذا منعه الخروج إذا جاروا لزم أن يطيعهم في غير الحق",
+     "url": "https://shamela.ws/book/1687/1420"
+    }
+   ],
+   "old": "; see {{note:cmp-intro-nasiha}}), a later voice of the same majority.</p>",
+   "new": "; see {{note:cmp-intro-nasiha}}), a later voice of the same majority. The lexicon objects to that gloss in the next lines: <span lang=ar dir=rtl>وفي شرح هذا الحديث نظر ... فأي فائدة في تقييد لفظه بقوله يطيعهم في الحق مع إطلاق قوله ولا يرى الخروج عليهم إذا جاروا؟ وإذا منعه الخروج إذا جاروا لزم أن يطيعهم في غير الحق</span> ('there is a problem in this explanation ... what use is it to restrict obedience to what is right while leaving \"not rising against them when they are unjust\" without restriction? If he is barred from rising when they are unjust, it follows that he must obey them in what is not right').</p>"
+  },
+  {
+   "note": "aud-f4-slips-accurate",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "The note says the same page counts deliberate speech kufr 'whatever the speaker intended'. That is Ibn Nujaym's summary, but the page first reports from al-Jāmiʿ al-aṣghar that some Ḥanafīs held deliberate words of kufr without belief are not kufr, because kufr lies in the heart; the author there calls the other view 'sound in my view'. The internal Ḥanafī dissent, which is the letter's own position, is hidden.",
+   "evidence": [
+    {
+     "text": "وفي الجامع الأصغر إذا أطلق الرجل كلمة الكفر عمدا لكنه لم يعتقد الكفر قال بعض أصحابنا لا يكفر لأن الكفر يتعلق بالضمير ولم يعقد الضمير على الكفر وقال بعضهم يكفر وهو الصحيح عندي لأنه استخف بدينه",
+     "url": "https://shamela.ws/book/12227/1706"
+    }
+   ],
+   "old": "Deliberate and joking speech is another matter: the same page counts it kufr whatever the speaker intended",
+   "new": "Deliberate and joking speech is another matter: Ibn Nujaym's summary on the same page counts it kufr whatever the speaker intended, though he first reports from <i>al-Jāmiʿ al-aṣghar</i> that some Ḥanafīs held deliberate words without belief are not kufr, <span lang=ar dir=rtl>قال بعض أصحابنا لا يكفر لأن الكفر يتعلق بالضمير</span> ('some of our companions said he does not become a kāfir, because kufr lies in the heart'), against <span lang=ar dir=rtl>وقال بعضهم يكفر وهو الصحيح عندي</span> ('others said he does, and that is sound in my view')"
+  },
+  {
+   "note": "aud-f4-group-takfir",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "The letter's Arabic is narrower than its English: 'كما لا يجوز التكفير بالجملة لأناس معينين' (wholesale takfīr of specified people), followed by 'takfīr is for the person according to his own deed and intention'. ʿIyāḍ's takfīr is of a doctrine and those who hold it, which is consistent with judging each by his own belief. It refutes the English absolute, not the letter's underlying principle; under the owner's rule (group takfīr is looser than takfīr al-muʿayyan) the note should say so.",
+   "evidence": [
+    {
+     "text": "كما لا يجوز التكفير بالجملة لأناس معينين فالتكفير هو للشخص حسب عمله هو ونيته (letter, Arabic text, /mnt/project-files/annotated-letter/source/ar/)",
+     "url": "https://shamela.ws/book/23645/1338"
+    }
+   ],
+   "old": "So the classical texts do pass group takfīr where a group's defining doctrine is kufr in their view.</p>",
+   "new": "So the classical texts do pass group takfīr where a group's defining doctrine is kufr in their view. The letter's Arabic is narrower than its English, <span lang=ar dir=rtl>كما لا يجوز التكفير بالجملة لأناس معينين</span> ('nor is wholesale takfīr of specified people permitted'), and ʿIyāḍ's ruling falls on a doctrine and whoever holds it, so it refutes the English absolute rather than the letter's rule that each is judged by his own deed.</p>"
+  },
+  {
+   "note": "aud-f4-group-takfir",
+   "type": "link",
+   "severity": "minor",
+   "problem": "'On the same page' follows the 2/609 citation, but the quoted 'ولهذا نكفر من لم يكفر...' is on 2/610, after the consensus sentence.",
+   "evidence": [
+    {
+     "text": "وَلِهَذَا نكفر من لم يكفر مَنْ دَانَ بِغَيْرِ مِلَّةِ الْمُسْلِمِينَ مِنَ الْمِلَلِ (2/610, not on 2/609)",
+     "url": "https://shamela.ws/book/23645/1338"
+    }
+   ],
+   "old": "philosophers and extreme Sufis who hold prophethood can be acquired. On the same page: ",
+   "new": "philosophers and extreme Sufis who hold prophethood can be acquired. After the consensus claim (<a class=\"bk\" href=\"https://shamela.ws/book/23645/1338\" target=\"_blank\" rel=\"noopener\">2/610</a>): "
+  },
+  {
+   "note": "aud-f5-kufr-bawah",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The 'second' reading on Fatḥ 13/8 (kufr for contesting the rule itself, maʿṣiya for the rest) is Ibn Ḥajar's own (والذي يظهر), not merely one he reports.",
+   "evidence": [
+    {
+     "text": "والذي يظهر حمل رواية الكفر على ما إذا كانت المنازعة في الولاية فلا ينازعه بما يقدح في الولاية إلا إذا ارتكب الكفر",
+     "url": "https://shamela.ws/book/1673/7439"
+    }
+   ],
+   "old": "Ibn Ḥajar reports that reading and a second that keeps kufr for contesting the rule itself",
+   "new": "Ibn Ḥajar reports that reading and then gives his own (<span lang=ar dir=rtl>والذي يظهر</span>, 'what appears correct'), which keeps kufr for contesting the rule itself"
+  },
+  {
+   "note": "aud-f9a-tabari-relocated",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The Arabic is not word for word: al-Ṭabarī has 'همُّوا بما هموا به من بسط أيديهم إليك', not 'ببسط'. Meaning unchanged.",
+   "evidence": [
+    {
+     "text": "اعف، يا محمد، عن هؤلاء اليهود الذين همُّوا بما هموا به من بسط أيديهم إليك وإلى أصحابك بالقتل",
+     "url": "https://shamela.ws/book/43/5400"
+    }
+   ],
+   "old": "<span lang=ar dir=rtl>همّوا ... ببسط أيديهم إليك</span> ('intended ... to stretch out their hands against you'",
+   "new": "<span lang=ar dir=rtl>همُّوا بما هموا به من بسط أيديهم إليك</span> ('intended what they intended: stretching out their hands against you'"
+  },
+  {
+   "note": "aud-f8-hisba",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Lisān's wording is 'وعَهِدَ الشيءَ عَهْداً: عرَفه'; the note's Arabic drops 'عهدا' inside the quotation marks.",
+   "evidence": [
+    {
+     "text": "وعَهِدَ الشيءَ عَهْداً: عرَفه",
+     "url": "https://shamela.ws/book/1687/1755"
+    }
+   ],
+   "old": "<span lang=ar dir=rtl>عهد الشيء: عرفه</span>",
+   "new": "<span lang=ar dir=rtl>وعهد الشيء عهدا: عرفه</span>"
+  },
+  {
+   "note": "aud-f9c-maliki-only",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Al-Qurṭubī qualifies the Ibn al-Qāsim report the note cites: it is in Ibn al-Jallāb's Tafrīʿ and is 'an inference, not a text'.",
+   "evidence": [
+    {
+     "text": "ويوجد لابن القاسم: أن الجزية تؤخذ منهم، كما يقول مالك. وذلك في التفريع لابن الجلاب وهو احتمال لا نص",
+     "url": "https://shamela.ws/book/20855/3052"
+    }
+   ],
+   "old": "so Ibn al-Qāsim is also reported with Mālik's wider view.",
+   "new": "so Ibn al-Qāsim is also reported with Mālik's wider view, though al-Qurṭubī adds that this is in Ibn al-Jallāb's <i>Tafrīʿ</i> and is <span lang=ar dir=rtl>احتمال لا نص</span> ('an inference, not an explicit text')."
+  },
+  {
+   "note": "aud-f5-national-security",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The link for 'the classical works under that title set out the ruler's duties under the Sharia' goes to a mid-chapter page of the ḥisba chapter (p. 354), which does not show that. Al-Māwardī's list of the caliph's ten duties is on p. 40.",
+   "evidence": [
+    {
+     "text": "مهام الخليفة ومسئولياته والذي يلزمه من الأمور العامة عشرة أشياء أحدها حفظ الدين على أصوله المستقرة",
+     "url": "https://shamela.ws/book/22881/35"
+    }
+   ],
+   "old": "(<a class=\"bk\" href=\"https://shamela.ws/book/22881/351\" target=\"_blank\" rel=\"noopener\">al-Māwardī, chapter on ḥisba</a>)",
+   "new": "(<a class=\"bk\" href=\"https://shamela.ws/book/22881/35\" target=\"_blank\" rel=\"noopener\">al-Māwardī, <i>al-Aḥkām al-sulṭāniyya</i> p. 40, the caliph's ten duties</a>)"
+  },
+  {
+   "note": "aud-f9b-magians",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The IslamQA link in the body lacks the page's link style (class=\"bk\", target, rel).",
+   "evidence": [
+    {
+     "text": "style check",
+     "url": "https://islamqa.info/ar/answers/203158"
+    }
+   ],
+   "old": "(<a href=\"https://islamqa.info/ar/answers/203158\">IslamQA no. 203158 (25 Oct 2013)</a>)",
+   "new": "(<a class=\"bk\" href=\"https://islamqa.info/ar/answers/203158\" target=\"_blank\" rel=\"noopener\">IslamQA no. 203158 (25 Oct 2013)</a>)"
+  }
+ ],
+ "unchecked": [
+  "aud-f9b-magians: IslamQA no. 203158 (islamqa.info blocked by the session proxy); the quoted Arabic and the date were not verified.",
+  "aud-f5-quietism-accurate: Wikipedia (Muhammad al-Yaqoubi), The Majalla interview of 13 Aug 2013 and Carnegie 25 May 2013 not reachable (wikipedia blocked; no links for the other two); the al-Yaqoubi/al-Buti paragraph is unverified.",
+  "aud-f5-quietism-accurate: Faḍl Murād quote verified word for word in the archive.org OCR (fiqh_alasr_djvu.txt); the printed page 203 could only be inferred from the running header '201' two pages earlier, not confirmed from a page image.",
+  "aud-f10-no-scholar: Bayındır lecture page (kurandersi.com blocked); the 11 Oct 2014 date and content are unverified.",
+  "aud-p18-qiblah: OpenITI Qudsī-edition pagination claim (letter's 1/106 = chapter heading) not checked.",
+  "aud-f9a-tabari-relocated: the negative claim that the passage is not used for 9:29 in Majallat al-Manār (full-text search) was not re-run; Tafsīr al-Manār 10/151 and 10/255 checked."
+ ]
+}

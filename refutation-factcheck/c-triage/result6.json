@@ -1,0 +1,846 @@
+[
+ {
+  "id": "C-360",
+  "v": "revise",
+  "why": "Verified: the definition is Ibn al-Athir's inside Lisan 2/67, with the reason, and Abu 'Ubayd's 'did not wait for the common people' is on the same page. Per M-0221.r1 the gloss must not soften 'Umar's judgement, so Ibn al-Athir's own line that such a pledge was apt to stir up evil should come with it.",
+  "fix": "Ibn al-Athīr, quoted in Lisān al-ʿArab 2/67 on this very report: أراد بالفلتة الفجأة، ومثل هذه البيعة جديرة بأن تكون مهيجة للشر والفتنة، فعصم الله تعالى من ذلك ووقى ... والفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر ('by falta he meant something sudden; such a pledge is apt to stir up evil and strife, and God protected from that ... a falta is anything done without reflection; it was hastened only for fear the matter would spread'). Abū ʿUbayd, on the same page, says it was sudden لأنها لم ينتظر بها العوام ('because they did not wait for the common people').",
+  "evidence": [
+   {
+    "text": "Lisan 2/67, Ibn al-Athir and Abu 'Ubayd on falta",
+    "url": "https://shamela.ws/book/1687/871"
+   }
+  ]
+ },
+ {
+  "id": "C-361",
+  "v": "revise",
+  "why": "Verified on al-Bukhari 6830 (al-Bugha 6/2503-2507): the Ansar opposed (خالفونا), then pledged; 'Ali and al-Zubayr stayed away (خالف عنا). But 'proposed a leader of their own' softens 'opposed', and the same report has shouting and Sa'd b. 'Ubada trampled. Keep the opposition in 'Umar's own word.",
+  "fix": "the first caliph was appointed in a hurried meeting: the Anṣār first opposed them (الأنصار خالفونا) and proposed a leader of their own, the pledge was taken amid shouting with Saʿd b. ʿUbāda trampled, and ʿAlī and al-Zubayr stayed away (وخالف عنا علي والزبير); the Anṣār pledged only at the end (al-Bukhārī 6830).",
+  "evidence": [
+   {
+    "text": "al-Bukhari 6830, al-Bugha 6/2503-2507",
+    "url": "https://shamela.ws/book/735/10283"
+   }
+  ]
+ },
+ {
+  "id": "C-362",
+  "v": "ok",
+  "why": "Verified: the mid-sermon rule reads فلا يبايع هو ولا الذي تابعه and the closing one فلا يتابع هو ولا الذي بايعه, which is the letter's wording; Ibn Hajar prefers the ta' reading (Fath 12/150). The current note's 'factual error' is real.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Bukhari 6830, both forms of the rule",
+    "url": "https://shamela.ws/book/735/10283"
+   },
+   {
+    "text": "Fath al-Bari 12/150: وجاء بالمثناة وهو أولى",
+    "url": "https://shamela.ws/book/1673/7137"
+   }
+  ]
+ },
+ {
+  "id": "C-363",
+  "v": "ok",
+  "why": "Severity 1 translation tweak; the Arabic (ظهرت ... لأئمة الموصل) was checked against the page text. The point that the Arabic does not say they were killed stands.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-364",
+  "v": "ok",
+  "why": "Verified on al-Khilafa p. 44-45: the quoted rule is Ibn al-Humam following al-Ghazali, and Rida's own reading is that rule by conquest is like carrion in necessity and must always be removed when possible. This fits the owner's line that removal is a separate question (C-351.r1).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Rida, al-Khilafa p. 45: كأكل الميتة ... يجب السعي دائما لإزالتها",
+    "url": "https://shamela.ws/book/9682/39"
+   },
+   {
+    "text": "al-Khilafa p. 44, Ibn al-Humam tab'an lil-Ghazali",
+    "url": "https://shamela.ws/book/9682/38"
+   }
+  ]
+ },
+ {
+  "id": "C-365",
+  "v": "ok",
+  "why": "Verified: al-Mawsu'a 2/48 gives the plain sense 'agreement'. The note keeps its charge (no classical caliphate met this condition; al-Mawardi rejects a milder form); only 'redefines' becomes 'borrows the weight'. The basis line ('shows the term redefined') must follow. Label al-Mawsu'a as modern where cited.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mawsu'a al-fiqhiyya 2/48 (modern)",
+    "url": "https://shamela.ws/book/11430/650"
+   }
+  ]
+ },
+ {
+  "id": "C-366",
+  "v": "revise",
+  "why": "Read al-Jurjani's entry: he gives the usul definition, but also a second sense that the note should not hide. Qal'aji and al-Kafawi were not read; drop them rather than cite unread.",
+  "fix": "Al-Jurjānī: الإجماع: في اللغة العزم والاتفاق، وفي الاصطلاح: اتفاق المجتهدين في أمة محمد في عصر على أمر ديني ('in language, resolve and agreement; technically, the agreement of the mujtahids of Mohammed's community in one age on a religious matter'); he also lists الإجماع: العزم التام على أمر من جماعة أهل الحل والعقد ('the firm resolve on a matter by the body of those who bind and loose'), al-Taʿrīfāt p. 10 (shamela.ws/book/7312/5). Neither sense covers states or the general public. Delete Qalʿajī and al-Kafawī unless their entries are read and linked (Qalʿajī labelled modern).",
+  "evidence": [
+   {
+    "text": "al-Jurjani, al-Ta'rifat p. 10, al-ijma'",
+    "url": "https://shamela.ws/book/7312/5"
+   }
+  ]
+ },
+ {
+  "id": "C-367",
+  "v": "revise",
+  "why": "Verified al-Asrar pp. 181-182: an unnamed critic (بعضهم) answered al-Manufi, and al-Qari ends against al-Manufi's reasoning (a sign need only hold mostly). 'Al-Qari answers him' misnames the speaker. The lexical point must follow the owner's ruling: watan is one's birthplace, and can mean where one lived; Lisan 13/451 gives the dwelling where one stays.",
+  "fix": "Verdict s23: Q 4:66 was used by al-Manūfī against the 'love of homeland' saying (al-Qārī reports a reply to him and ends against his reasoning), in classical Arabic waṭan is one's home, the place one was born or lives (Lisān al-ʿArab 13/451: المنزل تقيم به), not a nation-state, and Ibn Ḥajar's 'homeland' is Medina, the city of emigration. Note cmp-s23-watan: Al-Manūfī rejects even al-Sakhāwī's 'its meaning is sound', though al-Qārī records a reply to him and concludes that a sign of faith need only be found mostly in believers (see the note on Q 4:66).",
+  "evidence": [
+   {
+    "text": "al-Asrar al-marfu'a p. 181: وتعقبه بعضهم",
+    "url": "https://shamela.ws/book/6056/181"
+   },
+   {
+    "text": "al-Asrar p. 182: ثم التحقيق",
+    "url": "https://shamela.ws/book/6056/182"
+   },
+   {
+    "text": "Lisan 13/451, watan",
+    "url": "https://shamela.ws/book/1687/7012"
+   }
+  ]
+ },
+ {
+  "id": "C-368",
+  "v": "revise",
+  "why": "Yusri 2/1119 verified: he allows naturalisation only in pressing need that stands in for necessity. But the fix must follow the owner's ruling (C-374.r2): citizenship is allowed in need only without a real pledge of allegiance to the state, and Yusri himself reports prohibition as the view of most contemporary jurists. Saying only 'others allow it' would weaken the limit.",
+  "fix": "Classical sources set a firm limit on fighting Muslims alongside non-Muslims. On citizenship of a non-Muslim state, the Saudi Permanent Committee forbids it and Yusrī reports prohibition as the view of most contemporary jurists; those who allow it (Yusrī among them) allow it only in pressing need, and then without any real allegiance to that state (see the oath fatwa, C-374.r2). Either way the letter's unqualified 'belonging' has no backing.",
+  "evidence": [
+   {
+    "text": "Yusri, Fiqh al-nawazil 2/1119: ويباح عند الحاجة الماسة",
+    "url": "https://shamela.ws/book/17800/1108"
+   }
+  ]
+ },
+ {
+  "id": "C-369",
+  "v": "ok",
+  "why": "Verified: Ibn Baz's booklet prints the ten nullifiers with a footnote crediting them to Muhammad ibn 'Abd al-Wahhab (p. 36), the eighth on p. 38. Consistent with C-374.r1's 'Najdi eighth nullifier'.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-'Aqida al-sahiha p. 36 fn: ذكرها الشيخ الإمام محمد بن عبد الوهاب",
+    "url": "https://shamela.ws/book/311/35"
+   },
+   {
+    "text": "p. 38, the eighth nullifier",
+    "url": "https://shamela.ws/book/311/37"
+   }
+  ]
+ },
+ {
+  "id": "C-370",
+  "v": "revise",
+  "why": "Verified al-Awsat 6/416: the passage is on Muslim captives; Malik: لا ينبغي لهم ذلك ... لا ينبغي لمسلم أن يهريق دمه إلا في حق; al-Awza'i allows it if release is promised; al-Shafi'i reports both views; Ahmad allows it if release is promised. But the Hanafi line (أصحاب الرأي) is about Muslims under safe-conduct (المستأمنين), not captives, as C-374.r1 already states. Keep Malik's 'should not' strong (rule 10), as C-374.r1 has it.",
+  "fix": "Even fighting non-Muslims in a non-Muslim army was restricted. Of Muslim captives asked to fight another enemy, Mālik said لا ينبغي لهم ذلك ... لا ينبغي لمسلم أن يهريق دمه إلا في حق ('they should not ... no Muslim should shed his blood except for a right'); al-Awzāʿī and Aḥmad allowed it only on a promise of release, and al-Shāfiʿī reports both views. Of Muslims living among them under safe-conduct, the Ḥanafīs said they should not fight with them unless they fear for their own lives (Ibn al-Mundhir, al-Awsaṭ 6/416).",
+  "evidence": [
+   {
+    "text": "al-Awsat 6/416",
+    "url": "https://shamela.ws/book/1568/2811"
+   }
+  ]
+ },
+ {
+  "id": "C-371",
+  "v": "ok",
+  "why": "Verified Kashf al-khafa' 1/399: al-Qari's readings include Mecca and return to God, and he ends with ثم التحقيق ... بل يكفي غالبا. Matches C-374.r1, which already quotes that conclusion; 'none of his readings is love of a state' keeps the point.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Kashf al-khafa' 1/399",
+    "url": "https://shamela.ws/book/9576/416"
+   }
+  ]
+ },
+ {
+  "id": "C-372",
+  "v": "revise",
+  "why": "The lexical point is right and Lisan 13/451 is verified, but the gloss must follow the owner's ruling (watan = birthplace, can mean where one lived), and 'a sense the word acquired only in modern Arabic' is unsourced: say only what the lexicons show.",
+  "fix": "In the classical lexicon waṭan is one's home: الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله ('the dwelling where you stay, a man's abode and place'), Lisān al-ʿArab 13/451; the same entry uses it for the folds of sheep and cattle. It is the place one was born or lives (the fiqh works' وطن أصلي, 'home of origin', and وطن إقامة). In fiqh it is mainly a term of the travel rules. ... No dictionary read links the word to a state: classical waṭan is a person's home or town. The letter reads the saying as love of, and belonging to, a modern country, a sense the classical lexicons do not give.",
+  "evidence": [
+   {
+    "text": "Lisan 13/451, watan",
+    "url": "https://shamela.ws/book/1687/7012"
+   }
+  ]
+ },
+ {
+  "id": "C-373",
+  "v": "ok",
+  "why": "Verified: Shakir ed. 5/723 has هذا حديث حسن صحيح غريب من هذا الوجه; in Jami' al-usul 9/292 the حسن غريب wording is in the editor's (Ayman Salih Sha'ban) takhrij.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 3926, ed. Shakir 5/723",
+    "url": "https://shamela.ws/book/1435/6427"
+   },
+   {
+    "text": "Jami' al-usul 9/292, editor's note",
+    "url": "https://shamela.ws/book/25800/7128"
+   }
+  ]
+ },
+ {
+  "id": "C-375",
+  "v": "ok",
+  "why": "Lisan 13/451 verified; 'the dwelling where you reside' fits the owner's ruling that watan can mean where one lived, and Medina was where Mohammed lived.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 13/451",
+    "url": "https://shamela.ws/book/1687/7012"
+   },
+   {
+    "text": "Fath al-Bari 3/621",
+    "url": "https://shamela.ws/book/1673/2288"
+   }
+  ]
+ },
+ {
+  "id": "C-376",
+  "v": "ok",
+  "why": "Verified al-Mughni 9/294: 'the generality of the people of knowledge' is attached to 'the ruling of emigration remains'; the hadith is read as 'no emigration from a land once conquered', Mecca and every such land; the duty falls on whoever can leave and cannot practise openly. Stated as Ibn Qudama's report, per rule 1.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mughni 9/294",
+    "url": "https://shamela.ws/book/8463/4208"
+   }
+  ]
+ },
+ {
+  "id": "C-378",
+  "v": "revise",
+  "why": "Verified Fath 6/39 (Ibn Hajar's own line, his rejection of al-Tibi, and Ibn al-'Arabi's لمن خاف على نفسه). But on al-Mawsu'a 42/185 the باقية مفروضة line is given as the Malikis' division of travel, not quoted by name from Ibn al-'Arabi (he is named only for the next point); it sits on page 27789.",
+  "fix": "Add after the Ibn Qudāma paragraph: 'The commentator on the letter's own hadith says the same. Ibn Ḥajar, Fatḥ al-Bārī 6/39: وهذه الهجرة باقية الحكم في حق من أسلم في دار الكفر وقدر على الخروج منها ('this emigration keeps its ruling for whoever becomes Muslim in the abode of unbelief and is able to leave it'), and he rejects al-Ṭībī's view that flight from the unbelievers has ended. He also quotes the Mālikī Ibn al-ʿArabī: it continued after Mohammed لمن خاف على نفسه ('for whoever fears for himself'). In the Mālikī division of travel, as al-Mawsūʿa al-fiqhiyya (a modern encyclopedia) gives it, emigration from the abode of war باقية مفروضة إلى يوم القيامة، فإن بقي في دار الحرب عصى ('remains obligatory until the Day of Resurrection; if he stays in the abode of war he sins'), 42/185 (shamela.ws/book/11430/27789).'",
+  "evidence": [
+   {
+    "text": "Fath al-Bari 6/39",
+    "url": "https://shamela.ws/book/1673/3233"
+   },
+   {
+    "text": "al-Mawsu'a 42/185, Maliki division",
+    "url": "https://shamela.ws/book/11430/27789"
+   }
+  ]
+ },
+ {
+  "id": "C-379",
+  "v": "ok",
+  "why": "Verified al-Mawsu'a 42/184: القول الثاني: للحنفية والخطابي والقاضي من الحنابلة ... ليست واجبة، بل هي مندوبة مستحبة. Label the Mawsu'a as modern.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mawsu'a 42/184",
+    "url": "https://shamela.ws/book/11430/27787"
+   }
+  ]
+ },
+ {
+  "id": "C-380",
+  "v": "revise",
+  "why": "Right that the Malikis are as strict on residence (staying is a sin, باقية مفروضة). But Ibn Hazm goes further in two places on the same pages: joining the abode of war to fight Muslims is apostasy (12/125), and staying there for worldly gain while able to leave is 'not far from unbelief' (12/126, quoted in the note itself). The fix names only the first.",
+  "fix": "The Ẓāhirī Ibn Ḥazm goes further than the manuals in grading: joining the abode of war to fight Muslims is apostasy, and staying there for worldly gain while able to leave is 'not far from unbelief',",
+  "evidence": [
+   {
+    "text": "al-Muhalla 12/125",
+    "url": "https://shamela.ws/book/767/5036"
+   },
+   {
+    "text": "al-Mawsu'a 42/185 (Maliki: فإن بقي في دار الحرب عصى)",
+    "url": "https://shamela.ws/book/11430/27789"
+   }
+  ]
+ },
+ {
+  "id": "C-381",
+  "v": "ok",
+  "why": "Consistent with the note's own 'the Hanafi reading' and with al-Mawsu'a 42/184 (Hanafis, al-Khattabi, al-Qadi); al-Kafawi's distinct point is denying that Q 4:97 proves a duty even where one cannot practise.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mawsu'a 42/184",
+    "url": "https://shamela.ws/book/11430/27787"
+   }
+  ]
+ },
+ {
+  "id": "C-382",
+  "v": "ok",
+  "why": "Verified al-Razi 18/412: القول الأول: قال ابن عباس: وللرحمة خلقهم، وهذا اختيار جمهور المعتزلة; the third reading is his choice (وهو المختار). The gender argument is inside the Mu'tazila's case. The new wording is accurate and still makes the point against the letter.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Mafatih al-ghayb 18/412",
+    "url": "https://shamela.ws/book/23635/3137"
+   }
+  ]
+ },
+ {
+  "id": "C-383",
+  "v": "revise",
+  "why": "Verified: al-Dhahabi's own verdict (Siyar 9/27) and Nu'aym's chapter في خروج بني العباس (al-Fitan no. 573). The re-framing is fairer and keeps the charge. One figure: the 'Abbasid revolt (AH 132/750 CE) to 2014 is more than twelve centuries.",
+  "fix": "As proposed, with 'an event more than twelve centuries later' in place of 'an event twelve centuries later'.",
+  "evidence": [
+   {
+    "text": "Siyar 9/27: لا يجوز لأحد أن يحتج به",
+    "url": "https://shamela.ws/book/22669/4868"
+   },
+   {
+    "text": "Nu'aym, al-Fitan no. 573, في خروج بني العباس",
+    "url": "https://shamela.ws/book/13047/575"
+   }
+  ]
+ },
+ {
+  "id": "C-384",
+  "v": "ok",
+  "why": "Verified chain at al-Fitan no. 573 (al-Walid and Rishdin, from Ibn Lahi'a, from Abu Qabil, from Abu Ruman, from 'Ali); Ibn Hajar's grades: Ibn Lahi'a صدوق، خلط بعد احتراق كتبه; Rishdin ضعيف.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Fitan no. 573",
+    "url": "https://shamela.ws/book/13047/575"
+   },
+   {
+    "text": "Ibn Lahi'a, narrator page",
+    "url": "https://shamela.ws/narrator/3868"
+   },
+   {
+    "text": "Rishdin b. Sa'd, narrator page",
+    "url": "https://shamela.ws/narrator/2001"
+   }
+  ]
+ },
+ {
+  "id": "C-385",
+  "v": "ok",
+  "why": "Verified: on Siyar 9/26 the line is Ibn 'Adi quoting al-Dawlabi (وقال ابن حماد -يعني: الدولابي) reporting al-Nasa'i; al-Dhahabi's own قلت on 9/27 is stronger and names Kitab al-Fitan.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Siyar 9/26",
+    "url": "https://shamela.ws/book/22669/4867"
+   },
+   {
+    "text": "Siyar 9/27",
+    "url": "https://shamela.ws/book/22669/4868"
+   }
+  ]
+ },
+ {
+  "id": "C-386",
+  "v": "ok",
+  "why": "Verified Tahdhib 10/460 (al-'Ijli), 10/461 (Abu Dawud), 10/462 (Maslama b. Qasim after Ibn Hajar's قلت: أحاديث منكرة في الملاحم انفرد بها); Taqrib: صدوق يخطئ كثيرا.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Tahdhib 10/460",
+    "url": "https://shamela.ws/book/3310/4750"
+   },
+   {
+    "text": "Tahdhib 10/461",
+    "url": "https://shamela.ws/book/3310/4751"
+   },
+   {
+    "text": "Tahdhib 10/462",
+    "url": "https://shamela.ws/book/3310/4752"
+   },
+   {
+    "text": "Nu'aym, Taqrib grade",
+    "url": "https://shamela.ws/narrator/6581"
+   }
+  ]
+ },
+ {
+  "id": "C-387",
+  "v": "ok",
+  "why": "Same change as K-10.r1, which the owner chose on 20 Dec (unrank Bakkay Marzouq: 114 identified, 41 in 0-2, 12 unidentified, keep 'Among the 41'). Apply once with K-10.r1.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-388",
+  "v": "ok",
+  "why": "Verified al-Majmu' 1/43 (al-Nawawi's own words, summarising al-Saymari, al-Khatib and Ibn al-Salah). The added sentence keeps the charge against the signatories: the letter's bar is ijtihad of any grade, and they show not even the affiliated grade. Present al-Nawawi as his statement, not as a rule.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Majmu' 1/43",
+    "url": "https://shamela.ws/book/2186/42"
+   }
+  ]
+ },
+ {
+  "id": "C-389",
+  "v": "ok",
+  "why": "Agent 2 read Al Jazeera 10 and 13 Oct 2013 (02-sources-F1, I4606/I4776): Gomaa addressed police and army officers, denied a killing fatwa and said he meant armed groups in Sinai; al-Raysuni rejected that. Giving his own account is the context the page demands of the letter. Before editing, also fix or drop 'less than a year before he signed' in note 172 unless the address date is shown to be after 19 Sep 2013.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-390",
+  "v": "ok",
+  "why": "Agent 2's reading of arabi21 (25 Nov 2018) and arabicpost (26 Nov 2018) shows the 'juristically correct' words are the reporter's paraphrase; his quoted words are مسألة حقوق، وليست واجبات. Quotation marks must not put a paraphrase in his mouth (rule 9).",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-391",
+  "v": "revise",
+  "why": "Verified Rawda 10/46 and Abu Ya'la p. 20. The fix overreaches: لينتظم شمل المسلمين is the purpose given, not a stated condition, and Abu Ya'la's line is a tentative reading (ويمكن أن يحمل). It must also agree with the project's assessment of the owner's paper: by conquest al-Baghdadi was at most a ruler over the territory he held, while he held it, never a universal caliph; al-Shawkani gives the regional-ruler rule.",
+  "fix": "None of these texts names a territory. Al-Nawawī's conqueror is one who قهر الناس بشوكته وجنوده ('subdued the people by his power and troops'), and the reason given for his imamate is لينتظم شمل المسلمين ('so that the Muslims are held together'), Rawḍa 10/46 (shamela.ws/book/499/3975). Abū Yaʿlā tentatively (ويمكن أن يحمل) reads Aḥmad's ʿAbdūs report as applying when النفوس قد سكنت إليهم وكلمتهم عليه أجمع ('people have settled on them and are united on him') and turning away from them would bring bloodshed, al-Aḥkām al-sulṭāniyya p. 20 (shamela.ws/book/22877/3). Al-Shawkānī, once Islam spread, gives each ruler authority only in the region where his command runs, al-Sayl al-jarrār p. 941 (shamela.ws/book/7342/1027). On these books conquest gives a ruler authority over the people he actually subdues, while he holds them. Al-Baghdadi never held most Muslims, nor united them; his control was partial from the start and collapsed in 2017-19, so these books give him at most a ruler's standing over the territory he held, never a caliphate over all Muslims.",
+  "evidence": [
+   {
+    "text": "Rawda 10/46",
+    "url": "https://shamela.ws/book/499/3975"
+   },
+   {
+    "text": "Abu Ya'la, al-Ahkam al-sultaniyya p. 20",
+    "url": "https://shamela.ws/book/22877/3"
+   },
+   {
+    "text": "al-Shawkani, al-Sayl al-jarrar p. 941",
+    "url": "https://shamela.ws/book/7342/1027"
+   }
+  ]
+ },
+ {
+  "id": "C-392",
+  "v": "ok",
+  "why": "Verified al-Khilafa p. 44 (قال الكمال بن الهمام محقق الحنفية في المسايرة تبعا للغزالي, chapter 'إمامة الضرورة والتغلب بالقوة') and p. 46 (عملا بالمعتمد عند الفقهاء بغير نظر ولا اجتهاد).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Khilafa p. 44",
+    "url": "https://shamela.ws/book/9682/38"
+   },
+   {
+    "text": "al-Khilafa p. 46",
+    "url": "https://shamela.ws/book/9682/40"
+   }
+  ]
+ },
+ {
+  "id": "C-393",
+  "v": "ok",
+  "why": "Verified Abu Ya'la p. 20: the 'Abdus report, then وقد روى عنه ما يعارض هذا (Hanbal; al-Athram), then the tentative ويمكن أن يحمل reading.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Ahkam al-sultaniyya p. 20",
+    "url": "https://shamela.ws/book/22877/3"
+   }
+  ]
+ },
+ {
+  "id": "C-394",
+  "v": "revise",
+  "why": "The inconsistency is real, but moving Abu Sway and Bazian changes the counts the owner fixed in K-10.r1 (41 in 0-2), and their rows were never checked on source (needs-pc-check in 02-sources-F1). Take the second option: state the rule in the method note, which also explains why Kamali scores 4.",
+  "fix": "Keep the scores. Add to the method note: 'A doctorate from a secular university in Islamic philosophy or general Islamic studies counts as 0-2; one in Islamic law counts as 3-4.' No count changes.",
+  "evidence": []
+ },
+ {
+  "id": "C-395",
+  "v": "ok",
+  "why": "Agent 2 read the Council's statement of 26 Nov 2018 (02-sources-F1, I4802): it rejects any attempt أو العبث بها and names no one. Quoting words not in the source breaks rule 9; the conditional on arabi21 1140360 is the right safeguard.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-396",
+  "v": "ok",
+  "why": "Agent 2 confirmed the PhD is in Islamic and Middle Eastern law (University of London); the page's own ranking row says so. 'Only secular degrees' hides that.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-397",
+  "v": "ok",
+  "why": "The NYT source has never been read by the project (02-sources-F1: needs-pc-check; method notes: 'cited by Wikipedia, not opened'). An unread claim cannot carry a charge of breaking consensus; hold or delete as proposed.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-398",
+  "v": "ok",
+  "why": "Agent 2 read almowaten (Aug 2014): al-Kubaisi retracted and apologised. Leaving out the retraction is the omission the page faults in the letter.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-399",
+  "v": "ok",
+  "why": "Agent 2 read Daily News Egypt (13 May 2017): the ban was conditional ('unless he retracts') and the suits were filed by MPs and a lawyer. The new wording is accurate and keeps the point.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-400",
+  "v": "revise",
+  "why": "Take the second option. Moving three people would require recounting 'Fifteen', 'the other eighteen' and the dilemma, on rows that were never checked on source (Abu Sway and Bazian: needs-pc-check). 'Traditional' resolves the contradiction with the page's own rows.",
+  "fix": "Keep the table and its count. In all three places write 'outside the traditional Arabic and Sharia sciences' (table heading), 'training outside the traditional Arabic sciences' (summary sentence and step 3).",
+  "evidence": []
+ },
+ {
+  "id": "C-401",
+  "v": "ok",
+  "why": "The appendix itself proves the charge only for the six and says of the other eighteen only that nothing shows they qualify. 'Nearly a fifth signed rulings the letter forbids them to issue' overclaims; the new wording keeps the dilemma and is accurate (rule 9).",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-402",
+  "v": "ok",
+  "why": "Verified al-Majmu' 1/44, fourth state of the affiliated mufti: يقوم بحفظ المذهب ونقله وفهمه ... فيما يحكيه من مسطورات مذهبه. 'The reply is ours' is wrong; the fix keeps the horn for those with no training in a school.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Majmu' 1/44",
+    "url": "https://shamela.ws/book/2186/43"
+   }
+  ]
+ },
+ {
+  "id": "C-403",
+  "v": "ok",
+  "why": "The underlying research itself says the absence of a withdrawal page does not prove none withdrew, and the Wayback check is marked unverified from the cloud. State it as our finding.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-404",
+  "v": "ok",
+  "why": "Verified: fatwa 18612 (12/260) says باقية إلى قيام الساعة; fatwa 7150 Q6 (12/48) says وهي واجبة with Ibn Kathir's condition (قادر على الهجرة، وليس متمكنا من إقامة الدين).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Fatawa al-Lajna 12/260, fatwa 18612",
+    "url": "https://shamela.ws/book/8381/8919"
+   },
+   {
+    "text": "Fatawa al-Lajna 12/48, fatwa 7150",
+    "url": "https://shamela.ws/book/8381/8565"
+   }
+  ]
+ },
+ {
+  "id": "C-405",
+  "v": "revise",
+  "why": "Verified Majmu' 3/196: the denial is limited to 'after the Verse of the Sword'. The Kufan attribution is Sulayman b. Hamdan's, whom Ibn Baz cites, and he adds that the view spread only among recent writers, not among the scholars. Attribute it to the right speaker and keep that remark.",
+  "fix": "Ibn Bāz knew of no early scholar who held that, after the Verse of the Sword, jihad was for defence only; he cites Sulaymān b. Ḥamdān that the view was transmitted from some Kufans and spread only among recent writers, not among the scholars (Majmūʿ 3/196, shamela.ws/book/21537/1158);",
+  "evidence": [
+   {
+    "text": "Ibn Baz, Majmu' fatawa 3/196",
+    "url": "https://shamela.ws/book/21537/1158"
+   }
+  ]
+ },
+ {
+  "id": "C-406",
+  "v": "revise",
+  "why": "Verified 'Iyad (al-Shifa 2/509, chapter on one who insults Mohammed without intent) and al-Nawawi (Sharh Muslim 12/77, 1711/2644). The new Ibn Hajar clause needs its page and must be given as his consensus claim (rule 1); it must not suggest kufr is the only ground of removal (C-351.r1).",
+  "fix": "Shāfiʿī classics the signers follow (al-Rāfiʿī, al-Nawawī) reject the letter's caliphate condition, and Ibn Ḥajar claims consensus that a ruler who commits unbelief is removed (ينعزل بالكفر إجماعا, Fatḥ al-Bārī 13/123, shamela.ws/book/1673/7554); the Mālikī al-Qāḍī ʿIyāḍ, on one who insults Mohammed, denies that ignorance excuses unbelief where the mind is sound and there is no coercion (al-Shifā 2/509). Link for al-Nawawī: shamela.ws/book/1711/2644 (Sharḥ Muslim 12/77).",
+  "evidence": [
+   {
+    "text": "Fath al-Bari 13/123",
+    "url": "https://shamela.ws/book/1673/7554"
+   },
+   {
+    "text": "al-Shifa 2/509",
+    "url": "https://shamela.ws/book/23645/1237"
+   },
+   {
+    "text": "Sharh Muslim 12/77",
+    "url": "https://shamela.ws/book/1711/2644"
+   }
+  ]
+ },
+ {
+  "id": "C-407",
+  "v": "ok",
+  "why": "The research behind it says no reply was found and Dabiq and Rumiyah were not searched in full; state it as our finding.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-408",
+  "v": "ok",
+  "why": "Agent 2's stored copy of al-Turabi (3 Jan 2015) separates the Ottoman/colonial decrees from the third group that abolished late 'without fatwas'. The row should not join them.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-409",
+  "v": "ok",
+  "why": "Agent 2 read MEMRI IA 1205: the sentence opens 'To my knowledge'. Dropping a hedge inside quotation marks misquotes her.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-410",
+  "v": "ok",
+  "why": "Agent 2 read Mauro (Campus Watch reprint): 'The letter does not dispute or oppose that' on executing apostates. 'Silent' understates him.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-411",
+  "v": "ok",
+  "why": "Agent 2 read aawsat 241576: the line is from an institutional al-Azhar statement, not al-Tayyib's own words. Correct the speaker (rule 9) and link or drop the 8 Sep speech.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-412",
+  "v": "revise",
+  "why": "The substance is right (Usmani allows iqdami jihad 'when the honor and freedom of Muslims is in danger from any alien force', limited to a regular Islamic state), but the URL in the fix is the WebSearch slug Agent 2 flagged as unchecked. The project's reviews give a different URL; use that, and keep his limit to a state.",
+  "fix": "On jihad, he rejects the view that it is lawful only after attack, and allows jihad by a regular Islamic state as a pre-emptive action 'when the honor and freedom of Muslims is in danger from any alien force' (SeekersGuidance, 20 Dec 2009, https://seekersguidance.org/articles/general-artices/mufti-muhammad-taqi-usmani-clarifies-his-stance-on-jihad-2; re-check the URL on the PC).",
+  "evidence": [
+   {
+    "text": "URL as given in the project's contradictors review (T2/C39)",
+    "url": "https://seekersguidance.org/articles/general-artices/mufti-muhammad-taqi-usmani-clarifies-his-stance-on-jihad-2"
+   }
+  ]
+ },
+ {
+  "id": "C-413",
+  "v": "ok",
+  "why": "Verified: al-Mabsut 10/6 (ثم انتسخ ذلك بعد الفتح), al-Mawsu'a 42/184 (Hanafis, al-Khattabi, al-Qadi: مندوبة مستحبة), 42/185 (Ibn Nujaym via Mi'raj al-diraya on the convert), Fath 7/229 (من قدر على عبادة الله ... وإلا وجبت). Label al-Mawsu'a modern.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Mabsut 10/6",
+    "url": "https://shamela.ws/book/5423/2011"
+   },
+   {
+    "text": "al-Mawsu'a 42/184",
+    "url": "https://shamela.ws/book/11430/27787"
+   },
+   {
+    "text": "al-Mawsu'a 42/185",
+    "url": "https://shamela.ws/book/11430/27788"
+   },
+   {
+    "text": "Fath al-Bari 7/229",
+    "url": "https://shamela.ws/book/1673/4057"
+   }
+  ]
+ },
+ {
+  "id": "C-414",
+  "v": "revise",
+  "why": "Verified al-Tabari 5/414-415: the jizya-payers reading is his own preference (وأولى هذه الأقوال بالصواب), he rejects abrogation, and he accepts the Ansar occasion. But the late date is still a weak minority placement, as the owner's M-0842.r1 ruling says ('a weak minority dating stated as known'). Drop 'minority' from the jizya reading only, not from the date.",
+  "fix": "Row 14: 'Weakly transmitted reports, a minority dating, tying the verse to jizya-payers after Arabia's forced conversion; the jizya-payers reading itself, without the date, is the one al-Ṭabarī prefers (5/414)'; 'The letter, which dropped the jizya frame and the minority status of the date,'. Prose: 'the late date of 2:256 (a minority dating from weakly transmitted reports in al-Ṭabarī)'. Ibn ʿĀshūr appendix: 'His date has a weakly transmitted classical antecedent:' and 'the jizya frame, the weak chains and minority status of the dating,'.",
+  "evidence": [
+   {
+    "text": "al-Tabari 5/414",
+    "url": "https://shamela.ws/book/43/2721"
+   },
+   {
+    "text": "al-Tabari 5/415: ولا معنى لقول من زعم أن الآية منسوخة",
+    "url": "https://shamela.ws/book/43/2722"
+   }
+  ]
+ },
+ {
+  "id": "C-415",
+  "v": "ok",
+  "why": "Verified: Majmu' 3/363 is his letter to the followers of 'Adi b. Musafir addressed as Muslims; 3/395 has the repent-or-be-killed rule.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Majmu' al-fatawa 3/363",
+    "url": "https://shamela.ws/book/7289/1255"
+   },
+   {
+    "text": "Majmu' al-fatawa 3/395",
+    "url": "https://shamela.ws/book/7289/1287"
+   }
+  ]
+ },
+ {
+  "id": "C-416",
+  "v": "revise",
+  "why": "The page is 5/441, verified, and Ibn Nujaym repeats it (al-Bahr 5/77). But on 5/441 'وقتال الكفار واجب وإن لم يبدءوا للعمومات' is the text of al-Hidaya (al-Marghinani), which Ibn al-Humam explains with his own words: لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم. Credit the matn and the commentator separately (rule 9).",
+  "fix": "al-Marghīnānī, al-Hidāya, with Ibn al-Humām's Fatḥ al-qadīr 5/437 (shamela.ws/book/21744/2497) and 5/441 (shamela.ws/book/21744/2501): war on the unbelievers is obligatory 'even if they do not begin', and Ibn al-Humām explains: لأن الأدلة الموجبة له لم تقيد الوجوب ببداءتهم ('because the proofs that make it obligatory do not tie it to their starting'). Ibn Nujaym repeats the rule, al-Baḥr al-rāʾiq 5/77 (shamela.ws/book/12227/1649).",
+  "evidence": [
+   {
+    "text": "Fath al-qadir 5/441",
+    "url": "https://shamela.ws/book/21744/2501"
+   },
+   {
+    "text": "al-Bahr al-ra'iq 5/77",
+    "url": "https://shamela.ws/book/12227/1649"
+   }
+  ]
+ },
+ {
+  "id": "C-417",
+  "v": "ok",
+  "why": "Verified Majallat al-Manar 33/224: قيل له (the people were told). The page's 'by office, Ibn 'Ashur' should also be marked as our inference, since Rida does not name him.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Manar 33/224",
+    "url": "https://shamela.ws/book/6947/4270"
+   }
+  ]
+ },
+ {
+  "id": "C-418",
+  "v": "ok",
+  "why": "Verified al-Manar 33/224: آلات في أيدي الحكومات الإسلامية، ولا سيما الخاضعة لنفوذ أجنبي. The cut without an ellipsis changes the scope.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Manar 33/224",
+    "url": "https://shamela.ws/book/6947/4270"
+   }
+  ]
+ },
+ {
+  "id": "C-419",
+  "v": "ok",
+  "why": "Agent 2 read kalemtayeb 10497: it rejects the abrogation; the page's 'both the date and the abrogation' also clashes with its own next sentence.",
+  "fix": "",
+  "evidence": []
+ },
+ {
+  "id": "C-420",
+  "v": "revise",
+  "why": "Verified Lisan 2/67. Follow M-0221.r1 for this glossary entry: lead with the lexicon's 'sudden, unplanned', keep Ibn al-Athir's reason and his line that such a pledge was apt to stir up evil, and 'Umar's own 'God averted its evil', so the gloss does not soften 'Umar's judgement.",
+  "fix": "A sudden, unplanned affair: فجأة ... إذا لم يكن عن تدبر ولا تردد (Lisān al-ʿArab 2/67). Ibn al-Athīr, quoted there: 'anything done without reflection', hastened 'for fear the matter would spread', and such a pledge was apt to stir up evil and strife. ʿUmar's own next words: ألا وإنها قد كانت كذلك، ولكن الله وقى شرها ('it was indeed so, but God averted its evil'), al-Bukhārī 6830. shamela.ws/book/1687/871",
+  "evidence": [
+   {
+    "text": "Lisan 2/67",
+    "url": "https://shamela.ws/book/1687/871"
+   },
+   {
+    "text": "al-Bukhari 6830",
+    "url": "https://shamela.ws/book/735/10283"
+   }
+  ]
+ },
+ {
+  "id": "C-421",
+  "v": "ok",
+  "why": "Verified Lisan 13/319 (Ibn Sida: والفتنة الكفر with 2:193; also والفتنة: العذاب نحو تعذيب الكفار ضعفى المؤمنين) and Ibn 'Umar's reading in al-Bukhari 4514. Ibn 'Umar's is a chained Companion report, so it counts as counter-evidence under rule 1 and belongs beside al-Tabari's shirk reading.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Lisan 13/319",
+    "url": "https://shamela.ws/book/1687/6880"
+   },
+   {
+    "text": "Fath 8/184, al-Bukhari 4514",
+    "url": "https://shamela.ws/book/1673/4531"
+   }
+  ]
+ },
+ {
+  "id": "C-422",
+  "v": "revise",
+  "why": "'A modern coinage' is right. But 'used in the plain sense of rule' contradicts the page's own note 69 (cmp-s2-hakimiyya, 'Wrong in the English only'), which reads الحاكمية as the Qutbist slogan word that the letter names and the English loses. In a letter to ISIS rebutting its reading of Q 24:55, the doctrinal target is the natural reading; the glossary should not quietly reverse that verdict.",
+  "fix": "A modern coinage (al-Mawdūdī, Quṭb): God's sole sovereignty as a political programme. The Arabic letter uses it once, setting istikhlāf against it ('not ḥākimiyya but dwelling in their land'); the English renders it 'rulership', which loses the target (see note 69).",
+  "evidence": []
+ },
+ {
+  "id": "C-423",
+  "v": "ok",
+  "why": "Verified al-Insaf 8/55: البكر البالغة، له إجبارها أيضا. على الصحيح من المذهب ... وعليه جماهير الأصحاب. Matches the owner's ruling on note 170 (mu'tamad of three of the four schools allows compelling an adult virgin). Optionally add 'for the Shafi'is also the grandfather' (M-0880.r1).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Insaf 8/55",
+    "url": "https://shamela.ws/book/21609/3598"
+   }
+  ]
+ },
+ {
+  "id": "C-424",
+  "v": "ok",
+  "why": "Verified al-Tabari (Turki) 21/185-186: under 'وقال آخرون: هي محكمة ... لا يجوز قتل الأسير' he lists 'Ata' (يكره قتل المشرك صبرا) and al-Hasan (لا تقتل الأسارى إلا في الحرب); al-Hasan's يكره is about ransom for money. The glossary misreads both.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tabari 21/185",
+    "url": "https://shamela.ws/book/7798/14244"
+   },
+   {
+    "text": "al-Tabari 21/186",
+    "url": "https://shamela.ws/book/7798/14245"
+   }
+  ]
+ },
+ {
+  "id": "C-425",
+  "v": "ok",
+  "why": "Verified al-Maqasid no. 394 (2/404): لم أقف عليه، ومعناه صحيح, with the editor's note وحكم عليه الصغاني بالوضع and al-Qari لا أصل له عند الحفاظ. Al-Saghani (d. 650) predates al-Sakhawi (d. 902).",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Maqasid al-hasana 2/404",
+    "url": "https://shamela.ws/book/1266/1008"
+   }
+  ]
+ },
+ {
+  "id": "C-426",
+  "v": "revise",
+  "why": "Verified Lisan 4/459. But 'keeping the acceptance' softens: Lisan's acceptance is acceptance of humiliation (الراضي بالذل والضيم), and the owner ruled saghirun = 'humiliated' (M-0740.r1, M-1194.r1). Al-Shafi'i's gloss goes in as his opinion, with 'Umar's practice beside it.",
+  "fix": "Lisān al-ʿArab glosses it أذلاء ('humiliated') and the ṣāghir as الراضي بالذل والضيم ('one who submits to humiliation and injustice'); al-Shāfiʿī's opinion, recorded there, reads it as 'the rule of the Muslims is applied to them' (4/459); al-Ṭabarī: أذلاء مقهورون; ʿUmar's orders to seal the necks of jizya-payers show a visible humiliation (see 9:29). The letter renders it 'readily being subdued', which drops the humiliation.",
+  "evidence": [
+   {
+    "text": "Lisan 4/459",
+    "url": "https://shamela.ws/book/1687/2419"
+   }
+  ]
+ },
+ {
+  "id": "C-427",
+  "v": "ok",
+  "why": "Verified: al-Tirmidhi 2950 has «هذا حديث حسن»; the collector's own grade should stand beside the later weak grades.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "al-Tirmidhi 2950",
+    "url": "https://shamela.ws/book/1435/5031"
+   }
+  ]
+ },
+ {
+  "id": "C-428",
+  "v": "ok",
+  "why": "Verified: Abu Dawud 4904 begins on 7/264 (4153) and al-Arna'ut's note on 7/265 (4154) reads حديث حسن لغيره، وهذا إسناد محتمل للتحسين. Give both grades; link the start page.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Abu Dawud 4904, 7/264",
+    "url": "https://shamela.ws/book/117359/4153"
+   },
+   {
+    "text": "al-Arna'ut's grade, 7/265",
+    "url": "https://shamela.ws/book/117359/4154"
+   }
+  ]
+ },
+ {
+  "id": "C-429",
+  "v": "ok",
+  "why": "Verified Ibn Majah 224 page: al-Albani صحيح دون قوله وواضع العلم الخ فإنه ضعيف جدا; al-Zawa'id: إسناده ضعيف لضعف حفص بن سليمان; al-Nawawi ضعيف أي سندا; al-Mizzi روي من طرق تبلغ رتبة الحسن (al-Suyuti agrees). 'Very weak by al-Albani' was wrong for the part the letter quotes.",
+  "fix": "",
+  "evidence": [
+   {
+    "text": "Ibn Majah 224 with notes",
+    "url": "https://shamela.ws/book/1198/267"
+   }
+  ]
+ }
+]

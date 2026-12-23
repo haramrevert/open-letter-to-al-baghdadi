@@ -1,0 +1,61 @@
+{
+ "note": {
+  "id": "cmp-s4-afw",
+  "cat": "translation",
+  "severity": 1,
+  "section": "s4",
+  "title": "Q 7:199 'afw: the softest sense chosen",
+  "en": [
+   "Indulge [people] with forgiveness, and enjoin kindness"
+  ],
+  "ar": [
+   "خذ العفو"
+  ],
+  "body": "<p>\"Forgiveness\" is one sense of <span lang=ar dir=rtl>العفو</span>, but not the one <a class=\"bk\" href=\"https://shamela.ws/book/1687/7686\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a> gives for this usage: <span lang=ar dir=rtl>والعفو المعروف، والعفو الفضل</span> (\"al-'afw: kindness; al-'afw: surplus\"), that is, what comes easily, what is left over. The letter needs \"forgiveness\" to turn the verse into a rule of method (\"choose the more merciful opinion\"). Even with that rendering, a command to Mohammed about how to treat people is not a rule of legal method for choosing between jurists' opinions.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 15/74 ('-f-w)"
+  ],
+  "report": "Comparison T2 (العفو)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic uses خذ العفو as a proof for فينبغي الأخذ بالأرحم, the same misuse; the rendering 'forgiveness' is English-only.",
+  "verdict_line": "Misused in both versions; the English adds the softest sense",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-167",
+   "approved_version": "C-167",
+   "apply_text": "· severity 2 · lexicon · note 75 (cmp-s4-afw), first sentence and sources  \n*Items: I1686, I1689, I1690*\n\n- **Problem:** The quoted words «والعفو المعروف، والعفو الفضل» are on Lisān 15/74 (https://shamela.ws/book/1687/7686), where they gloss the verb ʿafāhu ('came to him seeking his favour'), not Q 7:199. Lisān's gloss for the verse is on 15/75 (https://shamela.ws/book/1687/7687), given as one view («قيل»): «العفو الفضل الذي يجيء بغير كلفة، والمعنى اقبل الميسور من أخلاق الناس ولا تستقص عليهم», with Ibn al-Zubayr: «أمر الله نبيه أن يأخذ العفو من أخلاق الناس ... هو السهل الميسر». The 15/75 gloss makes the note's point better: the verse is about how Mohammed bears with people, not a method for choosing opinions.\n- **Now:** \"Forgiveness\" is one sense of العفو, but not the one Lisan al-'Arab gives for this usage: والعفو المعروف، والعفو الفضل (\"al-'afw: kindness; al-'afw: surplus\"), that is, what comes easily, what is left over. | Sources: Ibn Manzur, Lisan al-'Arab 15/74 ('-f-w)\n- **Proposed:** \"Forgiveness\" is one sense of العفو. For this verse Lisān al-ʿArab gives, as one view, العفو الفضل الذي يجيء بغير كلفة، والمعنى اقبل الميسور من أخلاق الناس ولا تستقص عليهم (\"al-ʿafw is what comes without effort; the meaning is: accept what people's characters readily give, and do not exact everything from them\"), and Ibn al-Zubayr: أمر الله نبيه أن يأخذ العفو من أخلاق الناس (\"God commanded his prophet to take al-ʿafw from people's characters\"), 15/75. | Sources: Ibn Manẓūr, Lisān al-ʿArab 15/75 (ʿ-f-w) (shamela.ws/book/1687/7687)",
+   "original_proposal": "**C-167** · severity 2 · lexicon · note 75 (cmp-s4-afw), first sentence and sources  \n*Items: I1686, I1689, I1690*\n\n- **Problem:** The quoted words «والعفو المعروف، والعفو الفضل» are on Lisān 15/74 (https://shamela.ws/book/1687/7686), where they gloss the verb ʿafāhu ('came to him seeking his favour'), not Q 7:199. Lisān's gloss for the verse is on 15/75 (https://shamela.ws/book/1687/7687), given as one view («قيل»): «العفو الفضل الذي يجيء بغير كلفة، والمعنى اقبل الميسور من أخلاق الناس ولا تستقص عليهم», with Ibn al-Zubayr: «أمر الله نبيه أن يأخذ العفو من أخلاق الناس ... هو السهل الميسر». The 15/75 gloss makes the note's point better: the verse is about how Mohammed bears with people, not a method for choosing opinions.\n- **Now:** \"Forgiveness\" is one sense of العفو, but not the one Lisan al-'Arab gives for this usage: والعفو المعروف، والعفو الفضل (\"al-'afw: kindness; al-'afw: surplus\"), that is, what comes easily, what is left over. | Sources: Ibn Manzur, Lisan al-'Arab 15/74 ('-f-w)\n- **Proposed:** \"Forgiveness\" is one sense of العفو. For this verse Lisān al-ʿArab gives, as one view, العفو الفضل الذي يجيء بغير كلفة، والمعنى اقبل الميسور من أخلاق الناس ولا تستقص عليهم (\"al-ʿafw is what comes without effort; the meaning is: accept what people's characters readily give, and do not exact everything from them\"), and Ibn al-Zubayr: أمر الله نبيه أن يأخذ العفو من أخلاق الناس (\"God commanded his prophet to take al-ʿafw from people's characters\"), 15/75. | Sources: Ibn Manẓūr, Lisān al-ʿArab 15/75 (ʿ-f-w) (shamela.ws/book/1687/7687)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0389",
+   "approved_version": "M-0389",
+   "apply_text": "Paraphrase in quotation marks; letter: 'the more merciful, i.e. the best, opinion should be chosen'.",
+   "original_proposal": "**M-0389** (I1691, other): Paraphrase in quotation marks; letter: 'the more merciful, i.e. the best, opinion should be chosen'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0390",
+   "approved_version": "M-0390.r1",
+   "apply_text": "'The letter reads العفو as clemency (the English: \"forgiveness\") to turn the verse into a rule of method ...'",
+   "original_proposal": "**M-0390** (I1692, application): The Arabic letter uses خذ العفو as proof without any rendering; 'needs \"forgiveness\"' applies to the English only. The misuse (a command about character used as a rule for choosing opinions) is in both.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0391",
+   "approved_version": "M-0391",
+   "apply_text": "Cited 15/74 only; verse gloss on 15/75; no links.",
+   "original_proposal": "**M-0391** (I1694, link): Cited 15/74 only; verse gloss on 15/75; no links.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,3436 @@
+[
+ {
+  "id": "I3409",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Three problems against the notes beneath it. (1) 'the one late dating of 2:256 found is a 20th-century inference' contradicts aud-f7-dating and late-origin-2-256, which cite two classical reports placing it late (al-Ṭabarī nos. 5829, 5832, https://shamela.ws/book/43/2720, /2721); only the explicit 'after the Conquest' is Ibn ʿĀshūr's. (2) ''Not a single Companion' did ḥisba is contradicted by one report' is stronger than the note (aud-f8-hisba), which concedes the report 'does not show organised patrols'; and the Arabic says only 'لا يعهد' (it is not known), see I3592. (3) 'Four of the five verses ... are Meccan': only 88 and 109 are sourced in the notes; Yūnus and al-Kahf are not (both Meccan by the usual count, with reported Madanī exceptions).",
+    "proposed_change": "Replace 'the one late dating of 2:256 found is a 20th-century inference' with 'the only explicit \"after the Conquest\" is a 20th-century inference (Ibn ʿĀshūr); two weak classical reports place it late without naming the Conquest, and tie it to jizya-payers'. Replace ''Not a single Companion' did ḥisba is contradicted by one report graded good (a weak charge).' with 'The English \"not a single Companion\" is met by one report graded good of a woman disciplining in the market, but not of patrols; the Arabic claims only that none is known.' Add a source for the Meccan status of Yūnus and al-Kahf (e.g. Zād al-masīr at the head of each sūra)."
+   }
+  ]
+ },
+ {
+  "id": "I3410",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Verdict 'abrogation views omitted in both versions' is correct (Arabic letter quotes 88:22 and 109:6 without comment). But the note itself reports only one side: the same pages also record non-abrogation readings (al-Qurṭubī 20/37 https://shamela.ws/book/20855/7226 'وقيل: هو استثناء متصل ... فلا نسخ في الآية على هذا التقدير'; 20/229 https://shamela.ws/book/20855/7418 'وقيل: ما نسخ منها شيء لأنها خبر'; Ibn al-Jawzī rejects the abrogation). See I3415.",
+    "proposed_change": "None to the verdict line; fix the body per I3415."
+   }
+  ]
+ },
+ {
+  "id": "I3411",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "مسيطر/مصيطر. Al-Ṣiḥāḥ as quoted by al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226): 'المسيطر والمصيطر: المسلط على الشيء ليشرف عليه ويتعهد أحواله ويكتب عمله'. Classical sense = one set over a thing with authority (to oversee it). The letter's English 'taskmaster' is loose but not a modern-sense error; the note's 'controller' is acceptable. al-Qurṭubī's gloss is pointed: 'بمسلط عليهم فتقتلهم' (set over them so that you kill them).",
+    "proposed_change": "Optional: after the first mention of 88:22, add: The classical gloss of مصيطر is 'one given authority over a thing' (al-Ṣiḥāḥ, cited by al-Qurṭubī 20/37), and al-Qurṭubī reads it as 'set over them so that you kill them'."
+   }
+  ]
+ },
+ {
+  "id": "I3412",
+  "ok": true
+ },
+ {
+  "id": "I3413",
+  "ok": true
+ },
+ {
+  "id": "I3414",
+  "ok": true
+ },
+ {
+  "id": "I3415",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The tafsīr it appeals to records both as abrogated' is true but one-sided. The same pages record that the verses are not abrogated: al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) 'وقيل: هو استثناء متصل ... فأنت مسلط عليه بالجهاد ... فلا نسخ في الآية على هذا التقدير', followed by ʿAlī executing an apostate while reciting 'إلا من تولى وكفر'; al-Qurṭubī 20/229 (https://shamela.ws/book/20855/7418) 'وقيل: السورة كلها منسوخة. وقيل: ما نسخ منها شي لأنها خبر'; Ibn al-Jawzī 2/627 rejects the abrogation of 109:6. al-Ṭabarī's own gloss of 88:22 (24/390, https://shamela.ws/book/43/14293) states no abrogation; the abrogation is Ibn Zayd's report. The non-abrogation readings do not help the letter either (one makes 88:22 authorise jihad and is tied to killing an apostate; the other reads 109:6 as disavowal, not tolerance).",
+    "proposed_change": "Replace 'and does not mention that the tafsīr it appeals to records both as abrogated.' with 'and does not mention that the tafsīr it appeals to records both as abrogated by the sword verse. The same tafsīrs also record the view that neither is abrogated, but on grounds that give the letter no support: for 88:22, because the verse already excepts \"whoever turns away and disbelieves\" and so licenses jihad against them (al-Qurṭubī 20/37, with ʿAlī reciting it when executing an apostate); for 109:6, because it is a statement of disavowal, not a grant of tolerance (Ibn al-Jawzī).'"
+   }
+  ]
+ },
+ {
+  "id": "I3416",
+  "ok": true
+ },
+ {
+  "id": "I3417",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Zād al-masīr 4/499 (https://shamela.ws/book/23619/2261) gives two views: Meccan (Ibn Masʿūd, al-Ḥasan, the majority) and Madanī (reported from Qatāda). The note gives only the first.",
+    "proposed_change": "Replace 'al-Kāfirūn Meccan per Ibn Masʿūd, al-Ḥasan and the majority' with 'al-Kāfirūn Meccan per Ibn Masʿūd, al-Ḥasan and the majority (a Madanī dating is reported from Qatāda)'."
+   }
+  ]
+ },
+ {
+  "id": "I3418",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Speaker is Ibn al-Jawzī (Zād al-masīr 4/434, https://shamela.ws/book/23619/2196), not 'al-Ghāshiya'; the note's sentence structure credits it correctly to Ibn al-Jawzī through the closing parenthesis. No change needed beyond I3420.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3419",
+  "ok": true
+ },
+ {
+  "id": "I3420",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "Rendering bug: final.json body contains the template call {AR(\"مكية كلها بإجماعهم\")}, and the built page shows it literally as '{AR(\"مكية كلها بإجماعهم\")}' (confirmed by grep in letter-to-baghdadi-annotated.html). It is the only such occurrence in final.json.",
+    "proposed_change": "In final.json note asb-88-109-abrogated, replace '{AR(\"مكية كلها بإجماعهم\")}' with '<span lang=ar dir=rtl>مكية كلها بإجماعهم</span>'."
+   }
+  ]
+ },
+ {
+  "id": "I3421",
+  "ok": true
+ },
+ {
+  "id": "I3422",
+  "ok": true
+ },
+ {
+  "id": "I3423",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'لست عليهم بمسلط أن تكرههم على الإيمان': مسلط = 'set over / given authority over', not 'have power'. Whole sentence: 'You are not set over them with authority to force them into faith.' (al-Ṭabarī 24/390, https://shamela.ws/book/43/14293). Speaker correctly Ibn Zayd; al-Ṭabarī's own gloss just before is non-coercive ('لست عليهم بمسلط، ولا أنت بجبار تحملهم على ما تريد ... كلهم إلي') and states no abrogation. Agent 1's 'Muslim ṣaḥīḥ' flag does not apply (tafsīr report).",
+    "proposed_change": "Replace '(\"you have no power to force them into faith\")' with '(\"you are not set over them with authority to force them into faith\")'."
+   }
+  ]
+ },
+ {
+  "id": "I3424",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'جاء اقتله أو يسلم': أو with the subjunctive means 'unless/until', so 'kill him unless he becomes Muslim' is the sense; 'kill him, or he becomes Muslim' reads as a free alternative. Ibn Zayd adds on the same page 'والتذكرة كما هي لم تنسخ' (the reminding stands, not abrogated): only the non-coercion is abrogated.",
+    "proposed_change": "Replace '(\"so 'you are not a controller over them' was abrogated. What came was: kill him, or he becomes Muslim\")' with '(\"so 'you are not a controller over them' was abrogated. What came was: kill him unless he becomes Muslim\"; he adds that the command to remind was not abrogated)'."
+   }
+  ]
+ },
+ {
+  "id": "I3425",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "al-Qurṭubī 20/37 (https://shamela.ws/book/20855/7226) glosses the verse 'أي بمسلط عليهم فتقتلهم. ثم نسختها آية السيف': what is abrogated is the bar on killing them. He then gives the alternative 'qīla' reading with no abrogation (see I3415).",
+    "proposed_change": "Replace '(\"then the verse of the sword abrogated it\")' with '(he glosses it \"set over them so that you kill them\", then: \"then the verse of the sword abrogated it\")'."
+   }
+  ]
+ },
+ {
+  "id": "I3426",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Exact on page (al-Qurṭubī 20/229, https://shamela.ws/book/20855/7418). Context: 'فيه معنى التهديد، وهو كقوله تعالى: لنا أعمالنا ولكم أعمالكم أي إن رضيتم بدينكم فقد رضينا بديننا'. Translation correct.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3427",
+  "ok": true
+ },
+ {
+  "id": "I3428",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn al-Jawzī, Nawāsikh 2/627 (https://shamela.ws/book/2176/581): 'وإنما يصح هذا إذا كان المعنى قد أقررتم على دينكم وإذا لم يكن هذا مفهوم الآية بعد النسخ' = the abrogation holds only if the verse means 'you have been confirmed in your religion'. The editor (al-Malībārī, fn 3) reads it as a rejection, repeated in Mukhtaṣar ʿUmdat al-rāsikh. 'Doubts' understates; his view is that the verse is not a grant of tolerance and so not abrogated. Speaker: the quoted words are Ibn al-Jawzī reporting 'many exegetes', not his own view; the note does make this clear.",
+    "proposed_change": "Replace 'and he doubts the abrogation himself unless the verse confirms them in their religion' with 'and he rejects it himself: the abrogation holds only if the verse means \"you are confirmed in your religion\", which he does not take it to mean (so also the editor, fn 3)'."
+   }
+  ]
+ },
+ {
+  "id": "I3429",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Sources list links the book home. Exact page: https://shamela.ws/book/43/14293 (ج24 ص390).",
+    "proposed_change": "Replace 'shamela.ws/book/43' with 'https://shamela.ws/book/43/14293'."
+   }
+  ]
+ },
+ {
+  "id": "I3430",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link. Exact pages: https://shamela.ws/book/20855/7226 (20/37), https://shamela.ws/book/20855/7418 (20/229).",
+    "proposed_change": "Replace 'shamela.ws/book/20855' with the two page links."
+   }
+  ]
+ },
+ {
+  "id": "I3431",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link. Exact page: https://shamela.ws/book/2176/581 (ج2 ص627).",
+    "proposed_change": "Replace 'shamela.ws/book/2176' with 'https://shamela.ws/book/2176/581'."
+   }
+  ]
+ },
+ {
+  "id": "I3432",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link. Exact pages: https://shamela.ws/book/23619/2196 (4/434), https://shamela.ws/book/23619/2261 (4/499).",
+    "proposed_change": "Replace 'shamela.ws/book/23619' with the two page links."
+   }
+  ]
+ },
+ {
+  "id": "I3433",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Sources entries 5-8 of this note are raw HTML strings that the renderer escapes, so the reader sees literal '<a href=...>' text; they also duplicate entries 1-4. Links themselves are correct.",
+    "proposed_change": "Delete sources[5]-[8] (the raw-HTML duplicates) and put the page links in sources[1]-[4] (I3429-I3432)."
+   }
+  ]
+ },
+ {
+  "id": "I3434",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate source entry (see I3433). Also the link text 'p. 2' is opaque.",
+    "proposed_change": "Delete (see I3433)."
+   }
+  ]
+ },
+ {
+  "id": "I3435",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate source entry (see I3433).",
+    "proposed_change": "Delete (see I3433)."
+   }
+  ]
+ },
+ {
+  "id": "I3436",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate source entry (see I3433).",
+    "proposed_change": "Delete (see I3433)."
+   }
+  ]
+ },
+ {
+  "id": "I3437",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Verdict sound. 'The leading naskh author' is an evaluative label; the editor of Nawāsikh (fn 4, https://shamela.ws/book/2176/444) adds that most naskh authors did not even raise the abrogation claim for 10:99, which supports the verdict more strongly than Ibn al-Jawzī alone.",
+    "proposed_change": "Replace 'The leading naskh author is on the letter's side for 10:99' with 'Ibn al-Jawzī, in his book on abrogation, is on the letter's side for 10:99 (and, per his editor, most naskh authors do not even list it)'."
+   }
+  ]
+ },
+ {
+  "id": "I3438",
+  "ok": true
+ },
+ {
+  "id": "I3439",
+  "ok": true
+ },
+ {
+  "id": "I3440",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "محكمة: in naskh literature = not abrogated, still in force. 'In force' is correct.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3441",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The note infers: 'The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam.' Ibn al-Jawzī (Nawāsikh 2/479, https://shamela.ws/book/2176/444) says only that compulsion is conceivable over speech, not the mind; he is explaining why the verse is not abrogated, not ruling that forced profession is lawful. The conclusion is stronger than the source.",
+    "proposed_change": "Replace 'The same sentence concedes that the tongue can be compelled, so the verse is no bar on compelling people to profess Islam.' with 'His reasoning concerns belief only: compulsion can reach the tongue, and he says nothing here against compelling a profession, so the verse, read his way, does not settle that question.'"
+   },
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Printed word is العقل ('the mind'), rendered 'belief'. The sense (inner conviction) is right but the word is not; it may be a misprint for العقد (conviction).",
+    "proposed_change": "Replace 'not over belief' with 'not over the mind'."
+   }
+  ]
+ },
+ {
+  "id": "I3442",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Speaker is Ibn ʿAbbās as reported by al-Qurṭubī without isnād (8/385, https://shamela.ws/book/20855/3327); the note says so correctly. al-Qurṭubī adds a second Ibn ʿAbbās report that 'the people' here means Abū Ṭālib. No change needed.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3443",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; exact page https://shamela.ws/book/2176/444 (ج2 ص479).",
+    "proposed_change": "Replace 'shamela.ws/book/2176' with 'https://shamela.ws/book/2176/444'."
+   }
+  ]
+ },
+ {
+  "id": "I3444",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; exact page https://shamela.ws/book/20855/3327 (8/385).",
+    "proposed_change": "Replace 'shamela.ws/book/20855' with 'https://shamela.ws/book/20855/3327'."
+   }
+  ]
+ },
+ {
+  "id": "I3445",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in Sources list; build.py line 511 html.escape()s sources, so the reader sees literal '<a href=...>'. Link correct.",
+    "proposed_change": "Delete this entry; put the link in sources[1]."
+   }
+  ]
+ },
+ {
+  "id": "I3446",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in Sources list (see I3445).",
+    "proposed_change": "Delete this entry; put the link in sources[2]."
+   }
+  ]
+ },
+ {
+  "id": "I3447",
+  "ok": true
+ },
+ {
+  "id": "I3448",
+  "ok": true
+ },
+ {
+  "id": "I3449",
+  "ok": true
+ },
+ {
+  "id": "I3450",
+  "ok": true
+ },
+ {
+  "id": "I3451",
+  "ok": true
+ },
+ {
+  "id": "I3452",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "On al-Ṭabarī 18/10 (https://shamela.ws/book/43/10008) the sentence 'وليس هذا بإطلاق ...' stands in the same paragraph as, and directly after, the Ibn ʿAbbās report via ʿAlī b. Abī Ṭalḥa ('من شاء الله له الإيمان آمن ومن شاء الله له الكفر كفر'). It may be al-Ṭabarī's comment or the end of the Ibn ʿAbbās report; the next sentence ('وقد بين أن ذلك كذلك ...') is al-Ṭabarī's. The Ibn ʿAbbās report itself reads the verse as predestination, not threat. Translation correct.",
+    "proposed_change": "Replace 'al-Ṭabarī, 18/10: «وليس هذا' with 'al-Ṭabarī, 18/10, right after a report from Ibn ʿAbbās that reads the verse as predestination (the sentence may close that report): «وليس هذا'."
+   }
+  ]
+ },
+ {
+  "id": "I3453",
+  "ok": true
+ },
+ {
+  "id": "I3454",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "مصانعة = flattery/accommodation; مراشاة = coaxing, cajoling (from رشا, to win over with gifts); تفويض = handing the matter over (to them). 'Indulgence' for مراشاة is loose.",
+    "proposed_change": "Replace 'not accommodation, nor indulgence, nor leaving the matter to them' with 'not flattery, nor coaxing, nor leaving the matter to them'."
+   }
+  ]
+ },
+ {
+  "id": "I3455",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Nawāsikh 2/505 (https://shamela.ws/book/2176/469): Ibn al-Jawzī answers al-Suddī's claim of abrogation and credits the explanation to others: 'وإنما هو وعيد وتهديد، وليس بأمر (كذلك قال الزجاج وغيره) ولا وجه للنسخ'. He adopts it.",
+    "proposed_change": "Replace 'Ibn al-Jawzī: «وإنما هو وعيد وتهديد، وليس بأمر»' with 'Ibn al-Jawzī, answering al-Suddī's claim that it was abrogated, and following al-Zajjāj: «وإنما هو وعيد وتهديد، وليس بأمر»'."
+   }
+  ]
+ },
+ {
+  "id": "I3456",
+  "ok": true
+ },
+ {
+  "id": "I3457",
+  "ok": true
+ },
+ {
+  "id": "I3458",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; exact page https://shamela.ws/book/43/10008.",
+    "proposed_change": "Replace with 'https://shamela.ws/book/43/10008'."
+   }
+  ]
+ },
+ {
+  "id": "I3459",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; exact page https://shamela.ws/book/2176/469 (ج2 ص505).",
+    "proposed_change": "Replace with 'https://shamela.ws/book/2176/469'."
+   }
+  ]
+ },
+ {
+  "id": "I3460",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in Sources list (escaped by build.py line 511).",
+    "proposed_change": "Delete; link goes in sources[1]."
+   }
+  ]
+ },
+ {
+  "id": "I3461",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in Sources list.",
+    "proposed_change": "Delete; link goes in sources[2]."
+   }
+  ]
+ },
+ {
+  "id": "I3462",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "Verdict 'disputed dating stated as fact in both versions' follows from the evidence (Arabic: 'ومن المعلوم أن آية ... نزلت بعد فتح مكة'). Fine.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3463",
+  "ok": true
+ },
+ {
+  "id": "I3464",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The conclusion (not abrogated) agrees with al-Ṭabarī' hides the ground on which al-Ṭabarī rejects abrogation: he restricts the verse to those from whom jizya may be taken, and says Mohammed did compel idolaters and the apostate, killing them if they refused (5/414-415, https://shamela.ws/book/43/2721 and https://shamela.ws/book/43/2722: 'أكره على الإسلام قوما فأبى أن يقبل منهم إلا الإسلام، وحكم بقتلهم إن امتنعوا منه، وذلك كعبدة الأوثان من مشركي العرب، وكالمرتد عن دينه ... كان بينا بذلك أن معنى قوله: لا إكراه في الدين، إنما هو لا إكراه في الدين لأحد ممن حل قبول الجزية منه'). The s13 verdict says this; the note itself does not. The letter's 'not abrogated' therefore agrees with al-Ṭabarī only in label, not in scope.",
+    "proposed_change": "After 'Al-Ṭabarī records the abrogation view (Zayd ibn Aslam) and rejects it: «ولا معنى لقول من زعم أن الآية منسوخة الحكم» (5/415).' add: 'He rejects it because he limits the verse to those from whom jizya may be taken; idolaters and apostates, he says, Mohammed did compel, and had killed if they refused: «أكره على الإسلام قوما فأبى أن يقبل منهم إلا الإسلام، وحكم بقتلهم إن امتنعوا منه، وذلك كعبدة الأوثان من مشركي العرب، وكالمرتد عن دينه» (5/414-415).' And replace 'So the letter is right that the verse is not abrogated in al-Ṭabarī's judgement.' with 'So the letter is right that the verse is not abrogated in al-Ṭabarī's judgement, but his reason is a restriction the letter omits.'"
+   }
+  ]
+ },
+ {
+  "id": "I3465",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "The note quotes the Banū al-Naḍīr report twice (paragraph 1 and paragraph 4, same page 5/408) and repeats the argument; it reads as two drafts merged.",
+    "proposed_change": "Delete the first-paragraph sentence 'One report from Ibn ʿAbbās ties the verse ... (Jāmiʿ al-bayān 5/407–408). The sīra places that years before the conquest of Mecca.' and keep the fuller version in paragraph 4."
+   }
+  ]
+ },
+ {
+  "id": "I3466",
+  "ok": true
+ },
+ {
+  "id": "I3467",
+  "ok": true
+ },
+ {
+  "id": "I3468",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'One link, ʿAṭiyya al-ʿAwfī' understates: the ʿAwfī family chain (Muḥammad b. Saʿd < his father < his uncle < his father < his grandfather ʿAṭiyya) is weak throughout; the editor of Nawāsikh 1/299 calls it 'مسلسل بالضعفاء'. Taqrīb quote exact (https://shamela.ws/book/8609/319).",
+    "proposed_change": "Replace 'One link, ʿAṭiyya al-ʿAwfī, is' with 'The chain is weak throughout (\"a chain of weak narrators\", al-Malībārī on Nawāsikh 1/299); its best-known link, ʿAṭiyya al-ʿAwfī, is'."
+   }
+  ]
+ },
+ {
+  "id": "I3469",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "No English given, and the quote stops before 'بالإذن بالمحاربة' ('by the permission to fight'), which names the abrogating ground he rejects (5/415, https://shamela.ws/book/43/2722). Speaker is al-Ṭabarī.",
+    "proposed_change": "Replace '«ولا معنى لقول من زعم أن الآية منسوخة الحكم» (5/415)' with '«ولا معنى لقول من زعم أن الآية منسوخة الحكم، بالإذن بالمحاربة» (\"there is no sense in the claim that the verse's ruling was abrogated by the permission to fight\", 5/415)'."
+   }
+  ]
+ },
+ {
+  "id": "I3470",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I3464: agreement is in label only; al-Ṭabarī's non-abrogation rests on restriction to jizya-payers and explicitly excludes idolaters and apostates.",
+    "proposed_change": "See I3464."
+   }
+  ]
+ },
+ {
+  "id": "I3471",
+  "ok": true
+ },
+ {
+  "id": "I3472",
+  "ok": true
+ },
+ {
+  "id": "I3473",
+  "ok": true
+ },
+ {
+  "id": "I3474",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "al-Ṭabarī accepts this report as sound but says the verse, though revealed about a specific case, has a general ruling for all who may pay jizya (5/415, https://shamela.ws/book/43/2722: 'ذلك غير مدفوعة صحته، ولكن الآية قد تنزل في خاص من الأمر ثم يكون حكمها عاما في كل ما جانس المعنى'). The note uses the report only to date the verse, which is fair; no change needed beyond I3464.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3475",
+  "ok": true
+ },
+ {
+  "id": "I3476",
+  "ok": true
+ },
+ {
+  "id": "I3477",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "al-Naḥḥās is cited '1/259'; the Shamela edition is one volume, p. 259 (https://shamela.ws/book/13073/221); the Sources list says 'p. 259'. His words are 'قول ابن عباس في هذه الآية أولى الأقوال لصحة إسناده' = 'Ibn ʿAbbās's account is the preferable view because its chain is sound', and he concludes the verse is specific (مخصوصة), with the People of the Book ruled the same: a restriction, as in al-Ṭabarī.",
+    "proposed_change": "Replace 'al-Naḥḥās calls it the soundest report, «لصحة إسناده» (\"because its chain is sound\"), 1/259.' with 'al-Naḥḥās calls Ibn ʿAbbās's account the preferable view «لصحة إسناده» (\"because its chain is sound\") and concludes the verse is specific to such cases, with the People of the Book ruled the same (al-Nāsikh wa-l-mansūkh p. 259).'"
+   }
+  ]
+ },
+ {
+  "id": "I3478",
+  "ok": true
+ },
+ {
+  "id": "I3479",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "al-Qurṭubī 3/280 (https://shamela.ws/book/20855/1188) lists abrogation first of six views without preferring it; his second view is 'not abrogated, revealed about the People of the Book specifically ... those compelled are the idolaters', credited to al-Shaʿbī, Qatāda, al-Ḥasan and al-Ḍaḥḥāk. The note uses al-Ḍaḥḥāk for the abrogation view (from Ibn al-Jawzī) and also for the late/jizya placement (al-Ṭabarī no. 5829) without noting that the sources credit him with opposite positions. Speaker is correctly 'Sulaymān b. Mūsā', reported by al-Qurṭubī.",
+    "proposed_change": "After '(\"and this is reported from Ibn Masʿūd and many of the exegetes\"), 3/280' add: '; his second view, credited to al-Shaʿbī, Qatāda, al-Ḥasan and al-Ḍaḥḥāk, is that it is not abrogated but concerns the People of the Book only, and he does not choose between the six. (Ibn al-Jawzī credits al-Ḍaḥḥāk with abrogation; the sources disagree on him.)'"
+   },
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The note checks the chain of the late report (ʿAwfī) but not those of the abrogation reports it relies on: 'روي هذا عن ابن مسعود' is passive with no isnād; Ibn Zayd and Zayd b. Aslam are Successor opinions, not reports from a Companion; the late report from al-Ḍaḥḥāk is via Juwaybir, 'ضعيف جدا' (Taqrīb no. 987, https://shamela.ws/book/8609/69), which the note names but does not grade.",
+    "proposed_change": "After 'and al-Ḍaḥḥāk through Juwaybir (no. 5829)' add '(Juwaybir: \"very weak\", Ibn Ḥajar, Taqrīb no. 987)'; after 'reported from Ibn Masʿūd and many of the exegetes' add '(given without a chain)'."
+   }
+  ]
+ },
+ {
+  "id": "I3480",
+  "ok": true
+ },
+ {
+  "id": "I3481",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Ibn al-Jawzī, Nawāsikh 1/299 (https://shamela.ws/book/2176/270) gives abrogation as the second of two views (the first: muḥkam, restricted to jizya-payers) and does not choose; the editor (1/300 fn) says so. 'Ibn al-Jawzī gives the reason' can read as his own position.",
+    "proposed_change": "Replace 'Ibn al-Jawzī gives the reason,' with 'Ibn al-Jawzī reports, as the second of two views and without choosing between them,'."
+   }
+  ]
+ },
+ {
+  "id": "I3482",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "al-Ṭabarī no. 5825 (5/412, https://shamela.ws/book/43/2719): 'قال ابن زيد ... قال: قال منسوخ' = 'he said: it is abrogated'. Correct. No. 5833 (Zayd b. Aslam) does not use the word; al-Ṭabarī files it under 'وقال آخرون: هذه الآية منسوخة'. Accurate as worded ('has it from').",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3483",
+  "ok": true
+ },
+ {
+  "id": "I3484",
+  "ok": true
+ },
+ {
+  "id": "I3485",
+  "ok": true
+ },
+ {
+  "id": "I3486",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The late placements are a minority report group ... with Qatāda's restriction to jizya-payers beside them' blurs two things. The late dating (nos. 5829, 5832) is a minority among the occasion reports; but the restriction to jizya-payers is the reading al-Ṭabarī himself prefers (5/414, https://shamela.ws/book/43/2721: 'وأولى هذه الأقوال بالصواب قول من قال: نزلت هذه الآية في خاص من الناس'), and al-Naḥḥās agrees. Qatāda's reports are nos. 5827, 5828, 5830.",
+    "proposed_change": "Replace 'The late placements are a minority report group: Ibn ʿAbbās through al-ʿAwfī (no. 5832) and al-Ḍaḥḥāk through Juwaybir (no. 5829), with Qatāda's restriction to jizya-payers beside them (no. 5830).' with 'The late placements are two weak reports: Ibn ʿAbbās through al-ʿAwfī (no. 5832) and al-Ḍaḥḥāk through Juwaybir (no. 5829). They belong to the group that restricts the verse to jizya-payers (with Qatāda, nos. 5827-5830), which is the reading al-Ṭabarī prefers.'"
+   }
+  ]
+ },
+ {
+  "id": "I3487",
+  "ok": true
+ },
+ {
+  "id": "I3488",
+  "ok": true
+ },
+ {
+  "id": "I3489",
+  "ok": true
+ },
+ {
+  "id": "I3490",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "This note shows classical reports that point late (al-Ṭabarī nos. 5829, 5832), while the s13 section verdict says 'the one late dating of 2:256 found is a 20th-century inference'. They agree only if 'late dating' means an explicit 'after the Conquest'; as worded the verdict contradicts this note.",
+    "proposed_change": "In sections_final.json s13, replace 'the one late dating of 2:256 found is a 20th-century inference' with 'the only explicit \"after the Conquest\" dating of 2:256 found is a 20th-century inference (Ibn ʿĀshūr); two weak classical reports place it late without naming the Conquest'."
+   }
+  ]
+ },
+ {
+  "id": "I3491",
+  "ok": true
+ },
+ {
+  "id": "I3492",
+  "ok": true
+ },
+ {
+  "id": "I3493",
+  "ok": true
+ },
+ {
+  "id": "I3494",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; pages 2715 (5812), 2719 (5825), 2720 (5829-5830), 2721 (5832-5833).",
+    "proposed_change": "Replace 'shamela.ws/book/43' with 'shamela.ws/book/43/2715, /2719, /2720, /2721'."
+   }
+  ]
+ },
+ {
+  "id": "I3495",
+  "ok": true
+ },
+ {
+  "id": "I3496",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "'1/259' should be 'p. 259' (one-volume edition), and the link is the book home; page is https://shamela.ws/book/13073/221.",
+    "proposed_change": "Replace 'al-Naḥḥās, al-Nāsikh wa-l-mansūkh 1/259 (shamela.ws/book/13073)' with 'al-Naḥḥās, al-Nāsikh wa-l-mansūkh p. 259 (shamela.ws/book/13073/221)'."
+   }
+  ]
+ },
+ {
+  "id": "I3497",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; page https://shamela.ws/book/20855/1188.",
+    "proposed_change": "Use the page link."
+   }
+  ]
+ },
+ {
+  "id": "I3498",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; page https://shamela.ws/book/2176/270.",
+    "proposed_change": "Use the page link."
+   }
+  ]
+ },
+ {
+  "id": "I3499",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; page https://shamela.ws/book/23604/3537.",
+    "proposed_change": "Use the page link."
+   }
+  ]
+ },
+ {
+  "id": "I3500",
+  "ok": true
+ },
+ {
+  "id": "I3501",
+  "ok": true
+ },
+ {
+  "id": "I3502",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in Sources list (escaped by build.py line 511).",
+    "proposed_change": "Delete sources[10]-[15] of this note; the page links go in sources[1]-[9]."
+   }
+  ]
+ },
+ {
+  "id": "I3503",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw HTML, and an internal editing remark '(corrected 20 Dec 2026: was linked to ... /3668 ...)' shows to readers in the Sources list.",
+    "proposed_change": "Delete this entry (sources[3] already gives the corrected link)."
+   }
+  ]
+ },
+ {
+  "id": "I3504",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3505",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3506",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3507",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3508",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "The same letter sentence is rated severity 2, category 'omitted' ('disputed dating stated as fact') in aud-f7-dating and severity 3, category 'origin' ('Wrong in both versions') here. The verdict wording 'wrong' is defensible for 'it is known', but the two notes should not grade the same claim differently.",
+    "proposed_change": "Align the two: either set aud-f7-dating to severity 3, or set this note's verdict_line to 'Disputed in both versions: a weak minority dating stated as known' with severity 2."
+   }
+  ]
+ },
+ {
+  "id": "I3509",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "ومن المعلوم = 'it is known / it is established'. In classical scholarly usage المعلوم (esp. معلوم من الدين بالضرورة) signals settled, undisputed knowledge, so the note is right to read it as a claim of consensus, not a hedge.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3510",
+  "ok": true
+ },
+ {
+  "id": "I3511",
+  "ok": true
+ },
+ {
+  "id": "I3512",
+  "ok": true
+ },
+ {
+  "id": "I3513",
+  "ok": true
+ },
+ {
+  "id": "I3514",
+  "ok": true
+ },
+ {
+  "id": "I3515",
+  "ok": true
+ },
+ {
+  "id": "I3516",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "As in aud-f7-dating: 'One link of the chain' understates; the whole ʿAwfī family chain is weak ('مسلسل بالضعفاء', al-Malībārī on Nawāsikh 1/299, https://shamela.ws/book/2176/270).",
+    "proposed_change": "Replace 'One link of the chain, ʿAṭiyya al-ʿAwfī, is' with 'The chain is weak throughout; its best-known link, ʿAṭiyya al-ʿAwfī, is'."
+   }
+  ]
+ },
+ {
+  "id": "I3517",
+  "ok": true
+ },
+ {
+  "id": "I3518",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 1,
+    "finding": "The ʿAwfī chain is graded but Juwaybir is not, although he is weaker: 'راوي التفسير ضعيف جدا' (Ibn Ḥajar, Taqrīb no. 987, https://shamela.ws/book/8609/69). Grading him strengthens the note's 'weak' label.",
+    "proposed_change": "After 'No. 5829, al-Ḍaḥḥāk through Juwaybir' add '(Juwaybir: \"very weak\", Taqrīb no. 987)'."
+   }
+  ]
+ },
+ {
+  "id": "I3519",
+  "ok": true
+ },
+ {
+  "id": "I3520",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Zād al-maʿād 5/83 (https://shamela.ws/book/21713/1971): 'after Tabūk' is in the view introduced 'وقالت طائفة', which Ibn al-Qayyim then argues for; 'in year 9' is not on the page, and the same page dates Barāʾa (which contains the jizya verse 9:29) to 'سنة ثمان'. So the page is internally inconsistent on the date.",
+    "proposed_change": "Replace 'In the view Ibn al-Qayyim reports and prefers, the jizya verse came down after Tabūk, in year 9' with 'In the view Ibn al-Qayyim reports and argues for, the jizya verse came down after Tabūk (year 9), though a few lines earlier he dates Barāʾa, where that verse stands, to year 8'."
+   }
+  ]
+ },
+ {
+  "id": "I3521",
+  "ok": true
+ },
+ {
+  "id": "I3522",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'each support he gives for the date fails on his own pages' is stronger than the evidence. His main support (3/26, https://shamela.ws/book/9776/1282) is that a sūra's revelation can run for years; that is well attested for al-Baqara itself: Ibn ʿAbbās, 'آخر آية نزلت على النبي ﷺ آية الربا' (al-Bukhārī no. 4544, Sulṭāniyya 6/33, https://shamela.ws/book/1681/6636), i.e. 2:278ff, in al-Baqara. His 4:176 example is from another sūra, but the principle stands. What fails is the inference from the principle to this verse's date, not the principle.",
+    "proposed_change": "Replace 'and each support he gives for the date fails on his own pages.' with 'His supports show only that a late date is possible (al-Baqara did stay open to the end: Ibn ʿAbbās, \"the last verse revealed to Mohammed was the verse of usury\", al-Bukhārī 4544); none shows that this verse is late.' and in the bullet 'His \"last verse revealed\" report concerns 4:176, in another sūra.' add ' (a better example was at hand in al-Baqara itself, al-Bukhārī 4544, but it still dates only those verses)'."
+   }
+  ]
+ },
+ {
+  "id": "I3523",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Quote stops at 'بعد فتح مكة' and drops 'واستخلاص بلاد العرب' (and the securing of the Arab lands) with no ellipsis; the preceding premise ('وقد تقرر في صدر الإسلام قتال المشركين على الإسلام' + the 'umirtu' hadith) is what the 'cannot be before fighting' rests on.",
+    "proposed_change": "Extend the quote to '... نزلت بعد فتح مكة واستخلاص بلاد العرب' and the English to '... after the Conquest of Mecca and the securing of the Arab lands'."
+   }
+  ]
+ },
+ {
+  "id": "I3524",
+  "ok": true
+ },
+ {
+  "id": "I3525",
+  "ok": true
+ },
+ {
+  "id": "I3526",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "'The letter turns it into 'so it cannot be abrogated'' puts a paraphrase in quotation marks as if it were the letter's words. Letter EN: 'hence, no one can claim that it was abrogated'; AR: 'فلا يستطيع أحد أن يقول بأنها منسوخة'.",
+    "proposed_change": "Replace 'The letter turns it into 'so it cannot be abrogated'.' with 'The letter turns it into 'hence, no one can claim that it was abrogated'.'"
+   }
+  ]
+ },
+ {
+  "id": "I3527",
+  "ok": true
+ },
+ {
+  "id": "I3528",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Fātiḥa preface 1/135 (https://shamela.ws/book/9776/166) does not say a sūra can stay open for years, but it does say some sūras came down in parts: 'وقال بعضهم هي أول سورة نزلت كاملة أي غير منجمة، بخلاف سورة القلم'. 'Does not say so' is right on years, but the page is not empty of the idea.",
+    "proposed_change": "Replace 'the preface (1/135) does not say so.' with 'the preface (1/135) says only that some sūras, unlike the Fātiḥa, came down in parts; it says nothing about years.'"
+   }
+  ]
+ },
+ {
+  "id": "I3529",
+  "ok": true
+ },
+ {
+  "id": "I3530",
+  "ok": true
+ },
+ {
+  "id": "I3531",
+  "ok": true
+ },
+ {
+  "id": "I3532",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I3522: the rebuttal 'concerns 4:176, in another sūra' misses that al-Baqara itself has verses from the last months (al-Bukhārī 4544, https://shamela.ws/book/1681/6636).",
+    "proposed_change": "See I3522."
+   }
+  ]
+ },
+ {
+  "id": "I3533",
+  "ok": true
+ },
+ {
+  "id": "I3534",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This note links Abū Dāwūd 2682 to the Arnaʾūṭ edition (https://shamela.ws/book/117359/2206) while aud-f7-dating links the Muḥyī al-Dīn edition (https://shamela.ws/book/1726/3669). Both correct; the reader sees two editions for one hadith.",
+    "proposed_change": "Optional: use one edition in both notes, with the volume/page of that edition."
+   }
+  ]
+ },
+ {
+  "id": "I3535",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn ʿĀshūr's 'أنه عليه السلام أخذ الجزية من جميع الكفار' (3/27, https://shamela.ws/book/9776/1283) is his answer to the abrogationists (Ibn Masʿūd, Sulaymān b. Mūsā), and he adds that they perhaps meant specification (تخصيص) by 'abrogation'. The note calls it 'his premise' for the date; it is rather his ground against abrogation.",
+    "proposed_change": "Replace 'His premise' with 'His answer to the abrogationists'."
+   }
+  ]
+ },
+ {
+  "id": "I3536",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn al-Qayyim (5/83, https://shamela.ws/book/21713/1971) contradicts the fact ('ولم يأخذها من مشركي العرب') but, in the view he argues for, supports Ibn ʿĀshūr's legal point: jizya may be taken from all nations, and the Arab idolaters paid none only because they had all converted before the jizya verse came down. 'Contradicted' is fair on the fact only.",
+    "proposed_change": "After '('he did not take it from the Arab polytheists'), Zād al-maʿād 5/83' add ', though Ibn al-Qayyim himself argues that it could have been taken from them, and was not only because they had already become Muslim'."
+   }
+  ]
+ },
+ {
+  "id": "I3537",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Tafsīr al-Manār 3/31 (https://shamela.ws/book/12304/825): the quoted words are Rashīd Riḍā's ('أقول'), not ʿAbduh's; the Sources list says 'ʿAbduh and Riḍā'.",
+    "proposed_change": "Replace 'The modernist Tafsīr al-Manār dates the verse early:' with 'Rashīd Riḍā, in the modernist Tafsīr al-Manār, dates the verse early:'."
+   }
+  ]
+ },
+ {
+  "id": "I3538",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'هذا ما يظهر لنا' is followed on the page by 'في معنى الآية' (3/27, https://shamela.ws/book/9776/1283): he hedges his whole reading of the verse, of which the date is part. The note implies it hedges the date specifically.",
+    "proposed_change": "Replace «هذا ما يظهر لنا» ('this is what appears to us') with «هذا ما يظهر لنا في معنى الآية» ('this is what appears to us on the meaning of the verse')."
+   }
+  ]
+ },
+ {
+  "id": "I3539",
+  "ok": true
+ },
+ {
+  "id": "I3540",
+  "ok": true
+ },
+ {
+  "id": "I3541",
+  "ok": true
+ },
+ {
+  "id": "I3542",
+  "ok": true
+ },
+ {
+  "id": "I3543",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "The biography gives 1945 only; '1364' is the note's conversion (1945 falls in 1364-1365 AH).",
+    "proposed_change": "Replace 'reappointed in 1364/1945' with 'reappointed in 1945'."
+   }
+  ]
+ },
+ {
+  "id": "I3544",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 2,
+    "finding": "'Salafi critics attack his Ashʿarī creed and his rationalism, not his learning' has no source in the note; the appendix relies on web summaries not checked on a page.",
+    "proposed_change": "Either cite a page in the note (the appendix's sources, once verified) or delete the sentence."
+   }
+  ]
+ },
+ {
+  "id": "I3545",
+  "ok": true
+ },
+ {
+  "id": "I3546",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "kalemtayeb.com could not be opened from the container (Agent 2: proxy 403). Unverified.",
+    "proposed_change": "Check on PC; if it does not say this, delete the sentence."
+   }
+  ]
+ },
+ {
+  "id": "I3547",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "'أبطل الله القتال على الدين وأبقى القتال على توسيع سلطانه' rendered 'kept fighting to expand His dominion'. The pronoun in سلطانه refers most naturally to the religion/Islam: the same paragraph speaks of 'الدخول تحت سلطان الإسلام' and the example given is 9:29 (fight the People of the Book until they pay jizya). 'His (God's) dominion' changes the sense.",
+    "proposed_change": "Replace '(\\'God annulled fighting for religion and kept fighting to expand His dominion\\')' with '(\\'God annulled fighting over religion and kept fighting to extend its [Islam's] rule\\')'."
+   }
+  ]
+ },
+ {
+  "id": "I3548",
+  "ok": true
+ },
+ {
+  "id": "I3549",
+  "ok": true
+ },
+ {
+  "id": "I3550",
+  "ok": true
+ },
+ {
+  "id": "I3551",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; pages 166 (1/135), 1282 (3/26), 1283 (3/27).",
+    "proposed_change": "Use page links."
+   }
+  ]
+ },
+ {
+  "id": "I3552",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; Abū Dāwūd 2682 https://shamela.ws/book/1726/3669 (or Arnaʾūṭ /117359/2206); al-Ṭabarī no. 5812 https://shamela.ws/book/43/2715.",
+    "proposed_change": "Add the links."
+   }
+  ]
+ },
+ {
+  "id": "I3553",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "Book-home link; page https://shamela.ws/book/21713/1971.",
+    "proposed_change": "Use page link."
+   }
+  ]
+ },
+ {
+  "id": "I3554",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; page https://shamela.ws/book/12304/825. The edition label 'al-Hayʾa al-Miṣriyya' is not confirmed on the Shamela page.",
+    "proposed_change": "Add the link; drop the edition label unless confirmed."
+   }
+  ]
+ },
+ {
+  "id": "I3555",
+  "ok": true
+ },
+ {
+  "id": "I3556",
+  "ok": true
+ },
+ {
+  "id": "I3557",
+  "ok": true
+ },
+ {
+  "id": "I3558",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link; page https://shamela.ws/book/12286/5476.",
+    "proposed_change": "Add the link."
+   }
+  ]
+ },
+ {
+  "id": "I3559",
+  "ok": true
+ },
+ {
+  "id": "I3560",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Unverifiable from container (see I3546).",
+    "proposed_change": "Check on PC."
+   }
+  ]
+ },
+ {
+  "id": "I3561",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate in the Sources list (build.py line 511 escapes it).",
+    "proposed_change": "Delete sources[11]-[16]; put links in sources[1]-[10]."
+   }
+  ]
+ },
+ {
+  "id": "I3562",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3563",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3564",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3565",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3566",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Raw-HTML duplicate.",
+    "proposed_change": "Delete."
+   }
+  ]
+ },
+ {
+  "id": "I3567",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Title '\"No one can claim it was abrogated\": the Saudi Grand Mufti did' overstates. Ibn Bāz (Majmūʿ fatāwā 5/408-409, https://shamela.ws/book/21537/2457, /2458) reports two scholarly views and chooses neither explicitly; he then adds the Burayda hadith (Muslim 1731) 'ويدل على هذا المعنى أيضا' in support of the second (jizya) reading. What the page does show is that a senior mufti treats abrogation as a standing scholarly view, which is enough to contradict 'no one can claim'. (The fatwa's heading 'آية منسوخة' is probably the compiler's.)",
+    "proposed_change": "Replace the title with '\"No one can claim it was abrogated\": the Saudi Grand Mufti lists abrogation as one of two scholarly views'. In the lead, replace 'The Grand Mufti of Saudi Arabia gave abrogation as one of the scholars' two readings of the verse' with 'The Grand Mufti of Saudi Arabia gave abrogation as one of the scholars' two readings of the verse, without rejecting it (he adds evidence for the other)'."
+   }
+  ]
+ },
+ {
+  "id": "I3568",
+  "ok": true
+ },
+ {
+  "id": "I3569",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn ʿUthaymīn's 'Islam forces no one' is said of jizya-payers: the sentence before rules that once they offer jizya 'فلا يجوز قتالهم' (8/60, https://shamela.ws/book/10649/3126). The note does say this later. Fine.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3570",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Biographical descriptions ('Grand Mufti 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee'; Ibn ʿUthaymīn 'the leading Ḥanbalī jurist of his generation') carry no source; the second is an evaluation.",
+    "proposed_change": "Replace 'the leading Ḥanbalī jurist of his generation' with 'a leading Ḥanbalī jurist', and add a source for the offices (e.g. al-Aʿlām supplement or the Council's own biography) or drop the dates."
+   }
+  ]
+ },
+ {
+  "id": "I3571",
+  "ok": true
+ },
+ {
+  "id": "I3572",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This quote is on 5/409 (https://shamela.ws/book/21537/2458); the inline link points only to 5/408.",
+    "proposed_change": "Replace 'Majmūʿ fatāwā 5/408 to 409' link with two links: 5/408 (/2457) and 5/409 (/2458)."
+   }
+  ]
+ },
+ {
+  "id": "I3573",
+  "ok": true
+ },
+ {
+  "id": "I3574",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Accurate. Context on the page: he is rebutting 'ما يدعيه اليهود والنصارى اليوم ... أن الإسلام دين جبروت'. Speaker is Ibn ʿUthaymīn (oral commentary), not the Council.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3575",
+  "ok": true
+ },
+ {
+  "id": "I3576",
+  "ok": true
+ },
+ {
+  "id": "I3577",
+  "ok": true
+ },
+ {
+  "id": "I3578",
+  "ok": true
+ },
+ {
+  "id": "I3579",
+  "ok": true
+ },
+ {
+  "id": "I3580",
+  "ok": true
+ },
+ {
+  "id": "I3581",
+  "ok": true
+ },
+ {
+  "id": "I3582",
+  "ok": true
+ },
+ {
+  "id": "I3583",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'Wrong in the English only: the Arabic limits it to private devotion' is firmer than the Arabic allows. 'على كل صغيرة وكبيرة هي بين العبد وربه' is an indefinite noun with a descriptive clause; it most naturally means 'every matter, small or large, that is between the servant and his Lord', but it can also be read as describing all such matters as private. The next sentences attack the group's armed 'ḥisba' wholesale ('ولا يعهد عن أي من الصحابة فعل ذلك'), which fits the broader reading. The English 'even in' widens it; the Arabic is narrower on its face but not unambiguous.",
+    "proposed_change": "Replace the verdict line with 'English widens it: the Arabic, read naturally, limits the objection to private devotion' and add to the body after 'which the schools assign to the ruler.': 'The clause can also be read as calling all such matters private; the letter's next sentences, which deny any Companion precedent for ḥisba patrols, lean that way.'"
+   }
+  ]
+ },
+ {
+  "id": "I3584",
+  "ok": true
+ },
+ {
+  "id": "I3585",
+  "ok": true
+ },
+ {
+  "id": "I3586",
+  "ok": true
+ },
+ {
+  "id": "I3587",
+  "ok": true
+ },
+ {
+  "id": "I3588",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'the classical hisba over public acts (enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler' has no source. al-Māwardī in his own voice supports public prayer: the muḥtasib must make a settled community hold Friday prayer and discipline neglect ('فواجب أن يأخذهم بإقامتها، ويأمرهم بفعلها، ويؤدب على الإخلال بها', al-Aḥkām al-sulṭāniyya p. 354, https://shamela.ws/book/22881/351); market morals p. 350 (editor's footnote quoting Ibn Taymiyya, https://shamela.ws/book/22881/347, speaker = editor/Ibn Taymiyya, not al-Māwardī). 'Fasting' and 'dress' are not on these pages.",
+    "proposed_change": "Replace '(enforcing public prayer, fasting, dress and market morals), which the schools assign to the ruler.' with '(enforcing public prayer and market morals), which the jurists assign to the ruler and his muḥtasib (al-Māwardī, al-Aḥkām al-sulṭāniyya p. 354: the muḥtasib \"must make them hold it, order them to perform it, and discipline them for neglecting it\", of the Friday prayer).' and add the source 'al-Māwardī, al-Aḥkām al-sulṭāniyya p. 354 (shamela.ws/book/22881/351)'."
+   }
+  ]
+ },
+ {
+  "id": "I3589",
+  "ok": true
+ },
+ {
+  "id": "I3590",
+  "ok": true
+ },
+ {
+  "id": "I3591",
+  "ok": true
+ },
+ {
+  "id": "I3592",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Two problems. (1) The Arabic 'ولا يعهد عن أي من الصحابة فعل ذلك' = 'it is not known of any of the Companions that they did this'. عهد in the classical lexicon is 'to know, be acquainted with' (العهد: المعرفة), so the Arabic claims absence of a known precedent; the English 'not a single one of the Companions did this' is the absolute claim. One obscure report weakens the Arabic less than the English. (2) 'ذلك' refers to the preceding sentence: armed men patrolling ('سلطتم على الناس مسلحين يمشون بينهم يسمون أنفسهم الحسبة ... يحاسبون العباد'). The note itself concedes the Samrāʾ report 'does not show organised patrols', so it does not break the claim as the letter frames it.",
+    "proposed_change": "Replace the verdict line with 'Overstated in the English (\"not a single one\"); the Arabic says only that no Companion is known to have done it' and replace 'It does break 'not a single one'.' with 'It breaks the English \"not a single one\" only if \"this\" is read as any one person disciplining in public; the letter's \"this\" is armed patrols, and the Arabic claims only that none is known.'"
+   }
+  ]
+ },
+ {
+  "id": "I3593",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "يُعهد (passive of عهد): classical sense 'to be known, to be met with' (Lisān al-ʿArab, root ʿ-h-d: 'العهد: المعرفة', 'عهدته بمكان كذا أي لقيته'). The page treats the Arabic as identical to the English absolute; it is a claim about what is known.",
+    "proposed_change": "See I3592."
+   }
+  ]
+ },
+ {
+  "id": "I3594",
+  "ok": true
+ },
+ {
+  "id": "I3595",
+  "ok": true
+ },
+ {
+  "id": "I3596",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The description is by the eyewitness Abū Balj Yaḥyā b. Abī Sulaym (al-Ṭabarānī 24/311 no. 785, https://shamela.ws/book/1733/25657); the note's wording ('describes Samrāʾ') is neutral and fine. 'Who had lived in Mohammed's time': al-Albānī counts her a Companion (al-Radd al-mufḥim p. 155 fn, citing al-Dhahabī's Tajrīd).",
+    "proposed_change": "Replace 'who had lived in Mohammed's time' with 'whom al-Albānī, following al-Dhahabī, counts as a Companion'."
+   }
+  ]
+ },
+ {
+  "id": "I3597",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "إسناده جيد = 'its chain is good' (jayyid, between ṣaḥīḥ and ḥasan). Rendering ''good'' is right; the grading is al-Albānī's (20th c.); al-Haythamī says its men are trustworthy.",
+    "proposed_change": "Replace 'Al-Albānī grades its chain «إسناده جيد» ('good')' with 'Al-Albānī grades its chain «إسناده جيد» ('its chain is good')'."
+   }
+  ]
+ },
+ {
+  "id": "I3598",
+  "ok": true
+ },
+ {
+  "id": "I3599",
+  "ok": true
+ },
+ {
+  "id": "I3600",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "Contradicts the previous sentence of the same note ('it does not show organised patrols'), since the letter's 'this' is organised armed patrols. See I3592.",
+    "proposed_change": "See I3592."
+   }
+  ]
+ },
+ {
+  "id": "I3601",
+  "ok": true
+ },
+ {
+  "id": "I3602",
+  "ok": true
+ },
+ {
+  "id": "I3603",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "يعزر = to impose a discretionary punishment (taʿzīr), not just 'punish'. Acceptable; 'impose discretionary punishment' is more exact.",
+    "proposed_change": "Optional: '(\\'the volunteer may not impose a discretionary punishment for a wrong\\')'."
+   }
+  ]
+ },
+ {
+  "id": "I3604",
+  "ok": true
+ },
+ {
+  "id": "I3605",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The office is a later one' is not on al-Māwardī's page (Agent 2). The page supports only that the muḥtasib is appointed (منصوب).",
+    "proposed_change": "Replace 'The office is a later one, a ruler's appointment,' with 'The office is a ruler's appointment,'."
+   }
+  ]
+ },
+ {
+  "id": "I3606",
+  "ok": true
+ },
+ {
+  "id": "I3607",
+  "ok": true
+ },
+ {
+  "id": "I3608",
+  "ok": true
+ },
+ {
+  "id": "I3609",
+  "ok": true
+ },
+ {
+  "id": "I3610",
+  "ok": true
+ },
+ {
+  "id": "I3611",
+  "ok": true
+ },
+ {
+  "id": "I3612",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Confirmed classically: Lisān al-ʿArab 4/116 (https://shamela.ws/book/1687/2076) 'وجبر الرجل على الأمر يجبره جبرا وجبورا وأجبره: أكرهه، والأخيرة أعلى'; 4/113 (https://shamela.ws/book/1687/2073) al-Azharī: 'الإجبار وهو القهر والإكراه'. 'Compelled' is right. Note: English 'oblige' can also mean 'compel', so 'obliged' is ambiguous rather than simply wrong.",
+    "proposed_change": "Add the lexicon support to the body: after 'comes from the root j-b-r, jabr (compulsion),' insert '(Lisān al-ʿArab 4/116: أجبره = أكرهه, \"forced him\")'."
+   }
+  ]
+ },
+ {
+  "id": "I3613",
+  "ok": true
+ },
+ {
+  "id": "I3614",
+  "ok": true
+ },
+ {
+  "id": "I3615",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "رغماً عنهم = 'against their will'. The construction رغماً عن is later usage (classical: على رغمهم / رغم أنوفهم), but the meaning is not in doubt. The note's gloss is right.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3616",
+  "ok": true
+ },
+ {
+  "id": "I3617",
+  "ok": true
+ },
+ {
+  "id": "I3618",
+  "ok": true
+ },
+ {
+  "id": "I3619",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The letter's 'ولا يخرجن' / 'they are not allowed to leave their homes' (§14) is a charge against a ruling group's policy for all women. The note answers with a husband's right over his own wife (al-Mughnī 7/295). That is a different power held by a different person; the manuals do not give a ruler or armed group power to keep all women indoors. The comparison does not show that the letter's objection to confinement is un-classical.",
+    "proposed_change": "Replace 'for confinement, the Ḥanbalī manual.' with 'for confinement, the Ḥanbalī manual gives the power to a husband over his own wife, not to a ruler over women in general, so it does not answer the letter's charge as made.'"
+   }
+  ]
+ },
+ {
+  "id": "I3620",
+  "ok": true
+ },
+ {
+  "id": "I3621",
+  "ok": true
+ },
+ {
+  "id": "I3622",
+  "ok": true
+ },
+ {
+  "id": "I3623",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Condition cut: the Ḥanbalī ruling in the matn (al-Khiraqī) is 'وإذا زوج الرجل ابنته البكر، فوضعها في كفاءة، فالنكاح ثابت، وإن كرهت، كبيرة كانت أو صغيرة' (al-Mughnī 7/40, https://shamela.ws/book/8463/2850): only to a suitable match (كفاءة). Also al-Inṣāf 8/55 (https://shamela.ws/book/21609/3598): 'فعلى المذهب: يستحب إذنها. وكذا إذن أمها'. Speaker: the quote is Ibn Qudāma setting out the first of two reports from Aḥmad; the Mālikī and Shāfiʿī attribution is his report, not those schools' own texts (the note says 'as Ibn Qudāma reports them', good).",
+    "proposed_change": "After '(\\'he may compel her to marry and marry her off without her permission ... this is the school of Mālik, Ibn Abī Laylā, al-Shāfiʿī and Isḥāq\\')' add ', provided the match is suitable (كفاءة), as the base text states; the school still recommends asking her and her mother (al-Inṣāf 8/55)'."
+   }
+  ]
+ },
+ {
+  "id": "I3624",
+  "ok": true
+ },
+ {
+  "id": "I3625",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'وعليه جماهير الأصحاب' = 'and the great majority of the school's authorities hold it'; 'most' is fine. 'مطلقا' = 'without qualification' is right.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3626",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn Qudāma's list for the consent view also has Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir (7/40); al-Inṣāf adds that al-Fāʾiq calls it 'الأصح' and al-Zarkashī 'أظهر'. The minority view inside the school has weighty backers.",
+    "proposed_change": "After 'as do al-Awzāʿī, al-Thawrī and the Ḥanafīs according to Ibn Qudāma' add ', with Abū ʿUbayd, Abū Thawr and Ibn al-Mundhir; within the school al-Zarkashī calls it the more evident view'."
+   }
+  ]
+ },
+ {
+  "id": "I3627",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Ibn Qudāma qualifies the rule a few lines later on the same page (7/295, https://shamela.ws/book/8463/3105): 'ولكن لا ينبغي للزوج منعها من عيادة والديها وزيارتهما؛ لأن في ذلك قطيعة لهما ... وقد أمر الله تعالى بالمعاشرة بالمعروف، وليس هذا من المعاشرة بالمعروف', and on mosques 'وظاهر الحديث يمنعه من منعها'. The note quotes the right and drops the author's own limit.",
+    "proposed_change": "After the translation ending 'or attend the funeral of one of them').' add 'He adds that the husband \"should not\" stop her visiting her parents, since that cuts kinship and \"is not living together in kindness\"; the right stands, the exercise is discouraged.'"
+   }
+  ]
+ },
+ {
+  "id": "I3628",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I3619 (husband vs ruler) and I3623 (suitability condition). 'The position the letter treats as un-Islamic' is the father's ijbār only if the letter's 'forced to marry your fighters' is read as fathers marrying daughters to fighters; the letter does not say who does the forcing.",
+    "proposed_change": "Replace 'So the position the letter treats as un-Islamic is, for the father's compulsion,' with 'So if the letter's objection is to compelled marriage as such, the position it rejects is, for the father's compulsion,'."
+   }
+  ]
+ },
+ {
+  "id": "I3629",
+  "ok": true
+ },
+ {
+  "id": "I3630",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "Ijbār as the guardian's power is a fiqh term (Ibn al-Mundhir's consensus on the father marrying off a minor virgin, al-Mughnī 7/40). 'For some also the grandfather' (the Shāfiʿī view) is not on the cited pages.",
+    "proposed_change": "Either cite a Shāfiʿī page for the grandfather or drop '(the father, for some also the grandfather)' to '(the father)'."
+   }
+  ]
+ },
+ {
+  "id": "I3631",
+  "ok": true
+ },
+ {
+  "id": "I3632",
+  "ok": true
+ },
+ {
+  "id": "I3633",
+  "ok": true
+ },
+ {
+  "id": "I3634",
+  "ok": true
+ },
+ {
+  "id": "I3635",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'كيف يصح ذلك والله تعالى يقول ...' = 'how can that be valid, when God says ...' (يصح = be valid/sound; in fiqh usage of a contract 'valid'). The question continues with Q 4:1 and a hadith on women; 'how can that be right' is acceptable.",
+    "proposed_change": "Optional: '(\\'how can that be valid, when God says ...\\')'."
+   }
+  ]
+ },
+ {
+  "id": "I3636",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'for adult women only the Ḥanafīs and Ibn Taymiyya reject it' contradicts the note's own earlier sentence (Aḥmad's second report, Abū Bakr, al-Awzāʿī, al-Thawrī) and the cited page (al-Mughnī 7/40, https://shamela.ws/book/8463/2850: 'والثانية، ليس له ذلك، اختارها أبو بكر. وهو مذهب الأوزاعي، والثوري، وأبي عبيد، وأبي ثور، وأصحاب الرأي، وابن المنذر').",
+    "proposed_change": "Replace 'for adult women only the Ḥanafīs and Ibn Taymiyya reject it.' with 'for adult women, among the four schools only the Ḥanafīs reject it, with a report from Aḥmad (chosen by Abū Bakr and Ibn Taymiyya) and al-Awzāʿī, al-Thawrī, Abū Thawr and Ibn al-Mundhir.'"
+   }
+  ]
+ },
+ {
+  "id": "I3637",
+  "ok": true
+ },
+ {
+  "id": "I3638",
+  "ok": true
+ },
+ {
+  "id": "I3639",
+  "ok": true
+ },
+ {
+  "id": "I3640",
+  "ok": true
+ },
+ {
+  "id": "I3641",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 1,
+    "finding": "The note faults the letter for giving only the favourable grading, but its own list of favourable gradings omits two on the very page it cites: al-ʿIrāqī ('قد صحح بعض الأئمة بعض طرقه') and Ibn Ḥajar, who calls Ibn Mājah's wording, pig clause included, 'حسن' (Kashf al-khafāʾ 2/49, https://shamela.ws/book/9576/598). 'al-Suyūṭī counted fifty routes' has no page.",
+    "proposed_change": "Replace 'On the other side, al-Mizzī (quoted by the letter) holds that its routes reach ḥasan, al-Suyūṭī counted fifty routes,' with 'On the other side, al-Mizzī (quoted by the letter) holds that its routes reach ḥasan, al-ʿIrāqī says some imams graded some routes sound, Ibn Ḥajar calls Ibn Mājah's version ḥasan (all in Kashf al-khafāʾ 2/49),' and either add a page for al-Suyūṭī's fifty routes or delete that clause."
+   }
+  ]
+ },
+ {
+  "id": "I3642",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The grading is al-Būṣīrī's (Miṣbāḥ al-zujāja), quoted in ʿAbd al-Bāqī's editorial note under Ibn Mājah no. 224 (https://shamela.ws/book/1198/267); Ibn Mājah himself gives no grading. The note's 'with its notes: al-Zawāʾid' is correct but could name al-Būṣīrī.",
+    "proposed_change": "Replace 'with its notes: al-Zawāʾid,' with 'with the editor's note quoting al-Būṣīrī's al-Zawāʾid,'."
+   }
+  ]
+ },
+ {
+  "id": "I3643",
+  "ok": true
+ },
+ {
+  "id": "I3644",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "al-Albānī's grading is printed without link; it is the grading appended on the Shamela Ibn Mājah page (https://shamela.ws/book/1198/267), not al-Albānī's own book.",
+    "proposed_change": "After 'al-Albānī grades it ṣaḥīḥ' add '(grading appended to Ibn Mājah no. 224 on Shamela)'."
+   }
+  ]
+ },
+ {
+  "id": "I3645",
+  "ok": true
+ },
+ {
+  "id": "I3646",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Chain of quotation: al-ʿAjlūnī quotes al-Sakhāwī (al-Maqāṣid al-ḥasana), who quotes Ibn ʿAbd al-Barr, al-Bayhaqī and (via Ibn al-Jawzī) Aḥmad. The note credits each to the original speaker and the entry to al-ʿAjlūnī: acceptable. al-ʿAjlūnī's own conclusion on the page is the favourable side (al-Mizzī, Ibn Ḥajar), so 'lists the critics before al-Mizzī' is accurate.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3647",
+  "ok": true
+ },
+ {
+  "id": "I3648",
+  "ok": true
+ },
+ {
+  "id": "I3649",
+  "ok": true
+ },
+ {
+  "id": "I3650",
+  "ok": true
+ },
+ {
+  "id": "I3651",
+  "ok": true
+ },
+ {
+  "id": "I3652",
+  "ok": true
+ },
+ {
+  "id": "I3653",
+  "ok": true
+ },
+ {
+  "id": "I3654",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page link; entry starts 2/48 (https://shamela.ws/book/9576/597), quotes on 2/49 (/598), Ibn al-Mubārak 2/50 (/599).",
+    "proposed_change": "Add '(shamela.ws/book/9576/597-599)' and change '2/49–50' to '2/48–50'."
+   }
+  ]
+ },
+ {
+  "id": "I3655",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Title 'a Companion in al-Bukhārī disagrees' overstates. In the hadith (al-Bukhārī 4922, https://shamela.ws/book/735/7393) Jābir only relays Mohammed's account of being called after his retreat at Ḥirāʾ; the claim that al-Muddaththir was first is Abū Salama's (and Jābir's) inference. The fuller version (al-Bukhārī no. 4) has 'فإذا الملك الذي جاءني بحراء', i.e. an earlier revelation. Ibn Ḥajar (Fatḥ al-Bārī 8/678, https://shamela.ws/book/1673/5025) harmonises: al-Muddaththir is first 'after the lapse of revelation' or first with the command to warn, 'لا أن المراد أنها أولية مطلقة', and quotes al-Kirmānī: 'استخرج جابر أول ما نزل يا أيها المدثر باجتهاد وليس هو من روايته، والصحيح ما وقع في حديث عائشة'.",
+    "proposed_change": "Replace the title with ''The first word revealed was Read': the standard view, with a minority report in al-Bukhārī' and add at the end of the body: 'The commentators reconcile the two: Jābir's own version has \"the angel who came to me at Ḥirāʾ\", so al-Muddaththir is first after the pause in revelation, not first absolutely; al-Kirmānī calls Jābir's claim his own inference and ʿĀʾisha's report the correct one (Ibn Ḥajar, Fatḥ al-Bārī 8/678).'"
+   }
+  ]
+ },
+ {
+  "id": "I3656",
+  "ok": true
+ },
+ {
+  "id": "I3657",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "Translation accurate. The quote stops before the hadith's content, which shows a prior event at Ḥirāʾ ('جاورت بحراء ...'); see I3655.",
+    "proposed_change": "See I3655."
+   }
+  ]
+ },
+ {
+  "id": "I3658",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'the dissent recorded in its own most trusted collection': al-Bukhārī opens his Ṣaḥīḥ with ʿĀʾisha's 'Iqraʾ' account (no. 3) as the beginning of revelation, and the dissent is an inference the commentators reject or reconcile (Fatḥ 8/678, https://shamela.ws/book/1673/5025). Presenting it as a recorded dissent without that is one-sided.",
+    "proposed_change": "Replace 'but the letter states it without the dissent recorded in its own most trusted collection.' with 'and al-Bukhārī himself opens his collection with it; the letter omits only the minority report (Abū Salama from Jābir), which the commentators reconcile with it.'"
+   }
+  ]
+ },
+ {
+  "id": "I3659",
+  "ok": true
+ },
+ {
+  "id": "I3660",
+  "ok": true
+ },
+ {
+  "id": "I3661",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "استوصوا بالنساء خيرا: Ibn Ḥajar (Fatḥ 9/253, https://shamela.ws/book/1673/5342) notes الوصاة is a variant of الوصية; استوصوا = 'accept the charge / take my counsel to treat women well'. 'Treat women well' is a fair idiomatic rendering.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3662",
+  "ok": true
+ },
+ {
+  "id": "I3663",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The hadith ends by repeating 'فاستوصوا بالنساء خيرا' after the rib clause (al-Bukhārī 5186). The note's reading is supported by Ibn Ḥajar, who reads the rib clause as stating women's crookedness from their origin: 'وأنها عوجاء مثله لكون أصلها منه' and 'أنها خلقت من أعوج أجزاء الضلع مبالغة في إثبات هذه الصفة' (Fatḥ al-Bārī 9/253, https://shamela.ws/book/1673/5342). The note could cite it instead of resting on its own reading.",
+    "proposed_change": "Replace 'But it states women's inherent crookedness,' with 'But it states women's inherent crookedness, as Ibn Ḥajar reads it: \"she is crooked like it, since her origin is from it\" (Fatḥ al-Bārī 9/253),'."
+   }
+  ]
+ },
+ {
+  "id": "I3664",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Muslim's chapter heading 'باب الوصية بالنساء' is editorial (al-Nawawī/ʿAbd al-Bāqī), not Muslim's; the note does not cite the heading, so no change.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3665",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This wording is Muslim 1468 version 59 (https://shamela.ws/book/1727/3573), but the inline link is to version 60 (/3574). Version 59 has no 'treat women well' command, so 'Another version under the same number adds' misdescribes it.",
+    "proposed_change": "Replace 'Another version under the same number adds:' with 'Another version under the same number (59) reads:' and link it to https://shamela.ws/book/1727/3573."
+   },
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'لن تستقيم لك على طريقة' = 'she will not keep straight for you on any one course'. The ellipsis hides 'فإن استمتعت بها استمتعت بها وبها عوج' (if you enjoy her, you enjoy her with her crookedness), which is the forbearance the 'best defence' relies on.",
+    "proposed_change": "Restore the omitted clause in Arabic and English: '... فإن استمتعت بها استمتعت بها وبها عوج ...' ('if you enjoy her, you enjoy her while she is crooked')."
+   }
+  ]
+ },
+ {
+  "id": "I3666",
+  "ok": true
+ },
+ {
+  "id": "I3667",
+  "ok": true
+ },
+ {
+  "id": "I3668",
+  "ok": true
+ },
+ {
+  "id": "I3669",
+  "ok": true
+ },
+ {
+  "id": "I3670",
+  "ok": true
+ },
+ {
+  "id": "I3671",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 1,
+    "finding": "'has no page 654 in volume 2' is confirmed only for the Hindāwī edition (vol. 2 ends p. 523); the al-Qudsī and al-Qallāsh end-pages and entry pages were not checkable by Agent 2.",
+    "proposed_change": "Keep, but mark the other two editions as unchecked until verified on PC."
+   }
+  ]
+ },
+ {
+  "id": "I3672",
+  "ok": true
+ },
+ {
+  "id": "I3673",
+  "ok": true
+ },
+ {
+  "id": "I3674",
+  "ok": true
+ },
+ {
+  "id": "I3675",
+  "ok": true
+ },
+ {
+  "id": "I3676",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "The letter's exact wording 'روي من طرق تبلغ رتبة الحسن' is also on this page, inside Ibn Ḥajar's passage ('وقال المزي: روي من طرق تبلغ رتبة الحسن', Kashf 2/49, https://shamela.ws/book/9576/598). The note quotes the other phrasing (from al-Sakhāwī). Quoting the letter's own wording would show the source more exactly.",
+    "proposed_change": "After '('al-Mizzī said: its routes reach the grade of ḥasan'), as reported from al-Sakhāwī's al-Maqāṣid' add '; the letter's exact words, «روي من طرق تبلغ رتبة الحسن», stand on the same page in a passage from Ibn Ḥajar'."
+   }
+  ]
+ },
+ {
+  "id": "I3677",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'Volume 2 ends at p. 424, 523 or 570 in the editions read (Hindāwī 2/49–50; al-Qudsī 2/44–45; al-Qallāsh 2/56–57)' pairs three end-pages with three editions in an unstated order; only Hindāwī (523) is confirmed.",
+    "proposed_change": "Replace with 'Volume 2 ends at p. 523 in the Hindāwī edition (entry at 2/48–50); the entry is at 2/44–45 in al-Qudsī's and 2/56–57 in al-Qallāsh's edition [to confirm].'"
+   }
+  ]
+ },
+ {
+  "id": "I3678",
+  "ok": true
+ },
+ {
+  "id": "I3679",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Not verifiable from container (al-Qudsī edition).",
+    "proposed_change": "Check on PC."
+   }
+  ]
+ },
+ {
+  "id": "I3680",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Not verifiable from container (al-Qallāsh edition).",
+    "proposed_change": "Check on PC."
+   }
+  ]
+ },
+ {
+  "id": "I3681",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "See I3677.",
+    "proposed_change": "See I3677."
+   }
+  ]
+ },
+ {
+  "id": "I3682",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page link; https://shamela.ws/book/9576/598.",
+    "proposed_change": "Add the link."
+   }
+  ]
+ },
+ {
+  "id": "I3683",
+  "ok": true
+ },
+ {
+  "id": "I3684",
+  "ok": true
+ },
+ {
+  "id": "I3685",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "Source tension the note does not mention: Ibn ʿĀbidīn (Radd al-muḥtār 6/153, https://shamela.ws/book/21613/3595) says fifteen is also the view of 'the three imams', while the Mālikī well-known view in Mawāhib al-jalīl 5/59 (https://shamela.ws/book/569/2257) is eighteen. The note follows the Mālikī source on the Mālikīs, which is right (a school's own manual over an outsider's report).",
+    "proposed_change": "None needed; optional footnote: 'Ibn ʿĀbidīn credits fifteen to all three other imams; the Mālikī manuals themselves give eighteen as the well-known view.'"
+   }
+  ]
+ },
+ {
+  "id": "I3686",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "غير مكلفين = 'not legally obligated / not subject to the Law's obligations' (taklīf). 'Not legally responsible' is right. The letter's English 'not even morally accountable' turns a legal status into a moral one, which the note notices only as 'makes age the test'.",
+    "proposed_change": "Replace 'The English 'so young they are not even morally accountable' makes age the test.' with 'The English 'so young they are not even morally accountable' makes age the test and turns a legal status (taklīf) into a moral one.'"
+   }
+  ]
+ },
+ {
+  "id": "I3687",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "The definition is from al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern, 20th c.); it is accurate, but the classical lexicon says the same and could carry it: Lisān al-ʿArab 8/420 (https://shamela.ws/book/1687/4268): 'وبلغ الغلام: احتلم، كأنه بلغ وقت الكتاب عليه والتكليف، وكذلك بلغت الجارية'.",
+    "proposed_change": "After '(... al-Mawsūʿa al-fiqhiyya 8/186)' add '; so already Lisān al-ʿArab 8/420: «وبلغ الغلام: احتلم، كأنه بلغ وقت الكتاب عليه والتكليف» (\"the boy reached [puberty]: he had a wet dream, as though he had reached the time when duty is written on him\")' and label the Mawsūʿa '(modern reference work)'."
+   }
+  ]
+ },
+ {
+  "id": "I3688",
+  "ok": true
+ },
+ {
+  "id": "I3689",
+  "ok": true
+ },
+ {
+  "id": "I3690",
+  "ok": true
+ },
+ {
+  "id": "I3691",
+  "ok": true
+ },
+ {
+  "id": "I3692",
+  "ok": true
+ },
+ {
+  "id": "I3693",
+  "ok": true
+ },
+ {
+  "id": "I3694",
+  "ok": true
+ },
+ {
+  "id": "I3695",
+  "ok": true
+ },
+ {
+  "id": "I3696",
+  "ok": true
+ },
+ {
+  "id": "I3697",
+  "ok": true
+ },
+ {
+  "id": "I3698",
+  "ok": true
+ },
+ {
+  "id": "I3699",
+  "ok": true
+ },
+ {
+  "id": "I3700",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "Universal negative ('No manual makes jihad a duty before bulūgh') with no citation. True as far as checked, and al-Mughnī 13/175's matn makes the same line for killing; a citation of a manual listing bulūgh among the conditions of the duty of jihad would carry it.",
+    "proposed_change": "Add a citation for the conditions of the duty of jihad (e.g. al-Mughnī, Kitāb al-Jihād, conditions: Islam, bulūgh, ʿaql, ...) or rephrase as 'The manuals list puberty among the conditions of the duty of jihad.' with a page."
+   }
+  ]
+ },
+ {
+  "id": "I3701",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Verified (al-Mughnī 13/175, https://shamela.ws/book/6910/6863): 'لم يجز أن يقتل صبيا [لم يبلغ]، بغير خلاف'. Ibn Qudāma's reasons are the prohibition hadith and that a captured child 'becomes a slave by capture, so killing him destroys property'. The matn also sets the test: a boy who has had an emission, grown pubic hair or reached fifteen may be killed. Both points cut against reading this as a principle of child innocence.",
+    "proposed_change": "After '('without disagreement'), al-Mughnī (al-Turkī ed.) 13/175.' add 'His reasons are the prohibition hadith and that a captured child is property by capture; a boy with pubic hair counts as an adult and may be killed.'"
+   }
+  ]
+ },
+ {
+  "id": "I3702",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Rawḍat al-ṭālibīn 10/240 (https://shamela.ws/book/499/4169): the passage is 'يجوز الاستعانة بالعبد إذا أذن سيده، وأن يستصحب المراهقين إذا كان فيهم جلادة وغناء في القتال، وكذا لمصلحة سقي الماء ومداواة الجرحى'. 'Of use in fighting' fits; 'lets the commander take boys to war' is right. Speaker is al-Nawawī.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3703",
+  "ok": true
+ },
+ {
+  "id": "I3704",
+  "ok": true
+ },
+ {
+  "id": "I3705",
+  "ok": true
+ },
+ {
+  "id": "I3706",
+  "ok": true
+ },
+ {
+  "id": "I3707",
+  "ok": true
+ },
+ {
+  "id": "I3708",
+  "ok": true
+ },
+ {
+  "id": "I3709",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "This note uses the al-Turkī edition of al-Mughnī (Shamela 6910); rd-forced-marriage uses Maktabat al-Qāhira (8463). Both fine; volumes differ between them, which may confuse readers.",
+    "proposed_change": "Optional: name the edition each time, or use one edition throughout."
+   }
+  ]
+ },
+ {
+  "id": "I3710",
+  "ok": true
+ },
+ {
+  "id": "I3711",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "The s16 verdict mentions only ʿUmar's famine report, but the section's notes also mark the English 'in a cruel manner' (severity 2, cmp-s16-qaswa) and the fruit-theft exemption given as the rule (severity 2, rd-fruit-theft). The verdict is narrower than the notes under it. It also passes over the weak chain of the ʿUmar report (I3726).",
+    "proposed_change": "Replace with: 'ʿUmar's famine report concerns amputation for theft only, not the hudud as a whole, and its chain is broken. The exemption for fruit is the Ḥanafī view, given as the rule. The English turns \"not applied in harsh circumstances\" into \"not applied in a cruel manner\".'"
+   }
+  ]
+ },
+ {
+  "id": "I3712",
+  "ok": true
+ },
+ {
+  "id": "I3713",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "القسوة classically is hardness, harshness (Lisān, root q-s-w: 'القسوة: الصلابة في كل شيء', esp. hardness of heart), not 'hardship'; and ظروف in the sense 'circumstances' is modern usage. The letter is modern Arabic, so 'in harsh circumstances' (modern: ظروف قاسية) is the right reading; the redline's 'hardship' leans toward famine more than the word does.",
+    "proposed_change": "Change the redline fix from 'in circumstances of hardship' to 'in harsh circumstances'."
+   }
+  ]
+ },
+ {
+  "id": "I3714",
+  "ok": true
+ },
+ {
+  "id": "I3715",
+  "ok": true
+ },
+ {
+  "id": "I3716",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "The note translates 'واستيفاء شروط الوجوب' correctly ('once the conditions that make them due are met'), but does not flag that the letter's English renders the same words 'and meeting the burden of proof', a second mistranslation in the same sentence (conditions of obligation are not evidentiary burden). See letter §16 AR (ar/p12-22.txt line 83) vs EN (en_text.md line 111).",
+    "proposed_change": "Add to the body: 'The same English sentence renders «استيفاء شروط الوجوب» (\"fulfilment of the conditions that make them due\") as \"meeting the burden of proof\", which narrows a set of legal conditions to evidence.' and add a redline 'meeting the burden of proof' -> 'meeting the conditions that make them due'."
+   }
+  ]
+ },
+ {
+  "id": "I3717",
+  "ok": true
+ },
+ {
+  "id": "I3718",
+  "ok": true
+ },
+ {
+  "id": "I3719",
+  "ok": true
+ },
+ {
+  "id": "I3720",
+  "ok": true
+ },
+ {
+  "id": "I3721",
+  "ok": true
+ },
+ {
+  "id": "I3722",
+  "ok": true
+ },
+ {
+  "id": "I3723",
+  "ok": true
+ },
+ {
+  "id": "I3724",
+  "ok": true
+ },
+ {
+  "id": "I3725",
+  "ok": true
+ },
+ {
+  "id": "I3726",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The note does not grade the report it uses. Per the editor of Jamʿ al-jawāmiʿ 15/157 (https://shamela.ws/book/127677/11203), ʿAbd al-Razzāq no. 18990 and Ibn Abī Shayba both give it as 'عن يحيى بن أبي كثير قال: قال عمر'; Yaḥyā (d. c. 129) did not meet ʿUmar, so the chain is broken (munqaṭiʿ). The refutation grades the letter's hadiths (e.g. 'seeking knowledge') but not this one; the letter's 'as is well known' ('كما هو مشهور') also goes unchallenged. Also al-Suyūṭī only lists it; the primary sources are ʿAbd al-Razzāq and Ibn Abī Shayba.",
+    "proposed_change": "After 'Al-Suyūṭī attributes it to ʿAbd al-Razzāq and Ibn Abī Shayba (Jamʿ al-jawāmiʿ 15/157).' add 'Both give it from Yaḥyā b. Abī Kathīr, who did not meet ʿUmar, so the chain is broken; the letter calls it \"well known\" without saying so.'"
+   },
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "عذق = a date cluster on the palm; the editor glosses from al-Nihāya: no amputation because fruit still hanging on the tree is not in a secured place (حرز). 'Date-cluster' is right.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3727",
+  "ok": true
+ },
+ {
+  "id": "I3728",
+  "ok": true
+ },
+ {
+  "id": "I3729",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "رفع = lift, remove (as in 'رفع القلم عن ثلاثة'). Bound by 'في عام المجاعة' it describes a lifting for that year, which English 'suspended' renders fairly. 'Stronger still' slightly overreads.",
+    "proposed_change": "Replace 'The Arabic is stronger still: «رفع» (\"lifted\") rather than \"suspended\".' with 'The Arabic says «رفع» (\"lifted\") the hudud, for that year.'"
+   }
+  ]
+ },
+ {
+  "id": "I3730",
+  "ok": true
+ },
+ {
+  "id": "I3731",
+  "ok": true
+ },
+ {
+  "id": "I3732",
+  "ok": true
+ },
+ {
+  "id": "I3733",
+  "ok": true
+ },
+ {
+  "id": "I3734",
+  "ok": true
+ },
+ {
+  "id": "I3735",
+  "ok": true
+ },
+ {
+  "id": "I3736",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "The words 'ذكر أنه قد روي موقوفا، وأن الوقف أصح' are the Muntaqā author's (Majd al-Dīn Ibn Taymiyya) summary of al-Tirmidhī, quoted in the matn on which al-Shawkānī comments (Nayl 13/269, https://shamela.ws/book/1218/6413); the note presents them as al-Shawkānī 'collecting the gradings'. al-Tirmidhī's own words are available (no. 1424, https://shamela.ws/book/1435/2464): 'حديث عائشة لا نعرفه مرفوعا إلا من حديث محمد بن ربيعة عن يزيد بن زياد الدمشقي ... ورواية وكيع أصح ... ويزيد بن زياد الدمشقي ضعيف في الحديث'.",
+    "proposed_change": "Replace 'al-Tirmidhī «ذَكَرَ أنَّهُ قَدْ رُوِيَ مَوْقوفًا، وأنْ الْوَقْفَ أصَحُّ» ('mentioned that it is transmitted as a Companion's saying, and that this is more correct')' with 'al-Tirmidhī (no. 1424) himself: «ورواية وكيع أصح» (\"Wakīʿ's version [as a Companion's saying] is more correct\") and «يزيد بن زياد الدمشقي ضعيف في الحديث» (\"Yazīd b. Ziyād al-Dimashqī is weak in hadith\")' with the link to al-Tirmidhī."
+   },
+   {
+    "kind": "symmetry",
+    "severity": 2,
+    "finding": "The note gives only the weak gradings, the fault it charges the letter with elsewhere ('seeking knowledge'). Al-Ḥākim (al-Mustadrak 4/384-385, a Ṣaḥīḥ-type collection) called a version 'صحيح الإسناد ولم يخرجاه' (per Ḥallāq's footnote in Nayl 13/269); the letter in any case does not present the maxim as a hadith (verdict basis line).",
+    "proposed_change": "After the al-Bukhārī quote add: 'al-Ḥākim alone grades a version sound in chain (al-Mustadrak 4/384-385).'"
+   }
+  ]
+ },
+ {
+  "id": "I3737",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 2,
+    "finding": "'of Yazīd ibn Abī Ziyād, al-Bukhārī says «إنه منكر الحديث»' copies an error in Nayl 13/270 (https://shamela.ws/book/1218/6414). The narrator of the ʿĀʾisha version is Yazīd b. Ziyād al-Dimashqī; al-Tirmidhī (no. 1424) says explicitly that Yazīd b. Abī Ziyād al-Kūfī is a different and stronger man ('ويزيد بن أبي زياد الكوفي أثبت من هذا وأقدم').",
+    "proposed_change": "Replace 'of Yazīd ibn Abī Ziyād, al-Bukhārī says' with 'of its narrator Yazīd b. Ziyād al-Dimashqī (al-Shawkānī misnames him Ibn Abī Ziyād), al-Bukhārī says'."
+   }
+  ]
+ },
+ {
+  "id": "I3738",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "The quote ends before the report's text; the soundest form is Ibn Masʿūd's 'ادرءوا الحدود بالشبهات، ادفعوا القتل عن المسلمين ما استطعتم' (Nayl 13/270, https://shamela.ws/book/1218/6414). On the same page al-Bukhārī's 'منكر الحديث' is said of al-Mukhtār b. Nāfiʿ (ʿAlī's route). Translation of the quoted part correct.",
+    "proposed_change": "Optional: add the text of the Ibn Masʿūd saying after the quote."
+   }
+  ]
+ },
+ {
+  "id": "I3739",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'the same Rishdīn who is in the chain of the black-banners report in the letter's appendix' is a cross-reference not checked here (belongs to another sub-chunk).",
+    "proposed_change": "None (Agent 4 to cross-check)."
+   }
+  ]
+ },
+ {
+  "id": "I3740",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 2,
+    "finding": "'In the dictionaries a shubha is a defined thing' cites al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern fiqh encyclopedia), not a dictionary. The classical lexicon gives the broad sense: Lisān al-ʿArab 13/504 (https://shamela.ws/book/1687/7065) 'والشبهة: الالتباس' (ambiguity, confusion), which is close to 'doubt'. The narrow sense ('what resembles the established but is not') is the jurists' technical definition (Ḥanafī usage). So the letter's 'any doubt' follows the lexical sense; the note's point is that the legal term is narrower, which is right, but it should not say 'the dictionaries'.",
+    "proposed_change": "Replace 'In the dictionaries a shubha is a defined thing, not any doubt:' with 'In the lexicon shubha is simply \"ambiguity\" (الالتباس, Lisān al-ʿArab 13/504), but as a legal term it is defined narrowly, not any doubt:' and label al-Mawsūʿa '(modern fiqh encyclopedia)'."
+   }
+  ]
+ },
+ {
+  "id": "I3741",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'Qalʿajī lists its named kinds' has no citation; Muʿjam lughat al-fuqahāʾ is a modern dictionary.",
+    "proposed_change": "Either add 'Qalʿajī and Qunaybī, Muʿjam lughat al-fuqahāʾ (modern), s.v. shubha, p. ...' or delete the sentence."
+   }
+  ]
+ },
+ {
+  "id": "I3742",
+  "ok": true
+ },
+ {
+  "id": "I3743",
+  "ok": true
+ },
+ {
+  "id": "I3744",
+  "ok": true
+ },
+ {
+  "id": "I3745",
+  "ok": true
+ },
+ {
+  "id": "I3746",
+  "ok": true
+ },
+ {
+  "id": "I3747",
+  "ok": true
+ },
+ {
+  "id": "I3748",
+  "ok": true
+ },
+ {
+  "id": "I3749",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ellipsis drops Abū Thawr from the list (al-Mughnī 9/109, https://shamela.ws/book/8463/4023); al-Thawrī also exempts same-day perishables (Agent 2). Minor; the note's 'one school's view' is fair, though the Ḥanafīs are a major school and the letter's wording matches their view.",
+    "proposed_change": "Replace 'One school's view stated as the rule.' with 'The Ḥanafī view stated as the rule.'"
+   }
+  ]
+ },
+ {
+  "id": "I3750",
+  "ok": true
+ },
+ {
+  "id": "I3751",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The same hadith (al-Mughnī 9/119, https://shamela.ws/book/8463/4033) begins by exempting the needy who eat on the spot: 'من أصاب بفيه من ذي حاجة غير متخذ خبنة فلا شيء عليه'. This partly supports the letter's next clause ('ولا حدود لمن له حاجة أو فاقة'); the note quotes only the half that cuts against it.",
+    "proposed_change": "Before 'and the hadith goes on:' add 'the hadith first exempts the needy who eat on the spot without carrying any away,'."
+   }
+  ]
+ },
+ {
+  "id": "I3752",
+  "ok": true
+ },
+ {
+  "id": "I3753",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Ibn al-Mundhir, on the same page, doubts Rāfiʿ's report: 'ولا أحسبه ثابتا' (al-Mughnī 9/119). 'Is real' should note the doubt (or its wide acceptance elsewhere).",
+    "proposed_change": "Replace 'is real (Rāfiʿ ibn Khadīj, cited by Ibn Qudāma)' with 'is transmitted (Rāfiʿ ibn Khadīj, cited by Ibn Qudāma, though Ibn al-Mundhir there doubts it is sound)'."
+   }
+  ]
+ },
+ {
+  "id": "I3754",
+  "ok": true
+ },
+ {
+  "id": "I3755",
+  "ok": true
+ },
+ {
+  "id": "I3756",
+  "ok": true
+ },
+ {
+  "id": "I3757",
+  "ok": true
+ },
+ {
+  "id": "I3758",
+  "ok": true
+ },
+ {
+  "id": "I3759",
+  "ok": true
+ },
+ {
+  "id": "I3760",
+  "ok": true
+ },
+ {
+  "id": "I3761",
+  "ok": true
+ },
+ {
+  "id": "I3762",
+  "ok": true
+ },
+ {
+  "id": "I3763",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 2,
+    "finding": "No English is given, so the reader cannot follow the quote; and it is cut before Abū Ḥanīfa's qualifier ('فيما إذا قتله بمثقل الحديد على إحدى الروايتين عنده، أو جرحه فمات'). The next section on the same page limits retaliation in kind: killing by intrinsically forbidden means is never repaid in kind, and burning is disputed ('لا يعذب بالنار إلا رب النار') (al-Mughnī 8/304, https://shamela.ws/book/8463/3680).",
+    "proposed_change": "After the Arabic add: '(on a killer who killed by stone, demolition, drowning or strangling: \"[one report:] he may [be killed the same way]; this is the view of Mālik and al-Shāfiʿī ... [the other:] retaliation is taken only by the sword on the neck, and Abū Ḥanīfa held this\")' and add: 'Ibn Qudāma excludes repayment in kind where the means is itself forbidden, and cites \"none punishes with fire but the Lord of fire\".'"
+   }
+  ]
+ },
+ {
+  "id": "I3764",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The ellipsis joins two clauses: 'فإذا قتلتم فأحسنوا القتلة' (killing) and, after the omitted 'وإذا ذبحتم فأحسنوا الذبح', 'وليحد أحدكم شفرته' (sharpening the blade belongs to slaughtering animals). As quoted, the blade instruction appears to govern killing. The argument still works through the first clause: al-Nawawī, Sharḥ Muslim 13/107 (https://shamela.ws/book/1711/2917): 'فأحسنوا القتلة عام في كل قتيل من الذبائح والقتل قصاصا وفي حد ونحو ذلك'.",
+    "proposed_change": "Replace the quote and translation with '«فإذا قتلتم فأحسنوا القتلة، وإذا ذبحتم فأحسنوا الذبح، وليحد أحدكم شفرته» (\"when you kill, kill well; when you slaughter, slaughter well, and let one of you sharpen his blade\")' and add 'which al-Nawawī applies to every killing, retaliation and ḥadd included (Sharḥ Muslim 13/107)'."
+   }
+  ]
+ },
+ {
+  "id": "I3765",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Quote and ḥasan grading verified by Agent 2 (Musnad, Risāla ed. 11/610-611). In the report the words are said to Quraysh mocking Mohammed at the Kaʿba in Mecca; the note uses it as a counterweight without that context. Translation correct (ذبح = slaughter, cutting the throat).",
+    "proposed_change": "Replace 'the Musnad has Mohammed telling Quraysh' with 'the Musnad has Mohammed telling the Quraysh who mocked him at the Kaʿba'."
+   }
+  ]
+ },
+ {
+  "id": "I3766",
+  "ok": true
+ },
+ {
+  "id": "I3767",
+  "ok": true
+ },
+ {
+  "id": "I3768",
+  "ok": true
+ },
+ {
+  "id": "I3769",
+  "ok": true
+ },
+ {
+  "id": "I3770",
+  "ok": true
+ },
+ {
+  "id": "I3771",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "المثلة = mutilation (Lisān: مثل بالقتيل: جدعه, cutting off nose, ears etc.); the letter's gloss 'التمثيل بالجثث' (mutilating corpses) is correct; classically muthla also covers mutilating the living as punishment, as in the ʿUranī report.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3772",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The same page of al-Hidāya (2/380, https://shamela.ws/book/11820/510) permits burning the enemy, flooding them, cutting their trees and shooting at them even when Muslim captives or children are used as shields (Agent 2). 'Accurate on mutilation' is right, but the Hidāya's restraint is narrow.",
+    "proposed_change": "After the translation add: 'The same page allows burning and flooding the enemy and shooting at them even through Muslim captives used as shields; the restraint is on mutilation only.'"
+   }
+  ]
+ },
+ {
+  "id": "I3773",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "'وينبغي للمسلمين أن لا ...': ينبغي alone can mean recommendation in later fiqh usage; here the prohibition is carried by the hadith cited (النهي), and the note's title 'forbids' is fair. Translation 'should not' is right.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3774",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'the Ḥanafī answer is abrogation, not denial' is right for the Ḥanafīs, but the other answer in the sources is retaliation: Anas, in Muslim (no. 1671), 'إنما سمل النبي ﷺ أعين أولئك لأنهم سملوا أعين الرعاء' (number from Agent 2's note on the ʿUranī report, not read on the page here). The note's line implies abrogation is the only reply.",
+    "proposed_change": "Replace 'the Ḥanafī answer is abrogation, not denial.' with 'the Ḥanafī answer is abrogation, not denial; others answer that it was retaliation in kind for what the ʿUranīs did to the herdsmen.' (add Muslim page link after verification)."
+   }
+  ]
+ },
+ {
+  "id": "I3775",
+  "ok": true
+ },
+ {
+  "id": "I3776",
+  "ok": true
+ },
+ {
+  "id": "I3777",
+  "ok": true
+ },
+ {
+  "id": "I3778",
+  "ok": true
+ },
+ {
+  "id": "I3779",
+  "ok": true
+ },
+ {
+  "id": "I3780",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "الحجة البالغة: Qurʾānic (Q 6:149 'قل فلله الحجة البالغة'); بالغة = reaching its goal, decisive, leaving no excuse. 'Conclusive proof' is right. In the letter's modern prose it is a set phrase for 'the strongest possible argument', used rhetorically; it does not mean the signatories think Islam is refuted.",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3781",
+  "ok": true
+ },
+ {
+  "id": "I3782",
+  "ok": true
+ },
+ {
+  "id": "I3783",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "'the opposite rhetorical effect' overstates: both versions say ISIS has armed Islam's critics; the Arabic grants the argument force, the English implies a pretext. 'A weaker and different effect' is closer.",
+    "proposed_change": "Replace 'which is the opposite rhetorical effect' with 'which grants the critics far less'."
+   }
+  ]
+ },
+ {
+  "id": "I3784",
+  "ok": true
+ },
+ {
+  "id": "I3785",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "Title and verdict ('one report against it left out') do not match the evidence. The Talkhīṣ page the note itself cites (4/287, https://shamela.ws/book/1581/2211) has on the letter's side Abū Dāwūd: 'في هذا أحاديث ولا يصح منها شيء' (of the 'whoever brings a head' reports), and Ibn Ḥajar's own conclusion on the Fayrūz report: 'فلا حجة فيه، إذ ليس فيه اطلاع النبي ﷺ على ذلك وتقريره؛ وقد ثبت عن أبي بكر إنكار ذلك'. Against the letter it also has a report the note omits: Ibn Shāhīn from Abū Saʿīd, 'إن أول رأس علق في الإسلام رأس أبي عزة الجمحي ضرب رسول الله عنقه، ثم حمل رأسه على رمح، ثم أرسل به إلى المدينة'.",
+    "proposed_change": "Replace the verdict line with 'Defensible: Ibn Ḥajar holds Abū Bakr's ban established; two sīra reports against it are left out'."
+   }
+  ]
+ },
+ {
+  "id": "I3786",
+  "ok": true
+ },
+ {
+  "id": "I3787",
+  "ok": true
+ },
+ {
+  "id": "I3788",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 1,
+    "finding": "'with one report against it left out' while the note quotes two counter-reports (Ibn Masʿūd/Abū Jahl and Fayrūz) and leaves out a third (Abū ʿAzza, Talkhīṣ 4/287).",
+    "proposed_change": "Replace 'Defensible, with one report against it left out.' with 'Defensible, with reports against it left out, though the leading critic judges against them.'"
+   }
+  ]
+ },
+ {
+  "id": "I3789",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "translation",
+    "severity": 1,
+    "finding": "The tail 'فإنما يكفي الكتاب والخبر' ('a letter and the report are enough') is cut; it gives Abū Bakr's reason (al-Awsaṭ 6/408, https://shamela.ws/book/1568/2803). 'فاستنان بفارس والروم' = 'Is it following the practice of Persia and Byzantium?' Translation fine.",
+    "proposed_change": "Add '... لا تحمل إلي رأس، فإنما يكفي الكتاب والخبر' ('... a letter and the report are enough')."
+   }
+  ]
+ },
+ {
+  "id": "I3790",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "symmetry",
+    "severity": 1,
+    "finding": "al-Zuhrī (d. 124) is a Successor speaking without a chain to the event (mursal); the note grades the Ibn Isḥāq counter-report's chain but not this one. The same Awsaṭ page has ʿAlī's report against carrying heads, which the editor grades 'إسناده ضعيف'.",
+    "proposed_change": "After al-Zuhrī's quote add '(a Successor's statement, without chain)'."
+   }
+  ]
+ },
+ {
+  "id": "I3791",
+  "ok": true
+ },
+ {
+  "id": "I3792",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Ibn Isḥāq introduces it with 'زعم' (claimed) from unnamed men of Banū Makhzūm (Ibn Hishām 1/636, https://shamela.ws/book/23833/659): the narrator distances himself. The note says 'through unnamed men of Makhzūm', fine. Speaker is Ibn Masʿūd, not Abū Jahl.",
+    "proposed_change": "Replace 'Ibn Isḥāq, through unnamed men of Makhzūm, has Ibn Masʿūd say' with 'Ibn Isḥāq reports that unnamed men of Makhzūm claimed (زعم) that Ibn Masʿūd said'."
+   }
+  ]
+ },
+ {
+  "id": "I3793",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The tu quoque ('the letter itself relies on Ibn Isḥāq's unnamed informants elsewhere') is not shown: the letter's footnote for 'Go, you are free' cites al-Bayhaqī, al-Sunan al-kubrā 9/118, not Ibn Isḥāq, and its wording adds 'لا تثريب عليكم اليوم', which is not in Ibn Hishām 2/412 (https://shamela.ws/book/23833/1149). Whether al-Bayhaqī's chain also runs through an unnamed informant is unchecked (Agent 2: needs PC check).",
+    "proposed_change": "Unless al-Bayhaqī's chain is confirmed to pass through Ibn Isḥāq's unnamed informant, replace 'but the letter itself relies on Ibn Isḥāq's unnamed informants elsewhere ('Go, you are free'). By its own practice this report is admissible.' with 'and the same sīra is the only source of the famous \"Go, you are free\" in Ibn Isḥāq's version, also from an unnamed informant.'"
+   }
+  ]
+ },
+ {
+  "id": "I3794",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I3793.",
+    "proposed_change": "See I3793."
+   }
+  ]
+ },
+ {
+  "id": "I3795",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "Depends on I3793; not shown.",
+    "proposed_change": "See I3793."
+   }
+  ]
+ },
+ {
+  "id": "I3796",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 3,
+    "finding": "The note says Ibn Ḥajar 'sets against' al-Zuhrī the Fayrūz report and 'rejects al-Ḥākim's ground', leaving the reader to think Ibn Ḥajar backs the report as counter-evidence. His own conclusion on the same page is the opposite (al-Talkhīṣ al-ḥabīr 4/287, https://shamela.ws/book/1581/2211): 'ومع ذلك فلا حجة فيه، إذ ليس فيه اطلاع النبي ﷺ على ذلك وتقريره؛ وقد ثبت عن أبي بكر إنكار ذلك' ('even so there is no proof in it, since it does not show that the Prophet knew of it and approved it; and Abū Bakr's rejection of it is established'). He rejects only al-Ḥākim's second ground (that al-Aswad had not yet risen).",
+    "proposed_change": "Replace 'Ibn Ḥajar rejects al-Ḥākim's ground. The reports conflict, and al-Zuhrī's is one side.' with 'Ibn Ḥajar rejects al-Ḥākim's claim that al-Aswad had not risen in Mohammed's lifetime, but concludes: «فلا حجة فيه، إذ ليس فيه اطلاع النبي ﷺ على ذلك وتقريره؛ وقد ثبت عن أبي بكر إنكار ذلك» (\"there is no proof in it, since it does not show that the Prophet knew of it and approved it; and Abū Bakr's rejection is established\"). Abū Dāwūd, on the same page, says of the reports rewarding a head: «في هذا أحاديث ولا يصح منها شيء». Against this stand the Ibn Masʿūd report and a report from Abū Saʿīd that Abū ʿAzza's head was carried on a spear to Medina (Ibn Shāhīn, same page).'"
+   }
+  ]
+ },
+ {
+  "id": "I3797",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 3,
+    "finding": "See I3796. Also Abū Aḥmad al-Ḥākim's first reason is that al-Aswad was killed in year 11 'على عهد أبي بكر'.",
+    "proposed_change": "See I3796."
+   }
+  ]
+ },
+ {
+  "id": "I3798",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "'The reports conflict, and al-Zuhrī's is one side' omits that the commentator cited resolves the Fayrūz report in al-Zuhrī's favour (I3796).",
+    "proposed_change": "See I3796."
+   }
+  ]
+ },
+ {
+  "id": "I3799",
+  "ok": true
+ },
+ {
+  "id": "I3800",
+  "ok": true
+ },
+ {
+  "id": "I3801",
+  "ok": true
+ },
+ {
+  "id": "I3802",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'Q 7:28 is about naked circumambulation' ties the verse to its occasion (Mujāhid's report, which al-Ṭabarī introduces as 'ذُكر أن معنى الفاحشة في هذا الموضع', 12/377, https://shamela.ws/book/43/6810). The verse's wording is general ('قل إن الله لا يأمر بالفحشاء'), and the standard rule is that the wording, not the occasion, governs. The note's real argument is different and stronger: the verse condemns claiming God commanded a foul act, while the ISIS video ascribes a victory to God's decree. But al-Ṭabarī's own explanation of 8:17, in the clause the note cuts, ties the ascription of a killing to God to God having commanded the fight ('إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم', 13/441, https://shamela.ws/book/43/7436). On al-Ṭabarī's terms, ascribing a killing to God implies claiming it was commanded, which brings the letter's use of 7:28 back into range. 'Misapplied' is too strong.",
+    "proposed_change": "Change the title to 'Q 7:28 concerns claiming God's command for an indecency; ISIS ascribed a victory to God's decree', the verdict line to 'Loosely applied in both versions', and severity to 1. In the body, restore the cut clause of al-Ṭabarī 13/441: '... ولكن الله قتلهم، وأضاف جل ثناؤه قتلهم إلى نفسه ... إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم ...' ('... since he caused their killing, and the believers fought them at his command') and add: 'So in al-Ṭabarī's own reasoning the ascription stands on a command; whether ISIS can claim one is the point at issue.'"
+   }
+  ]
+ },
+ {
+  "id": "I3803",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "See I3802.",
+    "proposed_change": "Replace 'Misapplied.' with 'Loosely applied.'"
+   }
+  ]
+ },
+ {
+  "id": "I3804",
+  "ok": true
+ },
+ {
+  "id": "I3805",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "Mujāhid's gloss, reported by al-Ṭabarī with chain (no. 14462); al-Ṭabarī presents it as a report ('ذُكر'). Translation correct.",
+    "proposed_change": "Replace 'Mujāhid, in al-Ṭabarī 12/377–378' with 'Mujāhid, reported by al-Ṭabarī 12/377, gives the occasion'."
+   }
+  ]
+ },
+ {
+  "id": "I3806",
+  "ok": true
+ },
+ {
+  "id": "I3807",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The ellipsis cuts al-Ṭabarī's ground: 'وأضاف جل ثناؤه قتلهم إلى نفسه ونفاه عن المؤمنين ... إذ كان جل ثناؤه هو مسبب قتلهم، وعن أمره كان قتال المؤمنين إياهم' (13/441, https://shamela.ws/book/43/7436). See I3802. The quote also stops at 'صنع' before 'به وصلوا إليها'.",
+    "proposed_change": "See I3802."
+   }
+  ]
+ },
+ {
+  "id": "I3808",
+  "ok": true
+ },
+ {
+  "id": "I3809",
+  "ok": true
+ },
+ {
+  "id": "I3810",
+  "ok": true
+ },
+ {
+  "id": "I3811",
+  "ok": true
+ },
+ {
+  "id": "I3812",
+  "ok": true
+ },
+ {
+  "id": "I3813",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": 1,
+    "finding": "'Part D2 adds' is an internal production label shown to readers. 'Q 2:125 concerns a stone or the sanctuary, not a grave' answers a claim the letter does not make (see I3823). The verdict does not mention that the letter separates disinterment from demolition, which aud-f11-dispute-accurate credits.",
+    "proposed_change": "Replace 'Part D2 adds that the levelling hadiths in Muslim carry no exemption for prophets or Companions, and that Q 2:125 concerns a stone or the sanctuary, not a grave.' with 'The levelling hadiths in Muslim carry no exemption for prophets or Companions, and Q 2:125 (a relic in the Sanctuary) is a weak analogy for shrines. The letter is right that disinterring remains is a separate question.'"
+   }
+  ]
+ },
+ {
+  "id": "I3814",
+  "ok": true
+ },
+ {
+  "id": "I3815",
+  "ok": true
+ },
+ {
+  "id": "I3816",
+  "ok": true
+ },
+ {
+  "id": "I3817",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The same al-Umm page (1/316, https://shamela.ws/book/1655/301) supports the letter's separation more strongly than the note shows: ʿĀʾisha 'كسر عظم الميت ككسر عظم الحي', with al-Shāfiʿī: 'تعني في المأثم، وإن أخرجت عظام ميت أحببت أن تعاد فتدفن', and 'أحب لو ترك الموتى حتى يبلوا'.",
+    "proposed_change": "After 'It is also right that disinterring remains is a separate question from demolishing what is built over graves.' add 'On the same page al-Shāfiʿī glosses ʿĀʾisha's \"breaking a dead man's bone is like breaking a living man's\" as \"in sin\", and wants exhumed bones reburied (al-Umm 1/316).'"
+   }
+  ]
+ },
+ {
+  "id": "I3818",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "al-Shāfiʿī's own ruling on building over graves on that page is preference language: 'أحب أن لا يبنى ولا يجصص' (I prefer that it not be built on or plastered), with the Ṭāwūs mursal. His report of the governors' demolitions concerns graves in land not owned by the dead.",
+    "proposed_change": "Optional: after 'concerns buildings' add '(his own wording is a preference: \"I prefer that it not be built on or plastered\")'."
+   }
+  ]
+ },
+ {
+  "id": "I3819",
+  "ok": true
+ },
+ {
+  "id": "I3820",
+  "ok": true
+ },
+ {
+  "id": "I3821",
+  "ok": true
+ },
+ {
+  "id": "I3822",
+  "ok": true
+ },
+ {
+  "id": "I3823",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "The letter (§20) cites 2:125 after 18:21 as a proof that places tied to prophets may be places of prayer; it does not say Abraham's station is a grave. 'Not a grave' answers a claim the letter does not make. al-Ṭabarī's own preferred reading (2/36, https://shamela.ws/book/43/1167): 'وأولى هذه الأقوال بالصواب عندنا ... هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام', i.e. the stone with Abraham's footprints, a prophetic relic at which prayer is commanded, which is closer to the letter's analogy than the note admits. The fair criticism is that a relic of a living prophet's work is not a grave, and that Qatāda warns against touching it.",
+    "proposed_change": "Replace the title with 'Abraham's station is a relic in the Sanctuary, not a grave: a weak analogy for shrines' and the verdict line with 'Weak analogy in both versions'; in the body add al-Ṭabarī's own preference: 'al-Ṭabarī himself prefers the known station in the Sacred Mosque (2/36).'"
+   }
+  ]
+ },
+ {
+  "id": "I3824",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "See I3823.",
+    "proposed_change": "Replace 'Misapplied as a proof for shrines.' with 'A weak analogy for shrines.'"
+   }
+  ]
+ },
+ {
+  "id": "I3825",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The list of readings is incomplete: al-Ṭabarī's first reading (2/33) is 'the whole ḥajj' (Ibn ʿAbbās no. 1990, Mujāhid, ʿAṭāʾ); ʿArafa is one Ibn ʿAbbās report (no. 1995); Ibn ʿAbbās is also cited for the stone (no. 1999); and al-Ṭabarī's own choice (2/36) is the stone in the Sacred Mosque. The quoted stone reading is introduced 'وقال آخرون' (others), so the 'Ibn ʿAbbās' speaker credit for it is only partly right.",
+    "proposed_change": "Replace 'the 'station of Abraham' is ʿArafa (Ibn ʿAbbās), the whole sanctuary (Mujāhid), or «الحجر ...»' with 'the 'station of Abraham' is the whole ḥajj, ʿArafa, the sanctuary, or «الحجر الذي قام عليه إبراهيم حين ارتفع بناؤه» (...); al-Ṭabarī himself prefers the known station in the Sacred Mosque (2/36)'."
+   }
+  ]
+ },
+ {
+  "id": "I3826",
+  "ok": true
+ },
+ {
+  "id": "I3827",
+  "ok": true
+ },
+ {
+  "id": "I3828",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "'The early comment' is Qatāda alone (no. 2000, 2/35); other early comments on the same pages (al-Rabīʿ, al-Suddī) say only to pray behind it.",
+    "proposed_change": "Replace 'The early comment on the verse warns' with 'One early comment, Qatāda's, warns'."
+   }
+  ]
+ },
+ {
+  "id": "I3829",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No page given for Qatāda's words; they are al-Ṭabarī 2/35, no. 2000 (https://shamela.ws/book/43/1166). Translation accurate ('تكلفت' = took upon itself needlessly).",
+    "proposed_change": "After the translation add '(al-Ṭabarī no. 2000, 2/35)' with the link."
+   }
+  ]
+ },
+ {
+  "id": "I3830",
+  "ok": true
+ },
+ {
+  "id": "I3831",
+  "ok": true
+ },
+ {
+  "id": "I3832",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "The version of no. 976 closest to the letter's wording is the second (108, https://shamela.ws/book/1727/2191): Mohammed weeps at his mother's grave, says he was refused leave to ask forgiveness for her and allowed to visit, and ends 'فزوروا القبور فإنها تذكر الموت'. The refusal is inside the very hadith that carries the visiting command.",
+    "proposed_change": "After the translation add: 'In the second version under the same number (https://shamela.ws/book/1727/2191) he weeps at her grave and ends: \"so visit graves, for they remind of death\"; the command and the refusal come in one report.'"
+   }
+  ]
+ },
+ {
+  "id": "I3833",
+  "ok": true
+ },
+ {
+  "id": "I3834",
+  "ok": true
+ },
+ {
+  "id": "I3835",
+  "ok": true
+ },
+ {
+  "id": "I3836",
+  "ok": true
+ },
+ {
+  "id": "I3837",
+  "ok": true
+ },
+ {
+  "id": "I3838",
+  "ok": true
+ },
+ {
+  "id": "I3839",
+  "ok": true
+ },
+ {
+  "id": "I3840",
+  "ok": true
+ },
+ {
+  "id": "I3841",
+  "ok": true
+ },
+ {
+  "id": "I3842",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "verdict",
+    "severity": 2,
+    "finding": "'Wrong in both versions ... with no source' ignores the letter's own ground for the exemption, given in the same sentence: 'بدليل أن الصحابة أجمعوا على دفن رسول الله ﷺ في بنيان ملاصق للمسجد، وكذلك صاحبيه أبي بكر وعمر' (§20, AR p. 23). That is an argument from the Companions' practice, not a citation of a text or scholar, and the refutation answers it in another note (room burial); this note should say so rather than treat the claim as baseless. Also the hadith the letter is answering is Muslim no. 969 (ʿAlī: 'لا تدع ... قبرا مشرفا إلا سويته'), which the note does not quote.",
+    "proposed_change": "Replace the basis line's 'with no source' with 'with no text or scholar cited, only the argument from the Companions' burial of Mohammed, Abū Bakr and ʿUmar in a building beside the mosque (answered in the note on the room burial)'. In the body, after 'Unsupported by the hadiths,' add 'which give no exception (Muslim 969, the hadith the letter is answering, orders every raised grave levelled),'."
+   }
+  ]
+ },
+ {
+  "id": "I3843",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "See I3842.",
+    "proposed_change": "See I3842."
+   }
+  ]
+ },
+ {
+  "id": "I3844",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "lexicon",
+    "severity": 1,
+    "finding": "وقيل in fiqh writing marks a reported, usually weaker view (صيغة تمريض). The note reads it correctly ('a reported Ḥanafī view').",
+    "proposed_change": "None."
+   }
+  ]
+ },
+ {
+  "id": "I3845",
+  "ok": true
+ },
+ {
+  "id": "I3846",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 1,
+    "finding": "Muslim 968 (https://shamela.ws/book/1727/2174): Faḍāla ordered the grave levelled, then cited Mohammed's general command. 'On Mohammed's command' suggests Mohammed ordered that grave levelled.",
+    "proposed_change": "Replace 'shows a Companion levelling a comrade's grave on Mohammed's command' with 'shows a Companion levelling a comrade's grave, citing Mohammed's command'."
+   }
+  ]
+ },
+ {
+  "id": "I3847",
+  "ok": true
+ },
+ {
+  "id": "I3848",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "'the command to level graves' is the chapter heading 'باب الأمر بتسوية القبر', added by later editors (al-Nawawī's headings in the ʿAbd al-Bāqī edition), not Muslim's words.",
+    "proposed_change": "Replace 'Muslim no. 968, 'the command to level graves':' with 'Muslim no. 968 (under the editors' heading \"the command to level graves\"):'."
+   }
+  ]
+ },
+ {
+  "id": "I3849",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "application",
+    "severity": 2,
+    "finding": "The quote is cut before al-Nawawī defines the levelling (Sharḥ Muslim 7/36, https://shamela.ws/book/1711/1447): 'بل يرفع نحو شبر ويسطح وهذا مذهب الشافعي ومن وافقه، ونقل القاضي عياض عن أكثر العلماء أن الأفضل عندهم تسنيمها وهو مذهب مالك'. تسوية here means not raised much (about a span) and flat-topped, against a humped mound preferred by most (Mālik); it is not flattening to the ground. Lexically سوّى = make even/level; the legal sense is defined by the commentator.",
+    "proposed_change": "After '('it shows that the Sunna is that a grave is not raised much above the ground')' add ': it is raised about a span and flattened on top, the Shāfiʿī view; most scholars, al-Nawawī reports from al-Qāḍī ʿIyāḍ, prefer a humped grave'."
+   }
+  ]
+ },
+ {
+  "id": "I3850",
+  "ok": true
+ },
+ {
+  "id": "I3851",
+  "ok": true
+ },
+ {
+  "id": "I3852",
+  "ok": true
+ },
+ {
+  "id": "I3853",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "speaker",
+    "severity": 1,
+    "finding": "al-Ḥaṣkafī relays the 'chosen view' from al-Sirājiyya ('كما في كراهة السراجية', Radd al-muḥtār 2/237, https://shamela.ws/book/21613/893); it is not his own choice. The note reports Ibn ʿĀbidīn's correction (it concerns mud-coating, not building), so the net effect is right.",
+    "proposed_change": "Replace 'then «وقيل: لا بأس به، وهو المختار» ('it was said: there is no harm in it, and that is the chosen view')' with 'then, citing al-Sirājiyya, «وقيل: لا بأس به، وهو المختار» (...)'."
+   }
+  ]
+ },
+ {
+  "id": "I3854",
+  "ok": true
+ },
+ {
+  "id": "I3855",
+  "ok": true
+ },
+ {
+  "id": "I3856",
+  "ok": true,
+  "issues": [
+   {
+    "kind": "link",
+    "severity": 1,
+    "finding": "No link, same page as I3853 (2/237). The same page also reports Abū Ḥanīfa disliking a house or dome over a grave, citing Jābir's hadith; this supports the note.",
+    "proposed_change": "Optional: add 'Abū Ḥanīfa himself disliked building a house or dome over a grave (same page).'"
+   }
+  ]
+ },
+ {
+  "id": "I3857",
+  "ok": true
+ },
+ {
+  "id": "I3858",
+  "ok": true
+ },
+ {
+  "id": "I3859",
+  "ok": true
+ },
+ {
+  "id": "I3860",
+  "ok": true
+ },
+ {
+  "id": "I3861",
+  "ok": false,
+  "issues": [
+   {
+    "kind": "consistency",
+    "severity": 2,
+    "finding": "'The letter blurs the two' conflicts with aud-f11-dispute-accurate (I3817), which credits the letter for separating disinterment from demolition ('لا يجوز نسف قبورهم ونبشها والإضرار بأجساد الأنبياء والصحابة'). The blur is only in the reply to the levelling hadith, which answers by exemption instead of by the distinction.",
+    "proposed_change": "Replace 'The letter blurs the two.' with 'The letter draws this distinction elsewhere in the section, but in answering the levelling hadith it reaches for an exemption instead.'"
+   }
+  ]
+ },
+ {
+  "id": "I3862",
+  "ok": true
+ },
+ {
+  "id": "I3863",
+  "ok": true
+ },
+ {
+  "id": "I3864",
+  "ok": true
+ },
+ {
+  "id": "I3865",
+  "ok": true
+ }
+]

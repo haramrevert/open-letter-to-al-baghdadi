@@ -1,0 +1,42 @@
+{
+ "note": {
+  "id": "ref-ahmad-2-160-mercy",
+  "cat": "reference",
+  "severity": 1,
+  "section": "conclusion",
+  "title": "“Have mercy and you will be shown mercy”: Musnad 2/165",
+  "en": [
+   "Have mercy and you will be shown mercy",
+   "Narrated by Ahmad in his Musnad (Vol. 2, p. 160)."
+  ],
+  "ar": [
+   "رواه أحمد (٢/ ١٦٠)"
+  ],
+  "body": "<p>The page is off. In the Maymaniyya pagination of Ahmad's <i>Musnad</i>, ʿAbd Allah b. ʿAmr's report <span lang=ar dir=rtl>ارحموا ترحموا واغفروا يغفر الله لكم</span> (“Have mercy and you will be shown mercy; forgive and God will forgive you”) is at 2/165, with a second chain at 2/219 (<a href=\"https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad\">OpenITI text with Maymaniyya page markers</a>; Risāla ed. <a class=\"bk\" href=\"https://shamela.ws/book/25794/4990\" target=\"_blank\" rel=\"noopener\">11/99</a> and <a class=\"bk\" href=\"https://shamela.ws/book/25794/5510\" target=\"_blank\" rel=\"noopener\">11/619</a>). Those words are not on 2/160; that page has the same Companion's other mercy hadith, <span lang=ar dir=rtl>الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم أهل السماء</span> ('the merciful are shown mercy by the Merciful; have mercy on those on earth and those in heaven will have mercy on you'), no. 6494, so the letter probably mixed up two neighbouring reports.</p><p>The report itself exists and reads as the letter quotes it. This is a minor slip between two reports of the same Companion five pages apart.</p><p>In the Risāla edition the report is <a class=\"bk\" href=\"https://shamela.ws/book/25794/5510\" target=\"_blank\" rel=\"noopener\">11/619, no. 7041</a>, and al-Arnaʾūṭ, the modern editor, grades it <span lang=ar dir=rtl>إسناده حسن</span>. The same editor, nine pages earlier in the same Companion's musnad, gives the same grade to Mohammed's words to Quraysh, <span lang=ar dir=rtl>لَقَدْ جِئْتُكُمْ بِالذَّبْحِ</span> ('I have come to you with slaughter'). By the letter's own standard of acceptance, which here rests on a modern editor's grading, both are equally usable.</p>",
+  "sources": [
+   "<a href=\"https://github.com/OpenITI/0250AH/tree/master/data/0241IbnHanbal/0241IbnHanbal.Musnad\">Aḥmad, al-Musnad 2/160, 2/165 and 2/219 (Maymaniyya pagination; OpenITI 0241IbnHanbal.Musnad.JK000145)</a>",
+   "<a href=\"https://shamela.ws/book/25794/4990\">Aḥmad, al-Musnad (Risāla) 11/99</a>",
+   "<a href=\"https://shamela.ws/book/25794/5510\">Aḥmad, al-Musnad (Risāla) 11/619 no. 7041</a>",
+   "<a href=\"https://shamela.ws/book/25794/5501\">Aḥmad, al-Musnad (Risāla) 11/610–611</a>"
+  ],
+  "report": "new: verified in OpenITI file with Maymaniyya page markers",
+  "src": "ref"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same reference: رواه أحمد (٢/ ١٦٠).",
+  "verdict_line": "Wrong in both versions: Musnad 2/165, not 2/160",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "(Vol. 2, p. 160)",
+    "fix": "(Vol. 2, p. 165)"
+   },
+   {
+    "lang": "ar",
+    "strike": "٢/ ١٦٠",
+    "fix": "٢/ ١٦٥"
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "note": {
+  "id": "sig-tamimi-china",
+  "cat": "diff",
+  "severity": 1,
+  "section": "signatories",
+  "title": "Arabic puts Iceland's Muslim council in China",
+  "en": [
+   "Founder of the Muslim Association of Iceland, Iceland"
+  ],
+  "ar": [
+   "رئيس المجلس الإسلامي بآيسلندا – الصين"
+  ],
+  "body": "<p><b>The Arabic entry for Salmann Tamimi ends with the country <span lang=ar dir=rtl>الصين</span> (China).</b> The English, correctly, gives Iceland: he founded and led the Muslim Association of Iceland. The Arabic also spells his name <span lang=ar dir=rtl>سليمان</span> (Sulayman). He trained in computer science at the University of Iceland and has no Islamic training on record, though the same Wikipedia page says he served as an imam.</p>",
+  "sources": [
+   "<a href=\"https://en.wikipedia.org/wiki/Salmann_Tamimi\">Wikipedia, \"Salmann Tamimi\"</a>"
+  ],
+  "report": "Signatories report §7.1 C; §6 no. 116",
+  "src": "r2-sig"
+ },
+ "wrong_in": {
+  "wrong_in": "ar",
+  "verdict_line": "Wrong in the Arabic: China for Iceland",
+  "basis": "EN gives Iceland; AR gives «بآيسلندا – الصين», naming Iceland and then China as the country.",
+  "redline": [
+   {
+    "lang": "ar",
+    "strike": "آيسلندا – الصين",
+    "fix": "آيسلندا"
+   }
+  ]
+ }
+}

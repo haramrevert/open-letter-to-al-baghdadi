@@ -1,0 +1,59 @@
+{
+ "note": {
+  "id": "cmp-s2-hakimiyya",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s2",
+  "title": "\"Rulership\" loses the target word hakimiyya",
+  "en": [
+   "This proves that the meaning of ‘istikhlaf’ here is not rulership but, rather, dwelling on their land."
+  ],
+  "ar": [
+   "معنى الاستخلاف هنا ليس الحاكمية"
+  ],
+  "body": "<p>The Arabic names an ideology that the English does not. It says istikhlaf here is <span lang=ar dir=rtl>ليس الحاكمية؛ وإنما السكنى في أرضهم</span>, \"not hakimiyya, but living in their land\". <span lang=ar dir=rtl>الحاكمية</span> (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word. The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.</p><p>The linguistic claim itself fails in both versions: see the note on istikhlaf in Lisan al-'Arab and al-Tabari.</p>",
+  "sources": [
+   "Letter, Arabic §2 (AR p. 6)"
+  ],
+  "report": "Comparison T1 #9",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic names the target, ليس الحاكمية; the English 'rulership' loses it. The linguistic claim itself fails in both (separate note).",
+  "verdict_line": "English loses the Arabic's «الحاكمية»",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "not rulership",
+    "fix": "not ḥākimiyya"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-160",
+   "approved_version": "C-160",
+   "apply_text": "· severity 2 · lexicon · note 69 (cmp-s2-hakimiyya), title, body and redline 1  \n*Items: I1578, I1579, I1581, I1583, I1585, I1586*\n\n- **Problem:** الحاكمية is not a classical lexicon word in the political sense; as 'God's exclusive sovereignty' it is a modern coinage (Mawdūdī, Quṭb). In the letter («معنى الاستخلاف هنا ليس الحاكمية، وإنما السُكنى في أرضهم», AR p01-11 line 39) it stands without «لله» and is contrasted with 'living in their land', i.e. ruling versus dwelling, so 'rulership' renders the contrast correctly. The Quṭbist echo is a possible reading, not the only one. The note defines a word by its modern ideological sense and calls a correct rendering a loss.\n- **Now:** Title: '\"Rulership\" loses the target word hakimiyya'. Body: 'The Arabic names an ideology that the English does not.' ... 'الحاكمية (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word. The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.' Redline 1 fix: 'not ḥākimiyya'.\n- **Proposed:** Title: '\"Rulership\" for al-ḥākimiyya: correct, but loses an echo'. Body: 'The Arabic word also echoes an ideology that the English does not.' ... 'الحاكمية means rule; in modern Islamist usage (Mawdūdī, Quṭb), as ḥākimiyyat Allāh, it is the slogan for God's exclusive sovereignty. The word is modern in that sense and is not in the classical lexicons. Read with that echo, the Arabic also says that Q 24:55 gives no support to the ḥākimiyya programme. \"Rulership\" gives the plain contrast (rule versus dwelling) but loses the echo.' Redline 1 fix: 'not rulership (ḥākimiyya)'. Lower severity to 1.",
+   "original_proposal": "**C-160** · severity 2 · lexicon · note 69 (cmp-s2-hakimiyya), title, body and redline 1  \n*Items: I1578, I1579, I1581, I1583, I1585, I1586*\n\n- **Problem:** الحاكمية is not a classical lexicon word in the political sense; as 'God's exclusive sovereignty' it is a modern coinage (Mawdūdī, Quṭb). In the letter («معنى الاستخلاف هنا ليس الحاكمية، وإنما السُكنى في أرضهم», AR p01-11 line 39) it stands without «لله» and is contrasted with 'living in their land', i.e. ruling versus dwelling, so 'rulership' renders the contrast correctly. The Quṭbist echo is a possible reading, not the only one. The note defines a word by its modern ideological sense and calls a correct rendering a loss.\n- **Now:** Title: '\"Rulership\" loses the target word hakimiyya'. Body: 'The Arabic names an ideology that the English does not.' ... 'الحاكمية (God's exclusive sovereignty as a political programme) is the Qutbist and jihadist slogan word. The Arabic is saying that Q 24:55 gives no support to the hakimiyya ideology. \"Rulership\" is a general word and loses the target.' Redline 1 fix: 'not ḥākimiyya'.\n- **Proposed:** Title: '\"Rulership\" for al-ḥākimiyya: correct, but loses an echo'. Body: 'The Arabic word also echoes an ideology that the English does not.' ... 'الحاكمية means rule; in modern Islamist usage (Mawdūdī, Quṭb), as ḥākimiyyat Allāh, it is the slogan for God's exclusive sovereignty. The word is modern in that sense and is not in the classical lexicons. Read with that echo, the Arabic also says that Q 24:55 gives no support to the ḥākimiyya programme. \"Rulership\" gives the plain contrast (rule versus dwelling) but loses the echo.' Redline 1 fix: 'not rulership (ḥākimiyya)'. Lower severity to 1.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0361",
+   "approved_version": "M-0361",
+   "apply_text": "The letter has «،» not «؛» (quotation should follow the source): «ليس الحاكمية، وإنما السُكنى في أرضهم».",
+   "original_proposal": "**M-0361** (I1582, other): The letter has «،» not «؛» (quotation should follow the source): «ليس الحاكمية، وإنما السُكنى في أرضهم».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0362",
+   "approved_version": "M-0362",
+   "apply_text": "Depends on the note on istikhlāf, whose title overstates (see I1525).",
+   "original_proposal": "**M-0362** (I1587, consistency): Depends on the note on istikhlāf, whose title overstates (see I1525).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

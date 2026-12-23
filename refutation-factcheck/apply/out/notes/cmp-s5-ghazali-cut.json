@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "cmp-s5-ghazali-cut",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s5",
+  "title": "Al-Ghazali cut before his human-shield example",
+  "en": [
+   "even if there is no specific origin for them",
+   "Al-Ghazali, Al-Mustasfa fi Usul Al-Fiqh, (Vol. 1, p. 420)."
+  ],
+  "ar": [
+   "وإن لم يشهد له أصل معين"
+  ],
+  "body": "<p><b>The letter stops one clause before al-Ghazālī's example, which allows killing innocent Muslim captives used as a shield when otherwise the whole Muslim community is certain to be destroyed (a necessity that is «<span lang=ar dir=rtl>ضرورة قطعية كلية</span>»; he refuses it for a single fortress).</b> The passage continues: <span lang=ar dir=rtl>ومثاله أن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا</span> ('its example: if the unbelievers shield themselves with a group of Muslim captives, and if we hold back they will overrun us, conquer the abode of Islam and kill all the Muslims; and if we shoot the shield we kill an inviolable Muslim who has committed no sin'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\">p. 175</a>. He voices the conclusion as «<span lang=ar dir=rtl>فيجوز أن يقول قائل</span>» ('a speaker may say'): 'preserving all the Muslims is closer to the law's purpose', then adopts it under conditions, restricting the licence to a necessity that is <span lang=ar dir=rtl>ضرورة قطعية كلية</span> (certain and affecting all Muslims), and refusing it for a single fortress (<a class=\"bk\" href=\"https://shamela.ws/book/5459/174\" target=\"_blank\" rel=\"noopener\">p. 176</a>).</p><p>The letter uses the principle for 'practical jurisprudence', and in the very next section (§6) and its summary declares that killing the innocent is forbidden. It forbids quoting 'part of a verse ... without looking at everything' (§1), then quotes one line of al-Ghazālī, the line that opens al-Ghazālī's case for shooting through Muslim captives used as a shield, a case he himself records as disputed, without the example or the conditions.</p><p>Two things go in the letter's favour. The sentence just before its quotation forbids ruling on an interest of the two lower ranks alone, without a supporting principle, unless it <span lang=ar dir=rtl>يجري مجرى وضع الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد</span> ('functions like a case of necessity, in which case it is not far-fetched that a mujtahid's ijtihād should lead to it'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/173\" target=\"_blank\" rel=\"noopener\">p. 175</a> (single-volume ed.; 1/420 in the letter's edition). And the letter's use, postponing obligations until they can be met, rests on capacity, which the texts themselves make a condition of obligation. Al-Ghazālī also records the shield case itself as disputed: <span lang=ar dir=rtl>وهل يرجح الكلي على الجزئي في مسألة الترس؟ فيه خلاف</span> ('is the universal preferred over the particular in the question of the shield? There is disagreement on it'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/177\" target=\"_blank\" rel=\"noopener\">p. 179</a> (single-volume ed.).</p>",
+  "sources": [
+   "al-Ghazālī, al-Mustaṣfā, al-aṣl al-rābiʿ (al-istiṣlāḥ), single-volume ed., <a href=\"https://shamela.ws/book/5459/173\">p. 175</a>, <a href=\"https://shamela.ws/book/5459/174\">p. 176</a>, <a href=\"https://shamela.ws/book/5459/177\">p. 179</a>; 1/420 in the edition the letter cites"
+  ],
+  "report": "Comparison §5.1; Audit A, Finding 12",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic stops at the same point (وإن لم يشهد له أصل معين).",
+  "verdict_line": "Cut in both versions",
+  "redline": []
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rd-medina-emigrants",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s23",
+  "title": "The 'homeland' in Ibn Ḥajar's sentence is Medina, the city Mohammed emigrated to",
+  "en": [
+   "and of the legal validity of loving one’s country and longing for it"
+  ],
+  "ar": [
+   "وعلى مشروعية حب الوطن، والحنين إليه"
+  ],
+  "body": "<p>Ibn Ḥajar's sentence is quoted exactly (<a class=\"bk\" href=\"https://shamela.ws/book/1673/2288\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 3/621</a>): <span lang=ar dir=rtl>وَفِي الْحَدِيثِ دِلَالَةٌ عَلَى فَضْلِ الْمَدِينَةِ، وَعَلَى مَشْرُوعِيَّةِ حُبِّ الْوَطَنِ وَالْحَنِينِ إِلَيْهِ</span>. In classical Arabic <i>waṭan</i> is <span lang=ar dir=rtl>المنزل تقيم به</span> ('the dwelling where you reside'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/7012\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 13/451</a>, not a modern national homeland; Medina was Mohammed's <i>waṭan</i> in that sense. The homeland in that hadith is Medina, the city of emigration, not Mohammed's native Mecca.</p><p>Left out: the emigrants were allowed only three days in Mecca after the pilgrimage, and most jurists read this as a ban on their resettling in their native city (ʿIyāḍ, quoted by Ibn Ḥajar, <a class=\"bk\" href=\"https://shamela.ws/book/1673/4095\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 7/267</a>); a group allowed it after the conquest. Al-Bukhārī has the chapter <span lang=ar dir=rtl>بَاب: إِقَامَةِ الْمُهَاجِرِ بِمَكَّةَ بَعْدَ قَضَاءِ نُسُكِهِ</span> with <span lang=ar dir=rtl>ثَلَاثٌ لِلْمُهَاجِرِ بَعْدَ الصَّدَرِ</span> ('three [nights] for the emigrant after leaving [Minā]'; Ibn Ḥajar gives the sense as three days), <a class=\"bk\" href=\"https://shamela.ws/book/1681/5927\" target=\"_blank\" rel=\"noopener\">no. 3933</a> (<a class=\"bk\" href=\"https://shamela.ws/book/735/5978\" target=\"_blank\" rel=\"noopener\">al-Bughā 3718</a>).</p><p>The letter's own proof-texts (Mecca beloved, the walls of Medina) come from a man who did not move back to his homeland after conquering it, and whose emigrant companions, on most jurists' reading, were forbidden to settle there. In a section arguing against emigration, that context matters.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/1673/2288\">Ibn Ḥajar, Fatḥ al-bārī 3/621</a>",
+   "<a href=\"https://shamela.ws/book/1673/4095\">Ibn Ḥajar, Fatḥ al-bārī 7/267</a>",
+   "al-Bukhārī <a href=\"https://shamela.ws/book/1681/5927\">no. 3933</a> (al-Bughā 3718: <a href=\"https://shamela.ws/book/735/5977\">chapter</a>, <a href=\"https://shamela.ws/book/735/5978\">report</a>)",
+   "<a href=\"https://shamela.ws/book/1687/7012\">Ibn Manẓūr, Lisān al-ʿArab 13/451</a>"
+  ],
+  "report": "Audit Part D2, Finding F3 ('Omitted on the same subject'); D2 §3 (fn 57–58 verified)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Quote accurate in both versions; the context is left out",
+  "basis": "Both versions quote Ibn Ḥajar exactly and present Medina as proof of love for one's own country.",
+  "redline": []
+ }
+}

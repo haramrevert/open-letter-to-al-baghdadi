@@ -1,0 +1,29 @@
+{
+ "note": {
+  "id": "aud-f6-umar-sermon",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "s22",
+  "title": "ʿUmar's rule is real; the same sermon calls Abū Bakr's pledge hurried",
+  "en": [
+   "Whosoever pledges allegiance to a man without due consultation with Muslims"
+  ],
+  "ar": [
+   "فمن بايع رجلا على غير مشورة من المسلمين"
+  ],
+  "body": "<p><b>ʿUmar does state this rule, but the same sermon undercuts the letter's demand for the consensus of all Muslims.</b> <a class=\"bk\" href=\"https://shamela.ws/book/735/10283\" target=\"_blank\" rel=\"noopener\">Al-Bukhārī no. 6830</a>: <span lang=ar dir=rtl>إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك</span> ('the pledge to Abū Bakr was nothing but a <i>falta</i>, and it went through. It was indeed that'). Ibn al-Athīr, quoted in <a class=\"bk\" href=\"https://shamela.ws/book/1687/871\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 2/67</a> on this very report: <span lang=ar dir=rtl>أراد بالفلتة الفجأة، ومثل هذه البيعة جديرة بأن تكون مهيجة للشر والفتنة، فعصم الله تعالى من ذلك ووقى ... والفلتة كل شيء فعل من غير روية، وإنما بودر بها خوف انتشار الأمر</span> ('by <i>falta</i> he meant something sudden; such a pledge is apt to stir up evil and strife, and God protected from that ... a <i>falta</i> is anything done without reflection; it was hastened only for fear the matter would spread'). Abū ʿUbayd, on the same page, says it was sudden <span lang=ar dir=rtl>لأنها لم ينتظر بها العوام</span> ('because they did not wait for the common people'). ʿUmar adds: <span lang=ar dir=rtl>وخالف عنا علي والزبير ومن معهما</span> ('and ʿAlī and al-Zubayr and those with them stayed away from us'; Ibn Ḥajar gives the parallel wording <span lang=ar dir=rtl>تخلفوا في بيت فاطمة</span>, 'they stayed behind in Fāṭima's house'), and says of the Anṣār <span lang=ar dir=rtl>خالفونا</span>, which Ibn Ḥajar glosses <span lang=ar dir=rtl>أي لم يجتمعوا معنا في منزل رسول الله</span> ('i.e. they did not gather with us in the Messenger's house'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/7137\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 12/150</a>.</p><p>ʿUmar treats Abū Bakr's case as an exception: 'there is none among you to whom necks stretch as to Abū Bakr'. But by the letter's own source the first caliph was appointed in a hurried meeting: the Anṣār first opposed them (<span lang=ar dir=rtl>الأنصار خالفونا</span>) and proposed a leader of their own, the pledge was taken amid shouting with Saʿd ibn ʿUbāda trampled, and ʿAlī and al-Zubayr stayed away (<span lang=ar dir=rtl>وخالف عنا علي والزبير</span>); the Anṣār pledged only at the end (al-Bukhārī 6830). Best defence: Ibn al-Athīr glosses the rule as <span lang=ar dir=rtl>أن البيعة حقها أن تقع صادرة عن المشورة والاتفاق</span> ('a pledge ought to come from consultation and agreement'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/2597\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 5/13</a>. But the fault he names is two men acting <span lang=ar dir=rtl>دون الجماعة</span> ('apart from the community'), and the commentators on al-Bukhārī note that Abū Bakr was first pledged <span lang=ar dir=rtl>في الملأ اليسير</span> ('in a small gathering'), <a class=\"bk\" href=\"https://shamela.ws/book/1673/7137\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-bārī</i> 12/150</a>. Consultation in ʿUmar's sense was never the consent of all Muslims. The letter quotes the rule and leaves out the account around it, the selective quotation its §1 forbids.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/735/10283\">al-Bukhārī no. 6830 (al-Bughā 6442)</a>",
+   "Ibn Manẓūr, Lisān al-ʿArab <a href=\"https://shamela.ws/book/1687/871\">2/67</a> (f-l-t, quoting Ibn al-Athīr and Abū ʿUbayd), <a href=\"https://shamela.ws/book/1687/2597\">5/13</a>",
+   "<a href=\"https://shamela.ws/book/1673/7137\">Ibn Ḥajar, Fatḥ al-bārī 12/150</a>"
+  ],
+  "report": "Audit A, Finding 6; Comparison §5.3; Comparison T2 (فلتة)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic quotes the same rule (فمن بايع رجلا على غير مشورة من المسلمين) and omits the same account of Abū Bakr's pledge.",
+  "verdict_line": "Selective quotation in both versions",
+  "redline": []
+ }
+}

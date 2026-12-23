@@ -1,0 +1,70 @@
+{
+ "note": {
+  "id": "cmp-s8d-accident",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"They are of them\": not accidental, but foreseen",
+  "en": [
+   "this Hadith refers to the killing of innocents by accident"
+  ],
+  "ar": [
+   "هذا الحديث يشير إلى حالة قتل الأبرياء خطأ"
+  ],
+  "body": "<p>Half true, in both versions. \"Not intentional\" is right; \"accidental\" and \"innocents\" are not. <a class=\"bk\" href=\"https://shamela.ws/book/1711/2617\" target=\"_blank\" rel=\"noopener\">Al-Nawawi</a> titles the chapter <span lang=ar dir=rtl>باب جواز قتل النساء والصبيان في البيات من غير تعمد</span> (\"the permissibility of killing women and children in a night raid without intent\") and explains: <span lang=ar dir=rtl>هم من آبائهم أي لا بأس بذلك لأن أحكام آبائهم جارية عليهم</span> (\"they are of their fathers, i.e. there is no harm in it, since their fathers' rulings apply to them\"). The question was about a planned night attack in which such deaths are foreseen, and the hadith classes the children with their fathers, not as innocents. Al-Nawawi limits it to when they are not targeted <span lang=ar dir=rtl>من غير ضرورة</span> (\"without necessity\"), which leaves room for deliberate killing under necessity. He states the permission as the view of his school, of Malik and of Abu Hanifa.</p><p>Best defence: al-Nawawi does make non-intent the condition, and bombings that aim at civilians fall outside his permission.</p>",
+  "sources": [
+   "al-Nawawi, Sharh Muslim 12/49 (shamela.ws/book/1711/2617)"
+  ],
+  "report": "Audit Part B, Part 2 #8",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same reading: هذا الحديث يشير إلى حالة قتل الأبرياء خطأ.",
+  "verdict_line": "Half true in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-247",
+   "approved_version": "C-247.r1",
+   "apply_text": "Keep the title '\"They are of them\": not accidental, but foreseen' and the verdict. Add after 'accidental and innocents are not': The Arabic خطأً is the fiqh word for a killing where the person killed was not the target (al-Khiraqī's matn in al-Mughnī 8/271: أن يرمي الصيد، أو يفعل ما يجوز له فعله، فيئول إلى إتلاف حر). But in fiqh such a killing carries blood money (ديته على العاقلة, same page), and here the deaths are the known outcome of a chosen night attack (see note 14). Replace 'and the hadith classes the children with their fathers, not as innocents' with: 'and the hadith classes the children with their fathers in legal status: inheritance, marriage, retaliation and blood money (al-Nawawī 12/49), not as innocents.' Add source: al-Mughnī 8/271 (shamela.ws/book/8463/3647).",
+   "original_proposal": "**C-247** · severity 2 · lexicon · note 120 (cmp-s8d-accident)  \n*Items: I2686, I2688, I2690, I2693*\n\n- **Problem:** The note judges the letter's Arabic «خطأً» by the modern English 'accident'. In fiqh, khaṭaʾ is a killing where the person killed is not the target, not an unforeseen one: al-Khiraqī's matn in al-Mughnī 8/271 (https://shamela.ws/book/8463/3647): «والخطأ على ضربين: أحدهما: أن يرمي الصيد، أو يفعل ما يجوز له فعله، فيئول إلى إتلاف حر». The analogy is not exact (khaṭaʾ in that chapter concerns protected persons and blood-money), so the term is loose, not wrong. 'Not as innocents' is stronger than the source: al-Nawawī explains the classing as legal status («في الميراث وفي النكاح وفي القصاص والديات») and keeps the ban «إذا تميزوا» (12/49, https://shamela.ws/book/1711/2617). Agent 3's quote is al-Khiraqī's matn, not Ibn Qudāma's words.\n- **Now:** Title: '\"They are of them\": not accidental, but foreseen'. Body: 'Half true, in both versions. \"Not intentional\" is right; \"accidental\" and \"innocents\" are not.' ... 'and the hadith classes the children with their fathers, not as innocents.'\n- **Proposed:** Title: '\"They are of them\": unintended, but foreseen'. Body: 'Mostly right in the Arabic, loose in the English. The Arabic خطأً is the fiqh word for a killing where the person killed is not the target (al-Khiraqī in al-Mughnī 8/271: أن يرمي الصيد، أو يفعل ما يجوز له فعله، فيئول إلى إتلاف حر, \"he shoots at game, or does something he is allowed to do, and it ends in the death of a free person\"). \"By accident\" suggests the deaths were unforeseen; in a night raid they are foreseen.' ... 'and the hadith classes the children with their fathers in legal status, though they may not be aimed at when they can be told apart.' Verdict line: 'Arabic term defensible; English \"accident\" misleading'. Add source: al-Mughnī 8/271 (shamela.ws/book/8463/3647).",
+   "evidence": [
+    {
+     "text": "al-Mughnī 8/271: «ولأنه قتل لا يوجب القود، فكانت ديته على العاقلة، كقتل الخطإ ... (والخطأ على ضربين: أحدهما: أن يرمي الصيد، أو يفعل ما يجوز ...)»",
+     "url": "https://shamela.ws/book/8463/3647"
+    },
+    {
+     "text": "Sharḥ Muslim 12/49: «لأن أحكام آبائهم جارية عليهم في الميراث وفي النكاح وفي القصاص والديات»",
+     "url": "https://shamela.ws/book/1711/2617"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0640",
+   "approved_version": "M-0640",
+   "apply_text": "Sentence crosses to 12/50.",
+   "original_proposal": "**M-0640** (I2695, link): Sentence crosses to 12/50.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0641",
+   "approved_version": "M-0641",
+   "apply_text": "Nawawī's list ends 'والجمهور' on 12/50 (https://shamela.ws/book/1711/2618).",
+   "original_proposal": "**M-0641** (I2696, other): Nawawī's list ends 'والجمهور' on 12/50 (https://shamela.ws/book/1711/2618).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0642",
+   "approved_version": "M-0642",
+   "apply_text": "Add 12/50.",
+   "original_proposal": "**M-0642** (I2697, link): Add 12/50.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

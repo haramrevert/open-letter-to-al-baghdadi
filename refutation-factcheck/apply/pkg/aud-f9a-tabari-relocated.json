@@ -1,0 +1,154 @@
+{
+ "note": {
+  "id": "aud-f9a-tabari-relocated",
+  "cat": "misquote",
+  "severity": 3,
+  "section": "s10",
+  "title": "'Two kinds of jizya': al-Ṭabarī quoted from a different verse",
+  "en": [
+   "As for jizyah, there are two types of jizyah in Shari’ah (Islamic Law).",
+   "those intended by this verse are parties who pre-emptively attacked Muslims",
+   "Al-Tabari says in his Tafsir (Vol. 6, p. 157)"
+  ],
+  "ar": [
+   "أما بالنسبة للجزية فهي نوعان في الشريعة",
+   "فالمقصود هنا هو من بدأ بمحاربة المسلمين"
+  ],
+  "body": "<p><b>The footnote's words are al-Ṭabarī's comment on Q 5:13, not on 9:29, and they presuppose fighting and humiliation.</b> In <a class=\"bk\" href=\"https://shamela.ws/book/43/5401\" target=\"_blank\" rel=\"noopener\"><i>Jāmiʿ al-bayān</i> 10/135</a> (the letter's 6/157 in another edition), on 5:13 ('pardon them and overlook'), al-Ṭabarī asks whether 9:29 abrogated the pardon of the Jews of Medina. He says pardon remains possible <span lang=ar dir=rtl>مع إقرارهم بالصغار وأدائهم الجزية بعد القتال</span> ('together with their acknowledging humiliation and paying the jizya after fighting'). The letter's fn. 41 keeps 'after combat' and 'subdued', so nothing is cut; the fault is the move from 5:13 to 9:29 and 9:13. On one point the passage favours the letter: al-Ṭabarī denies that 9:29 cancels pardon. But nothing in it limits 9:29 to those who attacked first, and on 2:109 he says in his own voice that 9:29 abrogated pardon until Islam or jizya: <span lang=ar dir=rtl>فنسخ الله جل ثناؤه العفو عنهم والصفح، بفرض قتالهم على المؤمنين، حتى تصير كلمتهم وكلمة المؤمنين واحدة، أو يؤدوا الجزية عن يد صغارا</span> ('so God abrogated pardon and forbearance toward them by making fighting them obligatory on the believers, until they and the believers profess one creed, or they pay the jizya by hand, humbled'), <a class=\"bk\" href=\"https://shamela.ws/book/43/1065\" target=\"_blank\" rel=\"noopener\">2/503</a>.</p><p>On 9:29 itself (<a class=\"bk\" href=\"https://shamela.ws/book/43/7766\" target=\"_blank\" rel=\"noopener\">14/200</a>) al-Ṭabarī says <span lang=ar dir=rtl>وهم صاغرون</span> means <span lang=ar dir=rtl>وهم أذلاء مقهورون</span> ('while they are abased and subdued'). He reports that the verse came with the order <span lang=ar dir=rtl>في أمره بحرب الروم</span> ('to make war on the Byzantines'), after which Mohammed led the Tabūk campaign. No condition of prior attack appears.</p><p><b>9:13 is about a different enemy.</b> al-Ṭabarī reads it as <span lang=ar dir=rtl>هؤلاء المشركين الذين نقضوا العهد الذي بينكم وبينهم</span> (\"these polytheists who broke the covenant between you and them\"), and \"they began against you the first time\" as <span lang=ar dir=rtl>يعني فعلهم ذلك يوم بدر، وقيل: قتالهم حلفاء رسول الله صلى الله عليه وسلم من خزاعة</span> (\"meaning what they did on the day of Badr; and it is said: their fighting the Messenger's allies from Khuzāʿa\"), <a class=\"bk\" href=\"https://shamela.ws/book/43/7726\" target=\"_blank\" rel=\"noopener\">14/158-159</a>. That is Quraysh. 9:29 names the People of the Book and gives its own ground, \"who do not believe in God\". Ibn Kathīr dates 9:29: <span lang=ar dir=rtl>فلما استقامت جزيرة العرب أمر الله ورسوله بقتال أهل الكتابين اليهود والنصارى، وكان ذلك في سنة تسع</span> (\"once the Arabian Peninsula had been brought under control, God and his Messenger commanded fighting the Jews and the Christians, and that was in the year nine\"), <a class=\"bk\" href=\"https://shamela.ws/book/8473/1931\" target=\"_blank\" rel=\"noopener\">4/132</a>. No mufassir read links the two verses as the letter does; the nearest classical restriction of 9:29 is to fighting-age men, <span lang=ar dir=rtl>أن الجزية تؤخذ من الرجال المقاتلين</span>, <a class=\"bk\" href=\"https://shamela.ws/book/20855/3054\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī 8/112</a>.</p><p>In fn. 41 the ellipsis after \"pardon and amnesty\" drops <span lang=ar dir=rtl>عن اليهود</span> (\"towards the Jews\"), the words that show the passage is about 5:13. \"Vol. 6\" matches the 30-juzʾ numbering, in which 5:13 falls in juzʾ 6.</p><p><b>Where the relocation comes from.</b> The passage is not used for 9:29 in <i>Tafsīr al-Manār</i> or in the journal <i>al-Manār</i>, the modern works the letter draws on for this section; the phrase «بالصغار وأدائهم الجزية بعد القتال» occurs in none of them. The move of al-Ṭabarī's comment from 5:13 to 9:29 first appears in the letter.</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 10/135 (on 5:13) (shamela.ws/book/43/5401)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 14/200 (on 9:29) (shamela.ws/book/43/7766)",
+   "al-Ṭabarī, Jāmiʿ al-bayān 14/158-159 (on 9:13) (shamela.ws/book/43)",
+   "Ibn Kathīr, Tafsīr, ed. Salāma (Dār Ṭayba) 4/132 (shamela.ws/book/8473)",
+   "al-Qurṭubī, al-Jāmiʿ 8/112 (shamela.ws/book/20855)",
+   "ʿAbduh and Riḍā, Tafsīr al-Manār and Majallat al-Manār (full-text search)",
+   "al-Ṭabarī, Jāmiʿ al-bayān (Shākir) 2/503 (on 2:109) (OpenITI Shamela0000043)",
+   "(<a href=\"https://shamela.ws/book/43/7726\">al-Ṭabarī 14/158</a>)",
+   "(<a href=\"https://shamela.ws/book/8473/1931\">Ibn Kathīr (Salāma) 4/132</a>)",
+   "(<a href=\"https://shamela.ws/book/20855/3054\">al-Qurṭubī 8/112</a>)",
+   "(<a href=\"https://shamela.ws/book/43/1065\">al-Ṭabarī 2/503</a>)"
+  ],
+  "report": "Audit A, Finding 9(a)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic footnote quotes the same al-Ṭabarī passage with the same reference (٦/ ١٥٧) and the same two-jizya theory (أما بالنسبة للجزية فهي نوعان).",
+  "verdict_line": "Relocated in both versions: al-Ṭabarī's comment on 5:13, not 9:29",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-271",
+   "approved_version": "C-271",
+   "apply_text": "· severity 2 · application · note 144 (aud-f9a-tabari-relocated), first paragraph  \n*Items: I3059*\n\n- **Problem:** Al-Ṭabarī 10/135 (https://shamela.ws/book/43/5401): «والذي قاله قتادة غير مدفوع إمكانه، غير أن الناسخ الذي لا شك فيه ... فلا سبيل إلى العلم بأنه ناسخ إلا بخبر». He does not deny the abrogation; he grants it is possible and declines to rule it proven. The pardon he keeps is for a single treachery by Jews who already pay jizya after fighting. Read so, there is no contradiction with his 2:109 comment (2/503), and the passage favours the letter less than 'denies' says.\n- **Now:** On one point the passage favours the letter: al-Ṭabarī denies that 9:29 cancels pardon.\n- **Proposed:** On one point the passage favours the letter: al-Ṭabarī declines to treat 9:29 as abrogating 5:13, though he grants that Qatāda's abrogation view is possible (غير مدفوع إمكانه); the pardon he keeps is for a treachery by Jews already paying jizya after fighting.",
+   "original_proposal": "**C-271** · severity 2 · application · note 144 (aud-f9a-tabari-relocated), first paragraph  \n*Items: I3059*\n\n- **Problem:** Al-Ṭabarī 10/135 (https://shamela.ws/book/43/5401): «والذي قاله قتادة غير مدفوع إمكانه، غير أن الناسخ الذي لا شك فيه ... فلا سبيل إلى العلم بأنه ناسخ إلا بخبر». He does not deny the abrogation; he grants it is possible and declines to rule it proven. The pardon he keeps is for a single treachery by Jews who already pay jizya after fighting. Read so, there is no contradiction with his 2:109 comment (2/503), and the passage favours the letter less than 'denies' says.\n- **Now:** On one point the passage favours the letter: al-Ṭabarī denies that 9:29 cancels pardon.\n- **Proposed:** On one point the passage favours the letter: al-Ṭabarī declines to treat 9:29 as abrogating 5:13, though he grants that Qatāda's abrogation view is possible (غير مدفوع إمكانه); the pardon he keeps is for a treachery by Jews already paying jizya after fighting.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-272",
+   "approved_version": "C-272",
+   "apply_text": "· severity 2 · application · note 144 (aud-f9a-tabari-relocated), last paragraph; note 147 (late-origin-9-13), first paragraph  \n*Items: I3085, I3145*\n\n- **Problem:** Two priority claims ('first appears in the letter') rest on a search of al-Manār only. Riḍā already grounds Barāʾa's fighting on 9:13: «والأمر بقتال مشركي العرب في هذه الآيات مبني على كونهم هم الذين بدءوا المسلمين ... وهم بدءوكم أول مرة» (al-Manār 10/151, https://shamela.ws/book/12304/4021), and conditions 9:29 on aggression: «قاتلوا من ذكر عند وجود ما يقتضي وجوب القتال كالاعتداء عليكم» (10/255, https://shamela.ws/book/12304/4125). What was not found earlier is the explicit transfer of 9:13 to the People of the Book, and the use of al-Ṭabarī's 5:13 comment for 9:29.\n- **Now:** The move of al-Ṭabarī's comment from 5:13 to 9:29 first appears in the letter. | Joining 9:13 to 9:29 appears first in the letter.\n- **Proposed:** The move of al-Ṭabarī's comment from 5:13 to 9:29 was not found in al-Manār or the other sources searched; we found no earlier use of it for 9:29. | Riḍā ties Barāʾa's fighting of the Arab polytheists to 9:13 (10/151) and conditions 9:29 on aggression (10/255); applying 9:13 to the People of the Book was not found before the letter.",
+   "original_proposal": "**C-272** · severity 2 · application · note 144 (aud-f9a-tabari-relocated), last paragraph; note 147 (late-origin-9-13), first paragraph  \n*Items: I3085, I3145*\n\n- **Problem:** Two priority claims ('first appears in the letter') rest on a search of al-Manār only. Riḍā already grounds Barāʾa's fighting on 9:13: «والأمر بقتال مشركي العرب في هذه الآيات مبني على كونهم هم الذين بدءوا المسلمين ... وهم بدءوكم أول مرة» (al-Manār 10/151, https://shamela.ws/book/12304/4021), and conditions 9:29 on aggression: «قاتلوا من ذكر عند وجود ما يقتضي وجوب القتال كالاعتداء عليكم» (10/255, https://shamela.ws/book/12304/4125). What was not found earlier is the explicit transfer of 9:13 to the People of the Book, and the use of al-Ṭabarī's 5:13 comment for 9:29.\n- **Now:** The move of al-Ṭabarī's comment from 5:13 to 9:29 first appears in the letter. | Joining 9:13 to 9:29 appears first in the letter.\n- **Proposed:** The move of al-Ṭabarī's comment from 5:13 to 9:29 was not found in al-Manār or the other sources searched; we found no earlier use of it for 9:29. | Riḍā ties Barāʾa's fighting of the Arab polytheists to 9:13 (10/151) and conditions 9:29 on aggression (10/255); applying 9:13 to the People of the Book was not found before the letter.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0727",
+   "approved_version": "M-0727",
+   "apply_text": "'the pardon of the Jews of Medina': 'of Medina' is not on the page; al-Ṭabarī speaks of «هؤلاء اليهود الذين همّوا ... ببسط أيديهم إليك» (10/134, https://shamela.ws/book/43/5400).",
+   "original_proposal": "**M-0727** (I3047, other): 'the pardon of the Jews of Medina': 'of Medina' is not on the page; al-Ṭabarī speaks of «هؤلاء اليهود الذين همّوا ... ببسط أيديهم إليك» (10/134, https://shamela.ws/book/43/5400).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0728",
+   "approved_version": "M-0728",
+   "apply_text": "'Vol. 6 matches the 30-juzʾ numbering' is plausible (5:13 is in juzʾ 6) but page 157 of that print was not seen. Agent 2 marked needs-pc-check.",
+   "original_proposal": "**M-0728** (I3049, other): 'Vol. 6 matches the 30-juzʾ numbering' is plausible (5:13 is in juzʾ 6) but page 157 of that print was not seen. Agent 2 marked needs-pc-check.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0729",
+   "approved_version": "M-0729",
+   "apply_text": "«فلما استقامت» is the editor's emendation; all manuscripts read «واستقامت» (Salāma ed. fn 5, 4/132).",
+   "original_proposal": "**M-0729** (I3072, other): «فلما استقامت» is the editor's emendation; all manuscripts read «واستقامت» (Salāma ed. fn 5, 4/132).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0730",
+   "approved_version": "M-0730",
+   "apply_text": "The sentence is al-Qurṭubī reporting «قال علماؤنا» (the Mālikī scholars), who add that the jizya falls only on free adult men «وهذا إجماع» (8/112).",
+   "original_proposal": "**M-0730** (I3073, speaker): The sentence is al-Qurṭubī reporting «قال علماؤنا» (the Mālikī scholars), who add that the jizya falls only on free adult men «وهذا إجماع» (8/112).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0731",
+   "approved_version": "M-0731",
+   "apply_text": "Sources entry gives the book home or an OpenITI id, not the page.",
+   "original_proposal": "**M-0731** (I3088, link): Sources entry gives the book home or an OpenITI id, not the page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0732",
+   "approved_version": "M-0732",
+   "apply_text": "Sources entry gives the book home or an OpenITI id, not the page.",
+   "original_proposal": "**M-0732** (I3089, link): Sources entry gives the book home or an OpenITI id, not the page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0733",
+   "approved_version": "M-0733",
+   "apply_text": "Sources entry gives the book home or an OpenITI id, not the page.",
+   "original_proposal": "**M-0733** (I3090, link): Sources entry gives the book home or an OpenITI id, not the page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0734",
+   "approved_version": "M-0734",
+   "apply_text": "Sources entry gives the book home or an OpenITI id, not the page.",
+   "original_proposal": "**M-0734** (I3092, link): Sources entry gives the book home or an OpenITI id, not the page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0735",
+   "approved_version": "M-0735.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī 14/158-159 (shamela.ws/book/43)' gets /7726.",
+   "original_proposal": "**M-0735** (I3093, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0736",
+   "approved_version": "M-0736.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'Ibn Kathīr (Salāma) 4/132' gets shamela.ws/book/8473/1931.",
+   "original_proposal": "**M-0736** (I3094, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0737",
+   "approved_version": "M-0737.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Qurṭubī 8/112' gets shamela.ws/book/20855/3054.",
+   "original_proposal": "**M-0737** (I3095, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0738",
+   "approved_version": "M-0738.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. The clean entry 'al-Ṭabarī (Shākir) 2/503' gets shamela.ws/book/43/1065.",
+   "original_proposal": "**M-0738** (I3096, other): Sources entry is raw HTML that render_note escapes, so the reader sees '<a href=...>' as text. Several labels read 'p. 2', 'p. 3'.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "note": {
+  "id": "rd-q2-125-station",
+  "cat": "misquote",
+  "severity": 2,
+  "section": "s20",
+  "title": "Abraham's station is a stone or the sanctuary, not a grave",
+  "en": [
+   "Take to yourselves Abraham's station for a place of prayer"
+  ],
+  "ar": [
+   "وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى"
+  ],
+  "body": "<p>Misapplied as a proof for shrines. In al-Ṭabarī (<a class=\"bk\" href=\"https://shamela.ws/book/43/1165\" target=\"_blank\" rel=\"noopener\">2/34–35</a>) the 'station of Abraham' is ʿArafa (Ibn ʿAbbās), the whole sanctuary (Mujāhid), or <span lang=ar dir=rtl>الحجر الذي قام عليه إبراهيم حين ارتفع بناؤه</span> ('the stone Abraham stood on when the building rose'). None of the readings is a grave.</p><p>The early comment on the verse warns against the kind of veneration the letter defends. Qatāda: <span lang=ar dir=rtl>إنما أمروا أن يصلوا عنده، ولم يؤمروا بمسحه. ولقد تكلفت هذه الأمة شيئا ما تكلفته الأمم قبلها</span> ('They were only commanded to pray near it, not to rub it. This community has burdened itself with what earlier communities did not').</p>",
+  "sources": [
+   "al-Ṭabarī, Jāmiʿ al-bayān 2/34–35 (shamela.ws/book/43/1165, /1166)"
+  ],
+  "report": "Audit Part D2, Finding F7 (Evidence 2)",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Misapplied in both versions",
+  "basis": "The Arabic cites Q 2:125 for shrines in the same place as the English.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-330",
+   "approved_version": "C-330.r1",
+   "apply_text": "Title: Abraham's station is a relic in the Sanctuary, not a grave shrine. Verdict line unchanged (Misapplied in both versions). Body: after the list of readings add: 'al-Ṭabarī himself prefers the known station in the Sacred Mosque: هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام (2/36). A relic at which prayer is commanded is not a grave, and for prophets' graves the text runs the other way: لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد (al-Bukhārī no. 1390), so the analogy fails against a text.' Keep Qatāda's warning against rubbing the stone.",
+   "original_proposal": "**C-330** · severity 2 · verdict · Note rd-q2-125-station (s20), 'Abraham's station is a stone or the sanctuary, not a grave', title, verdict and body  \n*Items: I3823, I3824*\n\n- **Problem:** The letter (§20) cites 2:125 after 18:21 for places tied to prophets as places of prayer; it does not say Abraham's station is a grave, so 'not a grave' answers a claim it does not make. The note lists al-Ṭabarī's reports but leaves out his own choice: وأولى هذه الأقوال بالصواب عندنا ... هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام (2/36, https://shamela.ws/book/43/1167), a relic at which prayer is commanded. The fair point is that a relic is not a grave and that Qatāda warns against rubbing it (2/35, https://shamela.ws/book/43/1166).\n- **Now:** Title: Abraham's station is a stone or the sanctuary, not a grave. Verdict line: Misapplied in both versions. Body: Misapplied as a proof for shrines.\n- **Proposed:** Title: Abraham's station is a relic in the Sanctuary, not a grave: a weak analogy for shrines. Verdict line: Weak analogy in both versions. Body: replace 'Misapplied as a proof for shrines.' with 'A weak analogy for shrines.' and after the list of readings add: 'al-Ṭabarī himself prefers the known station in the Sacred Mosque: هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام (2/36, https://shamela.ws/book/43/1167).'",
+   "evidence": [
+    {
+     "text": "al-Tabari 2/36: «وأولى هذه الأقوال بالصواب عندنا ... إن مقام إبراهيم، هو المقام المعروف بهذا الاسم، الذي هو في المسجد الحرام»",
+     "url": "https://shamela.ws/book/43/1167"
+    },
+    {
+     "text": "al-Tabari 2/35 (Qatada): «إنما أمروا أن يصلوا عنده، ولم يؤمروا بمسحه»",
+     "url": "https://shamela.ws/book/43/1166"
+    },
+    {
+     "text": "al-Bukhari 1390: «لعن الله اليهود والنصارى، اتخذوا قبور أنبيائهم مساجد»",
+     "url": "https://shamela.ws/book/1681/2236"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0931",
+   "approved_version": "M-0931",
+   "apply_text": "The list of readings is incomplete: al-Ṭabarī's first reading (2/33) is 'the whole ḥajj' (Ibn ʿAbbās no. 1990, Mujāhid, ʿAṭāʾ); ʿArafa is one Ibn ʿAbbās report (no. 1995); Ibn ʿAbbās is also cited for the stone (no. 1999); and al-Ṭabarī's own choice (2/36) is the stone in the Sacred Mosque. The quoted stone reading is introduced 'وقال آخرون' (others), so the 'Ibn ʿAbbās' speaker credit for it is only partly right.",
+   "original_proposal": "**M-0931** (I3825, application): The list of readings is incomplete: al-Ṭabarī's first reading (2/33) is 'the whole ḥajj' (Ibn ʿAbbās no. 1990, Mujāhid, ʿAṭāʾ); ʿArafa is one Ibn ʿAbbās report (no. 1995); Ibn ʿAbbās is also cited for the stone (no. 1999); and al-Ṭabarī's own choice (2/36) is the stone in the Sacred Mosque. The quoted stone reading is introduced 'وقال آخرون' (others), so the 'Ibn ʿAbbās' speaker credit for it is only partly right.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0932",
+   "approved_version": "M-0932",
+   "apply_text": "'The early comment' is Qatāda alone (no. 2000, 2/35); other early comments on the same pages (al-Rabīʿ, al-Suddī) say only to pray behind it.",
+   "original_proposal": "**M-0932** (I3828, application): 'The early comment' is Qatāda alone (no. 2000, 2/35); other early comments on the same pages (al-Rabīʿ, al-Suddī) say only to pray behind it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0933",
+   "approved_version": "M-0933",
+   "apply_text": "No page given for Qatāda's words; they are al-Ṭabarī 2/35, no. 2000 (https://shamela.ws/book/43/1166). Translation accurate ('تكلفت' = took upon itself needlessly).",
+   "original_proposal": "**M-0933** (I3829, link): No page given for Qatāda's words; they are al-Ṭabarī 2/35, no. 2000 (https://shamela.ws/book/43/1166). Translation accurate ('تكلفت' = took upon itself needlessly).",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

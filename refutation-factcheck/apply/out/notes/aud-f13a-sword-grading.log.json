@@ -1,0 +1,62 @@
+[
+ {
+  "id": "C-146",
+  "status": "applied",
+  "detail": "Lead now adds that «وإسناده ضعيف» matches the Risāla Musnad editors (9/123, 9/126, nos. 5114-5115), with links."
+ },
+ {
+  "id": "M-0290",
+  "status": "applied",
+  "detail": "Marked al-Dhahabī's grading as second-hand from al-Baṣṣāra (Siyar 15/509 not read) and 'ṣāliḥ' as the lower acceptable grade."
+ },
+ {
+  "id": "M-0291",
+  "status": "applied",
+  "detail": "Page references unified: the grading is cited to 1/269 (11620/258); the full passage, chain to Abū Munīb, to 1/268–270 (11620/258, /259) in the body and sources."
+ },
+ {
+  "id": "M-0292",
+  "status": "applied",
+  "detail": "Marked al-ʿIrāqī's grading as second-hand via al-Baṣṣāra and al-Ḥaddād (2/676), not read at source."
+ },
+ {
+  "id": "M-0293",
+  "status": "applied",
+  "detail": "'weakening formula' replaced by 'the passive formula yudhkaru, by which he does not vouch for it', with link."
+ },
+ {
+  "id": "C-147",
+  "status": "applied",
+  "detail": "Added cross-references to the notes that grade 'Go, for you are free' and the black-banners report."
+ },
+ {
+  "id": "M-0294",
+  "status": "applied",
+  "detail": "Quotation corrected to the letter's wording 'Go, for you are free'."
+ },
+ {
+  "id": "M-0295",
+  "status": "applied",
+  "detail": "Revision r1: 'who weakens the main chain' replaced by 'who notes a disputed narrator in the main chain'; vocalisation بِإِسْنَادِ حَسَنٍ follows the page."
+ },
+ {
+  "id": "C-145",
+  "status": "conflict",
+  "detail": "Applied parts 1 and 3 (Ibn Ḥajar's 6/98 remarks and «بسند حسن»; one Iqtiḍāʾ reference). Part 2 ('Ibn Ḥajar also gives') yields to the later revision M-0295.r1 ('who notes a disputed narrator in the main chain'). Page span written 1/268–270 per M-0291, which shows Abū Munīb on 1/270."
+ },
+ {
+  "id": "M-0296",
+  "status": "applied",
+  "detail": "Explained that 'Musnad 2/50' is the Maymaniyya page and the link opens Risāla 9/126 no. 5115 (graded weak by its editors)."
+ },
+ {
+  "id": "M-0297",
+  "status": "applied",
+  "detail": "Added al-ʿIjlī, Duḥaym (thiqa) and Abū Ḥātim (mustaqīm al-ḥadīth) to Ibn Taymiyya's defence of Ibn Thawbān, Iqtiḍāʾ 1/269."
+ },
+ {
+  "id": "M-0298",
+  "status": "applied",
+  "detail": "Iqtiḍāʾ source now links 1/268–269 and 1/270 (11620/258, /259); the OpenITI id dropped."
+ }
+]

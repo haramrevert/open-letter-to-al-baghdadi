@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "cmp-s22-ijma-triple",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "Ijma' redefined as consensus of states, bodies and public",
+  "en": [
+   "In truth, the caliphate must emerge from a consensus of Muslim countries, organizations of Islamic scholars and Muslims across the globe."
+  ],
+  "ar": [
+   "فالخلافة يجب أن تأتي من خلال إجماع من الدول الإسلامية وإجماع من منظمات علماء الدول الإسلامية وإجماع من المسلمين"
+  ],
+  "body": "<p>The Arabic uses the word in its plain sense of 'agreement' (<span lang=ar dir=rtl>أجمع القوم على كذا، أي اتفقوا عليه</span>, 'the people agreed on it', <a class=\"bk\" href=\"https://shamela.ws/book/11430/650\" target=\"_blank\" rel=\"noopener\">al-Mawsūʿa al-fiqhiyya 2/48</a>), while borrowing the weight of the legal term. It reads <span lang=ar dir=rtl>إجماع من الدول الإسلامية وإجماع من منظمات علماء الدول الإسلامية وإجماع من المسلمين في كل أنحاء العالم</span>: the <i>ijma'</i> of Muslim states, the <i>ijma'</i> of the scholarly bodies of Muslim states, and the <i>ijma'</i> of Muslims in every part of the world. In usul, ijma' is the agreement of the mujtahids of an age on a ruling. The modern Kuwaiti fiqh encyclopedia, al-Mawsūʿa al-fiqhiyya: <span lang=ar dir=rtl>اتِّفَاقُ جَمِيعِ الْمُجْتَهِدِينَ مِنْ أُمَّةِ مُحَمَّدٍ</span> ('the agreement of all the mujtahids of Mohammed's community'), and, as the view of the majority of Ahl al-Sunna (<span lang=ar dir=rtl>جمهور أهل السنة</span>), <span lang=ar dir=rtl>وَلاَ عِبْرَةَ بِاتِّفَاقِ غَيْرِهِمْ مَهْمَا كَانَ مِقْدَارُ ثَقَافَتِهِمْ</span> ('the agreement of anyone else counts for nothing, however educated they are'), <a class=\"bk\" href=\"https://shamela.ws/book/11430/650\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 2/48</a>. Al-Jurjānī: <span lang=ar dir=rtl>الإجماع: في اللغة العزم والاتفاق، وفي الاصطلاح: اتفاق المجتهدين في أمة محمد في عصر على أمر ديني</span> ('in language, resolve and agreement; technically, the agreement of the mujtahids of Mohammed's community in one age on a religious matter'); he also lists <span lang=ar dir=rtl>الإجماع: العزم التام على أمر من جماعة أهل الحل والعقد</span> ('the firm resolve on a matter by the body of those who bind and loose'), <a class=\"bk\" href=\"https://shamela.ws/book/7312/5\" target=\"_blank\" rel=\"noopener\">al-Taʿrīfāt p. 10</a>. Neither sense covers states or the general public. Applied three times to governments, organisations and the general public, it is no longer the usul term. The English \"a consensus\" loses the echo of the technical term.</p><p>No classical caliphate met this condition, the first included (see the note on 'Umar's speech).</p><p>Al-Māwardī names a milder version of the letter's condition and rejects it: <span lang=ar dir=rtl>فَقَالَتْ طَائِفَةٌ: لَا تَنْعَقِدُ إلَّا بِجُمْهُورِ أَهْلِ الْعَقْدِ وَالْحَلِّ مِنْ كُلِّ بَلَدٍ ... وَهَذَا مَذْهَبٌ مَدْفُوعٌ بِبَيْعَةِ أَبِي بَكْرٍ</span> ('one group said the imamate is contracted only by most of those who bind and loose in every land ...; this view is refuted by the pledge to Abū Bakr'), <a class=\"bk\" href=\"https://shamela.ws/book/22881/16\" target=\"_blank\" rel=\"noopener\"><i>al-Aḥkām al-sulṭāniyya</i> p. 23</a>. The letter asks for more than the view he rejects: states, scholarly bodies and the whole public.</p>",
+  "sources": [
+   "Letter §22 (AR p. 25)",
+   "<a href=\"https://shamela.ws/book/11430/650\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern) 2/48</a>",
+   "<a href=\"https://shamela.ws/book/7312/5\">al-Jurjānī, al-Taʿrīfāt p. 10</a>",
+   "<a href=\"https://shamela.ws/book/22881/16\">al-Māwardī, al-Aḥkām al-sulṭāniyya p. 23</a>"
+  ],
+  "report": "Comparison T1 #35; Audit A, Finding 6",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "Both make the same non-classical condition; the Arabic's triple إجماع shows the term redefined, which the English 'a consensus' hides.",
+  "verdict_line": "Wrong in both versions: not ijmāʿ in the uṣūl sense",
+  "redline": []
+ }
+}

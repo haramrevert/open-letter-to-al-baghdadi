@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "aud-f4-group-takfir",
+  "cat": "false",
+  "severity": 2,
+  "section": "s9",
+  "title": "'Forbidden to declare an entire group non-Muslim': false as an absolute",
+  "en": [
+   "It is forbidden to declare an entire group of people non-Muslim."
+  ],
+  "ar": [
+   "كما لا يجوز التكفير بالجملة"
+  ],
+  "body": "<p><b>False as an absolute: the Mālikī al-Qāḍī ʿIyāḍ declares whole groups kāfir, claiming consensus and citing revealed text.</b> In <a class=\"bk\" href=\"https://shamela.ws/book/23645/1338\" target=\"_blank\" rel=\"noopener\"><i>al-Shifā</i> 2/610</a>: <span lang=ar dir=rtl>فلا شك في كفر هؤلاء الطوائف كلها قطعا إجماعا وسمعا</span> (\"there is no doubt about the kufr of all these groups, definitively, by consensus and by revealed text\").</p><p>The groups he means are those who claim prophethood after Mohammed or deny that he is the last prophet. His list (<a class=\"bk\" href=\"https://shamela.ws/book/23645/1337\" target=\"_blank\" rel=\"noopener\">2/609</a>) names Muslim-identifying sects: <span lang=ar dir=rtl>أكثر الرافضة القائلين بمشاركة علي في الرسالة</span> ('most of the Rāfiḍa, who hold that ʿAlī shared in the message'), the Bazīʿiyya and Bayāniyya, and philosophers and extreme Sufis who hold prophethood can be acquired. On the same page: <span lang=ar dir=rtl>ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين من الملل أو وقف فيهم أو شك</span> ('so we declare a kāfir whoever does not declare a kāfir one who follows a religion other than that of the Muslims, or hesitates about them, or doubts'). That runs directly against the letter's doubter rule. So the classical texts do pass group takfīr where a group's defining doctrine is kufr in their view.</p><p>The letter states the cautious end of a real debate as the only position and leaves out the rest.</p>",
+  "sources": [
+   "al-Qāḍī ʿIyāḍ, al-Shifā <a href=\"https://shamela.ws/book/23645/1337\">2/609</a>, <a href=\"https://shamela.ws/book/23645/1338\">2/610</a>"
+  ],
+  "report": "Audit A, Finding 4(b)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic states the same absolute: كما لا يجوز التكفير بالجملة لأناس معينين ('nor is wholesale takfīr of particular people permitted').",
+  "verdict_line": "Wrong in both versions as an absolute",
+  "redline": []
+ }
+}

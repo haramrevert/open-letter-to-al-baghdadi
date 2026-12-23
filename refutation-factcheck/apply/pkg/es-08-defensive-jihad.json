@@ -1,0 +1,180 @@
+{
+ "note": {
+  "id": "es-08-defensive-jihad",
+  "cat": "false",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 8: 'jihad is defensive' is not the schools' rule",
+  "en": [
+   "the right cause, the right purpose and without the right rules of conduct"
+  ],
+  "ar": [
+   "منوط بسبب شرعي وأسلوب شرعي وغاية شرعية"
+  ],
+  "body": "<p><b>False as a statement of what the schools hold. The manuals of the imams the letter names, and Ibn Taymiyya's signed <i>Siyāsa</i>, make the communal jihad an offensive duty.</b></p><p>The Ḥanafī <a class=\"bk\" href=\"https://shamela.ws/book/124336/221\" target=\"_blank\" rel=\"noopener\">al-Qudūrī</a>: <span lang=ar dir=rtl>وقتال الكفار واجب وإن لم يبدؤونا</span> ('fighting the unbelievers is obligatory even if they have not started it against us'). The letter's own source for the rules of conduct, <a class=\"bk\" href=\"https://shamela.ws/book/1727/4462\" target=\"_blank\" rel=\"noopener\">Muslim no. 1731</a>, is quoted from 'raid, and do not embezzle', without the clause before it, <span lang=ar dir=rtl>اغزوا باسم الله في سبيل الله، قاتلوا من كفر بالله</span> ('raid in the name of God, in the path of God; fight whoever disbelieves in God'), and without its end: <span lang=ar dir=rtl>فإن هم أبوا فاستعن بالله وقاتلهم</span> ('if they refuse [Islam and the jizya], seek God's help and fight them'). Ibn Taymiyya reads 2:190 as war waged <span lang=ar dir=rtl>إذا أردنا إظهار دين الله</span> ('when we seek to make God's religion prevail'), <a class=\"bk\" href=\"https://shamela.ws/book/7289/13945\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 28/354</a>. <a class=\"bk\" href=\"https://shamela.ws/book/769/1304\" target=\"_blank\" rel=\"noopener\">Al-Qaraḍāwī</a>, a modern author, counts him among those who reject offensive jihad, resting on the abridged <i>Qāʿida</i>.</p><p>The 'rules of conduct' half (no treachery, no killing children, no mutilation) is accurate. The body's prisoner rule (killing is forbidden, except 'war criminals' on the ruler's order) is a modern framing, stricter than all four schools. The English 'cause, purpose, rules of conduct' renders the Arabic «سبب ... غاية ... أسلوب» fairly. See also the notes on §8.</p><p><b>Mohammed's own record.</b> Sound reports show him attacking people who had not attacked him. <span lang=ar dir=rtl>أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ</span> ('he raided Banū al-Muṣṭaliq while they were off guard'), killed their fighting men and took their children captive, <a class=\"bk\" href=\"https://shamela.ws/book/735/4088\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2541</a>. His practice at dawn: <span lang=ar dir=rtl>فَإِنْ سَمِعَ أَذَانًا كَفَّ عَنْهُمْ، وَإِنْ لَمْ يَسْمَعْ أَذَانًا أَغَارَ عَلَيْهِمْ</span> ('if he heard a call to prayer he left them alone; if he heard none, he attacked them'), <a class=\"bk\" href=\"https://shamela.ws/book/735/1009\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 610</a>; at Khaybar the people <span lang=ar dir=rtl>فَخَرَجُوا يَسْعَوْنَ فِي السِّكَكِ</span> ('came out running in the lanes'), and he killed the fighting men and took the children captive, <a class=\"bk\" href=\"https://shamela.ws/book/735/6266\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4200</a>. All three are sound by their compiler's grading. Al-Nawawī records three views on warning before such a raid and calls Mālik's, that a warning is always required, weak (<a class=\"bk\" href=\"https://shamela.ws/book/1711/2604\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/36</a>): the dispute is over warning, not over defence.</p>",
+  "sources": [
+   "al-Qudūrī, al-Mukhtaṣar (shamela.ws/book/124336/221)",
+   "Muslim no. 1731 (shamela.ws/book/1727/4462)",
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 28/354 (shamela.ws/book/7289/13945)",
+   "al-Rumayḥī, quoting al-Qaraḍāwī, Fiqh al-jihād 1/406 (shamela.ws/book/769/1304)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 8; executive-summary/review-executive-summary.md, point 8",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions",
+  "basis": "The Arabic «الجهاد في الإسلام دفاعي» states the same rule as the English.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-056",
+   "approved_version": "C-056",
+   "apply_text": "· severity 2 · translation · Point 8: 'jihad is defensive' is not the schools' rule (es-08-defensive-jihad, note 18)  \n*Items: I0411*\n\n- **Problem:** 'raid, and do not embezzle' is set in quotation marks as if the letter's words, but it is the note's own rendering of «اغزوا ولا تغلّوا» (letter AR §8d; Muslim no. 1731, https://shamela.ws/book/1727/4462). The letter's English is 'Wage war but do not be severe'. The note's rendering is the classical sense (غلّ = to embezzle from the spoils; the letter's shadda puts it under غ-ل-ل), and note cmp-s8d-taghullu already exposes the letter's mistranslation.\n- **Now:** is quoted from 'raid, and do not embezzle',\n- **Proposed:** is quoted from «اغزوا ولا تغلّوا» ('raid, and do not embezzle the spoils', which the letter's English renders 'do not be severe'; see the note on that wording),",
+   "original_proposal": "**C-056** · severity 2 · translation · Point 8: 'jihad is defensive' is not the schools' rule (es-08-defensive-jihad, note 18)  \n*Items: I0411*\n\n- **Problem:** 'raid, and do not embezzle' is set in quotation marks as if the letter's words, but it is the note's own rendering of «اغزوا ولا تغلّوا» (letter AR §8d; Muslim no. 1731, https://shamela.ws/book/1727/4462). The letter's English is 'Wage war but do not be severe'. The note's rendering is the classical sense (غلّ = to embezzle from the spoils; the letter's shadda puts it under غ-ل-ل), and note cmp-s8d-taghullu already exposes the letter's mistranslation.\n- **Now:** is quoted from 'raid, and do not embezzle',\n- **Proposed:** is quoted from «اغزوا ولا تغلّوا» ('raid, and do not embezzle the spoils', which the letter's English renders 'do not be severe'; see the note on that wording),",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-057",
+   "approved_version": "C-057",
+   "apply_text": "· severity 2 · application · es-08-defensive-jihad (note 18), Ibn Taymiyya  \n*Items: I0412*\n\n- **Problem:** Majmūʿ al-fatāwā 28/354 (https://shamela.ws/book/7289/13945): «والأول هو الصواب؛ لأن القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله». The note quotes only the last words and drops 'those who fight us', the half that defensive-jihad writers cite. In context it answers who may be killed; just before he says «فمن امتنع من هذا قوتل باتفاق المسلمين».\n- **Now:** Ibn Taymiyya reads 2:190 as war waged إذا أردنا إظهار دين الله ('when we seek to make God's religion prevail'), Majmūʿ al-fatāwā 28/354.\n- **Proposed:** Ibn Taymiyya reads 2:190 as القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله ('fighting is against those who fight us when we seek to make God's religion prevail'): it limits who may be killed in a war whose aim is the prevalence of the religion, and he says just before that whoever resists this «قوتل باتفاق المسلمين» ('is fought by agreement of the Muslims'), Majmūʿ al-fatāwā 28/354.",
+   "original_proposal": "**C-057** · severity 2 · application · es-08-defensive-jihad (note 18), Ibn Taymiyya  \n*Items: I0412*\n\n- **Problem:** Majmūʿ al-fatāwā 28/354 (https://shamela.ws/book/7289/13945): «والأول هو الصواب؛ لأن القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله». The note quotes only the last words and drops 'those who fight us', the half that defensive-jihad writers cite. In context it answers who may be killed; just before he says «فمن امتنع من هذا قوتل باتفاق المسلمين».\n- **Now:** Ibn Taymiyya reads 2:190 as war waged إذا أردنا إظهار دين الله ('when we seek to make God's religion prevail'), Majmūʿ al-fatāwā 28/354.\n- **Proposed:** Ibn Taymiyya reads 2:190 as القتال هو لمن يقاتلنا إذا أردنا إظهار دين الله ('fighting is against those who fight us when we seek to make God's religion prevail'): it limits who may be killed in a war whose aim is the prevalence of the religion, and he says just before that whoever resists this «قوتل باتفاق المسلمين» ('is fought by agreement of the Muslims'), Majmūʿ al-fatāwā 28/354.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-058",
+   "approved_version": "C-058",
+   "apply_text": "· severity 2 · speaker · es-08-defensive-jihad (note 18), al-Qaraḍāwī  \n*Items: I0413*\n\n- **Problem:** The page linked is al-Rumayḥī, al-Ārāʾ al-fiqhiyya al-muʿāṣira al-maḥkūm ʿalayhā bi-l-shudhūdh 2/1302 (https://shamela.ws/book/769/1304), quoting al-Qaraḍāwī, Fiqh al-jihād 1/406; al-Rumayḥī files the view as shādhdh and answers it. 'abridged Qāʿida' is not on the page; it names «قاعدة في قتال الكفار».\n- **Now:** Al-Qaraḍāwī, a modern author, counts him among those who reject offensive jihad, resting on the abridged Qāʿida.\n- **Proposed:** Al-Qaraḍāwī, a modern author (Fiqh al-jihād 1/406, as quoted by al-Rumayḥī, who rejects the view), counts him among those who reject offensive jihad, on the strength of his Qāʿida fī qitāl al-kuffār.",
+   "original_proposal": "**C-058** · severity 2 · speaker · es-08-defensive-jihad (note 18), al-Qaraḍāwī  \n*Items: I0413*\n\n- **Problem:** The page linked is al-Rumayḥī, al-Ārāʾ al-fiqhiyya al-muʿāṣira al-maḥkūm ʿalayhā bi-l-shudhūdh 2/1302 (https://shamela.ws/book/769/1304), quoting al-Qaraḍāwī, Fiqh al-jihād 1/406; al-Rumayḥī files the view as shādhdh and answers it. 'abridged Qāʿida' is not on the page; it names «قاعدة في قتال الكفار».\n- **Now:** Al-Qaraḍāwī, a modern author, counts him among those who reject offensive jihad, resting on the abridged Qāʿida.\n- **Proposed:** Al-Qaraḍāwī, a modern author (Fiqh al-jihād 1/406, as quoted by al-Rumayḥī, who rejects the view), counts him among those who reject offensive jihad, on the strength of his Qāʿida fī qitāl al-kuffār.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-059",
+   "approved_version": "C-059",
+   "apply_text": "· severity 2 · consistency · es-08-defensive-jihad (note 18)  \n*Items: I0415*\n\n- **Problem:** Al-Nawawī on Muslim no. 1731 (Sharḥ Muslim 12/37, https://shamela.ws/book/1711/2605): «تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة». Children only if they do not fight; mutilation only disliked. Notes es-18-mutilation and cmp-s8d-taghullu already say this, so calling the half 'accurate' contradicts them.\n- **Now:** The 'rules of conduct' half (no treachery, no killing children, no mutilation) is accurate.\n- **Proposed:** The 'rules of conduct' half (no treachery, no killing children, no mutilation) is accurate as to the hadith, but al-Nawawī reads it as forbidding the killing of children only «إذا لم يقاتلوا» and makes mutilation disliked, not forbidden («وكراهة المثلة», Sharḥ Muslim 12/37, https://shamela.ws/book/1711/2605).",
+   "original_proposal": "**C-059** · severity 2 · consistency · es-08-defensive-jihad (note 18)  \n*Items: I0415*\n\n- **Problem:** Al-Nawawī on Muslim no. 1731 (Sharḥ Muslim 12/37, https://shamela.ws/book/1711/2605): «تحريم الغدر وتحريم الغلول وتحريم قتل الصبيان إذا لم يقاتلوا وكراهة المثلة». Children only if they do not fight; mutilation only disliked. Notes es-18-mutilation and cmp-s8d-taghullu already say this, so calling the half 'accurate' contradicts them.\n- **Now:** The 'rules of conduct' half (no treachery, no killing children, no mutilation) is accurate.\n- **Proposed:** The 'rules of conduct' half (no treachery, no killing children, no mutilation) is accurate as to the hadith, but al-Nawawī reads it as forbidding the killing of children only «إذا لم يقاتلوا» and makes mutilation disliked, not forbidden («وكراهة المثلة», Sharḥ Muslim 12/37, https://shamela.ws/book/1711/2605).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-060",
+   "approved_version": "C-060.r1",
+   "apply_text": "is a modern framing, stricter than all four schools: in al-Mughni the imam may kill adult male captives, free them, ransom them or enslave them, «أي ذلك رأى فيه نكاية للعدو وحظا للمسلمين فعل» ('whichever he sees harms the enemy and benefits the Muslims'), with al-Shafi'i and, in one report, Malik holding the same (9/220-221, https://shamela.ws/book/8463/4134 and /4135).",
+   "original_proposal": "**C-060** · severity 2 · link · es-08-defensive-jihad (note 18)  \n*Items: I0417*\n\n- **Problem:** 'stricter than all four schools' has no source here. al-Mughnī 9/220 (https://shamela.ws/book/8463/4134): «وإذا سبى الإمام فهو مخير، إن رأى قتلهم، وإن رأى من عليهم ... وإن رأى استرقهم», with al-Shāfiʿī, al-Awzāʿī, Abū Thawr, and «وعن مالك كمذهبنا».\n- **Now:** is a modern framing, stricter than all four schools.\n- **Proposed:** is a modern framing, stricter than all four schools: in al-Mughnī the imam may kill adult male captives, free them, ransom them or enslave them (9/220, https://shamela.ws/book/8463/4134).",
+   "evidence": [
+    {
+     "text": "9/220: «وإذا سبى الإمام فهو مخير، إن رأى قتلهم ... وإن رأى استرقهم»",
+     "url": "https://shamela.ws/book/8463/4134"
+    },
+    {
+     "text": "9/221: «وعن مالك كمذهبنا»",
+     "url": "https://shamela.ws/book/8463/4135"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-061",
+   "approved_version": "C-061.r1",
+   "apply_text": "Sound reports show him raiding people at dawn without warning who were not attacking him: Nafi' reports that he «أغار على بني المصطلق وهم غارون» ('raided the Banu al-Mustaliq while they were unaware'), al-Bukhari no. 2541, Muslim no. 1730. The only reason given is Ibn Ishaq's, from three Successors (mursal), that Mohammed heard «أن بني المصطلق يجمعون له» ('that the Banu al-Mustaliq were gathering against him', Ibn Hisham 2/290, https://shamela.ws/book/23833/1027). That report contradicts the sound «وهم غارون», and at most it is a claimed threat. A raid launched on a claimed threat is still an attack the Muslims began (see note 14).",
+   "original_proposal": "**C-061** · severity 2 · application · es-08-defensive-jihad (note 18), 'Mohammed's own record'  \n*Items: I0425*\n\n- **Problem:** The reports show dawn raids without warning, not that the targets had never attacked him. Ibn Isḥāq gives a reason for Banū al-Muṣṭaliq: «بلغ رسول الله صلى الله عليه وسلم أن بني المصطلق يجمعون له» (Ibn Hishām 2/290, https://shamela.ws/book/23833/1027), a pre-emptive strike. In Muslim no. 1730 Nāfiʿ says the call before fighting «إنما كان في أول الإسلام», and the targets had received the call. Still not defence against an attack, so the point holds in a narrower form.\n- **Now:** Sound reports show him attacking people who had not attacked him.\n- **Proposed:** Sound reports show him raiding people at dawn without warning, people who were not attacking him at the time; for Banū al-Muṣṭaliq Ibn Isḥāq says he had heard they were gathering against him (Ibn Hishām 2/290, https://shamela.ws/book/23833/1027), which is pre-emption, not defence against an attack.",
+   "evidence": [
+    {
+     "text": "Ibn Hisham 2/290: «فحدثني عاصم بن عمر بن قتادة وعبد الله بن أبي بكر، ومحمد بن يحيى بن حبان ... قالوا: بلغ رسول الله أن بني المصطلق يجمعون له»",
+     "url": "https://shamela.ws/book/23833/1027"
+    },
+    {
+     "text": "al-Bukhari (al-Bugha 2403): «أغار على بني المصطلق وهم غارون، وأنعامهم تسقى»",
+     "url": "https://shamela.ws/book/735/4088"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "C-062",
+   "approved_version": "C-062",
+   "apply_text": "· severity 1 · link · es-08-defensive-jihad (note 18)  \n*Items: I0426, I0427, I0428*\n\n- **Problem:** All three links open the al-Bughā edition, where the numbers shown differ: 2541 = al-Bughā 2403 (https://shamela.ws/book/735/4088); 610 = 585 (https://shamela.ws/book/735/1009); 4200 = 3964 (https://shamela.ws/book/735/6266). Only one numbering is printed. No. 2541 is also Muslim no. 1730.\n- **Now:** al-Bukhārī no. 2541 || al-Bukhārī no. 610 || al-Bukhārī no. 4200\n- **Proposed:** al-Bukhārī no. 2541 (al-Bughā no. 2403; also Muslim no. 1730) || al-Bukhārī no. 610 (al-Bughā no. 585) || al-Bukhārī no. 4200 (al-Bughā no. 3964)",
+   "original_proposal": "**C-062** · severity 1 · link · es-08-defensive-jihad (note 18)  \n*Items: I0426, I0427, I0428*\n\n- **Problem:** All three links open the al-Bughā edition, where the numbers shown differ: 2541 = al-Bughā 2403 (https://shamela.ws/book/735/4088); 610 = 585 (https://shamela.ws/book/735/1009); 4200 = 3964 (https://shamela.ws/book/735/6266). Only one numbering is printed. No. 2541 is also Muslim no. 1730.\n- **Now:** al-Bukhārī no. 2541 || al-Bukhārī no. 610 || al-Bukhārī no. 4200\n- **Proposed:** al-Bukhārī no. 2541 (al-Bughā no. 2403; also Muslim no. 1730) || al-Bukhārī no. 610 (al-Bughā no. 585) || al-Bukhārī no. 4200 (al-Bughā no. 3964)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-063",
+   "approved_version": "C-063.r1",
+   "apply_text": "Al-Nawawi, relaying al-Maziri and 'Iyad, records three views on warning before such a raid: always required (Malik), which he calls weak; never required, which he calls weaker or void; and required only where the call to Islam has not reached the enemy, which he calls correct and credits to the majority (Sharh Muslim 12/36, https://shamela.ws/book/1711/2604). The dispute is over warning, not over defence.",
+   "original_proposal": "**C-063** · severity 2 · speaker · es-08-defensive-jihad (note 18), al-Nawawī on warning  \n*Items: I0430*\n\n- **Problem:** Sharḥ Muslim 12/36 (https://shamela.ws/book/1711/2604): al-Nawawī relays three views from al-Māzirī and al-Qāḍī ʿIyāḍ and grades them himself: always required (Mālik) «ضعيف»; never required «أضعف منه أو باطل»; required where the call has not reached them, recommended where it has, «وهذا هو الصحيح», the majority's view. The note leaves out the view he holds correct.\n- **Now:** Al-Nawawī records three views on warning before such a raid and calls Mālik's, that a warning is always required, weak (Sharḥ Muslim 12/36): the dispute is over warning, not over defence.\n- **Proposed:** Al-Nawawī, relaying al-Māzirī and ʿIyāḍ, records three views on warning before such a raid: the correct one, the majority's, requires a warning only where the call to Islam has not reached the enemy; Mālik's, that it is always required, he calls weak (Sharḥ Muslim 12/36, https://shamela.ws/book/1711/2604). The dispute is over warning, not over defence.",
+   "evidence": [
+    {
+     "text": "«أحدها يجب الإنذار مطلقا قال مالك وغيره وهذا ضعيف والثاني لا يجب مطلقا وهذا أضعف منه أو باطل والثالث يجب إن لم تبلغهم الدعوة ... وهذا هو الصحيح ... والجمهور»",
+     "url": "https://shamela.ws/book/1711/2604"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0049",
+   "approved_version": "M-0049.r1",
+   "apply_text": "Replace 'Ibn Taymiyya's signed Siyāsa' with 'Ibn Taymiyya's al-Siyāsa al-sharʿiyya, whose attribution is not disputed (unlike the abridged Qāʿida)', and cite MF 28/349 and 28/354: «فمن امتنع من هذا قوتل باتفاق المسلمين» ('whoever refuses this is fought, he claims, by agreement of the Muslims').",
+   "original_proposal": "**M-0049** (I0407, application): Supported for al-Qudūrī and Ibn Taymiyya (MF 28/354 «فمن امتنع من هذا قوتل باتفاق المسلمين»). 'Ibn Taymiyya's signed Siyāsa' is unclear wording.",
+   "evidence": [
+    {
+     "text": "MF 28/354: فمن امتنع من هذا قوتل باتفاق المسلمين",
+     "url": "https://shamela.ws/book/7289/13945"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0050",
+   "approved_version": "M-0050",
+   "apply_text": "Page reads «وفي سبيل الله» (with wāw); quotation must be exact. Muslim no. 1731, 3/1357.",
+   "original_proposal": "**M-0050** (I0409, other): Page reads «وفي سبيل الله» (with wāw); quotation must be exact. Muslim no. 1731, 3/1357.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0051",
+   "approved_version": "M-0051",
+   "apply_text": "The hadith continues after this clause (siege instructions), so 'without its end' is loose.",
+   "original_proposal": "**M-0051** (I0410, application): The hadith continues after this clause (siege instructions), so 'without its end' is loose.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0052",
+   "approved_version": "M-0052",
+   "apply_text": "The Arabic order is «سبب شرعي وأسلوب شرعي وغاية شرعية»; the note writes «سبب ... غاية ... أسلوب». أسلوب classically = 'way, manner, method' (Lisān s.v. سلب: «الأسلوب: الطريق والوجه والمذهب»); 'rules of conduct' is a free rendering.",
+   "original_proposal": "**M-0052** (I0422, translation): The Arabic order is «سبب شرعي وأسلوب شرعي وغاية شرعية»; the note writes «سبب ... غاية ... أسلوب». أسلوب classically = 'way, manner, method' (Lisān s.v. سلب: «الأسلوب: الطريق والوجه والمذهب»); 'rules of conduct' is a free rendering.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0053",
+   "approved_version": "M-0053.r1",
+   "apply_text": "Replace 'sound by their compiler's grading' with 'in the Ṣaḥīḥ collections, whose compilers included only reports they held sound'.",
+   "original_proposal": "**M-0053** (I0429, other): 'sound by their compiler's grading' = inclusion in the Ṣaḥīḥ.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0054",
+   "approved_version": "M-0054",
+   "apply_text": "Add page.",
+   "original_proposal": "**M-0054** (I0432, link): Add page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0055",
+   "approved_version": "M-0055",
+   "apply_text": "Title and page of al-Rumayḥī missing; he argues against the view.",
+   "original_proposal": "**M-0055** (I0434, speaker): Title and page of al-Rumayḥī missing; he argues against the view.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

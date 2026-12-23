@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "sira-freed-all-slaves",
+  "cat": "sira",
+  "severity": 3,
+  "section": "s12",
+  "title": "\"Freed all ... given to him\": Shīrīn, Māriya, Rayḥāna",
+  "en": [
+   "he freed all male and female slaves who were in his possession or whom had been given to him"
+  ],
+  "ar": [
+   "أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له"
+  ],
+  "body": "<p><b>The sīra, including the author the letter cites, records slaves given to Mohammed who were passed on, not freed, and captives sold.</b> Ibn Kathīr, <a class=\"bk\" href=\"https://shamela.ws/book/930/2378\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 4/600</a>: <span lang=ar dir=rtl>كَانَت لَهُ عَلَيْهِ السَّلَام سُرِّيَّتَانِ؛ إِحْدَاهُمَا مَارِيَةُ ... وَأهْدى مَعهَا أُخْتهَا شيرين ... وَغُلَامًا خَصِيًّا ... وَأَمَّا أُخْتهَا شيرين فَوَهَبَهَا رَسُولُ اللَّهِ ... لِحَسَّانَ بْنِ ثَابِتٍ</span> ('he had two concubines; one was Māriya ... [the ruler of Alexandria] sent her sister Shīrīn with her ... and a castrated slave boy ... as for Shīrīn, the messenger of God gave her to Ḥassān ibn Thābit').</p><p>Ibn Isḥāq (<a class=\"bk\" href=\"https://shamela.ws/book/23833/982\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/245</a>): Qurayẓa captives (women and children) were taken to Najd <span lang=ar dir=rtl>فَابْتَاعَ لَهُمْ بِهَا خَيْلًا وَسِلَاحًا</span> ('and he bought horses and weapons with them').</p><p><a class=\"bk\" href=\"https://shamela.ws/book/1727/4513\" target=\"_blank\" rel=\"noopener\">Muslim no. 1755</a>: he asked Salama ibn al-Akwaʿ for a captive girl and <span lang=ar dir=rtl>فبعث بها ... إلى أهل مكة. ففدى بها ناسا من المسلمين</span> ('sent her to the people of Mecca and ransomed Muslims with her'); <i>al-Bidāya</i> (al-Saʿāda print) <a class=\"bk\" href=\"https://shamela.ws/book/23708/1631\" target=\"_blank\" rel=\"noopener\">5/218</a> names her as Umm Qirfa's daughter and has her given to his uncle Ḥazn instead (<span lang=ar dir=rtl>فوهبها رسول الله لخاله حزن بن أبي وهب</span>). <i>Al-Bidāya</i> also has and Midʿam, a slave given to him who <span lang=ar dir=rtl>قتل في حياة النبي صلى الله عليه وسلم</span> ('was killed in the Prophet's lifetime'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1732\" target=\"_blank\" rel=\"noopener\">5/319</a>. A slave given away is not a slave freed. On Rayḥāna the reports differ: Ibn Isḥāq has her in his ownership at his death, while al-Wāqidī reports from al-Zuhrī that he freed and married her and calls that the firmer report (<a class=\"bk\" href=\"https://shamela.ws/book/23708/1718\" target=\"_blank\" rel=\"noopener\">5/305</a>), and Ibn Kathīr also reports that Rayḥāna of Qurayẓa <span lang=ar dir=rtl>أسلمت ثم أعتقها فلحقت بأهلها</span> ('became Muslim, then he freed her and she joined her people'), <a class=\"bk\" href=\"https://shamela.ws/book/23708/1705\" target=\"_blank\" rel=\"noopener\">5/292</a>.</p><p>Best defence: he left no slave to be inherited (<a class=\"bk\" href=\"https://shamela.ws/book/1681/4335\" target=\"_blank\" rel=\"noopener\">al-Bukhārī 2739</a>, al-Bughā 2588), and Māriya became free at his death as <i>umm walad</i>. That supports 'no slaves at death', not 'freed all ... given to him'. Ibn Ḥajar goes further and reads the hadith as showing that every slave of his named in the reports either died or was freed (<span lang=ar dir=rtl>وفيه دلالة على أن من ذكر من رقيق النبي ﷺ في جميع الأخبار كان إما مات وإما أعتقه</span>, <a class=\"bk\" href=\"https://shamela.ws/book/1673/3142\" target=\"_blank\" rel=\"noopener\">Fatḥ al-Bārī 5/360</a>); that leaves out the slaves he gave away or exchanged, such as Shīrīn and the Fazārī captive.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/930/2378\">Ibn Kathīr, al-Sīra al-nabawiyya 4/600</a>",
+   "<a href=\"https://shamela.ws/book/23833/982\">Ibn Hishām 2/245</a>",
+   "<a href=\"https://shamela.ws/book/1727/4513\">Muslim no. 1755</a>",
+   "Ibn Kathīr, al-Bidāya wa-l-nihāya (al-Saʿāda print; Dār al-Fikr 1986 reprints its pagination): <a href=\"https://shamela.ws/book/23708/1631\">5/218</a>, <a href=\"https://shamela.ws/book/23708/1705\">5/292</a>, <a href=\"https://shamela.ws/book/23708/1718\">5/305</a>, <a href=\"https://shamela.ws/book/23708/1732\">5/319</a>",
+   "<a href=\"https://shamela.ws/book/1681/4335\">al-Bukhārī no. 2739 (al-Bughā 2588)</a>",
+   "<a href=\"https://shamela.ws/book/1673/3142\">Ibn Ḥajar, Fatḥ al-Bārī 5/360</a>"
+  ],
+  "report": "Audit Part C, Finding 7",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic says the same: أنه أعتق كل عبد وأمّة كان في مُلكه أو أعطي له.",
+  "verdict_line": "Wrong in both versions",
+  "redline": []
+ }
+}

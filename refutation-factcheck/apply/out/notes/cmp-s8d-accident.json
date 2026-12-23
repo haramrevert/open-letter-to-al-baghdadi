@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "cmp-s8d-accident",
+  "cat": "translation",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"They are of them\": not accidental, but foreseen",
+  "en": [
+   "this Hadith refers to the killing of innocents by accident"
+  ],
+  "ar": [
+   "هذا الحديث يشير إلى حالة قتل الأبرياء خطأ"
+  ],
+  "body": "<p>Half true, in both versions. \"Not intentional\" is right; \"accidental\" and \"innocents\" are not. The Arabic <span lang=ar dir=rtl>خطأً</span> is the fiqh word for a killing where the person killed was not the target (al-Khiraqī's matn in <a class=\"bk\" href=\"https://shamela.ws/book/8463/3647\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 8/271</a>: «<span lang=ar dir=rtl>أن يرمي الصيد، أو يفعل ما يجوز له فعله، فيئول إلى إتلاف حر</span>», 'he shoots at game, or does something he is allowed to do, and it ends in the death of a free person'). But in fiqh such a killing carries blood money («<span lang=ar dir=rtl>ديته على العاقلة</span>», same page), and here the deaths are the known outcome of a chosen night attack (see note 14). <a class=\"bk\" href=\"https://shamela.ws/book/1711/2617\" target=\"_blank\" rel=\"noopener\">Al-Nawawi</a> titles the chapter <span lang=ar dir=rtl>باب جواز قتل النساء والصبيان في البيات من غير تعمد</span> (\"the permissibility of killing women and children in a night raid without intent\") and explains: <span lang=ar dir=rtl>هم من آبائهم أي لا بأس بذلك لأن أحكام آبائهم جارية عليهم</span> (\"they are of their fathers, i.e. there is no harm in it, since their fathers' rulings apply to them\"). The question was about a planned night attack in which such deaths are foreseen, and the hadith classes the children with their fathers in legal status: inheritance, marriage, retaliation and blood money (al-Nawawī 12/49), not as innocents. Al-Nawawi limits it to when they are not targeted <span lang=ar dir=rtl>من غير ضرورة</span> (\"without necessity\"), which leaves room for deliberate killing under necessity. He states the permission as the view of his school, of Malik, of Abu Hanifa and of the majority: «<span lang=ar dir=rtl>مذهبنا ومذهب مالك وأبي حنيفة والجمهور</span>», <a class=\"bk\" href=\"https://shamela.ws/book/1711/2617\" target=\"_blank\" rel=\"noopener\">12/49</a>-<a class=\"bk\" href=\"https://shamela.ws/book/1711/2618\" target=\"_blank\" rel=\"noopener\">50</a>.</p><p>Best defence: al-Nawawi does make non-intent the condition, and bombings that aim at civilians fall outside his permission.</p>",
+  "sources": [
+   "al-Nawawi, Sharh Muslim <a href=\"https://shamela.ws/book/1711/2617\">12/49</a>, <a href=\"https://shamela.ws/book/1711/2618\">12/50</a>",
+   "<a href=\"https://shamela.ws/book/8463/3647\">Ibn Qudāma, al-Mughnī 8/271 (al-Khiraqī's matn)</a>"
+  ],
+  "report": "Audit Part B, Part 2 #8",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic has the same reading: هذا الحديث يشير إلى حالة قتل الأبرياء خطأ.",
+  "verdict_line": "Half true in both versions",
+  "redline": []
+ }
+}

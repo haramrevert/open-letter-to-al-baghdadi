@@ -1,0 +1,32 @@
+[
+ {
+  "id": "C-382",
+  "status": "applied",
+  "detail": "al-Rāzī no longer said to reject the mercy reading: he credits it to Ibn ʿAbbās, reports it as the choice of most Muʿtazila, prefers a third; closing sentence rewritten."
+ },
+ {
+  "id": "M-1070",
+  "status": "applied",
+  "detail": "ʿIkrima report and al-Ṭabarī's verdict linked to 15/537 (43/8698); duplicate al-Ṭabarī sources merged."
+ },
+ {
+  "id": "M-1071",
+  "status": "already",
+  "detail": "Same fix as M-1070."
+ },
+ {
+  "id": "M-1072",
+  "status": "applied",
+  "detail": "\"nearest noun\" changed to \"closest noun\", the letter's word."
+ },
+ {
+  "id": "M-1073",
+  "status": "applied",
+  "detail": "Applied M-1073.r1: full Abū Ṣāliḥ report with translation, as support for al-Rāzī's chosen view; route graded from Tahdhīb al-Tahdhīb 1/416-417 (verified on page) and source added."
+ },
+ {
+  "id": "M-1074",
+  "status": "already",
+  "detail": "Same fix as M-1070."
+ }
+]

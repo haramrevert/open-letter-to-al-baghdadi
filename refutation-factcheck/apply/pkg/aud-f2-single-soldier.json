@@ -1,0 +1,83 @@
+{
+ "note": {
+  "id": "aud-f2-single-soldier",
+  "cat": "false",
+  "severity": 3,
+  "section": "s8",
+  "title": "'Not a single regular soldier' executed: Qurayẓa, Badr, Abū ʿAzza",
+  "en": [
+   "he did not execute a single regular soldier"
+  ],
+  "ar": [
+   "فلم يقتل ﷺ واحداً من المقاتلين العاديين"
+  ],
+  "body": "<p><b>False against al-Bukhārī and Ibn Qudāma's list of precedents.</b> Saʿd's verdict on Banū Qurayẓa, approved by Mohammed: <span lang=ar dir=rtl>تقتل مقاتلتهم، وتسبي ذراريهم</span> ('you kill their fighting men and take their offspring captive'), <a class=\"bk\" href=\"https://shamela.ws/book/735/6189\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4121</a>.</p><p>Ibn Qudāma derives the imam's option to kill prisoners from these cases. Mohammed 'killed the men of Banū Qurayẓa, who numbered between six hundred and seven hundred', killed al-Naḍr and ʿUqba at Badr, 'and killed Abū ʿAzza at Uḥud'. He adds: <span lang=ar dir=rtl>وهذه قصص عمت واشتهرت</span> ('these are stories that spread and became well known'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4135\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/221</a>.</p><p><b>Best reply</b>, which the sources themselves give: Qurayẓa had broken their treaty during the siege of Medina, <span lang=ar dir=rtl>حَتَّى حَارَبَتْ قُرَيْظَةُ، فَقَتَلَ رِجَالَهُمْ</span> ('until Qurayẓa made war, so he killed their men'), <a class=\"bk\" href=\"https://shamela.ws/book/735/6081\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4028</a>, and <span lang=ar dir=rtl>فَنَقَضَ كَعْبُ بْنُ أَسَدٍ عَهْدَهُ</span> ('Kaʿb ibn Asad broke his covenant'), <a class=\"bk\" href=\"https://shamela.ws/book/23833/958\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 2/221</a>; so they were treaty-breakers who had surrendered to an arbitration, 'war criminals' rather than 'regular soldiers'. <b>Answer:</b> the verdict targets the <i>muqātila</i>, the men of fighting age as a class, not named criminals. The jurists draw the general option to kill prisoners from such cases.</p><p>The Arabic concedes more than the English: it speaks of the captives 'other than the leaders' (<span lang=ar dir=rtl>من غير القادة</span>).</p><p><b>Mohammed's own record.</b> The soundest count of the Qurayẓa dead is Jābir's: <span lang=ar dir=rtl>وَكَانُوا أَرْبَعَ مِائَةٍ، فَلَمَّا فَرَغَ مِنْ قَتْلِهِمْ</span> ('there were four hundred of them; when he had finished killing them ...'), <a class=\"bk\" href=\"https://shamela.ws/book/1435/2758\" target=\"_blank\" rel=\"noopener\">al-Tirmidhī no. 1582</a>, ḥasan ṣaḥīḥ per al-Tirmidhī and sound per al-Albānī. Ibn Isḥāq's six or seven hundred, which Ibn Qudāma repeats, and his higher count of eight or nine hundred come without a chain (<a class=\"bk\" href=\"https://shamela.ws/book/23833/978\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 2/241</a>). Boys were counted as men by pubic hair (<a class=\"bk\" href=\"https://shamela.ws/book/117359/3695\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 4404</a>, sound chain per al-Arnaʾūṭ). At Badr ʿUqba, a captive, asked who would look after his children, and Mohammed answered <span lang=ar dir=rtl>النارُ</span> ('the Fire'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2211\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2686</a>, sound chain per al-Arnaʾūṭ. On the other side, al-Bukhārī no. 4028 records that some of Qurayẓa came over to Mohammed, were given safety and became Muslims, and Thumāma, a chief tied up in the mosque, was released unharmed (<a class=\"bk\" href=\"https://shamela.ws/book/735/6446\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 4372</a>).</p>",
+  "sources": [
+   "al-Bukhārī no. 4121 (al-Bughā 3895) (shamela.ws/book/735/6189)",
+   "Ibn Qudāma, al-Mughnī 9/221 (shamela.ws/book/8463/4135)",
+   "al-Bukhārī no. 4028 (shamela.ws/book/735/6081)",
+   "Ibn Hishām, al-Sīra 2/221, 2/241 (shamela.ws/book/23833/958, /978)",
+   "al-Tirmidhī no. 1582 (shamela.ws/book/1435/2758)",
+   "Abū Dāwūd nos. 2686, 4404, Arnaʾūṭ ed. (shamela.ws/book/117359/2211, /3695)",
+   "al-Bukhārī no. 4372 (shamela.ws/book/735/6446)"
+  ],
+  "report": "Audit A, Finding 2 (sīra detail in Audit C, Finding 1)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same claim, فلم يقتل ﷺ واحداً من المقاتلين العاديين, with the added concession من غير القادة.",
+  "verdict_line": "Wrong in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0600",
+   "approved_version": "M-0600",
+   "apply_text": "Body prints only 4121; al-Bughā 3895 is in sources. Ibn Ḥajar (Fatḥ 7/412, https://shamela.ws/book/1673/4240) cites a version: حكم أن يقتل منهم كل من جرت عليه الموسى, which supports the note's 'men of fighting age as a class'.",
+   "original_proposal": "**M-0600** (I2523, link): Body prints only 4121; al-Bughā 3895 is in sources. Ibn Ḥajar (Fatḥ 7/412, https://shamela.ws/book/1673/4240) cites a version: حكم أن يقتل منهم كل من جرت عليه الموسى, which supports the note's 'men of fighting age as a class'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0601",
+   "approved_version": "M-0601",
+   "apply_text": "المقاتلة: الذين يلون القتال ... وفي الصحاح: القوم الذين يصلحون للقتال (Lisān 11/549, https://shamela.ws/book/1687/5727). Supports the note's gloss.",
+   "original_proposal": "**M-0601** (I2534, lexicon): المقاتلة: الذين يلون القتال ... وفي الصحاح: القوم الذين يصلحون للقتال (Lisān 11/549, https://shamela.ws/book/1687/5727). Supports the note's gloss.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0602",
+   "approved_version": "M-0602",
+   "apply_text": "al-Bukhārī given in one numbering only.",
+   "original_proposal": "**M-0602** (I2542, link): al-Bukhārī given in one numbering only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0603",
+   "approved_version": "M-0603",
+   "apply_text": "al-Bukhārī given in one numbering only.",
+   "original_proposal": "**M-0603** (I2543, link): al-Bukhārī given in one numbering only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0604",
+   "approved_version": "M-0604",
+   "apply_text": "al-Bukhārī given in one numbering only.",
+   "original_proposal": "**M-0604** (I2546, link): al-Bukhārī given in one numbering only.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0605",
+   "approved_version": "M-0605",
+   "apply_text": "al-Bukhārī given in one numbering only.",
+   "original_proposal": "**M-0605** (I2550, link): al-Bukhārī given in one numbering only.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "note": {
+  "id": "late-origin-interpret-deeds",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s9",
+  "title": "'Only the actor may interpret his deeds': a doctrine rule moved to deeds",
+  "en": [
+   "only the person himself or herself may interpret their own deeds",
+   "It is also forbidden to declare others non-Muslim (takfir) based on any matter in which there is a difference of opinion"
+  ],
+  "ar": [
+   "ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل",
+   "ولا يجوز التكفير بأي مسألة عليها اختلاف بين علماء المسلمين"
+  ],
+  "body": "<p><b>The first rule has no source in the form the letter gives it. The second has a real Ḥanafī anchor, the school's settled rule for issuing fatwās, which the letter turns into a general prohibition.</b></p><p>The nearest source for the first is 'the implication of a doctrine is not a doctrine': <span lang=ar dir=rtl>فلازم المذهب ليس بمذهب؛ إلا أن يستلزمه صاحب المذهب</span> ('the implication of a doctrine is not [his] doctrine, unless its holder accepts it'), Ibn Taymiyya, <a class=\"bk\" href=\"https://shamela.ws/book/7289/2166\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ al-fatāwā</i> 5/306</a>; also <a class=\"bk\" href=\"https://shamela.ws/book/7289/10041\" target=\"_blank\" rel=\"noopener\">20/217</a>. It concerns what follows from a stated doctrine. Ibn Taymiyya does not apply it to deeds, and in <i>al-Ṣārim al-maslūl</i> he judges a plain word or act of kufr by what it is.</p><p>For the second, Ibn Nujaym states the Ḥanafī fatwā rule as settled: <span lang=ar dir=rtl>والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة</span> ('what has been settled is that no fatwa of kufr is given against a Muslim whose words can be read in a good sense, or where there is disagreement over his kufr, even a weak report'). He supports it from <i>al-Fatāwā al-ṣughrā</i>, <span lang=ar dir=rtl>الكفر شيء عظيم فلا أجعل المؤمن كافرا متى وجدت رواية أنه لا يكفر</span> ('kufr is a grave thing, so I do not declare a believer a kāfir if I can find any report that he does not become one'), from <i>al-Khulāṣa</i> (where one aspect prevents takfīr, the muftī leans to it) and from <i>al-Tatārkhāniyya</i>. His personal vow, <span lang=ar dir=rtl>ولقد ألزمت نفسي أن لا أفتي بشيء منها</span> ('I have bound myself not to give a fatwa on any of them'), covers only the expressions of kufr listed before it. The same passage records kufr <span lang=ar dir=rtl>عند الكل</span> ('by everyone's account') for deliberate and jesting words, <a class=\"bk\" href=\"https://shamela.ws/book/12227/1706\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 5/134-135</a>. The rule governs what a muftī may issue; the letter makes takfīr 'forbidden' to anyone on any matter where Muslim scholars differ.</p>",
+  "sources": [
+   "Ibn Taymiyya, Majmūʿ al-fatāwā 5/306, 20/217 (shamela.ws/book/7289)",
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 5/134-135 (shamela.ws/book/12227/1706)",
+   "(<a href=\"https://shamela.ws/book/7289/2166\">Majmūʿ al-fatāwā 5/306; 20/217</a>, <a href=\"https://shamela.ws/book/7289/10041\">p. 2</a>)"
+  ],
+  "report": "Where the claims come from §8; trace-coercion.md 3.3 and Verdict 3",
+  "src": "r2-late"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Overstated in both versions: no source for the first rule",
+  "basis": "Arabic «ولا يجوز أن يفسر مقتضى عمل بتفسير غير صاحب هذا العمل» and the English 'only the person himself or herself may interpret' state the same rule; the takfīr sentence is the same in both.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-264",
+   "approved_version": "C-264.r1",
+   "apply_text": "which the letter turns into a general prohibition. | The rule governs the fatwā on a named Muslim (لا يفتى بتكفير مسلم), not the doctrine: on the doctrine, whoever says a word of kufr knowingly and deliberately كفر عند الكل ('is a kāfir by everyone's account', 5/134). It is also narrower in its measure of dispute: Ibn Nujaym counts disagreement among the reports of his school (ولو رواية ضعيفة). The letter makes takfīr 'forbidden' to anyone, of individuals and groups alike, on any matter where Muslim scholars differ.",
+   "original_proposal": "**C-264** · severity 2 · application · note 133 (late-origin-interpret-deeds), first and last sentences  \n*Items: I2909, I2918*\n\n- **Problem:** Ibn Nujaym (5/135, https://shamela.ws/book/12227/1707): «والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة». Takfīr with legal effect is itself a fatwā or a judgment, so 'governs what a muftī may issue' versus 'forbidden to anyone' is a thin line; the letter is addressed to people who act on takfīr. Agent 3's 'goes further only in leaving out the agreed cases' is also weak: agreed cases have no disagreement, so the letter's rule does not reach them. The real gap: Ibn Nujaym counts disagreement among his school's reports (رواية), the letter any disagreement among 'Muslim scholars'.\n- **Now:** which the letter turns into a general prohibition. | The rule governs what a muftī may issue; the letter makes takfīr 'forbidden' to anyone on any matter where Muslim scholars differ.\n- **Proposed:** which the letter states close to its source. | The letter's rule is close to this Ḥanafī fatwā rule. It is wider in one respect: Ibn Nujaym counts disagreement among the reports of his school (ولو رواية ضعيفة), the letter any disagreement among Muslim scholars.",
+   "evidence": [
+    {
+     "text": "al-Baḥr al-rāʾiq 5/135: «والذي تحرر أنه لا يفتى بتكفير مسلم أمكن حمل كلامه على محمل حسن أو كان في كفره اختلاف ولو رواية ضعيفة»",
+     "url": "https://shamela.ws/book/12227/1707"
+    },
+    {
+     "text": "5/134: «ومن تكلم بها عالما عامدا كفر عند الكل» (as cited in C-069.r1 and C-374.r1)",
+     "url": "https://shamela.ws/book/12227/1706"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0690",
+   "approved_version": "M-0690",
+   "apply_text": "Quote is on 5/135 (https://shamela.ws/book/12227/1707); the note links only 5/134. Ibn Nujaym's own taḥrīr. The sentence before it: ومن تكلم بها اختيارا جاهلا بأنها كفر ففيه اختلاف ('whoever says them by choice, not knowing they are kufr: that is disputed'), which bears on the letter's 'ignorant' excuse; and after: فعلى هذا فأكثر ألفاظ التكفير المذكورة لا يفتى بالتكفير بها ('so most of the expressions listed are not to be ruled kufr').",
+   "original_proposal": "**M-0690** (I2914, link): Quote is on 5/135 (https://shamela.ws/book/12227/1707); the note links only 5/134. Ibn Nujaym's own taḥrīr. The sentence before it: ومن تكلم بها اختيارا جاهلا بأنها كفر ففيه اختلاف ('whoever says them by choice, not knowing they are kufr: that is disputed'), which bears on the letter's 'ignorant' excuse; and after: فعلى هذا فأكثر ألفاظ التكفير المذكورة لا يفتى بالتكفير بها ('so most of the expressions listed are not to be ruled kufr').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0691",
+   "approved_version": "M-0691",
+   "apply_text": "Book-home link.",
+   "original_proposal": "**M-0691** (I2919, link): Book-home link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0692",
+   "approved_version": "M-0692",
+   "apply_text": "Add 5/135 page.",
+   "original_proposal": "**M-0692** (I2920, link): Add 5/135 page.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0693",
+   "approved_version": "M-0693.r1",
+   "apply_text": "Merge into the matching clean entry: render the link(s) as real anchors, label each by volume/page, then delete the raw entry. Label 7289/10041 as '20/217' (not 'p. 2'); the clean entry 'Majmūʿ al-fatāwā 5/306, 20/217 (shamela.ws/book/7289)' gets /2166 and /10041.",
+   "original_proposal": "**M-0693** (I2921, other): Raw HTML; label 'p. 2'; duplicate.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

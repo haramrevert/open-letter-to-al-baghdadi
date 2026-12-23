@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Letter to al-Baghdadi: review of every comment</title>
+<meta name="claude:search" content="A side-by-side English and Arabic text of the 2014 Open Letter to al-Baghdadi in which every refutation note, proposed correction, consistency problem and new point is tied to the exact words it concerns. Hover lights the passage in both languages, clicking lists its comments, and zoom moves from a word to its sentence, paragraph and section. Each comment can be marked accept, reject or later for the final draft.">
+<style>
+/*FONTS*/
+:root{--bg:#f7f5f0;--paper:#fff;--ink:#1f1d1a;--muted:#6b665e;--line:#e3ded4;--acc:#8a5a00;
+--open:#e9a400;--ok:#2f7d32;--no:#b23a2a;--later:#3466a8;--hov:rgba(233,164,0,.28);--sel:rgba(233,164,0,.45)}
+:root{color-scheme:light dark}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--bg:#191816;--paper:#23211e;--ink:#ece8e0;--muted:#a19b90;--line:#3a3631;--hov:rgba(233,164,0,.25);--sel:rgba(233,164,0,.42)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#191816;--paper:#23211e;--ink:#ece8e0;--muted:#a19b90;--line:#3a3631;--hov:rgba(233,164,0,.25);--sel:rgba(233,164,0,.42)}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Source Serif 4","Source Serif Pro",Georgia,serif}
+[lang=ar]{font-family:"Amiri","Noto Naskh Arabic","Scheherazade New",serif;font-size:1.12em;line-height:1.95}
+header.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);padding:.5rem 1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;font-family:system-ui,sans-serif;font-size:14px}
+header.top h1{font-size:15px;margin:0;font-weight:600}
+.tally{display:flex;gap:.6rem}
+.tally span{padding:.1rem .5rem;border-radius:999px;border:1px solid var(--line)}
+.t-ok{color:var(--ok)}.t-no{color:var(--no)}.t-later{color:var(--later)}.t-open{color:var(--open)}
+.tb{margin-left:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+button{font:inherit;font-family:system-ui,sans-serif;font-size:13px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.3rem .6rem;cursor:pointer}
+button:hover{border-color:var(--acc)}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) min(42vw,620px);gap:0}
+main{padding:1rem 1.2rem 6rem}
+.help{font-family:system-ui,sans-serif;font-size:14px;color:var(--muted);max-width:70ch;margin:.2rem 0 1rem}
+.lsec{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin:0 0 1.2rem;padding:.6rem 1rem 1rem}
+h2.sh{font-size:1.1rem;margin:.2rem 0 .6rem;cursor:pointer;display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
+h2.sh [lang=ar]{margin-left:auto}
+.secnum{color:var(--acc)}
+.scount{font-family:system-ui,sans-serif;font-size:12px;background:var(--open);color:#000;border-radius:999px;padding:0 .45rem}
+.scount:empty{display:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.col p,.col h3{margin:.4rem 0}
+.col h3{font-size:1rem}
+.lp,.fn{border-radius:4px;padding:0 .2rem;cursor:pointer}
+.lp.phov,.fn.phov{background:rgba(127,127,127,.08)}
+.lp.psel,.fn.psel,.lsec.ssel{outline:2px solid var(--open);outline-offset:2px}
+.fns{margin-top:.8rem;border-top:1px dashed var(--line);font-size:.9em}
+.fnh{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted)}
+.fnn{color:var(--acc);font-weight:600}
+sup.lfn{color:var(--acc);font-size:.7em}
+.empty{color:var(--muted);font-style:italic}
+.r{cursor:pointer;border-bottom:2px solid var(--open);background:linear-gradient(transparent 0,transparent 100%)}
+.r.d2{border-bottom-width:3px;background:rgba(233,164,0,.07)}
+.r.d3{border-bottom-width:4px;background:rgba(233,164,0,.13)}
+.r.st-ok{border-bottom-color:var(--ok)}.r.st-no{border-bottom-color:var(--no);border-bottom-style:dotted}.r.st-later{border-bottom-color:var(--later)}
+.r.hov{background:var(--hov)!important}
+.r.sel{background:var(--sel)!important;outline:1px solid var(--open)}
+aside{position:sticky;top:46px;height:calc(100vh - 46px);overflow:auto;border-left:1px solid var(--line);background:var(--paper);font-family:system-ui,sans-serif;font-size:14px;line-height:1.5}
+.ph{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);padding:.6rem .8rem;z-index:2}
+.ph .lvl{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+.ph .crumb{color:var(--muted);font-size:12px}
+.ph .quote{margin:.3rem 0 0;font-family:"Source Serif 4",Georgia,serif;font-size:14px;max-height:5.4em;overflow:auto}
+.ph .quote [lang=ar]{display:block;text-align:right}
+.pbody{padding:.4rem .8rem 3rem}
+.grp{margin:.8rem 0 .3rem;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:.5rem}
+.grp q{font-family:"Source Serif 4",Georgia,serif;font-size:13px;color:var(--ink)}
+.cm{border:1px solid var(--line);border-left:4px solid var(--open);border-radius:8px;margin:.5rem 0;background:var(--paper)}
+.cm.st-ok{border-left-color:var(--ok)}.cm.st-no{border-left-color:var(--no);opacity:.75}.cm.st-later{border-left-color:var(--later)}
+.ch{display:flex;gap:.4rem;align-items:flex-start;padding:.45rem .55rem;cursor:pointer}
+.ch .tt{flex:1;font-weight:600;font-size:13.5px}
+.badge{font-size:11px;border-radius:4px;padding:0 .35rem;border:1px solid var(--line);white-space:nowrap;color:var(--muted)}
+.b-note{background:#efe4cf;color:#5b4000}.b-change{background:#f6dcd6;color:#7a1f10}.b-consistency{background:#e0e6f5;color:#1e3a78}
+.b-minor{background:#eee;color:#555}.b-missing{background:#dcefdc;color:#1f5a22}.b-verdict{background:#f1ead8;color:#5b4000}.b-redline{background:#f6dcd6;color:#7a1f10}.b-build{background:#eee;color:#555}
+
+.sev3{color:var(--no);font-weight:700}.sev2{color:var(--acc)}
+.dec{display:flex;gap:.2rem}
+.dec button{width:2rem;padding:.15rem 0;font-size:15px;line-height:1.2}
+.dec button.on.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.dec button.on.no{background:var(--no);color:#fff;border-color:var(--no)}
+.dec button.on.later{background:var(--later);color:#fff;border-color:var(--later)}
+.cb{padding:0 .7rem .6rem;font-size:13.5px;display:none}
+.cm.open .cb{display:block}
+.cb [lang=ar]{font-size:15px}
+.cb table{border-collapse:collapse;font-size:12px}.cb td,.cb th{border:1px solid var(--line);padding:.2rem .3rem;vertical-align:top}
+.cb .prop{background:rgba(47,125,50,.08);padding:.3rem .4rem;border-radius:4px}
+.cb .now{background:rgba(178,58,42,.07);padding:.3rem .4rem;border-radius:4px}
+.cb .where{color:var(--muted);font-size:12px}
+.tags{font-size:11px;color:var(--muted);padding:0 .55rem .3rem}
+.dec button.cmt{font-size:14px}.dec button.cmt.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.myn{margin:0 .55rem .45rem;padding:.35rem .5rem;border-radius:6px;background:rgba(138,90,0,.09);font-size:13px;white-space:pre-wrap}
+.myn b{font-weight:600}
+.cedit{margin:0 .55rem .55rem;display:grid;gap:.35rem}.cedit textarea{width:100%;min-height:5.5em;font:14px system-ui,sans-serif;padding:.4rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.cedit div{display:flex;gap:.35rem}
+.b-revision{background:#e6dcf5;color:#4a2b7a}.cm.rev{margin-left:1.1rem;border-style:dashed}
+.reply{font-size:13px;color:var(--muted);margin:.2rem 0 .4rem}
+.empty-panel{color:var(--muted);padding:1rem .2rem}
+.flt{display:flex;gap:.3rem;margin-top:.4rem;flex-wrap:wrap}
+.flt button.on{background:var(--ink);color:var(--paper)}
+dialog{max-width:min(900px,92vw);width:100%;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}
+dialog textarea{width:100%;height:50vh;font-family:ui-monospace,monospace;font-size:12px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}aside{position:fixed;left:0;right:0;bottom:0;top:auto;height:55vh;border-left:0;border-top:2px solid var(--line);z-index:30;display:none}aside.show{display:block}.cols{grid-template-columns:1fr}}
+.jump{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px}.jump input{width:11em;max-width:45vw;padding:4px 6px;font:inherit}.jump select{max-width:60vw;padding:4px;font:inherit}.cm.flash{outline:3px solid #e0a800;outline-offset:2px;transition:outline-color 1.5s}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Open Letter to al-Baghdadi · review</h1>
+  <div class="tally" aria-live="polite"><span class="t-ok">✓ <b id="n-ok">0</b></span><span class="t-no">✗ <b id="n-no">0</b></span><span class="t-later">~ <b id="n-later">0</b></span><span class="t-open">open <b id="n-open">0</b></span><span class="t-cm" title="Comments of yours that still wait for a revised proposal">✎ <b id="n-cm">0</b> to research</span></div>
+  <div class="tb">
+    <button id="b-gen">Not tied to the text</button>
+    <button id="b-export">Export decisions</button>
+    <button id="b-import">Import</button>
+    <button id="b-draft">Final draft list</button>
+  </div>
+  <div class="jump" role="search"><input id="jq" list="jlist" placeholder="Go to id: C-377, K-09, 41…" autocomplete="off" enterkeyhint="go" aria-label="Go to a comment by id"><button id="jgo">Go</button><select id="jsec" aria-label="Jump to section"><option value="">Jump to section…</option></select><button id="jnext" title="Open the next undecided severity-3 item">Next open ●●●</button></div>
+  <datalist id="jlist"></datalist>
+</header>
+<div class="wrap">
+<main>
+<p class="help">Hover any underlined text to light it up in both languages. Click it to see the comments on that exact text. Use <b>Zoom out</b> to move to the larger passage around it (its comments plus every comment inside it). Click a paragraph or a section title to start from there. Mark each comment ✓ (into the final draft), ✗ (leave out) or ~ (decide in the next draft), or press ✎ to write a comment: tell me in the thread and I research it and add a revised proposal right under the original, with the same four choices. Decisions are saved with the page, so I can read them when you tell me you are done.</p>
+<!--LETTER-->
+</main>
+<aside id="panel"><div class="ph" id="ph"><div class="lvl"><b>Nothing selected</b></div></div><div class="pbody" id="pbody"><p class="empty-panel">Click underlined text, a paragraph or a section title.</p></div></aside>
+</div>
+<dialog id="dlg"><h3 id="dlg-h"></h3><p id="dlg-p"></p><textarea id="dlg-t"></textarea><p><button id="dlg-copy">Copy</button> <button id="dlg-apply" hidden>Apply import</button> <button id="dlg-close">Close</button></p></dialog>
+<script>
+const D=/*DATA*/null;
+const KEY='letter-review-decisions-v1';
+let DEC={};try{DEC=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(DEC))}catch(e){};tally();paintAll()};
+const NKEY='letter-review-notes-v1';let NOTE={};try{NOTE=JSON.parse(localStorage.getItem(NKEY)||'{}')}catch(e){}
+const REVP={},REVS={};
+let DB=null;const dk=id=>id.replace(/:/g,'__');
+function saveNotes(){try{localStorage.setItem(NKEY,JSON.stringify(NOTE))}catch(e){};tally()}
+function pushNote(id){if(!DB)return;try{const ref=DB.doc('notes/'+dk(id));(NOTE[id]?ref.set({id,text:NOTE[id].text,t:NOTE[id].t}):ref.delete()).catch(()=>{})}catch(e){}}
+function root(id){let r=id,n=0;while(REVP[r]&&n<20){r=REVP[r];n++}return [r,n]}
+function addRev(v){if(!v||!v.id||!v.parent||!C[v.parent]&&!REVP[v.parent])return false;const ex=v.evidence||[];
+ const h=(v.reply?`<p class="reply">In answer to your comment: ${esc(v.reply)}</p>`:'')+(v.problem?`<p><b>Problem.</b> ${esc(v.problem)}</p>`:'')+(v.now?`<p class="now"><b>Now:</b> ${esc(v.now)}</p>`:'')+(v.proposed?`<p class="prop"><b>Proposed:</b> ${esc(v.proposed)}</p>`:'')+
+  (ex.length?'<p><b>Evidence.</b></p><ul>'+ex.map(e=>`<li>${esc(e.text)}${/^https:\/\//.test(e.url||'')?` <a href="${esc(e.url)}">${esc(e.url.replace(/^https:\/\//,''))}</a>`:''}</li>`).join('')+'</ul>':'');
+ const isNew=!C[v.id];C[v.id]={type:'revision',title:v.title||('Revised proposal for '+v.parent),sev:v.sev||2,tags:['revised after your comment',(v.t?new Date(v.t).toLocaleDateString():'')],html:h,ref:v.parent,t:v.t||0};REVP[v.id]=v.parent;REVS[v.parent]=REVS[v.parent]||[];if(!REVS[v.parent].includes(v.id))REVS[v.parent].push(v.id);
+ if(isNew){for(const u in U){if(U[u].c.includes(v.parent)&&!U[u].c.includes(v.id))U[u].c.push(v.id)}D.gen.forEach(g=>{if(g.ids.includes(v.parent)&&!g.ids.includes(v.id))g.ids.push(v.id)})}return true}
+function waiting(){let n=0;for(const id in NOTE){const rs=(REVS[id]||[]).map(r=>C[r].t||0);if(!rs.some(x=>x>=NOTE[id].t))n++}return n}
+function push(id){if(!DB)return;try{const ref=DB.doc('decisions/'+dk(id));(DEC[id]?ref.set({id,d:DEC[id],t:Date.now()}):ref.delete()).catch(()=>{})}catch(e){}}
+(async()=>{try{const db=await window.claude?.use?.('db');if(!db)return;DB=db;
+ db.collection('decisions').onSnapshot(s=>{let ch=false;s.docs.forEach(d=>{const v=d.data();if(v&&v.id&&C[v.id]&&DEC[v.id]!==v.d){DEC[v.id]=v.d;ch=true}});
+  if(!s.metadata?.fromCache){/* push local-only decisions once */const have=new Set(s.docs.map(d=>d.data()?.id));if(!window.__pushed){window.__pushed=1;for(const id in DEC)if(!have.has(id))push(id)}}
+  if(ch){save();if(chain.length)render()}},()=>{});
+ db.collection('notes').onSnapshot(s=>{let ch=false;s.docs.forEach(d=>{const v=d.data();if(v&&v.id&&(!NOTE[v.id]||NOTE[v.id].t<v.t)){NOTE[v.id]={text:v.text,t:v.t};ch=true}});
+  if(!s.metadata?.fromCache&&!window.__npushed){window.__npushed=1;const have=new Set(s.docs.map(d=>d.data()?.id));for(const id in NOTE)if(!have.has(id))pushNote(id)}
+  if(ch){saveNotes();if(chain.length)render()}},()=>{});
+ db.collection('revisions').onSnapshot(s=>{let ch=false;s.docs.forEach(d=>{if(addRev(d.data()))ch=true});if(ch){tally();paintAll();if(chain.length)render()}},()=>{})}catch(e){}})();
+const U=D.units,C=D.comments;
+const TYPEL={note:'Refutation note',verdict:'Section verdict',change:'Proposed change',minor:'Minor fix',consistency:'Consistency',redline:'Redline fix',missing:'New point',build:'Page fix',revision:'Revised proposal'};
+// element index
+const EL={};
+document.querySelectorAll('.r').forEach(el=>{el.dataset.u.split(' ').forEach(u=>{(EL[u]=EL[u]||[]).push(el)})});
+const PEL={};document.querySelectorAll('[data-p]').forEach(el=>{(PEL[el.dataset.p]=PEL[el.dataset.p]||[]).push(el)});
+function langOf(el){return el.closest('.col-ar')?'ar':'en'}
+function allComments(uid){const u=U[uid];const s=new Set(u.c);(u.i||[]).forEach(v=>U[v].c.forEach(x=>s.add(x)));return [...s]}
+function status(ids){if(!ids.length)return '';if(ids.some(i=>!DEC[i]))return 'open';if(ids.some(i=>DEC[i]==='ok'))return 'ok';if(ids.some(i=>DEC[i]==='later'))return 'later';return 'no'}
+function paintRun(el){const us=el.dataset.u.split(' ');const ids=[...new Set(us.flatMap(u=>U[u].c))];el.classList.remove('st-ok','st-no','st-later','d2','d3');const s=status(ids);if(s&&s!=='open')el.classList.add('st-'+s);if(us.length>=3)el.classList.add('d3');else if(us.length==2)el.classList.add('d2')}
+function paintAll(){document.querySelectorAll('.r').forEach(paintRun)}
+function tally(){let n={ok:0,no:0,later:0,open:0};for(const id in C){const d=DEC[id];n[d||'open']++}for(const k in n)document.getElementById('n-'+k).textContent=n[k];document.getElementById('n-cm').textContent=waiting()}
+function smallest(el){const lang=langOf(el);return el.dataset.u.split(' ').sort((a,b)=>U[a].z[lang]-U[b].z[lang])[0]}
+function light(uid,cls,on){(EL[uid]||[]).forEach(e=>e.classList.toggle(cls,on));(PEL[uid]||[]).forEach(e=>e.classList.toggle(uid.startsWith('P-')?(cls==='sel'?'psel':'phov'):cls,on));if(uid.startsWith('S-')){const s=document.querySelector(`section[data-s="${uid}"]`);if(s&&cls==='sel')s.classList.toggle('ssel',on)}}
+let hovU=null;
+document.addEventListener('mouseover',e=>{const r=e.target.closest('.r');let u=null;if(r)u=smallest(r);if(u!==hovU){if(hovU)light(hovU,'hov',false);hovU=u;if(u)light(u,'hov',true)}
+  const p=e.target.closest('[data-p]');document.querySelectorAll('.phov').forEach(x=>x.classList.remove('phov'));if(p&&!r)(PEL[p.dataset.p]||[]).forEach(x=>x.classList.add('phov'))});
+// chain + zoom
+let chain=[],lvl=0,selU=null,clickLang='en',filt='all';
+function excerpt(uid,lang){const u=U[uid];const rs=u.r[lang].length?u.r[lang]:u.r[lang==='en'?'ar':'en'];const L=u.r[lang].length?lang:(lang==='en'?'ar':'en');let t=rs.map(([p,a,b])=>{const el=document.getElementById(p);return el?el.textContent.slice(a,b+1):''}).join(' … ');
+ if(u.k!=='span'){t=t.replace(/\s+/g,' ')}return {t:t.length>260?t.slice(0,260)+'…':t,L}}
+function select(c,l){if(selU)light(selU,'sel',false);chain=c;lvl=l;selU=chain[lvl];light(selU,'sel',true);render()}
+document.addEventListener('click',e=>{if(e.target.closest('aside,header,dialog'))return;const r=e.target.closest('.r'),p=e.target.closest('[data-p]'),h=e.target.closest('h2.sh'),sec=e.target.closest('section.lsec');if(!sec)return;
+ clickLang=e.target.closest('.col')?langOf(e.target):'en';let c=[];
+ if(r){c=r.dataset.u.split(' ').sort((a,b)=>U[a].z[clickLang]-U[b].z[clickLang])}
+ if(p&&!h)c.push(p.dataset.p);
+ if(!h&&!p&&!r&&!e.target.closest('.col'))return;
+ c.push(sec.dataset.s);
+ c=c.filter((u,i)=>c.indexOf(u)===i&&allComments(u).length);
+ if(!c.length)c=[sec.dataset.s];
+ select(c,0);document.getElementById('panel').classList.add('show')});
+function render(){const uid=chain[lvl],u=U[uid];const ex=excerpt(uid,clickLang);const kind={span:'Marked text',paragraph:'Paragraph',section:'Whole section'}[u.k];
+ const own=u.c,inner=(u.i||[]).filter(v=>U[v].c.length&&v!==uid);
+ const total=allComments(uid).length;
+ document.getElementById('ph').innerHTML=`<div class="lvl"><b>${kind}</b><span class="crumb">level ${lvl+1} of ${chain.length} · ${total} comment${total==1?'':'s'}</span><span style="margin-left:auto"></span><button id="zin" ${lvl?'':'disabled'} title="Smaller text (−)">Zoom in</button><button id="zout" ${lvl<chain.length-1?'':'disabled'} title="Larger text (+)">Zoom out</button><button id="pclose" aria-label="Close">✕</button></div>
+ <div class="quote" ${ex.L==='ar'?'lang="ar" dir="rtl"':''}>${esc(ex.t)}</div>
+ <div class="flt"><button data-f="all" class="${filt=='all'?'on':''}">All</button><button data-f="open" class="${filt=='open'?'on':''}">Undecided</button><button data-f="ok" class="${filt=='ok'?'on':''}">✓</button><button data-f="no" class="${filt=='no'?'on':''}">✗</button><button data-f="later" class="${filt=='later'?'on':''}">~</button><button id="allok" title="Mark every shown undecided comment ✓">✓ all shown</button></div>`;
+ let h='';const seen=new Set();
+ const list=ids=>ids.filter(i=>!seen.has(i)&&pass(i)).map(i=>{seen.add(i);return card(i)}).join('');
+ const o=list(sortIds(own));if(o)h+=`<div class="grp">On this ${kind.toLowerCase()}</div>`+o;
+ inner.sort((a,b)=>U[a].z[clickLang]-U[b].z[clickLang]);
+ for(const v of inner){const l=list(sortIds(U[v].c));if(l){const x=excerpt(v,clickLang);h+=`<div class="grp" data-jump="${v}">Inside: <q ${x.L==='ar'?'lang="ar" dir="rtl"':''}>${esc(x.t.slice(0,140))}</q></div>`+l}}
+ document.getElementById('pbody').innerHTML=h||'<p class="empty-panel">No comments match this filter.</p>';
+ document.getElementById('pbody').querySelectorAll('.cm').forEach((c,i)=>{if(i<3)openCard(c)})}
+function sortIds(ids){const ord={note:0,verdict:1,change:2,consistency:3,redline:4,missing:5,minor:6,build:7};const k=i=>{const [r,d]=root(i);return [ord[C[r].type]??9,-C[r].sev,r,d,C[i].t||0]};return [...ids].sort((a,b)=>{const x=k(a),y=k(b);for(let j=0;j<5;j++){if(x[j]<y[j])return -1;if(x[j]>y[j])return 1}return 0})}
+function pass(i){return filt==='all'||(filt==='open'?!DEC[i]:DEC[i]===filt)}
+function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function card(i){const c=C[i],d=DEC[i]||'';return `<div class="cm ${d?'st-'+d:''} ${c.type==='revision'?'rev':''}" data-id="${i}"><div class="ch"><span class="badge b-${c.type}">${TYPEL[c.type]}</span><span class="tt">${esc(c.title)} <span class="sev${c.sev}">${'●'.repeat(c.sev)}</span></span><span class="dec"><button class="ok ${d=='ok'?'on':''}" data-d="ok" title="Add to the final draft">✓</button><button class="no ${d=='no'?'on':''}" data-d="no" title="Leave out">✗</button><button class="later ${d=='later'?'on':''}" data-d="later" title="Decide in the next draft">~</button><button class="cmt ${NOTE[i]?'on':''}" title="Comment: ask for new research and a revised proposal">✎</button></span></div><div class="tags">${esc(i)} · ${esc((c.tags||[]).filter(Boolean).join(' · '))}${REVS[i]?.length?` · ${REVS[i].length} revision${REVS[i].length>1?'s':''} below`:''}</div>${NOTE[i]?`<div class="myn"><b>Your comment:</b> ${esc(NOTE[i].text)}</div>`:''}<div class="cb"></div></div>`}
+function openCard(el){const b=el.querySelector('.cb');if(!b.innerHTML)b.innerHTML=C[el.dataset.id].html;el.classList.add('open');b.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})}
+document.getElementById('panel').addEventListener('click',e=>{const t=e.target;
+ if(t.id==='zout'){select(chain,lvl+1);return}if(t.id==='zin'){select(chain,lvl-1);return}
+ if(t.id==='pclose'){if(selU)light(selU,'sel',false);selU=null;document.getElementById('panel').classList.remove('show');return}
+ if(t.dataset.f){filt=t.dataset.f;render();return}
+ if(t.id==='allok'){document.querySelectorAll('#pbody .cm').forEach(c=>{if(!DEC[c.dataset.id]){DEC[c.dataset.id]='ok';push(c.dataset.id)}});save();render();return}
+ const cmb=t.closest('.dec button.cmt');if(cmb){const cm=t.closest('.cm');const ex=cm.querySelector('.cedit');if(ex){ex.remove();return}const id=cm.dataset.id;const box=document.createElement('div');box.className='cedit';box.innerHTML=`<textarea id="ct-${esc(dk(id))}" placeholder="What should be checked or changed here?"></textarea><div><button class="csave">Save comment</button>${NOTE[id]?'<button class="cdel">Delete comment</button>':''}<button class="ccancel">Cancel</button></div>`;box.querySelector('textarea').value=NOTE[id]?.text||'';cm.querySelector('.tags').after(box);box.querySelector('textarea').focus();return}
+ const cs=t.closest('.csave,.cdel,.ccancel');if(cs){const cm=t.closest('.cm'),id=cm.dataset.id;if(cs.classList.contains('csave')){const v=cm.querySelector('.cedit textarea').value.trim();if(v){NOTE[id]={text:v,t:Date.now()}}else delete NOTE[id]}else if(cs.classList.contains('cdel'))delete NOTE[id];if(!cs.classList.contains('ccancel')){saveNotes();pushNote(id)}const n=document.createElement('div');n.innerHTML=card(id);const nn=n.firstChild;if(cm.classList.contains('open')){nn.classList.add('open');nn.querySelector('.cb').innerHTML=cm.querySelector('.cb').innerHTML}cm.replaceWith(nn);return}
+ const db=t.closest('.dec button');if(db){const id=t.closest('.cm').dataset.id;DEC[id]=DEC[id]===db.dataset.d?undefined:db.dataset.d;if(!DEC[id])delete DEC[id];save();push(id);const cm=t.closest('.cm');const fresh=document.createElement('div');fresh.innerHTML=card(id);const n=fresh.firstChild;if(cm.classList.contains('open')){n.classList.add('open');n.querySelector('.cb').innerHTML=cm.querySelector('.cb').innerHTML}cm.replaceWith(n);return}
+ const g=t.closest('.grp[data-jump]');if(g){const v=g.dataset.jump;const el=(EL[v]||[])[0];if(el)el.scrollIntoView({behavior:'smooth',block:'center'});light(v,'hov',true);setTimeout(()=>light(v,'hov',false),1500);return}
+ const ch=t.closest('.ch');if(ch){const cm=ch.closest('.cm');if(cm.classList.contains('open'))cm.classList.remove('open');else openCard(cm)}});
+document.addEventListener('keydown',e=>{if(!chain.length||e.target.closest('input,textarea'))return;if(e.key==='+'||e.key==='='){if(lvl<chain.length-1)select(chain,lvl+1)}else if(e.key==='-'){if(lvl>0)select(chain,lvl-1)}else if(e.key==='Escape'){document.getElementById('pclose')?.click()}});
+// general comments
+document.getElementById('b-gen').onclick=()=>{if(selU)light(selU,'sel',false);selU=null;chain=[];document.getElementById('panel').classList.add('show');
+ document.getElementById('ph').innerHTML=`<div class="lvl"><b>Not tied to the letter text</b><span class="crumb">appendices, page-wide fixes, new points</span><span style="margin-left:auto"></span><button id="pclose">✕</button></div>`;
+ document.getElementById('pbody').innerHTML=D.gen.map(g=>`<div class="grp">${esc(g.label)} (${g.ids.length})</div>`+sortIds(g.ids).map(card).join('')).join('')};
+// export / import / draft
+const dlg=document.getElementById('dlg');let dlname='';
+function show(h,p,t,name,imp){document.getElementById('dlg-h').textContent=h;document.getElementById('dlg-p').textContent=p;document.getElementById('dlg-t').value=t;dlname=name;document.getElementById('dlg-apply').hidden=!imp;dlg.showModal()}
+document.getElementById('b-export').onclick=()=>show('Your decisions','Your decisions are also saved to the page itself, so Claude can read them directly. To be safe, you can copy this and paste it in the thread.',JSON.stringify({exported:new Date().toISOString(),decisions:DEC,comments:NOTE},null,1),'review-decisions.json');
+document.getElementById('b-import').onclick=()=>show('Import decisions','Paste an exported decisions file here, then press Apply. It merges into what is saved.','','',true);
+document.getElementById('dlg-apply').onclick=()=>{try{const j=JSON.parse(document.getElementById('dlg-t').value);const n=j.decisions||(j.comments?{}:j);for(const k in n)if(C[k]){DEC[k]=n[k];push(k)}for(const k in (j.comments||{}))if(C[k]){NOTE[k]=j.comments[k];pushNote(k)}saveNotes();save();dlg.close();if(chain.length)render()}catch(e){alert('Not valid JSON')}};
+document.getElementById('b-draft').onclick=()=>{const g={ok:[],later:[],no:[]};for(const id in DEC)if(g[DEC[id]])g[DEC[id]].push(id);const L=k=>sortIds(g[k]).map(i=>`- ${i} · ${C[i].title}`).join('\n');
+ const cm=Object.keys(NOTE).map(i=>`- ${i} · ${C[i]?.title||''}\n  Comment: ${NOTE[i].text}`).join('\n');show('Final draft list','What goes into the final draft (✓), what is held for the next draft (~), what is left out (✗), and your comments.',`# Into the final draft (${g.ok.length})\n${L('ok')}\n\n# Next draft (${g.later.length})\n${L('later')}\n\n# Left out (${g.no.length})\n${L('no')}\n\n# Your comments (${Object.keys(NOTE).length})\n${cm}\n`,'final-draft-list.md')};
+document.getElementById('dlg-copy').onclick=()=>{const t=document.getElementById('dlg-t');t.select();navigator.clipboard?.writeText(t.value)};
+document.getElementById('dlg-close').onclick=()=>dlg.close();
+// quick jump
+function normId(q){q=(q||'').trim().replace(/^#/,'');if(!q)return null;if(C[q])return q;const Q=q.toUpperCase().replace(/\s+/g,'');if(C[Q])return Q;
+ let m=Q.match(/^([CKM])-?(\d+)(\.R(\d+))?$/);if(m){const w={C:3,K:2,M:4}[m[1]];const id=m[1]+'-'+m[2].padStart(w,'0')+(m[3]?'.r'+m[4]:'');if(C[id])return id}
+ m=Q.match(/^(\d+)(\.R(\d+))?$/);if(m){const id='C-'+m[1].padStart(3,'0')+(m[2]?'.r'+m[3]:'');if(C[id])return id}
+ if(C['N:'+q])return 'N:'+q;if(C['V:'+q])return 'V:'+q;
+ const lq=q.toLowerCase();return Object.keys(C).find(k=>k.toLowerCase()===lq)||null}
+function showCard(id,tries){const el=document.querySelector(`#pbody .cm[data-id="${CSS.escape(id)}"]`);
+ if(!el){if((tries||0)<6)setTimeout(()=>showCard(id,(tries||0)+1),500);return}
+ openCard(el);el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2500)}
+function unitEl(u){if(u.startsWith('S-'))return document.querySelector(`section[data-s="${u}"] h2.sh`);return (EL[u]||[])[0]||(PEL[u]||[])[0]||null}
+function jumpTo(q,quiet){const id=normId(q);if(!id){if(!quiet)alert('No comment with the id "'+q+'". Try C-377, K-09, M-0123 or a note id.');return false}
+ const r=root(id)[0];filt='all';
+ const us=Object.keys(U).filter(u=>U[u].c.includes(id)||U[u].c.includes(r)).sort((a,b)=>U[a].z.en-U[b].z.en);
+ const el=us.length?unitEl(us[0]):null;
+ if(!el){document.getElementById('b-gen').click()}
+ else{el.scrollIntoView({behavior:'smooth',block:'center'});clickLang=langOf(el);el.dispatchEvent(new MouseEvent('click',{bubbles:true}));const ix=chain.indexOf(us[0]);if(ix>0)select(chain,ix)}
+ document.getElementById('panel').classList.add('show');
+ try{history.replaceState(null,'','#'+encodeURIComponent(id))}catch(e){}
+ document.getElementById('jq').value=id;showCard(id);return true}
+(function(){const dl=document.getElementById('jlist');dl.innerHTML=Object.keys(C).filter(k=>!/^M-/.test(k)).map(k=>`<option value="${esc(k)}">${esc((C[k].title||'').slice(0,70))}</option>`).join('');
+ const sel=document.getElementById('jsec');document.querySelectorAll('section.lsec').forEach(s=>{const h=s.querySelector('h2.sh');const o=document.createElement('option');o.value=s.id;o.textContent=(h?h.textContent:s.id).replace(/\s+/g,' ').trim().slice(0,60);sel.appendChild(o)});
+ sel.onchange=()=>{const s=document.getElementById(sel.value);if(s)s.scrollIntoView({behavior:'smooth',block:'start'});sel.value=''};
+ const go=()=>jumpTo(document.getElementById('jq').value);document.getElementById('jgo').onclick=go;
+ document.getElementById('jq').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go()}});
+ document.getElementById('jnext').onclick=()=>{const cur=document.getElementById('jq').value;const ids=sortIds(Object.keys(C).filter(i=>C[i].sev===3&&!DEC[i]&&C[i].type!=='minor'));if(!ids.length){alert('No undecided severity-3 items left.');return}const k=ids.indexOf(cur);jumpTo(ids[(k+1)%ids.length])};
+ const fromHash=()=>{if(location.hash.length>1)jumpTo(decodeURIComponent(location.hash.slice(1)),true)};
+ window.addEventListener('hashchange',fromHash);setTimeout(fromHash,400)})();
+tally();paintAll();
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+{
+ "note": {
+  "id": "sira-mecca-amnesty",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "s8",
+  "title": "Conquest of Mecca: amnesty with a kill list",
+  "en": [
+   "as was demonstrated during the Conquest of Mecca"
+  ],
+  "ar": [
+   "هي سنة فتح مكة وهي العفو"
+  ],
+  "body": "<p><b>The amnesty at Mecca had named exceptions marked for death, and some of them were killed; the letter gives the rule without the exceptions.</b> Ibn Isḥāq, three pages before his \"go, you are free\" (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1146\" target=\"_blank\" rel=\"noopener\">Ibn Hishām 2/409–411</a>): «<span lang=ar dir=rtl>إلَّا أَنَّهُ قَدْ عَهِدَ فِي نَفَرٍ سَمَّاهُمْ أَمَرَ بِقَتْلِهِمْ وَإِنْ وُجِدُوا تَحْتَ أَسْتَارِ الْكَعْبَةِ</span>» (\"except that he had named a group whom he ordered to be killed even if they were found beneath the curtains of the Kaʿba\").</p>\n<p>The list includes Ibn Khaṭal's two singing girls, «<span lang=ar dir=rtl>وَكَانَتَا تُغَنِّيَانِ بِهِجَاءِ رَسُولِ اللَّهِ</span>» (\"they used to sing satire against the Messenger of God\"), and al-Ḥuwayrith, «<span lang=ar dir=rtl>وَكَانَ مِمَّنْ يُؤْذِيهِ بِمَكَّةَ</span>». Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed.</p>\n<p>With a better chain, <a class=\"bk\" href=\"https://shamela.ws/book/117359/2207\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd 2683</a>, under the heading «<span lang=ar dir=rtl>بَابُ قَتْلِ الْأَسِيرِ وَلَا يُعْرَضُ عَلَيْهِ الْإِسْلَامُ</span>» (\"killing the captive without offering him Islam\"): «<span lang=ar dir=rtl>أمَّنَ رسولُ الله ... الناسَ إلا أربعةَ نفرٍ وامرأتين</span>» (\"he gave safety to the people except four men and two women\"). Al-Arnaʾūṭ: «<span lang=ar dir=rtl>إسناده حسن</span>» (<a class=\"bk\" href=\"https://shamela.ws/book/117359/2208\" target=\"_blank\" rel=\"noopener\">4/318–319</a>).</p>\n<p>Best defence: amnesty was the rule, the killings the exception. True, but the letter uses the rule alone to argue that killing prisoners is forbidden.</p>",
+  "sources": [
+   "Ibn Hishām 2/409–411 (shamela.ws/book/23833/1146-1148)",
+   "Abū Dāwūd no. 2683, Arnaʾūṭ ed. 4/318–319 (shamela.ws/book/117359/2207-2208)"
+  ],
+  "report": "Audit Part C, Finding 2 and Finding 1(b)",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic gives the same rule without exceptions: هي سنة فتح مكة وهي العفو.",
+  "verdict_line": "Exceptions left out in both versions",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-240",
+   "approved_version": "C-240.r1",
+   "apply_text": "Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed. Ibn Isḥāq gives reasons, without chains: Ibn Abī Sarḥ, Ibn Khaṭal and Miqyas had been Muslims and apostatised, the last two after killing a Muslim (Ibn Hishām 2/409-410). Only Ibn Abī Sarḥ's apostasy has a chain (Abū Dāwūd 4358). The singing girls were listed for singing satire of Mohammed: words, not war crimes. Al-Ḥuwayrith and Sāra were listed as 'among those who harmed him in Mecca', without saying how; the one physical act told of al-Ḥuwayrith is Ibn Hishām's unchained addition. | True, but the letter presents Mecca as pure amnesty, and the exceptions there (apostates, and singers of satire) fall outside its own \"war criminals\" exception.",
+   "original_proposal": "**C-240** · severity 2 · application · note 116 (sira-mecca-amnesty), second and last paragraphs  \n*Items: I2626, I2638*\n\n- **Problem:** Ibn Isḥāq gives the reasons on the same pages: Ibn Abī Sarḥ «قد كان أسلم، وكان يكتب لرسول الله ﷺ الوحي، فارتد مشركا» (2/409, https://shamela.ws/book/23833/1146); Ibn Khaṭal killed his Muslim servant «ثم ارتد مشركا» (2/410, https://shamela.ws/book/23833/1147). Without them the reader cannot judge the letter's 'war criminals' exception. The singing girls and al-Ḥuwayrith were listed for satire and harm in Mecca, which goes beyond any war-crimes exception; that is the stronger point. And 'the letter uses the rule alone' is too strong: the letter itself allows executing 'war criminals'.\n- **Now:** Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed. | True, but the letter uses the rule alone to argue that killing prisoners is forbidden.\n- **Proposed:** Outcome: Ibn Khaṭal, Miqyas, one singing girl and al-Ḥuwayrith were killed. Ibn Isḥāq gives the reasons: Ibn Abī Sarḥ, Ibn Khaṭal and Miqyas had been Muslims and apostatised, the last two after killing a Muslim (2/409-410). The singing girls and al-Ḥuwayrith were listed for satire and for harming him in Mecca: words, not war crimes. | True, but the letter presents Mecca as pure amnesty, and the exceptions there (apostates, and singers of satire) fall outside its own \"war criminals\" exception.",
+   "evidence": [
+    {
+     "text": "Ibn Hishām 2/409: «لأنه قد كان أسلم، وكان يكتب لرسول الله الوحي، فارتد مشركا»",
+     "url": "https://shamela.ws/book/23833/1146"
+    },
+    {
+     "text": "Ibn Hishām 2/410: «وكانتا تغنيان بهجاء رسول الله ... والحويرث ... وكان ممن يؤذيه بمكة. قال ابن هشام: وكان العباس ... فنخس بهما الحويرث» and «وكانت سارة ممن يؤذيه بمكة»",
+     "url": "https://shamela.ws/book/23833/1147"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0624",
+   "approved_version": "M-0624",
+   "apply_text": "Quote is on 2/409 (https://shamela.ws/book/23833/1146). Translation accurate.",
+   "original_proposal": "**M-0624** (I2629, link): Quote is on 2/409 (https://shamela.ws/book/23833/1146). Translation accurate.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0625",
+   "approved_version": "M-0625",
+   "apply_text": "Speaker is Ibn Isḥāq, not Ibn Khaṭal; quote is on 2/410 (https://shamela.ws/book/23833/1147) with no link printed.",
+   "original_proposal": "**M-0625** (I2631, link): Speaker is Ibn Isḥāq, not Ibn Khaṭal; quote is on 2/410 (https://shamela.ws/book/23833/1147) with no link printed.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0626",
+   "approved_version": "M-0626.r1",
+   "apply_text": "«وكان ممن يؤذيه بمكة» ('he was one of those who used to harm him in Mecca'; Ibn Ishaq does not say how). Ibn Hisham adds, without a chain: «كان العباس بن عبد المطلب حمل فاطمة وأم كلثوم ... فنخس بهما الحويرث بن نقيذ فرمى بهما إلى الأرض» ('al-'Abbas was carrying Fatima and Umm Kulthum ... al-Huwayrith goaded [their camel] and it threw them to the ground') (Ibn Hisham 2/410). So the one physical act rests on an unchained remark; the singing girls on the same list were condemned for verbal harm only («كانتا تغنيان بهجاء رسول الله»).",
+   "original_proposal": "**M-0626** (I2632, translation): No English given.",
+   "evidence": [
+    {
+     "text": "Ibn Hisham, al-Sira 2/410",
+     "url": "https://shamela.ws/book/23833/1147"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0627",
+   "approved_version": "M-0627",
+   "apply_text": "Verified (2/410-411, https://shamela.ws/book/23833/1148). For balance the same page records that Ibn Abī Sarḥ, ʿIkrima, Sāra and the second singer were given safety.",
+   "original_proposal": "**M-0627** (I2633, application): Verified (2/410-411, https://shamela.ws/book/23833/1148). For balance the same page records that Ibn Abī Sarḥ, ʿIkrima, Sāra and the second singer were given safety.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0628",
+   "approved_version": "M-0628",
+   "apply_text": "'1146-1148' not a valid URL.",
+   "original_proposal": "**M-0628** (I2639, link): '1146-1148' not a valid URL.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0629",
+   "approved_version": "M-0629",
+   "apply_text": "'2207-2208' not a valid URL.",
+   "original_proposal": "**M-0629** (I2640, link): '2207-2208' not a valid URL.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

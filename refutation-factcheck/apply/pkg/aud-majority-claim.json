@@ -1,0 +1,75 @@
+{
+ "note": {
+  "id": "aud-majority-claim",
+  "cat": "false",
+  "severity": 3,
+  "section": "intro",
+  "title": "'Overwhelming majority of Sunni scholars': not on the core rulings",
+  "en": [
+   "reflect the opinions of the overwhelming majority of Sunni scholars over the course of Islamic history"
+  ],
+  "ar": [
+   "تعكس آراء أغلب علماء أهل السنة عبر التاريخ الإسلامي"
+  ],
+  "body": "<p><b>On its central legal questions the letter states positions that the relied-upon manuals contradict, while presenting them as the view of 'the overwhelming majority of Sunni scholars'.</b></p><p>Five rulings show this. Killing prisoners ('forbidden') and jihad (only defensive): al-Qudūrī (Ḥanafī), Khalīl (Mālikī), al-Nawawī (Shāfiʿī) and Ibn Qudāma (Ḥanbalī) say the opposite. Emigration (no obligation): Ibn Qudāma gives the continuing duty as the view of 'the generality of the people of knowledge'. Slavery ('abolished by universal consensus'): the manuals regulate enslavement as law. The caliphate ('consensus from all Muslims'): al-Nawawī and Aḥmad validate even a caliphate taken by force. See the notes in §§8, 12, 22 and 24.</p><p>The pattern has five parts: rules stated as absolutes where the manuals say the opposite; one school offered as the Sharia; sources cut from their context; related rules left out (apostasy, words of kufr without intent); and double standards in hadith grading.</p><p>The Arabic says only <span lang=ar dir=rtl>أغلب</span> ('most'); the English raises it to 'the overwhelming majority', a stronger consensus claim that the letter never proves.</p>",
+  "sources": [
+   "Audit Part A, section 1 (Verdict), and the findings cited there"
+  ],
+  "report": "Audit A, §1 Verdict, Findings 1, 2, 3, 6, 10; Comparison T1 #5",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic makes the same majority claim (تعكس آراء أغلب علماء أهل السنة); the English inflates أغلب ('most') to 'the overwhelming majority'.",
+  "verdict_line": "Wrong in both versions; the English inflates 'most' to 'overwhelming majority'",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "overwhelming majority",
+    "fix": "majority"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-142",
+   "approved_version": "C-142.r1",
+   "apply_text": "Apply whichever option the owner picks for C-140; in any case 'Emigration (no obligation, in the English):'.",
+   "original_proposal": "**C-142** · severity 2 · consistency · note 54 (aud-majority-claim), opening sentence and emigration example  \n*Items: I1275*\n\n- **Problem:** 'On its central legal questions' is wider than the page's own findings: on rebellion (§21) the page calls the letter's rule the later majority and creedal view (note 39) and the overall verdict says it holds 'as the majority view'; on emigration the page treats the Arabic as compatible with the classical duty (notes 46 to 49). Emigration is then listed as a proof in a note whose verdict is 'wrong in both versions'.\n- **Now:** On its central legal questions  ||  Emigration (no obligation):\n- **Proposed:** On several central legal questions  ||  Emigration (no obligation, in the English):",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-143",
+   "approved_version": "C-143",
+   "apply_text": "· severity 2 · link · note 54 (aud-majority-claim), five-rulings paragraph and sources list  \n*Items: I1277, I1288*\n\n- **Problem:** No page given for any of the manuals; the only source is an internal audit report the reader cannot open. Al-Qudūrī re-read: «وقتال الكفار واجب وإن لم يبدؤونا» and on prisoners «إن شاء قتلهم وإن شاء استرقهم» (al-Mukhtaṣar pp. 231-232, https://shamela.ws/book/124336/221, /222). The other manuals are already linked in the §8, §22 and §24 notes; cross-reference those rather than re-verify here.\n- **Now:** [sources] Audit Part A, section 1 (Verdict), and the findings cited there\n- **Proposed:** [sources, replacing the audit line] al-Qudūrī, al-Mukhtaṣar pp. 231-232 (shamela.ws/book/124336/221, /222); Khalīl, al-Mukhtaṣar 1/405 (shamela.ws/book/14605/296); al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/38 (shamela.ws/book/11444/2766); Ibn Qudāma, al-Mughnī 9/198, 9/221, 9/294 (shamela.ws/book/8463/4112, /4135, /4208); al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975); al-Buhūtī, Kashshāf al-qināʿ 14/203 (shamela.ws/book/622/6691); and the §12 manual pages. In the body after 'See the notes in §§8, 12, 22 and 24.' no change needed.",
+   "original_proposal": "**C-143** · severity 2 · link · note 54 (aud-majority-claim), five-rulings paragraph and sources list  \n*Items: I1277, I1288*\n\n- **Problem:** No page given for any of the manuals; the only source is an internal audit report the reader cannot open. Al-Qudūrī re-read: «وقتال الكفار واجب وإن لم يبدؤونا» and on prisoners «إن شاء قتلهم وإن شاء استرقهم» (al-Mukhtaṣar pp. 231-232, https://shamela.ws/book/124336/221, /222). The other manuals are already linked in the §8, §22 and §24 notes; cross-reference those rather than re-verify here.\n- **Now:** [sources] Audit Part A, section 1 (Verdict), and the findings cited there\n- **Proposed:** [sources, replacing the audit line] al-Qudūrī, al-Mukhtaṣar pp. 231-232 (shamela.ws/book/124336/221, /222); Khalīl, al-Mukhtaṣar 1/405 (shamela.ws/book/14605/296); al-Nawawī, Minhāj, in al-Shirbīnī, Mughnī al-muḥtāj 6/38 (shamela.ws/book/11444/2766); Ibn Qudāma, al-Mughnī 9/198, 9/221, 9/294 (shamela.ws/book/8463/4112, /4135, /4208); al-Nawawī, Rawḍat al-ṭālibīn 10/46 (shamela.ws/book/499/3975); al-Buhūtī, Kashshāf al-qināʿ 14/203 (shamela.ws/book/622/6691); and the §12 manual pages. In the body after 'See the notes in §§8, 12, 22 and 24.' no change needed.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0276",
+   "approved_version": "M-0276",
+   "apply_text": "No citation in this note; verified al-Mughnī 9/294 (https://shamela.ws/book/8463/4208).",
+   "original_proposal": "**M-0276** (I1278, link): No citation in this note; verified al-Mughnī 9/294 (https://shamela.ws/book/8463/4208).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0277",
+   "approved_version": "M-0277",
+   "apply_text": "No citation; al-Qudūrī p. 232 (استرقهم) supports it.",
+   "original_proposal": "**M-0277** (I1281, link): No citation; al-Qudūrī p. 232 (استرقهم) supports it.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0278",
+   "approved_version": "M-0278",
+   "apply_text": "Rawḍa 10/46 and Aḥmad via Kashshāf 14/203 are verified, but both are conditional (after the imam's death; once the people have submitted), see notes 42 and 44.",
+   "original_proposal": "**M-0278** (I1283, application): Rawḍa 10/46 and Aḥmad via Kashshāf 14/203 are verified, but both are conditional (after the imam's death; once the people have submitted), see notes 42 and 44.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "note": {
+  "id": "rec-holds-evil",
+  "cat": "context",
+  "severity": 2,
+  "section": "s19",
+  "title": "God does not command indecency: true, but not the charge §19 makes",
+  "en": [
+   "It is forbidden in Islam to attribute evil acts to God",
+   "God does not enjoin indecency"
+  ],
+  "ar": [
+   "لا يجوز في الإسلام نسبة الأفعال المحرمة والفاحشة إلى الله تعالى",
+   "قل إن الله لا يأمر بالفحشاء"
+  ],
+  "body": "<p><b>No Sunni authority holds that God commands evil, but that is not what §19 charges. The body faults ISIS for ascribing the deed to God's agency, 'that He did it and not you', and on agency the creed of the schools the signers follow sides with ISIS's wording. Only the proof-text, Q 7:28, is about command.</b></p><p>The Ashʿarī position, in al-Nawawī's <a class=\"bk\" href=\"https://shamela.ws/book/1711/154\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Ṣaḥīḥ Muslim</i> 1/154</a>, quoting al-Khaṭṭābī: <span lang=ar dir=rtl>والله سبحانه وتعالى خالق الخير والشر جميعا لا يكون شيء منهما إلا بمشيئته</span> (\"God is the creator of both good and evil; neither comes to be except by his will\"), <span lang=ar dir=rtl>فهما مضافان إليه سبحانه وتعالى خلقا وإيجادا وإلى الفاعلين لهما من عباده فعلا واكتسابا</span> (\"so both are attributed to him as creation and bringing into being, and to the servants who do them as doing and acquiring\").</p><p>ISIS said <span lang=ar dir=rtl>نبرأ إلى الله من حولنا وقوتنا</span> ('we disclaim before God our own might and power'): it ascribed a victory, not an evil, to God, and disowned its own power. Read as a rule of courtesy, the headline has classical support. On the words <span lang=ar dir=rtl>والشر ليس إليك</span> al-Nawawī reports al-Khaṭṭābī's <span lang=ar dir=rtl>الإرشاد إلى الأدب في الثناء على الله تعالى ومدحه بأن يضاف إليه محاسن الأمور دون مساويها</span> ('guidance to courtesy in praising God: good things are ascribed to him, not bad ones') and a reading reported from al-Muzanī, <span lang=ar dir=rtl>لا يضاف إليك على انفراده</span> ('it is not ascribed to you on its own'), while stating <span lang=ar dir=rtl>مذهب أهل الحق أن كل المحدثات فعل الله تعالى وخلقه سواء خيرها وشرها</span> ('the doctrine of the people of truth is that all things that come to be are God's act and creation, good and bad alike'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/1235\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 6/59</a>. That rule forbids calling God the author of evil on its own; it does not forbid saying that God gave a victory. On the verse, see the note on Q 7:28.</p>",
+  "sources": [
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 1/154, quoting al-Khaṭṭābī (https://shamela.ws/book/1711/154)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 6/59 (https://shamela.ws/book/1711/1235)"
+  ],
+  "report": "Refusals report §4c (point 19) and §4b no. 1 (al-Nawawī, point 19, partial); quote re-read on the page Dec 2026"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "The rule is sound; the charge it is used for in §19 is not, in both versions",
+  "basis": "The Arabic body makes the same charge («فنسبتم هذه الجريمة البشعة إلى الله تعالى») on the same proof (Q 7:28, which concerns command).",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-112",
+   "approved_version": "C-112",
+   "apply_text": "· severity 2 · application · God does not command indecency (rec-holds-evil, note 34); same sentence in es-19-evil-acts (note 35)  \n*Items: I0896*\n\n- **Problem:** On Sharḥ Muslim 6/59 (https://shamela.ws/book/1711/1235) al-Nawawī lists five readings of «والشر ليس إليك» and chooses none. The first, held by the most names (al-Khalīl, al-Naḍr ibn Shumayl, Isḥāq, Ibn Maʿīn, Ibn Khuzayma, al-Azharī), is «لا يتقرب به إليك»; al-Muzanī's is the second, reported by al-Shaykh Abū Ḥāmid. The note presents it as the reading.\n- **Now:** and a reading reported from al-Muzanī, (both notes)\n- **Proposed:** and, as the second of five readings he lists without choosing (the first, held by the most names, is «لا يتقرب به إليك», 'it is not a means of drawing near to you'), a reading reported from al-Muzanī,",
+   "original_proposal": "**C-112** · severity 2 · application · God does not command indecency (rec-holds-evil, note 34); same sentence in es-19-evil-acts (note 35)  \n*Items: I0896*\n\n- **Problem:** On Sharḥ Muslim 6/59 (https://shamela.ws/book/1711/1235) al-Nawawī lists five readings of «والشر ليس إليك» and chooses none. The first, held by the most names (al-Khalīl, al-Naḍr ibn Shumayl, Isḥāq, Ibn Maʿīn, Ibn Khuzayma, al-Azharī), is «لا يتقرب به إليك»; al-Muzanī's is the second, reported by al-Shaykh Abū Ḥāmid. The note presents it as the reading.\n- **Now:** and a reading reported from al-Muzanī, (both notes)\n- **Proposed:** and, as the second of five readings he lists without choosing (the first, held by the most names, is «لا يتقرب به إليك», 'it is not a means of drawing near to you'), a reading reported from al-Muzanī,",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0154",
+   "approved_version": "M-0154.r1",
+   "apply_text": "Add only: 'The same passage keeps the human as doer: «وإلى الفاعلين لهما من عباده فعلا واكتسابا» (\"and to the servants who do them as doing and acquiring\").' Do not add the jabr remark; 'He did it and not you' is the form of Q 8:17.",
+   "original_proposal": "**M-0154** (I0887, application): The note says the signers' creed 'sides with ISIS's wording'. It sides with ISIS's actual words (نبرأ إلى الله من حولنا وقوتنا, a standard formula of disowning one's own power), but the same al-Khaṭṭābī passage the note quotes keeps the human as doer: وإلى الفاعلين لهما من عباده فعلا واكتسابا (Sharḥ Muslim 1/154, https://shamela.ws/book/1711/154). So the creed does not side with the letter's paraphrase 'He did it and not you' if read literally (that would be jabr). The note's point holds only because ISIS's words did not say 'not us'.",
+   "evidence": [
+    {
+     "text": "Sharḥ Muslim 1/154",
+     "url": "https://shamela.ws/book/1711/154"
+    },
+    {
+     "text": "al-Ṭabarī 13/441: وأضاف جل ثناؤه قتلهم إلى نفسه، ونفاه عن المؤمنين",
+     "url": "https://shamela.ws/book/43/7436"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0155",
+   "approved_version": "M-0155",
+   "apply_text": "The passage is al-Khaṭṭābī's, quoted by al-Nawawī (correctly said in the note). But the label 'The Ashʿarī position' is loose: al-Khaṭṭābī (d. 388) is a Shāfiʿī traditionist, not an Ashʿarī theologian, and al-Nawawī on the same page calls the doctrine مذهب أهل الحق and agrees with it (https://shamela.ws/book/1711/154; continues 1/155 with his own قلت وقد تظاهرت الأدلة القطعيات). The doctrine is common to Ashʿarīs, Māturīdīs and Ḥanbalīs.",
+   "original_proposal": "**M-0155** (I0890, speaker): The passage is al-Khaṭṭābī's, quoted by al-Nawawī (correctly said in the note). But the label 'The Ashʿarī position' is loose: al-Khaṭṭābī (d. 388) is a Shāfiʿī traditionist, not an Ashʿarī theologian, and al-Nawawī on the same page calls the doctrine مذهب أهل الحق and agrees with it (https://shamela.ws/book/1711/154; continues 1/155 with his own قلت وقد تظاهرت الأدلة القطعيات). The doctrine is common to Ashʿarīs, Māturīdīs and Ḥanbalīs.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0156",
+   "approved_version": "M-0156",
+   "apply_text": "The note's rendering 'we disclaim before God our own might and power' is correct for نبرأ إلى الله من حولنا وقوتنا. The letter's own English ('We seek refuge in God from our might and power', en §19) mistranslates برئ إلى (disown, declare oneself free of) as 'seek refuge'. The note could say so, since the English reader sees only 'seek refuge'.",
+   "original_proposal": "**M-0156** (I0892, translation): The note's rendering 'we disclaim before God our own might and power' is correct for نبرأ إلى الله من حولنا وقوتنا. The letter's own English ('We seek refuge in God from our might and power', en §19) mistranslates برئ إلى (disown, declare oneself free of) as 'seek refuge'. The note could say so, since the English reader sees only 'seek refuge'.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0157",
+   "approved_version": "M-0157",
+   "apply_text": "On the page the courtesy line is introduced قال الخطابي وغيره ('al-Khaṭṭābī and others said'), not al-Khaṭṭābī alone; the quote also stops before على جهة الأدب (harmless). https://shamela.ws/book/1711/1235",
+   "original_proposal": "**M-0157** (I0895, speaker): On the page the courtesy line is introduced قال الخطابي وغيره ('al-Khaṭṭābī and others said'), not al-Khaṭṭābī alone; the quote also stops before على جهة الأدب (harmless). https://shamela.ws/book/1711/1235",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0158",
+   "approved_version": "M-0158",
+   "apply_text": "Item metadata credits al-Muzanī; on the page this is al-Nawawī's own sentence (وأما قوله والشر ليس إليك فمما يجب تأويله لأن مذهب أهل الحق ...). The note body's 'while stating' is right but ambiguous; make the speaker explicit and add that al-Nawawī says the phrase 'must be interpreted' (يجب تأويله), which is the point that helps the note. https://shamela.ws/book/1711/1235",
+   "original_proposal": "**M-0158** (I0897, speaker): Item metadata credits al-Muzanī; on the page this is al-Nawawī's own sentence (وأما قوله والشر ليس إليك فمما يجب تأويله لأن مذهب أهل الحق ...). The note body's 'while stating' is right but ambiguous; make the speaker explicit and add that al-Nawawī says the phrase 'must be interpreted' (يجب تأويله), which is the point that helps the note. https://shamela.ws/book/1711/1235",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0159",
+   "approved_version": "M-0159",
+   "apply_text": "'That rule forbids calling God the author of evil on its own' rests on reading 2 of five (see I0896). The conclusion 'it does not forbid saying that God gave a victory' holds on every reading, so the sentence can be kept with a qualifier.",
+   "original_proposal": "**M-0159** (I0898, application): 'That rule forbids calling God the author of evil on its own' rests on reading 2 of five (see I0896). The conclusion 'it does not forbid saying that God gave a victory' holds on every reading, so the sentence can be kept with a qualifier.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

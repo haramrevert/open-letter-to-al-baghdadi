@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "aud-f4-non-takfir",
+  "cat": "false",
+  "severity": 2,
+  "section": "s9",
+  "title": "Takfīr of whoever refuses takfīr: ʿIyāḍ states the opposite",
+  "en": [
+   "or refuse to declare them non-Muslim, as non-Muslim"
+  ],
+  "ar": [
+   "أو من لا يكفرهم"
+  ],
+  "body": "<p><b>False as an absolute.</b> Al-Qāḍī ʿIyāḍ, right after the consensus he claims on the takfīr of whoever rejects a text of the Book, <span lang=ar dir=rtl>كتكفير الخوارج بإبطال الرجم</span> ('as the Khawārij were declared kāfirs for denying stoning'): <span lang=ar dir=rtl>ولهذا نكفر من لم يكفر من دان بغير ملة المسلمين من الملل.. أو وقف فيهم، أو شك، أو صحح مذهبهم</span> ('for this reason we declare a kāfir whoever does not declare a kāfir one who follows a religion other than that of the Muslims, or hesitates about them, or doubts, or deems their way correct'), <a class=\"bk\" href=\"https://shamela.ws/book/23645/1338\" target=\"_blank\" rel=\"noopener\"><i>al-Shifā</i> 2/610</a>. The last clause matches the third nullifier word for word. This holds 'even if together with that he professes Islam and believes it' (same page).</p><p><b>Scope.</b> ʿIyāḍ's rule concerns refusing takfīr of followers of <i>other religions</i>. The letter's sentence is aimed at the Wahhābī 'nullifier' as applied to Muslims. The text shows that the rule is false as an absolute, but ʿIyāḍ does not address the exact case the letter had in mind.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/23645/1338\">al-Qāḍī ʿIyāḍ, al-Shifā 2/610</a>"
+  ],
+  "report": "Audit A, Finding 4(b) (wording: Comparison T1 #18)",
+  "src": "aud"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic forbids takfīr of من لا يكفرهم as an absolute too; the English also garbles the first half (see the note on 'do not doubt').",
+  "verdict_line": "Wrong in both versions as an absolute",
+  "redline": []
+ }
+}

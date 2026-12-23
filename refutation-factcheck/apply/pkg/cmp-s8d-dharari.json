@@ -1,0 +1,116 @@
+{
+ "note": {
+  "id": "cmp-s8d-dharari",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "Children (dharari) become \"bystanders\"",
+  "en": [
+   "asked about bystanders and women being killed with idolaters"
+  ],
+  "ar": [
+   "سئل عن الذراري من المشركين"
+  ],
+  "body": "<p>The English removes the children from the hadith. The Arabic keeps the word of the report: Mohammed was asked about <span lang=ar dir=rtl>الذراري من المشركين يصابون هم والنساء</span>, \"the children of the polytheists who are struck along with their women\", and said <span lang=ar dir=rtl>هم منهم</span> (\"they are of them\"). <a class=\"bk\" href=\"https://shamela.ws/book/1687/2264\" target=\"_blank\" rel=\"noopener\">Lisan al-'Arab</a>: <span lang=ar dir=rtl>وذرية الرجل: ولده، والجمع الذراري والذريات</span> (\"a man's dhurriyya is his children; plural dharari\"). Al-Qamus: <span lang=ar dir=rtl>الذرية … لنسل الثقلين</span> (\"offspring\"). \"Bystanders\" is not a sense of the word in any of the dictionaries.</p><p>The legal glossaries agree. Al-Nasafī, on the verdict at Qurayẓa: <span lang=ar dir=rtl>وَسَبْيِ ذَرَارِيِّهِمْ جَمْعُ ذُرِّيَّةٍ وَهِيَ الْوِلْدَانُ وَقَدْ يَكُونُ لِلنِّسْوَانِ</span> ('and enslaving their <i>dharārī</i>, the plural of <i>dhurriyya</i>, which means the children and sometimes the women'), <a class=\"bk\" href=\"https://shamela.ws/book/6039/87\" target=\"_blank\" rel=\"noopener\"><i>Ṭilbat al-ṭalaba</i> p. 88</a>. Al-Nawawī notes that al-Qāḍī ʿIyāḍ preferred the reading <span lang=ar dir=rtl>عَنْ أَهْلِ الدَّارِ</span> ('about the people of the dwelling'); even on that reading those struck are the enemy's women and <i>dharārī</i>. Al-Nawawī files the hadith under <span lang=ar dir=rtl>بَاب جَوَازِ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ فِي الْبَيَاتِ مِنْ غَيْرِ تَعَمُّدٍ</span> ('chapter: it is permitted to kill women and children in a night raid without aiming at them') and glosses the answer <span lang=ar dir=rtl>هُمْ مِنْ آبَائِهِمْ أَيْ لَا بَأْسَ بِذَلِكَ</span> ('they are of their fathers, that is, there is no harm in it'), <a class=\"bk\" href=\"https://shamela.ws/book/1711/2617\" target=\"_blank\" rel=\"noopener\"><i>Sharḥ Muslim</i> 12/49</a>. 'Bystanders' hides that the hadith permits a night raid in which children will foreseeably be killed.</p>",
+  "sources": [
+   "Ibn Manzur, Lisan al-'Arab 4/304 (dh-r-r)",
+   "al-Fayruzabadi, al-Qamus al-Muhit 1/40",
+   "Muslim no. 1745 (letter fn. 29)",
+   "al-Nasafī, Ṭilbat al-ṭalaba p. 88 (shamela.ws/book/6039/87)",
+   "al-Nawawī, Sharḥ Ṣaḥīḥ Muslim 12/49 (shamela.ws/book/1711/2617)"
+  ],
+  "report": "Comparison T1 #14; Comparison T2 (الذراري)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic keeps سئل عن الذراري من المشركين ('the children of the polytheists').",
+  "verdict_line": "Wrong in the English only: the Arabic says «الذراري», children",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "bystanders",
+    "fix": "children"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "id": "C-246",
+   "approved_version": "C-246.r1",
+   "apply_text": "The Arabic of the letter keeps the word of the report: Mohammed was asked, in its paraphrase, about | Al-Qāḍī ʿIyāḍ held that most transmitters of Muslim read عَنْ أَهْلِ الدَّارِ ('about the people of the dwelling'), as al-Bukhārī has it, and called the reading الذراري a scribal error; al-Nawawī defends it; | ('they are of their fathers, that is, there is no harm in it'), and adds the condition والمراد إذا لم يتعمدوا من غير ضرورة ('what is meant is: when they do not aim at them without necessity'), which leaves aiming at them under necessity, Sharḥ Muslim 12/49. 'Bystanders' hides that the hadith permits a night raid in which children will foreseeably be killed. Ibn Ḥajar says they are not to be aimed at, but allows killing them when the fathers can only be reached بوطء الذرية ('by trampling the children'). The line 'then he forbade them on the day of Ḥunayn' is al-Zuhrī's own addition (Ibn Ḥajar: وهي مدرجة); Mālik and al-Awzāʿī forbid it in every case, against the majority (Fatḥ al-Bārī 6/147; see note 14). Add source: Fatḥ al-Bārī 6/147 (shamela.ws/book/1673/3341).",
+   "original_proposal": "**C-246** · severity 2 · application · note 119 (cmp-s8d-dharari)  \n*Items: I2668, I2676, I2679, I2680*\n\n- **Problem:** (1) The Arabic the note calls 'the word of the report' is the letter's paraphrase; Muslim 1745 reads «سئل ... عن الذراري من المشركين يبيتون فيصيبون من نسائهم وذراريهم» (https://shamela.ws/book/1727/4489). (2) 'ʿIyāḍ preferred' understates: on al-Nawawī's page ʿIyāḍ says «عن أهل الدار» is the reading of the majority of Muslim's transmitters and the correct one, and the الذراري reading «ليست بشيء بل هي تصحيف»; al-Nawawī answers «وليست باطلة ... بل لها وجه» (12/49, https://shamela.ws/book/1711/2617). (3) The al-Nawawī quote is cut before his condition: «والمراد إذا لم يتعمدوا من غير ضرورة وأما الحديث السابق في النهي عن قتل النساء والصبيان فالمراد به إذا تميزوا». Ibn Ḥajar: «وليس المراد إباحة قتلهم بطريق القصد إليهم» and al-Zuhrī's report of a later ban, «وكأن الزهري أشار بذلك إلى نسخ حديث الصعب، وقال مالك، والأوزاعي: لا يجوز قتل النساء والصبيان بحال» (Fatḥ 6/147, https://shamela.ws/book/1673/3341). The note uses al-Nawawī for more than he says.\n- **Now:** The Arabic keeps the word of the report: Mohammed was asked about | Al-Nawawī notes that al-Qāḍī ʿIyāḍ preferred the reading عَنْ أَهْلِ الدَّارِ ('about the people of the dwelling'); | ('they are of their fathers, that is, there is no harm in it'), Sharḥ Muslim 12/49. 'Bystanders' hides that the hadith permits a night raid in which children will foreseeably be killed.\n- **Proposed:** The Arabic of the letter keeps the word of the report: Mohammed was asked, in its paraphrase, about | Al-Qāḍī ʿIyāḍ held that most transmitters of Muslim read عَنْ أَهْلِ الدَّارِ ('about the people of the dwelling'), as al-Bukhārī has it, and called the reading الذراري a scribal error; al-Nawawī defends it; | ('they are of their fathers, that is, there is no harm in it'), and adds the condition والمراد إذا لم يتعمدوا من غير ضرورة ('what is meant is: when they do not aim at them without necessity'), Sharḥ Muslim 12/49. 'Bystanders' hides that the hadith permits a night raid in which children will foreseeably be killed, though not aimed at; on that last point al-Nawawī and Ibn Ḥajar agree with the letter. Al-Zuhrī reported that Mohammed later forbade killing women and children, which Ibn Ḥajar reads as a hint of abrogation, and Mālik and al-Awzāʿī did not allow it at all (Fatḥ al-Bārī 6/147). Add source: Fatḥ al-Bārī 6/147 (shamela.ws/book/1673/3341).",
+   "evidence": [
+    {
+     "text": "Sharḥ Muslim 12/49: «والمراد إذا لم يتعمدوا من غير ضرورة ... ونقل القاضي هذه عن رواية جمهور رواة صحيح مسلم ... بل هي تصحيف ... قلت وليست باطلة»",
+     "url": "https://shamela.ws/book/1711/2617"
+    },
+    {
+     "text": "Fatḥ 6/147: «ثم نهى عنهم يوم حنين، وهي مدرجة ... إذا لم يمكن الوصول إلى الآباء إلا بوطء الذرية ... وقال مالك، والأوزاعي: لا يجوز قتل النساء والصبيان بحال»",
+     "url": "https://shamela.ws/book/1673/3341"
+    },
+    {
+     "text": "Muslim 1745: «سئل ... عن الذراري من المشركين؟ يبيتون فيصيبون من نسائهم وذراريهم»",
+     "url": "https://shamela.ws/book/1727/4489"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0633",
+   "approved_version": "M-0633",
+   "apply_text": "Verdict holds: 'bystanders' has no basis in the lexicons (Lisān 4/304 https://shamela.ws/book/1687/2264; Qāmūs p. 40 https://shamela.ws/book/7283/16) and the children are in the hadith on any reading. Muslim's editor (after al-Nawawī) says الذراري here = النساء والصبيان (https://shamela.ws/book/1727/4489), so 'women and children' is the exact sense.",
+   "original_proposal": "**M-0633** (I2664, verdict): Verdict holds: 'bystanders' has no basis in the lexicons (Lisān 4/304 https://shamela.ws/book/1687/2264; Qāmūs p. 40 https://shamela.ws/book/7283/16) and the children are in the hadith on any reading. Muslim's editor (after al-Nawawī) says الذراري here = النساء والصبيان (https://shamela.ws/book/1727/4489), so 'women and children' is the exact sense.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0634",
+   "approved_version": "M-0634",
+   "apply_text": "هم منهم 'they are of them' is accurate word for word. Ibn Ḥajar (Fatḥ 6/147 https://shamela.ws/book/1673/3341) and the Muslim editor gloss it 'in ruling, in that situation' (أي في الحكم تلك الحالة), not permission to target them. Keep 'they are of them'; a gloss helps.",
+   "original_proposal": "**M-0634** (I2669, translation): هم منهم 'they are of them' is accurate word for word. Ibn Ḥajar (Fatḥ 6/147 https://shamela.ws/book/1673/3341) and the Muslim editor gloss it 'in ruling, in that situation' (أي في الحكم تلك الحالة), not permission to target them. Keep 'they are of them'; a gloss helps.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0635",
+   "approved_version": "M-0635",
+   "apply_text": "Qāmūs entry is under ذرأ (hamza), p. 40 (https://shamela.ws/book/7283/16), not ذرر; link printed is the Lisān page. 'offspring' is a fair gloss of لنسل الثقلين ('the progeny of humans and jinn').",
+   "original_proposal": "**M-0635** (I2671, lexicon): Qāmūs entry is under ذرأ (hamza), p. 40 (https://shamela.ws/book/7283/16), not ذرر; link printed is the Lisān page. 'offspring' is a fair gloss of لنسل الثقلين ('the progeny of humans and jinn').",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0636",
+   "approved_version": "M-0636.r1",
+   "apply_text": "A Ḥanafī legal glossary agrees. Al-Nasafī, on the verdict at Qurayẓa: «...» (Ṭilbat al-ṭalaba p. 88).",
+   "original_proposal": "**M-0636** (I2673, other): 'The legal glossaries agree' rests on one glossary (al-Nasafī). Fine in substance.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0637",
+   "approved_version": "M-0637",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0637** (I2681, link): No link.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0638",
+   "approved_version": "M-0638",
+   "apply_text": "No link; single-volume Risāla edition, entry ذرأ.",
+   "original_proposal": "**M-0638** (I2682, link): No link; single-volume Risāla edition, entry ذرأ.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0639",
+   "approved_version": "M-0639",
+   "apply_text": "No link; add al-Bukhārī parallel.",
+   "original_proposal": "**M-0639** (I2683, link): No link; add al-Bukhārī parallel.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

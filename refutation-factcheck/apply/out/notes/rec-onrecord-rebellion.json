@@ -1,0 +1,30 @@
+{
+ "note": {
+  "id": "rec-onrecord-rebellion",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "s21",
+  "title": "Rebellion: no admission and no prayer test in the Saudi rulings",
+  "en": [
+   "disbelief that he himself admits to openly",
+   "or by his prohibiting the establishment of prayers"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة",
+   "أو بمنعه إقامة الصلاة"
+  ],
+  "body": "<p><b>Partly contradicted. The Saudi rulings agree that only clear unbelief permits rising, but they do not require the ruler's own admission, and one of them holds that prayer does not save from unbelief a man who prefers man-made law.</b></p><p><b>ʿAbd al-ʿAzīz Ibn Bāz (d. 1999), Grand Mufti of Saudi Arabia 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee</b>, <a class=\"bk\" href=\"https://shamela.ws/book/21537/3770\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ fatāwā</i> 8/203 to 204</a>: rising is allowed <span lang=ar dir=rtl>إذا رأى المسلمون كفرا بواحا عندهم من الله فيه برهان</span> (\"if the Muslims see clear unbelief for which they have proof from God\"), and a group <span lang=ar dir=rtl>عندها قدرة تزيله بها</span> (\"that has the power to remove him\") may do so if no greater harm follows. Proof from God, not the ruler's confession, is the test.</p><p><b>The Permanent Committee</b>, fatwa 10684, signed by Ibn Ghudayyān, ʿAfīfī and Ibn Bāz, <a class=\"bk\" href=\"https://shamela.ws/book/8381/1145\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā al-Lajna al-Dāʾima</i> 2/69 to 70</a>: <span lang=ar dir=rtl>ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى</span> (\"whoever prefers ruling by man-made laws to ruling by what God revealed\"), and, in the same list, whoever mocks the Qurʾān or the Sunna ... <span lang=ar dir=rtl>فهذا كافر وإن نطق بالشهادتين وصلى وصام</span> (\"is an unbeliever, even if he pronounced the two testimonies, prayed and fasted\"). The ruling is general. It covers a ruler who prefers man-made law. Such a ruler does not implement the Sharia, so on the letter's wording ('forbidden to rebel against a leader even if he does not implement the Shari'ah or a portion of it') he is not to be rebelled against; the committee calls him a kāfir. It says nothing about rising against him, so on this point it bears only indirectly.</p><p>Ibn Ḥajar (d. 852/1449), <a class=\"bk\" href=\"https://shamela.ws/book/1673/7554\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-Bārī</i> 13/123</a>: the ruler <span lang=ar dir=rtl>ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك</span> (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\"), and he goes on: <span lang=ar dir=rtl>فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض</span> (\"whoever is able has the reward, whoever compromises bears the sin, and whoever is unable must emigrate from that land\"). The words are his own summary (<span lang=ar dir=rtl>وملخصه</span>) of his discussion in Kitāb al-Fitan. Al-Qāḍī ʿIyāḍ's report of the same duty is quoted in the note on the admission condition.</p>",
+  "sources": [
+   "Ibn Bāz, Majmūʿ fatāwā <a href=\"https://shamela.ws/book/21537/3770\">8/203</a>, <a href=\"https://shamela.ws/book/21537/3771\">8/204</a>",
+   "Permanent Committee, fatwa 10684, Fatāwā al-Lajna al-Dāʾima, first collection <a href=\"https://shamela.ws/book/8381/1144\">2/69</a>, <a href=\"https://shamela.ws/book/8381/1145\">2/70</a>",
+   "<a href=\"https://shamela.ws/book/1673/7554\">Ibn Ḥajar, Fatḥ al-Bārī 13/123</a>"
+  ],
+  "report": "Refusals report §4a nos. 1, 2 and §4b no. 5 (point 21); §4b no. 4 (ʿIyāḍ) already in aud-f5-kufr-bawah; quotes re-read on the pages Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Partly contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic sets the same two tests (أي بكفر اعترف هو به صراحة; أو بمنعه إقامة الصلاة) as the English."
+ }
+}

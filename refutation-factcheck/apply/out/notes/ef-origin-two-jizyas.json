@@ -1,0 +1,32 @@
+{
+ "note": {
+  "id": "ef-origin-two-jizyas",
+  "cat": "origin",
+  "severity": 2,
+  "section": "s10",
+  "title": "'Two kinds of jizya': not in any definition read",
+  "en": [
+   "there are two types of jizyah in Shari’ah",
+   "through a covenant and without harshness"
+  ],
+  "ar": [
+   "أما بالنسبة للجزية فهي نوعان في الشريعة",
+   "فتؤخذ منه بعهد من دون قسوة"
+  ],
+  "body": "<p><b>Splitting jizya by whether the payer attacked first is not found in the fiqh definitions read. Part of the letter's picture is real; the split is its own.</b></p><p><b>What is real.</b> The Ḥanafīs and Mālikīs define jizya as one levy, whether it arises from conquest or from a treaty made by consent, as the modern Kuwaiti <i>al-Mawsūʿa al-fiqhiyya</i> summarises them: <span lang=ar dir=rtl>سَوَاءٌ أَكَانَ مُوجِبُهَا الْقَهْرَ ... أَوْ عَقْدَ الذِّمَّةِ الَّذِي يَنْشَأُ بِالتَّرَاضِي</span> (<a class=\"bk\" href=\"https://shamela.ws/book/11430/9047\" target=\"_blank\" rel=\"noopener\"><i>al-Mawsūʿa al-fiqhiyya</i> 15/150</a>). And al-Shāfiʿī reports that <i>ṣaghār</i> can be read as legal submission: <span lang=ar dir=rtl>الصَّغَارُ أَنْ يَجْرِيَ عَلَيْهِمْ حُكْمُ الْإِسْلَامِ</span> ('ṣaghār is that the rule of Islam is applied to them'), <a class=\"bk\" href=\"https://shamela.ws/book/1655/1042\" target=\"_blank\" rel=\"noopener\"><i>al-Umm</i> 4/186</a>.</p><p><b>What is not.</b> Al-Shāfiʿī applies that reading to every payer, and on the same page requires the jizya be paid <span lang=ar dir=rtl>صَاغِرًا</span> ('humbled'). The Ḥanbalī definition puts <i>ṣaghār</i> into every jizya and names what it replaces: <span lang=ar dir=rtl>مَالٌ يُؤْخَذُ مِنْهُمْ عَلَى وَجْهِ الصَّغَارِ كُل عَامٍ بَدَلاً عَنْ قَتْلِهِمْ وَإِقَامَتِهِمْ بِدَارِنَا</span> ('money taken from them by way of ṣaghār every year, in place of killing them and for their residence in our land'), as the compilers of the <i>Mawsūʿa</i> (modern) give it from the Ḥanbalī sources, <a class=\"bk\" href=\"https://shamela.ws/book/11430/9047\" target=\"_blank\" rel=\"noopener\">15/150</a>. The Shāfiʿī al-Ḥiṣnī defines it without naming <i>ṣaghār</i>, as <span lang=ar dir=rtl>المال المأخوذ بالتراضي</span> ('money taken by consent') for residence, for sparing their lives, or for our not fighting them (same page). The Shāfiʿīs place the <i>ṣaghār</i> in the payment itself and in Islamic rule over the payer (al-Shāfiʿī's opinion: <span lang=ar dir=rtl>أي يجري عليهم حكم المسلمين</span>, 'that is, the rule of the Muslims is applied to them', <a class=\"bk\" href=\"https://shamela.ws/book/1687/2419\" target=\"_blank\" rel=\"noopener\"><i>Lisān al-ʿArab</i> 4/459</a>), but ʿUmar's sealing of the payers' necks shows a visible humiliation: <span lang=ar dir=rtl>وكان عمر يختم أهل الجزية في أعناقهم</span> ('ʿUmar used to seal the jizya payers on their necks'), <a class=\"bk\" href=\"https://shamela.ws/book/333/39978\" target=\"_blank\" rel=\"noopener\">Ibn Abī Shayba 34822</a> (editor: <i>ṣaḥīḥ</i>; see the note on 9:29). None of the definitions ties the jizya to who attacked first, and no definition read calls it 'instead of zakat'. The other proof, al-Ṭabarī's comment, was moved from 5:13 (see the note on fn. 41).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/11430/9047\">al-Mawsūʿa al-fiqhiyya al-Kuwaytiyya (modern) 15/150</a>",
+   "<a href=\"https://shamela.ws/book/1655/1042\">al-Shāfiʿī, al-Umm 4/186</a>",
+   "<a href=\"https://shamela.ws/book/1687/2419\">Ibn Manẓūr, Lisān al-ʿArab 4/459</a>",
+   "<a href=\"https://shamela.ws/book/333/39978\">Ibn Abī Shayba, al-Muṣannaf (al-Shathrī ed.) 18/234, no. 34822</a>"
+  ],
+  "report": "Audit Part E, Claim 7(c); Part F §3 (jizya), Charge 2",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "Wrong in both versions: a split no definition makes",
+  "basis": "Arabic «فهي نوعان في الشريعة ... من دون قسوة» and the English 'two types ... without harshness' state the same division.",
+  "redline": []
+ }
+}

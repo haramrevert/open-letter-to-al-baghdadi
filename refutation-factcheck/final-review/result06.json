@@ -1,0 +1,293 @@
+{
+ "slice": 6,
+ "notes_checked": 20,
+ "quotes_checked": 185,
+ "links_checked": 135,
+ "findings": [
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "attribution",
+   "severity": "error",
+   "problem": "The words 'void from their root' are not al-Ẓawāhirī's own. On pp. 38-39 al-Ẓawāhirī is quoting Yūsuf al-ʿUyayrī (introduced on p. 38 as 'al-shaykh al-shahīd Yūsuf al-ʿUyayrī'), from al-ʿUyayrī's lesson series 'al-ʿIrāq wa-ghazw al-ṣalīb: durūs wa-taʾammulāt' (Ṣawt al-Jihād no. 4, Ramadan 1424). The quotation runs from p. 38 to p. 39 and closes there, followed by «وقال أيضاً».",
+   "evidence": [
+    {
+     "text": "الشيخ الشهيد -كما نحسبه- يوسف العييري رحمه الله ... بعنوان (العراق وغزو الصليب- دروس وتأملات). قال فيها: ... (p. 38)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n37/mode/1up"
+    },
+    {
+     "text": "كما أن المعاهدات التي تحتوي على ناقض من نواقض الإسلام ... هي معاهدات باطلة من أصلها ... فكيف إذا اجتمعت كلها\" . وقال أيضاً (p. 39)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n38/mode/1up"
+    }
+   ],
+   "old": "Al-Ẓawāhirī himself: treaties that let bases be used to strike Muslims are",
+   "new": "Yūsuf al-ʿUyayrī (Saudi, killed 2003), as al-Ẓawāhirī quotes him from <i>al-ʿIrāq wa-ghazw al-ṣalīb</i>: treaties that let bases be used to strike Muslims are"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "Al-Fahd's exception is softened. He does not limit it to 'the leaders of unbelief'. He applies it to the Americans as a whole: they are 'the heads of unbelief in this age' and 'a whole people, each part completing the other', since the government cannot act without the people, so the people as a whole is the legal person likened to Kaʿb. Also, the second half of the quotation («يجوز الاحتيال عليهم ولو بإعطائهم الأمان») is on p. 111, not p. 110.",
+   "evidence": [
+    {
+     "text": "فهي صحيحة، بناء على أن الأمريكان رؤوس الكفر في هذا الزمان، وممن آذى الله ورسوله أعظم الأذى، فهم شعب كامل يكمل بعضه بعضا؛ لأنه لا وزن للرئيس ولا للبنتاجون ولا للجيش بدون الشعب ... تبين لك أنهم كشخصية اعتبارية أشبهت من هذا الوجه كعب بن الأشرف (p. 110)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n109/mode/1up"
+    },
+    {
+     "text": "والمقصود هنا؛ أن هناك قسماً من المحاربين - ممن هم على شاكلة كعب بن الأشرف - يجوز الاحتيال عليهم ولو بإعطائهم الأمان (p. 111)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n110/mode/1up"
+    }
+   ],
+   "old": "with an exception for the leaders of unbelief, treated as a single legal person like Kaʿb b. al-Ashraf:",
+   "new": "with an exception for the Americans as a whole, whom he calls 'the heads of unbelief in this age' and <span lang=ar dir=rtl>شعب كامل يكمل بعضه بعضا</span> ('a whole people, each part completing the other'), treated as a single legal person like Kaʿb b. al-Ashraf:"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The link and page for al-Fahd's visa fatwa give p. 110 only; the second part of the quote is on p. 111.",
+   "evidence": [
+    {
+     "text": "يجوز الاحتيال عليهم ولو بإعطائهم الأمان (p. 111)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n110/mode/1up"
+    }
+   ],
+   "old": "page/n109/mode/1up\" target=\"_blank\" rel=\"noopener\">al-Ẓawāhirī, <i>al-Tabriʾa</i> (2008) p. 110</a>",
+   "new": "page/n109/mode/1up\" target=\"_blank\" rel=\"noopener\">al-Ẓawāhirī, <i>al-Tabriʾa</i> (2008) pp. 110-111</a>"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Al-Fahd's 'As for the covenant: no, by God ...' is on printed p. 150 (archive leaf n149), not p. 149. Page 149 only has the question that names al-Tibyān.",
+   "evidence": [
+    {
+     "text": "أما العهد: فلا والله، ليس بيننا وبينهم عهد، بل هم حربيون أينما حلوا وأقاموا ... بل بالمئات (p. 150)",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n149/mode/1up"
+    }
+   ],
+   "old": "page/n148/mode/1up\" target=\"_blank\" rel=\"noopener\">al-Ẓawāhirī, <i>al-Tabriʾa</i> (2008) p. 149</a>",
+   "new": "page/n149/mode/1up\" target=\"_blank\" rel=\"noopener\">al-Ẓawāhirī, <i>al-Tabriʾa</i> (2008) pp. 149-150</a>"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "Ibn al-Mundhir's chapter deals with Muslim captives or safe-conduct holders fighting alongside the enemy against another, non-Muslim enemy (عدوا غيرهم), not against Muslims. The same page records dissent the note hides. Al-Awzāʿī allows it if they are promised release. Al-Shāfiʿī reports 'they fight' and that al-Zubayr fought for polytheists against polytheists in Abyssinia. Aḥmad allows it on a promise of release. The step to 'may not fight Muslims who invade it' only works a fortiori.",
+   "evidence": [
+    {
+     "text": "[الأسارى من المسلمين يقاتلون مع العدو عدوا غيرهم] ... ورخص الأوزاعي لهم في قتالهم مع المشركين إذا شرطوا لهم إن فتح لهم أن يخلوا سبيلهم ... وكان الشافعي يقول: قد قيل: يقاتلونهم، وقيل: قد قاتل الزبير وأصحاب له ببلاد الحبشة مشركين عن مشركين ... وقال أحمد بن حنبل: إن قال لهم: أخلي عنكم، فلا بأس",
+     "url": "https://shamela.ws/book/1568/2811"
+    }
+   ],
+   "old": "Ibn al-Mundhir reports the Ḥanafīs: not alongside them unless they fear for their own lives, because the enemy's law prevails over them; Mālik forbids it too,",
+   "new": "Ibn al-Mundhir, on Muslim captives and safe-conduct holders fighting alongside the enemy against another, non-Muslim enemy, reports the Ḥanafīs: not alongside them unless they fear for their own lives, because the enemy's law prevails over them; Mālik forbids it too, while al-Awzāʿī and Aḥmad allow it if they are promised release and al-Shāfiʿī reports that al-Zubayr fought for polytheists against polytheists in Abyssinia,"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Yusrī's list of names after al-Dajawī (Ibn Bādīs, the Algerian association, the Committee, Ibn ʿUthaymīn, Ṭanṭāwī, al-Būṭī) is on 2/1100, not 2/1099. Page 1099 ends at «والشيخ يوسف».",
+   "evidence": [
+    {
+     "text": "الدجوي، والشيخ عبد اللطيف بن عبد الرحمن، والعلامة عبد الحميد بن باديس ... واللجنة الدائمة ... والشيخ ابن عثيمين ... والدكتور محمد سيد طنطاوي شيخ الأزهر، والدكتور البوطي (2/1100)",
+     "url": "https://shamela.ws/book/17800/1089"
+    }
+   ],
+   "old": "Ṭanṭāwī and al-Būṭī, <a class=\"bk\" href=\"https://shamela.ws/book/17800/1088\" target=\"_blank\" rel=\"noopener\"><i>Fiqh al-nawāzil</i> 2/1099</a>",
+   "new": "Ṭanṭāwī and al-Būṭī, <a class=\"bk\" href=\"https://shamela.ws/book/17800/1088\" target=\"_blank\" rel=\"noopener\"><i>Fiqh al-nawāzil</i> 2/1099</a>-<a class=\"bk\" href=\"https://shamela.ws/book/17800/1089\" target=\"_blank\" rel=\"noopener\">1100</a>"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The permissive view (al-Qaraḍāwī, al-Zuḥaylī, al-Nayfar, Mawlawī) is on 2/1100, not 2/1099.",
+   "evidence": [
+    {
+     "text": "القول الثاني: قول بعض فقهاء العصر، وهو الجواز، وممن قال به: الدكتور يوسف القرضاوي، والدكتور وهبة الزحيلي، والشيخ الشاذلي النيفر، والشيخ فيصل مولوي ... بشرط المحافظة على الدين (2/1100)",
+     "url": "https://shamela.ws/book/17800/1089"
+    }
+   ],
+   "old": "Yusrī allows it in pressing need (<a class=\"bk\" href=\"https://shamela.ws/book/17800/1088\" target=\"_blank\" rel=\"noopener\">2/1099</a>",
+   "new": "Yusrī allows it in pressing need (<a class=\"bk\" href=\"https://shamela.ws/book/17800/1089\" target=\"_blank\" rel=\"noopener\">2/1100</a>"
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The islamweb fatwa adds, right after allowing tawriya in dire necessity, that a Muslim does not become a disbeliever by merely repeating the oath while his heart is at rest in faith. The note leaves this out, and it sits against the note's own point (5) that loyalty in words counts whatever the heart holds.",
+   "evidence": [
+    {
+     "text": "However, the Muslim does not become a disbeliever by merely repeating these words which contain allegiance to the people of Kufr, as long as his heart remains at rest with faith.",
+     "url": "https://www.islamweb.net/en/fatwa/202420"
+    }
+   ],
+   "old": "only in dire necessity may it be said with mental reservation, inwardly meaning allegiance to the Muslims there (",
+   "new": "only in dire necessity may it be said with mental reservation, inwardly meaning allegiance to the Muslims there, and one who repeats it with his heart at rest in faith does not thereby become a disbeliever ("
+  },
+  {
+   "note": "rd-q4-66-hypocrites",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The title of al-Maqdisī's article as al-Ẓawāhirī prints it is «السجن جنات ونار» (jannāt, plural), not 'jannat'.",
+   "evidence": [
+    {
+     "text": "مقالا بعنوان السجن جنات ونار عن تراجعات الشيخين الفهد والخضير",
+     "url": "https://archive.org/details/doctor25250_gmail_20170317_2121/page/n44/mode/1up"
+    }
+   ],
+   "old": "'al-Sijn jannat wa-nār'",
+   "new": "'al-Sijn jannāt wa-nār'"
+  },
+  {
+   "note": "rd-heads-displayed",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "The editor the note cites for 'graded weak' sets against the Ibn Isḥāq report a version through al-Ṭabarānī (no. 8468) that al-Haythamī rates as men of the Ṣaḥīḥ apart from one trustworthy narrator. In it Ibn Masʿūd strikes Abū Jahl's neck and reports it, and Mohammed goes to see the body himself, with no head carried. Leaving this out makes the head report look more solid than the editor's own note does.",
+   "evidence": [
+    {
+     "text": "(٢) إسناده ضعيف ولكن أخرج الطبراني (ح / ٨٤٦٨) عن عبد الله بن مسعود ... ثم كشفت المغفر عن رأسه فضربت عنقه، ثم أتيت النبي فأخبرته ... فانطلقت معه فرأيته فلما وقف عليه قال: هذا فرعون هذه الأمة. وقال الهيثمي: رواه الطبراني ورجاله رجال الصحيح غير محمد بن وهب بن أبي كريمة وهو ثقة",
+     "url": "https://shamela.ws/book/145435/503"
+    }
+   ],
+   "old": "<i>Ṣaḥīḥ wa-ḍaʿīf Taʾrīkh al-Ṭabarī</i> 2/108</a>, modern).",
+   "new": "<i>Ṣaḥīḥ wa-ḍaʿīf Taʾrīkh al-Ṭabarī</i> 2/108</a>, modern). The same editor sets against it al-Ṭabarānī's version (no. 8468; al-Haythamī: its men are those of the Ṣaḥīḥ apart from Muḥammad b. Wahb, who is trustworthy), in which Ibn Masʿūd strikes Abū Jahl's neck and tells Mohammed, who goes with him to see the body: no head is carried (<a class=\"bk\" href=\"https://shamela.ws/book/145435/503\" target=\"_blank\" rel=\"noopener\">2/108-109</a>)."
+  },
+  {
+   "note": "rd-hudud-doubts",
+   "type": "ijma",
+   "severity": "overclaim",
+   "problem": "'Accepted across the schools' hides a recorded dissent. The Ẓāhirīs reject the maxim outright, and the Kuwaiti Mawsūʿa's 'the jurists agree', on the page the note cites, is an ijmāʿ claim. Ibn Ḥazm adds that the wording «ادرءوا الحدود بالشبهات» is not soundly reported from any Companion or Successor and that the Companion reports he knows are mursal.",
+   "evidence": [
+    {
+     "text": "وذهب أصحابنا إلى أن الحدود لا يحل أن تدرأ بشبهة، ولا أن تقام بشبهة وإنما هو الحق لله تعالى ولا مزيد (al-Muḥallā 12/57)",
+     "url": "https://shamela.ws/book/767/4968"
+    },
+    {
+     "text": "فحصل مما ذكرنا أن اللفظ الذي تعلقوا به لا نعلمه روي عن أحد أصلا، وهو \" ادرءوا الحدود بالشبهات \" لا عن صاحب، ولا عن تابع إلا الرواية الساقطة ... (12/59)",
+     "url": "https://shamela.ws/book/767/4970"
+    },
+    {
+     "text": "١٣ - أجمع الفقهاء على أن الحدود تدرأ بالشبهات (Mawsūʿa 17/134)",
+     "url": "https://shamela.ws/book/11430/10250"
+    }
+   ],
+   "old": "The maxim is accepted across the schools, but its form",
+   "new": "The four Sunni schools accept the maxim (the modern Kuwaiti <i>Mawsūʿa</i> claims consensus, <span lang=ar dir=rtl>أجمع الفقهاء على أن الحدود تدرأ بالشبهات</span>, 17/134), but the Ẓāhirīs reject it: <span lang=ar dir=rtl>وذهب أصحابنا إلى أن الحدود لا يحل أن تدرأ بشبهة، ولا أن تقام بشبهة</span> ('our school holds that it is not lawful to avert the ḥudūd by a doubt, nor to carry them out on a doubt'), Ibn Ḥazm, <a class=\"bk\" href=\"https://shamela.ws/book/767/4968\" target=\"_blank\" rel=\"noopener\"><i>al-Muḥallā</i> 12/57</a>, who finds the wording reported soundly from no Companion or Successor (<a class=\"bk\" href=\"https://shamela.ws/book/767/4970\" target=\"_blank\" rel=\"noopener\">12/59</a>). Its form"
+  },
+  {
+   "note": "rd-forced-marriage",
+   "type": "quote",
+   "severity": "overclaim",
+   "problem": "On the same Mughnī page Ibn Qudāma gives the opposing side a second proof the note leaves out, and it is the athar most directly on point. A virgin married off by her father against her will was given the choice by Mohammed (Ibn ʿAbbās, in Abū Dāwūd and Ibn Mājah). Under the page's rule that only scripture or athar counts as counter-evidence, it belongs here. Its grade was not checked here.",
+   "evidence": [
+    {
+     "text": "وروى أبو داود، وابن ماجه، عن ابن عباس، «أن جارية بكرا، أتت النبي - صلى الله عليه وسلم - فذكرت أن أباها زوجها وهي كارهة، فخيرها النبي - صلى الله عليه وسلم -.»",
+     "url": "https://shamela.ws/book/8463/2850"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/1681/7653\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 5136</a>, Muslim no. 1419.",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/1681/7653\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 5136</a>, Muslim no. 1419. Ibn Qudāma also gives them Ibn ʿAbbās's report in Abū Dāwūd and Ibn Mājah: <span lang=ar dir=rtl>أن جارية بكرا، أتت النبي صلى الله عليه وسلم فذكرت أن أباها زوجها وهي كارهة، فخيرها النبي صلى الله عليه وسلم</span> ('a virgin girl came to the Prophet and said her father had married her off against her will, and the Prophet gave her the choice'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/2850\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 7/40</a> (grade not checked)."
+  },
+  {
+   "note": "rd-forced-marriage",
+   "type": "logic",
+   "severity": "minor",
+   "problem": "'The Qurʾān itself orders women to stay at home' states as the Qurʾān's command what the note then admits is addressed to Mohammed's wives and extended to all women only by al-Qurṭubī's reading.",
+   "evidence": [
+    {
+     "text": "معنى هذه الآية الأمر بلزوم البيت، وإن كان الخطاب لنساء النبي صلى الله عليه وسلم فقد دخل غيرهن فيه بالمعنى",
+     "url": "https://shamela.ws/book/20855/5358"
+    }
+   ],
+   "old": "But the Qurʾān itself orders women to stay at home:",
+   "new": "But the Qurʾān orders Mohammed's wives to stay at home:"
+  },
+  {
+   "note": "rd-s21-refs-accurate",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Ibn Baṭṭāl's consensus sentence is cut before its exception. Ibn Ḥajar's text goes on: they made no exception except when open unbelief comes from the ruler, in which case he must be fought. The exception bears on the letter's dispute.",
+   "evidence": [
+    {
+     "text": "وقد أجمع الفقهاء على وجوب طاعة السلطان المتغلب والجهاد معه وأن طاعته خير من الخروج عليه لما في ذلك من حقن الدماء وتسكين الدهماء ... ولم يستثنوا من ذلك إلا إذا وقع من السلطان الكفر الصريح فلا تجوز طاعته في ذلك بل تجب مجاهدته لمن قدر عليها",
+     "url": "https://shamela.ws/book/1673/7438"
+    }
+   ],
+   "old": "('the jurists agree that obeying the ruler who has seized power, and fighting jihad under him, is obligatory'), ",
+   "new": "('the jurists agree that obeying the ruler who has seized power, and fighting jihad under him, is obligatory'), with one exception, <span lang=ar dir=rtl>ولم يستثنوا من ذلك إلا إذا وقع من السلطان الكفر الصريح</span> ('they made no exception except when open unbelief comes from the ruler'), "
+  },
+  {
+   "note": "rd-medina-emigrants",
+   "type": "consistency",
+   "severity": "minor",
+   "problem": "By the owner's ruling, waṭan is first one's birthplace and can mean where one lived. The note gives only 'the dwelling where you reside' and cuts Ibn Manẓūr's sentence, which goes on «وهو موطن الإنسان ومحله».",
+   "evidence": [
+    {
+     "text": "وطن: الوطن: المنزل تقيم به، وهو موطن الإنسان ومحله",
+     "url": "https://shamela.ws/book/1687/7012"
+    }
+   ],
+   "old": "In classical Arabic <i>waṭan</i> is <span lang=ar dir=rtl>المنزل تقيم به</span> ('the dwelling where you reside')",
+   "new": "In classical Arabic <i>waṭan</i> is one's home town, first the birthplace and also where one lives: <span lang=ar dir=rtl>المنزل تقيم به، وهو موطن الإنسان ومحله</span> ('the dwelling where you reside; it is a man's home and abode')"
+  },
+  {
+   "note": "rd-women-rib",
+   "type": "link",
+   "severity": "minor",
+   "problem": "'Al-Bukhārī no. 5186' links to the al-Bughā edition page, which numbers the hadith 4890. The sources line gives this, the body does not.",
+   "evidence": [
+    {
+     "text": "٤٨٩٠ - حدثنا إسحاق بن نصر ... واستوصوا بالنساء خيرا",
+     "url": "https://shamela.ws/book/735/7837"
+    }
+   ],
+   "old": "rel=\"noopener\">Al-Bukhārī no. 5186</a>",
+   "new": "rel=\"noopener\">Al-Bukhārī no. 5186</a> (al-Bughā 4890)"
+  },
+  {
+   "note": "rd-first-word-read",
+   "type": "link",
+   "severity": "minor",
+   "problem": "'Al-Bukhārī no. 4922' links to the al-Bughā edition page, which numbers the hadith 4638.",
+   "evidence": [
+    {
+     "text": "٤٦٣٨ - حدثنا يحيى: حدثنا وكيع ... سألت أبا سلمة بن عبد الرحمن، عن أول ما نزل من القرآن",
+     "url": "https://shamela.ws/book/735/7393"
+    }
+   ],
+   "old": "rel=\"noopener\">Al-Bukhārī no. 4922</a>",
+   "new": "rel=\"noopener\">Al-Bukhārī no. 4922</a> (al-Bughā 4638)"
+  },
+  {
+   "note": "rd-muslim-976-mother",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The sources line labels the first version of Muslim 976 '(107)'. On the linked page it is numbered 105: «١٠٥ - (٩٧٦)». This is in the sources field, not the body.",
+   "evidence": [
+    {
+     "text": "١٠٥ - (٩٧٦) حدثنا يحيى بن أيوب ... استأذنت ربي أن أستغفر لأمي فلم يأذن لي",
+     "url": "https://shamela.ws/book/1727/2190"
+    }
+   ],
+   "old": "",
+   "new": ""
+  },
+  {
+   "note": "rd-caliphate-obligatory",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The al-Jurjānī definition «الإجماع ... اتفاق المجتهدين» has no page link, against the rule that every book quote links to its page. I could not find al-Taʿrīfāt in the Shamela search to supply one, so the quote is unchecked.",
+   "evidence": [],
+   "old": "",
+   "new": ""
+  }
+ ],
+ "unchecked": [
+  "rd-century-claim: kas.de, voanews.com, dawn.com, im.nrw and en.wikipedia.org are all blocked by the session's network policy (HTTP 403). The Kaplan/Kalifatsstaat facts and the Sharifian caliphate date were not verified against the linked pages.",
+  "rd-caliphate-obligatory: al-Jurjānī, al-Taʿrīfāt quote (no link given; book not found via Shamela search).",
+  "rd-hudud-doubts: whether the second «قال» before «وأصح ما فيه حديث سفيان» is al-Bukhārī (as the note says) or al-Bayhaqī is ambiguous in Nayl 13/270 and al-Talkhīṣ 4/161; not resolved.",
+  "rd-forced-marriage: grade of the Ibn ʿAbbās 'he gave her the choice' report not checked.",
+  "rd-q4-66-hypocrites: Ibn Taymiyya, al-Ṣārim al-maslūl 2/179 is unlinked; checked only as quoted inside al-Tabriʾa p. 111.",
+  "Qurʾān 16:126, 2:194 and 33:33 were checked against al-Qurṭubī search snippets and pages (14/178), not against a full verse page for 16:126 and 2:194."
+ ]
+}

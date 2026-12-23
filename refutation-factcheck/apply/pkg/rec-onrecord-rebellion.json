@@ -1,0 +1,69 @@
+{
+ "note": {
+  "id": "rec-onrecord-rebellion",
+  "cat": "onrecord",
+  "severity": 2,
+  "section": "s21",
+  "title": "Rebellion: no admission and no prayer test in the Saudi rulings",
+  "en": [
+   "disbelief that he himself admits to openly",
+   "or by his prohibiting the establishment of prayers"
+  ],
+  "ar": [
+   "أي بكفر اعترف هو به صراحة",
+   "أو بمنعه إقامة الصلاة"
+  ],
+  "body": "<p><b>Partly contradicted. The Saudi rulings agree that only clear unbelief permits rising, but they neither require the ruler's own admission nor let his prayer shield him.</b></p><p><b>ʿAbd al-ʿAzīz Ibn Bāz (d. 1999), Grand Mufti of Saudi Arabia 1993 to 1999 and head of its Council of Senior Scholars and Permanent Committee</b>, <a class=\"bk\" href=\"https://shamela.ws/book/21537/3770\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ fatāwā</i> 8/203 to 204</a>: rising is allowed <span lang=ar dir=rtl>إذا رأى المسلمون كفرا بواحا عندهم من الله فيه برهان</span> (\"if the Muslims see clear unbelief for which they have proof from God\"), and a group <span lang=ar dir=rtl>عندها قدرة تزيله بها</span> (\"that has the power to remove him\") may do so if no greater harm follows. Proof from God, not the ruler's confession, is the test.</p><p><b>The Permanent Committee</b>, fatwa 10684, signed by Ibn Ghudayyān, ʿAfīfī and Ibn Bāz, <a class=\"bk\" href=\"https://shamela.ws/book/8381/1145\" target=\"_blank\" rel=\"noopener\"><i>Fatāwā al-Lajna al-Dāʾima</i> 2/69 to 70</a>: <span lang=ar dir=rtl>ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى</span> (\"whoever prefers ruling by man-made laws to ruling by what God revealed\") <span lang=ar dir=rtl>فهذا كافر وإن نطق بالشهادتين وصلى وصام</span> (\"is an unbeliever, even if he pronounced the two testimonies, prayed and fasted\"). The ruling is general. It covers a ruler who prefers man-made law, whom the letter counts a mere evildoer unless he bars the Sharia entirely. It says nothing about rising against him, so on this point it bears only indirectly.</p><p>Ibn Ḥajar (d. 852/1449), <a class=\"bk\" href=\"https://shamela.ws/book/1673/7554\" target=\"_blank\" rel=\"noopener\"><i>Fatḥ al-Bārī</i> 13/123</a>: the ruler <span lang=ar dir=rtl>ينعزل بالكفر إجماعا فيجب على كل مسلم القيام في ذلك</span> (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\"). Al-Qāḍī ʿIyāḍ's report of the same duty is quoted in the note on the admission condition.</p>",
+  "sources": [
+   "Ibn Bāz, Majmūʿ fatāwā 8/203–204 (https://shamela.ws/book/21537/3770; https://shamela.ws/book/21537/3771)",
+   "Permanent Committee, fatwa 10684, Fatāwā al-Lajna al-Dāʾima, first collection 2/69–70 (https://shamela.ws/book/8381/1144; https://shamela.ws/book/8381/1145)",
+   "Ibn Ḥajar, Fatḥ al-Bārī 13/123 (https://shamela.ws/book/1673/7554)"
+  ],
+  "report": "Refusals report §4a nos. 1, 2 and §4b no. 5 (point 21); §4b no. 4 (ʿIyāḍ) already in aud-f5-kufr-bawah; quotes re-read on the pages Dec 2026"
+ },
+ "wrong_in": {
+  "redline": [],
+  "verdict_line": "Partly contradicted on record in both versions",
+  "wrong_in": "both",
+  "basis": "The Arabic sets the same two tests (أي بكفر اعترف هو به صراحة; أو بمنعه إقامة الصلاة) as the English."
+ },
+ "changes": [
+  {
+   "id": "C-341",
+   "approved_version": "C-341",
+   "apply_text": "· severity 2 · application · Note rec-onrecord-rebellion (s21), first paragraph  \n*Items: I3922*\n\n- **Problem:** 'Nor let his prayer shield him' rests on Permanent Committee fatwa 10684 (Fatāwā al-Lajna 2/69-70, https://shamela.ws/book/8381/1144, /1145), which is about what nullifies the two testimonies in general (calling on the dead, preferring man-made law, mocking the Qurʾān), not about rising against a ruler. The note concedes this two paragraphs later; the summary claims more.\n- **Now:** but they neither require the ruler's own admission nor let his prayer shield him.\n- **Proposed:** but they do not require the ruler's own admission, and one of them holds that prayer does not save from unbelief a man who prefers man-made law.",
+   "original_proposal": "**C-341** · severity 2 · application · Note rec-onrecord-rebellion (s21), first paragraph  \n*Items: I3922*\n\n- **Problem:** 'Nor let his prayer shield him' rests on Permanent Committee fatwa 10684 (Fatāwā al-Lajna 2/69-70, https://shamela.ws/book/8381/1144, /1145), which is about what nullifies the two testimonies in general (calling on the dead, preferring man-made law, mocking the Qurʾān), not about rising against a ruler. The note concedes this two paragraphs later; the summary claims more.\n- **Now:** but they neither require the ruler's own admission nor let his prayer shield him.\n- **Proposed:** but they do not require the ruler's own admission, and one of them holds that prayer does not save from unbelief a man who prefers man-made law.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-342",
+   "approved_version": "C-342",
+   "apply_text": "· severity 2 · application · Note rec-onrecord-rebellion (s21), quote of Fatḥ al-Bārī 13/123  \n*Items: I3931*\n\n- **Problem:** The sentence is cut before its condition: فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض (https://shamela.ws/book/1673/7554). The duty is tied to ability. The words are Ibn Ḥajar's own summary (وملخصه) of his discussion in Kitāb al-Fitan.\n- **Now:** (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\").\n- **Proposed:** (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\"), and he goes on: فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض (\"whoever is able has the reward, whoever compromises bears the sin, and whoever is unable must emigrate from that land\").",
+   "original_proposal": "**C-342** · severity 2 · application · Note rec-onrecord-rebellion (s21), quote of Fatḥ al-Bārī 13/123  \n*Items: I3931*\n\n- **Problem:** The sentence is cut before its condition: فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض (https://shamela.ws/book/1673/7554). The duty is tied to ability. The words are Ibn Ḥajar's own summary (وملخصه) of his discussion in Kitāb al-Fitan.\n- **Now:** (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\").\n- **Proposed:** (\"is removed by unbelief, by consensus, so every Muslim is obliged to rise to carry that out\"), and he goes on: فمن قوي على ذلك فله الثواب، ومن داهن فعليه الإثم، ومن عجز وجبت عليه الهجرة من تلك الأرض (\"whoever is able has the reward, whoever compromises bears the sin, and whoever is unable must emigrate from that land\").",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0954",
+   "approved_version": "M-0954",
+   "apply_text": "The two quoted pieces are joined across an omitted clause: ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى، ومن يهزأ بالقرآن، أو ما ثبت من سنة رسول الله ... فهذا كافر وإن نطق بالشهادتين وصلى وصام. 'فهذا كافر' covers a list. https://shamela.ws/book/8381/1145",
+   "original_proposal": "**M-0954** (I3927, application): The two quoted pieces are joined across an omitted clause: ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى، ومن يهزأ بالقرآن، أو ما ثبت من سنة رسول الله ... فهذا كافر وإن نطق بالشهادتين وصلى وصام. 'فهذا كافر' covers a list. https://shamela.ws/book/8381/1145",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0955",
+   "approved_version": "M-0955.r1",
+   "apply_text": "It covers a ruler who prefers man-made law. Such a ruler does not implement the Sharia, so on the letter's wording ('forbidden to rebel against a leader even if he does not implement the Shari'ah or a portion of it') he is not to be rebelled against; the committee calls him a kāfir.",
+   "original_proposal": "**M-0955** (I3929, application): يؤثر ('prefers') is a criterion of preference, the letter's is of non-implementation. A ruler who does not implement part of the Sharia without preferring man-made law is not covered. The equation is interpretive and should be marked.",
+   "evidence": [
+    {
+     "text": "ومن يؤثر الحكم بالقوانين الوضعية على الحكم بما أنزل الله تعالى",
+     "url": "https://shamela.ws/book/8381/1145"
+    }
+   ],
+   "choice": ""
+  }
+ ]
+}

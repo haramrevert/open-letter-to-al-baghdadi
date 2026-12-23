@@ -1,0 +1,120 @@
+{
+ "note": {
+  "id": "es-24-emigration",
+  "cat": "omitted",
+  "severity": 2,
+  "section": "summary",
+  "title": "Point 24: every school read keeps some duty to emigrate, the Ḥanafīs included",
+  "en": [
+   "emigrate anywhere"
+  ],
+  "ar": [
+   "لا هجرة بالضرورة"
+  ],
+  "body": "<p><b>Overstated in the English, which matches no school; the Arabic 'not necessarily' is accurate but incomplete. Every school read keeps some duty to emigrate, the Ḥanafīs included.</b></p><p>The Ḥanafī reading is the nearest to the letter: the duty to emigrate to Medina was abrogated at the conquest of Mecca (al-Sarakhsī, <a class=\"bk\" href=\"https://shamela.ws/book/5423/2011\" target=\"_blank\" rel=\"noopener\"><i>al-Mabsūṭ</i> 10/6</a>). Even there an exception stands. Ibn Nujaym, <a class=\"bk\" href=\"https://shamela.ws/book/12227/367\" target=\"_blank\" rel=\"noopener\"><i>al-Baḥr al-rāʾiq</i> 1/368</a>: <span lang=ar dir=rtl>واستثنى في معراج الدراية من نسخ وجوبها بعده ما إذا أسلم في دار الحرب فإنه تلزمه الهجرة إلى دار الإسلام</span> ('in <i>Miʿrāj al-dirāya</i> he excepted from the abrogation of its obligation after [the conquest] the case of one who converts in the abode of war: emigration to the abode of Islam is binding on him'). The other schools keep the duty for whoever cannot practise his religion. Ibn Qudāma: <span lang=ar dir=rtl>وحكم الهجرة باق، لا ينقطع إلى يوم القيامة. في قول عامة أهل العلم</span> ('the ruling of emigration remains until the Day of Resurrection, in the view of the generality of the people of knowledge'), <a class=\"bk\" href=\"https://shamela.ws/book/8463/4208\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/294</a>.</p><p>The letter also moves the hadith's 'after the Conquest' to 'after the death of the Prophet', and relies on a hadith whose last clause, <span lang=ar dir=rtl>وإذا استنفرتم فانفروا</span> ('and when you are called to march, march'), orders men to go. On the English dropping «بالضرورة», and on where the view comes from, see the other notes on this point. See also the notes on §24.</p><p><b>Mohammed's own record.</b> Split in the texts. For the letter: <span lang=ar dir=rtl>لَا هِجْرَةَ بَعْدَ الْفَتْحِ وَلَكِنْ جِهَادٌ وَنِيَّةٌ</span> ('there is no emigration after the conquest, only jihad and intention'), <a class=\"bk\" href=\"https://shamela.ws/book/1681/4413\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 2783</a>, sound by its compiler's grading. Against it: <span lang=ar dir=rtl>لا تنقطع الهجرةُ حتى تنقطعَ التوبةُ</span> ('emigration will not end until repentance ends', and repentance ends when the sun rises in the west), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2025\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2479</a>, a good hadith per al-Arnaʾūṭ though this chain is weak; and <span lang=ar dir=rtl>أنا بريء من كل مُسلم يقيم بين أظْهُرِ المشركين</span> ('I disown every Muslim who lives among the polytheists'), <a class=\"bk\" href=\"https://shamela.ws/book/117359/2170\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2645</a>, sound chain per al-Arnaʾūṭ, while al-Bukhārī judged it mursal. Ibn Qudāma reconciles them: no emigration from a land once conquered, and a lasting duty for whoever cannot practise his religion openly.</p>",
+  "sources": [
+   "Ibn Nujaym, al-Baḥr al-rāʾiq 1/368 (shamela.ws/book/12227/367)",
+   "al-Sarakhsī, al-Mabsūṭ 10/6 (shamela.ws/book/5423/2011)",
+   "Ibn Qudāma, al-Mughnī 9/294 (shamela.ws/book/8463/4208)"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 24; executive-summary/review-executive-summary.md, point 24",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "verdict_line": "Wrong in the English only; the Arabic hedges",
+  "basis": "The Arabic «لا هجرة بالضرورة بعد النبي» ('not necessarily') leaves room for the duty every school keeps; the English 'does not require anyone to emigrate anywhere' matches no school.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-139",
+   "approved_version": "C-139.r1",
+   "apply_text": "sound chain per al-Arnaʾūṭ; Abū Dāwūd himself notes that a group narrated it without Jarīr, and al-Bukhārī, al-Tirmidhī, Abū Ḥātim and al-Dāraquṭnī judged it mursal, while Ibn al-Qaṭṭān and Ibn Daqīq al-ʿĪd judged the connected form sound; al-Albānī: sound except the blood-money clause",
+   "original_proposal": "**C-139** · severity 2 · application · note 49 (es-24-emigration), Abū Dāwūd 2645  \n*Items: I1218*\n\n- **Problem:** Right after the hadith Abū Dāwūd himself says «رواه هشيم، ومعمر، وخالد الواسطي، وجماعة لم يذكروا جريرا» (https://shamela.ws/book/1726/3611), i.e. the better-known form lacks the Companion. Al-Arnaʾūṭ's note (https://shamela.ws/book/117359/2170) gives al-Bukhārī, al-Tirmidhī and Abū Ḥātim (and al-Dāraquṭnī) preferring the mursal; al-Albānī: «صحيح دون جملة العقل». Context: Muslims killed among the polytheists; half blood-money ordered.\n- **Now:** sound chain per al-Arnaʾūṭ, while al-Bukhārī judged it mursal\n- **Proposed:** sound chain per al-Arnaʾūṭ; Abū Dāwūd himself notes that a group narrated it without Jarīr, and al-Bukhārī, al-Tirmidhī and Abū Ḥātim judged it mursal",
+   "evidence": [
+    {
+     "text": "رواه هشيم، ومعمر، وخالد الواسطي، وجماعة لم يذكروا جريرا [حكم الألباني] : صحيح دون جملة العقل",
+     "url": "https://shamela.ws/book/1726/3611"
+    },
+    {
+     "text": "وقد صحح الوصل ابن القطان الفاسي ... وابن دقيق العيد ... وصحح الإرسال البخاري ... والترمذي ... وأبو حاتم الرازي ... والدارقطني",
+     "url": "https://shamela.ws/book/117359/2170"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0254",
+   "approved_version": "M-0254",
+   "apply_text": "'the Arabic \"not necessarily\" is accurate but incomplete' presupposes the hedge reading (I1147).",
+   "original_proposal": "**M-0254** (I1201, application): 'the Arabic \"not necessarily\" is accurate but incomplete' presupposes the hedge reading (I1147).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0255",
+   "approved_version": "M-0255",
+   "apply_text": "Mālikī not shown in this note. Ibn al-ʿArabī (Mālikī) in Fatḥ al-bārī 6/39 (https://shamela.ws/book/1673/3233): the hijra from dār al-ḥarb continued after Mohammed for whoever fears for himself.",
+   "original_proposal": "**M-0255** (I1202, application): Mālikī not shown in this note. Ibn al-ʿArabī (Mālikī) in Fatḥ al-bārī 6/39 (https://shamela.ws/book/1673/3233): the hijra from dār al-ḥarb continued after Mohammed for whoever fears for himself.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0256",
+   "approved_version": "M-0256",
+   "apply_text": "استنفر/نفر: to call out to war / march out to fight (النفير); Lisān s.v. نفر: استنفر الإمام الناس لجهاد العدو ... إذا حثهم على النفير ودعاهم إليه (not re-read on the page here). 'called to march, march' is right; 'orders men to go' should say 'to go out to fight when summoned', which is the classical sense.",
+   "original_proposal": "**M-0256** (I1208, lexicon): استنفر/نفر: to call out to war / march out to fight (النفير); Lisān s.v. نفر: استنفر الإمام الناس لجهاد العدو ... إذا حثهم على النفير ودعاهم إليه (not re-read on the page here). 'called to march, march' is right; 'orders men to go' should say 'to go out to fight when summoned', which is the classical sense.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0257",
+   "approved_version": "M-0257",
+   "apply_text": "'moves the hadith's \"after the Conquest\" to \"after the death of the Prophet\"': the Arabic summary also says بعد النبي, so this is in both versions, not only the English.",
+   "original_proposal": "**M-0257** (I1210, application): 'moves the hadith's \"after the Conquest\" to \"after the death of the Prophet\"': the Arabic summary also says بعد النبي, so this is in both versions, not only the English.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0258",
+   "approved_version": "M-0258",
+   "apply_text": "Verified (al-Bukhārī 2783, bāb faḍl al-jihād wa-l-siyar, https://shamela.ws/book/1681/4413). Only one numbering printed; al-Bughā number to be confirmed (expected 2631).",
+   "original_proposal": "**M-0258** (I1216, link): Verified (al-Bukhārī 2783, bāb faḍl al-jihād wa-l-siyar, https://shamela.ws/book/1681/4413). Only one numbering printed; al-Bughā number to be confirmed (expected 2631).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0259",
+   "approved_version": "M-0259",
+   "apply_text": "Grading one-sided: al-Arnaʾūṭ ḥasan, this chain weak (Abū Hind unknown) but corroborated; al-Albānī ṣaḥīḥ (https://shamela.ws/book/1726/3342); al-Khaṭṭābī: Muʿāwiya's chain فيه مقال (ʿAwn 7/113). The note gives only al-Arnaʾūṭ.",
+   "original_proposal": "**M-0259** (I1217, application): Grading one-sided: al-Arnaʾūṭ ḥasan, this chain weak (Abū Hind unknown) but corroborated; al-Albānī ṣaḥīḥ (https://shamela.ws/book/1726/3342); al-Khaṭṭābī: Muʿāwiya's chain فيه مقال (ʿAwn 7/113). The note gives only al-Arnaʾūṭ.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0260",
+   "approved_version": "M-0260",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0260** (I1220, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0261",
+   "approved_version": "M-0261",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0261** (I1221, link): no https://",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0262",
+   "approved_version": "M-0262",
+   "apply_text": "no https://",
+   "original_proposal": "**M-0262** (I1222, link): no https://",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

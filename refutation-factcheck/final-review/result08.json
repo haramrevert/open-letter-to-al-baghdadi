@@ -1,0 +1,215 @@
+{
+ "slice": 8,
+ "notes_checked": 26,
+ "quotes_checked": 186,
+ "links_checked": 146,
+ "findings": [
+  {
+   "note": "rec-onrecord-2-256",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "The lead says Ibn Baz 'did not reject' abrogation of 2:256. In that fatwa he does not, but in his lecture 'Laysa al-jihad li-l-difa' faqat' (already cited in the jihad note in this slice) he calls the jizya-payer reading 'the sounder' and says abrogation is not needed, since harmonising comes before abrogation. Leaving this out makes him look more open to abrogation than his own stated preference.",
+   "evidence": [
+    {
+     "text": "وهذه لا حجة فيها لأنها على الأصح مخصوصة بأهل الكتاب والمجوس وأشباههم ... والقول الثاني أنها منسوخة بآية السيف ولا حاجة للنسخ بل هي مخصوصة بأهل الكتاب ... ولأن الراجح لدى أئمة الحديث والأصول أنه لا يصار إلى النسخ مع إمكان الجمع",
+     "url": "https://shamela.ws/book/21537/1160"
+    },
+    {
+     "text": "للعلماء في الآية الكريمة قولان: أحدهما: أنها وأمثالها منسوخات بآية السيف",
+     "url": "https://shamela.ws/book/21537/2457"
+    }
+   ],
+   "old": "gave abrogation by the verse of the sword as the first of the scholars' two readings of the verse and did not reject it;",
+   "new": "gave abrogation by the verse of the sword as the first of the scholars' two readings of the verse and did not reject it there (in his Medina lecture he calls the jizya-payer reading the sounder, <span lang=ar dir=rtl>على الأصح مخصوصة بأهل الكتاب</span>, and abrogation unneeded, <span lang=ar dir=rtl>ولا حاجة للنسخ</span>, <a class=\"bk\" href=\"https://shamela.ws/book/21537/1160\" target=\"_blank\" rel=\"noopener\"><i>Majmūʿ fatāwā</i> 3/198</a>);"
+  },
+  {
+   "note": "rec-onrecord-slavery",
+   "type": "link",
+   "severity": "minor",
+   "problem": "Fatwa 5726 is cited as 16/574 to 575 but only the 16/575 page is linked, and that page holds only the last words of the quote ('عقد زواج ولا مهر'). The start of the quoted sentence is on 16/574 (book/8381/12553).",
+   "evidence": [
+    {
+     "text": "ويجوز لسيد الأمة أن يطأها بلا",
+     "url": "https://shamela.ws/book/8381/12553"
+    },
+    {
+     "text": "عقد زواج ولا مهر.",
+     "url": "https://shamela.ws/book/8381/12554"
+    }
+   ],
+   "old": "Fatwa 5726 (<a class=\"bk\" href=\"https://shamela.ws/book/8381/12554\" target=\"_blank\" rel=\"noopener\">16/574 to 575</a>)",
+   "new": "Fatwa 5726 (<a class=\"bk\" href=\"https://shamela.ws/book/8381/12553\" target=\"_blank\" rel=\"noopener\">16/574</a> to <a class=\"bk\" href=\"https://shamela.ws/book/8381/12554\" target=\"_blank\" rel=\"noopener\">575</a>)"
+  },
+  {
+   "note": "sig-baghdadi-doctorate",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The sourcing parenthesis reads as if the dates, Saddam University and the grade come from McCants 'as cited in the English Wikipedia article'. The Wikipedia article has none of 1996, 1999, 13 March 2007 or Saddam University (it says Islamic University of Baghdad). Those details are on the Newsweek page (McCants). Wikipedia has only the thesis title, which it spells 'tajrid'.",
+   "evidence": [
+    {
+     "text": "Newsweek: 'When Baghdadi graduated from the University of Baghdad in 1996, he enrolled in the recently established Saddam University'; 'He received his master's degree in 1999'; 'showed up in Baghdad on March 13, 2007, to defend his dissertation'; 'a grade of \"very good\"'",
+     "url": "https://www.newsweek.com/who-exactly-abu-bakr-al-baghdadi-leader-isis-368907"
+    },
+    {
+     "text": "Wikipedia: McCants ... thesis 'Ruḥ al-murid fi sharḥ al-'iqd al-farid fi nuzum at-tajrid by Muhammad al-Samarqandi'; no 1996, 1999 or Saddam University on the page",
+     "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Baghdadi"
+    }
+   ],
+   "old": "(William McCants, from his university records, as cited in the English Wikipedia article on al-Baghdadi; the title is not on the Newsweek page)",
+   "new": "(William McCants, from his university records: the dates, the university and the grade as the Newsweek page gives them from McCants, the thesis title as the English Wikipedia article cites him, where it is misspelt <i>tajrid</i>; the title is not on the Newsweek page)"
+  },
+  {
+   "note": "sig-baghdadi-doctorate",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Wikipedia hedges the claim: 'It is believed that he attended the Islamic University of Baghdad ... where he studied Islamic law and, later, the Quran.' The note presents it as a flat statement.",
+   "evidence": [
+    {
+     "text": "Wikipedia: 'It is believed that he attended the Islamic University of Baghdad ... where he studied Islamic law and, later, the Quran'",
+     "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Baghdadi"
+    }
+   ],
+   "old": "also says he \"studied Islamic law\" at the Islamic University of Baghdad",
+   "new": "also reports, hedged as a belief, that he \"studied Islamic law\" at the Islamic University of Baghdad"
+  },
+  {
+   "note": "late-origin-2-256",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Ibn ʿĀshūr does not himself call al-Fātiḥa 'the first sūra revealed whole'. He reports it from others ('وقال بعضهم'). The note says the preface 'calls' it that.",
+   "evidence": [
+    {
+     "text": "وقال بعضهم هي أول سورة نزلت كاملة أي غير منجمة، بخلاف سورة القلم",
+     "url": "https://shamela.ws/book/9776/166"
+    }
+   ],
+   "old": "(it calls al-Fātiḥa <span lang=ar dir=rtl>أول سورة نزلت كاملة",
+   "new": "(it reports that some called al-Fātiḥa <span lang=ar dir=rtl>أول سورة نزلت كاملة"
+  },
+  {
+   "note": "late-origin-2-256",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The kalemtayeb.com article is unsigned, but its listed sources are Muḥammad ʿUmar Ḥājjī's al-Jihād al-iqtiṣādī and al-Māwardī. It may be an excerpt from Ḥājjī rather than anonymous. It does name Ibn ʿĀshūr ('ولنا على ما ذهب إليه الشيخ ابن عاشور بضع ملاحظات').",
+   "evidence": [
+    {
+     "text": "المصدر: الجهاد الاقتصادي، د. محمد عمر حاجي؛ 'ولنا على ما ذهب إليه الشيخ ابن عاشور بضع ملاحظات'",
+     "url": "https://kalemtayeb.com/safahat/item/10497"
+    }
+   ],
+   "old": "an anonymous article on kalemtayeb.com",
+   "new": "an unsigned article on kalemtayeb.com (its listed sources include Muḥammad ʿUmar Ḥājjī's <i>al-Jihād al-iqtiṣādī</i>)"
+  },
+  {
+   "note": "rec-onrecord-graves",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The note gives al-Haytamī's milder frame ('ففيه بعد') and leaves out the line just before it on the same page. There he calls extending the major sin to lighting lamps on graves and circling them for veneration 'not a far-fetched inference'. So his frame is milder only for unauthorised veneration in general.",
+   "evidence": [
+    {
+     "text": "وكأنه قاس على ذلك كل تعظيم للقبر كإيقاد السرج عليه تعظيما له وتبركا به، والطواف به كذلك وهو أخذ غير بعيد",
+     "url": "https://shamela.ws/book/21629/242"
+    }
+   ],
+   "old": "His own frame just before is milder: to count all unauthorised veneration a major sin <span lang=ar dir=rtl>ففيه بعد</span> (\"is far-fetched\"), and",
+   "new": "His own frame just before is milder: to count all unauthorised veneration a major sin <span lang=ar dir=rtl>ففيه بعد</span> (\"is far-fetched\"), though extending the major sin to lighting lamps on a grave and circling it for veneration he calls <span lang=ar dir=rtl>أخذ غير بعيد</span> (\"not a far-fetched inference\"), and"
+  },
+  {
+   "note": "sig-ar-honorific-lay-heads",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The cited Lisān page (3/31) gives only the elder sense. It has nothing on a 'tribal or community head'. The next page (3/32) records calling a man shaykh as a mark of honour, a classical honorific use the note does not mention.",
+   "evidence": [
+    {
+     "text": "وشيخته: دعوته شيخا للتبجيل",
+     "url": "https://shamela.ws/book/1687/1474"
+    }
+   ],
+   "old": "and a tribal or community head; the scholar's sense is a later extension",
+   "new": "and calling a man shaykh could be a mark of honour, «<span lang=ar dir=rtl>شيخته: دعوته شيخا للتبجيل</span>» ('I called him shaykh to honour him'), <a class=\"bk\" href=\"https://shamela.ws/book/1687/1474\" target=\"_blank\" rel=\"noopener\">3/32</a>; the scholar's sense is a later extension"
+  },
+  {
+   "note": "sig-en-muslim-scholar",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Hafizi's blog lists four offices. Two of them are sharif associations (al-Sibāʿiyyīn, al-Adārisa); the other two are a local association and a Moroccan-Mauritanian friendship society. 'Most of them' overstates.",
+   "evidence": [
+    {
+     "text": "رئيس الرابطة العالمية للشرفاء السباعيين؛ الامين العام للرابطة العالمية للشرفاء الادارسة؛ رئيس جمعية ايت الرخاء ياقليم تيزنيت؛ نائب رئيس الجمعية المغربية المريتانية للصداقة والتعاون",
+     "url": "http://hafidisbai.blogspot.com/2009/04/blog-post.html"
+    }
+   ],
+   "old": "His own blog lists offices in associations, most of them of sharif descent, and no education.",
+   "new": "His own blog lists four offices in associations, two of them sharif lineage associations, and no education."
+  },
+  {
+   "note": "sig-titles-both",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The MDPI article was written by Nesya Rubinstein-Shemer. Badir is its subject (section 2.1 'Sheikh Rāʾid Badīr: A Short Biography'), not its author, so 'author biography' in the sources line is wrong. The fix is in the sources field, not the body.",
+   "evidence": [
+    {
+     "text": "MDPI: section 2.1 'Sheikh Rāʾid Badīr: A Short Biography'; BA 1998 Bāqa al-Gharbiyya, MA 2004 al-Najāḥ; author Nesya Rubinstein-Shemer",
+     "url": "https://www.mdpi.com/2077-1444/14/1/98"
+    }
+   ],
+   "old": "author biography of Ra'ed Badir",
+   "new": "biographical section on Ra'ed Badir (the article's subject, not its author)"
+  },
+  {
+   "note": "late-origin-interpret-deeds",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The same page of Ibn Taymiyya (5/306) qualifies takfīr of the speaker himself: not everyone who says kufr becomes a kāfir until the proof is established against him. This bears on the letter's rule and on the owner's request for more of Ibn Taymiyya's side, and it is left out. Separately, the al-Ṣārim al-maslūl claim has no quote or link.",
+   "evidence": [
+    {
+     "text": "لكن ليس كل من تكلم بالكفر يكفر حتى تقوم عليه الحجة المثبتة لكفره فإذا قامت عليه الحجة كفر حينئذ",
+     "url": "https://shamela.ws/book/7289/2166"
+    }
+   ],
+   "old": "It concerns what follows from a stated doctrine.",
+   "new": "It concerns what follows from a stated doctrine. The same page sets a limit on the speaker himself, <span lang=ar dir=rtl>ليس كل من تكلم بالكفر يكفر حتى تقوم عليه الحجة المثبتة لكفره</span> ('not everyone who speaks kufr becomes a kāfir until the proof establishing his kufr is laid against him'), a condition on takfīr of the individual, not a rule that only the speaker may interpret his words."
+  },
+  {
+   "note": "late-onrecord-s21-syria",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The Al Jazeera wording can now be confirmed. The 13 June 2013 report has the call as 'النفرة والجهاد بالنفس والمال والسلاح', says the International Union of Muslim Scholars is among the signatories, and reports Bin Bayyah's White House meeting the day before.",
+   "evidence": [
+    {
+     "text": "النفرة والجهاد بالنفس والمال والسلاح",
+     "url": "https://www.aljazeera.net/news/2013/6/13/مؤتمر-علماء-المسلمين-يدعو-للجهاد"
+    }
+   ],
+   "old": "(Al Jazeera's wording not yet confirmed verbatim)",
+   "new": "(Al Jazeera: <span lang=ar dir=rtl>النفرة والجهاد بالنفس والمال والسلاح</span>)"
+  },
+  {
+   "note": "rec-onrecord-caliphate",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "'Al-Juwaynī claims consensus' overstates. On that page he is setting out al-Bāqillānī's argument (as the note's next sentence admits), and he adds that he does not hold it to be certain ('فلسنا نراه بالغا مبلغ القطع').",
+   "evidence": [
+    {
+     "text": "وقد تحققنا أن الإجماع ليس شرطا، فانتفى الإجماع بالإجماع ... وظاهر قول القاضي يشير إلى أن ذلك مقطوع به، وهذا وإن كان أظهر المذاهب في ذلك، فلسنا نراه بالغا مبلغ القطع",
+     "url": "https://shamela.ws/book/8323/67"
+    }
+   ],
+   "old": "Al-Juwaynī claims consensus against the condition:",
+   "new": "Al-Juwaynī reports the argument that consensus itself excludes the condition:"
+  }
+ ],
+ "unchecked": [
+  "sig-baghdadi-doctorate: Telegraph and al-Binʿali claims (no link); Al Jazeera ajnet.me page blocked by network",
+  "sig-ar-honorific-lay-heads: LinkedIn profile of Azhar Azeez (not fetched); NABIC, Parliament of Religions and Wikipedia (Awad) checked by fetch",
+  "sig-en-muslim-scholar: classical-lexica claim that al-ustādh is a Persian loan has no link and was not located in Lisān",
+  "sig-amir-mansoura: azhar.eg profile blocked by network; dean dates and degrees unchecked",
+  "sig-ranking-overview: the 126-name ranking (internal report) not re-audited",
+  "rec-onrecord-jihad: al-Fawzān archive nodes 2322 and 2352 (web.archive.org blocked)",
+  "rec-onrecord-takfir: al-Fawzān archive node 10295 and 2349 (blocked; note itself says not re-read)",
+  "rec-onrecord-graves: al-Fawzān sermon node 14129 (blocked); attribution of the Haytamī-quoted passage to Ibn al-Qayyim's Ighātha not located; binbaz.org.sa 8893 not fetched (Shamela copy checked)",
+  "rec-onrecord-slavery: binbaz.org.sa 3143 and 5905 not fetched (Shamela Majmūʿ copy checked); Taqi Usmani Arabic original (note says unchecked)",
+  "rec-onrecord-hijra: binbaz.org.sa 2152 not fetched (Shamela copy checked)",
+  "late-origin-2-256: Ibn ʿĀshūr's appendix #app-ibnashur not in this slice"
+ ]
+}

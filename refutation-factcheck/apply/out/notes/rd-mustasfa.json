@@ -1,0 +1,28 @@
+{
+ "note": {
+  "id": "rd-mustasfa",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Ghazālī, al-Mustaṣfā p. 342: right page, in a chapter that lowers the bar",
+  "en": [
+   "Al-Ghazali has said similar things in Al-Mustasfa (Vol. 1, p.342)",
+   "without considering the entire Qur’an and Hadith"
+  ],
+  "ar": [
+   "وكذلك قال قريباً منه الإمام الغزالي في ”المستصفى“ (١/ ٣٤٢)"
+  ],
+  "body": "<p><b>Accurate citation; the chapter it cites sets a lighter bar than the letter's English summary suggests.</b> The page holds al-Ghazālī's conditions for the mujtahid, and 'similar things' is fair for his list of disciplines. One nuance cuts against the executive summary: al-Ghazālī explicitly lightens the demand.</p><p><span lang=ar dir=rtl>وَلْنُخَفِّفْ عَنْهُ أَمْرَيْنِ: أَحَدَهُمَا: أَنَّهُ لَا يُشْتَرَطُ مَعْرِفَةُ جَمِيعِ الْكِتَابِ بَلْ مَا تَتَعَلَّقُ بِهِ الْأَحْكَامُ مِنْهُ وَهُوَ مِقْدَارُ خَمْسِمِائَةِ آيَةٍ. الثَّانِيَ لَا يُشْتَرَطُ حِفْظُهَا عَنْ ظَهْرِ قَلْبِهِ بَلْ أَنْ يَكُونَ عَالِمًا بِمَوَاضِعِهَا بِحَيْثُ يَطْلُبُ فِيهَا الْآيَةَ الْمُحْتَاجَ إلَيْهَا وَقْتَ الْحَاجَةِ</span> ('Let us lighten two things for him: first, knowledge of the whole Book is not required, only the part on which rulings depend, about five hundred verses; second, memorising them by heart is not required, but he must know where they are, so that he can look up the verse he needs when he needs it'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/340\" target=\"_blank\" rel=\"noopener\">p. 342</a>–<a class=\"bk\" href=\"https://shamela.ws/book/5459/341\" target=\"_blank\" rel=\"noopener\">343</a>.</p><p>The chapter is built on lightening. Two pages on: <span lang=ar dir=rtl>اجتماع هذه العلوم الثمانية إنما يشترط في حق المجتهد المطلق الذي يفتي في جميع الشرع، وليس الاجتهاد عندي منصبا لا يتجزأ</span> ('combining these eight sciences is required only of the absolute mujtahid who gives fatwas on the whole Law; ijtihād in my view is not a rank that cannot be divided'), <a class=\"bk\" href=\"https://shamela.ws/book/5459/342\" target=\"_blank\" rel=\"noopener\">pp. 344</a>–<a class=\"bk\" href=\"https://shamela.ws/book/5459/343\" target=\"_blank\" rel=\"noopener\">345</a>. He also waives the grammarians' depth and the branches of fiqh (<a class=\"bk\" href=\"https://shamela.ws/book/5459/342\" target=\"_blank\" rel=\"noopener\">p. 344</a>).</p><p>The English summary asks for 'the entire Qur'an and Hadith' (the Arabic body, more exactly, for everything the Book and the Sunna say on the topic). The authority the letter cites asks for about five hundred verses of rulings, known well enough to find the one needed when it is needed.</p>",
+  "sources": [
+   "al-Ghazālī, al-Mustaṣfā (ed. ʿAbd al-Shāfī, Dār al-Kutub al-ʿIlmiyya 1993) <a href=\"https://shamela.ws/book/5459/340\">p. 342</a>, <a href=\"https://shamela.ws/book/5459/341\">p. 343</a>, <a href=\"https://shamela.ws/book/5459/342\">p. 344</a>, <a href=\"https://shamela.ws/book/5459/343\">p. 345</a>"
+  ],
+  "report": "Audit Part D, Finding 14; D §3",
+  "src": "r2-d"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Citation correct in both versions; the cited chapter argues for a lighter standard",
+  "basis": "Both versions cite al-Mustaṣfā 1/342 for the mufti's disciplines; the page matches.",
+  "redline": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "note": {
+  "id": "cmp-s8d-deacons",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s8",
+  "title": "\"Armed\" moved from footnote into Abu Bakr's words",
+  "en": [
+   "(i.e. armed deacons",
+   "so strike their necks",
+   "The deacons were armed, combatant priests."
+  ],
+  "ar": [
+   "يعني الشمامسة",
+   "فاضربوا تلك الأعناق",
+   "الشمامسة هم القسيسون المسلحون المحاربون"
+  ],
+  "body": "<p><b>Abū Bakr's words name a mark, the shaved crown, not arms; 'deacons' is a narrator's gloss (<span lang=ar dir=rtl>يعني الشمامسة</span>, 'meaning the deacons', <a class=\"bk\" href=\"https://shamela.ws/book/7861/20650\" target=\"_blank\" rel=\"noopener\">al-Bayhaqī no. 18150</a>), and 'armed' is the letter's addition.</b> The Arabic quotes <span lang=ar dir=rtl>قد اتخذ الشيطان على رؤوسهم مقاعد يعني الشمامسة فاضربوا تلك الأعناق</span> and keeps 'armed' in footnote 25, where it is visibly the editors' claim. The English puts 'armed' inside the quotation.</p><p><a class=\"bk\" href=\"https://shamela.ws/book/7283/528\" target=\"_blank\" rel=\"noopener\">Al-Qāmūs</a>: <span lang=ar dir=rtl>والشماس، كشداد: من رؤوس النصارى الذي يحلق وسط رأسه لازما للبيعة</span> ('one of the heads of the Christians, who shaves the middle of his head and is attached to the church'); the Muwaṭṭaʾ editor glosses the same, «<span lang=ar dir=rtl>الشماسة وهم رؤساء النصارى</span>» ('the deacons, who are heads of the Christians'). The rank matters to Ibn ʿAbd al-Barr's reason below. <a class=\"bk\" href=\"https://shamela.ws/book/28107/2044\" target=\"_blank\" rel=\"noopener\">Mālik's version</a> names the tonsure as the mark: <span lang=ar dir=rtl>فحصوا عن أوساط رؤوسهم من الشعر، فاضرب ما فحصوا عنه بالسيف</span> ('strike what they shaved with the sword'). ʿAbd al-Razzāq, <a class=\"bk\" href=\"https://shamela.ws/book/1722/1908\" target=\"_blank\" rel=\"noopener\">quoted by Ibn ʿAbd al-Barr</a>: <span lang=ar dir=rtl>الذين فحصوا عن رؤوسهم الشمامسة</span> ('those who shaved their heads are the deacons').</p><p>The 'combatant' part is in the letter's own cited source. The next report in al-Bayhaqī (<a class=\"bk\" href=\"https://shamela.ws/book/7861/20651\" target=\"_blank\" rel=\"noopener\">no. 18151</a>, on the page the letter cites as 9/90) has Muḥammad ibn Jaʿfar ibn al-Zubayr explain why Abū Bakr ordered the deacons killed and spared the monks: <span lang=ar dir=rtl>ولكن الشمامسة يلقون القتال فيقاتلون دون الرهبان، وإن الرهبان دأبهم أن لا يقاتلوا</span> ('but the deacons go out to the fighting and fight, unlike the monks, whose way is not to fight'). That is a later explainer's gloss, not Abū Bakr's words, and 'armed' is the letter's own word. The letter's second source, al-Marwazī's <a class=\"bk\" href=\"https://shamela.ws/book/13156/28\" target=\"_blank\" rel=\"noopener\"><i>Musnad Abī Bakr</i> no. 21</a>, does not name deacons at all: <span lang=ar dir=rtl>وستجدون أقواما قد اتخذت الشياطين أوساط رءوسهم أفحاصا فاضربوا أعناقهم</span> ('you will find people in the middle of whose heads the devils have made hollows: strike their necks'); its chain, Kawthar ibn Ḥakīm from Nāfiʿ from Ibn ʿUmar, is not graded here. Ibn ʿAbd al-Barr's own reason is <span lang=ar dir=rtl>وفيهم الرأي والمكيدة والعون</span> ('among them are counsel, scheming and assistance'), not weapons (<a class=\"bk\" href=\"https://shamela.ws/book/1722/1908\" target=\"_blank\" rel=\"noopener\"><i>al-Istidhkār</i> 5/29</a>). The order is against a class, not individuals caught fighting.</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/7283/528\">al-Fayruzabadi, al-Qamus al-Muhit (Risāla, single volume) p. 552</a>",
+   "<a href=\"https://shamela.ws/book/28107/2044\">Malik, al-Muwatta' (al-A'zami) 3/635-636, no. 1627</a>",
+   "<a href=\"https://shamela.ws/book/1722/1908\">Ibn ʿAbd al-Barr, al-Istidhkār 5/29</a>",
+   "al-Bayhaqi, al-Sunan al-kubra ('Ilmiyya) 9/153, <a href=\"https://shamela.ws/book/7861/20650\">no. 18150</a>, <a href=\"https://shamela.ws/book/7861/20651\">no. 18151</a>",
+   "<a href=\"https://shamela.ws/book/13156/28\">al-Marwazī, Musnad Abī Bakr no. 21 (ed. al-Arnaʾūṭ)</a>"
+  ],
+  "report": "Comparison T1 #15; Comparison T2 (الشمامسة); Audit Part B, Part 2 #7; Audit Part C, Finding 4(b)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic keeps 'armed' out of Abū Bakr's words but asserts it in fn. 25 (الشمامسة هم القسيسون المسلحون المحاربون); the English moves it inside the quotation.",
+  "verdict_line": "'Armed' added in both; the English also puts a later explainer's gloss inside Abū Bakr's words",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "armed deacons",
+    "fix": "deacons"
+   }
+  ]
+ }
+}

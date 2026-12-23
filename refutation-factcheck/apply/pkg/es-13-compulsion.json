@@ -1,0 +1,108 @@
+{
+ "note": {
+  "id": "es-13-compulsion",
+  "cat": "omitted",
+  "severity": 3,
+  "section": "summary",
+  "title": "Point 13: true for dhimmis; the manuals compel the enemy and the apostate",
+  "en": [
+   "force people to convert"
+  ],
+  "ar": [
+   "الإكراه على الدين"
+  ],
+  "body": "<p><b>Overstated, and the apostasy ruling is left out. The rule holds for dhimmis and those under safe-conduct only; the same manuals compel the enemy at war and the apostate.</b></p><p>Ibn Qudāma, <a class=\"bk\" href=\"https://shamela.ws/book/8463/3937\" target=\"_blank\" rel=\"noopener\"><i>al-Mughnī</i> 9/23</a>, after the agreement that a dhimmi may not be compelled: <span lang=ar dir=rtl>وفارق الحربي والمرتد؛ فإنه يجوز قتلهما، وإكراههما على الإسلام، بأن يقول: إن أسلمت وإلا قتلناك</span> ('the ḥarbī and the apostate differ: it is permitted to kill them and to compel them to Islam, by saying: convert or we kill you'). The letter cites 18:29 and leaves out <span lang=ar dir=rtl>من بدل دينه فاقتلوه</span> ('whoever changes his religion, kill him'), <a class=\"bk\" href=\"https://shamela.ws/book/735/4843\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 3017</a>.</p><p>Even for the dhimmi the schools differ on the result. Ibn Qudāma says a forced dhimmi does not become Muslim, and gives this as the view of Abū Ḥanīfa and al-Shāfiʿī. The Ḥanafī manual says the reverse. Al-Sarakhsī, <a class=\"bk\" href=\"https://shamela.ws/book/5423/4875\" target=\"_blank\" rel=\"noopener\"><i>al-Mabsūṭ</i> 24/84</a>: <span lang=ar dir=rtl>ولو أكره نصرانيا على الإسلام، فأسلم كان مسلما</span> ('if he compels a Christian to Islam and he converts, he is a Muslim'), <span lang=ar dir=rtl>والذمي في هذا، والحربي سواء عندنا</span> ('the dhimmi and the ḥarbī are the same in this for us'); if he reverts, <span lang=ar dir=rtl>أجبر على الإسلام، ولم يقتل استحسانا</span> ('he is compelled back to Islam, and by juristic preference not killed'). Ibn Qudāma's report that Muḥammad ibn al-Ḥasan would kill him conflicts with the same page. The Arabic «الإكراه على الدين» is wider than 'force people to convert'. See also the notes on §13.</p><p><b>Mohammed's own record.</b> Against the letter for polytheists and apostates, for it on jizya-payers. <span lang=ar dir=rtl>أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ</span> ('I have been commanded to fight people until they testify that there is no god but God'), <a class=\"bk\" href=\"https://shamela.ws/book/1727/96\" target=\"_blank\" rel=\"noopener\">Muslim no. 22</a>. In Yemen a Jew who had become Muslim and gone back was put to death, Muʿādh refusing to sit <span lang=ar dir=rtl>حَتَّى يُقْتَلَ، قَضَاءُ اللَّهِ وَرَسُولِهِ</span> ('until he is killed: the judgement of God and his messenger'), <a class=\"bk\" href=\"https://shamela.ws/book/735/10419\" target=\"_blank\" rel=\"noopener\">al-Bukhārī no. 6923</a>. Both are sound by their compilers' grading. The person's two examples are weaker. Abū Sufyān converted under threat of death the morning after his capture, but in the version al-Ḥākim grades sound the threat is al-ʿAbbās's (<a class=\"bk\" href=\"https://shamela.ws/book/23833/1140\" target=\"_blank\" rel=\"noopener\"><i>al-Sīra</i> 2/403</a>); Khālid's order to fight Banū al-Ḥārith if they refused Islam is in Ibn Isḥāq without a chain. For the letter: People of the Book who paid jizya kept their religion, and <a class=\"bk\" href=\"https://shamela.ws/book/117359/2206\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2682</a> (sound chain per al-Arnaʾūṭ) dates 2:256 to the expulsion of Banū al-Naḍīr.</p>",
+  "sources": [
+   "Ibn Qudāma, al-Mughnī 9/23 (shamela.ws/book/8463/3937)",
+   "al-Sarakhsī, al-Mabsūṭ 24/84 (shamela.ws/book/5423/4875)",
+   "al-Bukhārī no. 3017"
+  ],
+  "report": "executive-summary/executive-summary-24-points.md, point 13; executive-summary/review-executive-summary.md, point 13 and 13A",
+  "src": "r4"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "verdict_line": "One-sided in both versions",
+  "basis": "The Arabic «لا يجوز في الإسلام الإكراه على الدين» is as absolute as the English and wider in scope; neither mentions the apostasy ruling.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-095",
+   "approved_version": "C-095",
+   "apply_text": "· severity 1 · consistency · Point 13: true for dhimmis; the manuals compel the enemy and the apostate (es-13-compulsion, note 28)  \n*Items: I0730*\n\n- **Problem:** 'Conflicts with the same page' is unclear. al-Mabsūṭ 24/84 (https://shamela.ws/book/5423/4875) itself records both: «ولم يقتل استحسانا، وفي القياس يقتل». Ibn Qudāma's report (al-Mughnī 9/23) may reflect the qiyās.\n- **Now:** Ibn Qudāma's report that Muḥammad ibn al-Ḥasan would kill him conflicts with the same page.\n- **Proposed:** Ibn Qudāma reports that Muḥammad ibn al-Ḥasan would kill him (al-Mughnī 9/23); al-Sarakhsī gives killing as the analogy and sparing him as the preferred ruling: «ولم يقتل استحسانا، وفي القياس يقتل» (al-Mabsūṭ 24/84).",
+   "original_proposal": "**C-095** · severity 1 · consistency · Point 13: true for dhimmis; the manuals compel the enemy and the apostate (es-13-compulsion, note 28)  \n*Items: I0730*\n\n- **Problem:** 'Conflicts with the same page' is unclear. al-Mabsūṭ 24/84 (https://shamela.ws/book/5423/4875) itself records both: «ولم يقتل استحسانا، وفي القياس يقتل». Ibn Qudāma's report (al-Mughnī 9/23) may reflect the qiyās.\n- **Now:** Ibn Qudāma's report that Muḥammad ibn al-Ḥasan would kill him conflicts with the same page.\n- **Proposed:** Ibn Qudāma reports that Muḥammad ibn al-Ḥasan would kill him (al-Mughnī 9/23); al-Sarakhsī gives killing as the analogy and sparing him as the preferred ruling: «ولم يقتل استحسانا، وفي القياس يقتل» (al-Mabsūṭ 24/84).",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "C-096",
+   "approved_version": "C-096",
+   "apply_text": "· severity 2 · other · es-13-compulsion (note 28)  \n*Items: I0740*\n\n- **Problem:** Internal reference to 'the person' (the project owner) left in the published text. Agent 3's 'often cited' adds an unsupported claim.\n- **Now:** The person's two examples are weaker.\n- **Proposed:** Two further examples are weaker.",
+   "original_proposal": "**C-096** · severity 2 · other · es-13-compulsion (note 28)  \n*Items: I0740*\n\n- **Problem:** Internal reference to 'the person' (the project owner) left in the published text. Agent 3's 'often cited' adds an unsupported claim.\n- **Now:** The person's two examples are weaker.\n- **Proposed:** Two further examples are weaker.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0111",
+   "approved_version": "M-0111",
+   "apply_text": "Link is al-Bughā; printed number Fatḥ.",
+   "original_proposal": "**M-0111** (I0723, link): Link is al-Bughā; printed number Fatḥ.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0112",
+   "approved_version": "M-0112",
+   "apply_text": "al-Mabsūṭ 24/84: «وهذا في أحكام الدنيا، فأما فيما بينه وبين ربه إذا لم يكن يعتقد ... لا يكون مسلما».",
+   "original_proposal": "**M-0112** (I0727, application): al-Mabsūṭ 24/84: «وهذا في أحكام الدنيا، فأما فيما بينه وبين ربه إذا لم يكن يعتقد ... لا يكون مسلما».",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0113",
+   "approved_version": "M-0113.r1",
+   "apply_text": "Add «... وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَيُقِيمُوا الصَّلَاةَ، وَيُؤْتُوا الزَّكَاةَ» ('... and that Mohammed is the messenger of God, and perform the prayer and pay the zakat'), or at least an ellipsis mark.",
+   "original_proposal": "**M-0113** (I0737, other): Quote stops before «وأن محمدا رسول الله...» without a mark.",
+   "evidence": [
+    {
+     "text": "أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأن محمدا رسول الله. ويقيموا الصلاة. ويؤتوا الزكاة",
+     "url": "https://shamela.ws/book/1727/96"
+    }
+   ],
+   "choice": ""
+  },
+  {
+   "id": "M-0114",
+   "approved_version": "M-0114",
+   "apply_text": "Link is al-Bughā 6525; printed Fatḥ 6923.",
+   "original_proposal": "**M-0114** (I0738, link): Link is al-Bughā 6525; printed Fatḥ 6923.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0115",
+   "approved_version": "M-0115",
+   "apply_text": "Al-Ḥākim's grading «صحيح على شرط مسلم» was seen only via al-Albānī, al-Silsila al-ṣaḥīḥa 7/1029 (https://shamela.ws/book/9442/5838); the link given is Ibn Hishām.",
+   "original_proposal": "**M-0115** (I0741, link): Al-Ḥākim's grading «صحيح على شرط مسلم» was seen only via al-Albānī, al-Silsila al-ṣaḥīḥa 7/1029 (https://shamela.ws/book/9442/5838); the link given is Ibn Hishām.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0116",
+   "approved_version": "M-0116",
+   "apply_text": "Abū Dāwūd files 2682 under «باب في الأسير يكره على الإسلام» ('the captive compelled to Islam'; ʿAwn 7/246, https://shamela.ws/book/5760/2366): the collector reads the verse as barring the compulsion of captives.",
+   "original_proposal": "**M-0116** (I0742, symmetry): Abū Dāwūd files 2682 under «باب في الأسير يكره على الإسلام» ('the captive compelled to Islam'; ʿAwn 7/246, https://shamela.ws/book/5760/2366): the collector reads the verse as barring the compulsion of captives.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0117",
+   "approved_version": "M-0117",
+   "apply_text": "No link, single numbering.",
+   "original_proposal": "**M-0117** (I0746, link): No link, single numbering.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

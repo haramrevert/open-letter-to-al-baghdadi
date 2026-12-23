@@ -1,0 +1,36 @@
+{
+ "note": {
+  "id": "cmp-s22-umar-taghirra",
+  "cat": "diff",
+  "severity": 2,
+  "section": "s22",
+  "title": "\"Has fooled himself\" is not in 'Umar's words",
+  "en": [
+   "has fooled himself",
+   "for he has risked both their lives"
+  ],
+  "ar": [
+   "تغرة أن يُقتلا"
+  ],
+  "body": "<p>The English adds a phrase. The Arabic quotes 'Umar: <span lang=ar dir=rtl>فمن بايع رجلاً على غير مشورة من المسلمين فلا يُتابَع هو ولا الذي بايعه تغرّةَ أن يُقتلا</span>, \"whoever pledges allegiance to a man without consulting the Muslims: neither he nor the one he pledged to is to be followed, for fear that both be killed\". The letter's own Arabic footnote 53 glosses <span lang=ar dir=rtl>تغرة</span> as <span lang=ar dir=rtl>أي حذراً وكراهةً</span> ('i.e. out of caution and aversion'), which partly matches Ibn Ḥajar's <span lang=ar dir=rtl>حذرا من القتل</span> ('for fear of being killed', <a class=\"bk\" href=\"https://shamela.ws/book/1673/7137\" target=\"_blank\" rel=\"noopener\">Fatḥ al-Bārī 12/150</a>). \"Has fooled himself\" has no basis in the text. Form I <span lang=ar dir=rtl>غرّ</span> can mean 'deceive', but <span lang=ar dir=rtl>تغرة</span> is the verbal noun of Form II <span lang=ar dir=rtl>غرّر</span>: al-Azharī (d. 370, al-Tahdhīb), quoted in <a class=\"bk\" href=\"https://shamela.ws/book/1687/2597\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 5/13</a>: <span lang=ar dir=rtl>التغرة مصدر غررته إذا ألقيته في الغرر</span> ('the verbal noun of gharrartuhu: when you throw him into danger'); Ibn al-Athīr, quoted on the same page, reads the phrase as <span lang=ar dir=rtl>خوف تغرة في أن يقتلا أي خوف وقوعهما في القتل</span> ('for fear that both fall into being killed'). The likely origin of the English is Ibn Ḥajar's explanation, <span lang=ar dir=rtl>والمعنى أن من فعل ذلك فقد غرر بنفسه وبصاحبه وعرضهما للقتل</span> ('whoever does that has endangered himself and his companion and exposed them both to being killed', <a class=\"bk\" href=\"https://shamela.ws/book/1673/7137\" target=\"_blank\" rel=\"noopener\">Fatḥ al-Bārī 12/150</a>): <span lang=ar dir=rtl>غرّر بنفسه</span> means 'put himself at risk'; read as <span lang=ar dir=rtl>غرّ</span> ('deceive') it becomes 'fooled himself'. \"Risked both their lives\" is close.</p><p>The Arabic quotes the closing sentence of the sermon word for word (<a class=\"bk\" href=\"https://shamela.ws/book/735/10283\" target=\"_blank\" rel=\"noopener\">al-Bukhārī 6830, al-Bughā 6/2507</a>); earlier in the same sermon ʿUmar states the rule as <span lang=ar dir=rtl>فلا يبايع هو ولا الذي تابعه</span>, where Ibn Ḥajar prefers the reading <span lang=ar dir=rtl>فلا يتابع</span> (<a class=\"bk\" href=\"https://shamela.ws/book/1673/7137\" target=\"_blank\" rel=\"noopener\">Fatḥ al-Bārī 12/150</a>).</p>",
+  "sources": [
+   "<a href=\"https://shamela.ws/book/735/10283\">al-Bukhārī, Ṣaḥīḥ, k. al-Ḥudūd, no. 6830 (al-Bughā no. 6442, 6/2503-2507; letter fn. 53)</a>",
+   "<a href=\"https://shamela.ws/book/1687/2597\">Ibn Manẓūr, Lisān al-ʿArab 5/13 (gh-r-r)</a>",
+   "<a href=\"https://shamela.ws/book/1673/7137\">Ibn Ḥajar, Fatḥ al-Bārī 12/150</a>"
+  ],
+  "report": "Comparison T1 #34; Comparison T2 (تغرّة)",
+  "src": "cmp"
+ },
+ "wrong_in": {
+  "wrong_in": "en",
+  "basis": "The Arabic quotes ʿUmar with no such phrase (فلا يُتابَع هو ولا الذي بايعه تغرّة أن يُقتلا).",
+  "verdict_line": "Wrong in the English only: 'has fooled himself' is not in ʿUmar's words",
+  "redline": [
+   {
+    "lang": "en",
+    "strike": "has fooled himself;",
+    "fix": "[not in ʿUmar's words]"
+   }
+  ]
+ }
+}

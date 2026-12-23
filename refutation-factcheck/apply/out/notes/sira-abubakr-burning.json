@@ -1,0 +1,27 @@
+{
+ "note": {
+  "id": "sira-abubakr-burning",
+  "cat": "omitted",
+  "severity": 1,
+  "section": "s8",
+  "title": "The same caliph had a man burned alive",
+  "en": [
+   "do not burn or"
+  ],
+  "ar": [
+   "ولا تحرقن نخلا"
+  ],
+  "body": "<p><b>Abū Bakr's ban on burning palms sits beside a report, of the same chain type, of him burning a man.</b> Al-Ṭabarī, <a class=\"bk\" href=\"https://shamela.ws/book/9783/1538\" target=\"_blank\" rel=\"noopener\"><i>Taʾrīkh</i> 3/265</a>, Ibn Ḥumayd ← Salama ← Ibn Isḥāq ← ʿAbd Allāh ibn Abī Bakr: <span lang=ar dir=rtl>اخرج بِهِ إلى هذا البقيع فحرّقه فيه بالنار</span> ('take him out to this Baqīʿ and burn him there with fire'). The man was al-Fujāʾa, who came to Abū Bakr saying 'I am a Muslim', took arms, and then raided Muslims and apostates alike. Abū Bakr's letter calls him <span lang=ar dir=rtl>عدو الله ... يزعم أنه مسلم</span> ('the enemy of God ... who claims to be a Muslim'). A second version through Sayf ibn ʿUmar (<a class=\"bk\" href=\"https://shamela.ws/book/9783/1537\" target=\"_blank\" rel=\"noopener\">3/264</a>): <span lang=ar dir=rtl>ثُمَّ رمي بِهِ فيها مقموطا</span> ('then he was thrown into it with his hands and feet tied'); Sayf ibn ʿUmar is himself weak by the critics' standard.</p><p>The Ibn Isḥāq route is <i>mursal</i>: ʿAbd Allāh ibn Abī Bakr is a late Successor, and al-Ṭabarī's teacher in it, Ibn Ḥumayd al-Rāzī, is also a weak link. So is the letter's own Abū Bakr report, so chain grounds cannot keep one and drop the other.</p>",
+  "sources": [
+   "al-Ṭabarī, Taʾrīkh: <a href=\"https://shamela.ws/book/9783/1537\">3/264</a>, <a href=\"https://shamela.ws/book/9783/1538\">3/265</a>"
+  ],
+  "report": "Audit Part C, Finding 4(c); isnād symmetry table row 2",
+  "src": "sira"
+ },
+ "wrong_in": {
+  "wrong_in": "both",
+  "basis": "The Arabic quotes the same orders (ولا تحرقن نخلا) and omits the same report.",
+  "verdict_line": "Omitted in both versions",
+  "redline": []
+ }
+}

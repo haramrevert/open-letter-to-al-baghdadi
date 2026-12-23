@@ -1,0 +1,215 @@
+{
+ "slice": 4,
+ "notes_checked": 34,
+ "quotes_checked": 257,
+ "links_checked": 131,
+ "findings": [
+  {
+   "note": "cmp-s8d-accident",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "The blood-money quote «ديته على العاقلة» is not in al-Khiraqī's matn on khaṭaʾ; the matn says «فتكون الدية على عاقلته». The words «فكانت ديته على العاقلة» on that page are Ibn Qudāma's own, about shibh al-ʿamd.",
+   "evidence": [
+    {
+     "text": "(والخطأ على ضربين: أحدهما: أن يرمي الصيد، أو يفعل ما يجوز له فعله، فيئول إلى إتلاف حر، مسلما كان أو كافرا، فتكون الدية على عاقلته، وعليه عتق رقبة مؤمنة)",
+     "url": "https://shamela.ws/book/8463/3647"
+    }
+   ],
+   "old": "«<span lang=ar dir=rtl>ديته على العاقلة</span>», same page",
+   "new": "«<span lang=ar dir=rtl>فتكون الدية على عاقلته</span>», same matn"
+  },
+  {
+   "note": "cmp-s10-saghirun",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Two versions of Muslim 2613 are merged. The linked version (no. 118) has men stood in the sun 'held over the jizya' with no oil. The oil is in no. 117 (previous page), where they are tortured 'over the kharāj'.",
+   "evidence": [
+    {
+     "text": "مر هشام بن حكيم بن حزام على أناس من الأنباط بالشام. قد أقيموا في الشمس. فقال: ما شأنهم؟ قالوا: حبسوا في الجزية",
+     "url": "https://shamela.ws/book/1727/6593"
+    },
+    {
+     "text": "وقد أقيموا في الشمس، وصب على رؤسهم الزيت. فقال: ما هذا؟ قيل: يعذبون في الخراج",
+     "url": "https://shamela.ws/book/1727/6592"
+    }
+   ],
+   "old": "were stood in the sun with oil poured on their heads over the jizya",
+   "new": "were stood in the sun, held over the jizya (in another version in Muslim, with oil poured on their heads, over the kharāj)"
+  },
+  {
+   "note": "cmp-accurate-renderings",
+   "type": "translation",
+   "severity": "minor",
+   "problem": "ضيم is wrong or oppression, not humiliation. The ṣaghirūn note in this slice renders the same Lisān words as 'abasement and oppression'.",
+   "evidence": [
+    {
+     "text": "والصغار، بالفتح: الذل والضيم",
+     "url": "https://shamela.ws/book/1687/2419"
+    }
+   ],
+   "old": "('abasement and humiliation')",
+   "new": "('abasement and oppression')"
+  },
+  {
+   "note": "cmp-s12-sabaya",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "Abū Dāwūd 2157 is quoted with no grading. Its editor al-Arnaʾūṭ calls it sound through other routes, with a weak chain here (Sharīk's poor memory).",
+   "evidence": [
+    {
+     "text": "صحيح لغيره، وهذا إسناد ضعيف لسوء حفظ شريك",
+     "url": "https://shamela.ws/book/117359/1756"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/1756\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2157</a>.</p>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/117359/1756\" target=\"_blank\" rel=\"noopener\">Abū Dāwūd no. 2157</a> (al-Arnaʾūṭ: <span lang=ar dir=rtl>صحيح لغيره، وهذا إسناد ضعيف</span>, 'sound through other routes; this chain is weak').</p>"
+  },
+  {
+   "note": "cmp-s12-sabaya",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "It is not true that Ibn ʿAbd al-Barr's only argument is deference to al-Zuhrī. On the same page he first argues by analogy from the agreed ban on marrying a Magian or idolater woman. That argument is still opinion (qiyās on an ijmāʿ claim), but it should be named.",
+   "evidence": [
+    {
+     "text": "قد أجمعوا أنه لا يجوز لمسلم نكاح مجوسية ولا وثنية ولا خلاف بين العلماء في ذلك وإذا كان حراما بإجماع نكاحها فكذلك وطؤها بملك اليمين قياسا ونظرا",
+     "url": "https://shamela.ws/book/1722/2374"
+    }
+   ],
+   "old": "Ibn ʿAbd al-Barr's case is only deference to al-Zuhrī as an expert on the campaigns",
+   "new": "Ibn ʿAbd al-Barr's case is an analogy from the agreed ban on marrying such women (<span lang=ar dir=rtl>قياسا ونظرا</span>) and deference to al-Zuhrī as an expert on the campaigns"
+  },
+  {
+   "note": "cmp-s12-sabaya",
+   "type": "logic",
+   "severity": "overclaim",
+   "problem": "The Awṭās texts allow intercourse with an unconverted captive after one cycle. That is all they allow. 'What ISIS did' covers more than this, so the conclusion should be limited to what the hadith says.",
+   "evidence": [
+    {
+     "text": "لا توطأ حامل حتى تضع، ولا غير ذات حمل حتى تحيض حيضة",
+     "url": "https://shamela.ws/book/117359/1756"
+    }
+   ],
+   "old": "So the hadith's plain sense allows what ISIS did with Yazidi captives",
+   "new": "So the hadith's plain sense allows intercourse with unconverted (Yazidi) captives after one cycle"
+  },
+  {
+   "note": "cmp-s12-sabaya",
+   "type": "school",
+   "severity": "minor",
+   "problem": "Ibn Taymiyya, who is quoted in this note, says the four imams agree on the ban (Abū Thawr is the recorded dissent). 'Most of the schools' understates that.",
+   "evidence": [
+    {
+     "text": "ثم الأئمة الأربعة متفقون على أن الوطء إنما كان بعد الإسلام وأن وطء الوثنية لا يجوز",
+     "url": "https://shamela.ws/book/7289/15602"
+    }
+   ],
+   "old": "Most of the schools forbid",
+   "new": "The four schools forbid"
+  },
+  {
+   "note": "cmp-s23-watan",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The second reading ('the ordinary homeland ... on condition') and 'ثم التحقيق' are on al-Asrār p. 182, not p. 181. Only the Paradise reading is on p. 181.",
+   "evidence": [
+    {
+     "text": "أو المراد به الوطن المتعارف لكن بشرط أن يكون سبب حبه صلة أرحامه وإحسانه إلى أهل بلده",
+     "url": "https://shamela.ws/book/6056/182"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/6056/181\" target=\"_blank\" rel=\"noopener\"><i>al-Asrār al-marfūʿa</i> p. 181</a>",
+   "new": "<i>al-Asrār al-marfūʿa</i> pp. <a class=\"bk\" href=\"https://shamela.ws/book/6056/181\" target=\"_blank\" rel=\"noopener\">181</a>-<a class=\"bk\" href=\"https://shamela.ws/book/6056/182\" target=\"_blank\" rel=\"noopener\">182</a>"
+  },
+  {
+   "note": "sira-badr-two",
+   "type": "quote",
+   "severity": "minor",
+   "problem": "Al-Zuḥaylī's reason is cut short: he says the harm was to the Messenger and to his Companions.",
+   "evidence": [
+    {
+     "text": "فأمر بقتل عقبة بن أبي معيط والنضر بن الحارث، لشدة إيذائهما للرسول ﵊ ولصحبه",
+     "url": "https://shamela.ws/book/384/5730"
+    }
+   ],
+   "old": "<span lang=ar dir=rtl>لشدة إيذائهما للرسول</span> ('for the severity of their harm to the Messenger', the kind of harm not specified)",
+   "new": "<span lang=ar dir=rtl>لشدة إيذائهما للرسول ... ولصحبه</span> ('for the severity of their harm to the Messenger ... and his Companions', the kind of harm not specified)"
+  },
+  {
+   "note": "sira-badr-two",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The Āthār al-ḥarb link goes to the item page, not the page that holds the quotes. 'Two of the fifty Badr captives', 'لحالات خاصة', 'وتكون القاعدة المطردة في الأسرى هي العفو' and the Mūsā ibn ʿUqba footnote are all on scan leaf n406 (OCR text checked).",
+   "evidence": [
+    {
+     "text": "وتكون القاعدة المطردة في الأسرى هي العفو ... وكذلك فإن موسى بن عقبة ينكر في مغازيه أن يكون الرسول قتل أحدا من الأسرى غير عقبة بن أبي معيط",
+     "url": "https://archive.org/details/20260622_20260622_0929/page/n406/mode/1up"
+    }
+   ],
+   "old": "<a href=\"https://archive.org/details/20260622_20260622_0929\">Āthār al-ḥarb, section on killing captives, archive.org scan</a>",
+   "new": "<a class=\"bk\" href=\"https://archive.org/details/20260622_20260622_0929/page/n406/mode/1up\" target=\"_blank\" rel=\"noopener\">Āthār al-ḥarb, section on killing captives, archive.org scan leaf n406</a>"
+  },
+  {
+   "note": "sira-regular-soldier",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The love-verses clause is not Ibn Ḥajar's own addition. It belongs to the account he introduces with 'قال ابن إسحاق وغيره'.",
+   "evidence": [
+    {
+     "text": "قال ابن إسحاق وغيره: ... فرجع كعب إلى المدينة وتشبب بنساء المسلمين حتى آذاهم",
+     "url": "https://shamela.ws/book/1673/4165"
+    }
+   ],
+   "old": "and Ibn Ḥajar adds <span lang=ar dir=rtl>تشبب بنساء المسلمين حتى آذاهم</span>",
+   "new": "and Ibn Ḥajar, quoting Ibn Isḥāq and others, adds <span lang=ar dir=rtl>تشبب بنساء المسلمين حتى آذاهم</span>"
+  },
+  {
+   "note": "cmp-s16-qaswa",
+   "type": "link",
+   "severity": "minor",
+   "problem": "The book quote's label gives no volume or page. The linked page is Lisān 15/180.",
+   "evidence": [
+    {
+     "text": "والقسوة: الصلابة في كل شيء (ج15 - ص180)",
+     "url": "https://shamela.ws/book/1687/7791"
+    }
+   ],
+   "old": "<a class=\"bk\" href=\"https://shamela.ws/book/1687/7791\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab, q-s-w</a>",
+   "new": "<a class=\"bk\" href=\"https://shamela.ws/book/1687/7791\" target=\"_blank\" rel=\"noopener\">Lisān al-ʿArab 15/180, q-s-w</a>"
+  },
+  {
+   "note": "cmp-s11-mukadhdhib",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The sentence with جاحد أو مكذب is al-Awzāʿī's, as quoted by al-Qurṭubī. It is not al-Qurṭubī's own wording, and the letter itself introduces it with 'وقال الأوزاعي'.",
+   "evidence": [
+    {
+     "text": "وقال الأوزاعي: تؤخذ الجزية من كل عابد وثن أو نار أو جاحد أو مكذب",
+     "url": "https://shamela.ws/book/20855/3052"
+    }
+   ],
+   "old": "Minor mistranslation in the <a class=\"bk\" href=\"https://shamela.ws/book/20855/3052\" target=\"_blank\" rel=\"noopener\">al-Qurtubi quotation</a>.",
+   "new": "Minor mistranslation in the letter's quotation of al-Awzāʿī by way of <a class=\"bk\" href=\"https://shamela.ws/book/20855/3052\" target=\"_blank\" rel=\"noopener\">al-Qurṭubī</a>."
+  },
+  {
+   "note": "cmp-s9b-daesh",
+   "type": "attribution",
+   "severity": "minor",
+   "problem": "The letter's footnote dates the video's posting on YouTube to June 2014. It does not say when the video was made.",
+   "evidence": [
+    {
+     "text": "وهذا منشور على الإنترنت في موقع اليوتيوب في شهر ٦/ ٢٠١٤",
+     "url": "letter AR fn 16-36"
+    }
+   ],
+   "old": "since the group still went by that name when the video was made (the letter dates it to June 2014;",
+   "new": "since the group still went by that name when the video was posted (the letter dates the posting to June 2014;"
+  }
+ ],
+ "unchecked": [
+  "cmp-ali-envoys: cpj.org (Foley and Sotloff profiles) refused by the session's network proxy (HTTP 403); kidnapping dates not checked at source",
+  "sira-regular-soldier / sira-mecca-amnesty: Abū Dāwūd 4358 chain text continues on the next Shamela page (117359/3653), not opened; only the hadith heading was seen on the linked page",
+  "cmp-s11-mukadhdhib: the exact takdhīb definition was not found on Lisān 1/704-705 (the note paraphrases and does not quote it); no finding",
+  "cmp-s12-sabaya: ʿAbd al-Razzāq Muṣannaf no. 12760 is cited only as the al-Awsaṭ editor's footnote; not opened at source",
+  "sira-badr-two: Mūsā ibn ʿUqba's own words not checked (the note already says so); Haykal not checked"
+ ]
+}

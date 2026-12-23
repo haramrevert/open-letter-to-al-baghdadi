@@ -1,0 +1,45 @@
+{
+ "note": {
+  "id": "cq-A4-suyuti-itqan",
+  "cat": "context",
+  "severity": 1,
+  "section": "s1",
+  "title": "Al-Suyūṭī, al-Itqān 4/213: the exegete's sciences, in another author's words",
+  "en": [
+   "as did Al-Suyuti in Al-Itqan fi Ulum Al-Qur’an (Vol. 4, p.213)"
+  ],
+  "ar": [
+   "والحافظ جلال الدين السيوطي في ”الإتقان في علوم القرآن“ (٤/ ٢١٣)"
+  ],
+  "body": "<p><b>The page is right, but it does not give the mufti's conditions in al-Suyūṭī's own words: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete.</b> The passage opens <span lang=ar dir=rtl>وقال بعضهم: اختلف الناس في تفسير القرآن هل يجوز لكل أحد الخوض فيه؟</span> ('someone said: people differed on whether anyone may engage in interpreting the Qurʾān'), and the list belongs to one side of that dispute: <span lang=ar dir=rtl>ومنهم من قال: يجوز تفسيره لمن كان جامعا للعلوم التي يحتاج المفسر إليها وهي خمسة عشر علما</span> ('others said: it is permitted to interpret it for whoever combines the sciences the exegete needs, which are fifteen'), <a class=\"bk\" href=\"https://shamela.ws/book/11728/1371\" target=\"_blank\" rel=\"noopener\"><i>al-Itqān</i> 4/213</a>. The fifteenth is <span lang=ar dir=rtl>علم الموهبة</span>, knowledge God bestows on whoever acts on what he knows, which is not a discipline one can study.</p><p>'Similar things' is loose rather than false: the list overlaps with al-Juwaynī's, but it answers who may interpret the Qurʾān, not who may issue fatwas.</p>",
+  "sources": [
+   "al-Suyūṭī, al-Itqān fī ʿulūm al-Qurʾān 4/213 (ed. Abū al-Faḍl Ibrāhīm, al-Hayʾa al-Miṣriyya 1974; OpenITI 0911Suyuti.Itqan.Shamela0011728)"
+  ],
+  "report": "classical-quotes-audit.md A4",
+  "src": "r4-cq"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Citation correct in both versions; the list is the exegete's, reported from another author",
+  "basis": "Both versions cite al-Itqān 4/213 as 'similar things'; the page is right, its subject is the mufassir.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "C-153",
+   "approved_version": "C-153",
+   "apply_text": "· severity 2 · speaker · note 64 (cq-A4-suyuti-itqan)  \n*Items: I1454, I1455, I1458*\n\n- **Problem:** The list is reported from «بعضهم» (al-Itqān 4/213, https://shamela.ws/book/11728/1371), but after the quoted author's «قال ... قال», al-Suyūṭī answers in his own voice (4/216, https://shamela.ws/book/11728/1374): «قلت: ولعلك تستشكل علم الموهبة وتقول هذا شيء ليس في قدرة الإنسان وليس كما ظننت من الإشكال والطريق في تحصيله ارتكاب الأسباب الموجبة له من العمل والزهد». So he adopts the list, and the note's 'not a discipline one can study' is the objection he rejects. The fifteenth science is on 4/215 (https://shamela.ws/book/11728/1373). The note's main point stands: the list is for the exegete, not the mufti.\n- **Now:** The page is right, but it does not give the mufti's conditions in al-Suyūṭī's own words: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete.  ||  which is not a discipline one can study\n- **Proposed:** The page is right, but it does not give the mufti's conditions: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete, a list al-Suyūṭī then adopts in his own voice (4/216: «قلت: ولعلك تستشكل علم الموهبة ... وليس كما ظننت من الإشكال», 'I say: perhaps you find the knowledge of divine gift a difficulty ... it is not the difficulty you think').  ||  which al-Suyūṭī says is gained not by study but by practice and renunciation (4/216)  (and cite 4/215 for the fifteenth science)",
+   "original_proposal": "**C-153** · severity 2 · speaker · note 64 (cq-A4-suyuti-itqan)  \n*Items: I1454, I1455, I1458*\n\n- **Problem:** The list is reported from «بعضهم» (al-Itqān 4/213, https://shamela.ws/book/11728/1371), but after the quoted author's «قال ... قال», al-Suyūṭī answers in his own voice (4/216, https://shamela.ws/book/11728/1374): «قلت: ولعلك تستشكل علم الموهبة وتقول هذا شيء ليس في قدرة الإنسان وليس كما ظننت من الإشكال والطريق في تحصيله ارتكاب الأسباب الموجبة له من العمل والزهد». So he adopts the list, and the note's 'not a discipline one can study' is the objection he rejects. The fifteenth science is on 4/215 (https://shamela.ws/book/11728/1373). The note's main point stands: the list is for the exegete, not the mufti.\n- **Now:** The page is right, but it does not give the mufti's conditions in al-Suyūṭī's own words: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete.  ||  which is not a discipline one can study\n- **Proposed:** The page is right, but it does not give the mufti's conditions: it reports, from an unnamed author, the sciences one view requires of the Qurʾān exegete, a list al-Suyūṭī then adopts in his own voice (4/216: «قلت: ولعلك تستشكل علم الموهبة ... وليس كما ظننت من الإشكال», 'I say: perhaps you find the knowledge of divine gift a difficulty ... it is not the difficulty you think').  ||  which al-Suyūṭī says is gained not by study but by practice and renunciation (4/216)  (and cite 4/215 for the fifteenth science)",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0328",
+   "approved_version": "M-0328",
+   "apply_text": "No link.",
+   "original_proposal": "**M-0328** (I1461, link): No link.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

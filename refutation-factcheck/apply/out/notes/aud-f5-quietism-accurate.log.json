@@ -1,0 +1,122 @@
+[
+ {
+  "id": "C-121",
+  "status": "conflict",
+  "detail": "Revision applied in paragraph 1 in full. It overlaps C-122.r1, which quotes the same ʿIyāḍ rule and the same answer to Ibn Mujāhid; to avoid printing them twice, C-122.r1's repeats now refer back to this paragraph ('quoted above')."
+ },
+ {
+  "id": "C-122",
+  "status": "conflict",
+  "detail": "Revision applied as the new second and third paragraphs (al-Māwardī, al-Qurṭubī, al-Jaṣṣāṣ, al-Juwaynī and al-Nawawī's harm-weighing, Muslim 1838, Ibn Kathīr, Faḍl Murād marked modern, Ibn Ḥazm, Ibn Ḥajar's Tahdhīb, closing). Its ʿIyāḍ quotes duplicate C-121.r1, so they are given here as back-references; the old Ibn Ḥazm 4/135 quote kept inside its Ibn Ḥazm sentence. al-Nawawī 2/25 cited as 2/25-26 since the evidence gives two pages."
+ },
+ {
+  "id": "C-123",
+  "status": "applied",
+  "detail": "al-Qurṭubī's other view (1/271-272) quoted after his 'majority' report, with the remark that its last clause goes beyond the letter."
+ },
+ {
+  "id": "C-124",
+  "status": "already",
+  "detail": "Covered by C-122.r1, which quotes al-Jaṣṣāṣ 1/86 in full (including «وكان مذهبه مشهورا» and al-Awzāʿī) with its link."
+ },
+ {
+  "id": "C-125",
+  "status": "applied",
+  "detail": "Fatḥ 13/8 report from others and Ibn Baṭṭāl's consensus claim (13/7) added."
+ },
+ {
+  "id": "C-126",
+  "status": "applied",
+  "detail": "Revision applied: the encyclopedia's majority claim (31/227) set against al-Qurṭubī's majority, before the exception."
+ },
+ {
+  "id": "C-127",
+  "status": "applied",
+  "detail": "Revision applied to the al-Yaqoubi lead sentence."
+ },
+ {
+  "id": "M-0183",
+  "status": "applied",
+  "detail": "al-Māwardī: next line (return to office on regaining probity) noted; the passage speaks of the imamate lapsing."
+ },
+ {
+  "id": "M-0184",
+  "status": "applied",
+  "detail": "Ibn Ḥazm's opposite camp on 4/132 added; the al-Ḥasan al-Baṣrī tension between Ibn Ḥazm and Ibn Taymiyya stated."
+ },
+ {
+  "id": "M-0185",
+  "status": "applied",
+  "detail": "Creed cited as 2/540 and its continuation «ما لم يأمروا بمعصية» added."
+ },
+ {
+  "id": "M-0186",
+  "status": "applied",
+  "detail": "The letter's Arabic deposition clause (بغير فتنة وبغير خروج مسلح وبغير دماء ... لكن لا يخرج عليه) quoted beside the English."
+ },
+ {
+  "id": "M-0187",
+  "status": "applied",
+  "detail": "Mawsūʿa 19/113 links both Shamela pages (11524, 11525); encyclopedia marked modern. The opening consensus line was not quoted, so the optional wording was not needed."
+ },
+ {
+  "id": "M-0188",
+  "status": "applied",
+  "detail": "Primary source named in the body and sources (Tam Hussein, The Majalla, 13 Aug 2013). No URL for the interview was available in the materials, so it is cited without a link."
+ },
+ {
+  "id": "M-0189",
+  "status": "applied",
+  "detail": "Prayer sentence replaced as revised. No URL for a source on al-Būṭī's killing was available in the materials (Wikipedia is not reachable from here); the Wikipedia al-Yaqoubi entry remains the linked source."
+ },
+ {
+  "id": "M-0190",
+  "status": "applied",
+  "detail": "Revision applied ('a leading Damascus scholar'); Carnegie piece of 25 May 2013 added to sources beside Wikipedia, both marked modern. No Carnegie URL was available, so it is cited without a link."
+ },
+ {
+  "id": "M-0191",
+  "status": "applied",
+  "detail": "Source rendered as an https link."
+ },
+ {
+  "id": "M-0192",
+  "status": "applied",
+  "detail": "Source rendered as an https link; 13/7 added for Ibn Baṭṭāl."
+ },
+ {
+  "id": "M-0193",
+  "status": "applied",
+  "detail": "Source rendered as an https link; 19/113 continuation page 11525 added."
+ },
+ {
+  "id": "M-0194",
+  "status": "applied",
+  "detail": "Source rendered as an https link."
+ },
+ {
+  "id": "M-0195",
+  "status": "applied",
+  "detail": "Source rendered as an https link; 1/272 added for the second view."
+ },
+ {
+  "id": "M-0196",
+  "status": "applied",
+  "detail": "Source rendered as an https link."
+ },
+ {
+  "id": "M-0197",
+  "status": "applied",
+  "detail": "Source rendered as an https link; volume given (2/540)."
+ },
+ {
+  "id": "M-0198",
+  "status": "applied",
+  "detail": "Source rendered as an https link."
+ },
+ {
+  "id": "C-120",
+  "status": "applied",
+  "detail": "wrong_in basis replaced: deposition and armed rising separated."
+ }
+]

@@ -1,0 +1,61 @@
+{
+ "note": {
+  "id": "ef-f-muthla",
+  "cat": "accurate",
+  "severity": 1,
+  "section": "s18",
+  "title": "Mutilation of corpses: the Ḥanafī manual forbids it",
+  "en": [
+   "Not only have you mutilated corpses"
+  ],
+  "ar": [
+   "أما بالنسبة للمثلة وهي التمثيل بالجثث"
+  ],
+  "body": "<p><b>Accurate on mutilation: the <i>Hidāya</i> forbids it and treats the one report of mutilation in Mohammed's time as abrogated.</b></p><p>Al-Marghīnānī, <a class=\"bk\" href=\"https://shamela.ws/book/11820/510\" target=\"_blank\" rel=\"noopener\"><i>al-Hidāya</i> 2/380</a>: <span lang=ar dir=rtl>وينبغي للمسلمين أن لا يغدروا ولا يغلوا ولا يمثلوا ... والمثلة المروية في قصة العرنيين منسوخة بالنهي المتأخر</span> ('the Muslims should not act treacherously, steal from the spoils, or mutilate ... the mutilation reported in the story of the ʿUranīs is abrogated by the later prohibition').</p><p>The ʿUranī report concedes that mutilation occurred under Mohammed; the Ḥanafī answer is abrogation, not denial.</p>",
+  "sources": [
+   "al-Marghīnānī, al-Hidāya 2/380 (shamela.ws/book/11820/510)"
+  ],
+  "report": "Audit Part F §3 (muthla)",
+  "src": "r2-ef"
+ },
+ "wrong_in": {
+  "wrong_in": "none",
+  "verdict_line": "Accurate in both versions",
+  "basis": "Both versions condemn mutilation (AR «أما بالنسبة للمثلة وهي التمثيل بالجثث»); the Ḥanafī Hidāya forbids it.",
+  "redline": []
+ },
+ "changes": [
+  {
+   "id": "M-0917",
+   "approved_version": "M-0917",
+   "apply_text": "المثلة = mutilation (Lisān: مثل بالقتيل: جدعه, cutting off nose, ears etc.); the letter's gloss 'التمثيل بالجثث' (mutilating corpses) is correct; classically muthla also covers mutilating the living as punishment, as in the ʿUranī report.",
+   "original_proposal": "**M-0917** (I3771, lexicon): المثلة = mutilation (Lisān: مثل بالقتيل: جدعه, cutting off nose, ears etc.); the letter's gloss 'التمثيل بالجثث' (mutilating corpses) is correct; classically muthla also covers mutilating the living as punishment, as in the ʿUranī report.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0918",
+   "approved_version": "M-0918",
+   "apply_text": "The same page of al-Hidāya (2/380, https://shamela.ws/book/11820/510) permits burning the enemy, flooding them, cutting their trees and shooting at them even when Muslim captives or children are used as shields (Agent 2). 'Accurate on mutilation' is right, but the Hidāya's restraint is narrow.",
+   "original_proposal": "**M-0918** (I3772, application): The same page of al-Hidāya (2/380, https://shamela.ws/book/11820/510) permits burning the enemy, flooding them, cutting their trees and shooting at them even when Muslim captives or children are used as shields (Agent 2). 'Accurate on mutilation' is right, but the Hidāya's restraint is narrow.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0919",
+   "approved_version": "M-0919",
+   "apply_text": "'وينبغي للمسلمين أن لا ...': ينبغي alone can mean recommendation in later fiqh usage; here the prohibition is carried by the hadith cited (النهي), and the note's title 'forbids' is fair. Translation 'should not' is right.",
+   "original_proposal": "**M-0919** (I3773, lexicon): 'وينبغي للمسلمين أن لا ...': ينبغي alone can mean recommendation in later fiqh usage; here the prohibition is carried by the hadith cited (النهي), and the note's title 'forbids' is fair. Translation 'should not' is right.",
+   "evidence": [],
+   "choice": ""
+  },
+  {
+   "id": "M-0920",
+   "approved_version": "M-0920",
+   "apply_text": "'the Ḥanafī answer is abrogation, not denial' is right for the Ḥanafīs, but the other answer in the sources is retaliation: Anas, in Muslim (no. 1671), 'إنما سمل النبي ﷺ أعين أولئك لأنهم سملوا أعين الرعاء' (number from Agent 2's note on the ʿUranī report, not read on the page here). The note's line implies abrogation is the only reply.",
+   "original_proposal": "**M-0920** (I3774, application): 'the Ḥanafī answer is abrogation, not denial' is right for the Ḥanafīs, but the other answer in the sources is retaliation: Anas, in Muslim (no. 1671), 'إنما سمل النبي ﷺ أعين أولئك لأنهم سملوا أعين الرعاء' (number from Agent 2's note on the ʿUranī report, not read on the page here). The note's line implies abrogation is the only reply.",
+   "evidence": [],
+   "choice": ""
+  }
+ ]
+}

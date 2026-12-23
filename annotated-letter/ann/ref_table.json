@@ -3,7 +3,7 @@
   "where": "intro",
   "cited": "Q 103:1-3",
   "status": "ok",
-  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse (epigraph: Pickthall verbatim)"
+  "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse (epigraph: Pickthall's wording, but it drops 'in': 'man is a state of loss')"
  },
  {
   "where": "intro",
@@ -528,10 +528,10 @@
   "note": "sura name/number/verse correct; English wording matches the verse; Arabic cites the same verse"
  },
  {
-  "where": "s8",
+  "where": "s23 fn56",
   "cited": "Q 8:75 (fn56, al-Razi on al-Anfal)",
-  "status": "ok",
-  "note": "Arabic gives the same verse"
+  "status": "wrong",
+  "note": "Mafātīḥ 15/515 is on Q 8:72, not 8:75; the Arabic gives the same verse. Item rd-razi-homeland"
  },
  {
   "where": "intro fn1",
@@ -561,7 +561,7 @@
   "where": "s3 fn7",
   "cited": "Tirmidhi 2950 (Tafsir)",
   "status": "ok",
-  "note": "graded daif by Shakir, al-Albani, Zubair Ali Zai (dataset)",
+  "note": "al-Tirmidhī: «حسن»; weak per al-Albānī and others",
   "url": "https://shamela.ws/book/1435/5031"
  },
  {
@@ -585,8 +585,8 @@
   "where": "s4 fn9",
   "cited": "Abu Dawud 4904 (Adab)",
   "status": "ok",
-  "note": "graded daif by al-Albani and others (dataset)",
-  "url": "https://shamela.ws/book/117359/4154"
+  "note": "ḥasan li-ghayrihi per al-Arnaʾūṭ; weak per al-Albānī",
+  "url": "https://shamela.ws/book/117359/4153"
  },
  {
   "where": "s4 fn10",
@@ -637,7 +637,7 @@
   "where": "s8 fn17",
   "cited": "Muwatta' 490 (K. al-Nida' li-l-Salah); Tirmidhi (Da'awat) [AR: 3377]; Ibn Majah 3790 (Adab); Hakim 1/673",
   "status": "wrong",
-  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Item ref-muwatta-abu-darda",
+  "note": "Muwattaʾ version is Abū al-Dardāʾ's own words, in Kitāb al-Qurʾān (no. 492 ʿAbd al-Bāqī); Tirmidhī 3377, Ibn Mājah 3790 and al-Ḥākim 1/673 no. 1825 are correct. Collectors' remarks: al-Tirmidhī leaves 3377 ungraded and notes «وروى بعضهم عنه فأرسله» (some transmit it from him as mursal); al-Ḥākim: «صحيح الإسناد ولم يخرجاه». Item ref-muwatta-abu-darda",
   "url": "https://shamela.ws/book/1435/5573",
   "links": [
    {
@@ -808,8 +808,14 @@
   "where": "s14 fn47",
   "cited": "Ibn Majah 224; Tabarani, al-Kabir 10/195",
   "status": "ok",
-  "note": "Ibn Majah 224 correct (graded very weak by al-Albani, Arna'ut); Tabarani page unchecked",
-  "url": "https://shamela.ws/book/1198/267"
+  "note": "Ibn Majah 224 correct (chain weak per al-Būṣīrī; ḥasan by its many routes per al-Mizzī and al-Suyūṭī; al-Albānī: sound without the addition \"and whoever gives knowledge to the unworthy...\", which is very weak); al-ʿIrāqī «قد صحح بعض الأئمة بعض طرقه» and Ibn Ḥajar «وهو حسن» for Ibn Mājah's wording, Kashf al-khafāʾ 2/49; Tabarani page unchecked",
+  "url": "https://shamela.ws/book/1198/267",
+  "note_links": [
+   {
+    "text": "Kashf al-khafāʾ 2/49",
+    "url": "https://shamela.ws/book/9576/598"
+   }
+  ]
  },
  {
   "where": "s14 fn48",
@@ -979,14 +985,15 @@
  {
   "where": "s8 fn24",
   "cited": "Ibn Abi Shayba, Musannaf 6/498",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "6/498 nos. 33276–33277 (al-Ḥūt ed.). Item rd-mecca-retreating",
+  "url": "https://shamela.ws/book/9944/37759"
  },
  {
   "where": "s8 fn26",
   "cited": "Bayhaqi, Sunan Kubra 9/90; al-Marwazi, Musnad Abi Bakr 21",
   "status": "unchecked",
-  "note": "OpenITI Kubra file has no page markers"
+  "note": "page 9/90 not seen in the letter's edition; the report is at ʿIlmiyya 9/153 nos. 18150–18151, and al-Marwazī no. 21 is found. Item cmp-s8d-deacons"
  },
  {
   "where": "s8 fn27",
@@ -1005,7 +1012,7 @@
   "where": "s9 fn32",
   "cited": "al-Haythami, Majma' al-zawa'id 1/106",
   "status": "ok",
-  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159). Item aud-p18-qiblah",
+  "note": "confirmed in the Qudsī pagination (Dār al-Rayyān/Dār al-Kitāb al-ʿArabī 1407 reprint): chapter begins at 1/106, ʿĀʾisha's report at 1/107 (= Asad ed. 2/155–159); the link goes to the Asad edition (2/155), not to the Qudsī pagination cited. Item aud-p18-qiblah",
   "url": "https://shamela.ws/book/96615/622"
  },
  {
@@ -1031,8 +1038,9 @@
  {
   "where": "s11 fn44",
   "cited": "al-Qurtubi, Tafsir 8/110",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "8/110 holds the passage, on Q 9:29 (jizya). Item aud-f9c-maliki-only",
+  "url": "https://shamela.ws/book/20855/3052"
  },
  {
   "where": "s12 fn45",
@@ -1049,14 +1057,16 @@
  {
   "where": "s21 fn52",
   "cited": "al-Hakim, Mustadrak 2/342",
-  "status": "unchecked",
-  "note": "OpenITI file has no page markers"
+  "status": "ok",
+  "note": "2/342 no. 3219, the Ṭāwūs report from Ibn ʿAbbās. Item rd-ibn-abbas-levels",
+  "url": "https://shamela.ws/book/2266/3336"
  },
  {
   "where": "s23 fn56",
   "cited": "al-Razi, Mafatih al-ghayb 15/515",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "page 15/515 holds the passage; it is on Q 8:72, and the wrong verse number is counted in the Q 8:75 row. Item rd-razi-homeland",
+  "url": "https://shamela.ws/book/23635/2712"
  },
  {
   "where": "s23 fn58",
@@ -1068,8 +1078,9 @@
  {
   "where": "conclusion fn62",
   "cited": "al-Razi, Mafatih al-ghayb 18/412",
-  "status": "unchecked",
-  "note": ""
+  "status": "ok",
+  "note": "correct page: 18/412 holds the passage, which al-Rāzī labels Muʿtazilī and rejects. Item cmp-concl-11-119",
+  "url": "https://shamela.ws/book/23635/3137"
  },
  {
   "where": "ali fn65",
@@ -1082,6 +1093,6 @@
   "where": "s14 fn47 (AR only)",
   "cited": "al-'Ajluni, Kashf al-khafa' 2/654",
   "status": "wrong",
-  "note": "no page 654 in vol. 2 in four editions read; the entry is no. 1665, 2/49–50 (Hindāwī ed.; al-Qudsī 2/44–45; al-Qallāsh 2/56–57). Not in English. Item cq-D5b-kashf-page"
+  "note": "no page 654 in vol. 2 in three editions read; the entry is no. 1665, 2/49–50 (Hindāwī ed.; al-Qudsī 2/44–45; al-Qallāsh 2/56–57). Not in English. Item cq-D5b-kashf-page"
  }
 ]
