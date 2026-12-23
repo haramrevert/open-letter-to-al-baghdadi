@@ -11,12 +11,6 @@
    }
   ]
  },
- "aud-mufti-standard": {
-  "wrong_in": "none",
-  "basis": "Background note; it marks no error in either text.",
-  "verdict_line": "Background: no error marked",
-  "redline": []
- },
  "aud-opinion-or-rulings": {
   "wrong_in": "none",
   "basis": "Background note; it marks no error in either text.",
@@ -336,7 +330,7 @@
  "cmp-sum1-ijtihad": {
   "wrong_in": "en",
   "verdict_line": "Wrong in the English only: 'learning requirements' hides the mujtahid standard",
-  "basis": "The Arabic «لشروط الاجتهاد المنصوص عليها في كتب الأصول» is the uṣūl scholars' own definition of the mufti (Ibn al-Humām, Fatḥ al-qadīr 7/256), a bar most signatories do not meet; the English 'necessary learning requirements' drops it.",
+  "basis": "The Arabic «لشروط الاجتهاد المنصوص عليها في كتب الأصول» is the uṣūl scholars' own definition of the mufti (Ibn al-Humām, Fatḥ al-qadīr 7/256); the English 'necessary learning requirements' drops it.",
   "redline": [
    {
     "lang": "en",
@@ -1311,99 +1305,11 @@
   "basis": "The Arabic states the same rule (لكن لا يجوز أن تحمل آية ... على حدث حصل بعد ١٤٠٠ عام) and the same \"هذا من وعد الله\".",
   "redline": []
  },
- "sig-gomaa-kharijites-2013": {
-  "wrong_in": "none",
-  "verdict_line": "Rule stated in both versions; a signatory's own record breaks it",
-  "basis": "Both versions state the rule (EN summary 6; AR «لا يجوز في الإسلام قتل النفس البريئة»); the note concerns a signatory's record, not an error in either text.",
-  "redline": []
- },
- "sig-hilali-inheritance-2018": {
-  "wrong_in": "none",
-  "verdict_line": "Rule stated in both versions; a signatory later broke it",
-  "basis": "EN summary 1 and AR summary 1 both require fatwas to follow the classical method and all the texts; the note concerns a signatory's 2018 record.",
-  "redline": []
- },
- "sig-halabi-lajna-21517": {
-  "wrong_in": "none",
-  "verdict_line": "Same claim in both versions; the opposing fatwa goes unmentioned",
-  "basis": "EN and AR §21 both give Ibn Abbas's 'kufr duna kufr' («كفر دون كفر») with no mention of the opposing view; no wording error.",
-  "redline": []
- },
  "sig-baghdadi-doctorate": {
   "wrong_in": "none",
   "verdict_line": "Background: the title is accurate in both versions",
   "basis": "Both versions call him 'Dr.' (AR «الدكتور»); he did hold a doctorate, so neither is wrong.",
   "redline": []
- },
- "sig-ranking-overview": {
-  "wrong_in": "none",
-  "verdict_line": "Background: counts against the letter's own standard",
-  "basis": "The list is the same person-for-person in both versions (alphabetised differently); the note adds counts, not a correction.",
-  "redline": []
- },
- "sig-ar-honorific-lay-heads": {
-  "wrong_in": "ar",
-  "verdict_line": "Arabic inflates lay leaders to religious scholars",
-  "basis": "EN lists the three with no title; AR prefixes «فضيلة الشيخ» to each; the sources show no religious training.",
-  "redline": []
- },
- "sig-en-muslim-scholar": {
-  "wrong_in": "en",
-  "verdict_line": "English titles go beyond the Arabic",
-  "basis": "AR gives «باحث شرعي», «مفكر إسلامي» and «الأستاذ»; EN gives 'Muslim Scholar', 'Dr.' and 'Prof.'.",
-  "redline": [
-   {
-    "lang": "en",
-    "strike": "Muslim Scholar, Egypt",
-    "fix": "Shari'a researcher, Egypt"
-   }
-  ]
- },
- "sig-titles-both": {
-  "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: no doctorate; associate, not full, professor",
-  "basis": "EN 'Dr.'/'Prof.' and AR «الدكتور»/«الأستاذ الدكتور» match each other; the persons' own CVs show no doctorate (34) and associate rank (77).",
-  "redline": [
-   {
-    "lang": "en",
-    "strike": "Sheikh Dr. Ra’ed",
-    "fix": "Sheikh Ra’ed"
-   },
-   {
-    "lang": "ar",
-    "strike": "الشيخ الدكتور رائد",
-    "fix": "الشيخ رائد"
-   }
-  ]
- },
- "sig-amir-mansoura": {
-  "wrong_in": "both",
-  "verdict_line": "Wrong in both versions: al-Azhar's faculty in Mansoura",
-  "basis": "EN 'Al-Mansoura University' and AR «جامعة المنصورة» agree; al-Azhar's own profile places the faculty in al-Azhar.",
-  "redline": [
-   {
-    "lang": "en",
-    "strike": "Al-Mansoura University",
-    "fix": "Al-Azhar University, Mansoura"
-   },
-   {
-    "lang": "ar",
-    "strike": "جامعة المنصورة",
-    "fix": "جامعة الأزهر بالمنصورة"
-   }
-  ]
- },
- "sig-tamimi-china": {
-  "wrong_in": "ar",
-  "verdict_line": "Wrong in the Arabic: China for Iceland",
-  "basis": "EN gives Iceland; AR gives «بآيسلندا – الصين», naming Iceland and then China as the country.",
-  "redline": [
-   {
-    "lang": "ar",
-    "strike": "آيسلندا – الصين",
-    "fix": "آيسلندا"
-   }
-  ]
  },
  "rec-onrecord-slavery": {
   "wrong_in": "both",
@@ -1465,12 +1371,6 @@
   "basis": "Both versions say Mohammed did not kill or permit killing the hypocrites (AR «لم يقتل المخالفين له من المنافقين ولم يأذن لأحد بقتلهم»), with the same fn. 13.",
   "redline": []
  },
- "late-onrecord-s21-syria": {
-  "wrong_in": "none",
-  "verdict_line": "Same rule in both versions; two signers broke it in 2012",
-  "basis": "Arabic «بغير فتنة وبغير خروج مسلح وبغير دماء ... لكن لا يخرج عليه» and the English 'without ... armed rebellion or bloodshed. However, he is not rebelled against' state the same rule.",
-  "redline": []
- },
  "rec-onrecord-captives": {
   "redline": [],
   "verdict_line": "Contradicted on record in both versions",
@@ -1511,12 +1411,6 @@
   "wrong_in": "none",
   "verdict_line": "Holds for the route of pledge in both versions",
   "basis": "The Arabic asks the same question (من الذي ولاكم على الأمة؟ هل هي جماعتكم؟) as the English; the question concerns a group's pledge, and the note adds that conquest is judged differently.",
-  "redline": []
- },
- "r4-sum2-arabic-mastery": {
-  "wrong_in": "none",
-  "verdict_line": "Rule stated in both versions; several signatories have no recorded training to meet it",
-  "basis": "EN summary 2 ('without mastery of the Arabic language') and AR «دون إتقان اللغة العربية» state the same rule; the note concerns the signatories' records. The body's Arabic «فهم» against the English 'mastery' is noted, not marked as an error.",
   "redline": []
  },
  "cq-A4-suyuti-itqan": {
