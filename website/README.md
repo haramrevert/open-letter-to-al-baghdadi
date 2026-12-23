@@ -8,4 +8,4 @@
 - `python3 check_merge.py [-v]`: checks that no Arabic quotation or book link was lost in the merge; `-v` lists the sentences left out.
 - `python3 build_site.py`: writes `dist/index.html` and reports dead links and any baseline book link missing from the site.
 
-Merged so far: jihad. The other topics are grouped by claim and still hold the original notes.
+All topics are merged: one entry per claim, in `content/jihad.py` and the modules that `content/merged.py` loads (method, takfir, scripture, slavery, coercion, punishments, rule). `content/topics.py` holds the claims, their verdicts and their notes.

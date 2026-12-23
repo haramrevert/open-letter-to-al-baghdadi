@@ -14,7 +14,7 @@ VERDICT = {'false': 'False', 'misleading': 'Misleading', 'disputed': 'Disputed',
 label = lambda e: VERDICT[e['verdict']] + (' but incomplete' if e.get('gap') else '')
 BASEPAGE = rd(BASE, 'dist', 'letter-to-baghdadi-annotated.html')
 
-TOPICS = [dict(id=i, title=t, sub=s, sec=sec, merged=es is None, entries=es or JH.ENTRIES) for i, t, s, sec, es in TP.TOPICS]
+TOPICS = [dict(id=i, title=t, sub=s, sec=sec, merged=es is None or all(e.get('groups') for e in es), entries=es or JH.ENTRIES) for i, t, s, sec, es in TP.TOPICS]
 ENTRIES = {e['id']: e for t in TOPICS for e in t['entries']}
 HOME = {}                                                  # note id -> anchor of the claim that holds it
 for e in ENTRIES.values():
@@ -55,10 +55,10 @@ def said(e):
         pick = lambda spec: [NOTES[n][l][i] for n, l, ix in spec for i in (ix if ix is not None else range(len(NOTES[n][l])))]
         en, ar = pick(e['claim']), pick([(n, 'ar', ix) for n, ix in e['claim_ar']])
     else:
-        en = [s for n in e['notes'] for s in NOTES[n]['en'] or []][:3]; ar = [s for n in e['notes'] for s in NOTES[n]['ar'] or []][:3]
+        ns = sorted(e['notes'], key=lambda n: n.startswith('es-')); en = [s for n in ns for s in NOTES[n]['en'] or []]; ar = [s for n in ns for s in NOTES[n]['ar'] or []]
     def uniq(l):
         l = [re.sub(r'<[^>]+>', '', s).strip() for s in l]; return [s for i, s in enumerate(l) if s not in l[:i] and not any(s != o and s in o for o in l)]
-    en, ar = uniq(en), uniq(ar)
+    en, ar = uniq(en)[:6], uniq(ar)[:6]
     if not en and not ar: return ''
     return ('<div class="said"><h3>The letter says</h3><div>' + ''.join(f'<p>“{E(s)}”</p>' for s in en) + '</div><div lang="ar" dir="rtl">' + ''.join(f'<p>«{E(s)}»</p>' for s in ar) + '</div></div>')
 

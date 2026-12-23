@@ -48,6 +48,46 @@ def find(text, phrase, start=0, where=''):
     if j < 0: raise ValueError(f'{where}: not found: {phrase!r}')
     return j
 
+# Wording that pointed at something in the old notes and has nothing to point at here: (old, new).
+DONE = set()
+READER = [
+    ("'Jihad is defensive'. The early antecedents", 'The early antecedents'),
+    ('the audit found the substance defensible', 'the substance is defensible'),
+    ('Al-Manīʿ, a founding member of the Council of Senior Scholars, did not sign the letter. ', ''),
+    ("School's best reply (Ibn Nujaym", "The Ḥanafīs' best reply (Ibn Nujaym"),
+    (' (see the 9:29 note)', ''),
+    ("The page numbers here are the al-Turkī edition's; other notes cite the Maktabat al-Qāhira edition of al-Mughnī, whose volumes differ. ", ''),
+    ("The note's reading is classical", 'The reading that blames the builders is classical'),
+    ('The lexicon the page cites on naṣīḥa', 'Lisān al-ʿArab, on naṣīḥa,'),
+    ('(see the oath fatwa in the homeland note)', '(see the oath fatwa below)'),
+    (' (list A)', ''),
+    ('(see the appendix note)', '(see <a href="#black-banners">the black banners</a>)'),
+    ('Sorted by kind, each with its grade:', ''),
+    ('(5) The other side:', 'The other side:'),
+    ('The same tafsīr records Qatāda', "Al-Qurṭubī's tafsīr records Qatāda"),
+    ('The same book, quoting Ibn Isḥāq', 'Al-Bidāya, quoting Ibn Isḥāq'),
+    ('The commentary on that report reads', 'The commentary on Abū Dāwūd no. 2682, the report of the sons of the Anṣār, reads'),
+    ('On the Paradise reading the saying', "On al-Qārī's Paradise reading the saying"),
+    ("denies exactly that premise (below)", 'denies exactly that premise'),
+    ('On the same page Ibn Qudāma reports', 'In al-Mughnī 9/212 Ibn Qudāma reports'),
+    ('One route listed there runs', "One route in al-Shawkānī's list runs"),
+    ('not to be buried with them (', 'not to be buried with Mohammed and his two companions ('),
+]
+def tidy(h):
+    """Pointers to numbered notes mean nothing on the website, where each claim has one entry."""
+    for a, b in READER:
+        t, pos = plain_map(h); i = t.find(a)
+        if i < 0: continue
+        DONE.add(a); s, e = pos[i][0], pos[i + len(a) - 1][1]
+        h = h[:s] + b + ''.join(x[0] for x in TAG.finditer(h[s:e])) + h[e:]
+    h = re.sub(r"\s*(?:<em>)?See the §\d+ note[^.<]*\.(?:</em>)?", '', h)
+    h = re.sub(r"\s*\((?:see|and) the §\d+ note[^()<>]*\)", '', h)
+    h = re.sub(r"\s*(?:<em>)?See (?:also )?the notes? (?:on|in|to) §[^.<]*\.(?:</em>)?", '', h)
+    h = re.sub(r"^(?:<(?:b|em|strong)>)?Best defence:(?:</(?:b|em|strong)>)?\s*", '', h)      # the heading already says so
+    h = re.sub(r"\s*\(see the next note\)", '', h)
+    h = re.sub(r"\s*\((?:see|on this see) (?:also )?the notes? [^()<>]*\)", '', h)
+    return re.sub(r"; see (?:also )?the notes? [^()<>;]*\)", ')', h)
+
 class T:
     def __init__(self, note, block, a=None, b=None, drop=(), sub=(), pre='', post=''):
         self.note, self.block, self.pre, self.post = note, block, pre, post
@@ -68,6 +108,9 @@ class T:
             if old in h: h = h.replace(old, new, 1)
             elif html.escape(old, quote=False) in h: h = h.replace(html.escape(old, quote=False), new, 1)
             else: self.missed = getattr(self, 'missed', []) + [old]
-        self.html = re.sub(r'^(\s|</\w+>)*(False as|)', lambda m: m[2], h).strip()
+        self.html = tidy(re.sub(r'^(\s|</\w+>)*(False as|)', lambda m: m[2], h).strip())
 
-    def render(self): return self.pre + self.html + self.post
+    def render(self):
+        h = self.html
+        if not self.pre: h = re.sub(r'^((?:<[^>]+>)*)([a-z])', lambda m: m[1] + m[2].upper(), h)      # a passage cut mid-sentence
+        return self.pre + h + self.post

@@ -1,9 +1,11 @@
 """Topics and claims. Every baseline note belongs to exactly one claim (build_site.py stops if one is missing or used twice).
-E(id, title, verdict, points of the executive summary, notes, one-line answer). The jihad topic is merged in jihad.py;
-in the others the notes still stand separately under their claim."""
+E(id, title, verdict, points of the executive summary, notes, one-line answer). The merged text comes from jihad.py and,
+through merged.py, from the other content modules; the short answer given there replaces the one here."""
 
 GAP = {'no-oversimplifying', 'rights-of-women', 'rights-of-children', 'hudud-procedure', 'mutilation', 'duty-to-learn', 'hypocrites-spared'}     # accurate but incomplete
-def E(id, title, verdict, points, notes, short): return dict(gap=id in GAP, id=id, title=title, verdict=verdict, points=points, notes=notes.split(), short=short)
+from content.merged import M
+def E(id, title, verdict, points, notes, short):
+    return {**dict(gap=id in GAP, id=id, title=title, verdict=verdict, points=points, notes=notes.split(), short=short), **M.get(id, {})}
 
 TOPICS = [
 ('self-claims', "The letter's own claims", "Whom it speaks for, and how it says it works", 'intro', [

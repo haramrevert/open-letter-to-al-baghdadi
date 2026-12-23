@@ -5,6 +5,7 @@ note word for word. a/b: first and last words kept. drop: stretches left out bec
 already stands elsewhere in the topic. check_merge.py proves no Arabic quotation or link was lost.
 """
 from merge import T
+from content.shared import MANUALS
 
 DEF, TAY, KIF = 'aud-f1-defensive-schools', 'aud-f1-ibn-taymiyya', 'aud-f1-fard-kifaya'
 ODEF, HARB, A190 = 'ef-origin-defensive', 'ef-f-cause-harb', 'asb-2-190-omits'
@@ -21,7 +22,7 @@ dict(id='jihad-defensive', title='Jihad is only defensive', verdict='false', poi
   notes=[DEF, TAY, ODEF, HARB, A190, REC, ES8],
   claim=[(DEF, 'en', [0, 1, 2]), (TAY, 'en', [0]), (HARB, 'en', [0]), (ES8, 'en', None)],
   claim_ar=[(DEF, [0, 1, 2]), (TAY, [0, 1]), (HARB, [0])],
-  short="The manuals of all four schools make war on unbelievers a standing duty that Muslims may begin, and three of them belong to the imams the letter names for the opposite view. The old dispute the letter leans on is about who may be killed in a war, not about who may start one. Defence-only jihad as a general rule is a modern position, set out in al-Manār in the early twentieth century.",
+  short="The manuals of all four schools make war on unbelievers a standing duty that Muslims may begin, and three of them belong to the imams the letter names for the opposite view. The old dispute the letter leans on is about who may be killed in a war, not about who may start one. As an absolute rule, defence-only jihad is found mainly in modern writers, from al-Manār in the early twentieth century on. The one earlier name given is a Zaydī, al-Ḥasan al-Jalāl (d. 1084).",
   groups=[
    (RECORD, "Sound reports have him raiding people who were not attacking him.", [
      ('Dawn raids without warning', T(ES8, 3, a='Sound reports show him', sub=[('(see the note on point 6)', '')])),
@@ -44,25 +45,25 @@ dict(id='jihad-defensive', title='Jihad is only defensive', verdict='false', poi
    ('Truces', "A treaty suspends the fighting for a term. No school lets it end the duty.", [
      ('Truces in the four schools', T(DEF, 8)),
    ]),
-   ('Ibn Taymiyya', "His signed works call for war until Islam prevails. The one text that helps the letter is an abridgement whose attribution is denied.", [
+   ('Ibn Taymiyya', "His signed works call for war until Islam prevails. The one text that helps the letter is an abridgement whose attribution Ibn Qāsim, Ibn Bāz and others deny.", [
      ('His signed work, al-Siyāsa al-sharʿiyya', T(TAY, 2, b="who did not respond to it must be fought {until there is no fitna and all religion is God's}').")),
      ('The sentence the letter shortens', T(HARB, 3, b='into a rule against starting one.')),
      ('The list of names is his, on another question', T(ODEF, 2), T(TAY, 0, a='whether an unbeliever is fought for his unbelief', b='(2/1306)', pre='Al-Rumayḥī (modern) puts the question the same way: ', post='.')),
      ('The text that helps the letter', T(TAY, 4)),
      ('A modern author who reads him the letter\'s way', T(TAY, 1, sub=[(', discussed below', '')]), T(ES8, 1, a='who files the view as', b='argues against it', pre='Al-Rumayḥī, ', post=', gives both sides.')),
    ]),
-   ('Who held something close', "A few early figures said fighting was not obligatory unless attacked. They did not say it was forbidden.", [
+   ('Who held something close', "A few early figures said fighting was not obligatory unless attacked. None of those jurists called it forbidden. Only Mujāhid's gloss on 2:193 is worded as a ban.", [
      ('al-Thawrī and Ibn Shubruma', T(DEF, 5), T(ODEF, 4, a="His word is 'jurist'", b="al-Ṭabarī 3/574", sub=[("His word is", "Al-Jaṣṣāṣ's word is")], post='.')),
      ('The early antecedents in full', T(ODEF, 1, b='but the duty of fighting is for the purpose of making the religion mighty and subduing the polytheists; when some achieve the purpose, it falls from the rest\'), pp. 187–188.')),
      ('The rule as a minority view', T(A190, 4, a='The rule has early holders', b='not a ban.'), T(A190, 4, a='from 2:191 and 9:36', b='9:36', pre='Al-Thawrī argued ', post='; al-Sarakhsī answers him with 9:123, 2:190 and 9:29.'), T(A190, 4, a='a ban in form', b='3/562)', pre="Mujāhid's gloss on 2:193 is ", post='.')),
      ('The Mālikī dissent', T(DEF, 6)),
    ]),
-   ("Where the letter's version comes from", "The absolute form belongs to modern writers: Riḍā in 1915, and al-Zuḥaylī, the letter's only source for it.", [
+   ("Where the letter's version comes from", "The absolute form belongs to modern writers: Riḍā, in print by 1915, and al-Zuḥaylī, the letter's footnote 20. One earlier Zaydī author comes near it.", [
      ('Before the moderns: a Zaydī author', T(ODEF, 1, a='As a general rule that fighting the unbeliever', b="fighting him is not permitted').")),
      ('ʿAbduh and Riḍā', T(ODEF, 1, a='Among modern authors the absolute form'), T(A190, 4, a="The step from 'not obligatory'"), T(ODEF, 5, sub=[('; see the note on 9:13', ''), ])),
      ("al-Zuḥaylī, the letter's footnote 20", T(ODEF, 3, b="Ibn al-Qayyim's Zād al-maʿād 2/58 for it."), T(ODEF, 4, a="al-Zuḥaylī's own al-Fiqh al-islāmī 8/5845", pre='Yet ')),
    ]),
-   (MODERN, "The Saudi fatwa bodies reject the defence-only view by name. The Kuwaiti encyclopedia reports the yearly campaign as the schools' rule.", [
+   (MODERN, "Ibn Bāz rejects the defence-only view by name, and the other Saudi authorities quoted keep offensive war as a duty. The Kuwaiti encyclopedia reports it as the majority's rule. Taqi Usmani partly overlaps with the letter.", [
      ('Ibn Bāz, Grand Mufti of Saudi Arabia', T(REC, 1)),
      ('The Saudi Permanent Committee', T(REC, 2)),
      ('Ibn ʿUthaymīn', T(REC, 3)),
@@ -80,7 +81,7 @@ dict(id='jihad-communal', title='Jihad is a communal duty, not an individual one
   notes=[KIF], claim=[(KIF, 'en', None)], claim_ar=[(KIF, None)],
   short="The label is right. The letter leaves out what it covers: in the manuals the communal duty is the yearly campaign into enemy land, and it becomes an individual duty in three cases.",
   groups=[
-   (SCHOOLS, "The communal duty is the offensive campaign. Defence of an attacked land is an individual duty.", [
+   (SCHOOLS, "The communal duty is the offensive campaign. Defence of an attacked land is an individual duty of its people.", [
      ('What the label covers', T(KIF, 0)),
      ('The yearly campaign and its excuses', T(KIF, 1, sub=[("; see the note on the schools' position on defensive jihad", '; see <a href="#jihad-defensive">jihad is only defensive</a>')])),
      ('When it becomes individual', T(KIF, 2)),
@@ -92,7 +93,7 @@ dict(id='parents-consent', title="All scholars require the parents' consent", ve
   notes=['aud-p15-parents'], claim=[('aud-p15-parents', 'en', None)], claim_ar=[('aud-p15-parents', None)],
   short="Real agreement exists for voluntary jihad only. The letter drops the word 'voluntary', and the rule fits the offensive campaign it says does not exist.",
   groups=[
-   (SCHOOLS, "Once jihad is obligatory, the parents' permission no longer counts.", [
+   (MANUALS, "Once jihad is an individual duty, Ibn Qudāma says, the parents' permission no longer counts.", [
      ('The limit the letter leaves out', T('aud-p15-parents', 0)),
      ("Why it works against the letter's own thesis", T('aud-p15-parents', 1)),
    ]),
@@ -130,7 +131,7 @@ dict(id='greater-jihad', title='The greater jihad is against the ego', verdict='
      ('Its occasion', T('cmp-s8-greater-jihad', 3)),
      ("The best defence: a jihad of argument", T('cmp-s8-greater-jihad', 2)),
    ]),
-   ("The saying on remembrance of God", "In the letter's first source these are Abū al-Dardāʾ's words, not Mohammed's.", [
+   ("The saying on remembrance of God", "In the letter's first source these are Abū al-Dardāʾ's words. Other collections give them to Mohammed, and several critics call that sound. Neither version mentions the ego.", [
      ("Mālik's version", T('ref-muwatta-abu-darda', 0)),
      ("The version attributed to Mohammed", T('ref-muwatta-abu-darda', 1)),
      ('Two versions, and what neither says', T('ref-muwatta-abu-darda', 2)),
@@ -150,19 +151,19 @@ dict(id='not-jihad-but-hiraba', title='What ISIS does is not jihad', verdict='mi
   groups=[
    (VERSIONS, "A defined ḥadd crime in Arabic becomes a moral word in English.", [
      ('The largest legal change in the translation', T('cmp-s8-hiraba', 0)), ('What the English reader misses', T('cmp-s8-hiraba', 1))]),
-   (SCHOOLS, "Whether rebels of this kind are brigands, rebels or apostates is itself disputed.", [('The classification', T('cmp-s8-hiraba', 2))]),
+   (SCHOOLS, "Whether fighters of this kind are brigands, rebels or apostates is itself disputed.", [('The classification', T('cmp-s8-hiraba', 2))]),
   ]),
 
 dict(id='who-struck-first', title='The Muslims only fought back after thirteen years of persecution', verdict='misleading', points=[],
   notes=['sira-thirteen-years', 'sira-caravan-raids'],
   claim=[('sira-thirteen-years', 'en', None), ('sira-caravan-raids', 'en', None)], claim_ar=[('sira-thirteen-years', None), ('sira-caravan-raids', None)],
-  short="Torture in Mecca is well attested and the dating is right. The letter leaves out that the first killing, the first captives and the first booty came from a raid the Muslims started.",
+  short="Torture in Mecca is well attested and the dating is right. The letter leaves out that in the sīra's own account, the first man killed by Muslims, their first captives and their first booty came from a raid they started.",
   groups=[
-   (RECORD, "The raid at Nakhla came first, and Badr began as an attempt to seize a caravan.", [
+   (RECORD, "The raid at Nakhla came first, and Badr began as an attempt to seize a caravan. Mohammed first rebuked the raiders of Nakhla, then took the booty.", [
      ('Nakhla', T('sira-caravan-raids', 0)), ('The Badr caravan', T('sira-caravan-raids', 1))]),
    ('The persecution in Mecca', "Torture is well attested. Killing is recorded for very few named people.", [
      ('What is attested', T('sira-thirteen-years', 0)), ('What the word can carry', T('sira-thirteen-years', 1)), ('The dating is right', T('sira-thirteen-years', 2))]),
-   (REPLY, "Quraysh had expelled the Muslims, so the raids continued a war. The letter does not say so.", [("'An existing war'", T('sira-caravan-raids', 2))]),
+   (REPLY, "Defenders say the raids continued a war that Quraysh began by expelling the Muslims. The letter does not say so.", [("'An existing war'", T('sira-caravan-raids', 2))]),
   ]),
 
 dict(id='goal-of-jihad', title='The goal of jihad is peace, and it was met in Arabia', verdict='misleading', points=[],
@@ -171,7 +172,7 @@ dict(id='goal-of-jihad', title='The goal of jihad is peace, and it was met in Ar
   claim_ar=[('cmp-s8-fitna', None), ('asb-arabia-only', None), ('asb-2-193-desist', None)],
   short="In the letter's own commentator, al-Ṭabarī, 2:193 orders fighting until idolatry ends, 'if they desist' means entering Islam, and the promise that Islam will prevail is fulfilled when Jesus descends. The Arabia-only reading is an unnamed 'it is said'.",
   groups=[
-   ("'Till there is no sedition' (2:193)", "Fitna here is unbelief in the lexicon and in al-Ṭabarī. 'Sedition' is not the sense given for this verse.", [
+   ("'Till there is no sedition' (2:193)", "Fitna here is unbelief in the lexicon and in al-Ṭabarī. Ibn ʿUmar and Ibn al-Humām read it as persecution. No one quoted here reads it as 'sedition'.", [
      ('What fitna means here', T('cmp-s8-fitna', 0)),
      ('What that does to the war aim', T('cmp-s8-fitna', 1)),
      ('The persecution reading', T('cmp-s8-fitna', 4)),
@@ -183,7 +184,7 @@ dict(id='goal-of-jihad', title='The goal of jihad is peace, and it was met in Ar
      ('Truces rest on other proofs', T('asb-2-193-desist', 2)),
      ('The best defence', T('asb-2-193-desist', 3)),
    ]),
-   ("'Must be the Arabian Peninsula'", "The verses cited look to Byzantium, to the whole earth and to the end of time.", [
+   ("'Must be the Arabian Peninsula'", "The commentators look to Byzantium, the whole earth and the end of time. Many called the promise already fulfilled, by proof, and al-Shāfiʿī also by conquest. The limit to Arabia has no named authority.", [
      ('The claim', T('asb-arabia-only', 0)),
      ('9:123', T('asb-arabia-only', 1), T('cmp-s8d-harsh', 0, a='uses 9:123 to show', b='14/575)', pre='The letter ', post='.')),
      ('6:92', T('asb-arabia-only', 2)),
@@ -197,7 +198,7 @@ dict(id='goal-of-jihad', title='The goal of jihad is peace, and it was met in Ar
 dict(id='rules-of-conduct', title="'Do not be severe' and 'those retreating are not to be killed'", verdict='misleading', points=[],
   notes=['cmp-s8d-taghullu', 'rd-mecca-retreating'],
   claim=[('cmp-s8d-taghullu', 'en', None), ('rd-mecca-retreating', 'en', None)], claim_ar=[('cmp-s8d-taghullu', None), ('rd-mecca-retreating', None)],
-  short="'Do not be severe' is a mistranslation of 'do not steal from the spoils'. The rule on sparing those who flee comes from a broken chain, and the schools apply it to Muslim rebels, not to war on unbelievers.",
+  short="'Do not be severe' is a mistranslation of 'do not steal from the spoils'. The rule on sparing those who flee comes from a broken chain. The manuals file it under war on Muslim rebels, not war on unbelievers, and Abū Ḥanīfa limits it even there.",
   groups=[
    ("'Do not be severe'", "The Arabic forbids embezzling the spoils, and the letter cuts the order to fight unbelievers that precedes it.", [
      ('The word', T('cmp-s8d-taghullu', 0)),
@@ -218,11 +219,11 @@ dict(id='abu-bakr-orders', title="Abū Bakr's orders to his army", verdict='misl
   notes=['sira-abubakr-chain', 'sira-abubakr-burning', 'cmp-s8d-deacons'],
   claim=[('sira-abubakr-chain', 'en', None), ('cmp-s8d-deacons', 'en', None), ('sira-abubakr-burning', 'en', None)],
   claim_ar=[('sira-abubakr-chain', None), ('cmp-s8d-deacons', None), ('sira-abubakr-burning', None)],
-  short="Every route of the report is broken before it reaches Abū Bakr, which the letter does not say. 'Armed' deacons is the letter's own word, placed inside his speech in English. A report of the same quality has him burn a man alive.",
+  short="The routes of the report in al-Bayhaqī and Mālik are all broken before they reach Abū Bakr, which the letter does not say. 'Armed' deacons is the letter's own word, placed inside his speech in English. A report of the same quality has him burn a man alive.",
   groups=[
-   ('The report', "Graded weak for a broken chain. None of its transmitters met Abū Bakr.", [
+   ('The report', "Graded weak for a broken chain. None of the Successors who carry it in al-Bayhaqī and Mālik met Abū Bakr. The route in the letter's second source was not graded here.", [
      ('The route the letter uses', T('sira-abubakr-chain', 0)), ('Its grading', T('sira-abubakr-chain', 1))]),
-   ("The 'armed' deacons", "The order names a mark, the shaved crown. Weapons are not mentioned.", [
+   ("The 'armed' deacons", "The order names a mark, the shaved crown. Weapons are not mentioned. A later narrator, not Abū Bakr, explains that deacons fought.", [
      ('What Abū Bakr is reported to say', T('cmp-s8d-deacons', 0)), ('Who the deacons are', T('cmp-s8d-deacons', 1)), ("Where 'combatant' comes from", T('cmp-s8d-deacons', 2))]),
    ('The man he had burned', "An equally broken report, which the letter leaves out.", [
      ('al-Fujāʾa', T('sira-abubakr-burning', 0)), ('The same kind of chain', T('sira-abubakr-burning', 1))]),
@@ -230,9 +231,9 @@ dict(id='abu-bakr-orders', title="Abū Bakr's orders to his army", verdict='misl
 
 dict(id='prisoners-forbidden', title='Killing prisoners is forbidden', verdict='false', points=[],
   notes=[PRI, OPRI, A47, RPRI], claim=[(PRI, 'en', None), (A47, 'en', None)], claim_ar=[(PRI, None), (A47, None)],
-  short="All four schools let the ruler kill adult male captives. An early minority did forbid it, and the letter never cites them. Its own rule, no killing except for 'war criminals', is close to al-Zuḥaylī's personal view, stated here as Islamic law.",
+  short="All four schools let the ruler kill adult male captives. An early minority did forbid it, and the letter never cites them. Its own rule, no killing except for 'war criminals', is close to the personal view of al-Zuḥaylī, a modern jurist, stated here as Islamic law.",
   groups=[
-   (QURAN, "47:4 does say 'grace or ransom'. The commentators still kept killing open, and 8:67 rebukes Mohammed for taking ransom at Badr.", [
+   (QURAN, "47:4 does say 'grace or ransom'. Al-Ṭabarī and al-Qurṭubī still keep killing open, against some early exegetes. 8:67 faults the ransom at Badr.", [
      ('47:4 and abrogation', T(A47, 1)),
      ('The occasion of 8:67', T(A47, 2)),
      ("Qatāda and al-Qurṭubī on 47:4", T('rd-qatada-captives', 3)),
@@ -249,14 +250,14 @@ dict(id='prisoners-forbidden', title='Killing prisoners is forbidden', verdict='
    ('Why the Ḥanafīs forbid letting captives go', "A freed fighter strengthens the enemy, so 'pardon' is the option this school rules out.", [
      ('al-Marghīnānī', T(PRI, 6)), ('al-Sarakhsī', T(PRI, 7)), ('The split over exchange', T(PRI, 8)), ('The narrow exceptions', T(PRI, 9)), ('In short', T(PRI, 10)),
    ]),
-   ('The early minority the letter could have cited', "Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ are reported against killing captives. Al-Ṭabarī records the view and rejects it.", [
+   ('The early minority the letter could have cited', "Ibn ʿUmar, al-Ḥasan and ʿAṭāʾ are reported against killing captives. Al-Qurṭubī also lists the same three among those who leave the imam every option. Al-Ṭabarī records the view and rejects it.", [
      ('In al-Ṭabarī', T(OPRI, 1)),
      ('In Ibn Qudāma', T(PRI, 11, a='Ibn Qudāma reports, in the passive', b='1/32)', post='.', sub=[('killing prisoners (', 'killing prisoners (<span lang=ar dir=rtl>كراهة قتل الأسرى</span>, ')])),
      ('Its proof from the Qurʾān', T(PRI, 13)),
    ]),
    ("Where the letter's rule comes from", "It is neither the schools' rule nor the early minority's. It matches al-Zuḥaylī, who marks it as his own opinion.", [
      ("'War criminals' and al-Zuḥaylī", T(PRI, 11, a='in the next paragraph it allows', b='on the treatment of captives).', pre="The letter's rule is not the early minority's either: ")),
-     ('What the letter drops', T(OPRI, 4, a='«فلا يجوز قتل الأسير في رأيي', pre='He writes ')),
+     ('What the letter drops', T(OPRI, 4, a='«فلا يجوز قتل الأسير في رأيي', pre='Al-Zuḥaylī (modern) writes ')),
      (VERSIONS, T(OPRI, 0, a="the English calls the result 'Islamic Law'", pre='On the rule itself, ')),
    ]),
    (MODERN, "The Saudi committee claims a consensus for the ruler's choice, killing included.", [
@@ -277,7 +278,7 @@ dict(id='regular-soldier', title='Only two captives at Badr, and never a regular
    ('Badr', "Two bound captives, killed on the march home for what they did in Mecca.", [
      ('al-Naḍr and ʿUqba', T(BADR, 0)), ('Their offence', T(BADR, 1)), ("'Only two' is a cut quotation", T(BADR, 3)),
    ]),
-   ('Khaybar, Kaʿb and Abū Rāfiʿ', "One captive tortured for treasure and beheaded, and two men killed by surprise at night.", [
+   ('Khaybar, Kaʿb and Abū Rāfiʿ', "A captive tortured for hidden treasure (in Ibn Isḥāq the same man is then beheaded), and two men killed by surprise at night.", [
      ('Khaybar', T(REG, 1)), ('Kaʿb ibn al-Ashraf', T(REG, 2)), ('Abū Rāfiʿ', T(REG, 3)),
    ]),
    (REPLY, "Qurayẓa broke a treaty, and Kaʿb incited. That explains the killings. It does not make every man a war criminal.", [
@@ -292,18 +293,18 @@ dict(id='pardon-and-amnesty', title="The true Sunna on captives is pardon and am
   notes=[AMN, MEC, TUL], claim=[(AMN, 'en', None), (MEC, 'en', None), (TUL, 'en', None)], claim_ar=[(AMN, None), (MEC, None), (TUL, None)],
   short="The words 'Go, for you are free' have no sound chain. In the sound report of the same day the safety comes after an order to cut Quraysh down, and other reports name people to be killed even if they clung to the Kaʿba.",
   groups=[
-   ("'Go, for you are free'", "No established chain. Al-ʿIrāqī and al-Albānī call it weak.", [
+   ("'Go, for you are free'", "No established chain. Al-ʿIrāqī and the modern al-Albānī call it weak.", [
      ('Its grading', T(AMN, 0)), ("The page the letter cites", T(AMN, 2)), ("The letter's second source", T(AMN, 6)),
    ]),
    ('What happened that day', "First the order 'mow them down', then the plea, then the safety.", [('Muslim 1780', T(AMN, 1))]),
-   ('The kill list', "Four men and two women in the chained report, more in Ibn Isḥāq. Some had only sung satire.", [
+   ('The kill list', "Four men and two women in the chained report, more in Ibn Isḥāq. For two singing girls the only offence he records, without a chain, is satire.", [
      ('The chained report', T(AMN, 3), T(MEC, 3, a='Al-Arnaʾūṭ: «إسناده حسن»')),
      ("Ibn Isḥāq's list", T(MEC, 0), T(MEC, 1, a='al-Ḥuwayrith, «وَكَانَ', b='same page.', pre='It includes ')),
      ('What each was accused of', T(AMN, 4)),
      ('Who was killed and who was spared', T(MEC, 2, b='has a chain (Abū Dāwūd 4358).')),
    ]),
-   (SCHOOLS, "For male prisoners the Ḥanafīs hold the reverse: death or enslavement, no release.", [('The Ḥanafī rule', T(AMN, 5, b='a freed fighter strengthens the enemy', post=' (see <a href="#prisoners-forbidden">killing prisoners</a>).'))]),
-   (VERSIONS, "'Free' hides a legal status: captives who were spared enslavement.", [("What ṭulaqāʾ means", T(TUL, 0)), ('A second sense: converted by force', T(TUL, 1, sub=[(' (see the note "Conquest of Mecca: amnesty with a kill list")', '')]))]),
+   (SCHOOLS, "For male prisoners the Ḥanafīs hold the reverse: death, enslavement or life as dhimmīs under Muslim rule, with no release and no ransom.", [('The Ḥanafī rule', T(AMN, 5, b='a freed fighter strengthens the enemy', post=' (see <a href="#prisoners-forbidden">killing prisoners</a>).'))]),
+   (VERSIONS, "'Free' hides a legal status: in the lexicon, captives spared enslavement; for al-Bayhaqī, people under a conditional safety.", [("What ṭulaqāʾ means", T(TUL, 0)), ('A second sense: converted by force', T(TUL, 1, sub=[(' (see the note "Conquest of Mecca: amnesty with a kill list")', '')]))]),
    (REPLY, "Amnesty was the rule and the killings the exception. True, but the letter never mentions the exceptions.", [('Rule and exception', T(MEC, 4))]),
   ]),
 
@@ -311,7 +312,7 @@ dict(id='captives-kindness', title='Mohammed ordered that captives be treated ki
   notes=['rd-qatada-captives', 'cq-B6-istiab-812'], claim=[('rd-qatada-captives', 'en', None), ('cq-B6-istiab-812', 'en', None)], claim_ar=[('rd-qatada-captives', None), ('cq-B6-istiab-812', None)],
   short="The quotation is accurate and supports kind treatment in custody. The same page keeps the ruler's option over the captive's life, and the English footnote credits one source with another's words.",
   groups=[
-   ('The page the letter cites', "Al-Qurṭubī has Qatāda's words, and beside them the view that the sword verse abrogated the rule.", [
+   ('The page the letter cites', "Al-Qurṭubī has Qatāda's words, and beside them one view that the sword verse abrogated the feeding of captives, which others reject.", [
      ("Qatāda's words", T('rd-qatada-captives', 0)),
      ('What else the page says', T('rd-qatada-captives', 1)), ('What it supports', T('rd-qatada-captives', 2, sub=[('(see the note on that sentence)', '(see <a href="#prisoners-forbidden">killing prisoners</a>)')])),
    ]),
@@ -336,7 +337,7 @@ dict(id='only-combatants', title='Only combatants may be killed, and the rest di
   notes=['aud-p16-noncombatants', 'cmp-s8d-dharari', 'cmp-s8d-accident'],
   claim=[('aud-p16-noncombatants', 'en', None), ('cmp-s8d-dharari', 'en', None), ('cmp-s8d-accident', 'en', None)],
   claim_ar=[('aud-p16-noncombatants', None), ('cmp-s8d-dharari', None), ('cmp-s8d-accident', None)],
-  short="The Shāfiʿī school allows killing monks and old men who do not fight. The hadith the letter calls an accident is about a planned night raid, where Mohammed was asked about the children who would be hit and answered: 'They are of them.'",
+  short="The stronger view in the Shāfiʿī school allows killing monks and old men who do not fight. The hadith the letter calls an accident is about a planned night raid, where Mohammed was asked about the children who would be hit and answered: 'They are of them.'",
   groups=[
    (RECORD, "He forbade killing women and children, and he allowed night raids in which they would be hit.", [
      ('For the letter', T(ES6, 4, a='when a woman was found killed on a raid', b='so a woman who fights may be killed.', sub=[('when a woman', 'When a woman')])),
@@ -346,7 +347,7 @@ dict(id='only-combatants', title='Only combatants may be killed, and the rest di
      ('The dawn raid', T(ES6, 4, a='In another version the Companion asks', b='26/351)', post='.')),
      ('A slave woman killed for insult', T(ES6, 4, a='when a blind man killed the slave woman', b='strong chain per al-Arnaʾūṭ.', sub=[('when a blind', 'When a blind')])),
    ]),
-   (SCHOOLS, "The Shāfiʿī rule is wider than the letter's, and most jurists permit the night raid.", [
+   (SCHOOLS, "Most scholars spare monks and the very old, as the letter says. The stronger Shāfiʿī view permits killing them, and most jurists permit the night raid if women and children are not the target.", [
      ('The Shāfiʿī rule', T('aud-p16-noncombatants', 0)),
      ('What supports the letter', T('aud-p16-noncombatants', 1)),
      ('The night raid in the schools', T('cmp-s8d-accident', 0, sub=[('and here the deaths are the known outcome of a chosen night attack (see {{note:es-06-innocent}})', 'and here the deaths are the known outcome of a chosen night attack')]), T('cmp-s8d-accident', 1)),
