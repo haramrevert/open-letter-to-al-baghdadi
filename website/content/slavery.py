@@ -5,12 +5,13 @@ from content.shared import *
 E12, NOS, CNS, OSL, RSL, MOD = 'es-12-slavery', 'aud-f10-no-scholar', 'aud-f10-consensus', 'ef-origin-slavery', 'rec-onrecord-slavery', 'aud-modern-authorities'
 FRE, FRA, SAB = 'sira-freed-all-slaves', 'cmp-s12-freed-all', 'cmp-s12-sabaya'
 
+MALIKI = ' Mālikī, Khalīl, in the school\'s standard manual, lists among the ruler\'s five choices for captives <span lang=ar dir=rtl>أو جزية أو استرقاق</span> (\'or jizya or enslavement\'; the others are under <a href="#prisoners-forbidden">killing prisoners</a>), <a class="bk" href="https://shamela.ws/book/11355/121" target="_blank" rel="noopener"><i>al-Mukhtaṣar</i> p. 89</a>. Al-Dardīr\'s commentary applies the five choices to fighting men and adds: <span lang=ar dir=rtl>وَأَمَّا النِّسَاءُ وَالذَّرَارِيُّ فَلَيْسَ فِيهِمْ إلَّا الِاسْتِرْقَاقُ أَوْ الْفِدَاءُ</span> (\'as for the women and children, there is nothing for them but enslavement or ransom\'), <a class="bk" href="https://shamela.ws/book/21604/734" target="_blank" rel="noopener"><i>al-Sharḥ al-kabīr</i> 2/184</a>. Ibn Rushd the elder reports the five choices, enslavement included, from <span lang=ar dir=rtl>مالك وجمهور أهل العلم</span> (\'Mālik and the majority of scholars\'), <a class="bk" href="https://shamela.ws/book/21735/355" target="_blank" rel="noopener"><i>al-Muqaddimāt</i> 1/366</a>.'
 M = {
 'slavery-abolished': dict(
   short="The manuals of every school regulate enslavement as law. Treaties between modern states are not ijmāʿ, and senior scholars ruled the other way in print inside the letter's 'century of consensus'. The treaties can support a narrower claim, made by Taqi Usmani and the Kuwaiti encyclopedia (both modern): no enslavement while the treaties stand.",
   groups=[
-   (SCHOOLS, "Captives may be enslaved in the manuals quoted, and no classical text read describes the rule as temporary.", [
-     ('In the manuals', T(NOS, 0)), ('Captive women', T(NOS, 1)), ('Never abrogated, in Ibn al-Qayyim', T(OSL, 4))]),
+   (SCHOOLS, "Captives may be enslaved in the manuals of all four schools, and no classical text read describes the rule as temporary.", [
+     ('In the manuals', T(NOS, 0, post=MALIKI)), ('Captive women', T(NOS, 1)), ('Never abrogated, in Ibn al-Qayyim', T(OSL, 4))]),
    ("'By universal consensus'", "Ijmāʿ is the agreement of qualified jurists, and by the majority view it cannot cancel a text.", [
      ('Whose agreement counts', T(CNS, 0)), ('Consensus does not abrogate', T(CNS, 1)), ('The Kuwaiti encyclopedia', T(CNS, 3))]),
    ("'Islam aims to abolish slavery'", "The slogan is modern. It appears in Aḥmad Shafīq in 1891 and in a statement of ʿAbduh's printed in 1906.", [

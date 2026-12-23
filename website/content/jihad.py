@@ -17,6 +17,7 @@ AMN, MEC, TUL = 'aud-f2-amnesty', 'sira-mecca-amnesty', 'cmp-s8d-tulaqa'
 RECORD, QURAN, SCHOOLS = "Mohammed's own record", 'The Qurʾān and its commentators', 'The four schools'
 MODERN, REPLY, VERSIONS = 'Modern authorities on record', 'The best reply, and the answer', 'Arabic and English'
 
+KAWTHAR = ' </p><p>The route in al-Marwazī is not broken: it runs from Kawthar ibn Ḥakīm to Nāfiʿ to Ibn ʿUmar to Abū Bakr (<a class="bk" href="https://shamela.ws/book/13156/27" target="_blank" rel="noopener">no. 21, p. 69</a>). Its fault is Kawthar. Al-Nasāʾī: <span lang=ar dir=rtl>متروك الحديث</span> (\'his hadith is abandoned\'), <a class="bk" href="https://shamela.ws/book/10805/79" target="_blank" rel="noopener"><i>al-Ḍuʿafāʾ</i> p. 89</a>. Aḥmad: <span lang=ar dir=rtl>أحاديثه بواطيل ليس بشيء</span> (\'his hadiths are baseless; he is nothing\'), and al-Bukhārī: <span lang=ar dir=rtl>منكر الحديث</span> (\'his hadith is rejected\'), both in Ibn ʿAdī, <a class="bk" href="https://shamela.ws/book/12579/3429" target="_blank" rel="noopener"><i>al-Kāmil</i> 7/217</a>. Al-Dhahabī quotes the opening of this same report in his entry on Kawthar among the weak narrators, <a class="bk" href="https://shamela.ws/book/1692/1767" target="_blank" rel="noopener"><i>Mīzān al-iʿtidāl</i> 3/416</a>-<a class="bk" href="https://shamela.ws/book/1692/1768" target="_blank" rel="noopener">417</a>. The one critic found on the other side is al-Ḥākim, who graded a different report of Kawthar\'s sound. Ibn Ḥajar answers that he erred, because Kawthar is <span lang=ar dir=rtl>متروك</span> (\'abandoned\'), <a class="bk" href="https://shamela.ws/book/17757/1411" target="_blank" rel="noopener"><i>Bulūgh al-marām</i> p. 451</a>. So this route is very weak, and it does not repair the others.'
 ENTRIES = [
 dict(id='jihad-defensive', title='Jihad is only defensive', verdict='false', points=[8],
   notes=[DEF, TAY, ODEF, HARB, A190, REC, ES8],
@@ -219,12 +220,12 @@ dict(id='abu-bakr-orders', title="Abū Bakr's orders to his army", verdict='misl
   notes=['sira-abubakr-chain', 'sira-abubakr-burning', 'cmp-s8d-deacons'],
   claim=[('sira-abubakr-chain', 'en', None), ('cmp-s8d-deacons', 'en', None), ('sira-abubakr-burning', 'en', None)],
   claim_ar=[('sira-abubakr-chain', None), ('cmp-s8d-deacons', None), ('sira-abubakr-burning', None)],
-  short="The routes of the report in al-Bayhaqī and Mālik are all broken before they reach Abū Bakr, which the letter does not say. 'Armed' deacons is the letter's own word, placed inside his speech in English. A report of the same quality has him burn a man alive.",
+  short="No route of the report found here is sound, which the letter does not say. Those in al-Bayhaqī and Mālik break off before Abū Bakr, and the one in al-Marwazī runs through a narrator the critics abandoned. 'Armed' deacons is the letter's own word, placed inside his speech in English. A report of the same quality has him burn a man alive.",
   groups=[
-   ('The report', "Graded weak for a broken chain. None of the Successors who carry it in al-Bayhaqī and Mālik met Abū Bakr. The route in the letter's second source was not graded here.", [
-     ('The route the letter uses', T('sira-abubakr-chain', 0)), ('Its grading', T('sira-abubakr-chain', 1))]),
+   ('The report', "None of the Successors who carry it in al-Bayhaqī and Mālik met Abū Bakr. The route in the letter's second source, al-Marwazī, is connected on paper, but only through Kawthar ibn Ḥakīm, whom the critics abandoned.", [
+     ('The route the letter uses', T('sira-abubakr-chain', 0)), ('Its grading', T('sira-abubakr-chain', 1, sub=[('Every route is broken.', 'Every one of these routes is broken.'), ('none of them is connected', 'none of these is connected')], post=KAWTHAR))]),
    ("The 'armed' deacons", "The order names a mark, the shaved crown. Weapons are not mentioned. A later narrator, not Abū Bakr, explains that deacons fought.", [
-     ('What Abū Bakr is reported to say', T('cmp-s8d-deacons', 0)), ('Who the deacons are', T('cmp-s8d-deacons', 1)), ("Where 'combatant' comes from", T('cmp-s8d-deacons', 2))]),
+     ('What Abū Bakr is reported to say', T('cmp-s8d-deacons', 0)), ('Who the deacons are', T('cmp-s8d-deacons', 1)), ("Where 'combatant' comes from", T('cmp-s8d-deacons', 2, sub=[('is not graded here', 'is very weak (its grading is given above)')]))]),
    ('The man he had burned', "An equally broken report, which the letter leaves out.", [
      ('al-Fujāʾa', T('sira-abubakr-burning', 0)), ('The same kind of chain', T('sira-abubakr-burning', 1))]),
   ]),
